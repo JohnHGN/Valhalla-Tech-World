@@ -19,8 +19,8 @@
     <link rel="icon" href="assets/brand/favicon-dark-512.png?v=20261129" type="image/png" media="(prefers-color-scheme: dark)" />
     <link rel="icon" href="assets/brand/favicon-light-512.png?v=20261129" type="image/png" media="(prefers-color-scheme: light)" />
     <link rel="apple-touch-icon" href="assets/brand/favicon-dark-512.png?v=20261129" />
-    <link rel="stylesheet" href="styles.css?v=20261129-hud-v3" />
-    <script src="script.js?v=20261129-hud-v3" defer></script>
+    <link rel="stylesheet" href="styles.css?v=20261129-hud-v4" />
+    <script src="script.js?v=20261129-hud-v4" defer></script>
   </head>
   <body>
     <!-- فیلتر انکسار شیشه مایع (Liquid Glass Refraction) -->
@@ -38,6 +38,29 @@
     <!-- هدر شیشه‌ای چسبان (Apple Liquid Glass + ROG Precision HUD) -->
     <header class="navbar topbar" id="navbar">
       <div class="nav-inner">
+        <div class="nav-actions nav-actions-right">
+          <a class="btn btn-hud btn-hud-accent vpn-tab" href="#vpn-guide" data-vpn-tab aria-current="false">
+            <span class="hud-btn-frame" aria-hidden="true">
+              <span class="cta-corner cta-tl"></span>
+              <span class="cta-corner cta-tr"></span>
+              <span class="cta-corner cta-bl"></span>
+              <span class="cta-corner cta-br"></span>
+            </span>
+            <span aria-hidden="true">ᛉ</span>
+            <span>راهنمای <bdi lang="en">VPN</bdi></span>
+            <span class="cta-hud-line" aria-hidden="true"></span>
+          </a>
+
+          <button class="btn btn-hud" id="nav-ai-btn" type="button">
+            <span class="hud-btn-frame" aria-hidden="true">
+              <span class="cta-corner cta-tl"></span>
+              <span class="cta-corner cta-br"></span>
+            </span>
+            <span class="nav-status-dot" aria-hidden="true"></span>
+            <span>دستیار هوشمند</span>
+          </button>
+        </div>
+
         <a class="brand" href="#top" data-home-link aria-label="Valhalla، صفحه اصلی">
           <img
             src="assets/brand/valhalla-icon-dark-transparent.svg"
@@ -51,26 +74,7 @@
           </span>
         </a>
 
-        <div class="nav-actions">
-          <button
-            class="btn btn-hud search-toggle"
-            id="search-toggle"
-            type="button"
-            aria-controls="site-search"
-            aria-expanded="false"
-            aria-label="جست‌وجوی سریع در سایت"
-          >
-            <span class="hud-btn-frame" aria-hidden="true">
-              <span class="cta-corner cta-tl"></span>
-              <span class="cta-corner cta-br"></span>
-            </span>
-            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
-              <circle cx="10.8" cy="10.8" r="6.8" stroke="currentColor" stroke-width="1.8" />
-              <path d="m16 16 5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
-            </svg>
-            <span>جست‌وجو</span>
-          </button>
-
+        <div class="nav-actions nav-actions-left">
           <button
             class="btn btn-hud cart-nav-btn"
             id="cart-toggle-btn"
@@ -92,26 +96,24 @@
             <span class="cart-count" id="cart-count" aria-live="polite">۰</span>
           </button>
 
-          <button class="btn btn-hud" id="nav-ai-btn" type="button">
+          <button
+            class="btn btn-hud search-toggle"
+            id="search-toggle"
+            type="button"
+            aria-controls="site-search"
+            aria-expanded="false"
+            aria-label="جست‌وجوی سریع در سایت"
+          >
             <span class="hud-btn-frame" aria-hidden="true">
               <span class="cta-corner cta-tl"></span>
               <span class="cta-corner cta-br"></span>
             </span>
-            <span class="nav-status-dot" aria-hidden="true"></span>
-            <span>دستیار هوشمند</span>
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <circle cx="10.8" cy="10.8" r="6.8" stroke="currentColor" stroke-width="1.8" />
+              <path d="m16 16 5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+            </svg>
+            <span>جست‌وجو</span>
           </button>
-
-          <a class="btn btn-hud btn-hud-accent vpn-tab" href="#vpn-guide" data-vpn-tab aria-current="false">
-            <span class="hud-btn-frame" aria-hidden="true">
-              <span class="cta-corner cta-tl"></span>
-              <span class="cta-corner cta-tr"></span>
-              <span class="cta-corner cta-bl"></span>
-              <span class="cta-corner cta-br"></span>
-            </span>
-            <span aria-hidden="true">ᛉ</span>
-            <span>راهنمای <bdi lang="en">VPN</bdi></span>
-            <span class="cta-hud-line" aria-hidden="true"></span>
-          </a>
 
           <button
             type="button"
