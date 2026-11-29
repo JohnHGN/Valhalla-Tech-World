@@ -410,6 +410,17 @@ function buildSearchIndex() {
       inVpnView
     });
   });
+
+  ARTBOOKS_DATA.forEach((book) => {
+    searchIndex.push({
+      id: `artbook-${book.id}`,
+      artbookId: book.id,
+      title: book.title,
+      desc: `${book.categoryFa} · ${book.theme}`,
+      haystack: `${book.title} ${book.theme} ${book.categoryFa} ${book.publisher} ${book.author} ${book.description}`.toLowerCase(),
+      inVpnView: false
+    });
+  });
 }
 
 function toggleQuickSearch(forceOpen) {
@@ -454,7 +465,7 @@ function renderSearchResults(query) {
   resultsEl.innerHTML = matches
     .map(
       (item, idx) => `
-      <button type="button" class="search-result" data-search-idx="${idx}" data-target-id="${item.id}" data-in-vpn="${item.inVpnView}" role="option" aria-selected="false">
+      <button type="button" class="search-result" data-search-idx="${idx}" data-target-id="${item.id}" data-artbook-id="${item.artbookId || ""}" data-in-vpn="${item.inVpnView}" role="option" aria-selected="false">
         <strong>${item.title}</strong>
         <small>${item.desc || "مشاهده بخش"}</small>
         <span aria-hidden="true">↵</span>
@@ -465,6 +476,7 @@ function renderSearchResults(query) {
 
 function navigateToSearchResult(btn) {
   const targetId = btn.dataset.targetId;
+  const artbookId = btn.dataset.artbookId;
   const inVpn = btn.dataset.inVpn === "true";
 
   toggleQuickSearch(false);
@@ -476,6 +488,20 @@ function navigateToSearchResult(btn) {
   }
 
   setTimeout(() => {
+    if (artbookId) {
+      currentArtbookFilter = "all";
+      document.querySelectorAll(".artbook-filter").forEach((f) => {
+        const isAll = f.dataset.artbookFilter === "all";
+        f.classList.toggle("is-active", isAll);
+        f.setAttribute("aria-pressed", String(isAll));
+      });
+      renderArtbooksGrid();
+      const abEl = document.getElementById(`artbook-${artbookId}`);
+      abEl?.scrollIntoView({ behavior: "smooth", block: "center" });
+      setTimeout(() => openArtbookModal(artbookId), 260);
+      return;
+    }
+
     const el = document.getElementById(targetId);
     if (!el) return;
 
@@ -544,8 +570,855 @@ function initMotionEffects() {
   );
 }
 
+/* =========================================================
+   گالری آرت‌بوک‌های کلکسیونی والهالا (۲۰ اثر + سبد خرید + مودال هنری)
+   ========================================================= */
+const ARTBOOK_CATEGORIES = {
+  all: {
+    fa: "کلکسیون کامل والهالا",
+    en: "ALL 20 COLLECTOR ARTBOOKS · NO PRICING UNTIL LAUNCH"
+  },
+  "valhalla-picks": {
+    fa: "پیشنهاد ویژه والهالا · ۶ اثر برگزیده",
+    en: "VALHALLA CURATED PICKS · TOP 6 COLLECTOR EDITIONS"
+  },
+  "dark-fantasy": {
+    fa: "دسته اول: دنیای تاریک و اسطوره‌ای",
+    en: "DARK FANTASY · MYTHOLOGY · EPIC WORLDS"
+  },
+  "assassins-creed": {
+    fa: "دسته دوم: Assassin’s Creed و جهان وایکینگ‌ها",
+    en: "HISTORICAL FANTASY · VIKINGS · ANCIENT CIVILIZATIONS"
+  },
+  "epic-fantasy": {
+    fa: "دسته سوم: فانتزی حماسی و جهان‌های عظیم",
+    en: "EPIC FANTASY · CREATURES · LEGENDARY WEAPONS"
+  },
+  "scifi-cyberpunk": {
+    fa: "دسته چهارم: علمی‌تخیلی، سایبرپانک و طراحی موجودات",
+    en: "SCI-FI · CYBERPUNK · MECHA · CONCEPT ART"
+  }
+};
+
+const ARTBOOKS_DATA = [
+  {
+    id: "god-of-war-ragnarok",
+    number: "01",
+    category: "dark-fantasy",
+    categoryLabel: "DARK FANTASY",
+    categoryFa: "دنیای تاریک و اسطوره‌ای",
+    title: "The Art of God of War Ragnarök",
+    theme: "خدایان نورس، اودین، ثور، هیولاها و زره‌های اسطوره‌ای",
+    cover: "assets/artbooks/01-god-of-war-ragnarok.jpg",
+    author: "Amy Ratcliffe · Santa Monica Studio",
+    publisher: "Dark Horse Books",
+    year: "۲۰۲۲",
+    pages: "۲۴۰ صفحه",
+    isbn: "978-1506733494",
+    isValhallaPick: true,
+    pickBadge: "✦ پیشنهاد والهالا",
+    description:
+      "این آرت‌بوک نفیس با همکاری استودیو Santa Monica و انتشارات Dark Horse، روند خلق هنری God of War Ragnarök را از اتودهای اولیه تا رندرهای نهایی روایت می‌کند. در ۲۴۰ صفحه تمام‌رنگی آن، طراحی شخصیت‌های کلیدی از جمله کریتوس، آترئوس، اودین و ثور، زره‌ها و سلاح‌های اسطوره‌ای، موجودات مرگبار و چشم‌اندازهای نُه قلمرو نورس همراه با یادداشت‌های تیم سازنده گردآوری شده است."
+  },
+  {
+    id: "cyberpunk-2077",
+    number: "02",
+    category: "dark-fantasy",
+    categoryLabel: "CYBERNETIC LORE",
+    categoryFa: "دنیای تاریک و اسطوره‌ای",
+    title: "The World of Cyberpunk 2077",
+    theme: "شهر نایت‌سیتی، سایبرنتیک و طراحی آینده‌نگر",
+    cover: "assets/artbooks/02-cyberpunk-2077.jpg",
+    author: "Marcin Batylda · CD Projekt Red",
+    publisher: "Dark Horse Books",
+    year: "۲۰۲۰",
+    pages: "۱۹۲ صفحه",
+    isbn: "978-1506713588",
+    isValhallaPick: true,
+    pickBadge: "✦ پیشنهاد والهالا",
+    description:
+      "کتاب The World of Cyberpunk 2077 نوشته مارچین باتیالدا با همکاری CD Projekt Red، فراتر از یک آرت‌بوک، دایره‌المعارف مصور و راهنمای جامع شهر نایت‌سیتی است. در ۱۹۲ صفحه این اثر تاریخچه، اقتصاد، ابرشرکت‌ها، محله‌ها، باندهای خیابانی، فناوری‌های سایبرنتیک، سلاح‌ها و خودروهای آینده‌نگر با جزئیات دقیق و تصاویر هنری خیره‌کننده بررسی شده‌اند."
+  },
+  {
+    id: "elden-ring",
+    number: "03",
+    category: "dark-fantasy",
+    categoryLabel: "DARK FANTASY",
+    categoryFa: "دنیای تاریک و اسطوره‌ای",
+    title: "The Art of Elden Ring (Official Art Book Vol. I)",
+    theme: "اژدهایان، شوالیه‌ها، موجودات عظیم و جهان تاریک",
+    cover: "assets/artbooks/03-elden-ring.jpg",
+    author: "FromSoftware",
+    publisher: "UDON Entertainment / Kadokawa",
+    year: "۲۰۲۳",
+    pages: "۴۳۲ صفحه",
+    isbn: "978-1772942699",
+    isValhallaPick: true,
+    pickBadge: "✦ پیشنهاد والهالا",
+    description:
+      "جلد اول مجموعه رسمی آرت‌بوک Elden Ring اثر استودیو FromSoftware در ۴۳۲ صفحه قطور، شما را به قلب سرزمین‌های میانه (The Lands Between) می‌برد. این جلد بر هنر مفهومی سکانس افتتاحیه، جغرافیای عظیم جهان باز، سیاه‌چال‌های افسانه‌ای، شخصیت‌های غیرقابل‌بازی (NPCها) و طراحی دقیق زره‌ها، شوالیه‌ها و تجهیزات اسرارآمیز تمرکز دارد."
+  },
+  {
+    id: "dark-souls",
+    number: "04",
+    category: "dark-fantasy",
+    categoryLabel: "GOTHIC DESIGN",
+    categoryFa: "دنیای تاریک و اسطوره‌ای",
+    title: "Dark Souls: Design Works (Art of the Trilogy)",
+    theme: "هیولاها، باس‌فایت‌ها، معماری گوتیک و زره‌های افسانه‌ای",
+    cover: "assets/artbooks/04-dark-souls.jpg",
+    author: "FromSoftware · Hidetaka Miyazaki",
+    publisher: "UDON Entertainment",
+    year: "۲۰۱۴",
+    pages: "۱۲۸ صفحه",
+    isbn: "978-1926778891",
+    isValhallaPick: false,
+    description:
+      "این جلد کلکسیونی به جهان تاریک، گوتیک و وهم‌آلود Dark Souls می‌پردازد و مجموعه کاملی از کانسپت‌آرت‌های محیطی، معماری باشکوه لردران، طراحی سلاح‌ها و زره‌ها و همچنین اتودهای اولیه باس‌فایت‌ها و هیولاهای فراموش‌نشدنی را به نمایش می‌گذارد. در پایان کتاب نیز گفت‌وگوی اختصاصی و مفصلی با هیدتاکا میازاکی و تیم هنری ارشد او قرار دارد."
+  },
+  {
+    id: "the-witcher",
+    number: "05",
+    category: "dark-fantasy",
+    categoryLabel: "MYTHOLOGY COMPENDIUM",
+    categoryFa: "دنیای تاریک و اسطوره‌ای",
+    title: "The World of The Witcher",
+    theme: "جادوگران، هیولاها، سلاح‌ها و موجودات اساطیری",
+    cover: "assets/artbooks/05-the-witcher.jpg",
+    author: "Marcin Batylda · CD Projekt Red",
+    publisher: "Dark Horse Books",
+    year: "۲۰۱۵",
+    pages: "۱۸۴ صفحه",
+    isbn: "978-1616554828",
+    isValhallaPick: false,
+    description:
+      "کتاب The World of The Witcher: Video Game Compendium در قالب یک سفرنامه و دانشنامه درون‌جهانی در ۱۸۴ صفحه طراحی شده است. این مجموعه از تاریخ قاره، فرقه‌ها و مکاتب ویچرها، جادوگران و شخصیت‌های محوری سه‌گانه ویچر پرده برمی‌دارد و پروفایل دقیق هیولاها، موجودات افسانه‌ای و تجهیزات مرگبار گرالت از ریویا را ارائه می‌دهد."
+  },
+  {
+    id: "diablo-iv",
+    number: "06",
+    category: "dark-fantasy",
+    categoryLabel: "DARK HORROR",
+    categoryFa: "دنیای تاریک و اسطوره‌ای",
+    title: "The Art of Diablo IV (Collector's Edition)",
+    theme: "شیاطین، فرشتگان، دنیای تاریک و طراحی ترسناک",
+    cover: "assets/artbooks/06-diablo-iv.jpg",
+    author: "Blizzard Entertainment",
+    publisher: "Blizzard Entertainment",
+    year: "۲۰۲۳",
+    pages: "۲۵۰+ صفحه",
+    isbn: "978-1945683657",
+    isValhallaPick: true,
+    pickBadge: "✦ پیشنهاد والهالا",
+    description:
+      "آرت‌بوک کلکسیونی Diablo IV بازگشت باشکوه مجموعه دیابلو به ریشه‌های گوتیک و تاریک خود را به تصویر می‌کشد. این اثر مملو از کانسپت‌آرت‌های هراس‌انگیز لیلیت، شیاطین، فرشتگان، کلاس‌های مبارز، معماری نفرین‌شده دنیای Sanctuary و طراحی تجهیزات تاریک با استاندارد بصری منحصربه‌فرد بلیزارد است."
+  },
+  {
+    id: "ac-valhalla",
+    number: "07",
+    category: "assassins-creed",
+    categoryLabel: "NORSE · PRIORITY #1",
+    categoryFa: "Assassin’s Creed و وایکینگ‌ها",
+    title: "The Art of Assassin’s Creed Valhalla",
+    theme: "وایکینگ‌ها، اودین، معابد نورس، سلاح‌ها و زره‌های تاریخی",
+    cover: "assets/artbooks/07-ac-valhalla.jpg",
+    author: "Ubisoft · Raphael Lacoste",
+    publisher: "Dark Horse Books",
+    year: "۲۰۲۰",
+    pages: "۱۹۲ صفحه",
+    isbn: "978-1506719313",
+    isValhallaPick: true,
+    isPriorityOne: true,
+    pickBadge: "✦ اولویت اول والهالا",
+    description:
+      "کتاب The Art of Assassin’s Creed Valhalla سفری بصری به نروژ قرن نهم میلادی و قلمروهای انگلستان در دوران وایکینگ‌هاست. این اثر ۱۹۲ صفحه‌ای با پیش‌گفتار رافائل لاکوست و توضیحات طراحان یوبی‌سافت، آبدره‌های یخ‌زده، شهرک‌های وایکینگی، زره‌ها و تبرهای نبرد، معابد نورس و قلمروهای اساطیری همچون آزگارد را به تصویر می‌کشد."
+  },
+  {
+    id: "ac-origins",
+    number: "08",
+    category: "assassins-creed",
+    categoryLabel: "ANCIENT EGYPT",
+    categoryFa: "Assassin’s Creed و وایکینگ‌ها",
+    title: "The Art of Assassin’s Creed Origins",
+    theme: "مصر باستان، فراعنه، معابد و تمدن‌های کهن",
+    cover: "assets/artbooks/08-ac-origins.jpg",
+    author: "Paul Davies · Ubisoft",
+    publisher: "Titan Books",
+    year: "۲۰۱۷",
+    pages: "۲۰۸ صفحه",
+    isbn: "978-1785655166",
+    isValhallaPick: false,
+    description:
+      "این آرت‌بوک ۲۰۸ صفحه‌ای نوشته پل دیویس و منتشرشده توسط Titan Books، روند خلق مصر باستان و ریشه‌های پیدایش محفل حشاشین را مستند می‌کند. صدها اسکچ، رندر سه‌بعدی و نقاشی دیجیتال از تکامل شخصیت بایک (Bayek)، اسکندریه، ممفیس، اهرام، مقبره‌ها و صحراهای طلایی در این مجموعه گرد هم آمده‌اند."
+  },
+  {
+    id: "ac-odyssey",
+    number: "09",
+    category: "assassins-creed",
+    categoryLabel: "ANCIENT GREECE",
+    categoryFa: "Assassin’s Creed و وایکینگ‌ها",
+    title: "The Art of Assassin’s Creed Odyssey",
+    theme: "اساطیر یونان، خدایان، جنگجویان و معماری باستانی",
+    cover: "assets/artbooks/09-ac-odyssey.jpg",
+    author: "Kate Lewis · Ubisoft",
+    publisher: "Titan Books",
+    year: "۲۰۱۸",
+    pages: "۲۰۸ صفحه",
+    isbn: "978-1785659652",
+    isValhallaPick: false,
+    description:
+      "کتاب The Art of Assassin’s Creed Odyssey به قلم کیت لوئیس در ۲۰۸ صفحه، دوران جنگ‌های پلوپونز و یونان باستان را بازآفرینی می‌کند. مطالعات طراحی الکسیوس و کاساندرا، جزایر دریای اژه، موجودات اساطیری، معابد مرمرین یونانی، کشتی‌های جنگی و جزئیات بافت و زره‌ها همراه با دیدگاه‌های تیم هنری در این جلد دیده می‌شود."
+  },
+  {
+    id: "ac-unity",
+    number: "10",
+    category: "assassins-creed",
+    categoryLabel: "HISTORIC PARIS",
+    categoryFa: "Assassin’s Creed و وایکینگ‌ها",
+    title: "The Art of Assassin’s Creed Unity",
+    theme: "پاریس تاریخی، طراحی لباس، معماری و تجهیزات مخفی‌کاری",
+    cover: "assets/artbooks/10-ac-unity.jpg",
+    author: "Paul Davies · Ubisoft",
+    publisher: "Titan Books",
+    year: "۲۰۱۴",
+    pages: "۱۹۲ صفحه",
+    isbn: "978-1781166901",
+    isValhallaPick: false,
+    description:
+      "این مجموعه ۱۹۲ صفحه‌ای بیش از ۳۰۰ تصویر هنری از پاریس دوران انقلاب فرانسه را شامل می‌شود؛ از اتودهای اولیه آرنو دوریان و پوشاک مجلل قرن هجدهم گرفته تا بازسازی دقیق کلیسای نوتردام، فضاهای داخلی تاریخی، ابزارهای مخفی‌کاری و نمای شهرهای پرجزئیات یوبی‌سافت."
+  },
+  {
+    id: "zelda-botw",
+    number: "11",
+    category: "epic-fantasy",
+    categoryLabel: "EPIC FANTASY",
+    categoryFa: "فانتزی حماسی و جهان‌های عظیم",
+    title: "The Legend of Zelda: Creating a Champion",
+    theme: "طراحی سرزمین Hyrule، شخصیت‌ها و موجودات افسانه‌ای",
+    cover: "assets/artbooks/11-zelda-botw.jpg",
+    author: "Nintendo · Takumi Wada",
+    publisher: "Dark Horse Books",
+    year: "۲۰۱۸",
+    pages: "۴۲۴ صفحه",
+    isbn: "978-1506710105",
+    isValhallaPick: false,
+    description:
+      "کتاب جامع Creating a Champion در ۴۲۴ صفحه، بزرگ‌ترین مرجع بصری و داستانی Breath of the Wild است. این اثر در سه بخش اصلی شامل حدود ۵۰ صفحه تصاویر رسمی و تبلیغاتی اثر تاکومی وادا، ۲۹۶ صفحه طراحی مفهومی و یادداشت‌های سازندگان و یک آرشیو ۵۵ صفحه‌ای از تاریخ و جغرافیای سرزمین Hyrule تدوین شده است."
+  },
+  {
+    id: "horizon-zero-dawn",
+    number: "12",
+    category: "epic-fantasy",
+    categoryLabel: "MACHINE FAUNA",
+    categoryFa: "فانتزی حماسی و جهان‌های عظیم",
+    title: "The Art of Horizon Zero Dawn",
+    theme: "ماشین‌های حیوان‌نما، ربات‌ها و طبیعت آینده‌نگر",
+    cover: "assets/artbooks/12-horizon-zero-dawn.jpg",
+    author: "Paul Davies · Guerrilla Games",
+    publisher: "Titan Books",
+    year: "۲۰۱۷",
+    pages: "۱۹۲ صفحه",
+    isbn: "978-1785653636",
+    isValhallaPick: false,
+    description:
+      "این کتاب ۱۹۲ صفحه‌ای بیش از ۳۰۰ اثر هنری، اسکچ اولیه و رندر سه‌بعدی از دنیای پسا‌آخرالزمانی استودیو Guerrilla Games را گردآوری کرده است. در آن فرهنگ قبایل مختلف (مانند نورا، کارجا و اوسرام)، آناتومی مکانیکی ماشین‌های حیوان‌نمای مرگبار و ویرانه‌های پوشیده از طبیعت با توضیحات تیم هنری بررسی می‌شود."
+  },
+  {
+    id: "ghost-of-tsushima",
+    number: "13",
+    category: "epic-fantasy",
+    categoryLabel: "FEUDAL JAPAN",
+    categoryFa: "فانتزی حماسی و جهان‌های عظیم",
+    title: "The Art of Ghost of Tsushima",
+    theme: "سامورایی‌ها، شمشیرها، زره‌ها و مناظر ژاپن فئودال",
+    cover: "assets/artbooks/13-ghost-of-tsushima.jpg",
+    author: "Sucker Punch Productions",
+    publisher: "Dark Horse Books",
+    year: "۲۰۲۰",
+    pages: "۲۰۸ صفحه",
+    isbn: "978-1506713557",
+    isValhallaPick: false,
+    description:
+      "آرت‌بوک ۲۰۸ صفحه‌ای Ghost of Tsushima با الهام از زیبایی‌شناسی سنتی ژاپن، جزیره سوشیما در دوران فئودال را زنده می‌کند. این کتاب شامل کانسپت‌های شاعرانه طبیعت و مزارع بادخیز، طراحی جین ساکای و متحدان و دشمنانش، استوری‌بوردهای سینمایی و جزئیات زره‌ها و کاتاناهای سامورایی است."
+  },
+  {
+    id: "final-fantasy-xvi",
+    number: "14",
+    category: "epic-fantasy",
+    categoryLabel: "CINEMATIC FANTASY",
+    categoryFa: "فانتزی حماسی و جهان‌های عظیم",
+    title: "The Art of FINAL FANTASY XVI",
+    theme: "احضارشدگان عظیم، اژدهایان و فانتزی سینمایی",
+    cover: "assets/artbooks/14-final-fantasy-xvi.jpg",
+    author: "Square Enix",
+    publisher: "Square Enix Books",
+    year: "۲۰۲۴",
+    pages: "۳۲۰ صفحه",
+    isbn: "978-1646092369",
+    isValhallaPick: false,
+    description:
+      "این کتاب کلکسیونی ۳۲۰ صفحه‌ای منتشرشده توسط Square Enix، گنجینه‌ای کامل از قلمرو فانتزی والستیا (Valisthea) است. صدها تصویر تمام‌رنگی و طرح مفهومی از کشورهای درگیر جنگ، سلاح‌های فاخر، محیط‌های حماسی و طراحی باشکوه Dominantها و موجودات عظیم Eikon در این کتاب گرد آمده است."
+  },
+  {
+    id: "bloodborne",
+    number: "15",
+    category: "epic-fantasy",
+    categoryLabel: "GOTHIC HORROR",
+    categoryFa: "فانتزی حماسی و جهان‌های عظیم",
+    title: "Bloodborne: Official Artworks",
+    theme: "وحشت گوتیک، هیولاها، شکارچیان و طراحی تاریک",
+    cover: "assets/artbooks/15-bloodborne.jpg",
+    containedCover: true,
+    author: "FromSoftware · Sony",
+    publisher: "UDON Entertainment / Kadokawa",
+    year: "۲۰۱۷",
+    pages: "۲۵۶ صفحه",
+    isbn: "978-1772940367",
+    isValhallaPick: true,
+    pickBadge: "✦ پیشنهاد والهالا",
+    description:
+      "آرت‌بوک رسمی Bloodborne در ۲۵۶ صفحه، اتمسفر تاریک، گوتیک و ویکتوریایی شهر یارنام (Yharnam) را با چیدمانی خطی و همگام با پیشروی بازی (از جمله محتوای The Old Hunters) به تصویر می‌کشد. این اثر پورتفولیویی خیره‌کننده از هیولاهای کابوس‌وار، شکارچیان، سلاح‌های دگرگون‌شونده و معماری وهم‌انگیز FromSoftware است."
+  },
+  {
+    id: "sekiro",
+    number: "16",
+    category: "epic-fantasy",
+    categoryLabel: "SHINOBI LORE",
+    categoryFa: "فانتزی حماسی و جهان‌های عظیم",
+    title: "Sekiro: Shadows Die Twice – Official Artworks",
+    theme: "نینجاها، سامورایی‌ها و اساطیر ژاپنی",
+    cover: "assets/artbooks/16-sekiro.jpg",
+    author: "FromSoftware",
+    publisher: "Yen Press / Kadokawa",
+    year: "۲۰۲۰",
+    pages: "۳۰۴ صفحه",
+    isbn: "978-1975316303",
+    isValhallaPick: false,
+    description:
+      "مجموعه رسمی ۳۰۴ صفحه‌ای Sekiro: Shadows Die Twice زیبایی تلخ و نفس‌گیر دوره سنگوکو در ژاپن افسانه‌ای را به نمایش می‌گذارد. در این کتاب طرح‌های مفهومی محیط‌های معبدی و قلعه‌های برفی، استوری‌بوردها، طراحی شخصیت‌ها و دشمنان افسانه‌ای و جزئیات دست مصنوعی شینوبی ارائه شده است."
+  },
+  {
+    id: "monster-hunter-world",
+    number: "17",
+    category: "scifi-cyberpunk",
+    categoryLabel: "CREATURE DESIGN",
+    categoryFa: "علمی‌تخیلی، سایبرپانک و موجودات",
+    title: "Monster Hunter: World – Official Complete Works",
+    theme: "هیولاهای عظیم، اژدهایان، سلاح‌ها و طراحی موجودات فوق‌العاده",
+    cover: "assets/artbooks/17-monster-hunter-world.jpg",
+    author: "Capcom",
+    publisher: "VIZ Media / Capcom",
+    year: "۲۰۲۰",
+    pages: "۵۶۰ صفحه",
+    isbn: "978-1974711093",
+    isValhallaPick: false,
+    description:
+      "این دانشنامه غول‌پیکر ۵۶۰ صفحه‌ای هم‌زمان یک آرت‌بوک جامع و آرشیو کامل دنیای جدید (New World) در کپکام است. از اکولوژی زیستگاه‌ها و درخت کامل زره‌ها و سلاح‌ها تا طراحی آناتومیک تمام هیولاها، اژدهایان کهن و مصاحبه‌های تخصصی سازندگان، همگی در این جلد مرجع گنجانده شده‌اند."
+  },
+  {
+    id: "doom-eternal",
+    number: "18",
+    category: "scifi-cyberpunk",
+    categoryLabel: "SCI-FI HELLSCAPE",
+    categoryFa: "علمی‌تخیلی، سایبرپانک و موجودات",
+    title: "The Art of DOOM Eternal",
+    theme: "شیاطین، سلاح‌های پیشرفته، زره‌های سنگین و دنیای جهنمی",
+    cover: "assets/artbooks/18-doom-eternal.jpg",
+    author: "id Software · Bethesda",
+    publisher: "Dark Horse Books",
+    year: "۲۰۲۰",
+    pages: "۱۹۲ صفحه",
+    isbn: "978-1506715544",
+    isValhallaPick: false,
+    description:
+      "این آرت‌بوک ۱۹۲ صفحه‌ای با جلد سخت، توسعه بصری تند و بی‌پروای id Software را در نبرد Doom Slayer روایت می‌کند. از تسخیر جهنمی زمین و پایگاه‌های UAC تا ابعاد کیهانی ناشناخته، ارتقای زره Praetor، تسلیحات سنگین و طراحی وحشتناک اربابان و لشکریان جهنم با جزئیات کامل در این کتاب آمده است."
+  },
+  {
+    id: "dishonored-2",
+    number: "19",
+    category: "scifi-cyberpunk",
+    categoryLabel: "INDUSTRIAL CONCEPT",
+    categoryFa: "علمی‌تخیلی، سایبرپانک و موجودات",
+    title: "The Art of Dishonored 2",
+    theme: "معماری تاریک، طراحی صنعتی، شخصیت‌های مرموز و شهرهای خیالی",
+    cover: "assets/artbooks/19-dishonored-2.jpg",
+    author: "Arkane Studios · Bethesda",
+    publisher: "Dark Horse Books",
+    year: "۲۰۱۶",
+    pages: "۱۸۴ صفحه",
+    isbn: "978-1506702292",
+    isValhallaPick: false,
+    description:
+      "کتاب ۱۸۴ صفحه‌ای The Art of Dishonored 2 حاصل هنر نقاشانه استودیو Arkane است که امپراتوری جزایر و شهر کارناکا را با معماری منحصربه‌فرد و طراحی صنعتی ویکتوریایی-استیم‌پانک به تصویر می‌کشد. طراحی امیلی کالدین، کورو آتانو، ابزارهای مکانیکی، سلاح‌ها و عناصر ماوراءالطبیعه بخش‌های شاخص این کتاب هستند."
+  },
+  {
+    id: "last-of-us-2",
+    number: "20",
+    category: "scifi-cyberpunk",
+    categoryLabel: "POST-APOCALYPTIC",
+    categoryFa: "علمی‌تخیلی، سایبرپانک و موجودات",
+    title: "The Art of The Last of Us Part II",
+    theme: "طراحی محیط‌های آخرالزمانی، شخصیت‌ها و موجودات آلوده",
+    cover: "assets/artbooks/20-last-of-us-2.jpg",
+    author: "Naughty Dog",
+    publisher: "Dark Horse Books",
+    year: "۲۰۲۰",
+    pages: "۲۰۰ صفحه",
+    isbn: "978-1506713762",
+    isValhallaPick: false,
+    description:
+      "این کتاب ۲۰۰ صفحه‌ای با همکاری نزدیک استودیو Naughty Dog، مسیر احساسی و نفس‌گیر الی و ابی را از نظر بصری مستند می‌کند. نقاشی‌های مفهومی سیاتل پوشیده از گیاهان وحشی، جکسون و سانتا باربارا، رندرهای دقیق سه‌بعدی شخصیت‌ها، موجودات آلوده جدید و روایت طراحان در این اثر کلکسیونی گردآوری شده‌اند."
+  }
+];
+
+const CART_STORAGE_KEY = "valhalla_artbook_cart_v1";
+let currentArtbookFilter = "all";
+let activeModalBookId = null;
+let artbookCart = [];
+
+function loadArtbookCart() {
+  try {
+    const raw = localStorage.getItem(CART_STORAGE_KEY);
+    if (!raw) return [];
+    const parsed = JSON.parse(raw);
+    if (!Array.isArray(parsed)) return [];
+    const validIds = new Set(ARTBOOKS_DATA.map((b) => b.id));
+    return parsed.filter((id) => validIds.has(id));
+  } catch {
+    return [];
+  }
+}
+
+function saveArtbookCart() {
+  try {
+    localStorage.setItem(CART_STORAGE_KEY, JSON.stringify(artbookCart));
+  } catch {
+    // بدون خطا در محیط‌های بدون localStorage
+  }
+}
+
+function updateCartBadges(bump = false) {
+  const countStr = artbookCart.length.toLocaleString("fa-IR");
+  const navBadge = document.getElementById("cart-count");
+  const bannerBadge = document.getElementById("cart-count-banner");
+  const navBtn = document.getElementById("cart-toggle-btn");
+
+  if (navBadge) navBadge.textContent = countStr;
+  if (bannerBadge) bannerBadge.textContent = countStr;
+
+  if (bump && navBtn) {
+    navBtn.classList.remove("is-bumping");
+    void navBtn.offsetWidth;
+    navBtn.classList.add("is-bumping");
+  }
+}
+
+function renderArtbooksGrid() {
+  const grid = document.getElementById("artbooks-grid");
+  const capFa = document.getElementById("artbooks-cat-fa");
+  const capEn = document.getElementById("artbooks-cat-en");
+  if (!grid) return;
+
+  const catInfo = ARTBOOK_CATEGORIES[currentArtbookFilter] || ARTBOOK_CATEGORIES.all;
+  if (capFa) capFa.textContent = catInfo.fa;
+  if (capEn) capEn.textContent = catInfo.en;
+
+  const items = ARTBOOKS_DATA.filter((book) => {
+    if (currentArtbookFilter === "all") return true;
+    if (currentArtbookFilter === "valhalla-picks") return book.isValhallaPick;
+    return book.category === currentArtbookFilter;
+  });
+
+  grid.innerHTML = items
+    .map((book, idx) => {
+      const inCart = artbookCart.includes(book.id);
+      return `
+        <article
+          class="artbook-card${book.isPriorityOne ? " is-priority-one" : ""}"
+          id="artbook-${book.id}"
+          style="animation-delay:${Math.min(idx * 35, 280)}ms"
+        >
+          <button
+            type="button"
+            class="artbook-cover-trigger"
+            data-open-artbook="${book.id}"
+            aria-label="مشاهده جزئیات ${book.title}"
+          >
+            <div class="artbook-cover-wrap${book.containedCover ? " is-contained" : ""}">
+              <img src="${book.cover}" alt="کاور آرت‌بوک ${book.title}" loading="lazy" />
+              <span class="artbook-spine" aria-hidden="true"></span>
+              <span class="artbook-sheen" aria-hidden="true"></span>
+              ${book.pickBadge ? `<span class="artbook-pick-badge">${book.pickBadge}</span>` : ""}
+              <span class="artbook-inspect-pill">مشاهده اثر ↗</span>
+            </div>
+          </button>
+
+          <div class="artbook-meta-row">
+            <span class="artbook-cat-tag">${book.number} · ${book.categoryLabel}</span>
+            <span class="artbook-pages-tag">${book.pages}</span>
+          </div>
+
+          <h3 class="artbook-title" dir="ltr" lang="en">${book.title}</h3>
+          <p class="artbook-theme">${book.theme}</p>
+
+          <div class="artbook-card-foot">
+            <div class="artbook-status-row">
+              <span>${book.publisher}</span>
+              <span class="artbook-noprice">بدون قیمت‌گذاری · به‌زودی</span>
+            </div>
+            <div class="artbook-actions-row">
+              <button
+                type="button"
+                class="artbook-add-btn${inCart ? " is-in-cart" : ""}"
+                data-add-artbook="${book.id}"
+                aria-pressed="${inCart}"
+              >
+                <span>${inCart ? "در سبد خرید ✓" : "افزودن به سبد خرید"}</span>
+              </button>
+              <button
+                type="button"
+                class="artbook-info-btn"
+                data-open-artbook="${book.id}"
+                title="معرفی و مشخصات آرت‌بوک"
+                aria-label="معرفی و مشخصات ${book.title}"
+              >
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="12" cy="12" r="10"/>
+                  <path d="M12 16v-4"/>
+                  <path d="M12 8h.01"/>
+                </svg>
+              </button>
+            </div>
+          </div>
+        </article>
+      `;
+    })
+    .join("");
+}
+
+function syncArtbookButtonsState() {
+  document.querySelectorAll("[data-add-artbook]").forEach((btn) => {
+    const id = btn.dataset.addArtbook;
+    const inCart = artbookCart.includes(id);
+    btn.classList.toggle("is-in-cart", inCart);
+    btn.setAttribute("aria-pressed", String(inCart));
+    const span = btn.querySelector("span");
+    if (span) span.textContent = inCart ? "در سبد خرید ✓" : "افزودن به سبد خرید";
+  });
+
+  if (activeModalBookId) {
+    const modalBtn = document.getElementById("ab-modal-add-btn");
+    if (modalBtn) {
+      const inCart = artbookCart.includes(activeModalBookId);
+      modalBtn.classList.toggle("is-in-cart", inCart);
+      modalBtn.setAttribute("aria-pressed", String(inCart));
+      const span = modalBtn.querySelector("span");
+      if (span) span.textContent = inCart ? "در سبد خرید ✓ (مشاهده یا حذف)" : "افزودن به سبد خرید";
+    }
+  }
+}
+
+function flyCoverToCart(sourceBtn, book) {
+  const targetBtn = document.getElementById("cart-toggle-btn") || document.getElementById("open-cart-from-banner");
+  if (!sourceBtn || !targetBtn || window.matchMedia?.("(prefers-reduced-motion: reduce)")?.matches) {
+    updateCartBadges(true);
+    return;
+  }
+
+  const card = sourceBtn.closest(".artbook-card") || sourceBtn.closest(".artbook-modal-card");
+  const imgEl = card?.querySelector(".artbook-cover-wrap img, .artbook-modal-book img");
+  const startRect = (imgEl || sourceBtn).getBoundingClientRect();
+  const endRect = targetBtn.getBoundingClientRect();
+
+  if (startRect.width === 0 || endRect.width === 0) {
+    updateCartBadges(true);
+    return;
+  }
+
+  const clone = document.createElement("div");
+  clone.className = "flying-cover-clone";
+  clone.style.left = `${startRect.left + startRect.width * 0.25}px`;
+  clone.style.top = `${startRect.top + startRect.height * 0.15}px`;
+  clone.style.width = `${Math.min(72, Math.max(46, startRect.width * 0.45))}px`;
+  clone.style.height = `${Math.min(96, Math.max(60, startRect.height * 0.45))}px`;
+  clone.innerHTML = `<img src="${book.cover}" alt="" />`;
+  document.body.appendChild(clone);
+
+  const dx = endRect.left + endRect.width / 2 - (startRect.left + startRect.width * 0.25) - 28;
+  const dy = endRect.top + endRect.height / 2 - (startRect.top + startRect.height * 0.15) - 36;
+
+  if (clone.animate) {
+    const anim = clone.animate(
+      [
+        { transform: "translate3d(0, 0, 0) scale(1) rotate(0deg)", opacity: 1 },
+        { transform: `translate3d(${dx * 0.45}px, ${Math.min(-70, dy * 0.4)}px, 0) scale(0.75) rotate(-10deg)`, opacity: 0.95, offset: 0.48 },
+        { transform: `translate3d(${dx}px, ${dy}px, 0) scale(0.22) rotate(12deg)`, opacity: 0.15 }
+      ],
+      { duration: 680, easing: "cubic-bezier(0.22, 1, 0.36, 1)", fill: "forwards" }
+    );
+    anim.onfinish = () => {
+      clone.remove();
+      updateCartBadges(true);
+    };
+  } else {
+    clone.remove();
+    updateCartBadges(true);
+  }
+}
+
+function addArtbookToCart(bookId, triggerBtn) {
+  const book = ARTBOOKS_DATA.find((b) => b.id === bookId);
+  if (!book) return;
+
+  if (artbookCart.includes(bookId)) {
+    openCartDrawer();
+    return;
+  }
+
+  artbookCart.push(bookId);
+  saveArtbookCart();
+
+  if (triggerBtn) {
+    triggerBtn.classList.remove("is-pulsing");
+    void triggerBtn.offsetWidth;
+    triggerBtn.classList.add("is-pulsing");
+  }
+
+  syncArtbookButtonsState();
+  renderCartDrawer();
+  flyCoverToCart(triggerBtn, book);
+}
+
+function removeArtbookFromCart(bookId) {
+  artbookCart = artbookCart.filter((id) => id !== bookId);
+  saveArtbookCart();
+  updateCartBadges(false);
+  syncArtbookButtonsState();
+  renderCartDrawer();
+}
+
+function renderCartDrawer() {
+  const itemsEl = document.getElementById("cart-items");
+  const totalEl = document.getElementById("cart-total-items");
+  const footEl = document.getElementById("cart-drawer-foot");
+  if (!itemsEl) return;
+
+  if (totalEl) totalEl.textContent = `${artbookCart.length.toLocaleString("fa-IR")} عنوان`;
+  if (footEl) footEl.hidden = artbookCart.length === 0;
+
+  if (artbookCart.length === 0) {
+    itemsEl.innerHTML = `
+      <div class="cart-empty">
+        <strong>سبد خرید شما هنوز خالی است</strong>
+        <p>از گالری آرت‌بوک‌ها آثار مورد علاقه خود را انتخاب کنید تا برای زمان افتتاح فروشگاه ذخیره شوند.</p>
+      </div>
+    `;
+    return;
+  }
+
+  itemsEl.innerHTML = artbookCart
+    .map((id) => {
+      const book = ARTBOOKS_DATA.find((b) => b.id === id);
+      if (!book) return "";
+      return `
+        <div class="cart-item">
+          <img class="cart-item-thumb" src="${book.cover}" alt="${book.title}" />
+          <div class="cart-item-info">
+            <strong dir="ltr" lang="en">${book.title}</strong>
+            <small>${book.publisher} · ${book.pages}</small>
+          </div>
+          <button
+            type="button"
+            class="cart-item-remove"
+            data-remove-cart="${book.id}"
+            aria-label="حذف ${book.title} از سبد خرید"
+            title="حذف"
+          >&times;</button>
+        </div>
+      `;
+    })
+    .join("");
+}
+
+function openCartDrawer() {
+  const drawer = document.getElementById("cart-drawer");
+  const toggleBtn = document.getElementById("cart-toggle-btn");
+  if (!drawer) return;
+  renderCartDrawer();
+  drawer.hidden = false;
+  drawer.setAttribute("aria-hidden", "false");
+  toggleBtn?.setAttribute("aria-expanded", "true");
+}
+
+function closeCartDrawer() {
+  const drawer = document.getElementById("cart-drawer");
+  const toggleBtn = document.getElementById("cart-toggle-btn");
+  if (!drawer) return;
+  drawer.hidden = true;
+  drawer.setAttribute("aria-hidden", "true");
+  toggleBtn?.setAttribute("aria-expanded", "false");
+}
+
+function openArtbookModal(bookId) {
+  const book = ARTBOOKS_DATA.find((b) => b.id === bookId);
+  const modal = document.getElementById("artbook-modal");
+  if (!book || !modal) return;
+
+  activeModalBookId = bookId;
+
+  const imgEl = document.getElementById("ab-modal-img");
+  const bookWrap = modal.querySelector(".artbook-modal-book");
+  const catEl = document.getElementById("ab-modal-cat");
+  const pickEl = document.getElementById("ab-modal-pick");
+  const titleEl = document.getElementById("ab-modal-title");
+  const subEl = document.getElementById("ab-modal-subtitle");
+  const descEl = document.getElementById("ab-modal-desc");
+  const specsEl = document.getElementById("ab-modal-specs");
+  const addBtn = document.getElementById("ab-modal-add-btn");
+
+  if (imgEl) {
+    imgEl.src = book.cover;
+    imgEl.alt = `کاور آرت‌بوک ${book.title}`;
+  }
+  if (bookWrap) {
+    bookWrap.classList.toggle("is-contained", Boolean(book.containedCover));
+    bookWrap.style.animation = "none";
+    void bookWrap.offsetWidth;
+    bookWrap.style.animation = "";
+  }
+  if (catEl) catEl.textContent = book.categoryFa;
+  if (pickEl) {
+    pickEl.hidden = !book.pickBadge;
+    pickEl.textContent = book.pickBadge || "";
+  }
+  if (titleEl) titleEl.textContent = book.title;
+  if (subEl) subEl.textContent = book.theme;
+  if (descEl) descEl.textContent = book.description;
+
+  if (specsEl) {
+    specsEl.innerHTML = `
+      <div><dt>نویسنده / استودیو</dt><dd dir="ltr">${book.author}</dd></div>
+      <div><dt>ناشر</dt><dd dir="ltr">${book.publisher}</dd></div>
+      <div><dt>تعداد صفحات</dt><dd>${book.pages}</dd></div>
+      <div><dt>سال انتشار / شابک</dt><dd>${book.year} · <span dir="ltr">${book.isbn}</span></dd></div>
+    `;
+  }
+
+  if (addBtn) {
+    addBtn.dataset.addArtbook = book.id;
+  }
+
+  syncArtbookButtonsState();
+  modal.hidden = false;
+}
+
+function closeArtbookModal() {
+  const modal = document.getElementById("artbook-modal");
+  if (!modal) return;
+  modal.hidden = true;
+  activeModalBookId = null;
+}
+
+function initArtbooksGallery() {
+  artbookCart = loadArtbookCart();
+  renderArtbooksGrid();
+  updateCartBadges(false);
+  renderCartDrawer();
+}
+
 /* ---------- Event Delegation سراسری ---------- */
 document.addEventListener("click", (e) => {
+  // ۰. فیلتر، مودال و سبد خرید آرت‌بوک‌ها
+  const artbookFilterBtn = e.target.closest(".artbook-filter");
+  if (artbookFilterBtn) {
+    e.preventDefault();
+    currentArtbookFilter = artbookFilterBtn.dataset.artbookFilter || "all";
+    document.querySelectorAll(".artbook-filter").forEach((btn) => {
+      const active = btn === artbookFilterBtn;
+      btn.classList.toggle("is-active", active);
+      btn.setAttribute("aria-pressed", String(active));
+    });
+    renderArtbooksGrid();
+    return;
+  }
+
+  const openArtbookTrigger = e.target.closest("[data-open-artbook]");
+  if (openArtbookTrigger) {
+    e.preventDefault();
+    openArtbookModal(openArtbookTrigger.dataset.openArtbook);
+    return;
+  }
+
+  const addArtbookBtn = e.target.closest("[data-add-artbook]");
+  if (addArtbookBtn) {
+    e.preventDefault();
+    addArtbookToCart(addArtbookBtn.dataset.addArtbook, addArtbookBtn);
+    return;
+  }
+
+  if (e.target.closest("#ab-modal-close, [data-close-artbook-modal]")) {
+    e.preventDefault();
+    closeArtbookModal();
+    return;
+  }
+
+  if (e.target.closest("#ab-modal-open-cart")) {
+    e.preventDefault();
+    closeArtbookModal();
+    openCartDrawer();
+    return;
+  }
+
+  if (e.target.closest("#cart-toggle-btn, #open-cart-from-banner")) {
+    e.preventDefault();
+    openCartDrawer();
+    return;
+  }
+
+  if (e.target.closest("#cart-close-btn, [data-close-cart]")) {
+    e.preventDefault();
+    closeCartDrawer();
+    return;
+  }
+
+  const removeCartBtn = e.target.closest("[data-remove-cart]");
+  if (removeCartBtn) {
+    e.preventDefault();
+    removeArtbookFromCart(removeCartBtn.dataset.removeCart);
+    return;
+  }
+
+  if (e.target.closest("#cart-clear-btn")) {
+    e.preventDefault();
+    artbookCart = [];
+    saveArtbookCart();
+    updateCartBadges(false);
+    syncArtbookButtonsState();
+    renderCartDrawer();
+    return;
+  }
+
+  const copyCartBtn = e.target.closest("#cart-copy-btn");
+  if (copyCartBtn) {
+    e.preventDefault();
+    const titles = artbookCart
+      .map((id, i) => {
+        const b = ARTBOOKS_DATA.find((item) => item.id === id);
+        return b ? `${i + 1}. ${b.title} (${b.publisher})` : null;
+      })
+      .filter(Boolean)
+      .join("\n");
+    const summaryText = `فهرست آرت‌بوک‌های انتخابی من در والهالا:\n${titles}`;
+    navigator.clipboard?.writeText(summaryText).then(() => {
+      const orig = copyCartBtn.textContent;
+      copyCartBtn.textContent = "کپی شد ✓";
+      setTimeout(() => {
+        copyCartBtn.textContent = orig;
+      }, 1800);
+    }).catch(() => {});
+    return;
+  }
+
   // ۱. فیلترهای آکادمی و مقالات
   const filterBtn = e.target.closest(".academy-filter");
   if (filterBtn) {
@@ -683,6 +1556,7 @@ document.addEventListener("click", (e) => {
 /* ---------- راه‌اندازی اولیه ---------- */
 function initValhallaApp() {
   syncPodcastPlayerTheme();
+  initArtbooksGallery();
   updateAcademyDisplay();
   buildSearchIndex();
   initMotionEffects();
@@ -723,6 +1597,8 @@ function initValhallaApp() {
   document.addEventListener("keydown", (e) => {
     if (e.key === "Escape") {
       toggleQuickSearch(false);
+      closeArtbookModal();
+      closeCartDrawer();
       const modal = document.getElementById("valhalla-3d-modal");
       if (modal && !modal.hidden) {
         document.getElementById("v3d-modal-close")?.click();

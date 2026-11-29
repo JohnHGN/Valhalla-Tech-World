@@ -53,6 +53,7 @@
 
         <nav class="top-nav glass-nav-rail" aria-label="میانبرهای صفحه">
           <a href="#services">خدمات</a>
+          <a href="#artbooks">آرت‌بوک‌ها</a>
           <a href="#articles">مقالات</a>
           <a href="#podcasts">پادکست</a>
           <a href="https://t.me/valhala_tw" target="_blank" rel="noopener noreferrer">کانال تلگرام</a>
@@ -73,6 +74,23 @@
               <path d="m16 16 5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
             </svg>
             <span>جست‌وجو</span>
+          </button>
+
+          <button
+            class="btn btn-glass btn-sm cart-nav-btn"
+            id="cart-toggle-btn"
+            type="button"
+            aria-controls="cart-drawer"
+            aria-expanded="false"
+            aria-label="باز کردن سبد خرید آرت‌بوک‌ها"
+          >
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/>
+              <path d="M3 6h18"/>
+              <path d="M16 10a4 4 0 0 1-8 0"/>
+            </svg>
+            <span>سبد خرید</span>
+            <span class="cart-count" id="cart-count" aria-live="polite">۰</span>
           </button>
 
           <button class="btn btn-glass btn-sm" id="nav-ai-btn" type="button">
@@ -124,6 +142,7 @@
       <div class="mobile-menu" id="mobile-menu" hidden>
         <div class="container mobile-menu-inner">
           <a href="#services" class="mobile-link">خدمات و راهکارها</a>
+          <a href="#artbooks" class="mobile-link">آرت‌بوک‌های کلکسیونی (۲۰ عنوان)</a>
           <a href="#physical-sim" class="mobile-link">سیم‌کارت فیزیکی بین‌المللی</a>
           <a href="#articles" class="mobile-link">مقالات و آکادمی (۲۴ راهنما)</a>
           <a href="#podcasts" class="mobile-link">پادکست‌های والهالا</a>
@@ -228,6 +247,10 @@
               <a href="#physical-sim" class="quick-pill">
                 <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></svg>
                 <span>سیم‌کارت فیزیکی بین‌المللی</span>
+              </a>
+              <a href="#artbooks" class="quick-pill">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+                <span>گالری آرت‌بوک‌ها</span>
               </a>
               <a href="#articles" class="quick-pill">
                 <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
@@ -553,6 +576,68 @@
             <p class="section-footnote">
               قیمت، موجودی و شرایط خرید در این صفحه ثابت نیست؛ برای جزئیات به کانال یا پشتیبانی مجموعه مراجعه کن.
             </p>
+          </div>
+        </section>
+
+        <!-- بخش ۲.۵: گالری آرت‌بوک‌های کلکسیونی والهالا -->
+        <section class="section artbooks-section" id="artbooks" aria-labelledby="artbooks-title">
+          <div class="container">
+            <div class="section-head reveal">
+              <span class="section-label">VALHALLA COLLECTOR'S GALLERY</span>
+              <h2 id="artbooks-title" class="section-title">گالری آرت‌بوک‌های کلکسیونی</h2>
+              <p class="section-sub">
+                کلکسیون ۲۰ اثر منتخب هنر مفهومی، اسطوره‌شناسی، معماری گوتیک و جهان‌سازی بازی‌های شاخص دنیا —
+                برای مشاهده جزئیات روی هر کاور کلیک کنید.
+              </p>
+            </div>
+
+            <div class="artbooks-curator-banner reveal">
+              <div class="curator-copy">
+                <span class="spotlight-badge">
+                  <span class="nav-status-dot" aria-hidden="true"></span>
+                  پیشنهاد ویژه والهالا · پیش‌نمایش فروشگاه کلکسیونی
+                </span>
+                <h3>آرت‌بوک‌های منتخب با بیشترین هماهنگی با روح والهالا</h3>
+                <p>
+                  آثار <bdi lang="en">Assassin’s Creed Valhalla</bdi> (اولویت اول)، <bdi lang="en">God of War Ragnarök</bdi>،
+                  <bdi lang="en">Elden Ring</bdi>، <bdi lang="en">Cyberpunk 2077</bdi>، <bdi lang="en">Diablo IV</bdi> و
+                  <bdi lang="en">Bloodborne</bdi> در صدر کلکسیون قرار دارند. قیمت‌گذاری رسمی هنگام افتتاح فروشگاه اعلام
+                  می‌شود؛ هم‌اکنون می‌توانید عناوین دلخواه خود را به سبد خرید اضافه کنید.
+                </p>
+              </div>
+              <button type="button" class="btn btn-glass-accent" id="open-cart-from-banner">
+                <span>مشاهده سبد انتخابی</span>
+                <span class="cart-count-inline" id="cart-count-banner">۰</span>
+              </button>
+            </div>
+
+            <div class="artbooks-filters" role="group" aria-label="دسته‌بندی آرت‌بوک‌ها">
+              <button class="artbook-filter is-active" type="button" data-artbook-filter="all" aria-pressed="true">
+                همهٔ آثار (۲۰)
+              </button>
+              <button class="artbook-filter artbook-filter-pick" type="button" data-artbook-filter="valhalla-picks" aria-pressed="false">
+                ✦ پیشنهاد ویژه والهالا (۶)
+              </button>
+              <button class="artbook-filter" type="button" data-artbook-filter="dark-fantasy" aria-pressed="false">
+                دنیای تاریک و اسطوره‌ای
+              </button>
+              <button class="artbook-filter" type="button" data-artbook-filter="assassins-creed" aria-pressed="false">
+                Assassin’s Creed و وایکینگ‌ها
+              </button>
+              <button class="artbook-filter" type="button" data-artbook-filter="epic-fantasy" aria-pressed="false">
+                فانتزی حماسی و جهان‌های عظیم
+              </button>
+              <button class="artbook-filter" type="button" data-artbook-filter="scifi-cyberpunk" aria-pressed="false">
+                علمی‌تخیلی، سایبرپانک و موجودات
+              </button>
+            </div>
+
+            <div class="artbooks-category-caption" id="artbooks-category-caption">
+              <strong id="artbooks-cat-fa">کلکسیون کامل والهالا</strong>
+              <span id="artbooks-cat-en" dir="ltr" lang="en">ALL 20 COLLECTOR ARTBOOKS · NO PRICING UNTIL LAUNCH</span>
+            </div>
+
+            <div class="artbooks-grid" id="artbooks-grid" aria-live="polite"></div>
           </div>
         </section>
 
@@ -954,6 +1039,7 @@
             <h4>بخش‌های سایت</h4>
             <ul>
               <li><a href="#services">خدمات و راهکارها</a></li>
+              <li><a href="#artbooks">آرت‌بوک‌های کلکسیونی</a></li>
               <li><a href="#physical-sim">سیم‌کارت فیزیکی</a></li>
               <li><a href="#articles">مقالات آموزشی</a></li>
               <li><a href="#podcasts">پادکست‌های والهالا</a></li>
@@ -986,6 +1072,85 @@
         </div>
       </div>
     </footer>
+
+    <!-- ==================== مودال نمایش هنری آرت‌بوک ==================== -->
+    <div class="artbook-modal" id="artbook-modal" hidden role="dialog" aria-modal="true" aria-labelledby="ab-modal-title">
+      <div class="artbook-modal-backdrop" data-close-artbook-modal></div>
+      <div class="artbook-modal-card">
+        <button class="artbook-modal-close" id="ab-modal-close" type="button" aria-label="بستن جزئیات آرت‌بوک">&times;</button>
+        <div class="artbook-modal-stage">
+          <div class="artbook-modal-book">
+            <img id="ab-modal-img" src="" alt="" />
+            <span class="artbook-spine" aria-hidden="true"></span>
+            <span class="artbook-sheen" aria-hidden="true"></span>
+          </div>
+        </div>
+        <div class="artbook-modal-body">
+          <div class="ab-modal-badges">
+            <span class="ab-modal-cat" id="ab-modal-cat"></span>
+            <span class="ab-modal-pick" id="ab-modal-pick" hidden></span>
+          </div>
+          <h3 id="ab-modal-title" dir="ltr" lang="en"></h3>
+          <p class="ab-modal-subtitle" id="ab-modal-subtitle"></p>
+          <p class="ab-modal-desc" id="ab-modal-desc"></p>
+
+          <dl class="ab-modal-specs" id="ab-modal-specs"></dl>
+
+          <div class="ab-modal-price-note">
+            <span>✦</span>
+            <p>قیمت‌گذاری رسمی این آرت‌بوک هم‌زمان با افتتاح فروشگاه والهالا اعلام خواهد شد.</p>
+          </div>
+
+          <div class="ab-modal-actions">
+            <button type="button" class="btn btn-primary btn-lg artbook-modal-add" id="ab-modal-add-btn">
+              <span>افزودن به سبد خرید</span>
+            </button>
+            <button type="button" class="btn btn-glass btn-lg" id="ab-modal-open-cart">
+              <span>مشاهده سبد خرید</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ==================== کشوی سبد خرید شیشه‌ای آرت‌بوک‌ها ==================== -->
+    <aside class="cart-drawer" id="cart-drawer" hidden aria-hidden="true" aria-labelledby="cart-drawer-title">
+      <div class="cart-drawer-backdrop" data-close-cart></div>
+      <div class="cart-drawer-panel">
+        <div class="cart-drawer-head">
+          <div>
+            <span class="section-label">COLLECTOR CART</span>
+            <h3 id="cart-drawer-title">سبد خرید آرت‌بوک‌ها</h3>
+          </div>
+          <button type="button" class="cart-close-btn" id="cart-close-btn" aria-label="بستن سبد خرید">&times;</button>
+        </div>
+
+        <div class="cart-launch-notice">
+          <span>✦</span>
+          <p>تا پیش از افتتاح رسمی فروشگاه، قیمت‌گذاری انجام نشده است؛ لیست انتخابی شما برای استعلام و رزرو نگهداری می‌شود.</p>
+        </div>
+
+        <div class="cart-items" id="cart-items"></div>
+
+        <div class="cart-drawer-foot" id="cart-drawer-foot">
+          <div class="cart-summary-row">
+            <span>تعداد آثار انتخاب‌شده</span>
+            <strong id="cart-total-items">۰ عنوان</strong>
+          </div>
+          <div class="cart-summary-row">
+            <span>وضعیت قیمت‌گذاری</span>
+            <span class="cart-pending-tag">اعلام هم‌زمان با افتتاح فروشگاه</span>
+          </div>
+          <div class="cart-foot-actions">
+            <button type="button" class="btn btn-primary" id="cart-copy-btn">کپی فهرست انتخابی</button>
+            <a class="btn btn-glass-accent" href="https://t.me/Valhalla_Guard" target="_blank" rel="noopener noreferrer">
+              استعلام از پشتیبانی ↗
+            </a>
+          </div>
+          <button type="button" class="cart-clear-btn" id="cart-clear-btn">خالی کردن سبد خرید</button>
+        </div>
+      </div>
+    </aside>
 
     <!-- ==================== دستیار سه‌بعدی تعاملی و پنجره چت هوش مصنوعی ==================== -->
     <div class="valhalla-widget-container">

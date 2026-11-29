@@ -2682,8 +2682,953 @@ article[id] {
 }
 
 /* =========================================================
+   بخش ۲.۵: گالری آرت‌بوک‌های کلکسیونی، مودال ۳ بعدی و سبد خرید
+   ========================================================= */
+.cart-nav-btn {
+  gap: 7px;
+  padding: 0 13px;
+}
+
+.cart-nav-btn.is-bumping {
+  animation: cartBump 0.52s cubic-bezier(0.22, 1, 0.36, 1);
+  border-color: var(--accent-bright);
+  box-shadow: 0 0 26px rgba(22, 208, 186, 0.45);
+}
+
+@keyframes cartBump {
+  0% { transform: scale(1); }
+  35% { transform: scale(1.13) translateY(-2px); }
+  70% { transform: scale(0.96); }
+  100% { transform: scale(1); }
+}
+
+.cart-count,
+.cart-count-inline {
+  min-width: 22px;
+  height: 22px;
+  padding: 0 6px;
+  border-radius: var(--radius-pill);
+  background: var(--accent);
+  color: var(--on-accent);
+  font-size: 0.74rem;
+  font-weight: 800;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+}
+
+.artbooks-section {
+  position: relative;
+  border-top: 1px solid var(--border);
+}
+
+.artbooks-curator-banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 24px 28px;
+  margin-bottom: 24px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--accent-border);
+  background: linear-gradient(128deg, rgba(22, 208, 186, 0.12) 0%, rgba(22, 26, 27, 0.84) 55%, rgba(17, 19, 20, 0.94) 100%);
+  -webkit-backdrop-filter: blur(18px);
+  backdrop-filter: blur(18px);
+  box-shadow: inset 0 1px 0 rgba(253, 254, 254, 0.16), 0 14px 36px rgba(0, 0, 0, 0.28);
+}
+
+.curator-copy {
+  max-width: 720px;
+}
+
+.curator-copy h3 {
+  font-size: 1.12rem;
+  font-weight: 800;
+  color: var(--text);
+  margin-bottom: 6px;
+}
+
+.curator-copy p {
+  font-size: 0.86rem;
+  color: var(--text-secondary);
+  line-height: 1.85;
+}
+
+.artbooks-filters {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 18px;
+}
+
+.artbook-filter {
+  height: 38px;
+  padding: 0 16px;
+  border-radius: var(--radius-pill);
+  background: rgba(253, 254, 254, 0.04);
+  border: 1px solid var(--border);
+  color: var(--text-secondary);
+  font-size: 0.82rem;
+  font-weight: 600;
+  cursor: pointer;
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+  transition: background-color var(--transition), border-color var(--transition), color var(--transition), transform var(--transition);
+}
+
+.artbook-filter:hover {
+  transform: translateY(-1px);
+  border-color: var(--accent-border);
+  color: var(--text);
+}
+
+.artbook-filter-pick {
+  border-color: rgba(22, 208, 186, 0.34);
+  color: var(--accent);
+}
+
+.artbook-filter.is-active {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--on-accent);
+  font-weight: 700;
+  box-shadow: 0 6px 20px rgba(22, 208, 186, 0.28);
+}
+
+.artbooks-category-caption {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 10px 4px 16px;
+  margin-bottom: 20px;
+  border-bottom: 1px solid var(--border);
+}
+
+.artbooks-category-caption strong {
+  font-size: 0.96rem;
+  font-weight: 800;
+  color: var(--text);
+}
+
+.artbooks-category-caption span {
+  font-family: var(--font-en-heading);
+  font-size: 0.7rem;
+  letter-spacing: 0.14em;
+  color: var(--accent);
+}
+
+/* شبکه گالری کاورهای آرت‌بوک در کنار هم */
+.artbooks-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.artbook-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  padding: 14px;
+  border-radius: var(--radius-md);
+  background: linear-gradient(155deg, rgba(28, 34, 36, 0.88), rgba(17, 19, 20, 0.96));
+  border: 1px solid var(--border);
+  box-shadow: inset 0 1px 0 rgba(253, 254, 254, 0.08), 0 14px 32px rgba(0, 0, 0, 0.28);
+  transition: transform 0.36s cubic-bezier(0.22, 1, 0.36, 1), border-color var(--transition), box-shadow 0.36s ease;
+  animation: artbookFadeIn 0.42s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes artbookFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(14px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.artbook-card:hover {
+  transform: translateY(-5px);
+  border-color: var(--accent-border);
+  box-shadow: inset 0 1px 0 rgba(253, 254, 254, 0.16), 0 22px 44px rgba(0, 0, 0, 0.42), 0 0 28px rgba(22, 208, 186, 0.11);
+}
+
+.artbook-card.is-priority-one {
+  border-color: rgba(22, 208, 186, 0.48);
+  box-shadow: inset 0 1px 0 rgba(253, 254, 254, 0.16), 0 16px 38px rgba(0, 0, 0, 0.36), 0 0 24px rgba(22, 208, 186, 0.14);
+}
+
+/* قاب کتاب سه‌بعدی کاور آرت‌بوک */
+.artbook-cover-trigger {
+  position: relative;
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+  perspective: 1100px;
+  text-align: inherit;
+  margin-bottom: 14px;
+}
+
+.artbook-cover-wrap {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  border-radius: 10px 12px 12px 6px;
+  overflow: hidden;
+  background: var(--bg-deep);
+  border: 1px solid rgba(253, 254, 254, 0.14);
+  box-shadow:
+    -6px 12px 24px rgba(0, 0, 0, 0.56),
+    inset 0 1px 0 rgba(253, 254, 254, 0.22);
+  transform-style: preserve-3d;
+  transform: rotateY(0deg) rotateX(0deg);
+  transition: transform 0.48s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.48s ease, border-color 0.35s ease;
+}
+
+.artbook-cover-trigger:hover .artbook-cover-wrap,
+.artbook-card:hover .artbook-cover-wrap {
+  transform: rotateY(-7deg) rotateX(2.5deg) scale(1.02);
+  border-color: rgba(22, 208, 186, 0.58);
+  box-shadow:
+    -12px 18px 34px rgba(0, 0, 0, 0.68),
+    0 0 24px rgba(22, 208, 186, 0.20),
+    inset 0 1px 0 rgba(253, 254, 254, 0.34);
+}
+
+.artbook-cover-trigger:active .artbook-cover-wrap {
+  transform: scale(0.97) rotateY(-4deg);
+}
+
+.artbook-cover-wrap img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.artbook-cover-wrap.is-contained img {
+  object-fit: contain;
+  background: radial-gradient(circle at 50% 45%, #fdfefe 0%, #d8e2e2 100%);
+  padding: 10px;
+}
+
+.artbook-cover-trigger:hover .artbook-cover-wrap img {
+  transform: scale(1.035);
+}
+
+/* افکت شیرازه کتاب و درخشش سطح کاور */
+.artbook-spine {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background:
+    linear-gradient(90deg, rgba(253, 254, 254, 0.24) 0%, rgba(253, 254, 254, 0.04) 4%, rgba(17, 19, 20, 0.42) 8%, transparent 15%),
+    linear-gradient(180deg, rgba(253, 254, 254, 0.12) 0%, transparent 18%, rgba(17, 19, 20, 0.36) 100%);
+}
+
+.artbook-sheen {
+  position: absolute;
+  inset: -40% auto -40% -75%;
+  width: 55%;
+  transform: skewX(-22deg);
+  background: linear-gradient(90deg, transparent, rgba(253, 254, 254, 0.26), rgba(22, 208, 186, 0.18), transparent);
+  pointer-events: none;
+  opacity: 0;
+  transition: left 0.75s cubic-bezier(0.18, 0.72, 0.25, 1), opacity 0.3s ease;
+}
+
+.artbook-cover-trigger:hover .artbook-sheen {
+  left: 135%;
+  opacity: 1;
+}
+
+.artbook-pick-badge {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  z-index: 3;
+  padding: 4px 10px;
+  border-radius: var(--radius-pill);
+  background: rgba(17, 19, 20, 0.84);
+  border: 1px solid rgba(22, 208, 186, 0.65);
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+  color: var(--accent-bright);
+  font-size: 0.68rem;
+  font-weight: 700;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.45);
+}
+
+.artbook-inspect-pill {
+  position: absolute;
+  bottom: 10px;
+  left: 10px;
+  z-index: 3;
+  padding: 4px 10px;
+  border-radius: var(--radius-pill);
+  background: rgba(17, 19, 20, 0.84);
+  border: 1px solid rgba(253, 254, 254, 0.26);
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+  color: var(--text);
+  font-size: 0.68rem;
+  font-weight: 600;
+  opacity: 0;
+  transform: translateY(6px);
+  transition: opacity 0.26s ease, transform 0.26s ease;
+}
+
+.artbook-cover-trigger:hover .artbook-inspect-pill,
+.artbook-cover-trigger:focus-visible .artbook-inspect-pill {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.artbook-meta-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+
+.artbook-cat-tag {
+  font-family: var(--font-en-heading);
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: var(--accent);
+  direction: ltr;
+}
+
+.artbook-pages-tag {
+  font-size: 0.7rem;
+  color: var(--text-muted);
+}
+
+.artbook-title {
+  font-family: var(--font-en);
+  font-size: 0.94rem;
+  font-weight: 700;
+  color: var(--text);
+  line-height: 1.4;
+  margin-bottom: 5px;
+  direction: ltr;
+  text-align: left;
+}
+
+.artbook-theme {
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+  line-height: 1.7;
+  margin-bottom: 12px;
+}
+
+.artbook-card-foot {
+  margin-top: auto;
+  padding-top: 12px;
+  border-top: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.artbook-status-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 0.72rem;
+  color: var(--text-muted);
+}
+
+.artbook-noprice {
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.artbook-actions-row {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 7px;
+}
+
+.artbook-add-btn {
+  position: relative;
+  overflow: hidden;
+  height: 38px;
+  padding: 0 12px;
+  border-radius: var(--radius-pill);
+  border: 1px solid rgba(22, 208, 186, 0.52);
+  background: linear-gradient(135deg, rgba(22, 208, 186, 0.22), rgba(17, 19, 20, 0.88));
+  color: var(--text);
+  font-size: 0.78rem;
+  font-weight: 700;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  transition: transform var(--transition), background-color var(--transition), border-color var(--transition), box-shadow var(--transition), color var(--transition);
+}
+
+.artbook-add-btn:hover {
+  transform: translateY(-2px);
+  border-color: var(--accent-bright);
+  background: linear-gradient(135deg, rgba(22, 208, 186, 0.36), rgba(17, 19, 20, 0.92));
+  box-shadow: 0 8px 22px rgba(22, 208, 186, 0.24);
+}
+
+.artbook-add-btn.is-in-cart {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--on-accent);
+  box-shadow: 0 6px 18px rgba(22, 208, 186, 0.28);
+}
+
+.artbook-add-btn.is-in-cart:hover {
+  background: var(--accent-hover);
+  border-color: var(--accent-hover);
+}
+
+.artbook-add-btn.is-pulsing::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: radial-gradient(circle, rgba(253, 254, 254, 0.65) 0%, rgba(22, 208, 186, 0.35) 45%, transparent 72%);
+  animation: btnShockwave 0.6s ease-out forwards;
+  pointer-events: none;
+}
+
+@keyframes btnShockwave {
+  0% { transform: scale(0.35); opacity: 0.95; }
+  100% { transform: scale(1.9); opacity: 0; }
+}
+
+.artbook-info-btn {
+  width: 38px;
+  height: 38px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border-strong);
+  background: rgba(253, 254, 254, 0.04);
+  color: var(--text-secondary);
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: border-color var(--transition), color var(--transition), background-color var(--transition);
+}
+
+.artbook-info-btn:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+  background: var(--accent-surface);
+}
+
+/* کاور پرنده به سمت سبد خرید */
+.flying-cover-clone {
+  position: fixed;
+  z-index: 10050;
+  border-radius: 10px;
+  overflow: hidden;
+  pointer-events: none;
+  border: 1.5px solid var(--accent-bright);
+  box-shadow: 0 12px 34px rgba(0, 0, 0, 0.55), 0 0 24px rgba(22, 208, 186, 0.65);
+}
+
+.flying-cover-clone img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* =========================================================
+   مودال نمایش هنری آرت‌بوک (#artbook-modal)
+   ========================================================= */
+.artbook-modal[hidden] {
+  display: none !important;
+}
+
+.artbook-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 10030;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.artbook-modal-backdrop {
+  position: absolute;
+  inset: 0;
+  background: rgba(11, 13, 14, 0.86);
+  -webkit-backdrop-filter: blur(18px);
+  backdrop-filter: blur(18px);
+  animation: modalFade 0.25s ease both;
+}
+
+@keyframes modalFade {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.artbook-modal-card {
+  position: relative;
+  z-index: 2;
+  width: min(920px, 95vw);
+  max-height: 90vh;
+  overflow-y: auto;
+  display: grid;
+  grid-template-columns: minmax(240px, 340px) minmax(0, 1fr);
+  gap: 30px;
+  padding: 30px;
+  border-radius: var(--radius-lg);
+  background: linear-gradient(145deg, rgba(25, 31, 33, 0.94), rgba(17, 19, 20, 0.98));
+  border: 1px solid var(--accent-border);
+  box-shadow: 0 32px 84px rgba(0, 0, 0, 0.78), inset 0 1px 0 rgba(253, 254, 254, 0.2);
+  animation: modalCardIn 0.36s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes modalCardIn {
+  from {
+    opacity: 0;
+    transform: translateY(22px) scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.artbook-modal-close {
+  position: absolute;
+  top: 16px;
+  left: 16px;
+  width: 38px;
+  height: 38px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border-strong);
+  background: rgba(17, 19, 20, 0.85);
+  color: var(--text);
+  font-size: 22px;
+  line-height: 1;
+  cursor: pointer;
+  display: grid;
+  place-items: center;
+  transition: border-color var(--transition), color var(--transition), transform var(--transition);
+}
+
+.artbook-modal-close:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+  transform: rotate(90deg);
+}
+
+.artbook-modal-stage {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px;
+  border-radius: var(--radius-md);
+  background: radial-gradient(circle at 50% 45%, rgba(22, 208, 186, 0.14), rgba(17, 19, 20, 0.85) 72%);
+  border: 1px solid var(--border);
+  perspective: 1200px;
+}
+
+.artbook-modal-book {
+  position: relative;
+  width: 100%;
+  max-width: 280px;
+  aspect-ratio: 3 / 4;
+  border-radius: 10px 14px 14px 6px;
+  overflow: hidden;
+  border: 1px solid rgba(253, 254, 254, 0.24);
+  box-shadow: -16px 24px 48px rgba(0, 0, 0, 0.72), 0 0 32px rgba(22, 208, 186, 0.18);
+  animation: bookStageIn 0.58s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes bookStageIn {
+  from {
+    opacity: 0;
+    transform: rotateY(-22deg) scale(0.88);
+  }
+  to {
+    opacity: 1;
+    transform: rotateY(-5deg) scale(1);
+  }
+}
+
+.artbook-modal-book img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.artbook-modal-book.is-contained img {
+  object-fit: contain;
+  background: radial-gradient(circle at 50% 45%, #fdfefe 0%, #d8e2e2 100%);
+  padding: 12px;
+}
+
+.artbook-modal-body {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.ab-modal-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding-left: 44px;
+}
+
+.ab-modal-cat {
+  padding: 4px 12px;
+  border-radius: var(--radius-pill);
+  background: rgba(253, 254, 254, 0.06);
+  border: 1px solid var(--border);
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+
+.ab-modal-pick {
+  padding: 4px 12px;
+  border-radius: var(--radius-pill);
+  background: var(--accent-surface);
+  border: 1px solid var(--accent-border);
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--accent);
+}
+
+.artbook-modal-body h3 {
+  font-family: var(--font-en);
+  font-size: clamp(1.25rem, 2.4vw, 1.65rem);
+  font-weight: 800;
+  color: var(--text);
+  direction: ltr;
+  text-align: left;
+  line-height: 1.3;
+}
+
+.ab-modal-subtitle {
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: var(--accent);
+}
+
+.ab-modal-desc {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  line-height: 1.95;
+}
+
+.ab-modal-specs {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+  margin-top: 4px;
+}
+
+.ab-modal-specs div {
+  padding: 10px 12px;
+  border-radius: var(--radius-sm);
+  background: var(--bg-deep);
+  border: 1px solid var(--border);
+}
+
+.ab-modal-specs dt {
+  font-size: 0.72rem;
+  color: var(--text-muted);
+  margin-bottom: 2px;
+}
+
+.ab-modal-specs dd {
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.ab-modal-price-note {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 11px 14px;
+  border-radius: var(--radius-sm);
+  background: var(--accent-surface);
+  border: 1px solid var(--accent-border);
+  font-size: 0.81rem;
+  color: var(--text);
+}
+
+.ab-modal-price-note span {
+  color: var(--accent);
+}
+
+.ab-modal-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: auto;
+  padding-top: 6px;
+}
+
+/* =========================================================
+   کشوی سبد خرید شیشه‌ای (#cart-drawer)
+   ========================================================= */
+.cart-drawer[hidden] {
+  display: none !important;
+}
+
+.cart-drawer {
+  position: fixed;
+  inset: 0;
+  z-index: 10040;
+}
+
+.cart-drawer-backdrop {
+  position: absolute;
+  inset: 0;
+  background: rgba(11, 13, 14, 0.72);
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+}
+
+.cart-drawer-panel {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  width: min(420px, 94vw);
+  display: flex;
+  flex-direction: column;
+  background: linear-gradient(160deg, rgba(24, 30, 32, 0.96), rgba(17, 19, 20, 0.99));
+  border-right: 1px solid var(--accent-border);
+  -webkit-backdrop-filter: blur(24px);
+  backdrop-filter: blur(24px);
+  box-shadow: 24px 0 60px rgba(0, 0, 0, 0.72);
+  animation: cartSlideIn 0.32s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes cartSlideIn {
+  from { transform: translateX(-100%); }
+  to { transform: translateX(0); }
+}
+
+.cart-drawer-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 18px 20px;
+  border-bottom: 1px solid var(--border);
+  background: var(--bg-deep);
+}
+
+.cart-drawer-head h3 {
+  font-size: 1.05rem;
+  font-weight: 800;
+  color: var(--text);
+}
+
+.cart-close-btn {
+  width: 36px;
+  height: 36px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border-strong);
+  background: rgba(253, 254, 254, 0.05);
+  color: var(--text);
+  font-size: 20px;
+  cursor: pointer;
+  display: grid;
+  place-items: center;
+}
+
+.cart-close-btn:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.cart-launch-notice {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  margin: 14px 18px 4px;
+  padding: 11px 13px;
+  border-radius: var(--radius-sm);
+  background: var(--accent-surface);
+  border: 1px solid var(--accent-border);
+  font-size: 0.78rem;
+  color: var(--text-secondary);
+  line-height: 1.75;
+}
+
+.cart-launch-notice span {
+  color: var(--accent);
+}
+
+.cart-items {
+  flex: 1;
+  overflow-y: auto;
+  padding: 14px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.cart-empty {
+  margin: auto 0;
+  text-align: center;
+  padding: 36px 18px;
+  color: var(--text-secondary);
+  font-size: 0.88rem;
+}
+
+.cart-empty strong {
+  display: block;
+  color: var(--text);
+  font-size: 1rem;
+  margin-bottom: 6px;
+}
+
+.cart-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px;
+  border-radius: var(--radius-sm);
+  background: rgba(253, 254, 254, 0.04);
+  border: 1px solid var(--border);
+  transition: border-color var(--transition);
+}
+
+.cart-item:hover {
+  border-color: var(--accent-border);
+}
+
+.cart-item-thumb {
+  width: 52px;
+  height: 68px;
+  border-radius: 6px;
+  object-fit: cover;
+  border: 1px solid rgba(253, 254, 254, 0.14);
+  flex-shrink: 0;
+}
+
+.cart-item-info {
+  min-width: 0;
+  flex: 1;
+}
+
+.cart-item-info strong {
+  display: block;
+  font-family: var(--font-en);
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--text);
+  direction: ltr;
+  text-align: left;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.cart-item-info small {
+  display: block;
+  font-size: 0.73rem;
+  color: var(--text-muted);
+  margin-top: 2px;
+}
+
+.cart-item-remove {
+  width: 30px;
+  height: 30px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--bg-deep);
+  color: var(--text-secondary);
+  font-size: 16px;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.cart-item-remove:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.cart-drawer-foot {
+  padding: 16px 20px 20px;
+  border-top: 1px solid var(--border);
+  background: var(--bg-deep);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.cart-summary-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 0.84rem;
+  color: var(--text-secondary);
+}
+
+.cart-summary-row strong {
+  color: var(--text);
+}
+
+.cart-pending-tag {
+  font-size: 0.76rem;
+  font-weight: 700;
+  color: var(--accent);
+}
+
+.cart-foot-actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin-top: 4px;
+}
+
+.cart-clear-btn {
+  background: transparent;
+  border: none;
+  color: var(--text-muted);
+  font-size: 0.77rem;
+  cursor: pointer;
+  align-self: center;
+  padding: 4px 8px;
+}
+
+.cart-clear-btn:hover {
+  color: var(--accent);
+}
+
+/* =========================================================
    واکنش‌گرایی (Responsive)
    ========================================================= */
+@media (max-width: 1120px) {
+  .artbooks-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
 @media (max-width: 1040px) {
   .top-nav {
     display: none;
@@ -2707,7 +3652,8 @@ article[id] {
     padding: 0 16px;
   }
 
-  #nav-ai-btn {
+  #nav-ai-btn,
+  .cart-nav-btn > span:nth-child(2) {
     display: none;
   }
 
@@ -2723,10 +3669,26 @@ article[id] {
     padding: 60px 0;
   }
 
-  .telegram-spotlight {
+  .telegram-spotlight,
+  .artbooks-curator-banner {
     flex-direction: column;
     align-items: flex-start;
     padding: 20px;
+  }
+
+  .artbooks-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .artbook-modal-card {
+    grid-template-columns: 1fr;
+    padding: 20px;
+    gap: 20px;
+  }
+
+  .ab-modal-specs {
+    grid-template-columns: 1fr;
   }
 
   .offer-grid,
@@ -2811,6 +3773,23 @@ article[id] {
 @media (max-width: 560px) {
   .brand-copy small {
     display: none;
+  }
+
+  .artbooks-grid {
+    gap: 10px;
+  }
+
+  .artbook-card {
+    padding: 10px;
+  }
+
+  .artbook-add-btn {
+    font-size: 0.71rem;
+    padding: 0 8px;
+  }
+
+  .cart-foot-actions {
+    grid-template-columns: 1fr;
   }
 
   .footer-grid {
