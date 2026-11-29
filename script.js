@@ -164,6 +164,16 @@ const PODCAST_IFRAME_CSS = `
     color: #FDFEFE !important;
     font-family: "Vazirmatn", system-ui, -apple-system, sans-serif !important;
   }
+
+  .vp-pill, .vp-btn, .vp-list-play, .vp-status {
+    border-radius: 3px !important;
+    clip-path: polygon(6px 0, calc(100% - 6px) 0, 100% 6px, 100% calc(100% - 6px), calc(100% - 6px) 100%, 6px 100%, 0 calc(100% - 6px), 0 6px) !important;
+  }
+
+  .vp-play-btn {
+    border-radius: 4px !important;
+    clip-path: polygon(12px 0, calc(100% - 12px) 0, 100% 12px, 100% calc(100% - 12px), calc(100% - 12px) 100%, 12px 100%, 0 calc(100% - 12px), 0 12px) !important;
+  }
 `;
 
 function syncPodcastPlayerTheme() {
