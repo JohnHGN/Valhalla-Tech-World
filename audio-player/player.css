@@ -1,37 +1,37 @@
 @charset "UTF-8";
 
 /* =========================================================
-   Valhalla Audio — Minimal Matte Dark UI (Wine Red Accent)
-   Synchronized with Valhalla Tech World main design
+   Valhalla Audio — Minimal Liquid Glass Dark UI
+   Official Brand Palette: #161A1B | #16D0BA | #FDFEFE | #111314
    ========================================================= */
 
 :root {
   color-scheme: dark;
 
-  --vp-bg: #09090b;
-  --vp-bg-alt: #0d0d10;
-  --vp-surface: #121216;
-  --vp-surface-hover: #18181e;
-  --vp-inset: #0c0c0f;
+  --vp-bg: #161A1B;
+  --vp-bg-alt: #111314;
+  --vp-surface: rgba(25, 31, 33, 0.84);
+  --vp-surface-hover: rgba(33, 41, 44, 0.92);
+  --vp-inset: #111314;
 
-  --vp-border: #222228;
-  --vp-border-strong: #303039;
+  --vp-border: rgba(253, 254, 254, 0.11);
+  --vp-border-strong: rgba(22, 208, 186, 0.34);
 
-  --vp-accent: #9f1239;
-  --vp-accent-hover: #be123c;
-  --vp-accent-bright: #f43f5e;
-  --vp-accent-text: #fda4af;
-  --vp-accent-surface: #1f0d13;
-  --vp-accent-border: #5c182c;
+  --vp-accent: #16D0BA;
+  --vp-accent-hover: #24E2CB;
+  --vp-accent-bright: #5AF0DD;
+  --vp-accent-text: #16D0BA;
+  --vp-accent-surface: rgba(22, 208, 186, 0.12);
+  --vp-accent-border: rgba(22, 208, 186, 0.38);
 
-  --vp-text: #f4f4f5;
-  --vp-text-secondary: #a1a1aa;
-  --vp-text-muted: #71717a;
-  --vp-on-accent: #fff5f7;
+  --vp-text: #FDFEFE;
+  --vp-text-secondary: rgba(253, 254, 254, 0.72);
+  --vp-text-muted: rgba(253, 254, 254, 0.48);
+  --vp-on-accent: #111314;
 
   --vp-font-fa: "Vazirmatn", system-ui, -apple-system, sans-serif;
   --vp-font-en: "Inter", "Vazirmatn", sans-serif;
-  --vp-transition: 0.18s ease;
+  --vp-transition: 0.2s ease;
 }
 
 *,
@@ -257,8 +257,8 @@ input {
     to right,
     var(--vp-accent) 0%,
     var(--vp-accent) var(--progress, 0%),
-    #25252d var(--progress, 0%),
-    #25252d 100%
+    rgba(253, 254, 254, 0.14) var(--progress, 0%),
+    rgba(253, 254, 254, 0.14) 100%
   );
   outline: none;
   cursor: pointer;
@@ -786,7 +786,7 @@ input {
 }
 
 .vp-list::-webkit-scrollbar-thumb {
-  background: #27272e;
+  background: rgba(253, 254, 254, 0.18);
   border-radius: 4px;
 }
 
@@ -870,4 +870,46 @@ input {
     min-width: 72px;
     font-size: 0.74rem;
   }
+}
+
+/* یکپارچه‌سازی سایبرپانک / ROG HUD برای کلیدهای پلیر */
+.vp-pill,
+.vp-btn,
+.vp-list-play,
+.vp-status {
+  border-radius: 3px !important;
+  clip-path: polygon(
+    6px 0,
+    calc(100% - 6px) 0,
+    100% 6px,
+    100% calc(100% - 6px),
+    calc(100% - 6px) 100%,
+    6px 100%,
+    0 calc(100% - 6px),
+    0 6px
+  ) !important;
+  border-color: rgba(22, 208, 186, 0.32) !important;
+}
+
+.vp-play-btn {
+  border-radius: 4px !important;
+  clip-path: polygon(
+    12px 0,
+    calc(100% - 12px) 0,
+    100% 12px,
+    100% calc(100% - 12px),
+    calc(100% - 12px) 100%,
+    12px 100%,
+    0 calc(100% - 12px),
+    0 12px
+  ) !important;
+  box-shadow: 0 0 22px rgba(22, 208, 186, 0.32);
+}
+
+.vp-pill:hover,
+.vp-btn:hover,
+.vp-list-play:hover,
+.vp-status:hover {
+  border-color: var(--vp-accent) !important;
+  box-shadow: 0 0 16px rgba(22, 208, 186, 0.22);
 }
