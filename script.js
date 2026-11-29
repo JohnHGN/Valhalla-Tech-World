@@ -1510,7 +1510,7 @@ document.addEventListener("click", (e) => {
     }
   }
 
-  const homeLink = e.target.closest('[data-home-link], .brand, .top-nav a[href^="#"], .mobile-link[href^="#"], .quick-pill[href^="#"], .footer-col a[href^="#"]');
+  const homeLink = e.target.closest('[data-home-link], .brand, .side-dock-item[href^="#"], .hud-strip-item[href^="#"], .mobile-link[href^="#"], .footer-col a[href^="#"]');
   if (homeLink) {
     const href = homeLink.getAttribute("href") || "";
     if (href !== "#vpn-guide") {
@@ -1518,9 +1518,15 @@ document.addEventListener("click", (e) => {
       const homeView = document.querySelector(".home-view");
       if (vpnView && homeView && !vpnView.hidden) {
         e.preventDefault();
-        const targetId = href.startsWith("#") && href.length > 1 ? href.slice(1) : null;
+        const targetId = href === "#top" ? null : href.startsWith("#") && href.length > 1 ? href.slice(1) : null;
         switchSiteView("home", targetId);
         if (href.startsWith("#")) history.replaceState(null, "", href);
+        return;
+      }
+      if (href === "#top") {
+        e.preventDefault();
+        window.scrollTo({ top: 0, behavior: "smooth" });
+        history.replaceState(null, "", "#top");
         return;
       }
     }
@@ -1553,6 +1559,40 @@ document.addEventListener("click", (e) => {
   }
 });
 
+/* ---------- ردیاب بخش فعال برای نوار شناور سمت راست ---------- */
+function initSideDockSpy() {
+  const dockItems = Array.from(document.querySelectorAll(".side-dock-item[data-dock-target]"));
+  if (!dockItems.length) return;
+
+  const sectionIds = ["services", "artbooks", "articles", "podcasts", "contact"];
+
+  const updateActiveDock = () => {
+    const vpnView = document.getElementById("vpn-guide");
+    if (vpnView && !vpnView.hidden) {
+      dockItems.forEach((item) => item.classList.remove("is-active"));
+      return;
+    }
+
+    let activeId = "top";
+    const marker = window.scrollY + window.innerHeight * 0.34;
+    if (window.scrollY > 220) {
+      for (const id of sectionIds) {
+        const el = document.getElementById(id);
+        if (el && el.offsetTop <= marker) {
+          activeId = id;
+        }
+      }
+    }
+
+    dockItems.forEach((item) => {
+      item.classList.toggle("is-active", item.dataset.dockTarget === activeId);
+    });
+  };
+
+  window.addEventListener("scroll", updateActiveDock, { passive: true });
+  updateActiveDock();
+}
+
 /* ---------- راه‌اندازی اولیه ---------- */
 function initValhallaApp() {
   syncPodcastPlayerTheme();
@@ -1560,6 +1600,7 @@ function initValhallaApp() {
   updateAcademyDisplay();
   buildSearchIndex();
   initMotionEffects();
+  initSideDockSpy();
 
   const searchInput = document.getElementById("site-search-input");
   searchInput?.addEventListener("input", (e) => {
