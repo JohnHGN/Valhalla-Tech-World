@@ -136,14 +136,14 @@ function createAutoWallpaperEntry(relSrc, sizeBytes = 0) {
     file,
     src: relSrc,
     thumb: relSrc,
-    titleFa: `تصویر جدید: ${titleEn}`,
+    titleFa: titleEn,
     titleEn,
-    photographer: "Valhalla Auto-Sync",
+    photographer: "Valhalla Collection",
     category,
     secondaryCategories: [],
     platforms: ["mac", "windows"],
-    tags: ["جدید", "Desktop", "Mac", "Windows", "Auto"],
-    descriptionFa: "تصویر تازه‌اضافه‌شده در پوشه assets/wallpapers — بارگذاری‌شده به‌صورت خودکار.",
+    tags: ["جدید", "Desktop", "Mac", "Windows"],
+    descriptionFa: "پس‌زمینه باکیفیت دسکتاپ؛ هماهنگ با نمایشگرهای مک و ویندوز.",
     accent: "#16d0ba",
     width: 3840,
     height: 2160,
@@ -274,7 +274,7 @@ async function scanGitHubFolder(knownFiles, forceRefresh = false) {
 async function loadAllWallpapers(forceRefresh = false) {
   const syncStatusEl = document.getElementById("telemetry-sync-status");
   if (syncStatusEl && forceRefresh) {
-    syncStatusEl.textContent = "در حال اسکن پوشه assets/wallpapers و مخزن گیت‌هاب...";
+    syncStatusEl.textContent = "در حال بروزرسانی کلکسیون...";
   }
 
   const baseItems = await loadBaseManifest();
@@ -298,8 +298,8 @@ async function loadAllWallpapers(forceRefresh = false) {
   if (syncStatusEl) {
     syncStatusEl.textContent =
       extraItems.length > 0
-        ? `${toPersianDigits(extraItems.length)} تصویر جدید به‌صورت خودکار شناسایی شد ✦`
-        : "همگام با پوشه assets/wallpapers (شناسایی خودکار فعال)";
+        ? `${toPersianDigits(extraItems.length)} والپیپر جدید اضافه شد ✦`
+        : "۴K تا ۸K · مناسب مک و ویندوز";
   }
 
   updateCategoryCounts();

@@ -156,8 +156,14 @@
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
-  gap: 10px;
+  gap: 8px;
   margin-bottom: 24px;
+}
+
+.gallery-categories .btn-hud {
+  padding: 0 13px;
+  height: 40px;
+  font-size: 0.84rem;
 }
 
 .cat-badge {
