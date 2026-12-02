@@ -431,6 +431,15 @@ function buildSearchIndex() {
       inVpnView: false
     });
   });
+
+  searchIndex.push({
+    id: "wallpaper-gallery-portal",
+    externalHref: "gallery.html",
+    title: "گالری تصاویر و والپیپرهای دسکتاپ (ویندوز و مک)",
+    desc: "پس‌زمینه‌های 4K و 8K با دسته‌بندی موضوعی، لایک و دانلود مستقیم در پنجره جدید",
+    haystack: "گالری تصاویر والپیپر پس زمینه دسکتاپ مک ویندوز 4k 8k wallpaper gallery mac windows",
+    inVpnView: false
+  });
 }
 
 function toggleQuickSearch(forceOpen) {
@@ -475,7 +484,7 @@ function renderSearchResults(query) {
   resultsEl.innerHTML = matches
     .map(
       (item, idx) => `
-      <button type="button" class="search-result" data-search-idx="${idx}" data-target-id="${item.id}" data-artbook-id="${item.artbookId || ""}" data-in-vpn="${item.inVpnView}" role="option" aria-selected="false">
+      <button type="button" class="search-result" data-search-idx="${idx}" data-target-id="${item.id}" data-artbook-id="${item.artbookId || ""}" data-external-href="${item.externalHref || ""}" data-in-vpn="${item.inVpnView}" role="option" aria-selected="false">
         <strong>${item.title}</strong>
         <small>${item.desc || "مشاهده بخش"}</small>
         <span aria-hidden="true">↵</span>
@@ -487,9 +496,15 @@ function renderSearchResults(query) {
 function navigateToSearchResult(btn) {
   const targetId = btn.dataset.targetId;
   const artbookId = btn.dataset.artbookId;
+  const externalHref = btn.dataset.externalHref;
   const inVpn = btn.dataset.inVpn === "true";
 
   toggleQuickSearch(false);
+
+  if (externalHref) {
+    window.open(externalHref, "_blank", "noopener,noreferrer");
+    return;
+  }
 
   if (inVpn) {
     switchSiteView("vpn-guide");

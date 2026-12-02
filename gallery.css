@@ -1,0 +1,713 @@
+/* =========================================================
+   Valhalla Desktop Wallpaper Gallery Styles (gallery.css)
+   ========================================================= */
+
+.gallery-page {
+  min-height: 100vh;
+  background-color: var(--bg);
+}
+
+.gallery-hero {
+  position: relative;
+  overflow: hidden;
+  padding: 58px 0 38px;
+  border-bottom: 1px solid rgba(253, 254, 254, 0.08);
+  background: radial-gradient(circle at 50% -15%, rgba(22, 208, 186, 0.14), rgba(17, 19, 20, 0.96) 66%);
+}
+
+.gallery-hero-bg {
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(22, 208, 186, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(22, 208, 186, 0.04) 1px, transparent 1px);
+  background-size: 46px 46px;
+  mask-image: radial-gradient(ellipse at 50% 30%, #000 18%, transparent 78%);
+  pointer-events: none;
+}
+
+.gallery-hero-inner {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 16px;
+}
+
+.gallery-hero-title {
+  margin: 0;
+  font-size: clamp(1.9rem, 4vw, 3rem);
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.gallery-hero-desc {
+  max-width: 720px;
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: 0.97rem;
+  line-height: 1.85;
+}
+
+.gallery-toolbar {
+  width: 100%;
+  max-width: 880px;
+  margin-top: 8px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+}
+
+.gallery-search-box {
+  flex: 1 1 320px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0 14px;
+  height: 44px;
+  background: rgba(17, 19, 20, 0.85);
+  border: 1px solid rgba(22, 208, 186, 0.28);
+  color: var(--text);
+  clip-path: polygon(
+    9px 0,
+    calc(100% - 9px) 0,
+    100% 9px,
+    100% calc(100% - 9px),
+    calc(100% - 9px) 100%,
+    9px 100%,
+    0 calc(100% - 9px),
+    0 9px
+  );
+  transition: border-color var(--transition), box-shadow var(--transition);
+}
+
+.gallery-search-box:focus-within {
+  border-color: var(--accent);
+  box-shadow: 0 0 22px rgba(22, 208, 186, 0.22);
+}
+
+.gallery-search-box svg {
+  color: var(--accent);
+  flex-shrink: 0;
+}
+
+.gallery-search-box input {
+  width: 100%;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  color: var(--text);
+  font-family: inherit;
+  font-size: 0.9rem;
+}
+
+.gallery-search-box input::placeholder {
+  color: var(--text-muted);
+}
+
+.gallery-os-switch {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.gallery-os-switch .btn-hud.is-active,
+.gallery-categories .btn-hud.is-active,
+.lb-os-preview-tabs .btn-hud.is-active {
+  background: linear-gradient(180deg, rgba(22, 208, 186, 0.28) 0%, rgba(14, 72, 66, 0.86) 100%);
+  border-color: var(--accent);
+  color: var(--text);
+  box-shadow: 0 0 20px rgba(22, 208, 186, 0.28);
+}
+
+.gallery-telemetry {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+.telemetry-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 5px 12px;
+  border: 1px solid rgba(253, 254, 254, 0.10);
+  border-radius: 999px;
+  background: rgba(253, 254, 254, 0.03);
+}
+
+.telemetry-pill strong {
+  color: var(--accent);
+}
+
+.gallery-main-section {
+  padding: 36px 0 80px;
+}
+
+.gallery-categories {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 24px;
+}
+
+.cat-badge {
+  font-style: normal;
+  font-size: 0.75rem;
+  padding: 2px 7px;
+  border-radius: 999px;
+  background: rgba(22, 208, 186, 0.14);
+  color: var(--accent-bright);
+  border: 1px solid rgba(22, 208, 186, 0.24);
+}
+
+.gallery-status-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 18px;
+  margin-bottom: 22px;
+  border: 1px solid rgba(253, 254, 254, 0.09);
+  background: rgba(17, 19, 20, 0.65);
+  backdrop-filter: blur(12px);
+  border-radius: 14px;
+}
+
+.gallery-active-caption {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.gallery-active-caption strong {
+  font-size: 0.96rem;
+  color: var(--text);
+}
+
+.gallery-active-caption span {
+  font-family: "Orbitron", sans-serif;
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  color: var(--accent);
+}
+
+.gallery-shown-count {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+}
+
+/* گرید تصاویر دسکتاپ */
+.wallpaper-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.wallpaper-card {
+  position: relative;
+  border-radius: 16px;
+  overflow: hidden;
+  background: #111314;
+  border: 1px solid rgba(253, 254, 254, 0.11);
+  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.36);
+  transition: transform 0.34s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.28s ease, box-shadow 0.34s ease;
+  animation: wpFadeIn 0.42s ease both;
+}
+
+@keyframes wpFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.wallpaper-card:hover {
+  transform: translateY(-5px);
+  border-color: rgba(22, 208, 186, 0.56);
+  box-shadow: 0 22px 48px rgba(0, 0, 0, 0.55), 0 0 26px rgba(22, 208, 186, 0.16);
+}
+
+.wallpaper-media {
+  position: relative;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  cursor: zoom-in;
+  background: linear-gradient(135deg, #161a1b, #0e1112);
+}
+
+.wallpaper-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1), filter 0.35s ease;
+}
+
+.wallpaper-card:hover .wallpaper-media img {
+  transform: scale(1.055);
+}
+
+.wallpaper-scrim {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(10, 12, 13, 0.52) 0%,
+    rgba(10, 12, 13, 0) 32%,
+    rgba(10, 12, 13, 0.08) 58%,
+    rgba(10, 12, 13, 0.92) 100%
+  );
+  pointer-events: none;
+}
+
+/* اکشن‌های گوشه‌های تصویر (لایک و دانلود) */
+.wp-corner-actions {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  right: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  pointer-events: none;
+  z-index: 3;
+}
+
+.wp-corner-btn {
+  pointer-events: auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  height: 36px;
+  min-width: 36px;
+  padding: 0 11px;
+  border: 1px solid rgba(253, 254, 254, 0.22);
+  background: rgba(17, 19, 20, 0.72);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  color: var(--text);
+  font-family: inherit;
+  font-size: 0.76rem;
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: none;
+  clip-path: polygon(
+    6px 0,
+    calc(100% - 6px) 0,
+    100% 6px,
+    100% calc(100% - 6px),
+    calc(100% - 6px) 100%,
+    6px 100%,
+    0 calc(100% - 6px),
+    0 6px
+  );
+  transition: transform 0.22s ease, background 0.22s ease, border-color 0.22s ease, color 0.22s ease;
+}
+
+.wp-corner-btn:hover {
+  transform: scale(1.06);
+  border-color: var(--accent);
+  background: rgba(22, 208, 186, 0.22);
+  color: var(--accent-bright);
+}
+
+.wp-like-btn.is-liked {
+  background: rgba(244, 63, 94, 0.22);
+  border-color: rgba(251, 113, 133, 0.78);
+  color: #fb7185;
+}
+
+.wp-like-btn.is-liked svg {
+  fill: #fb7185;
+  stroke: #fb7185;
+  animation: heartPop 0.36s cubic-bezier(0.22, 1.4, 0.36, 1);
+}
+
+@keyframes heartPop {
+  0% { transform: scale(0.8); }
+  50% { transform: scale(1.35); }
+  100% { transform: scale(1); }
+}
+
+.wp-download-btn {
+  border-color: rgba(22, 208, 186, 0.42);
+  color: var(--accent-bright);
+}
+
+/* برچسب مشخصات و عنوان پایین کارت */
+.wp-bottom-info {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 12px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  pointer-events: none;
+  z-index: 2;
+}
+
+.wp-badges-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.wp-res-badge {
+  font-family: "Orbitron", sans-serif;
+  font-size: 0.68rem;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 6px;
+  background: rgba(22, 208, 186, 0.16);
+  border: 1px solid rgba(22, 208, 186, 0.35);
+  color: var(--accent-bright);
+}
+
+.wp-os-tag {
+  font-size: 0.7rem;
+  color: rgba(253, 254, 254, 0.78);
+  background: rgba(17, 19, 20, 0.66);
+  padding: 2px 8px;
+  border-radius: 6px;
+  border: 1px solid rgba(253, 254, 254, 0.12);
+}
+
+.wp-title-fa {
+  margin: 0;
+  font-size: 0.93rem;
+  font-weight: 700;
+  color: #fdfefe;
+  line-height: 1.45;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.75);
+}
+
+.wp-sub-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 0.74rem;
+  color: rgba(253, 254, 254, 0.68);
+}
+
+.wp-new-pill {
+  background: rgba(245, 158, 11, 0.22);
+  border: 1px solid rgba(245, 158, 11, 0.6);
+  color: #fcd34d;
+  padding: 1px 7px;
+  border-radius: 6px;
+  font-size: 0.68rem;
+  font-weight: 600;
+}
+
+/* حالت خالی */
+.gallery-empty {
+  padding: 40px 0;
+}
+
+.gallery-empty-card {
+  max-width: 480px;
+  margin: 0 auto;
+  padding: 36px 26px;
+  text-align: center;
+  border-radius: 18px;
+  border: 1px solid rgba(253, 254, 254, 0.12);
+  background: rgba(17, 19, 20, 0.75);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.gallery-empty-card > span {
+  font-size: 1.8rem;
+  color: var(--accent);
+}
+
+.gallery-empty-card h3 {
+  margin: 0;
+}
+
+.gallery-empty-card p {
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+}
+
+/* مودال لایت‌باکس + پیش‌نمایش macOS و Windows 11 */
+.lightbox-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 520;
+  display: grid;
+  place-items: center;
+  padding: 18px;
+}
+
+.lightbox-modal[hidden] {
+  display: none;
+}
+
+.lightbox-backdrop {
+  position: absolute;
+  inset: 0;
+  background: rgba(8, 10, 11, 0.88);
+  backdrop-filter: blur(18px);
+}
+
+.lightbox-shell {
+  position: relative;
+  z-index: 2;
+  width: min(1140px, 100%);
+  max-height: 94vh;
+  overflow-y: auto;
+  background: linear-gradient(180deg, rgba(22, 26, 27, 0.97), rgba(14, 17, 18, 0.99));
+  border: 1px solid rgba(22, 208, 186, 0.34);
+  border-radius: 20px;
+  padding: 16px;
+  box-shadow: 0 32px 80px rgba(0, 0, 0, 0.78);
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.lightbox-topbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.lb-os-preview-tabs,
+.lb-top-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.lightbox-stage {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  max-height: 62vh;
+  background: #0b0d0e;
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid rgba(253, 254, 254, 0.10);
+}
+
+.lightbox-stage img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.os-overlay-macos,
+.os-overlay-windows {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.25s ease;
+}
+
+.lightbox-stage[data-preview="macos"] .os-overlay-macos {
+  opacity: 1;
+}
+
+.lightbox-stage[data-preview="windows"] .os-overlay-windows {
+  opacity: 1;
+}
+
+.macos-menubar {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 26px;
+  padding: 0 14px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: rgba(18, 20, 22, 0.45);
+  backdrop-filter: blur(18px);
+  color: #fff;
+  font-family: "Inter", -apple-system, sans-serif;
+  font-size: 11px;
+}
+
+.macos-menu-left,
+.macos-menu-right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.macos-dock {
+  position: absolute;
+  bottom: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 7px 12px;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.16);
+  backdrop-filter: blur(22px);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.dock-dot {
+  width: 28px;
+  height: 28px;
+  border-radius: 7px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.35);
+}
+
+.dock-finder { background: linear-gradient(135deg, #38bdf8, #1d4ed8); }
+.dock-safari { background: linear-gradient(135deg, #60a5fa, #2563eb); }
+.dock-term { background: linear-gradient(135deg, #27272a, #09090b); border: 1px solid rgba(255,255,255,0.25); }
+.dock-code { background: linear-gradient(135deg, #16d0ba, #0d9488); }
+.dock-music { background: linear-gradient(135deg, #fb7185, #e11d48); }
+.dock-trash { background: linear-gradient(135deg, #a1a1aa, #52525b); }
+
+.dock-sep {
+  width: 1px;
+  height: 22px;
+  background: rgba(255, 255, 255, 0.28);
+}
+
+.win11-taskbar {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 36px;
+  padding: 0 14px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: rgba(18, 22, 26, 0.72);
+  backdrop-filter: blur(20px);
+  border-top: 1px solid rgba(255, 255, 255, 0.10);
+  color: #f3f4f6;
+  font-family: "Inter", sans-serif;
+  font-size: 11px;
+}
+
+.win-center-icons {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.win-start {
+  color: #38bdf8;
+  font-size: 15px;
+}
+
+.lightbox-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 6px 4px 2px;
+}
+
+.lb-meta-copy {
+  flex: 1 1 380px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.lb-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.lb-meta-copy h2 {
+  margin: 0;
+  font-size: 1.25rem;
+}
+
+.lb-title-en {
+  margin: 0;
+  font-size: 0.85rem;
+  color: var(--accent);
+}
+
+.lb-desc {
+  margin: 2px 0 0;
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+  line-height: 1.7;
+}
+
+.lb-meta-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
+.lb-like-btn.is-liked {
+  border-color: rgba(251, 113, 133, 0.8);
+  background: rgba(244, 63, 94, 0.22);
+  color: #fb7185;
+}
+
+.lb-like-btn.is-liked svg {
+  fill: #fb7185;
+  stroke: #fb7185;
+}
+
+@media (max-width: 1024px) {
+  .wallpaper-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .wallpaper-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .gallery-hero {
+    padding: 40px 0 28px;
+  }
+
+  .lightbox-stage {
+    aspect-ratio: 4 / 3;
+  }
+
+  #gallery-random-btn span:last-child,
+  #gallery-sync-btn span:last-child,
+  #fav-filter-shortcut span:nth-of-type(2) {
+    display: none;
+  }
+}
