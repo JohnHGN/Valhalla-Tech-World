@@ -2140,8 +2140,8 @@ body.is-hero-loaded .hero-video {
 }
 
 .contact-icon {
-  width: 44px;
-  height: 44px;
+  width: 42px;
+  height: 42px;
   border-radius: var(--radius-sm);
   display: grid;
   place-items: center;
@@ -2150,42 +2150,12 @@ body.is-hero-loaded .hero-video {
   color: var(--accent);
   font-size: 1.1rem;
   flex-shrink: 0;
-  transition: border-color var(--transition), color var(--transition), transform var(--transition), box-shadow var(--transition);
 }
 
 .contact-icon svg {
-  width: 21px;
-  height: 21px;
-}
-
-.contact-card:hover .contact-icon {
-  transform: scale(1.06);
-  box-shadow: 0 0 18px rgba(22, 208, 186, 0.28);
-}
-
-.contact-card:hover .contact-icon-tg {
-  color: #38bdf8;
-  border-color: rgba(56, 189, 248, 0.55);
-}
-
-.contact-card:hover .contact-icon-bot {
-  color: var(--accent-bright);
-  border-color: var(--accent);
-}
-
-.contact-card:hover .contact-icon-ig {
-  color: #f472b6;
-  border-color: rgba(244, 114, 182, 0.55);
-}
-
-.contact-card:hover .contact-icon-yt {
-  color: #f87171;
-  border-color: rgba(248, 113, 113, 0.55);
-}
-
-.contact-card:hover .contact-icon-mail {
-  color: #fbbf24;
-  border-color: rgba(251, 191, 36, 0.55);
+  width: 20px;
+  height: 20px;
+  display: block;
 }
 
 .contact-card > span:nth-child(2) {
