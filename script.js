@@ -448,6 +448,14 @@ function buildSearchIndex() {
     haystack: "فارسیساز farsisaz زیرنویس بازی گیمر ویچر گاد اف وار الدن رینگ سایبرپانک پلی استیشن",
     inVpnView: false
   });
+
+  searchIndex.push({
+    id: "avamovie-partner",
+    title: "آوا مووی (AvaMovie) · تماشا و دانلود فیلم و سریال",
+    desc: "آرشیو فیلم و سریال با دوبله و زیرنویس چسبیده فارسی برای مک، ویندوز، موبایل و تلویزیون",
+    haystack: "آوا مووی avamovie فیلم سریال دانلود تماشا آنلاین دوبله زیرنویس اندروید مک ویندوز آیفون",
+    inVpnView: false
+  });
 }
 
 function toggleQuickSearch(forceOpen) {
@@ -1705,11 +1713,71 @@ function initFarsisazShowcase() {
   });
 }
 
+/* ---------- اسلایدر خودکار بنرهای سینمایی آوا مووی ---------- */
+const AVAMOVIE_SLIDES = [
+  { label: "اکشن و فانتزی حماسی · دوبله فارسی و زیرنویس چسبیده" },
+  { label: "سریال‌های جنایی، معمایی و نئو-نوار · آپدیت هفتگی" },
+  { label: "آثار علمی‌تخیلی و فضایی · کیفیت ۴K و ۱۰۸۰p" },
+  { label: "درام‌های تاریخی و برگزیده IMDb · نسخه کامل" },
+  { label: "انتخاب‌های سینمایی آخر هفته · تماشا در همه دستگاه‌ها" },
+];
+
+function initAvaMovieBillboard() {
+  const billboard = document.getElementById("ava-billboard");
+  const slides = Array.from(document.querySelectorAll("[data-ava-slide]"));
+  const dots = Array.from(document.querySelectorAll("[data-ava-dot]"));
+  const genreLabel = document.getElementById("ava-genre-label");
+  if (!billboard || !slides.length) return;
+
+  let currentSlide = 0;
+  let timerId = null;
+
+  function showSlide(nextIdx) {
+    currentSlide = (nextIdx + slides.length) % slides.length;
+    slides.forEach((el, idx) => el.classList.toggle("is-active", idx === currentSlide));
+    dots.forEach((dot, idx) => {
+      const active = idx === currentSlide;
+      dot.classList.toggle("is-active", active);
+      dot.setAttribute("aria-selected", String(active));
+    });
+    if (genreLabel && AVAMOVIE_SLIDES[currentSlide]) {
+      genreLabel.textContent = AVAMOVIE_SLIDES[currentSlide].label;
+    }
+  }
+
+  function startAuto() {
+    clearInterval(timerId);
+    timerId = setInterval(() => showSlide(currentSlide + 1), 5000);
+  }
+
+  dots.forEach((dot) => {
+    dot.addEventListener("click", () => {
+      showSlide(Number(dot.dataset.avaDot));
+      startAuto();
+    });
+  });
+
+  document.getElementById("ava-prev-btn")?.addEventListener("click", () => {
+    showSlide(currentSlide - 1);
+    startAuto();
+  });
+
+  document.getElementById("ava-next-btn")?.addEventListener("click", () => {
+    showSlide(currentSlide + 1);
+    startAuto();
+  });
+
+  billboard.addEventListener("mouseenter", () => clearInterval(timerId));
+  billboard.addEventListener("mouseleave", startAuto);
+  startAuto();
+}
+
 /* ---------- راه‌اندازی اولیه ---------- */
 function initValhallaApp() {
   syncPodcastPlayerTheme();
   initArtbooksGallery();
   initFarsisazShowcase();
+  initAvaMovieBillboard();
   updateAcademyDisplay();
   buildSearchIndex();
   initMotionEffects();

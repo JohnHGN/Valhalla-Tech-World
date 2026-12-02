@@ -19,8 +19,8 @@
     <link rel="icon" href="assets/brand/favicon-dark-512.png?v=20261129" type="image/png" media="(prefers-color-scheme: dark)" />
     <link rel="icon" href="assets/brand/favicon-light-512.png?v=20261129" type="image/png" media="(prefers-color-scheme: light)" />
     <link rel="apple-touch-icon" href="assets/brand/favicon-dark-512.png?v=20261129" />
-    <link rel="stylesheet" href="styles.css?v=20261202-fs-v2" />
-    <script src="script.js?v=20261202-fs-v2" defer></script>
+    <link rel="stylesheet" href="styles.css?v=20261202-ava-v1" />
+    <script src="script.js?v=20261202-ava-v1" defer></script>
   </head>
   <body>
     <!-- فیلتر انکسار شیشه مایع (Liquid Glass Refraction) -->
@@ -929,8 +929,124 @@
           </div>
         </section>
 
+        <!-- بخش ۲.۸: پارتنر و پیشنهاد ویژه سینما — آوا مووی (AvaMovie Cinema Billboard) -->
+        <section class="section section-alt avamovie-section" id="avamovie-partner" aria-labelledby="avamovie-title">
+          <div class="container">
+            <div class="section-head reveal">
+              <span class="section-label">CINEMA STREAMING PARTNER · AVA MOVIE × VALHALLA</span>
+              <h2 id="avamovie-title" class="section-title">آخر هفته، وقت سینماست؛ با <bdi>آوا مووی</bdi> سینما همیشه همراهته!</h2>
+              <p class="section-sub" dir="ltr" lang="en">MOVIES &amp; SERIES · PERSIAN DUB &amp; SUBTITLE · EVERY SCREEN</p>
+            </div>
+
+            <article class="ava-billboard reveal" id="ava-billboard" aria-label="معرفی پلتفرم فیلم و سریال آوا مووی">
+              <!-- اسلایدر تمام‌عرض بنرهای سینمایی با سوییچ خودکار -->
+              <div class="ava-slides" id="ava-slides">
+                <figure class="ava-slide is-active" data-ava-slide="0">
+                  <img src="assets/avamovie/slide-action.jpg" alt="ژانر اکشن و بلاک‌باسترهای سینمایی در آوا مووی" loading="lazy" />
+                </figure>
+                <figure class="ava-slide" data-ava-slide="1">
+                  <img src="assets/avamovie/slide-thriller.jpg" alt="سریال‌های جنایی، معمایی و نئو-نوار در آوا مووی" loading="lazy" />
+                </figure>
+                <figure class="ava-slide" data-ava-slide="2">
+                  <img src="assets/avamovie/slide-scifi.jpg" alt="آثار علمی‌تخیلی و فضایی با کیفیت بالا در آوا مووی" loading="lazy" />
+                </figure>
+                <figure class="ava-slide" data-ava-slide="3">
+                  <img src="assets/avamovie/slide-epic.jpg" alt="فیلم‌ها و سریال‌های درام و تاریخی در آوا مووی" loading="lazy" />
+                </figure>
+                <figure class="ava-slide" data-ava-slide="4">
+                  <img src="assets/avamovie/slide-drama.jpg" alt="پیشنهادهای سینمایی آخر هفته در آوا مووی" loading="lazy" />
+                </figure>
+              </div>
+
+              <div class="ava-billboard-vignette" aria-hidden="true"></div>
+
+              <!-- نوار بالایی بنر: برچسب ژانر زنده و نشانگر سوییچ خودکار -->
+              <div class="ava-billboard-top">
+                <div class="ava-live-genre">
+                  <span class="spotlight-badge ava-genre-badge">
+                    <span class="nav-status-dot" aria-hidden="true"></span>
+                    <span id="ava-genre-label">اکشن و فانتزی حماسی · دوبله و زیرنویس چسبیده</span>
+                  </span>
+                </div>
+
+                <div class="ava-carousel-controls">
+                  <div class="ava-progress-dots" role="tablist" aria-label="تغییر اسلاید بنر آوا مووی">
+                    <button type="button" class="ava-dot is-active" role="tab" aria-selected="true" data-ava-dot="0" aria-label="بنر ۱: اکشن و حماسی"></button>
+                    <button type="button" class="ava-dot" role="tab" aria-selected="false" data-ava-dot="1" aria-label="بنر ۲: جنایی و معمایی"></button>
+                    <button type="button" class="ava-dot" role="tab" aria-selected="false" data-ava-dot="2" aria-label="بنر ۳: علمی‌تخیلی"></button>
+                    <button type="button" class="ava-dot" role="tab" aria-selected="false" data-ava-dot="3" aria-label="بنر ۴: درام و تاریخی"></button>
+                    <button type="button" class="ava-dot" role="tab" aria-selected="false" data-ava-dot="4" aria-label="بنر ۵: سینمای آخر هفته"></button>
+                  </div>
+
+                  <div class="ava-arrow-group">
+                    <button type="button" class="ava-nav-btn" id="ava-prev-btn" aria-label="بنر قبلی">›</button>
+                    <button type="button" class="ava-nav-btn" id="ava-next-btn" aria-label="بنر بعدی">‹</button>
+                  </div>
+                </div>
+              </div>
+
+              <!-- لایه متنی شفاف (Transparent Glass Overlay) در پایین کادر -->
+              <div class="ava-glass-overlay">
+                <div class="ava-overlay-main">
+                  <span class="ava-brand-kicker">AVA MOVIE · دنیای فیلم و سریال بدون محدودیت</span>
+                  <h3>از تازه‌ترین آثار هالیوودی تا سریال‌های پرطرفدار دنیا، آماده در یک قاب</h3>
+                  <p>
+                    آوا مووی مجموعه‌ای کامل از فیلم‌ها و سریال‌های ژانر اکشن، جنایی، علمی‌تخیلی، درام و کمدی را با
+                    <strong>دوبله فارسی</strong> و <strong>زیرنویس فارسی چسبیده</strong> در دسترس می‌گذارد؛ فرقی
+                    نمی‌کند پشت لپ‌تاپ باشی یا روی مبل مقابل تلویزیون، تماشا و دانلود همیشه به روان‌ترین شکل ممکن
+                    در انتظار توست.
+                  </p>
+                </div>
+
+                <div class="ava-overlay-side">
+                  <div class="ava-device-badges" aria-label="پلتفرم‌های پشتیبانی‌شده">
+                    <span>Android</span>
+                    <span>Android TV</span>
+                    <span>Windows</span>
+                    <span>macOS</span>
+                    <span>iOS</span>
+                  </div>
+
+                  <div class="ava-cta-group">
+                    <a
+                      class="btn btn-hud btn-hud-accent btn-lg ava-btn-primary"
+                      href="https://avamovie.shop/"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      <span class="hud-btn-frame" aria-hidden="true">
+                        <span class="cta-corner cta-tl"></span>
+                        <span class="cta-corner cta-tr"></span>
+                        <span class="cta-corner cta-bl"></span>
+                        <span class="cta-corner cta-br"></span>
+                      </span>
+                      <span>ورود به سایت آوا مووی</span>
+                      <span aria-hidden="true">↗</span>
+                      <span class="cta-hud-line" aria-hidden="true"></span>
+                    </a>
+
+                    <a
+                      class="btn btn-hud ava-btn-apps"
+                      href="https://linkbin.pw/avamovie/"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      <span class="hud-btn-frame" aria-hidden="true">
+                        <span class="cta-corner cta-tl"></span>
+                        <span class="cta-corner cta-br"></span>
+                      </span>
+                      <span>دریافت اپلیکیشن‌ها (مک، ویندوز، موبایل و TV)</span>
+                      <span aria-hidden="true">↓</span>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </article>
+          </div>
+        </section>
+
         <!-- بخش ۳: مقالات و آکادمی والهالا (تمامی ۲۴ مقاله + فیلترها + نمایشگر PDF + بنر کانال تلگرام) -->
-        <section class="section section-alt academy-section" id="articles" aria-labelledby="articles-title">
+        <section class="section academy-section" id="articles" aria-labelledby="articles-title">
           <div class="container">
             <div class="section-head reveal">
               <span class="section-label">KNOWLEDGE DECK</span>
@@ -1105,7 +1221,7 @@
         </section>
 
         <!-- بخش ۴: پادکست‌های والهالا -->
-        <section class="section podcast-section" id="podcasts" aria-labelledby="podcasts-title">
+        <section class="section section-alt podcast-section" id="podcasts" aria-labelledby="podcasts-title">
           <div class="container">
             <div class="section-head reveal">
               <span class="section-label">VALHALLA AUDIO</span>
@@ -1125,7 +1241,7 @@
         </section>
 
         <!-- بخش ۵: ارتباط با ما -->
-        <section class="section section-alt contact-section" id="contact" aria-labelledby="contact-title">
+        <section class="section contact-section" id="contact" aria-labelledby="contact-title">
           <div class="container">
             <div class="section-head reveal">
               <span class="section-label">ENTER THE NETWORK</span>
@@ -1359,6 +1475,7 @@
               <li><a href="https://www.instagram.com/Valhala_tw/" target="_blank" rel="noopener noreferrer">اینستاگرام @Valhala_tw</a></li>
               <li><a href="https://t.me/valhalla_guard" target="_blank" rel="noopener noreferrer">ارتباط با @Valhalla_Guard</a></li>
               <li><a href="https://farsisaz.com/" target="_blank" rel="noopener noreferrer">پارتنر گیمینگ: فارسیساز ↗</a></li>
+              <li><a href="https://avamovie.shop/" target="_blank" rel="noopener noreferrer">پارتنر سینما: آوا مووی ↗</a></li>
             </ul>
           </div>
         </div>
