@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-02T14:24:33.688318+00:00",
-  "total": 19,
+  "generatedAt": "2026-12-02T14:28:47.034511+00:00",
+  "total": 24,
   "items": [
     {
       "id": "philipp-dusel-mlf7yjh4cne-unsplash",
@@ -72,6 +72,43 @@
       "resBadge": "4K UHD",
       "aspect": "16:9 Widescreen",
       "sizeMB": 1.72,
+      "source": "curated"
+    },
+    {
+      "id": "greg-rakozy-ompaz-dn-9i-unsplash",
+      "file": "greg-rakozy-oMpAz-DN-9I-unsplash.jpg",
+      "src": "assets/wallpapers/greg-rakozy-oMpAz-DN-9I-unsplash.jpg",
+      "thumb": "assets/wallpapers/greg-rakozy-oMpAz-DN-9I-unsplash.jpg",
+      "titleFa": "رصد کهکشان راه شیری در آسمان شب",
+      "titleEn": "Milky Way Stargazer",
+      "photographer": "Greg Rakozy",
+      "category": "space-abstract",
+      "secondaryCategories": [
+        "dark-amoled",
+        "nature"
+      ],
+      "platforms": [
+        "mac",
+        "windows"
+      ],
+      "tags": [
+        "5.6K",
+        "Space",
+        "Galaxy",
+        "Night",
+        "کهکشان",
+        "فضا",
+        "ستاره",
+        "شب"
+      ],
+      "descriptionFa": "قاب حماسی از انسان در برابر آسمان پرستاره و قلب کهکشان راه شیری با طیف بنفش، طلایی و فیروزه‌ای.",
+      "accent": "#b967c7",
+      "width": 5616,
+      "height": 3744,
+      "resolution": "5616×3744",
+      "resBadge": "5K Retina",
+      "aspect": "3:2 · Retina",
+      "sizeMB": 2.64,
       "source": "curated"
     },
     {
@@ -253,6 +290,72 @@
       "source": "curated"
     },
     {
+      "id": "cristina-gottardi-cspju6hyo-0-unsplash",
+      "file": "cristina-gottardi-CSpjU6hYo_0-unsplash.jpg",
+      "src": "assets/wallpapers/cristina-gottardi-CSpjU6hYo_0-unsplash.jpg",
+      "thumb": "assets/wallpapers/cristina-gottardi-CSpjU6hYo_0-unsplash.jpg",
+      "titleFa": "قله‌های سنگی دولومیت در نور طلایی غروب",
+      "titleEn": "Dolomites Golden Sunset",
+      "photographer": "Cristina Gottardi",
+      "category": "nature",
+      "secondaryCategories": [],
+      "platforms": [
+        "mac",
+        "windows"
+      ],
+      "tags": [
+        "4.9K",
+        "Dolomites",
+        "Alps",
+        "Sunset",
+        "کوهستان",
+        "غروب",
+        "طبیعت"
+      ],
+      "descriptionFa": "تابش گرم آخرین نور خورشید بر صخره‌های باشکوه دولومیت ایتالیا زیر آسمان فیروزه‌ای آرام.",
+      "accent": "#d97543",
+      "width": 4896,
+      "height": 3264,
+      "resolution": "4896×3264",
+      "resBadge": "5K Retina",
+      "aspect": "3:2 · Retina",
+      "sizeMB": 2.56,
+      "source": "curated"
+    },
+    {
+      "id": "florian-van-duyn-br1wanllpdu-unsplash",
+      "file": "florian-van-duyn-BR1WANLLpDU-unsplash.jpg",
+      "src": "assets/wallpapers/florian-van-duyn-BR1WANLLpDU-unsplash.jpg",
+      "thumb": "assets/wallpapers/florian-van-duyn-BR1WANLLpDU-unsplash.jpg",
+      "titleFa": "آبشار و صخره‌های مه‌آلود آلپ",
+      "titleEn": "Misty Alpine Waterfall",
+      "photographer": "Florian van Duyn",
+      "category": "nature",
+      "secondaryCategories": [],
+      "platforms": [
+        "mac",
+        "windows"
+      ],
+      "tags": [
+        "5.6K",
+        "Alps",
+        "Waterfall",
+        "Fog",
+        "آبشار",
+        "کوه",
+        "مه"
+      ],
+      "descriptionFa": "طبیعت بکر کوهستان آلپ با ابرهای معلق بر صخره‌ها و آبشار بلند میان جنگل کاج.",
+      "accent": "#8da9b6",
+      "width": 5616,
+      "height": 3744,
+      "resolution": "5616×3744",
+      "resBadge": "5K Retina",
+      "aspect": "3:2 · Retina",
+      "sizeMB": 6.74,
+      "source": "curated"
+    },
+    {
       "id": "kalen-emsley-bkci-8qcdvq-unsplash",
       "file": "kalen-emsley-Bkci_8qcdvQ-unsplash.jpg",
       "src": "assets/wallpapers/kalen-emsley-Bkci_8qcdvQ-unsplash.jpg",
@@ -354,6 +457,41 @@
       "source": "curated"
     },
     {
+      "id": "gabriel-izgi-cfqeo-1s0rs-unsplash",
+      "file": "gabriel-izgi-cfQEO_1S0Rs-unsplash.jpg",
+      "src": "assets/wallpapers/gabriel-izgi-cfQEO_1S0Rs-unsplash.jpg",
+      "thumb": "assets/wallpapers/gabriel-izgi-cfQEO_1S0Rs-unsplash.jpg",
+      "titleFa": "هندسه راه‌پله نئونی نارنجی-طلایی",
+      "titleEn": "Glowing Orange Staircase Geometry",
+      "photographer": "Gabriel Izgi",
+      "category": "space-abstract",
+      "secondaryCategories": [
+        "city"
+      ],
+      "platforms": [
+        "windows",
+        "mac"
+      ],
+      "tags": [
+        "6K",
+        "Neon",
+        "Geometry",
+        "Architecture",
+        "نئون",
+        "معماری",
+        "هندسی"
+      ],
+      "descriptionFa": "زاویه دید خلاقانه از راه‌پله مارپیچ مدرن با خطوط نورانی گرم و کنتراست چشم‌نواز.",
+      "accent": "#ff6f1f",
+      "width": 6016,
+      "height": 4000,
+      "resolution": "6016×4000",
+      "resBadge": "6K Retina",
+      "aspect": "3:2 · Retina",
+      "sizeMB": 3.81,
+      "source": "curated"
+    },
+    {
       "id": "peter-john-maridable-c2a4rgapd8s-unsplash",
       "file": "peter-john-maridable-C2a4RGapd8s-unsplash.jpg",
       "src": "assets/wallpapers/peter-john-maridable-C2a4RGapd8s-unsplash.jpg",
@@ -386,6 +524,40 @@
       "resBadge": "5K Retina",
       "aspect": "3:2 · Retina",
       "sizeMB": 1.26,
+      "source": "curated"
+    },
+    {
+      "id": "geranimo-bkhetedv1wm-unsplash",
+      "file": "geranimo-bKhETeDV1WM-unsplash.jpg",
+      "src": "assets/wallpapers/geranimo-bKhETeDV1WM-unsplash.jpg",
+      "thumb": "assets/wallpapers/geranimo-bKhETeDV1WM-unsplash.jpg",
+      "titleFa": "پرتره سنجاب قرمز روی پس‌زمینه مشکی",
+      "titleEn": "Red Squirrel Dark Portrait",
+      "photographer": "Geranimo",
+      "category": "dark-amoled",
+      "secondaryCategories": [
+        "nature"
+      ],
+      "platforms": [
+        "mac",
+        "windows"
+      ],
+      "tags": [
+        "5.2K",
+        "Wildlife",
+        "Dark",
+        "Portrait",
+        "حیات‌وحش",
+        "تاریک"
+      ],
+      "descriptionFa": "پرتره دقیق و دوست‌داشتنی از سنجاب با پس‌زمینه کاملاً تیره؛ مناسب آیکون‌های سمت چپ یا راست دسکتاپ.",
+      "accent": "#c86d2f",
+      "width": 5197,
+      "height": 3465,
+      "resolution": "5197×3465",
+      "resBadge": "5K Retina",
+      "aspect": "3:2 · Retina",
+      "sizeMB": 1.02,
       "source": "curated"
     },
     {
