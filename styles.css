@@ -975,6 +975,42 @@ article[id] {
 /* =========================================================
    بخش ۱: هیرو (Apple Editorial + ROG Precision HUD + Motion Video)
    ========================================================= */
+/* پس‌زمینه تمام‌صفحه اودین هنگام لود سایت (بدون برش و قابل مشاهده در اسکرول تا پایان لود) */
+.hero-loading-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(circle at 50% 48%, rgba(22, 208, 186, 0.10), transparent 64%),
+    #07090a url("assets/valhalla-hero-bg.jpeg") center center / min(84vh, 92vw) no-repeat;
+  opacity: 0.44;
+  filter: saturate(0.92) contrast(1.06);
+  transition: opacity 0.85s ease, visibility 0.85s ease;
+}
+
+body.is-hero-loaded .hero-loading-backdrop {
+  opacity: 0;
+  visibility: hidden;
+}
+
+.navbar,
+main,
+.footer {
+  position: relative;
+  z-index: 1;
+}
+
+body:not(.is-hero-loaded) .hero {
+  background-color: transparent;
+}
+
+body:not(.is-hero-loaded) .section-alt {
+  background-color: rgba(17, 19, 20, 0.76);
+  -webkit-backdrop-filter: blur(4px);
+  backdrop-filter: blur(4px);
+}
+
 .hero {
   position: relative;
   isolation: isolate;
@@ -983,6 +1019,7 @@ article[id] {
   text-align: center;
   border-bottom: 1px solid var(--border);
   background-color: var(--bg-deep);
+  transition: background-color 0.85s ease;
 }
 
 .hero-video {
@@ -992,9 +1029,14 @@ article[id] {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  opacity: 0.34;
+  opacity: 0;
   filter: saturate(0.85) contrast(1.08) brightness(0.82);
   pointer-events: none;
+  transition: opacity 0.9s ease;
+}
+
+body.is-hero-loaded .hero-video {
+  opacity: 0.34;
 }
 
 .hero-video-scrim {
@@ -4484,8 +4526,8 @@ article[id] {
   inset: 0;
   z-index: 1;
   background:
-    linear-gradient(180deg, rgba(9, 11, 13, 0.68) 0%, rgba(9, 11, 13, 0.14) 36%, rgba(9, 11, 13, 0.35) 62%, rgba(9, 11, 13, 0.94) 100%),
-    radial-gradient(circle at 80% 25%, rgba(22, 208, 186, 0.12), transparent 50%);
+    linear-gradient(180deg, rgba(8, 10, 12, 0.28) 0%, transparent 24%, transparent 46%, rgba(8, 10, 12, 0.72) 72%, rgba(8, 10, 12, 0.97) 100%),
+    radial-gradient(circle at 80% 25%, rgba(22, 208, 186, 0.10), transparent 52%);
   pointer-events: none;
 }
 
@@ -4497,18 +4539,21 @@ article[id] {
   align-items: center;
   justify-content: space-between;
   gap: 12px;
-  padding: 20px 24px 0;
+  padding: 18px 24px 0;
 }
 
 .ava-genre-badge {
-  background: rgba(12, 15, 17, 0.76);
-  border-color: rgba(253, 254, 254, 0.22);
-  backdrop-filter: blur(14px);
-  color: var(--text);
-  transition: border-color 0.22s ease, transform 0.22s ease;
+  background: rgba(10, 12, 14, 0.22);
+  border-color: rgba(253, 254, 254, 0.16);
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+  color: rgba(253, 254, 254, 0.94);
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.75);
+  transition: border-color 0.22s ease, background 0.22s ease, transform 0.22s ease;
 }
 
 a.ava-genre-badge:hover {
+  background: rgba(16, 22, 24, 0.42);
   border-color: var(--accent);
   color: var(--accent-bright);
   transform: translateY(-1px);
@@ -4571,9 +4616,10 @@ a.ava-genre-badge:hover {
 .ava-nav-btn {
   width: 34px;
   height: 34px;
-  border: 1px solid rgba(253, 254, 254, 0.22);
-  background: rgba(14, 17, 19, 0.68);
-  backdrop-filter: blur(12px);
+  border: 1px solid rgba(253, 254, 254, 0.18);
+  background: rgba(10, 12, 14, 0.24);
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
   color: var(--text);
   font-size: 1.15rem;
   line-height: 1;
@@ -4587,27 +4633,23 @@ a.ava-genre-badge:hover {
   background: rgba(22, 208, 186, 0.22);
 }
 
+/* لایه متنی شفاف ادغام‌شده مستقیم روی گرادیانت پایین بنر بدون کادر اضافی */
 .ava-glass-overlay {
   position: relative;
   z-index: 3;
-  margin: auto 18px 18px;
-  padding: 22px 24px;
-  border-radius: 18px;
-  background: linear-gradient(135deg, rgba(14, 17, 19, 0.72), rgba(18, 23, 25, 0.56));
-  border: 1px solid rgba(253, 254, 254, 0.15);
-  backdrop-filter: blur(22px) saturate(145%);
-  -webkit-backdrop-filter: blur(22px) saturate(145%);
+  margin: auto 0 0;
+  padding: 64px 28px 24px;
+  background: linear-gradient(180deg, transparent 0%, rgba(10, 12, 14, 0.56) 44%, rgba(10, 12, 14, 0.92) 100%);
   display: grid;
-  grid-template-columns: 1.2fr 0.8fr;
-  gap: 22px;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 20px;
   align-items: end;
-  box-shadow: 0 18px 46px rgba(0, 0, 0, 0.48), inset 0 1px 0 rgba(253, 254, 254, 0.14);
 }
 
 .ava-overlay-main {
   display: flex;
   flex-direction: column;
-  gap: 8px;
+  gap: 6px;
 }
 
 .ava-brand-kicker {
@@ -4615,45 +4657,64 @@ a.ava-genre-badge:hover {
   font-weight: 700;
   color: var(--accent-bright);
   letter-spacing: 0.04em;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.85);
 }
 
 .ava-overlay-main h3 {
   margin: 0;
-  font-size: clamp(1.18rem, 2.1vw, 1.56rem);
+  font-size: clamp(1.16rem, 2vw, 1.5rem);
   line-height: 1.4;
+  text-shadow: 0 2px 14px rgba(0, 0, 0, 0.9);
 }
 
 .ava-overlay-main p {
   margin: 0;
-  font-size: 0.91rem;
-  line-height: 1.8;
-  color: rgba(253, 254, 254, 0.84);
+  font-size: 0.89rem;
+  line-height: 1.75;
+  color: rgba(253, 254, 254, 0.86);
+  text-shadow: 0 1px 10px rgba(0, 0, 0, 0.9);
 }
 
 .ava-overlay-side {
   display: flex;
   flex-direction: column;
   align-items: flex-end;
-  gap: 14px;
+  gap: 12px;
 }
 
 .ava-device-badges {
   display: flex;
   flex-wrap: wrap;
   justify-content: flex-end;
-  gap: 7px;
+  gap: 8px;
   direction: ltr;
 }
 
-.ava-device-badges span {
-  font-family: "Inter", sans-serif;
-  font-size: 0.74rem;
-  font-weight: 600;
-  padding: 5px 10px;
-  border-radius: 8px;
-  background: rgba(253, 254, 254, 0.08);
+.ava-os-icon {
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(253, 254, 254, 0.07);
   border: 1px solid rgba(253, 254, 254, 0.16);
-  color: #fdfefe;
+  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(12px);
+  color: rgba(253, 254, 254, 0.90);
+  transition: border-color 0.22s ease, color 0.22s ease, transform 0.22s ease, background 0.22s ease;
+}
+
+.ava-os-icon svg {
+  width: 18px;
+  height: 18px;
+}
+
+.ava-os-icon:hover {
+  border-color: var(--accent);
+  color: var(--accent-bright);
+  background: rgba(22, 208, 186, 0.14);
+  transform: translateY(-2px);
 }
 
 .ava-cta-group {
@@ -4676,8 +4737,8 @@ a.ava-genre-badge:hover {
 
   .ava-glass-overlay {
     grid-template-columns: 1fr;
-    gap: 16px;
-    padding: 18px;
+    gap: 14px;
+    padding: 46px 20px 20px;
   }
 
   .ava-overlay-side {
@@ -4700,8 +4761,8 @@ a.ava-genre-badge:hover {
   }
 
   .ava-glass-overlay {
-    margin: 90px 10px 10px;
-    padding: 16px;
+    margin: auto 0 0;
+    padding: 42px 16px 16px;
   }
 }
 

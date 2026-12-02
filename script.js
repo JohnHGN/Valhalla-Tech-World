@@ -1841,8 +1841,37 @@ async function initAvaMovieBillboard() {
   }
 }
 
+/* ---------- مدیریت تصویر تمام‌صفحه اودین هنگام لود و بازگشت خودکار پس از لود ویدیو ---------- */
+function initHeroLoadingBackdrop() {
+  const heroVideo = document.getElementById("hero-video");
+  if (!heroVideo) {
+    document.body.classList.add("is-hero-loaded");
+    return;
+  }
+
+  let finished = false;
+  const markLoaded = () => {
+    if (finished) return;
+    finished = true;
+    document.body.classList.add("is-hero-loaded");
+  };
+
+  if (heroVideo.readyState >= 3) {
+    markLoaded();
+    return;
+  }
+
+  ["playing", "canplaythrough", "canplay"].forEach((evt) => {
+    heroVideo.addEventListener(evt, markLoaded, { once: true });
+  });
+
+  heroVideo.addEventListener("error", () => setTimeout(markLoaded, 1200), { once: true });
+  setTimeout(markLoaded, 9000);
+}
+
 /* ---------- راه‌اندازی اولیه ---------- */
 function initValhallaApp() {
+  initHeroLoadingBackdrop();
   syncPodcastPlayerTheme();
   initArtbooksGallery();
   initFarsisazShowcase();
