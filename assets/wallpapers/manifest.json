@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-02T14:10:10.920820+00:00",
-  "total": 13,
+  "generatedAt": "2026-12-02T14:24:33.688318+00:00",
+  "total": 19,
   "items": [
     {
       "id": "philipp-dusel-mlf7yjh4cne-unsplash",
@@ -111,6 +111,41 @@
       "source": "curated"
     },
     {
+      "id": "jan-vlacuha-7cslfi5mwoa-unsplash",
+      "file": "jan-vlacuha-7cSLfi5mWOA-unsplash.jpg",
+      "src": "assets/wallpapers/jan-vlacuha-7cSLfi5mWOA-unsplash.jpg",
+      "thumb": "assets/wallpapers/jan-vlacuha-7cSLfi5mWOA-unsplash.jpg",
+      "titleFa": "مک‌بوک پرو در تاریکی با درخشش امبر",
+      "titleEn": "MacBook Amber Shadow",
+      "photographer": "Jan Vlacuha",
+      "category": "dark-amoled",
+      "secondaryCategories": [
+        "mac-minimal"
+      ],
+      "platforms": [
+        "mac",
+        "windows"
+      ],
+      "tags": [
+        "6K",
+        "AMOLED",
+        "MacBook",
+        "Setup",
+        "مک‌بوک",
+        "تاریک",
+        "مینیمال"
+      ],
+      "descriptionFa": "ثبت مینیمال مک‌بوک پرو در تاریکی مطلق با بازتاب نور نارنجی صفحه؛ بی‌نظیر برای ستاپ‌های تاریک.",
+      "accent": "#e57a3c",
+      "width": 6000,
+      "height": 4000,
+      "resolution": "6000×4000",
+      "resBadge": "6K Retina",
+      "aspect": "3:2 · Retina",
+      "sizeMB": 0.94,
+      "source": "curated"
+    },
+    {
       "id": "michal-kubalczyk-wecngmat-ky-unsplash",
       "file": "michal-kubalczyk-WecngmAT-KY-unsplash.jpg",
       "src": "assets/wallpapers/michal-kubalczyk-WecngmAT-KY-unsplash.jpg",
@@ -215,6 +250,107 @@
       "resBadge": "5K Retina",
       "aspect": "3:2 · Retina",
       "sizeMB": 2.54,
+      "source": "curated"
+    },
+    {
+      "id": "kalen-emsley-bkci-8qcdvq-unsplash",
+      "file": "kalen-emsley-Bkci_8qcdvQ-unsplash.jpg",
+      "src": "assets/wallpapers/kalen-emsley-Bkci_8qcdvQ-unsplash.jpg",
+      "thumb": "assets/wallpapers/kalen-emsley-Bkci_8qcdvQ-unsplash.jpg",
+      "titleFa": "دره باشکوه قله‌های برفی و جنگل کاج",
+      "titleEn": "Alpine Valley & Pine Peaks",
+      "photographer": "Kalen Emsley",
+      "category": "nature",
+      "secondaryCategories": [],
+      "platforms": [
+        "mac",
+        "windows"
+      ],
+      "tags": [
+        "5.7K",
+        "Mountains",
+        "Snow",
+        "Pine",
+        "کوهستان",
+        "برفی",
+        "طبیعت"
+      ],
+      "descriptionFa": "چشم‌انداز وسیع از دره یخچالی، قله‌های برف‌گیر و درختان همیشه سبز با رنگ‌های طبیعی زنده.",
+      "accent": "#4c89b5",
+      "width": 5760,
+      "height": 3840,
+      "resolution": "5760×3840",
+      "resBadge": "5K Retina",
+      "aspect": "3:2 · Retina",
+      "sizeMB": 3.81,
+      "source": "curated"
+    },
+    {
+      "id": "jon-flobrant-yd1uvthzwg4-unsplash",
+      "file": "jon-flobrant-YD1uvthZwg4-unsplash.jpg",
+      "src": "assets/wallpapers/jon-flobrant-YD1uvthZwg4-unsplash.jpg",
+      "thumb": "assets/wallpapers/jon-flobrant-YD1uvthZwg4-unsplash.jpg",
+      "titleFa": "جاده مینیمال در دشت برفی ایسلند",
+      "titleEn": "Minimal Snowy Road Iceland",
+      "photographer": "Jon Flobrant",
+      "category": "mac-minimal",
+      "secondaryCategories": [
+        "nature"
+      ],
+      "platforms": [
+        "mac",
+        "windows"
+      ],
+      "tags": [
+        "5.2K",
+        "Minimal",
+        "Snow",
+        "Iceland",
+        "برف",
+        "مینیمال",
+        "جاده"
+      ],
+      "descriptionFa": "کادر روشن و فوق‌العاده تمیز از جاده‌ای پیچ‌درپیچ در میان برف‌های سفید ایسلند؛ مناسب دسکتاپ‌های خلوت.",
+      "accent": "#dbe3ea",
+      "width": 5226,
+      "height": 3648,
+      "resolution": "5226×3648",
+      "resBadge": "5K Retina",
+      "aspect": "3:2 · Retina",
+      "sizeMB": 4.23,
+      "source": "curated"
+    },
+    {
+      "id": "huzaifa-tariq-hyymuer1qny-unsplash",
+      "file": "huzaifa-tariq-hYymUER1qnY-unsplash.jpg",
+      "src": "assets/wallpapers/huzaifa-tariq-hYymUER1qnY-unsplash.jpg",
+      "thumb": "assets/wallpapers/huzaifa-tariq-hYymUER1qnY-unsplash.jpg",
+      "titleFa": "میز کار دنج با مک‌بوک و نور چراغ مطالعه",
+      "titleEn": "Cozy Minimal MacBook Desk",
+      "photographer": "Huzaifa Tariq",
+      "category": "mac-minimal",
+      "secondaryCategories": [],
+      "platforms": [
+        "mac",
+        "windows"
+      ],
+      "tags": [
+        "6K",
+        "Desk",
+        "MacBook",
+        "Minimal",
+        "Cozy",
+        "میزکار",
+        "مک"
+      ],
+      "descriptionFa": "فضای کاری گرم و منظم همراه با مک‌بوک، آیپد، هوم‌پاد مینی و کتاب‌های مرتب.",
+      "accent": "#d7a95f",
+      "width": 6000,
+      "height": 4000,
+      "resolution": "6000×4000",
+      "resBadge": "6K Retina",
+      "aspect": "3:2 · Retina",
+      "sizeMB": 1.82,
       "source": "curated"
     },
     {
@@ -352,6 +488,41 @@
       "source": "curated"
     },
     {
+      "id": "jatin-saini-t6k6cfcyda8-unsplash",
+      "file": "jatin-saini-t6K6cfcYDa8-unsplash.jpg",
+      "src": "assets/wallpapers/jatin-saini-t6K6cfcYDa8-unsplash.jpg",
+      "thumb": "assets/wallpapers/jatin-saini-t6K6cfcYDa8-unsplash.jpg",
+      "titleFa": "تندیس بودا در باغ سرسبز ذن",
+      "titleEn": "Zen Garden Buddha Statue",
+      "photographer": "Jatin Saini",
+      "category": "city",
+      "secondaryCategories": [
+        "nature"
+      ],
+      "platforms": [
+        "mac",
+        "windows"
+      ],
+      "tags": [
+        "6K",
+        "Zen",
+        "Garden",
+        "Architecture",
+        "ذن",
+        "باغ",
+        "آرامش"
+      ],
+      "descriptionFa": "معماری آرامش‌بخش و تقارن تندیس سنگی تیره در میان گیاهان سرسبز.",
+      "accent": "#6fa34d",
+      "width": 6000,
+      "height": 4000,
+      "resolution": "6000×4000",
+      "resBadge": "6K Retina",
+      "aspect": "3:2 · Retina",
+      "sizeMB": 4.36,
+      "source": "curated"
+    },
+    {
       "id": "massimo-virgilio-6opml5-7aee-unsplash",
       "file": "massimo-virgilio-6opmL5-7AEE-unsplash.jpg",
       "src": "assets/wallpapers/massimo-virgilio-6opmL5-7AEE-unsplash.jpg",
@@ -384,6 +555,41 @@
       "resBadge": "5K Retina",
       "aspect": "3:2 · Retina",
       "sizeMB": 5.19,
+      "source": "curated"
+    },
+    {
+      "id": "jack-anstey-xvoyx7l9ocy-unsplash",
+      "file": "jack-anstey-XVoyX7l9ocY-unsplash.jpg",
+      "src": "assets/wallpapers/jack-anstey-XVoyX7l9ocY-unsplash.jpg",
+      "thumb": "assets/wallpapers/jack-anstey-XVoyX7l9ocY-unsplash.jpg",
+      "titleFa": "قطار بخار روی پل سنگی ارتفاعات اسکاتلند",
+      "titleEn": "Glenfinnan Viaduct Steam Train",
+      "photographer": "Jack Anstey",
+      "category": "nature",
+      "secondaryCategories": [
+        "city"
+      ],
+      "platforms": [
+        "mac",
+        "windows"
+      ],
+      "tags": [
+        "3.7K",
+        "Scotland",
+        "Train",
+        "Green",
+        "قطار",
+        "اسکاتلند",
+        "طبیعت"
+      ],
+      "descriptionFa": "عبور کلاسیک قطار بخار از روی پل طاق‌دار گلنفینان در دل تپه‌های سبز اسکاتلند.",
+      "accent": "#5f8c3c",
+      "width": 3727,
+      "height": 2383,
+      "resolution": "3727×2383",
+      "resBadge": "4K UHD",
+      "aspect": "3:2 · Retina",
+      "sizeMB": 1.97,
       "source": "curated"
     },
     {
