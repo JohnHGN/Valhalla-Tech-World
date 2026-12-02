@@ -440,6 +440,14 @@ function buildSearchIndex() {
     haystack: "گالری تصاویر والپیپر پس زمینه دسکتاپ مک ویندوز 4k 8k wallpaper gallery mac windows",
     inVpnView: false
   });
+
+  searchIndex.push({
+    id: "partners",
+    title: "فارسیساز · زیرنویس و فارسی‌ساز بازی‌ها (پارتنر گیمینگ)",
+    desc: "تهیه زیرنویس فارسی بازی‌های PC و پلی‌استیشن با راهنمای نصب",
+    haystack: "فارسیساز farsisaz زیرنویس بازی گیمر ویچر گاد اف وار الدن رینگ سایبرپانک پلی استیشن",
+    inVpnView: false
+  });
 }
 
 function toggleQuickSearch(forceOpen) {
@@ -1618,10 +1626,90 @@ function initSideDockSpy() {
   updateActiveDock();
 }
 
+/* ---------- شبیه‌ساز تعاملی پارتنر گیمینگ فارسیساز ---------- */
+const FARSISAZ_GAMES = {
+  gow: {
+    speaker: "KRATOS · GOD OF WAR RAGNARÖK",
+    platform: "PC · PS4 / PS5",
+    img: "assets/artbooks/01-god-of-war-ragnarok.jpg",
+    en: "\"Death can have me, when it earns me.\"",
+    fa: "«مرگ زمانی سراغ من می‌آید که لیاقتش را داشته باشد.»",
+  },
+  cyberpunk: {
+    speaker: "JOHNNY SILVERHAND · CYBERPUNK 2077",
+    platform: "PC · PS5",
+    img: "assets/artbooks/02-cyberpunk-2077.jpg",
+    en: "\"Wake the f*** up, Samurai. We have a city to burn.\"",
+    fa: "«بیدار شو سامورایی؛ یک شهر برای سوزاندن داریم.»",
+  },
+  witcher: {
+    speaker: "GERALT OF RIVIA · THE WITCHER 3",
+    platform: "PC · PS4 / PS5",
+    img: "assets/artbooks/05-the-witcher.jpg",
+    en: "\"Evil is evil. Lesser, greater, middling… it's all the same.\"",
+    fa: "«شر، شر است؛ کوچک، بزرگ یا میانه… همه‌اش یکی است.»",
+  },
+  elden: {
+    speaker: "MELINA · ELDEN RING",
+    platform: "PC · PS4 / PS5",
+    img: "assets/artbooks/03-elden-ring.jpg",
+    en: "\"I offer you an accord, Tarnished.\"",
+    fa: "«من به تو یک پیمان پیشنهاد می‌دهم، ای تارنیشد.»",
+  },
+  valhalla: {
+    speaker: "EIVOR · ASSASSIN'S CREED VALHALLA",
+    platform: "PC · PS4 / PS5",
+    img: "assets/artbooks/07-ac-valhalla.jpg",
+    en: "\"My destiny is mine to weave, Odin.\"",
+    fa: "«این من هستم که سرنوشت خودم را می‌بافم، اودین.»",
+  },
+};
+
+function initFarsisazShowcase() {
+  const screenImg = document.getElementById("fs-screen-img");
+  const speakerTag = document.getElementById("fs-speaker-tag");
+  const platformTag = document.getElementById("fs-platform-tag");
+  const quoteEn = document.getElementById("fs-quote-en");
+  const quoteFa = document.getElementById("fs-quote-fa");
+  const subBox = document.getElementById("fs-subtitle-box");
+  if (!screenImg || !subBox) return;
+
+  document.addEventListener("click", (e) => {
+    const gameTab = e.target.closest("[data-fs-game]");
+    if (gameTab) {
+      const data = FARSISAZ_GAMES[gameTab.dataset.fsGame];
+      if (!data) return;
+      document.querySelectorAll("[data-fs-game]").forEach((btn) => {
+        const active = btn === gameTab;
+        btn.classList.toggle("is-active", active);
+        btn.setAttribute("aria-selected", String(active));
+      });
+      screenImg.src = data.img;
+      if (speakerTag) speakerTag.textContent = data.speaker;
+      if (platformTag) platformTag.textContent = data.platform;
+      if (quoteEn) quoteEn.textContent = data.en;
+      if (quoteFa) quoteFa.textContent = data.fa;
+      return;
+    }
+
+    const modeBtn = e.target.closest("[data-fs-mode]");
+    if (modeBtn) {
+      const isEnOnly = modeBtn.dataset.fsMode === "en";
+      subBox.classList.toggle("is-en-only", isEnOnly);
+      document.querySelectorAll("[data-fs-mode]").forEach((btn) => {
+        const active = btn === modeBtn;
+        btn.classList.toggle("is-active", active);
+        btn.setAttribute("aria-pressed", String(active));
+      });
+    }
+  });
+}
+
 /* ---------- راه‌اندازی اولیه ---------- */
 function initValhallaApp() {
   syncPodcastPlayerTheme();
   initArtbooksGallery();
+  initFarsisazShowcase();
   updateAcademyDisplay();
   buildSearchIndex();
   initMotionEffects();
