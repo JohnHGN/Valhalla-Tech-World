@@ -1713,35 +1713,84 @@ function initFarsisazShowcase() {
   });
 }
 
-/* ---------- اسلایدر خودکار بنرهای سینمایی آوا مووی ---------- */
-const AVAMOVIE_SLIDES = [
-  { label: "اکشن و فانتزی حماسی · دوبله فارسی و زیرنویس چسبیده" },
-  { label: "سریال‌های جنایی، معمایی و نئو-نوار · آپدیت هفتگی" },
-  { label: "آثار علمی‌تخیلی و فضایی · کیفیت ۴K و ۱۰۸۰p" },
-  { label: "درام‌های تاریخی و برگزیده IMDb · نسخه کامل" },
-  { label: "انتخاب‌های سینمایی آخر هفته · تماشا در همه دستگاه‌ها" },
+/* ---------- اسلایدر خودکار بنرهای سینمایی زنده آوا مووی ---------- */
+const AVAMOVIE_FALLBACK_SLIDES = [
+  { title: "Action & Epic Blockbusters", year: "", imdb: "", genres: ["اکشن", "حماسی"], image: "assets/avamovie/slide-action.jpg", fallback: "assets/avamovie/slide-action.jpg", link: "https://avamovie.shop/" },
+  { title: "Crime & Neo-Noir Series", year: "", imdb: "", genres: ["جنایی", "معمایی"], image: "assets/avamovie/slide-thriller.jpg", fallback: "assets/avamovie/slide-thriller.jpg", link: "https://avamovie.shop/" },
+  { title: "Sci-Fi & Cosmos Originals", year: "", imdb: "", genres: ["علمی‌تخیلی", "فضایی"], image: "assets/avamovie/slide-scifi.jpg", fallback: "assets/avamovie/slide-scifi.jpg", link: "https://avamovie.shop/" },
+  { title: "Historical & Award Drama", year: "", imdb: "", genres: ["درام", "تاریخی"], image: "assets/avamovie/slide-epic.jpg", fallback: "assets/avamovie/slide-epic.jpg", link: "https://avamovie.shop/" },
+  { title: "Weekend Cinema Nights", year: "", imdb: "", genres: ["آخر هفته", "فیلم و سریال"], image: "assets/avamovie/slide-drama.jpg", fallback: "assets/avamovie/slide-drama.jpg", link: "https://avamovie.shop/" },
 ];
 
-function initAvaMovieBillboard() {
+async function initAvaMovieBillboard() {
   const billboard = document.getElementById("ava-billboard");
-  const slides = Array.from(document.querySelectorAll("[data-ava-slide]"));
-  const dots = Array.from(document.querySelectorAll("[data-ava-dot]"));
+  const slidesWrap = document.getElementById("ava-slides");
+  const dotsWrap = document.getElementById("ava-progress-dots");
   const genreLabel = document.getElementById("ava-genre-label");
-  if (!billboard || !slides.length) return;
+  const titleLink = document.getElementById("ava-live-title-link");
+  if (!billboard || !slidesWrap || !dotsWrap) return;
+
+  let activeSlidesData =
+    window.__VALHALLA_AVAMOVIE__ && Array.isArray(window.__VALHALLA_AVAMOVIE__.slides) && window.__VALHALLA_AVAMOVIE__.slides.length
+      ? window.__VALHALLA_AVAMOVIE__.slides
+      : AVAMOVIE_FALLBACK_SLIDES;
 
   let currentSlide = 0;
   let timerId = null;
 
+  function formatSlideCaption(slide) {
+    const parts = [slide.title];
+    if (slide.year) parts.push(`(${slide.year})`);
+    if (slide.imdb) parts.push(`★ ${slide.imdb} IMDb`);
+    if (Array.isArray(slide.genres) && slide.genres.length) {
+      parts.push(slide.genres.slice(0, 2).join(" · "));
+    }
+    return parts.join(" · ");
+  }
+
+  function renderSlides(data) {
+    activeSlidesData = data;
+    slidesWrap.innerHTML = data
+      .map((slide, idx) => {
+        const fb = slide.fallback || AVAMOVIE_FALLBACK_SLIDES[idx % AVAMOVIE_FALLBACK_SLIDES.length].image;
+        const safeImg = String(slide.image || fb).replace(/"/g, "&quot;");
+        const safeFb = String(fb).replace(/"/g, "&quot;");
+        const safeTitle = String(slide.title || "AvaMovie").replace(/"/g, "&quot;");
+        return `
+          <figure class="ava-slide ${idx === 0 ? "is-active" : ""}" data-ava-slide="${idx}">
+            <img src="${safeImg}" alt="${safeTitle} — آوا مووی" loading="${idx === 0 ? "eager" : "lazy"}" referrerpolicy="no-referrer" onerror="if(this.dataset.retried!=='1'){this.dataset.retried='1';this.src='${safeFb}';}" />
+          </figure>
+        `;
+      })
+      .join("");
+
+    dotsWrap.innerHTML = data
+      .map(
+        (slide, idx) =>
+          `<button type="button" class="ava-dot ${idx === 0 ? "is-active" : ""}" role="tab" aria-selected="${idx === 0}" data-ava-dot="${idx}" aria-label="${String(slide.title || idx + 1).replace(/"/g, "&quot;")}"></button>`
+      )
+      .join("");
+
+    showSlide(0);
+  }
+
   function showSlide(nextIdx) {
-    currentSlide = (nextIdx + slides.length) % slides.length;
-    slides.forEach((el, idx) => el.classList.toggle("is-active", idx === currentSlide));
-    dots.forEach((dot, idx) => {
+    const slideEls = slidesWrap.querySelectorAll("[data-ava-slide]");
+    const dotEls = dotsWrap.querySelectorAll("[data-ava-dot]");
+    if (!slideEls.length) return;
+
+    currentSlide = (nextIdx + slideEls.length) % slideEls.length;
+    slideEls.forEach((el, idx) => el.classList.toggle("is-active", idx === currentSlide));
+    dotEls.forEach((dot, idx) => {
       const active = idx === currentSlide;
       dot.classList.toggle("is-active", active);
       dot.setAttribute("aria-selected", String(active));
     });
-    if (genreLabel && AVAMOVIE_SLIDES[currentSlide]) {
-      genreLabel.textContent = AVAMOVIE_SLIDES[currentSlide].label;
+
+    const cur = activeSlidesData[currentSlide];
+    if (cur) {
+      if (genreLabel) genreLabel.textContent = formatSlideCaption(cur);
+      if (titleLink) titleLink.href = cur.link || "https://avamovie.shop/";
     }
   }
 
@@ -1750,11 +1799,11 @@ function initAvaMovieBillboard() {
     timerId = setInterval(() => showSlide(currentSlide + 1), 5000);
   }
 
-  dots.forEach((dot) => {
-    dot.addEventListener("click", () => {
-      showSlide(Number(dot.dataset.avaDot));
-      startAuto();
-    });
+  dotsWrap.addEventListener("click", (e) => {
+    const dot = e.target.closest("[data-ava-dot]");
+    if (!dot) return;
+    showSlide(Number(dot.dataset.avaDot));
+    startAuto();
   });
 
   document.getElementById("ava-prev-btn")?.addEventListener("click", () => {
@@ -1769,7 +1818,27 @@ function initAvaMovieBillboard() {
 
   billboard.addEventListener("mouseenter", () => clearInterval(timerId));
   billboard.addEventListener("mouseleave", startAuto);
+
+  renderSlides(activeSlidesData);
   startAuto();
+
+  if (location.protocol !== "file:") {
+    try {
+      const res = await fetch(`assets/avamovie/live-banners.json?ts=${Date.now()}`, { cache: "no-store" });
+      if (res.ok) {
+        const payload = await res.json();
+        if (Array.isArray(payload.slides) && payload.slides.length) {
+          const sameFirst = payload.slides[0]?.image === activeSlidesData[0]?.image && payload.slides.length === activeSlidesData.length;
+          if (!sameFirst) {
+            renderSlides(payload.slides);
+            startAuto();
+          }
+        }
+      }
+    } catch {
+      // Keep preloaded slides cleanly
+    }
+  }
 }
 
 /* ---------- راه‌اندازی اولیه ---------- */

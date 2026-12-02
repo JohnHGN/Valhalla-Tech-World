@@ -19,8 +19,9 @@
     <link rel="icon" href="assets/brand/favicon-dark-512.png?v=20261129" type="image/png" media="(prefers-color-scheme: dark)" />
     <link rel="icon" href="assets/brand/favicon-light-512.png?v=20261129" type="image/png" media="(prefers-color-scheme: light)" />
     <link rel="apple-touch-icon" href="assets/brand/favicon-dark-512.png?v=20261129" />
-    <link rel="stylesheet" href="styles.css?v=20261202-ava-v1" />
-    <script src="script.js?v=20261202-ava-v1" defer></script>
+    <link rel="stylesheet" href="styles.css?v=20261202-ava-v2" />
+    <script src="assets/avamovie/live-banners.js?v=20261202-ava-v2" defer></script>
+    <script src="script.js?v=20261202-ava-v2" defer></script>
   </head>
   <body>
     <!-- فیلتر انکسار شیشه مایع (Liquid Glass Refraction) -->
@@ -960,22 +961,30 @@
 
               <div class="ava-billboard-vignette" aria-hidden="true"></div>
 
-              <!-- نوار بالایی بنر: برچسب ژانر زنده و نشانگر سوییچ خودکار -->
+              <!-- نوار بالایی بنر: عنوان زنده فیلم/سریال از سایت آوا مووی و کنترل‌های اسلاید -->
               <div class="ava-billboard-top">
                 <div class="ava-live-genre">
-                  <span class="spotlight-badge ava-genre-badge">
+                  <a
+                    class="spotlight-badge ava-genre-badge"
+                    id="ava-live-title-link"
+                    href="https://avamovie.shop/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    title="مشاهده در سایت آوا مووی"
+                  >
                     <span class="nav-status-dot" aria-hidden="true"></span>
-                    <span id="ava-genre-label">اکشن و فانتزی حماسی · دوبله و زیرنویس چسبیده</span>
-                  </span>
+                    <span id="ava-genre-label">Practical Magic 2 · ★ 5.9 IMDb · درام، فانتزی</span>
+                    <span aria-hidden="true">↗</span>
+                  </a>
                 </div>
 
                 <div class="ava-carousel-controls">
-                  <div class="ava-progress-dots" role="tablist" aria-label="تغییر اسلاید بنر آوا مووی">
-                    <button type="button" class="ava-dot is-active" role="tab" aria-selected="true" data-ava-dot="0" aria-label="بنر ۱: اکشن و حماسی"></button>
-                    <button type="button" class="ava-dot" role="tab" aria-selected="false" data-ava-dot="1" aria-label="بنر ۲: جنایی و معمایی"></button>
-                    <button type="button" class="ava-dot" role="tab" aria-selected="false" data-ava-dot="2" aria-label="بنر ۳: علمی‌تخیلی"></button>
-                    <button type="button" class="ava-dot" role="tab" aria-selected="false" data-ava-dot="3" aria-label="بنر ۴: درام و تاریخی"></button>
-                    <button type="button" class="ava-dot" role="tab" aria-selected="false" data-ava-dot="4" aria-label="بنر ۵: سینمای آخر هفته"></button>
+                  <div class="ava-progress-dots" id="ava-progress-dots" role="tablist" aria-label="تغییر اسلاید بنر آوا مووی">
+                    <button type="button" class="ava-dot is-active" role="tab" aria-selected="true" data-ava-dot="0" aria-label="بنر ۱"></button>
+                    <button type="button" class="ava-dot" role="tab" aria-selected="false" data-ava-dot="1" aria-label="بنر ۲"></button>
+                    <button type="button" class="ava-dot" role="tab" aria-selected="false" data-ava-dot="2" aria-label="بنر ۳"></button>
+                    <button type="button" class="ava-dot" role="tab" aria-selected="false" data-ava-dot="3" aria-label="بنر ۴"></button>
+                    <button type="button" class="ava-dot" role="tab" aria-selected="false" data-ava-dot="4" aria-label="بنر ۵"></button>
                   </div>
 
                   <div class="ava-arrow-group">

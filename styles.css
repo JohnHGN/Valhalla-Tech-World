@@ -4501,9 +4501,17 @@ article[id] {
 }
 
 .ava-genre-badge {
-  background: rgba(12, 15, 17, 0.72);
-  border-color: rgba(253, 254, 254, 0.18);
+  background: rgba(12, 15, 17, 0.76);
+  border-color: rgba(253, 254, 254, 0.22);
   backdrop-filter: blur(14px);
+  color: var(--text);
+  transition: border-color 0.22s ease, transform 0.22s ease;
+}
+
+a.ava-genre-badge:hover {
+  border-color: var(--accent);
+  color: var(--accent-bright);
+  transform: translateY(-1px);
 }
 
 .ava-carousel-controls {
