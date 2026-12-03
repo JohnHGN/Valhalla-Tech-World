@@ -442,6 +442,14 @@ function buildSearchIndex() {
   });
 
   searchIndex.push({
+    id: "valhalla-pet",
+    title: "دستیار هوشمند دسکتاپ والهالا (macOS و Windows)",
+    desc: "رابط Liquid Glass، اسکین ۳بعدی زنده، OCR/Vision، ضبط WAV و کنترل سیستم‌عامل",
+    haystack: "دستیار هوشمند دسکتاپ ربات valhalla pet مک ویندوز liquid glass ocr textsniper vision wav تایمر کلیپ بورد اسکین",
+    inVpnView: false
+  });
+
+  searchIndex.push({
     id: "partners",
     title: "فارسیساز · زیرنویس و فارسی‌ساز بازی‌ها (پارتنر گیمینگ)",
     desc: "تهیه زیرنویس فارسی بازی‌های PC و پلی‌استیشن با راهنمای نصب",
@@ -1841,6 +1849,155 @@ async function initAvaMovieBillboard() {
   }
 }
 
+/* ---------- کاوشگر تعاملی قابلیت‌های دستیار هوشمند دسکتاپ (Valhalla Pet) ---------- */
+const VALHALLA_PET_FEATURES = {
+  "desktop-ui": [
+    {
+      icon: "💻",
+      title: "پشتیبانی بومی macOS و Windows",
+      desc: "ساخته‌شده با هسته سبک Tauri و Rust؛ همراه با فعال‌سازی لایسنس اختصاصی و قابلیت اجرای خودکار هم‌زمان با روشن شدن سیستم.",
+    },
+    {
+      icon: "📌",
+      title: "حالت روی همه پنجره‌ها (Pin) و مقیاس ۴۵٪–۲۰۰٪",
+      desc: "جابه‌جایی آزاد روی کل صفحه، قفل شدن روی پنجره‌های دیگر و تغییر اندازه دقیق از ۴۵ تا ۲۰۰ درصد همراه با رهگیری هوشمند ماوس با حرکت سر.",
+    },
+    {
+      icon: "🫧",
+      title: "رابط کاربری Apple Liquid Glass بازشونده",
+      desc: "کپسول مینیمال دو دکمه‌ایِ بازشونده با امکان شخصی‌سازی زنده رنگ تم، رنگ قلم و تنظیم شدت شفافیت شیشه متناسب با والپیپر شما.",
+    },
+    {
+      icon: "🎭",
+      title: "گفت‌وگوی دوزبانه با ۶ لحن شخصیتی",
+      desc: "پشتیبانی کامل از فارسی و انگلیسی با ۶ لحن متنوع: دوستانه، رسمی، ادبی، مسخره‌بازی (طنز)، رباتیک و باستانی (جنگجوی وایکینگی).",
+    },
+  ],
+  "vision-voice": [
+    {
+      icon: "👁️",
+      title: "تحلیل هوشمند صفحه نمایش (Vision AI)",
+      desc: "مشاهده و تحلیل فوری محیط بازشده روی صفحه، تشخیص خطاها، توضیح کد یا پنجره فعلی و ارائه راهنمای گام‌به‌گام.",
+    },
+    {
+      icon: "🔤",
+      title: "فناوری استخراج متن OCR و TextSniper",
+      desc: "خواندن و استخراج دقیق متن از تصاویر، فیلم‌ها، اسلایدها و بخش‌های غیرقابل کپی صفحه بدون نیاز به تایپ مجدد.",
+    },
+    {
+      icon: "🎙️",
+      title: "فرمان صوتی و ضبط واقعی فایل صوتی (WAV)",
+      desc: "ارسال دستور صوتی مستقیم و همچنین ضبط واقعی صدای میکروفون با کیفیت استاندارد WAV و ذخیره روی دسکتاپ.",
+    },
+    {
+      icon: "📸",
+      title: "اسکرین‌شات، اسکرین‌رکورد و دوربین",
+      desc: "ثبت آنی اسکرین‌شات روی دسکتاپ، اجرای ابزار بومی ضبط فیلم از صفحه نمایش و دسترسی سریع به عکس‌برداری وب‌کم.",
+    },
+  ],
+  "os-media": [
+    {
+      icon: "🚀",
+      title: "مدیریت برنامه‌ها، پوشه‌ها و سرچ وب",
+      desc: "باز یا بسته کردن تکی یا یک‌جای برنامه‌های سیستم، گشودن سریع پوشه‌ها (Downloads، Desktop و …) و جست‌وجو مستقیم در مرورگر.",
+    },
+    {
+      icon: "🎵",
+      title: "کنترل مدیا و حالت تمرکز (Focus Mode)",
+      desc: "پخش/توقف موسیقی و ویدیو، تغییر و قطع صدای سیستم و روشن یا خاموش کردن حالت عدم مزاحمت (Focus) با یک دستور.",
+    },
+    {
+      icon: "🔥",
+      title: "پایش سخت‌افزار و واکنش به فشار سیستم",
+      desc: "بررسی لحظه‌ای مصرف CPU، RAM و دما؛ با واکنش زنده نمایشی ربات (انیمیشن آتش و زانو زدن) هنگام داغ شدن یا فشار بالای سیستم.",
+    },
+    {
+      icon: "🌤️",
+      title: "هواشناسی زنده و دستورات هوشمند",
+      desc: "گزارش دمای لحظه‌ای، رطوبت و وضعیت باد برای موقعیت فعلی یا هر شهر دلخواه مستقیماً از داخل کپسول دستیار.",
+    },
+  ],
+  "orbs-tools": [
+    {
+      icon: "📤",
+      title: "گوی اشتراک‌گذاری سریع Drag & Drop",
+      desc: "کشیدن و رها کردن فایل روی گوی شناور بالای سر ربات برای اشتراک‌گذاری آنی و باز شدن پنل ارسال بومی سیستم‌عامل.",
+    },
+    {
+      icon: "📦",
+      title: "صندوق موقت ۳ دقیقه‌ای (03:00 Vault)",
+      desc: "رها کردن فایل‌ها داخل صندوق زمان‌دار ۳ دقیقه‌ای بالای سر ربات برای نگهداری موقت و جابه‌جایی سریع میان برنامه‌ها.",
+    },
+    {
+      icon: "📋",
+      title: "کشوی ۵ کپی اخیر کلیپ‌بورد با دابل‌کلیک",
+      desc: "نگهداری خودکار ۵ مورد آخر کپی‌شده در حافظه و بازگردانی یا جای‌گذاری سریع هرکدام تنها با یک دابل‌کلیک.",
+    },
+    {
+      icon: "⏳",
+      title: "تایمر، ریماندر زنده و بنر شمارش تولد (🎂)",
+      desc: "تنظیم یادآور و تایمر شمارش معکوس زنده بالای دسکتاپ به‌همراه بنر هوشمند شمارش معکوس تاریخ تولد کاربر.",
+    },
+  ],
+  "skins-anims": [
+    {
+      icon: "🛡️",
+      title: "اسکین ۱: نگهبان سایبری والهالا",
+      desc: "مجهز به چرخش نیزه گونگنیر، چهره ترمینال کدنویسی هولوگرافیک، گوی انرژی مذاب (Power Surge)، رعد و برق، لیزر چشمی و رقص وایکینگی.",
+    },
+    {
+      icon: "🤖",
+      title: "اسکین ۲: ربات جنگجو با گشت‌زنی دسکتاپ",
+      desc: "راه رفتن و گشت‌زنی خودکار در طول صفحه نمایش با توقف در لبه‌ها و تعامل هوشمند با کلیک‌های شما.",
+    },
+    {
+      icon: "🕺",
+      title: "مجموعه حرکات نمایشی اسکین ۲",
+      desc: "شامل پرش نمایشی، احترام نظامی، دست تکان دادن، رقص بریک‌دنس/هیپ‌هاپ و اجرای کمبوهای رزمی روی دسکتاپ.",
+    },
+    {
+      icon: "⚡",
+      title: "تغییر آنی اسکین با یک کلیک",
+      desc: "سوئیچ لحظه‌ای میان دو مدل سه‌بعدی GLB با حفظ کامل وضعیت گفتگو، ابزارهای بالای سر و تنظیمات شیشه مایع.",
+    },
+  ],
+};
+
+function initValhallaPetShowcase() {
+  const grid = document.getElementById("pet-feature-grid");
+  const tabsWrap = document.querySelector(".pet-tabs");
+  if (!grid || !tabsWrap) return;
+
+  function renderPetFeatures(catKey) {
+    const items = VALHALLA_PET_FEATURES[catKey] || VALHALLA_PET_FEATURES["desktop-ui"];
+    grid.innerHTML = items
+      .map(
+        (item) => `
+      <div class="pet-feature-card">
+        <span class="pet-feature-icon" aria-hidden="true">${item.icon}</span>
+        <div class="pet-feature-copy">
+          <h4>${item.title}</h4>
+          <p>${item.desc}</p>
+        </div>
+      </div>`
+      )
+      .join("");
+  }
+
+  tabsWrap.addEventListener("click", (e) => {
+    const tab = e.target.closest("[data-pet-tab]");
+    if (!tab) return;
+    document.querySelectorAll("[data-pet-tab]").forEach((btn) => {
+      const active = btn === tab;
+      btn.classList.toggle("is-active", active);
+      btn.setAttribute("aria-selected", String(active));
+    });
+    renderPetFeatures(tab.dataset.petTab);
+  });
+
+  renderPetFeatures("desktop-ui");
+}
+
 /* ---------- مدیریت تصویر تمام‌صفحه اودین هنگام لود و بازگشت خودکار پس از لود ویدیو ---------- */
 function initHeroLoadingBackdrop() {
   const heroVideo = document.getElementById("hero-video");
@@ -1874,6 +2031,7 @@ function initValhallaApp() {
   initHeroLoadingBackdrop();
   syncPodcastPlayerTheme();
   initArtbooksGallery();
+  initValhallaPetShowcase();
   initFarsisazShowcase();
   initAvaMovieBillboard();
   updateAcademyDisplay();
