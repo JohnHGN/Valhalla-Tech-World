@@ -19,9 +19,9 @@
     <link rel="icon" href="assets/brand/favicon-dark-512.png?v=20261129" type="image/png" media="(prefers-color-scheme: dark)" />
     <link rel="icon" href="assets/brand/favicon-light-512.png?v=20261129" type="image/png" media="(prefers-color-scheme: light)" />
     <link rel="apple-touch-icon" href="assets/brand/favicon-dark-512.png?v=20261129" />
-    <link rel="stylesheet" href="styles.css?v=20261203-pet-v1" />
-    <script src="assets/avamovie/live-banners.js?v=20261203-pet-v1" defer></script>
-    <script src="script.js?v=20261203-pet-v1" defer></script>
+    <link rel="stylesheet" href="styles.css?v=20261203-pet-v2" />
+    <script src="assets/avamovie/live-banners.js?v=20261203-pet-v2" defer></script>
+    <script src="script.js?v=20261203-pet-v2" defer></script>
   </head>
   <body>
     <!-- فیلتر انکسار شیشه مایع (Liquid Glass Refraction) -->
@@ -703,7 +703,7 @@
             </div>
 
             <article class="valhalla-pet-showcase reveal">
-              <!-- استیج بنر معرفی و محل آماده ویدیوی محصول -->
+              <!-- استیج بنر معرفی و پخش‌کننده ویدیوی محصول -->
               <div class="pet-banner-stage" id="pet-banner-stage">
                 <img
                   src="assets/valhalla-pet-banner.jpg"
@@ -711,7 +711,16 @@
                   class="pet-banner-img"
                   loading="lazy"
                 />
-                <!-- پس از آماده شدن ویدیو، کافی است تگ video با کلاس pet-banner-video در این جایگاه قرار بگیرد -->
+                <video
+                  id="valhalla-pet-video"
+                  class="pet-banner-video"
+                  controls
+                  playsinline
+                  preload="metadata"
+                  poster="assets/valhalla-pet-banner.jpg"
+                >
+                  <source src="assets/valhalla-pet-showcase.mp4" type="video/mp4" />
+                </video>
                 <div class="pet-banner-scrim" aria-hidden="true"></div>
 
                 <div class="pet-banner-top">
@@ -720,13 +729,27 @@
                     <span>نسخه بومی macOS و Windows · دو اسکین سه‌بعدی زنده</span>
                   </span>
 
-                  <span class="spotlight-badge pet-video-soon-badge" title="ویدیوی معرفی به‌زودی منتشر می‌شود">
+                  <button
+                    type="button"
+                    class="btn btn-hud btn-hud-accent btn-sm pet-play-btn"
+                    id="pet-play-btn"
+                    aria-label="پخش ویدیوی معرفی دستیار هوشمند والهالا"
+                  >
                     <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                       <polygon points="6,4 20,12 6,20"/>
                     </svg>
-                    <span>ویدیوی معرفی در حال ساخت (به‌زودی)</span>
-                  </span>
+                    <span>پخش ویدیوی نمایشی</span>
+                  </button>
                 </div>
+
+                <button
+                  type="button"
+                  class="btn btn-hud btn-sm pet-exit-video-btn"
+                  id="pet-exit-video-btn"
+                  aria-label="بازگشت به نمای بنر"
+                >
+                  <span>بازگشت به بنر</span>
+                </button>
 
                 <div class="pet-banner-bottom">
                   <div class="pet-bottom-copy">
@@ -776,7 +799,7 @@
                 <div class="pet-cta-bar">
                   <div class="pet-cta-note">
                     <span>✦</span>
-                    <p>ویدیوی دموی کامل قابلیت‌ها به‌زودی در همین بخش و کانال رسمی منتشر خواهد شد.</p>
+                    <p>ویدیوی پیش‌نمایش اجمالی بالا آماده پخش است؛ نسخه ویدیوی آموزش کامل قابلیت‌ها نیز به‌زودی اضافه می‌شود.</p>
                   </div>
                   <div class="pet-cta-actions">
                     <a

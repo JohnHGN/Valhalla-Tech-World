@@ -1995,6 +1995,27 @@ function initValhallaPetShowcase() {
     renderPetFeatures(tab.dataset.petTab);
   });
 
+  const stage = document.getElementById("pet-banner-stage");
+  const videoEl = document.getElementById("valhalla-pet-video");
+  const playBtn = document.getElementById("pet-play-btn");
+  const exitBtn = document.getElementById("pet-exit-video-btn");
+
+  if (stage && videoEl) {
+    playBtn?.addEventListener("click", () => {
+      stage.classList.add("is-playing");
+      videoEl.play().catch(() => {});
+    });
+
+    exitBtn?.addEventListener("click", () => {
+      videoEl.pause();
+      stage.classList.remove("is-playing");
+    });
+
+    videoEl.addEventListener("ended", () => {
+      stage.classList.remove("is-playing");
+    });
+  }
+
   renderPetFeatures("desktop-ui");
 }
 
