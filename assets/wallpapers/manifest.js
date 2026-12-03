@@ -1,6 +1,6 @@
 window.__VALHALLA_WALLPAPERS__ = {
-  "generatedAt": "2026-12-02T14:29:53.572484+00:00",
-  "total": 30,
+  "generatedAt": "2026-12-03T12:35:57.586899+00:00",
+  "total": 31,
   "items": [
     {
       "id": "alex-shuper-ywnlvmw7f4u-unsplash",
@@ -1039,6 +1039,36 @@ window.__VALHALLA_WALLPAPERS__ = {
       "aspect": "Portrait",
       "sizeMB": 2.06,
       "source": "curated"
+    },
+    {
+      "id": "valhalla-pet-banner",
+      "file": "valhalla-pet-banner.jpeg",
+      "src": "assets/wallpapers/valhalla-pet-banner.jpeg",
+      "thumb": "assets/wallpapers/valhalla-pet-banner.jpeg",
+      "titleFa": "والپیپر دسکتاپ Valhalla Pet Banner",
+      "titleEn": "Valhalla Pet Banner",
+      "photographer": "Valhalla Library",
+      "category": "nature",
+      "secondaryCategories": [],
+      "platforms": [
+        "mac",
+        "windows"
+      ],
+      "tags": [
+        "Desktop",
+        "HD",
+        "Mac",
+        "Windows"
+      ],
+      "descriptionFa": "پس‌زمینه باکیفیت بارگذاری‌شده در پوشه گالری والهالا؛ مناسب نمایشگرهای مک و ویندوز.",
+      "accent": "#16d0ba",
+      "width": 2752,
+      "height": 1536,
+      "resolution": "2752×1536",
+      "resBadge": "2752×1536",
+      "aspect": "16:9 Widescreen",
+      "sizeMB": 2.94,
+      "source": "auto-folder"
     }
   ]
 };
