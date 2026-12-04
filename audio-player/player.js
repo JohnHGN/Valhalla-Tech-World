@@ -192,12 +192,12 @@
 
           if (isPlaying) {
             const grad = ctx.createLinearGradient(0, y, 0, h);
-            grad.addColorStop(0, "#fda4af");
-            grad.addColorStop(0.45, "#e11d48");
-            grad.addColorStop(1, "#9f1239");
+            grad.addColorStop(0, "#FDFEFE");
+            grad.addColorStop(0.42, "#16D0BA");
+            grad.addColorStop(1, "#0B7E71");
             ctx.fillStyle = grad;
           } else {
-            ctx.fillStyle = "#2b2b34";
+            ctx.fillStyle = "rgba(253, 254, 254, 0.16)";
           }
 
           ctx.beginPath();
@@ -530,4 +530,18 @@
   setRangeFill(seek, 0);
   renderPodcastMenu();
   state();
+
+  window.addEventListener("message", (e) => {
+    const data = e.data;
+    if (!data || data.type !== "valhalla-theme-update" || !data.tone) return;
+    const docRoot = document.documentElement;
+    docRoot.dataset.theme = data.theme === "light" ? "light" : "dark";
+    docRoot.style.setProperty("--vp-accent", data.tone.accent);
+    docRoot.style.setProperty("--vp-accent-hover", data.tone.hover);
+    docRoot.style.setProperty("--vp-accent-bright", data.tone.bright);
+    docRoot.style.setProperty("--vp-accent-text", data.tone.accent);
+    docRoot.style.setProperty("--vp-on-accent", data.tone.onAccent);
+    docRoot.style.setProperty("--vp-accent-surface", `rgba(${data.tone.rgb}, 0.12)`);
+    docRoot.style.setProperty("--vp-accent-border", `rgba(${data.tone.rgb}, 0.36)`);
+  });
 })();
