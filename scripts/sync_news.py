@@ -367,12 +367,14 @@ def parse_feed_xml(xml_text: str, source: dict[str, Any], max_age_days: int, now
         if pub_dt > now_utc + timedelta(minutes=15):
             pub_dt = now_utc
 
-        raw_excerpt = clean_text(summary_html) or clean_text(content_html)
-        # Keep excerpt tight (max 280 chars / ~2 sentences) - never full article
-        if len(raw_excerpt) > 320:
+        desc_clean = clean_text(summary_html)
+        cont_clean = clean_text(content_html)
+        raw_excerpt = cont_clean if len(cont_clean) > len(desc_clean) + 40 else (desc_clean or cont_clean)
+        # Keep excerpt rich (3-5 lines / up to ~620 chars / ~4 sentences) while still a concise summary
+        if len(raw_excerpt) > 640:
             sentences = re.split(r"(?<=[.!?])\s+", raw_excerpt)
-            clipped = " ".join(sentences[:2]).strip()
-            raw_excerpt = clipped[:300].rsplit(" ", 1)[0] + "..." if len(clipped) > 300 else clipped
+            clipped = " ".join(sentences[:4]).strip()
+            raw_excerpt = clipped[:620].rsplit(" ", 1)[0] + "..." if len(clipped) > 620 else clipped
 
         img_url = extract_item_image(entry, [content_html, summary_html])
         canon_url = canonicalize_url(link)
@@ -577,15 +579,22 @@ def build_persian_localization(
     topic_phrase = BRAND_HINTS_FA.get(category_id, cat_label_fa)
 
     if excerpt_fa:
-        # Ensure clean sentence ending
+        # Ensure clean sentence ending and fuller 3-5 line Persian editorial context
         excerpt_fa = excerpt_fa.rstrip(" .،؛") + "."
-        summary_fa = (
-            f"{excerpt_fa} "
-            f"این گزارش در حوزهٔ {topic_phrase} توسط رسانهٔ معتبر {source_name} منتشر شده است."
-        )
+        if len(excerpt_fa) < 220:
+            summary_fa = (
+                f"{excerpt_fa} "
+                f"این گزارش در حوزهٔ {topic_phrase} توسط رسانهٔ معتبر {source_name} منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. "
+                f"برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید."
+            )
+        else:
+            summary_fa = (
+                f"{excerpt_fa} "
+                f"این گزارش در حوزهٔ {topic_phrase} توسط رسانهٔ معتبر {source_name} منتشر شده است."
+            )
     else:
         summary_fa = (
-            f"گزارش جدید {source_name} دربارهٔ «{title_fa}» در بخش {topic_phrase} منتشر شد. "
+            f"گزارش جدید {source_name} دربارهٔ «{title_fa}» در بخش {topic_phrase} منتشر شد که جنبه‌های فنی و تازه‌ترین جزئیات این رویداد را بررسی می‌کند. "
             f"برای مطالعهٔ متن کامل، تحلیل‌ها و جزئیات اصلی می‌توانید از طریق لینک مرجع اقدام کنید."
         )
 
