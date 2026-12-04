@@ -171,10 +171,12 @@
 
 .news-cover-top {
   position: absolute;
-  top: 12px;
-  right: 12px;
-  left: 12px;
+  top: 0;
+  right: 0;
+  left: 0;
   z-index: 3;
+  padding: 12px 16px 26px;
+  background: linear-gradient(180deg, rgba(8, 11, 13, 0.72) 0%, rgba(8, 11, 13, 0.30) 56%, transparent 100%);
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -187,21 +189,30 @@
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  padding: 4px 10px;
-  border-radius: var(--radius-pill);
-  font-size: 0.72rem;
-  font-weight: 700;
-  letter-spacing: 0.01em;
-  background: rgba(11, 14, 16, 0.62);
-  border: 1px solid rgba(253, 254, 254, 0.24);
-  color: #FDFEFE;
-  -webkit-backdrop-filter: blur(12px) saturate(150%);
-  backdrop-filter: blur(12px) saturate(150%);
+  padding: 0;
+  border-radius: 0;
+  font-size: 0.76rem;
+  font-weight: 800;
+  letter-spacing: 0.015em;
+  background: transparent;
+  border: none;
+  color: rgba(253, 254, 254, 0.94);
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.95), 0 1px 3px rgba(0, 0, 0, 0.9);
 }
 
 .news-cat-badge {
-  border-color: rgba(var(--accent-rgb), 0.55);
-  color: #E8FFFB;
+  color: var(--accent-bright);
+}
+
+.news-cat-badge::before {
+  content: "";
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: currentColor;
+  box-shadow: 0 0 8px currentColor;
 }
 
 /* متن عنوان ترنسپرنت ادغام‌شده مستقیم روی گرادیانت پایین کاور بدون کادر اضافی (سبک آوا مووی) */
@@ -259,9 +270,9 @@
   margin: 0;
   color: var(--text-secondary);
   font-size: 0.86rem;
-  line-height: 1.75;
+  line-height: 1.78;
   display: -webkit-box;
-  -webkit-line-clamp: 3;
+  -webkit-line-clamp: 6;
   -webkit-box-orient: vertical;
   overflow: hidden;
 }
@@ -588,7 +599,8 @@
 .news-detail-badges {
   display: flex;
   flex-wrap: wrap;
-  gap: 8px;
+  align-items: center;
+  gap: 14px;
   margin-bottom: 10px;
 }
 

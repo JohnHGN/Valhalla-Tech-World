@@ -1258,10 +1258,12 @@ body.is-hero-loaded .hero-video {
   z-index: 2;
 }
 
-/* نوار میانبر یک‌خطی HUD زیر هیرو */
+/* نوار میانبر وسط‌چین HUD زیر هیرو */
 .hero-hud-strip {
-  display: grid;
-  grid-template-columns: repeat(5, minmax(0, 1fr));
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
   gap: 10px;
   max-width: 920px;
   margin: 0 auto 28px;
@@ -1323,6 +1325,7 @@ body.is-hero-loaded .hero-video {
 .hud-strip-item {
   position: relative;
   overflow: hidden;
+  flex: 0 1 174px;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -1395,6 +1398,17 @@ body.is-hero-loaded .hero-video {
 .hero-motto i {
   font-style: normal;
   color: var(--accent);
+}
+
+.hero-channel-row {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 22px;
+}
+
+.hero-channel-row .hero-cta-ghost {
+  min-width: 240px;
 }
 
 /* =========================================================
@@ -5216,11 +5230,16 @@ a.ava-genre-badge:hover {
   }
 
   .hero-hud-strip {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+  }
+
+  .hero-hud-strip .hud-strip-item {
+    flex: 1 1 calc(50% - 8px);
+    min-width: 140px;
   }
 
   .hero-hud-strip .hud-strip-item:last-child {
-    grid-column: span 2;
+    flex: 0 1 260px;
   }
 
   .gallery-portal-thumbs img {
