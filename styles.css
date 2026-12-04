@@ -5783,6 +5783,30 @@ html[data-theme="light"] .cart-drawer-backdrop {
   background: rgba(17, 24, 28, 0.45);
 }
 
+html[data-theme="light"] .offer-chips span {
+  background-color: rgba(var(--accent-rgb), 0.08);
+  border-color: rgba(var(--accent-rgb), 0.24);
+  color: var(--text);
+}
+
+html[data-theme="light"] .artbook-inspect-pill {
+  color: #FDFEFE;
+}
+
+html[data-theme="light"] .artbook-pick-badge {
+  color: #5FF4E1;
+}
+
+html[data-theme="light"] .artbook-modal-close {
+  background: rgba(232, 240, 242, 0.92);
+  color: var(--text);
+}
+
+html[data-theme="light"] .artbook-modal-stage {
+  background: radial-gradient(circle at 50% 45%, rgba(var(--accent-rgb), 0.14), rgba(226, 236, 239, 0.94) 74%);
+  border-color: rgba(17, 24, 28, 0.12);
+}
+
 html[data-theme="light"] .artbook-modal-card,
 html[data-theme="light"] .cart-drawer-panel,
 html[data-theme="light"] .valhalla-chat-box,
@@ -5803,9 +5827,17 @@ html[data-theme="light"] .contact-icon {
   border-color: rgba(17, 24, 28, 0.14);
 }
 
-html[data-theme="light"] .msg-ai {
+html[data-theme="light"] .valhalla-3d-toolbar button {
+  background: rgba(17, 24, 28, 0.05);
+  border-color: rgba(17, 24, 28, 0.14);
+  color: var(--text-secondary);
+}
+
+html[data-theme="light"] .msg.bot,
+html[data-theme="light"] .chat-input-area input {
   background: rgba(232, 240, 242, 0.92);
   color: var(--text);
+  border-color: rgba(17, 24, 28, 0.14);
 }
 
 html[data-theme="light"] .podcast-player-frame {
