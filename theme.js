@@ -2,7 +2,7 @@
    Valhalla Solar-Adaptive Theme & Palette Studio (theme.js)
    - Auto Light Mode: Sunrise -> Sunset (astronomical solar math)
    - Auto Dark Mode: Sunset -> Sunrise
-   - User Overrides: Auto / Light / Dark + 5 WCAG-calibrated palettes
+   - User Overrides: Auto / Light / Dark + 9 WCAG-calibrated palettes
    ========================================================= */
 (function () {
   "use strict";
@@ -14,6 +14,7 @@
     aurora: {
       id: "aurora",
       labelFa: "فیروزه‌ای والهالا",
+      shortFa: "فیروزه‌ای",
       swatch: "#16D0BA",
       dark: {
         accent: "#16D0BA",
@@ -33,6 +34,7 @@
     sapphire: {
       id: "sapphire",
       labelFa: "آبی یخی نوردیک",
+      shortFa: "آبی یخی",
       swatch: "#38BDF8",
       dark: {
         accent: "#38BDF8",
@@ -52,6 +54,7 @@
     amber: {
       id: "amber",
       labelFa: "طلایی خورشیدی",
+      shortFa: "طلایی",
       swatch: "#F59E0B",
       dark: {
         accent: "#F59E0B",
@@ -71,6 +74,7 @@
     violet: {
       id: "violet",
       labelFa: "بنفش سایبری",
+      shortFa: "بنفش",
       swatch: "#A855F7",
       dark: {
         accent: "#A855F7",
@@ -90,6 +94,7 @@
     emerald: {
       id: "emerald",
       labelFa: "زمرد افسانه‌ای",
+      shortFa: "زمرد",
       swatch: "#10B981",
       dark: {
         accent: "#10B981",
@@ -103,6 +108,86 @@
         hover: "#065F46",
         bright: "#10B981",
         rgb: "4, 120, 87",
+        onAccent: "#FDFEFE",
+      },
+    },
+    hotpink: {
+      id: "hotpink",
+      labelFa: "هات پینک نئونی",
+      shortFa: "هات پینک",
+      swatch: "#FF3EA5",
+      dark: {
+        accent: "#FF3EA5",
+        hover: "#FF6BC0",
+        bright: "#FFA8D8",
+        rgb: "255, 62, 165",
+        onAccent: "#180A12",
+      },
+      light: {
+        accent: "#C21872",
+        hover: "#9D125B",
+        bright: "#EC4899",
+        rgb: "194, 24, 114",
+        onAccent: "#FDFEFE",
+      },
+    },
+    rose: {
+      id: "rose",
+      labelFa: "رز شیشه‌ای",
+      shortFa: "رز",
+      swatch: "#FB7185",
+      dark: {
+        accent: "#FB7185",
+        hover: "#FDA4AF",
+        bright: "#FFE4E6",
+        rgb: "251, 113, 133",
+        onAccent: "#1A0B0E",
+      },
+      light: {
+        accent: "#BE2E53",
+        hover: "#9B2040",
+        bright: "#F43F5E",
+        rgb: "190, 46, 83",
+        onAccent: "#FDFEFE",
+      },
+    },
+    garnet: {
+      id: "garnet",
+      labelFa: "گارنت یاقوتی",
+      shortFa: "گارنت",
+      swatch: "#C81E3A",
+      dark: {
+        accent: "#F24455",
+        hover: "#FF6675",
+        bright: "#FF9CA6",
+        rgb: "242, 68, 85",
+        onAccent: "#19080A",
+      },
+      light: {
+        accent: "#981629",
+        hover: "#780F1E",
+        bright: "#D92642",
+        rgb: "152, 22, 41",
+        onAccent: "#FDFEFE",
+      },
+    },
+    phosphor: {
+      id: "phosphor",
+      labelFa: "سبز فسفری سایبری",
+      shortFa: "سبز فسفری",
+      swatch: "#7FFF24",
+      dark: {
+        accent: "#7FFF24",
+        hover: "#A1FF5C",
+        bright: "#C8FF9E",
+        rgb: "127, 255, 36",
+        onAccent: "#081403",
+      },
+      light: {
+        accent: "#3A7A00",
+        hover: "#2B5C00",
+        bright: "#65A30D",
+        rgb: "58, 122, 0",
         onAccent: "#FDFEFE",
       },
     },
@@ -375,7 +460,7 @@
             style="--swatch-color:${p.swatch}"
           >
             <span class="swatch-dot" aria-hidden="true"></span>
-            <small>${p.labelFa.split(" ")[0]}</small>
+            <small>${p.shortFa || p.labelFa.split(" ")[0]}</small>
           </button>`
         )
         .join("");
