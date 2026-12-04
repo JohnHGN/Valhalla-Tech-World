@@ -23,20 +23,21 @@
   pointer-events: none;
 }
 
-/* نوار بالا: آمار منابع، فیلتر موضوع و دکمه‌های صفحه اختصاصی / بروزرسانی */
+/* نوار بالا: فیلتر موضوعی و دکمه‌های صفحه اختصاصی / بروزرسانی به‌صورت وسط‌چین و منظم */
 .news-hub-controls {
   display: flex;
-  flex-wrap: wrap;
+  flex-direction: column;
   align-items: center;
-  justify-content: space-between;
-  gap: 12px 16px;
-  margin-bottom: 20px;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 24px;
 }
 
 .news-cat-pills,
 .news-source-pills {
   display: flex;
   flex-wrap: wrap;
+  justify-content: center;
   gap: 8px;
   align-items: center;
 }
@@ -80,6 +81,7 @@
   display: flex;
   flex-wrap: wrap;
   align-items: center;
+  justify-content: center;
   gap: 10px;
 }
 
@@ -342,11 +344,11 @@
 .news-hub-footer-bar {
   margin-top: 22px;
   display: flex;
-  flex-wrap: wrap;
+  flex-direction: column;
   align-items: center;
-  justify-content: space-between;
+  justify-content: center;
   gap: 12px;
-  padding: 14px 18px;
+  padding: 16px 18px;
   border-radius: 14px;
   border: 1px solid var(--border);
   background: var(--surface);
@@ -356,6 +358,7 @@
   display: flex;
   flex-wrap: wrap;
   align-items: center;
+  justify-content: center;
   gap: 8px;
   font-size: 0.76rem;
   color: var(--text-muted);
@@ -415,6 +418,8 @@
   z-index: 2;
   display: flex;
   flex-direction: column;
+  align-items: center;
+  text-align: center;
   gap: 16px;
 }
 
@@ -426,8 +431,8 @@
 }
 
 .news-page-desc {
-  margin: 0;
-  max-width: 740px;
+  margin: 0 auto;
+  max-width: 700px;
   color: var(--text-secondary);
   font-size: 0.98rem;
   line-height: 1.85;
@@ -435,15 +440,17 @@
 
 .news-page-toolbar {
   display: flex;
-  flex-wrap: wrap;
+  flex-direction: column;
   align-items: center;
-  gap: 12px;
+  justify-content: center;
+  gap: 14px;
   margin-top: 6px;
+  width: 100%;
 }
 
 .news-search-box {
-  flex: 1 1 280px;
-  max-width: 440px;
+  width: min(540px, 100%);
+  max-width: 540px;
   display: flex;
   align-items: center;
   gap: 10px;
@@ -470,21 +477,22 @@
 }
 
 .news-source-bar {
-  margin-bottom: 22px;
-  padding: 14px 16px;
+  margin-bottom: 24px;
+  padding: 16px 18px;
   border-radius: 14px;
   border: 1px solid var(--border);
   background: var(--surface);
   display: flex;
   flex-direction: column;
-  gap: 10px;
+  align-items: center;
+  gap: 12px;
 }
 
 .news-source-bar-head {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  justify-content: space-between;
+  justify-content: center;
   gap: 8px;
   font-size: 0.82rem;
   color: var(--text-secondary);

@@ -114,11 +114,6 @@
               <span aria-hidden="true">🕒</span>
               <span>${escapeHtml(relTime)}</span>
             </span>
-            ${
-              alsoCount > 0
-                ? `<span class="news-co-sources" title="پوشش هم‌زمان در ${escapeHtml(article.alsoReportedBy.join("، "))}">+ ${alsoCount} مرجع هم‌زمان (ادغام تکراری)</span>`
-                : ""
-            }
           </div>
           <div class="news-card-foot">
             <button type="button" class="news-detail-trigger" data-open-news="${escapeHtml(article.id)}">
@@ -301,8 +296,7 @@
     container.innerHTML = reports
       .map(
         (r) => `
-        <span class="news-source-dot-tag${r.status === "error" ? " is-error" : ""}" title="${escapeHtml(r.noteFa || r.name)} · ${r.status === "ok" ? `${r.count} خبر دریافتی` : "خطای موقت"}">
-          <i aria-hidden="true"></i>
+        <span class="news-source-dot-tag" title="${escapeHtml(r.noteFa || r.name)}">
           <bdi dir="ltr">${escapeHtml(r.name)}</bdi>
         </span>`
       )
@@ -325,23 +319,17 @@
       if (!data) return;
       channelStore[channel] = data;
 
-      const stats = data.stats || {};
       const updatedRel = formatRelativeFa(data.updatedAt) || "هم‌اکنون";
       if (statusEl) {
         statusEl.innerHTML = `
           <span class="nav-status-dot" aria-hidden="true"></span>
-          <strong>${stats.sourcesOk ?? 0}/${stats.sourcesTotal ?? 9}</strong> مرجع فعال · بروزرسانی: ${escapeHtml(updatedRel)}
-          ${stats.duplicatesRemoved ? ` · حذف ${stats.duplicatesRemoved} خبر تکراری` : ""}
+          <span>بروزرسانی: ${escapeHtml(updatedRel)}</span>
         `;
       }
 
       if (catsContainer && Array.isArray(data.categories)) {
         catsContainer.innerHTML = data.categories
           .map((cat) => {
-            const count =
-              cat.id === "all"
-                ? (data.articles || []).length
-                : (data.articles || []).filter((a) => a.category === cat.id).length;
             const isActive = cat.id === activeCat;
             return `
               <button
@@ -351,7 +339,6 @@
                 aria-pressed="${isActive}"
               >
                 <span>${escapeHtml(cat.labelFa)}</span>
-                <span class="news-pill-count">${count}</span>
               </button>`;
           })
           .join("");
@@ -441,7 +428,6 @@
     const sourcesWrap = document.getElementById("news-page-sources");
     const gridEl = document.getElementById("news-page-grid");
     const telemetryStatus = document.getElementById("news-page-telemetry");
-    const dedupeBadge = document.getElementById("news-page-dedupe");
     const syncBtn = document.getElementById("news-page-sync");
     const loadMoreBtn = document.getElementById("news-load-more");
     const loadMoreRow = document.getElementById("news-load-more-row");
@@ -500,27 +486,18 @@
       if (!data) return;
       channelStore[channel] = data;
 
-      const stats = data.stats || {};
       const updatedExact = formatExactDateFa(data.updatedAt) || "هم‌اکنون";
       if (telemetryStatus) {
-        telemetryStatus.innerHTML = `<span class="nav-status-dot" aria-hidden="true"></span><strong>${stats.sourcesOk ?? 0}/${stats.sourcesTotal ?? 9}</strong> مرجع متصل · آخرین همگام‌سازی: ${escapeHtml(updatedExact)}`;
-      }
-      if (dedupeBadge) {
-        dedupeBadge.textContent = `${stats.published ?? 0} خبر یکتا (حذف ${stats.duplicatesRemoved ?? 0} مورد تکراری)`;
+        telemetryStatus.innerHTML = `<span class="nav-status-dot" aria-hidden="true"></span><span>آخرین بروزرسانی: ${escapeHtml(updatedExact)}</span>`;
       }
 
       if (catsWrap && Array.isArray(data.categories)) {
         catsWrap.innerHTML = data.categories
           .map((cat) => {
-            const count =
-              cat.id === "all"
-                ? (data.articles || []).length
-                : (data.articles || []).filter((a) => a.category === cat.id).length;
             const active = cat.id === activeCat;
             return `
               <button type="button" class="news-pill${active ? " is-active" : ""}" data-cat="${escapeHtml(cat.id)}" aria-pressed="${active}">
                 <span>${escapeHtml(cat.labelFa)}</span>
-                <span class="news-pill-count">${count}</span>
               </button>`;
           })
           .join("");
@@ -529,17 +506,14 @@
       if (sourcesWrap && Array.isArray(data.sourceReports)) {
         const allBtn = `
           <button type="button" class="news-pill${activeSource === "all" ? " is-active" : ""}" data-source="all" aria-pressed="${activeSource === "all"}">
-            <span>همهٔ مراجع (۹)</span>
+            <span>همهٔ رسانه‌ها</span>
           </button>`;
         const srcBtns = data.sourceReports
           .map((rep) => {
-            const publishedCount = (data.articles || []).filter((a) => a.sourceId === rep.id).length;
             const active = activeSource === rep.id;
             return `
               <button type="button" class="news-pill${active ? " is-active" : ""}" data-source="${escapeHtml(rep.id)}" aria-pressed="${active}" title="${escapeHtml(rep.noteFa || rep.name)}">
-                <i style="width:7px;height:7px;border-radius:50%;background:${rep.status === "ok" ? "#22c55e" : "#f59e0b"};display:inline-block" aria-hidden="true"></i>
                 <bdi dir="ltr">${escapeHtml(rep.name)}</bdi>
-                <span class="news-pill-count">${publishedCount}</span>
               </button>`;
           })
           .join("");
