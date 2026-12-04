@@ -136,32 +136,9 @@ const VPN_GUIDES = {
   }
 };
 
-/* ---------- استایل همگام‌سازی پلیر پادکست درون audio-player/ با رنگ‌های رسمی والهالا ---------- */
+/* ---------- استایل همگام‌سازی پلیر پادکست درون audio-player/ با فرم و فونت والهالا ---------- */
 const PODCAST_IFRAME_CSS = `
-  :root {
-    color-scheme: dark !important;
-    --vp-bg: #161A1B !important;
-    --vp-bg-alt: #111314 !important;
-    --vp-surface: rgba(25, 31, 33, 0.86) !important;
-    --vp-surface-hover: rgba(33, 41, 44, 0.94) !important;
-    --vp-inset: #111314 !important;
-    --vp-border: rgba(253, 254, 254, 0.11) !important;
-    --vp-border-strong: rgba(22, 208, 186, 0.34) !important;
-    --vp-accent: #16D0BA !important;
-    --vp-accent-hover: #24E2CB !important;
-    --vp-accent-bright: #5AF0DD !important;
-    --vp-accent-text: #16D0BA !important;
-    --vp-accent-surface: rgba(22, 208, 186, 0.12) !important;
-    --vp-accent-border: rgba(22, 208, 186, 0.38) !important;
-    --vp-text: #FDFEFE !important;
-    --vp-text-secondary: rgba(253, 254, 254, 0.72) !important;
-    --vp-text-muted: rgba(253, 254, 254, 0.48) !important;
-    --vp-on-accent: #111314 !important;
-  }
-
   html, body {
-    background: #161A1B !important;
-    color: #FDFEFE !important;
     font-family: "Vazirmatn", system-ui, -apple-system, sans-serif !important;
   }
 
