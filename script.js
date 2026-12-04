@@ -441,6 +441,55 @@ function buildSearchIndex() {
     haystack: "آوا مووی avamovie فیلم سریال دانلود تماشا آنلاین دوبله زیرنویس اندروید مک ویندوز آیفون",
     inVpnView: false
   });
+
+  searchIndex.push({
+    id: "tech-news",
+    title: "Valhalla Tech News · تازه‌های تکنولوژی جهان",
+    desc: "اخبار زندهٔ هوش مصنوعی، سخت‌افزار و گجت از ۹ مرجع تخصصی فناوری با ترجمه و خلاصه فارسی",
+    haystack: "تازه های تکنولوژی اخبار فناوری هوش مصنوعی سخت افزار گجت the verge techcrunch wired ars technica tomshardware cnet",
+    inVpnView: false
+  });
+
+  searchIndex.push({
+    id: "tech-news-portal",
+    externalHref: "tech-news.html",
+    title: "صفحه اختصاصی تازه‌های تکنولوژی (Valhalla Tech News ↗)",
+    desc: "فهرست کامل اخبار فناوری، فیلتر بر اساس ۹ منبع و صفحه اختصاصی جزئیات هر خبر",
+    haystack: "صفحه اختصاصی اخبار تکنولوژی tech news",
+    inVpnView: false
+  });
+
+  searchIndex.push({
+    id: "gaming-news",
+    title: "Valhalla Gaming News · آخرین‌های ویدیوگیم",
+    desc: "اخبار زندهٔ بازی‌های PC، کنسول، تریلرها و استودیوها از ۹ مرجع گیمینگ جهان",
+    haystack: "اخرین های ویدیوگیم اخبار بازی گیم استیم پلی استیشن ایکس باکس نینتندو ign gamespot pcgamer eurogamer vgc gematsu polygon",
+    inVpnView: false
+  });
+
+  searchIndex.push({
+    id: "gaming-news-portal",
+    externalHref: "gaming-news.html",
+    title: "صفحه اختصاصی آخرین‌های ویدیوگیم (Valhalla Gaming News ↗)",
+    desc: "آرشیو کامل اخبار گیم، فیلتر بر اساس ۹ رسانه مرجع و جزئیات کامل خبرها",
+    haystack: "صفحه اختصاصی اخبار گیم ویدیوگیم gaming news",
+    inVpnView: false
+  });
+
+  [window.__VALHALLA_TECH_NEWS__, window.__VALHALLA_GAMING_NEWS__].forEach((feed) => {
+    if (!feed || !Array.isArray(feed.articles)) return;
+    const pageFile = feed.channel === "gaming" ? "gaming-news.html" : "tech-news.html";
+    feed.articles.slice(0, 15).forEach((art) => {
+      searchIndex.push({
+        id: art.id,
+        externalHref: `${pageFile}?article=${encodeURIComponent(art.id)}`,
+        title: art.titleFa,
+        desc: `${art.sourceName} · ${art.categoryFa}`,
+        haystack: `${art.titleFa} ${art.titleEn} ${art.summaryFa} ${art.sourceName} ${art.categoryFa}`.toLowerCase(),
+        inVpnView: false
+      });
+    });
+  });
 }
 
 function toggleQuickSearch(forceOpen) {

@@ -19,10 +19,14 @@
     <link rel="icon" href="assets/brand/favicon-dark-512.png?v=20261129" type="image/png" media="(prefers-color-scheme: dark)" />
     <link rel="icon" href="assets/brand/favicon-light-512.png?v=20261129" type="image/png" media="(prefers-color-scheme: light)" />
     <link rel="apple-touch-icon" href="assets/brand/favicon-dark-512.png?v=20261129" />
-    <script src="theme.js?v=20261205-thm-v4"></script>
-    <link rel="stylesheet" href="styles.css?v=20261205-thm-v4" />
-    <script src="assets/avamovie/live-banners.js?v=20261205-thm-v4" defer></script>
-    <script src="script.js?v=20261205-thm-v4" defer></script>
+    <script src="theme.js?v=20261205-thm-v5"></script>
+    <link rel="stylesheet" href="styles.css?v=20261205-thm-v5" />
+    <link rel="stylesheet" href="news.css?v=20261205-thm-v5" />
+    <script src="assets/avamovie/live-banners.js?v=20261205-thm-v5" defer></script>
+    <script src="assets/news/tech-news.js?v=20261205-thm-v5" defer></script>
+    <script src="assets/news/gaming-news.js?v=20261205-thm-v5" defer></script>
+    <script src="script.js?v=20261205-thm-v5" defer></script>
+    <script src="news.js?v=20261205-thm-v5" defer></script>
   </head>
   <body>
     <!-- فیلتر انکسار شیشه مایع (Liquid Glass Refraction) -->
@@ -163,6 +167,8 @@
           <a href="#artbooks" class="mobile-link">آرت‌بوک‌های کلکسیونی (۲۰ عنوان)</a>
           <a href="#physical-sim" class="mobile-link">سیم‌کارت فیزیکی بین‌المللی</a>
           <a href="#articles" class="mobile-link">مقالات و آکادمی (۲۴ راهنما)</a>
+          <a href="#tech-news" class="mobile-link">تازه‌های تکنولوژی (Tech News)</a>
+          <a href="#gaming-news" class="mobile-link">آخرین‌های ویدیوگیم (Gaming News)</a>
           <a href="#podcasts" class="mobile-link">پادکست‌های والهالا</a>
           <a href="https://t.me/Valhalla_HQ" target="_blank" rel="noopener noreferrer" class="mobile-link">کانال تلگرام @Valhalla_HQ ↗</a>
           <a href="#contact" class="mobile-link">ارتباط با ما</a>
@@ -234,6 +240,30 @@
             </svg>
           </span>
           <span class="side-dock-label">مقالات</span>
+        </a>
+
+        <a href="#tech-news" class="side-dock-item" data-dock-target="tech-news" title="تازه‌های تکنولوژی">
+          <span class="side-dock-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="4" y="4" width="16" height="16" rx="2"/>
+              <rect x="9" y="9" width="6" height="6"/>
+              <path d="M9 1v3m6-3v3M9 20v3m6-3v3M20 9h3m-3 6h3M1 9h3m-3 6h3"/>
+            </svg>
+          </span>
+          <span class="side-dock-label">تازه‌های فناوری</span>
+        </a>
+
+        <a href="#gaming-news" class="side-dock-item" data-dock-target="gaming-news" title="آخرین‌های ویدیوگیم">
+          <span class="side-dock-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="6" y1="12" x2="10" y2="12"/>
+              <line x1="8" y1="10" x2="8" y2="14"/>
+              <circle cx="15" cy="13" r="1"/>
+              <circle cx="18" cy="11" r="1"/>
+              <rect x="2" y="6" width="20" height="12" rx="4"/>
+            </svg>
+          </span>
+          <span class="side-dock-label">اخبار ویدیوگیم</span>
         </a>
 
         <a href="#podcasts" class="side-dock-item" data-dock-target="podcasts" title="پادکست">
@@ -366,6 +396,14 @@
               <a href="#articles" class="hud-strip-item">
                 <span class="hud-strip-code">05</span>
                 <span class="hud-strip-text">آکادمی و پادکست</span>
+              </a>
+              <a href="#tech-news" class="hud-strip-item">
+                <span class="hud-strip-code">06</span>
+                <span class="hud-strip-text">تازه‌های تکنولوژی</span>
+              </a>
+              <a href="#gaming-news" class="hud-strip-item">
+                <span class="hud-strip-code">07</span>
+                <span class="hud-strip-text">آخرین‌های ویدیوگیم</span>
               </a>
             </div>
 
@@ -1388,6 +1426,92 @@
           </div>
         </section>
 
+        <!-- بخش ۳.۵: تازه‌های تکنولوژی (Valhalla Tech News — ۹ مرجع جهانی با بروزرسانی خودکار و حذف خبر تکراری) -->
+        <section class="section news-hub-section news-tech-section" id="tech-news" data-news-home="tech" aria-labelledby="tech-news-title">
+          <div class="container">
+            <div class="section-head reveal">
+              <span class="section-label">VALHALLA TECH NEWS · LIVE WIRE</span>
+              <h2 id="tech-news-title" class="section-title">تازه‌های تکنولوژی جهان</h2>
+              <p class="section-sub">
+                گلچینِ زندهٔ اخبار هوش مصنوعی، سخت‌افزار، گجت‌ها و امنیت سایبری از ۹ رسانهٔ مرجع با ترجمه و خلاصهٔ اختصاصی فارسی
+              </p>
+            </div>
+
+            <div class="news-hub-controls reveal">
+              <div class="news-cat-pills" data-news-cats role="group" aria-label="دسته‌بندی اخبار تکنولوژی"></div>
+              <div class="news-hub-actions">
+                <span class="news-telemetry-chip" data-news-status>در حال دریافت وضعیت مراجع...</span>
+                <button type="button" class="btn btn-hud btn-sm news-live-btn" data-news-sync title="بررسی آخرین اخبار از منابع">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M21 12a9 9 0 0 0-9-9 9.75 9.75 0 0 0-6.74 2.74L3 8" />
+                    <path d="M3 3v5h5" />
+                    <path d="M3 12a9 9 0 0 0 9 9 9.75 9.75 0 0 0 6.74-2.74L21 16" />
+                    <path d="M16 16h5v5" />
+                  </svg>
+                  <span>بروزرسانی زنده</span>
+                </button>
+                <a class="btn btn-hud btn-hud-accent btn-sm" href="tech-news.html" target="_blank" rel="noopener noreferrer">
+                  <span>صفحه اختصاصی تازه‌های تکنولوژی</span>
+                  <span aria-hidden="true">↗</span>
+                </a>
+              </div>
+            </div>
+
+            <div class="news-home-grid" data-news-grid></div>
+
+            <div class="news-hub-footer-bar reveal">
+              <div class="news-source-strip" data-news-sources aria-label="مراجع ۹گانه اخبار تکنولوژی"></div>
+              <a class="btn btn-hud btn-sm" href="tech-news.html" target="_blank" rel="noopener noreferrer">
+                <span>آرشیو کامل و فیلتر بر اساس رسانه</span>
+                <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </div>
+        </section>
+
+        <!-- بخش ۳.۶: آخرین‌های ویدیوگیم (Valhalla Gaming News — ۹ مرجع تخصصی گیم با بروزرسانی خودکار و حذف خبر تکراری) -->
+        <section class="section section-alt news-hub-section news-gaming-section" id="gaming-news" data-news-home="gaming" aria-labelledby="gaming-news-title">
+          <div class="container">
+            <div class="section-head reveal">
+              <span class="section-label">VALHALLA GAMING NEWS · LIVE WIRE</span>
+              <h2 id="gaming-news-title" class="section-title">آخرین‌های دنیای ویدیوگیم</h2>
+              <p class="section-sub">
+                تازه‌ترین خبرهای بازی‌های PC، کنسول‌ها، تریلرها و تحولات استودیوهای گیمینگ از ۹ رسانهٔ تخصصی بدون تکرار خبرهای تکراری
+              </p>
+            </div>
+
+            <div class="news-hub-controls reveal">
+              <div class="news-cat-pills" data-news-cats role="group" aria-label="دسته‌بندی اخبار ویدیوگیم"></div>
+              <div class="news-hub-actions">
+                <span class="news-telemetry-chip" data-news-status>در حال دریافت وضعیت مراجع...</span>
+                <button type="button" class="btn btn-hud btn-sm news-live-btn" data-news-sync title="بررسی آخرین اخبار از منابع">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M21 12a9 9 0 0 0-9-9 9.75 9.75 0 0 0-6.74 2.74L3 8" />
+                    <path d="M3 3v5h5" />
+                    <path d="M3 12a9 9 0 0 0 9 9 9.75 9.75 0 0 0 6.74-2.74L21 16" />
+                    <path d="M16 16h5v5" />
+                  </svg>
+                  <span>بروزرسانی زنده</span>
+                </button>
+                <a class="btn btn-hud btn-hud-accent btn-sm" href="gaming-news.html" target="_blank" rel="noopener noreferrer">
+                  <span>صفحه اختصاصی آخرین‌های ویدیوگیم</span>
+                  <span aria-hidden="true">↗</span>
+                </a>
+              </div>
+            </div>
+
+            <div class="news-home-grid" data-news-grid></div>
+
+            <div class="news-hub-footer-bar reveal">
+              <div class="news-source-strip" data-news-sources aria-label="مراجع ۹گانه اخبار ویدیوگیم"></div>
+              <a class="btn btn-hud btn-sm" href="gaming-news.html" target="_blank" rel="noopener noreferrer">
+                <span>آرشیو کامل و فیلتر بر اساس رسانه</span>
+                <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </div>
+        </section>
+
         <!-- بخش ۴: پادکست‌های والهالا -->
         <section class="section podcast-section" id="podcasts" aria-labelledby="podcasts-title">
           <div class="container">
@@ -1677,6 +1801,8 @@
               <li><a href="#artbooks">آرت‌بوک‌های کلکسیونی</a></li>
               <li><a href="#physical-sim">سیم‌کارت فیزیکی</a></li>
               <li><a href="#articles">مقالات آموزشی</a></li>
+              <li><a href="#tech-news">تازه‌های تکنولوژی</a> · <a href="tech-news.html" target="_blank" rel="noopener noreferrer">صفحه کامل ↗</a></li>
+              <li><a href="#gaming-news">آخرین‌های ویدیوگیم</a> · <a href="gaming-news.html" target="_blank" rel="noopener noreferrer">صفحه کامل ↗</a></li>
               <li><a href="#podcasts">پادکست‌های والهالا</a></li>
             </ul>
           </div>
