@@ -1,0 +1,233 @@
+{
+  "version": 1,
+  "channels": {
+    "tech": {
+      "id": "tech",
+      "titleFa": "تازه‌های تکنولوژی",
+      "titleEn": "Valhalla Tech News",
+      "subtitleFa": "پوشش زنده و گلچین‌شدهٔ اخبار هوش مصنوعی، سخت‌افزار، گجت‌ها و امنیت سایبری از ۹ رسانهٔ مرجع جهان",
+      "maxAgeDays": 7,
+      "dedupeWindowHours": 48,
+      "maxArticles": 28,
+      "categories": [
+        { "id": "all", "labelFa": "همه اخبار" },
+        { "id": "ai", "labelFa": "هوش مصنوعی" },
+        { "id": "hardware", "labelFa": "سخت‌افزار و تراشه" },
+        { "id": "gadgets", "labelFa": "گجت و موبایل" },
+        { "id": "software", "labelFa": "نرم‌افزار و امنیت" }
+      ],
+      "sources": [
+        {
+          "id": "the-verge",
+          "name": "The Verge",
+          "homepage": "https://www.theverge.com/",
+          "feeds": ["https://www.theverge.com/rss/index.xml"],
+          "enabled": true,
+          "priority": 10,
+          "defaultCategory": "gadgets",
+          "noteFa": "اخبار فناوری، گجت، هوش مصنوعی و محصولات جدید"
+        },
+        {
+          "id": "techcrunch",
+          "name": "TechCrunch",
+          "homepage": "https://techcrunch.com/",
+          "feeds": ["https://techcrunch.com/feed/"],
+          "enabled": true,
+          "priority": 10,
+          "defaultCategory": "ai",
+          "noteFa": "استارتاپ‌ها، هوش مصنوعی و شرکت‌های فناوری"
+        },
+        {
+          "id": "wired",
+          "name": "Wired",
+          "homepage": "https://www.wired.com/",
+          "feeds": ["https://www.wired.com/feed/rss"],
+          "enabled": true,
+          "priority": 9,
+          "defaultCategory": "software",
+          "noteFa": "فناوری‌های نوظهور، امنیت و علم"
+        },
+        {
+          "id": "ars-technica",
+          "name": "Ars Technica",
+          "homepage": "https://arstechnica.com/",
+          "feeds": ["https://feeds.arstechnica.com/arstechnica/index"],
+          "enabled": true,
+          "priority": 9,
+          "defaultCategory": "hardware",
+          "noteFa": "تحلیل تخصصی سخت‌افزار و نرم‌افزار"
+        },
+        {
+          "id": "engadget",
+          "name": "Engadget",
+          "homepage": "https://www.engadget.com/",
+          "feeds": ["https://www.engadget.com/rss.xml"],
+          "enabled": true,
+          "priority": 8,
+          "defaultCategory": "gadgets",
+          "noteFa": "گجت‌ها، لپ‌تاپ، موبایل و تکنولوژی مصرفی"
+        },
+        {
+          "id": "toms-hardware",
+          "name": "Tom's Hardware",
+          "homepage": "https://www.tomshardware.com/",
+          "feeds": ["https://www.tomshardware.com/feeds/all"],
+          "enabled": true,
+          "priority": 9,
+          "defaultCategory": "hardware",
+          "noteFa": "سخت‌افزار، پردازنده، کارت گرافیک و قطعات PC"
+        },
+        {
+          "id": "cnet",
+          "name": "CNET",
+          "homepage": "https://www.cnet.com/",
+          "feeds": ["https://www.cnet.com/rss/news/"],
+          "enabled": true,
+          "priority": 8,
+          "defaultCategory": "gadgets",
+          "noteFa": "محصولات دیجیتال، تکنولوژی و بررسی تجهیزات"
+        },
+        {
+          "id": "techradar",
+          "name": "TechRadar",
+          "homepage": "https://www.techradar.com/",
+          "feeds": ["https://www.techradar.com/feeds/all"],
+          "enabled": true,
+          "priority": 8,
+          "defaultCategory": "gadgets",
+          "noteFa": "کامپیوتر، لپ‌تاپ، موبایل و فناوری‌های جدید"
+        },
+        {
+          "id": "mit-tech-review",
+          "name": "MIT Technology Review",
+          "homepage": "https://www.technologyreview.com/",
+          "feeds": ["https://www.technologyreview.com/feed/"],
+          "enabled": true,
+          "priority": 10,
+          "defaultCategory": "ai",
+          "noteFa": "هوش مصنوعی، فناوری‌های آینده و تحقیقات علمی"
+        }
+      ]
+    },
+    "gaming": {
+      "id": "gaming",
+      "titleFa": "آخرین‌های ویدیوگیم",
+      "titleEn": "Valhalla Gaming News",
+      "subtitleFa": "پوشش زنده و دست‌چین‌شدهٔ اخبار بازی‌های PC، کنسول، تریلرها و تحولات صنعت گیم از ۹ رسانهٔ مرجع",
+      "maxAgeDays": 7,
+      "dedupeWindowHours": 48,
+      "maxArticles": 28,
+      "categories": [
+        { "id": "all", "labelFa": "همه اخبار" },
+        { "id": "pc", "labelFa": "PC و استیم" },
+        { "id": "console", "labelFa": "کنسول و انحصاری‌ها" },
+        { "id": "releases", "labelFa": "معرفی و تریلر" },
+        { "id": "industry", "labelFa": "استودیوها و صنعت" }
+      ],
+      "sources": [
+        {
+          "id": "ign",
+          "name": "IGN",
+          "homepage": "https://www.ign.com/",
+          "feeds": [
+            "https://feeds.ign.com/ign/games-all",
+            "https://feeds.ign.com/ign/all"
+          ],
+          "enabled": true,
+          "priority": 10,
+          "defaultCategory": "releases",
+          "noteFa": "اخبار عمومی گیم، نقد و بررسی، تریلر و معرفی بازی"
+        },
+        {
+          "id": "gamespot",
+          "name": "GameSpot",
+          "homepage": "https://www.gamespot.com/",
+          "feeds": ["https://www.gamespot.com/feeds/game-news/"],
+          "enabled": true,
+          "priority": 9,
+          "defaultCategory": "releases",
+          "noteFa": "اخبار بازی، بررسی، انتشار و آپدیت‌ها"
+        },
+        {
+          "id": "pc-gamer",
+          "name": "PC Gamer",
+          "homepage": "https://www.pcgamer.com/",
+          "feeds": [
+            "https://www.pcgamer.com/feeds.xml",
+            "https://www.pcgamer.com/rss/"
+          ],
+          "enabled": true,
+          "priority": 10,
+          "defaultCategory": "pc",
+          "noteFa": "اخبار بازی‌های کامپیوتر، استیم و سخت‌افزار گیمینگ"
+        },
+        {
+          "id": "eurogamer",
+          "name": "Eurogamer",
+          "homepage": "https://www.eurogamer.net/",
+          "feeds": [
+            "https://www.eurogamer.net/feed/news",
+            "https://www.eurogamer.net/feed"
+          ],
+          "enabled": true,
+          "priority": 9,
+          "defaultCategory": "industry",
+          "noteFa": "اخبار تخصصی بازی، نقد و تحلیل صنعت گیم"
+        },
+        {
+          "id": "vgc",
+          "name": "VGC",
+          "homepage": "https://www.videogameschronicle.com/",
+          "feeds": ["https://www.videogameschronicle.com/feed/"],
+          "enabled": true,
+          "priority": 10,
+          "defaultCategory": "industry",
+          "noteFa": "اخبار فوری صنعت بازی، استودیوها و کنسول‌ها"
+        },
+        {
+          "id": "gematsu",
+          "name": "Gematsu",
+          "homepage": "https://www.gematsu.com/",
+          "feeds": ["https://www.gematsu.com/feed"],
+          "enabled": true,
+          "priority": 9,
+          "defaultCategory": "console",
+          "noteFa": "اخبار انتشار بازی‌ها، ژاپن، پلی‌استیشن و نینتندو"
+        },
+        {
+          "id": "polygon",
+          "name": "Polygon",
+          "homepage": "https://www.polygon.com/",
+          "feeds": ["https://www.polygon.com/rss/index.xml"],
+          "enabled": true,
+          "priority": 8,
+          "defaultCategory": "releases",
+          "noteFa": "اخبار بازی، فرهنگ گیمینگ و عناوین جدید"
+        },
+        {
+          "id": "gamesradar",
+          "name": "GamesRadar+",
+          "homepage": "https://www.gamesradar.com/",
+          "feeds": [
+            "https://www.gamesradar.com/feeds/articletype/news/",
+            "https://www.gamesradar.com/feeds.xml"
+          ],
+          "enabled": true,
+          "priority": 8,
+          "defaultCategory": "releases",
+          "noteFa": "معرفی بازی‌ها، اخبار، تریلرها و راهنماها"
+        },
+        {
+          "id": "rock-paper-shotgun",
+          "name": "Rock Paper Shotgun",
+          "homepage": "https://www.rockpapershotgun.com/",
+          "feeds": ["https://www.rockpapershotgun.com/feed"],
+          "enabled": true,
+          "priority": 9,
+          "defaultCategory": "pc",
+          "noteFa": "اخبار تخصصی PC Gaming، بازی‌های مستقل و استیم"
+        }
+      ]
+    }
+  }
+}
