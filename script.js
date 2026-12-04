@@ -451,6 +451,13 @@ function toggleQuickSearch(forceOpen) {
 
   const isOpen = !panel.hidden;
   const next = typeof forceOpen === "boolean" ? forceOpen : !isOpen;
+  if (next) {
+    const themePop = document.getElementById("theme-studio-popover");
+    if (themePop && !themePop.hidden) {
+      themePop.hidden = true;
+      document.getElementById("theme-studio-toggle")?.setAttribute("aria-expanded", "false");
+    }
+  }
   panel.hidden = !next;
   if (toggleBtn) toggleBtn.setAttribute("aria-expanded", String(next));
   if (input) input.setAttribute("aria-expanded", String(next));

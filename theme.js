@@ -411,6 +411,11 @@
 
       btn.addEventListener("click", (e) => {
         e.stopPropagation();
+        const searchPanel = document.getElementById("site-search");
+        if (searchPanel && !searchPanel.hidden) {
+          searchPanel.hidden = true;
+          document.getElementById("search-toggle")?.setAttribute("aria-expanded", "false");
+        }
         setOpen(pop.hidden);
       });
 

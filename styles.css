@@ -550,7 +550,7 @@ article[id] {
 .navbar {
   position: sticky;
   top: 0;
-  z-index: 200;
+  z-index: 320;
   background: linear-gradient(180deg, rgba(17, 19, 20, 0.86), rgba(22, 26, 27, 0.72));
   border-bottom: 1px solid rgba(253, 254, 254, 0.10);
   -webkit-backdrop-filter: blur(22px) saturate(180%);
@@ -995,7 +995,6 @@ body.is-hero-loaded .hero-loading-backdrop {
   visibility: hidden;
 }
 
-.navbar,
 main,
 .footer {
   position: relative;
@@ -5395,6 +5394,11 @@ a.ava-genre-badge:hover {
   min-width: 38px;
   padding: 0 !important;
   flex-shrink: 0;
+}
+
+.theme-studio-btn svg,
+.search-toggle svg {
+  pointer-events: none;
 }
 
 .theme-studio-btn svg {
