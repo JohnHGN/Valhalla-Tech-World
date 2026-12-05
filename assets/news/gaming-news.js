@@ -3,7 +3,7 @@ window.__VALHALLA_GAMING_NEWS__ = {
   "titleFa": "آخرین‌های ویدیوگیم",
   "titleEn": "Valhalla Gaming News",
   "subtitleFa": "پوشش زنده و دست‌چین‌شدهٔ اخبار بازی‌های PC، کنسول، تریلرها و تحولات صنعت گیم از ۹ رسانهٔ مرجع",
-  "updatedAt": "2026-12-05T06:40:09.984852+00:00",
+  "updatedAt": "2026-12-05T16:53:50.112875+00:00",
   "maxAgeDays": 7,
   "categories": [
     {
@@ -29,7 +29,7 @@ window.__VALHALLA_GAMING_NEWS__ = {
   ],
   "stats": {
     "totalFetched": 214,
-    "duplicatesRemoved": 7,
+    "duplicatesRemoved": 8,
     "published": 28,
     "sourcesOk": 9,
     "sourcesTotal": 9
@@ -42,7 +42,7 @@ window.__VALHALLA_GAMING_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://feeds.ign.com/ign/games-all",
       "count": 20,
-      "latencyMs": 395,
+      "latencyMs": 207,
       "noteFa": "اخبار عمومی گیم، نقد و بررسی، تریلر و معرفی بازی"
     },
     {
@@ -52,7 +52,7 @@ window.__VALHALLA_GAMING_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://www.gamespot.com/feeds/game-news/",
       "count": 14,
-      "latencyMs": 126,
+      "latencyMs": 124,
       "noteFa": "اخبار بازی، بررسی، انتشار و آپدیت‌ها"
     },
     {
@@ -62,7 +62,7 @@ window.__VALHALLA_GAMING_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://www.pcgamer.com/feeds.xml",
       "count": 35,
-      "latencyMs": 282,
+      "latencyMs": 236,
       "noteFa": "اخبار بازی‌های کامپیوتر، استیم و سخت‌افزار گیمینگ"
     },
     {
@@ -72,7 +72,7 @@ window.__VALHALLA_GAMING_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://www.eurogamer.net/feed/news",
       "count": 35,
-      "latencyMs": 163,
+      "latencyMs": 193,
       "noteFa": "اخبار تخصصی بازی، نقد و تحلیل صنعت گیم"
     },
     {
@@ -82,7 +82,7 @@ window.__VALHALLA_GAMING_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://www.videogameschronicle.com/feed/",
       "count": 10,
-      "latencyMs": 254,
+      "latencyMs": 168,
       "noteFa": "اخبار فوری صنعت بازی، استودیوها و کنسول‌ها"
     },
     {
@@ -92,7 +92,7 @@ window.__VALHALLA_GAMING_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://www.gematsu.com/feed",
       "count": 20,
-      "latencyMs": 285,
+      "latencyMs": 210,
       "noteFa": "اخبار انتشار بازی‌ها، ژاپن، پلی‌استیشن و نینتندو"
     },
     {
@@ -102,7 +102,7 @@ window.__VALHALLA_GAMING_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://www.polygon.com/rss/index.xml",
       "count": 10,
-      "latencyMs": 830,
+      "latencyMs": 499,
       "noteFa": "اخبار بازی، فرهنگ گیمینگ و عناوین جدید"
     },
     {
@@ -112,7 +112,7 @@ window.__VALHALLA_GAMING_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://www.gamesradar.com/feeds/articletype/news/",
       "count": 35,
-      "latencyMs": 981,
+      "latencyMs": 326,
       "noteFa": "معرفی بازی‌ها، اخبار، تریلرها و راهنماها"
     },
     {
@@ -122,52 +122,474 @@ window.__VALHALLA_GAMING_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://www.rockpapershotgun.com/feed",
       "count": 35,
-      "latencyMs": 166,
+      "latencyMs": 196,
       "noteFa": "اخبار تخصصی PC Gaming، بازی‌های مستقل و استیم"
     }
   ],
   "articles": [
     {
-      "id": "gaming-8-fantasy-books-with-the-most-expansive-wo-2807ce5d",
+      "id": "gaming-the-great-rpg-debate-should-we-give-crafti-fbd20f12",
       "channel": "gaming",
-      "category": "releases",
-      "categoryFa": "معرفی و تریلر",
-      "titleFa": "8 کتاب فانتزی با گسترده ترین جهان سازی",
-      "titleEn": "8 Fantasy Books With the Most Expansive Worldbuilding",
-      "summaryFa": "خوانندگان فانتزی ده‌ها سال را در جهان‌های تخیلی عظیم گم کرده‌اند، از دسیسه‌های سیاسی بی‌رحم ترانه‌ای از یخ و آتش جورج آر آر مارتین گرفته تا تاریخ‌های عمیق و اسطوره‌های جی‌آر آر. ارباب حلقه ها اثر تالکین. هر دو سنگ محک برای ژانر فانتزی باقی می مانند و دلیل خوبی هم دارند. با این حال، جهان‌سازی‌های خارق‌العاده‌ای فراتر از وستروس و سرزمین میانه وجود دارد، با نویسندگان کوچک و بزرگ که رویای تمدن‌های کامل، سیستم‌های جادویی پیچیده، و مناظری را می‌بینند که به اندازه تمدن ما احساس می‌شود در آن زندگی می‌کنیم. این گزارش در حوزهٔ معرفی و تریلر بازی‌ها توسط رسانهٔ معتبر Polygon منتشر شده است.",
+      "category": "pc",
+      "categoryFa": "PC و استیم",
+      "titleFa": "بحث بزرگ RPG: آیا باید به کاردستی در RPG کمک کنیم؟",
+      "titleEn": "The great RPG debate: Should we give crafting in RPGs the boot?",
+      "summaryFa": "Dungeon Master (اعتبار تصویر: آینده) به Dungeon Master خوش آمدید، ستون معمولی RPG PC Gamer، جایی که ویرایشگر آنلاین فریزر براون به دوست‌داشتنی‌ترین و ماندگارترین سبک بازی‌های رایانه شخصی می‌پردازد. در میخانه بد نور ما یک صندلی بگیرید و لطفاً پوکه اجنه را نادیده بگیرید. کاردستی - در یک شکل یا شکل دیگر - به یک پایه اصلی RPG تبدیل شده است و شما را تشویق می کند تا از ماجراجویی های هیجان انگیز خود استراحت کنید و قبل از تبدیل آنها به چیزی که امیدواریم مفید باشد، مجموعه ای از مواد و پول نقد جمع آوری کنید. بیشتر ازش متنفرم. این گزارش در حوزهٔ بازی‌های PC و استیم توسط رسانهٔ معتبر PC Gamer منتشر شده است.",
       "highlightsFa": [
-        "دسته‌بندی موضوعی: معرفی و تریلر (معرفی و تریلر بازی‌ها)",
-        "منبع اصلی انتشار: Polygon"
+        "دسته‌بندی موضوعی: PC و استیم (بازی‌های PC و استیم)",
+        "منبع اصلی انتشار: PC Gamer"
       ],
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/23239873/Screen_Shot_2022_02_13_at_8.46.21_PM.png",
-      "sourceId": "polygon",
-      "sourceName": "Polygon",
-      "sourceHomepage": "https://www.polygon.com/",
-      "url": "https://www.polygon.com/fantasy-books-with-the-most-expansive-worldbuilding/",
-      "publishedAt": "2026-12-05T05:00:18+00:00",
+      "image": "https://cdn.mos.cms.futurecdn.net/w5nsTFZBfZEpoNe7zsVR4N-1920-80.jpg",
+      "sourceId": "pc-gamer",
+      "sourceName": "PC Gamer",
+      "sourceHomepage": "https://www.pcgamer.com/",
+      "url": "https://www.pcgamer.com/games/rpg/the-great-rpg-debate-should-we-give-crafting-in-rpgs-the-boot/",
+      "publishedAt": "2026-12-05T16:00:00+00:00",
       "alsoReportedBy": [],
       "featured": true
     },
     {
-      "id": "gaming-marvel-s-digital-app-is-officially-shuttin-f1615711",
+      "id": "gaming-rockstar-just-preserved-gta-6-s-developmen-768d506a",
       "channel": "gaming",
       "category": "releases",
       "categoryFa": "معرفی و تریلر",
-      "titleFa": "اپلیکیشن دیجیتال مارول رسما در سال 2026 خاموش می شود",
-      "titleEn": "Marvel's Digital App is Officially Shutting Down in 2026",
-      "summaryFa": "در دو دهه گذشته، طرفداران مارول کامیکس یک گزینه اصلی و قابل اعتماد برای خواندن کتابخانه کتاب های کمیک این شرکت داشتند: Marvel Unlimited. این دوره به زودی به پایان خواهد رسید، زیرا مارول این هفته اعلام کرد که قصد دارد برنامه Marvel Unlimited را در ماه دسامبر بازنشسته کند و گزینه جدیدی را از یک ارائه دهنده کمیک دیجیتال جایگزین آن کند. این گزارش در حوزهٔ معرفی و تریلر بازی‌ها توسط رسانهٔ معتبر Polygon منتشر شده است.",
+      "titleFa": "راک استار توسعه GTA 6 را به شکلی بی سابقه حفظ کرد",
+      "titleEn": "Rockstar Just Preserved GTA 6's Development In An Unprecedented Way",
+      "summaryFa": "غیرقابل انکار است که Grand Theft Auto 6 یکی از مهم ترین بازی های دهه خواهد بود، بنابراین تلاش برای حفظ آن مطمئنا قابل قدردانی است. طبق یک گزارش جدید، Rockstar تضمین کرده است که بازی و روند توسعه آن در کتابخانه ملی فرانسه حفظ خواهد شد. این گزارش در حوزهٔ معرفی و تریلر بازی‌ها توسط رسانهٔ معتبر Polygon منتشر شده است.",
       "highlightsFa": [
         "دسته‌بندی موضوعی: معرفی و تریلر (معرفی و تریلر بازی‌ها)",
         "منبع اصلی انتشار: Polygon"
       ],
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/spider-man-marvel-comics.jpg",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/grand-theft-auto-6-jason-and-lucia-kiss.jpg",
       "sourceId": "polygon",
       "sourceName": "Polygon",
       "sourceHomepage": "https://www.polygon.com/",
-      "url": "https://www.polygon.com/marvel-unlimited-shutting-down-end-date-november-2026/",
-      "publishedAt": "2026-12-05T02:58:18+00:00",
+      "url": "https://www.polygon.com/gta-6-national-library-of-france-archive/",
+      "publishedAt": "2026-12-05T15:53:48+00:00",
       "alsoReportedBy": [],
       "featured": true
+    },
+    {
+      "id": "gaming-power-rangers-fighting-game-battle-for-the-cd6d1bda",
+      "channel": "gaming",
+      "category": "pc",
+      "categoryFa": "PC و استیم",
+      "titleFa": "بازی مبارزه ای Power Rangers Battle for the Grid از Steam خارج می شود، در حالی که خدمات آنلاین اواخر این ماه به پایان می رسد.",
+      "titleEn": "Power Rangers fighting game Battle for the Grid is being pulled from Steam, while online services will end later this month",
+      "summaryFa": "Power Rangers: Battle for the Grid، بازی مبارزه ای nWay Inc بر اساس برنامه تلویزیونی ابرقهرمانی سابان، از Steam خارج می شود، در حالی که خدمات آنلاین اواخر این ماه به پایان می رسد. NWay این اعلامیه را در وب سایت بازی به اشتراک گذاشت. \"پس از بیش از 7 سال نبرد، ما اخبار سختی را به اشتراک می‌گذاریم. Power Rangers: Battle from the Grid از ویترین فروشگاه‌های دیجیتال حذف می‌شود و سرویس‌های آنلاین بسته خواهند شد.\" هیچ دلیلی برای تعطیلی ارائه نشده است، اگرچه مسائل مربوط به مجوز محتمل ترین دلیل است. این گزارش در حوزهٔ بازی‌های PC و استیم توسط رسانهٔ معتبر PC Gamer منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: PC و استیم (بازی‌های PC و استیم)",
+        "منبع اصلی انتشار: PC Gamer"
+      ],
+      "image": "https://cdn.mos.cms.futurecdn.net/t43eSnrHrgRvHFB4yn3WvK-1920-80.jpg",
+      "sourceId": "pc-gamer",
+      "sourceName": "PC Gamer",
+      "sourceHomepage": "https://www.pcgamer.com/",
+      "url": "https://www.pcgamer.com/games/fighting/power-rangers-fighting-game-battle-for-the-grid-is-being-pulled-from-steam-while-online-services-will-end-later-this-month/",
+      "publishedAt": "2026-12-05T15:36:54+00:00",
+      "alsoReportedBy": [],
+      "featured": true
+    },
+    {
+      "id": "gaming-zombie-apocalypse-archie-show-casts-more-i-f0776c14",
+      "channel": "gaming",
+      "category": "releases",
+      "categoryFa": "معرفی و تریلر",
+      "titleFa": "Zombie Apocalypse Archie Show شخصیت های نمادین بیشتری را به نمایش می گذارد",
+      "titleEn": "Zombie Apocalypse Archie Show Casts More Iconic Characters",
+      "summaryFa": "زندگی پس از مرگ با آرچی، یک نمایش جدید بر اساس سری کمیک آرچی که در آن ساکنان ریوردیل باید از یک آخرالزمان زامبی جان سالم به در ببرند، همچنان به تقویت بازیگران خود ادامه می دهد. این شامل انتخاب نسخه‌های سریال از شخصیت‌های نمادینی مانند شریل بلواسوم و رجی مانتل است. این گزارش در حوزهٔ معرفی و تریلر بازی‌ها توسط رسانهٔ معتبر Polygon منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: معرفی و تریلر (معرفی و تریلر بازی‌ها)",
+        "منبع اصلی انتشار: Polygon"
+      ],
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/21954329/RVD305b_0121b.jpg",
+      "sourceId": "polygon",
+      "sourceName": "Polygon",
+      "sourceHomepage": "https://www.polygon.com/",
+      "url": "https://www.polygon.com/afterlife-with-archied-december-2026-casting/",
+      "publishedAt": "2026-12-05T15:19:49+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "gaming-50-years-later-one-of-the-greatest-film-fr-0027f9ee",
+      "channel": "gaming",
+      "category": "releases",
+      "categoryFa": "معرفی و تریلر",
+      "titleFa": "50 سال بعد، یکی از بهترین فرانچایزهای فیلم تمام دوران رسما از HBO Max پخش شد.",
+      "titleEn": "50 Years Later, One of the Greatest Film Franchises of All Time Is Officially on HBO Max",
+      "summaryFa": "در حال حاضر در سینماها، فیلم بیوگرافی I Play Rocky به داستان زندگی واقعی سیلوستر استالونه از ساخت راکی ​​اصلی می پردازد. ظهور استالونه بسیار زیاد بود: او از بازیگری ناشناس به بازی در فیلمی تبدیل شد که برنده اسکار بهترین فیلم شد. ظهور او به حدی بود که جانی کارسون یک بار به استالونه گفت: \"اگر آنها فیلمی درباره چگونگی پیدایش این فیلم می ساختند، باور نمی کردی.\". این گزارش در حوزهٔ معرفی و تریلر بازی‌ها توسط رسانهٔ معتبر Polygon منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: معرفی و تریلر (معرفی و تریلر بازی‌ها)",
+        "منبع اصلی انتشار: Polygon"
+      ],
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/mcdrofo_mg014.jpg",
+      "sourceId": "polygon",
+      "sourceName": "Polygon",
+      "sourceHomepage": "https://www.polygon.com/",
+      "url": "https://www.polygon.com/rocky-creed-franchise-on-hbo-max/",
+      "publishedAt": "2026-12-05T15:00:18+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "gaming-another-99-incredible-details-in-gta-6-b3e57211",
+      "channel": "gaming",
+      "category": "releases",
+      "categoryFa": "معرفی و تریلر",
+      "titleFa": "99 جزئیات باورنکردنی دیگر در GTA 6",
+      "titleEn": "Another 99 Incredible Details in GTA 6",
+      "summaryFa": "Grand Theft Auto 6 بهترین بازی ویدیویی قرن است که مورد بازبینی قرار گرفته و موفق ترین محصول سرگرمی در تمام دوران عرضه شده است. فهرست طولانی دلایلی برای این وجود دارد، اما یکی از آنها توجه بی نظیر آن به کوچکترین جزئیات است. نتیجه یک لیست طولانی دیگر از جزئیات چشمک زدن، سیستم های مخفی و شگفتی های پنهان برای پیگیری لیست عظیم قبلی است که ساخته بودیم: در اینجا 99 جزئیات باورنکردنی دیگر در GTA 6 وجود دارد. 1. این گزارش در حوزهٔ معرفی و تریلر بازی‌ها توسط رسانهٔ معتبر IGN منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: معرفی و تریلر (معرفی و تریلر بازی‌ها)",
+        "منبع اصلی انتشار: IGN"
+      ],
+      "image": "https://assets-prd.ignimgs.com/2026/12/04/gta6-another99details-blogroll3-1796352206911.jpg",
+      "sourceId": "ign",
+      "sourceName": "IGN",
+      "sourceHomepage": "https://www.ign.com/",
+      "url": "https://www.ign.com/articles/another-99-incredible-details-in-gta-6",
+      "publishedAt": "2026-12-05T15:00:00+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "gaming-emmy-winning-gta-6-actor-stephen-root-says-7ae0b824",
+      "channel": "gaming",
+      "category": "releases",
+      "categoryFa": "معرفی و تریلر",
+      "titleFa": "استفن روت بازیگر برنده جایزه امی GTA 6 می گوید 15000 خط صوتی برای برایان ضبط کرده است.",
+      "titleEn": "Emmy-winning GTA 6 actor Stephen Root says he recorded 15,000 voice lines for Brian",
+      "summaryFa": "استفن روت برنده امی اکنون می تواند به درستی در مورد نقش خود به عنوان برایان هدر از GTA 6 صحبت کند، پس از اینکه به طور تصادفی اجازه داد او در بازی های حماسی راک استار هفته ها قبل از عرضه حضور داشته باشد. یک نکته جالب از این واقعیت ناشی می شود که Root ظاهراً حدود 15000 خط دیالوگ را برای بازی ضبط کرده است. GTA 6 یک بازی بزرگ و پیچیده است بدون توجه به اینکه در چه گوشه ای از جهان باز نگاه می کنید - و این به شخصیت های عجیب و غریب آن گسترش می یابد که می توانید انتخاب کنید گاهی اوقات به طور کامل آنها را نادیده بگیرید، در صورت امکان، یا در تماس های تلفنی و معاشرت با آنها شرکت کنید. یکی از این شخصیت ها برایان هدر است، یک هل دهنده مواد مخدر و. این گزارش در حوزهٔ معرفی و تریلر بازی‌ها توسط رسانهٔ معتبر GamesRadar+ منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: معرفی و تریلر (معرفی و تریلر بازی‌ها)",
+        "منبع اصلی انتشار: GamesRadar+ · بازتاب هم‌زمان در IGN"
+      ],
+      "image": "https://cdn.mos.cms.futurecdn.net/hDEpCpbkvXZtvrswTnCNom-1920-80.jpg",
+      "sourceId": "gamesradar",
+      "sourceName": "GamesRadar+",
+      "sourceHomepage": "https://www.gamesradar.com/",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/emmy-winning-gta-6-actor-stephen-root-says-he-recorded-15-000-voice-lines-for-brian-its-very-weird/",
+      "publishedAt": "2026-12-05T14:46:05+00:00",
+      "alsoReportedBy": [
+        "IGN"
+      ],
+      "featured": false
+    },
+    {
+      "id": "gaming-iron-man-shows-what-can-get-a-game-reveal-a32569d4",
+      "channel": "gaming",
+      "category": "releases",
+      "categoryFa": "معرفی و تریلر",
+      "titleFa": "Iron Man نشان می‌دهد که چه چیزی می‌تواند نشان دهد که یک بازی از جوایز بازی خارج می‌شود",
+      "titleEn": "Iron Man Shows What Can Get A Game Reveal Kicked Out Of The Game Awards",
+      "summaryFa": "در حالی که The Game Awards معمولاً ده‌ها اعلان بازی جدید را ارائه می‌کند، برخی از آنها به برش نهایی نمی‌رسند. در حالی که نمونه‌های عمومی زیادی از حذف یا حذف برخی افشاگری‌ها از The Game Awards نداشته‌ایم، بازی جدید مرد آهنی EA Motive این را تغییر داد. این گزارش در حوزهٔ معرفی و تریلر بازی‌ها توسط رسانهٔ معتبر Polygon منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: معرفی و تریلر (معرفی و تریلر بازی‌ها)",
+        "منبع اصلی انتشار: Polygon"
+      ],
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/iron-man-game.png",
+      "sourceId": "polygon",
+      "sourceName": "Polygon",
+      "sourceHomepage": "https://www.polygon.com/",
+      "url": "https://www.polygon.com/iron-man-not-in-game-awards/",
+      "publishedAt": "2026-12-05T14:37:32+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "gaming-nightdive-studios-wanted-to-integrate-thie-3bcdd0a2",
+      "channel": "gaming",
+      "category": "releases",
+      "categoryFa": "معرفی و تریلر",
+      "titleFa": "استودیو Nightdive می‌خواست بهترین مود Thief را در ریمستر فوق‌العاده خود ادغام کند، اما جلوه‌های صوتی Silent Hill متوقف شد: «این بلافاصله برای ما امکان‌پذیر نبود».",
+      "titleEn": "Nightdive Studios wanted to integrate Thief's best mod into its superb remaster, but was stopped by Silent Hill sound effects: 'It was immediately not very feasible for us'",
+      "summaryFa": "Thief: The Dark Project Remastered اوایل این هفته به Steam رفت و این یک بازنگری عالی از بهترین بازی مخفی کاری است که تا کنون ساخته شده است. یکی از برجسته‌ترین ویژگی‌های ریمستر، توسعه جدید آن The Tarnished Mirror است که چهار ماموریت عظیم را اضافه می‌کند که توسط سازندگان جاه‌طلبانه‌ترین مد Thief، The Black Parade طراحی شده‌اند. رژه سیاه که به خاطر سطوح بزرگ و دقیق طراحی شده اش مشهور است، به همان اندازه به دنباله ای از Thief از زمان راه اندازی مجدد بحث برانگیز سال 2014 نزدیک شده ایم. و به نظر می رسد که توسعه دهنده ریمستر Nightdive Studios بسیار از شهرت The Black Parade آگاه بوده است. این گزارش در حوزهٔ معرفی و تریلر بازی‌ها توسط رسانهٔ معتبر PC Gamer منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: معرفی و تریلر (معرفی و تریلر بازی‌ها)",
+        "منبع اصلی انتشار: PC Gamer"
+      ],
+      "image": "https://cdn.mos.cms.futurecdn.net/UmXn7GB6fZw97kbHjw9zNW-1920-80.jpg",
+      "sourceId": "pc-gamer",
+      "sourceName": "PC Gamer",
+      "sourceHomepage": "https://www.pcgamer.com/",
+      "url": "https://www.pcgamer.com/games/sim/nightdive-studios-wanted-to-integrate-thiefs-best-mod-into-its-superb-remaster-but-was-stopped-by-silent-hill-sound-effects-it-was-immediately-not-very-feasible-for-us/",
+      "publishedAt": "2026-12-05T13:53:04+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "gaming-warsaw-is-set-to-name-a-street-after-geral-1186ec14",
+      "channel": "gaming",
+      "category": "console",
+      "categoryFa": "کنسول و انحصاری‌ها",
+      "titleFa": "ورشو قرار است به افتخار سریال The Witcher لهستانی، خیابانی را به نام Geralt of Rivia نامگذاری کند.",
+      "titleEn": "Warsaw is set to name a street after Geralt of Rivia in honor of Poland's The Witcher series",
+      "summaryFa": "خیابانی در ورشو در حال برنامه ریزی برای گرامیداشت Geralt of Rivia، قهرمان سری کتاب و بازی های ویدیویی The Witcher است. همانطور که توسط TVP World گزارش شده است، اعضای شورای منطقه Praga-Północ پایتخت لهستان از طرح پیشنهادی در پنجشنبه گذشته، 3 دسامبر حمایت کردند. 10 عضو شورا به این پیشنهاد رای مثبت دادند و تنها دو نفر از رای دادن ممتنع کردند. طبق گزارش‌ها، برنامه‌های اولیه با هدف این بود که جاده را به سادگی گرالت بخوانند، قبل از اینکه یک کمیته برنامه‌ریزی محلی پیشنهادی را ارائه دهد که به جای آن، نام را به گرالت ریویا گسترش دهد - به‌طور واضح‌تر خیابان را به رمان‌های ویچر نویسنده آندری ساپکوفسکی و سی‌دی توسعه‌دهنده لهستانی گره بزند. این گزارش در حوزهٔ کنسول‌ها و عناوین انحصاری توسط رسانهٔ معتبر GamesRadar+ منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: کنسول و انحصاری‌ها (کنسول‌ها و عناوین انحصاری)",
+        "منبع اصلی انتشار: GamesRadar+"
+      ],
+      "image": "https://cdn.mos.cms.futurecdn.net/99ZWxQe29sBrMQAvHa8Pfb-1920-80.jpg",
+      "sourceId": "gamesradar",
+      "sourceName": "GamesRadar+",
+      "sourceHomepage": "https://www.gamesradar.com/",
+      "url": "https://www.gamesradar.com/games/the-witcher/warsaw-is-set-to-name-a-street-after-geralt-of-rivia-in-honor-of-polands-the-witcher-series/",
+      "publishedAt": "2026-12-05T13:48:22+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "gaming-divinity-builds-on-baldur-s-gate-3-s-custo-2cf5c9d0",
+      "channel": "gaming",
+      "category": "console",
+      "categoryFa": "کنسول و انحصاری‌ها",
+      "titleFa": "Divinity بر اساس قابلیت شخصی سازی Baldur's Gate 3 با خالق شخصیت توسعه یافته ساخته شده است.",
+      "titleEn": "Divinity builds on Baldur's Gate 3's customizability with an expanded character creator",
+      "summaryFa": "خالق شخصیت Baldur's Gate 3 در حال حاضر به بازیکنان اجازه می‌دهد تا با جزیی‌ترین جزئیات را سرهم کنند، اما RPG Divinity آینده توسعه‌دهنده سفارشی‌سازی را یک قدم جلوتر می‌برد. از جمله، اکنون اندام تناسلی مارمولک روی میز است. آلنا دوبرووینا، مدیر هنری بازی، در طول یک وبلاگ توسعه‌دهنده از PC Gaming Show گفت: \"انتخاب بازیکن برای ما بسیار مهم است و بخش بزرگی از تجربه بازیکن است. بنابراین ما آشکارا در حال ساخت بر روی آنچه قبلاً داشته‌ایم، اما در حال گسترش هستیم. این گزارش در حوزهٔ کنسول‌ها و عناوین انحصاری توسط رسانهٔ معتبر GamesRadar+ منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: کنسول و انحصاری‌ها (کنسول‌ها و عناوین انحصاری)",
+        "منبع اصلی انتشار: GamesRadar+"
+      ],
+      "image": "https://cdn.mos.cms.futurecdn.net/6pvaxgFHYCDrECxtvwczMn-1920-80.jpg",
+      "sourceId": "gamesradar",
+      "sourceName": "GamesRadar+",
+      "sourceHomepage": "https://www.gamesradar.com/",
+      "url": "https://www.gamesradar.com/games/baldur-s-gate/divinity-builds-on-baldurs-gate-3s-customizability-with-an-expanded-character-creator-if-you-want-to-customize-your-lizards-genitals-be-my-guest/",
+      "publishedAt": "2026-12-05T13:27:43+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "gaming-the-5-best-gta-6-story-missions-ranked-ee9e6d28",
+      "channel": "gaming",
+      "category": "releases",
+      "categoryFa": "معرفی و تریلر",
+      "titleFa": "5 بهترین ماموریت داستانی GTA 6، رتبه بندی شده",
+      "titleEn": "The 5 Best GTA 6 Story Missions, Ranked",
+      "summaryFa": "هفته‌ها پس از انتشار تیتراژ آن، من هنوز به داستان وحشی Grand Theft Auto 6 فکر می‌کنم. جیسون و لوسیا در طول 100 ماموریت از جهنم عبور می‌کنند و در موقعیت‌های خطرناک‌تری قاطی می‌شوند و سعی می‌کنند پول کافی برای خروج از شهر پس‌انداز کنند. Rockstar در ایجاد هر یک از پنج فصل بازی مانند فصل تلویزیونی خاص خود، عالی است، که هر کدام به پایانی انفجاری ختم می شود که یک قابلمه در حال جوشیدن را به جوش می آورد. این گزارش در حوزهٔ معرفی و تریلر بازی‌ها توسط رسانهٔ معتبر Polygon منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: معرفی و تریلر (معرفی و تریلر بازی‌ها)",
+        "منبع اصلی انتشار: Polygon"
+      ],
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/grand-theft-auto-6-jason-with-gun.jpg",
+      "sourceId": "polygon",
+      "sourceName": "Polygon",
+      "sourceHomepage": "https://www.polygon.com/",
+      "url": "https://www.polygon.com/gta-6-best-missions-ranked/",
+      "publishedAt": "2026-12-05T13:00:19+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "gaming-gta-6-devs-were-nervous-about-a-chapter-1-40eb907b",
+      "channel": "gaming",
+      "category": "console",
+      "categoryFa": "کنسول و انحصاری‌ها",
+      "titleFa": "توسعه دهندگان GTA 6 در مورد ماموریت فصل 1 \"تکه از زندگی\" \"عصبی\" بودند.",
+      "titleEn": "GTA 6 devs were \"nervous\" about a Chapter 1 \"slice-of-life\" mission",
+      "summaryFa": "ماموریت های غیرخشونت آمیز GTA 6 گاهی به اندازه تیراندازی های خونین حماسه جنایی یا صحنه های تعقیب و گریز سرگیجه آور هیجان انگیز هستند، اما توسعه دهندگان Rockstar Games نیز نسبت به ساخت آن لحظات آرام تر «عصبی» بودند. یک ماموریت به یاد ماندنی بدون اسلحه و عمدتاً بدون جرم و جنایت در اوایل بازی انجام می شود. لوسیا تازه از زندان بیرون آمده است و جیسون تصمیم می گیرد او را به همه دوستان جدیدش در بار غواصی Rusty Anchor معرفی کند. بازیکنان می توانند نوشیدنی بنوشند، برقصند، به موسیقی زنده گوش دهند، مارمولکی که کلاه بر سر دارد را نجات دهند، در مکالمات کاملاً نادیده گرفته شوند یا همه اینها را نادیده بگیرند تا در حمام کثیف بلند شوند. این گزارش در حوزهٔ کنسول‌ها و عناوین انحصاری توسط رسانهٔ معتبر GamesRadar+ منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: کنسول و انحصاری‌ها (کنسول‌ها و عناوین انحصاری)",
+        "منبع اصلی انتشار: GamesRadar+"
+      ],
+      "image": "https://cdn.mos.cms.futurecdn.net/WCUSnDP6CwC78uviCLYwfU-1920-80.jpg",
+      "sourceId": "gamesradar",
+      "sourceName": "GamesRadar+",
+      "sourceHomepage": "https://www.gamesradar.com/",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-devs-were-nervous-about-a-chapter-1-slice-of-life-mission-but-rockstar-boss-says-those-non-violent-moments-are-his-favorite/",
+      "publishedAt": "2026-12-05T12:49:18+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "gaming-silver-palace-version-1-0-burned-to-cinder-aeb30495",
+      "channel": "gaming",
+      "category": "releases",
+      "categoryFa": "معرفی و تریلر",
+      "titleFa": "تریلر راه اندازی «Burned to Cinders» نسخه 1.0 Silver Palace، جزئیات",
+      "titleEn": "Silver Palace version 1.0 ‘Burned to Cinders’ launch trailer, details",
+      "summaryFa": "ناشر Elementa و توسعه دهنده Silver Studio تریلر رسمی معرفی و اطلاعات جدید برای …. این گزارش در حوزهٔ معرفی و تریلر بازی‌ها توسط رسانهٔ معتبر Gematsu منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: معرفی و تریلر (معرفی و تریلر بازی‌ها)",
+        "منبع اصلی انتشار: Gematsu"
+      ],
+      "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Silver-Palace_2026_12-05-26_004.jpg",
+      "sourceId": "gematsu",
+      "sourceName": "Gematsu",
+      "sourceHomepage": "https://www.gematsu.com/",
+      "url": "https://www.gematsu.com/2026/12/silver-palace-version-1-0-burned-to-cinders-launch-trailer-details",
+      "publishedAt": "2026-12-05T12:45:31+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "gaming-crusader-kings-3-game-director-admits-to-u-b3952c96",
+      "channel": "gaming",
+      "category": "releases",
+      "categoryFa": "معرفی و تریلر",
+      "titleFa": "کارگردان بازی Crusader Kings 3 به استفاده از هوش مصنوعی در نوشتن جدیدترین DLC خود اعتراف می کند، اما ادعا می کند که مشکل بزرگتر این است که او به کسی اجازه نداد نتایج را بررسی کند: \"بخشی از رویدادها دارای نوشته هایی هستند که به طور قابل توجهی پایین تر از استانداردهای کیفیت ما هستند.\"",
+      "titleEn": "Crusader Kings 3 game director admits to using AI in writing its latest DLC, but claims the bigger problem is he didn't let anyone check the results: 'A portion of the events have writing that is significantly below our quality standards'",
+      "summaryFa": "DLC Silk & Silver بازی Crusader Kings 3 ماه گذشته در Steam راه اندازی شد و به بازیکنان اجازه داد کنترل یک عملیات تجاری قرون وسطایی را به عهده بگیرند. اما خریداران DLC به زودی شروع به گزارش چیزی در مورد نوشتن برای توسعه کردند، به این گمان که بخش قابل توجهی از آن با هوش مصنوعی تولید شده است. بازیکنان متوجه شدند که بسیاری از رویدادهای DLC دارای لحن عجیب و غریب هستند یا از ساختارهای عباراتی استفاده می کنند که به طور معمول توسط چت ربات های LLM مستقر شده اند. دیروز، این شکها توسط الکساندر اولتنر، کارگردان بازی CK3 تایید شد، او اعتراف کرد که شخصا از ابزارهای هوش مصنوعی برای نوشتن رویدادها برای افزونه استفاده کرده است. این گزارش در حوزهٔ معرفی و تریلر بازی‌ها توسط رسانهٔ معتبر PC Gamer منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: معرفی و تریلر (معرفی و تریلر بازی‌ها)",
+        "منبع اصلی انتشار: PC Gamer"
+      ],
+      "image": "https://cdn.mos.cms.futurecdn.net/KnMdGwd3NGtjAtBQThgyZX-1920-80.jpg",
+      "sourceId": "pc-gamer",
+      "sourceName": "PC Gamer",
+      "sourceHomepage": "https://www.pcgamer.com/",
+      "url": "https://www.pcgamer.com/games/strategy/crusader-kings-3-game-director-admits-to-using-ai-in-writing-its-latest-dlc-but-claims-the-bigger-problem-is-he-didnt-let-anyone-check-the-results-a-portion-of-the-events-have-writing-that-is-significantly-below-our-quality-standards/",
+      "publishedAt": "2026-12-05T12:39:45+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "gaming-joey-pants-reveals-why-he-originally-turne-4d9ca7e0",
+      "channel": "gaming",
+      "category": "releases",
+      "categoryFa": "معرفی و تریلر",
+      "titleFa": "جوی شلوار فاش می‌کند که چرا در ابتدا «شب خشونت‌آمیز ۲» را رد کرد",
+      "titleEn": "Joey Pants Reveals Why He Originally Turned Down 'Violent Night 2'",
+      "summaryFa": "Violent Night 2 با بازگشت دیوید هاربر به عنوان بی رحم ترین بابانوئل تاریخ سینما در حال حاضر در سینماها اکران می شود. برای دنباله، هاربر با سه نفر از بازیکنان پشتیبان ستاره همراه می شود. قابل توجه ترین کریستن بل در نقش خانم کلاوس است، یک جنگجوی شدیدا محافظ (درست مانند شوهرش) که درست در لحظه مناسب به مبارزه می پیوندد. در مقابل بندرگاه جرد هریس در نقش یک گانگستر بی رحم به نام میسون قرار دارد. سرانجام، جو پانتولیانو در نقش هارتمن، یک اسباب‌بازی قدیمی مهربان است که در مرکز خریدی کار می‌کند که در آن بابانوئل که اکنون از قدرت هاربر خارج شده، پس از پایان یافتن در لیست شیطان خودش به دام افتاده است. این گزارش در حوزهٔ معرفی و تریلر بازی‌ها توسط رسانهٔ معتبر Polygon منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: معرفی و تریلر (معرفی و تریلر بازی‌ها)",
+        "منبع اصلی انتشار: Polygon"
+      ],
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/2606_fp_1141709u_00186811r.jpg",
+      "sourceId": "polygon",
+      "sourceName": "Polygon",
+      "sourceHomepage": "https://www.polygon.com/",
+      "url": "https://www.polygon.com/violent-night-2-joey-pants-interview/",
+      "publishedAt": "2026-12-05T12:01:18+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "gaming-thousand-hells-is-this-year-s-most-charmin-5370caef",
+      "channel": "gaming",
+      "category": "pc",
+      "categoryFa": "PC و استیم",
+      "titleFa": "هزار جهنم جذاب ترین داستان نویس امسال است، با کوله باری از پیچ و تاب",
+      "titleEn": "Thousand Hells is this year's most charming storyteller, with a bottomless bag of twists",
+      "summaryFa": "هنگامی که غریبه روی نیمکت روبروی شما می لغزد، شما سومین پرچم مید خود را به عقب می کوبید، چهره ای بلند که با خز قرمز مایل به قرمز تزئین شده است، چشمانی که از میان انبوهی از موهای سفید درشت می درخشند. یک دست بزرگ با دستکش به میخانه دار اشاره می کند تا فنجان شما را دوباره پر کند. دیگری کیسه ای از سکه های شکلاتی را روی میز پرتاب می کند. غریبه برای یکی از شما کار دارد. این گزارش در حوزهٔ بازی‌های PC و استیم توسط رسانهٔ معتبر Rock Paper Shotgun منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: PC و استیم (بازی‌های PC و استیم)",
+        "منبع اصلی انتشار: Rock Paper Shotgun"
+      ],
+      "image": "https://assetsio.gnwcdn.com/Thousand-Hells-Advent-Calendar-2026.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "sourceId": "rock-paper-shotgun",
+      "sourceName": "Rock Paper Shotgun",
+      "sourceHomepage": "https://www.rockpapershotgun.com/",
+      "url": "https://www.rockpapershotgun.com/thousand-hells-is-this-years-most-charming-storyteller-with-a-bottomless-bag-of-twists",
+      "publishedAt": "2026-12-05T12:00:00+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "gaming-one-of-the-best-cartoons-ever-made-is-now-3a0914d9",
+      "channel": "gaming",
+      "category": "releases",
+      "categoryFa": "معرفی و تریلر",
+      "titleFa": "یکی از بهترین کارتون های ساخته شده در حال حاضر به صورت رایگان در تلویزیون پلوتو پخش می شود",
+      "titleEn": "One of the Best Cartoons Ever Made Is Now Streaming for Free on Pluto TV",
+      "summaryFa": "تعداد زیادی نمایش متحرک وجود دارد که تماشای معمولی آن کاملا قابل قبول است. اگر هر قسمت از Futurama را ده ها بار دیده اید و فقط می خواهید در حین انجام کارهای خانه آن را نیمه تماشا کنید، خوب است. مطمئناً، شما از دست برخی از گنگ‌های بصری خواهید رفت، اما همچنان می‌خندید. سپس نمایش هایی وجود دارد که توجه شما را بیشتر می طلبد. حتی با مشاهده مکرر، برخی از نمایش ها از شما می خواهند که گوشی خود را کنار بگذارید و به تجربه کامل متعهد شوید. جک سامورایی یکی از آن برنامه‌هاست و خوشبختانه پس از اینکه HBO Max آن را در تابستان از فهرست خود حذف کرد، خانه جدیدی در تلویزیون پلوتو به صورت رایگان پیدا کرد. این گزارش در حوزهٔ معرفی و تریلر بازی‌ها توسط رسانهٔ معتبر Polygon منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: معرفی و تریلر (معرفی و تریلر بازی‌ها)",
+        "منبع اصلی انتشار: Polygon"
+      ],
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/8076897/SamuraiJack_Image11.jpg",
+      "sourceId": "polygon",
+      "sourceName": "Polygon",
+      "sourceHomepage": "https://www.polygon.com/",
+      "url": "https://www.polygon.com/samurai-jack-where-to-stream-pluto-tv-free/",
+      "publishedAt": "2026-12-05T11:06:18+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "gaming-forget-silksong-dlc-2026-s-best-metroidvan-cffa90d0",
+      "channel": "gaming",
+      "category": "pc",
+      "categoryFa": "PC و استیم",
+      "titleFa": "DLC Silksong را فراموش کنید، بهترین بازی Metroidvania در سال 2026 یک بازی ضروری در استیم است",
+      "titleEn": "Forget Silksong DLC, 2026's Best Metroidvania Is a Must-Play on Steam",
+      "summaryFa": "Monomoon یک نمونه کلاسیک از یک بازی ویدیویی است که تقریباً غیرممکن است که در مورد آن صحبت کنید بدون اینکه چیزی که آن را خاص می کند. مانند Animal Well و Tunic، دو بازی تاثیرگذار که در سراسر Monomoon نقش پنجه دارند، جادوی پلتفرم پازل مغز بزرگ Gentle Giant توسعه دهنده در کشف رازهایی است که از لحظه شروع ماجراجویی در دید آشکار پنهان هستند. این گزارش در حوزهٔ بازی‌های PC و استیم توسط رسانهٔ معتبر Polygon منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: PC و استیم (بازی‌های PC و استیم)",
+        "منبع اصلی انتشار: Polygon"
+      ],
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/monomoon-temple-gates.jpg",
+      "sourceId": "polygon",
+      "sourceName": "Polygon",
+      "sourceHomepage": "https://www.polygon.com/",
+      "url": "https://www.polygon.com/monomoon-pc-recommendation/",
+      "publishedAt": "2026-12-05T11:00:17+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "gaming-forget-blade-runner-2099-ridley-scott-s-ca-372e60ed",
+      "channel": "gaming",
+      "category": "releases",
+      "categoryFa": "معرفی و تریلر",
+      "titleFa": "بلید رانر 2099 را فراموش کنید، سریال علمی تخیلی کنسل شده ریدلی اسکات Is Westworld Meets Blade Runner",
+      "titleEn": "Forget Blade Runner 2099, Ridley Scott’s Canceled Sci-Fi Series Is Westworld Meets Blade Runner",
+      "summaryFa": "پیش فرض Blade Runner 2099 یک فروش آسان است. در دنیایی که ریدلی اسکات در آن این سوال را مطرح کرد که انسان بودن به چه معناست، به ما زمان بیشتری بدهید تا مانند مرگ و زندگی باشد. اما نسخه مورد علاقه من از این سوال در داستان علمی تخیلی اسکات از نمایشی متفاوت سرچشمه می گیرد. چه اتفاقی می‌افتد وقتی آینده بشریت را به دستان دو اندرویدی بسپارید که باید بفهمند چگونه پدر و مادر شوند؟. این گزارش در حوزهٔ معرفی و تریلر بازی‌ها توسط رسانهٔ معتبر Polygon منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: معرفی و تریلر (معرفی و تریلر بازی‌ها)",
+        "منبع اصلی انتشار: Polygon"
+      ],
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/08/tcdraby_h7097.jpg",
+      "sourceId": "polygon",
+      "sourceName": "Polygon",
+      "sourceHomepage": "https://www.polygon.com/",
+      "url": "https://www.polygon.com/ridley-scott-raised-by-wolves-hbo-peak-scifi/",
+      "publishedAt": "2026-12-05T10:05:17+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "gaming-a-definitive-list-of-every-doctor-who-chri-175b6230",
+      "channel": "gaming",
+      "category": "releases",
+      "categoryFa": "معرفی و تریلر",
+      "titleFa": "فهرستی قطعی از هر قسمت کریسمس «Doctor Who» که از بدترین تا بهترین رتبه بندی شده است",
+      "titleEn": "A Definitive List of Every 'Doctor Who' Christmas Episode, Ranked From Worst to Best",
+      "summaryFa": "به عنوان یک بریتانیایی، من همیشه یک برنامه تلویزیونی خوب برای کریسمس را دوست داشتم. هیچ چیز بهتر از این نیست که در شب کریسمس، روز کریسمس یا حتی روز باکس قرار بگیرید تا از یک قسمت مستقل یا طولانی سریال مورد علاقه خود لذت ببرید. در حالی که سریال های ایالات متحده همچنین دارای قسمت های تعطیلات هستند، ویژه کریسمس در بریتانیا بسیار خاص هستند: آنها متناسب با برنامه تعطیلات کریسمس شما تنظیم شده اند. این گزارش در حوزهٔ معرفی و تریلر بازی‌ها توسط رسانهٔ معتبر Polygon منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: معرفی و تریلر (معرفی و تریلر بازی‌ها)",
+        "منبع اصلی انتشار: Polygon"
+      ],
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/doctor-who-christmas-list-smith.jpg",
+      "sourceId": "polygon",
+      "sourceName": "Polygon",
+      "sourceHomepage": "https://www.polygon.com/",
+      "url": "https://www.polygon.com/the-best-doctor-who-christmas-specials-ranked/",
+      "publishedAt": "2026-12-05T10:00:17+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "gaming-what-are-we-all-playing-this-weekend-b82e6a91",
+      "channel": "gaming",
+      "category": "pc",
+      "categoryFa": "PC و استیم",
+      "titleFa": "این آخر هفته همه ما چه بازی می کنیم؟",
+      "titleEn": "What are we all playing this weekend?",
+      "summaryFa": "من WAWAPTW را به ریشه هایش برمی گردم: معرفی های کوتاه. در اینجا بازی هایی است که ما انجام می دهیم. ادامه مطلب. این گزارش در حوزهٔ بازی‌های PC و استیم توسط رسانهٔ معتبر Rock Paper Shotgun منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: PC و استیم (بازی‌های PC و استیم)",
+        "منبع اصلی انتشار: Rock Paper Shotgun"
+      ],
+      "image": "https://assetsio.gnwcdn.com/ponte-alla-carraia-1600.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "sourceId": "rock-paper-shotgun",
+      "sourceName": "Rock Paper Shotgun",
+      "sourceHomepage": "https://www.rockpapershotgun.com/",
+      "url": "https://www.rockpapershotgun.com/what-are-we-all-playing-this-weekend-411",
+      "publishedAt": "2026-12-05T09:00:00+00:00",
+      "alsoReportedBy": [],
+      "featured": false
     },
     {
       "id": "gaming-the-game-that-saw-palworld-s-riff-on-pokem-f11eea3f",
@@ -187,48 +609,6 @@ window.__VALHALLA_GAMING_NEWS__ = {
       "sourceHomepage": "https://www.gamesradar.com/",
       "url": "https://www.gamesradar.com/games/survival/the-game-that-saw-palworlds-pokemon-like-monsters-and-said-hold-my-beer-reveals-its-most-blatant-creature-clone-yet-literally-just-sekhmet/",
       "publishedAt": "2026-12-05T01:14:13+00:00",
-      "alsoReportedBy": [],
-      "featured": true
-    },
-    {
-      "id": "gaming-51-years-ago-peanuts-put-snoopy-in-its-wei-36f8d906",
-      "channel": "gaming",
-      "category": "releases",
-      "categoryFa": "معرفی و تریلر",
-      "titleFa": "51 سال پیش، «بادام زمینی» اسنوپی را در عجیب ترین مثلث عشقی خود قرار داد.",
-      "titleEn": "51 Years Ago, 'Peanuts' Put Snoopy in Its Weirdest Love Triangle",
-      "summaryFa": "لینوس ون پلت فیلسوف و الهیدان مقیم بادام زمینی است. در حالی که دیالوگ‌های او تقریباً در نیمه‌های راه بادام زمینی تا حدودی شکوفا می‌شد، لینوس اغلب با نقل قول از اناجیل یا کنار گذاشتن جنبه‌های فلسفی به موقعیت‌ها واکنش نشان می‌داد. بخش بزرگی از ضربات لینوس در واقع این بود که این بچه 5 ساله با یک پتوی امنیتی نیز به نظر می رسید که در مقطعی از حوزه علمیه فارغ التحصیل شده باشد. این گزارش در حوزهٔ معرفی و تریلر بازی‌ها توسط رسانهٔ معتبر Polygon منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: معرفی و تریلر (معرفی و تریلر بازی‌ها)",
-        "منبع اصلی انتشار: Polygon"
-      ],
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/peanuts-truffles.jpg",
-      "sourceId": "polygon",
-      "sourceName": "Polygon",
-      "sourceHomepage": "https://www.polygon.com/",
-      "url": "https://www.polygon.com/peanuts-linus-snoopy-truffles/",
-      "publishedAt": "2026-12-05T01:00:17+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "gaming-two-of-d-d-s-missing-species-return-in-a-n-f645b17e",
-      "channel": "gaming",
-      "category": "releases",
-      "categoryFa": "معرفی و تریلر",
-      "titleFa": "دو مورد از گونه های گمشده D&D در کتاب قلمروهای فراموش شده جدید باز می گردند",
-      "titleEn": "Two of D&D’s Missing Species Return in a New Forgotten Realms Book",
-      "summaryFa": "خالق محیط Forgotten Realms Dungeons & Dragons، اد گرین‌وود، با یک کتاب راهنمای منطقه‌ای جدید بازگشته است که سرزمین‌های دوست داشتنی دیلند را بررسی می‌کند. راهنمای دایلندز اولین کتاب از چهار گانه برنامه‌ریزی‌شده کتاب‌هایی است که به دیل‌ها، بخشی نمادین از فضای سرزمین‌های فراموش شده اختصاص داده شده است. این کتاب که توسط Mythmakers منتشر شده است بخشی از پروژه جاه طلبانه Realmsbound است که هدف آن ارائه کتاب های منبع برای هر گوشه از قلمروها است. این گزارش در حوزهٔ معرفی و تریلر بازی‌ها توسط رسانهٔ معتبر Polygon منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: معرفی و تریلر (معرفی و تریلر بازی‌ها)",
-        "منبع اصلی انتشار: Polygon"
-      ],
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/9295591/wotc.jpg",
-      "sourceId": "polygon",
-      "sourceName": "Polygon",
-      "sourceHomepage": "https://www.polygon.com/",
-      "url": "https://www.polygon.com/dnd-dungeons-dragons-forgotten-realms-guide-to-the-dalelands-half-elf-orc/",
-      "publishedAt": "2026-12-05T01:00:17+00:00",
       "alsoReportedBy": [],
       "featured": false
     },
@@ -275,27 +655,6 @@ window.__VALHALLA_GAMING_NEWS__ = {
       "featured": false
     },
     {
-      "id": "gaming-brian-s-voice-actor-recorded-15-000-lines-5bdb1422",
-      "channel": "gaming",
-      "category": "releases",
-      "categoryFa": "معرفی و تریلر",
-      "titleFa": "صداپیشه برایان 15000 خط دیالوگ برای GTA 6 ضبط کرد.",
-      "titleEn": "Brian's Voice Actor Recorded 15,000 Lines of Dialogue for GTA 6",
-      "summaryFa": "استفن روت، بازیگر برنده جایزه امی، که اکنون بیشتر به عنوان صدای برایان هدر در GTA 6 شناخته می شود، می گوید که 15000 خط ADR را برای بازی رکوردشکن Rockstar ضبط کرده است. GTA 6 یک بازی عظیم است. در واقع، بسیاری از بازیکنان هنوز در حال کار در فصل 3 هستند، بخشی که پر از ماموریت های جانبی برای تکمیل و مناطق مختلف برای کاوش است. در لئونیدا هیچ کمبودی برای انجام دادن وجود ندارد و همه روش‌هایی که بازیکنان می‌توانند برای نزدیک شدن به ماموریت‌ها انتخاب کنند، که بسیاری از آنها را در کلیپ‌های ویروسی در رسانه‌های اجتماعی مشاهده کرده‌ایم. این گزارش در حوزهٔ معرفی و تریلر بازی‌ها توسط رسانهٔ معتبر IGN منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: معرفی و تریلر (معرفی و تریلر بازی‌ها)",
-        "منبع اصلی انتشار: IGN"
-      ],
-      "image": "https://assets-prd.ignimgs.com/2026/12/05/stephen-root-brian-gta-6-voice-actor-1796429022223.jpg",
-      "sourceId": "ign",
-      "sourceName": "IGN",
-      "sourceHomepage": "https://www.ign.com/",
-      "url": "https://www.ign.com/articles/brians-voice-actor-recorded-15000-lines-of-dialogue-for-gta-6",
-      "publishedAt": "2026-12-05T00:06:34+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
       "id": "gaming-outliving-bioware-star-wars-the-old-republ-71567c35",
       "channel": "gaming",
       "category": "releases",
@@ -338,27 +697,6 @@ window.__VALHALLA_GAMING_NEWS__ = {
       "featured": false
     },
     {
-      "id": "gaming-spider-man-beyond-the-spider-verse-officia-9ce55dbd",
-      "channel": "gaming",
-      "category": "console",
-      "categoryFa": "کنسول و انحصاری‌ها",
-      "titleFa": "Spider-Man: Beyond the Spider-Verse رسما تیزر و جزئیات داستان جدیدی را فاش کرد",
-      "titleEn": "Spider-Man: Beyond the Spider-Verse Officially Reveals New Teaser and Story Details",
-      "summaryFa": "پیش از انتشار اولین تریلر رسمی فیلم Spider-Man: Beyond the Spider-Verse که دوشنبه به صورت آنلاین منتشر می شود، سونی پیکچرز به طرفداران نگاهی پنهانی به ماجراجویی سینمایی مایلز مورالس می دهد. روز جمعه، Sony Pictures Animation با انتشار یک تیزر کوتاه، خلاصه داستان به روز شده و اولین پوستر رسمی فیلم، نگاهی جدید به فصل سوم و پایانی حماسه Spider-Verse نشان داد. این گزارش در حوزهٔ کنسول‌ها و عناوین انحصاری توسط رسانهٔ معتبر Polygon منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: کنسول و انحصاری‌ها (کنسول‌ها و عناوین انحصاری)",
-        "منبع اصلی انتشار: Polygon"
-      ],
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/spider-man_-beyond-the-spider-verse-location-found-0-20-screenshot.jpg",
-      "sourceId": "polygon",
-      "sourceName": "Polygon",
-      "sourceHomepage": "https://www.polygon.com/",
-      "url": "https://www.polygon.com/spider-man-beyond-the-spider-verse-teaser-poster-official-synopsis/",
-      "publishedAt": "2026-12-04T23:18:27+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
       "id": "gaming-diablo-4-players-are-tracking-the-season-1-53acc948",
       "channel": "gaming",
       "category": "console",
@@ -376,344 +714,6 @@ window.__VALHALLA_GAMING_NEWS__ = {
       "sourceHomepage": "https://www.gamesradar.com/",
       "url": "https://www.gamesradar.com/games/diablo/diablo-4-players-are-tracking-the-season-16-changes-blizzard-didnt-mention-like-mythics-dropping-way-more-consistently/",
       "publishedAt": "2026-12-04T22:31:15+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "gaming-how-to-get-the-resource-crusher-in-subnaut-7c72ddc3",
-      "channel": "gaming",
-      "category": "releases",
-      "categoryFa": "معرفی و تریلر",
-      "titleFa": "نحوه دریافت سنگ شکن منبع در Subnautica 2",
-      "titleEn": "How to get the resource crusher in Subnautica 2",
-      "summaryFa": "هنگامی که به‌روزرسانی «Tar Trek» را طی می‌کنید، به سنگ شکن منابع Subnautica 2 نیاز دارید، زیرا این تنها راه برای پردازش برخی مواد بزرگ مانند خوشه‌های لیمو است. با این حال، برای باز کردن قفل طرح به سه اسکن سنگ شکن منبع نیاز است، و با راهنمایی کمی که به شما نشان می دهد کجا را نگاه کنید، به راحتی می توانید زمان زیادی را صرف کاوش در مناطق اشتباه کنید و توجه ناخواسته کلکسیونر محلی لویاتان را به خود جلب کنید. این گزارش در حوزهٔ معرفی و تریلر بازی‌ها توسط رسانهٔ معتبر Polygon منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: معرفی و تریلر (معرفی و تریلر بازی‌ها)",
-        "منبع اصلی انتشار: Polygon"
-      ],
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/subnautica-2-crusher-blueprint.jpg",
-      "sourceId": "polygon",
-      "sourceName": "Polygon",
-      "sourceHomepage": "https://www.polygon.com/",
-      "url": "https://www.polygon.com/subnautica-2-resource-crusher-blueprint-how-to-get/",
-      "publishedAt": "2026-12-04T22:28:34+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "gaming-square-enix-hears-your-demands-for-more-cl-a77ed64a",
-      "channel": "gaming",
-      "category": "console",
-      "categoryFa": "کنسول و انحصاری‌ها",
-      "titleFa": "Square Enix خواسته های شما را برای JRPG های کلاسیک تر می شنود: \"من انتظارات زیادی را می بینم\"",
-      "titleEn": "Square Enix hears your demands for more classic JRPGs: \"I see the many expectations\"",
-      "summaryFa": "یک گذشته‌نگر جدید Octopath Traveler از Square Enix شامل نگاهی خوش بینانه به مجموعه بازی‌های HD-2D است که اکنون به لطف بازی Final Fantasy Resonance تازه منتشر شده، شامل Final Fantasy می‌شود. اگر مشتاق بازی های RPG کلاسیک بیشتری در این سبک هستید، مطمئناً به نظر می رسد که خبرهای خوبی در راه است. اسکوئر انیکس با بررسی «تاریخ سری OCTOPATH TRAVELER، از پیدایش تا تکامل آن به یکی از تحسین‌شده‌ترین فرنچایزهای RPG»، با تهیه‌کنندگان سریال‌هایی مانند تومویا آسانو، ماساشی تاکاهاشی و هیروهیتو سوزوکی مشورت می‌کند. آسانو از نزدیک به مسیر بازی های HD-2D نگاه می کند، سبکی که. این گزارش در حوزهٔ کنسول‌ها و عناوین انحصاری توسط رسانهٔ معتبر GamesRadar+ منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: کنسول و انحصاری‌ها (کنسول‌ها و عناوین انحصاری)",
-        "منبع اصلی انتشار: GamesRadar+"
-      ],
-      "image": "https://cdn.mos.cms.futurecdn.net/gBmNXst3wRMVoj4ar5nCLJ-1920-80.jpg",
-      "sourceId": "gamesradar",
-      "sourceName": "GamesRadar+",
-      "sourceHomepage": "https://www.gamesradar.com/",
-      "url": "https://www.gamesradar.com/games/jrpg/square-enix-hears-your-demands-for-more-classic-jrpgs-i-see-the-many-expectations-that-people-have-been-voicing/",
-      "publishedAt": "2026-12-04T22:14:25+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "gaming-pubg-creator-s-studio-quietly-filed-for-ba-8adbd57b",
-      "channel": "gaming",
-      "category": "industry",
-      "categoryFa": "استودیوها و صنعت",
-      "titleFa": "استودیوی سازنده PUBG بی سر و صدا اعلام ورشکستگی کرد و در ماه اوت فعالیت خود را متوقف کرد.",
-      "titleEn": "PUBG creator's studio quietly filed for bankruptcy and ceased operations in August",
-      "summaryFa": "PlayerUnknown Productions، استودیویی که در سال 2021 توسط سازنده PUBG، برندان گرین تأسیس شد، دیگر وجود ندارد - و همانطور که مشخص است، تقریباً چهار ماه است که از آن ساخته نشده است. پرونده ای در دولت هلند، که توسط Kotaku کشف شد، نشان داد که استودیو در 18 آگوست اعلام ورشکستگی کرده است، و قبل از این اعلامیه، \"عملیات تجاری قبلاً متوقف شده بود.\" طرح گرین پس از PUBG جاه طلبانه بود. در سال 2024، PlayerUnknown Productions، مقدمه: جهان ناشناخته را منتشر کرد، یک نسخه نمایشی فنی از موتوری که برای ساخت Artemis استفاده می‌شد، که قرار بود دنیایی دیجیتال به اندازه یک سیاره واقعی باشد. پیشگفتار به کاربران اجازه می دهد. این گزارش در حوزهٔ صنعت گیم و استودیوها توسط رسانهٔ معتبر PC Gamer منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: استودیوها و صنعت (صنعت گیم و استودیوها)",
-        "منبع اصلی انتشار: PC Gamer · بازتاب هم‌زمان در Eurogamer"
-      ],
-      "image": "https://cdn.mos.cms.futurecdn.net/vjmTQpWCeYZQM25d8J6P7C-1920-80.jpg",
-      "sourceId": "pc-gamer",
-      "sourceName": "PC Gamer",
-      "sourceHomepage": "https://www.pcgamer.com/",
-      "url": "https://www.pcgamer.com/games/survival-crafting/pubg-creators-studio-quietly-filed-for-bankruptcy-and-ceased-operations-in-august/",
-      "publishedAt": "2026-12-04T22:13:26+00:00",
-      "alsoReportedBy": [
-        "Eurogamer"
-      ],
-      "featured": false
-    },
-    {
-      "id": "gaming-the-rise-of-cozy-driving-76fecbc1",
-      "channel": "gaming",
-      "category": "releases",
-      "categoryFa": "معرفی و تریلر",
-      "titleFa": "ظهور رانندگی دنج",
-      "titleEn": "The Rise of Cozy Driving",
-      "summaryFa": "یک استثنای نجیب برای این قانون وجود داشت: برای سال‌ها، شبیه‌سازهای اتوبوس و کامیون لذت روز کاری را جشن می‌گیرند که آرام در اطراف نقشه‌های وسیع با محدودیت سرعت قانونی گشت و گذار می‌کنند. Euro Truck Simulator 2 و American Truck Simulator قدرتمند SCS Software دارای نقشه‌های وسیع و همیشه در حال گسترش واقع‌گرایی شگفت‌انگیز برای حمل کالا به اطراف هستند. اما حال و هوای آن‌ها به‌جای دنج یا آرمان‌آمیز بودن، خنده‌دار و سرگرم‌کننده است. این گزارش در حوزهٔ معرفی و تریلر بازی‌ها توسط رسانهٔ معتبر Polygon منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: معرفی و تریلر (معرفی و تریلر بازی‌ها)",
-        "منبع اصلی انتشار: Polygon"
-      ],
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/over-the-hill-01.png",
-      "sourceId": "polygon",
-      "sourceName": "Polygon",
-      "sourceHomepage": "https://www.polygon.com/",
-      "url": "https://www.polygon.com/cozy-driving-games-over-the-hill/",
-      "publishedAt": "2026-12-04T22:06:59+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "gaming-10-new-movies-to-watch-this-weekend-on-net-1e8bd441",
-      "channel": "gaming",
-      "category": "releases",
-      "categoryFa": "معرفی و تریلر",
-      "titleFa": "10 فیلم جدید برای تماشای آخر این هفته در نتفلیکس، پرایم ویدیو و هالو (4 تا 6 دسامبر)",
-      "titleEn": "10 New Movies to Watch This Weekend on Netflix, Prime Video, and Hulu (December 4-6)",
-      "summaryFa": "آخر هفته مبارک! این آخر هفته برای همه فیلم‌هایی وجود دارد، از The Hunger Games: Sunrise on the Reaping، که در باکس آفیس عالی عمل می‌کند، تا یک مهمانی تعطیلات برای دوستداران ژانر با Violent Night 2. همچنین Behemoth از Tony Gilroy وجود دارد که ممکن است یکی از رقبای این فصل جوایز آینده باشد. این گزارش در حوزهٔ معرفی و تریلر بازی‌ها توسط رسانهٔ معتبر Polygon منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: معرفی و تریلر (معرفی و تریلر بازی‌ها)",
-        "منبع اصلی انتشار: Polygon"
-      ],
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/mcdiiwa_gi015.jpeg",
-      "sourceId": "polygon",
-      "sourceName": "Polygon",
-      "sourceHomepage": "https://www.polygon.com/",
-      "url": "https://www.polygon.com/new-movies-streaming-this-weekend-netflix-december-4-6/",
-      "publishedAt": "2026-12-04T22:01:18+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "gaming-fortnite-officially-announces-new-boosted-f0150358",
-      "channel": "gaming",
-      "category": "releases",
-      "categoryFa": "معرفی و تریلر",
-      "titleFa": "Fortnite رسماً پیش از پایان فصل، گنجینه جدیدی را معرفی کرد",
-      "titleEn": "Fortnite Officially Announces New Boosted Treasure Hours Ahead of Season Finale",
-      "summaryFa": "بازیکنان فورتنایت که در ماه گذشته در بازی شکارچیان گنج حضور داشته‌اند، فقط یک روز دیگر فرصت دارند تا توکن دسترسی به فروشگاه دزدان دریایی را بگیرند و به آنها امکان دسترسی رایگان بدون محدودیت به فروشگاه درون‌بازی بازی بتل رویال را بدهد. روز شنبه، قبل از پایان فصل 7 و رویداد خارج از زمان، بازیکنان بهترین شانس خود را با یک ساعت گنج که از ساعت 11:20 صبح به وقت شرقی تا 1:20 بعد از ظهر است، دریافت خواهند کرد. ET. این گزارش در حوزهٔ معرفی و تریلر بازی‌ها توسط رسانهٔ معتبر Polygon منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: معرفی و تریلر (معرفی و تریلر بازی‌ها)",
-        "منبع اصلی انتشار: Polygon"
-      ],
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/fortnite-treasure-hunters-map.jpg",
-      "sourceId": "polygon",
-      "sourceName": "Polygon",
-      "sourceHomepage": "https://www.polygon.com/",
-      "url": "https://www.polygon.com/fortnite-new-treasure-hours-boosted-pirate-shop-token-dec-4/",
-      "publishedAt": "2026-12-04T21:59:23+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "gaming-nintendo-planned-to-support-state-sponsore-e35b3ffa",
-      "channel": "gaming",
-      "category": "console",
-      "categoryFa": "کنسول و انحصاری‌ها",
-      "titleFa": "نینتندو قصد داشت از قمار تحت حمایت دولتی با بازی‌های آنلاین NES پشتیبانی کند",
-      "titleEn": "Nintendo planned to support state-sponsored gambling with online-enabled NES games",
-      "summaryFa": "دهه‌ها قبل از اینکه اپلیکیشن‌های قمار در همه جا به شما اجازه دهند تصمیمات مالی ویرانگر را از خانه خود بگیرید، نینتندو برنامه‌هایی برای بازی‌های آنلاین داشت که به شما امکان می‌داد مستقیماً با NES خود قمار کنید. این نرم‌افزار قمار سال‌ها موضوع کنجکاوی در میان سخت‌کوش‌ترین طرفداران این پلتفرم بود، و تحقیقات جدید گسترده نشان داده است که برنامه‌های قمار نینتندو چگونه به نظر می‌رسیدند. نینتندو با ایالت مینه‌سوتا همکاری کرد تا نرم‌افزاری بسازد که اساساً به شما امکان می‌دهد تا نقشه‌های بخت آزمایی انجام دهید، همانطور که فرانک سیفالدی از بنیاد تاریخچه بازی‌های ویدیویی توضیح داده است. شبیه به. این گزارش در حوزهٔ کنسول‌ها و عناوین انحصاری توسط رسانهٔ معتبر GamesRadar+ منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: کنسول و انحصاری‌ها (کنسول‌ها و عناوین انحصاری)",
-        "منبع اصلی انتشار: GamesRadar+"
-      ],
-      "image": "https://cdn.mos.cms.futurecdn.net/WvR5aYTuug9V7ZirSNRBX-1920-80.jpg",
-      "sourceId": "gamesradar",
-      "sourceName": "GamesRadar+",
-      "sourceHomepage": "https://www.gamesradar.com/",
-      "url": "https://www.gamesradar.com/games/nintendo-planned-to-support-state-sponsored-gambling-with-online-enabled-nes-games-that-let-you-do-lottery-drawings-at-usd1-a-pop/",
-      "publishedAt": "2026-12-04T21:51:49+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "gaming-marvel-s-iron-man-was-reportedly-removed-f-a9d96ef1",
-      "channel": "gaming",
-      "category": "releases",
-      "categoryFa": "معرفی و تریلر",
-      "titleFa": "طبق گزارش ها، مرد آهنی مارول پس از لو رفتن گیم پلی از جوایز بازی حذف شد",
-      "titleEn": "Marvel's Iron Man Was Reportedly Removed From The Game Awards Following Gameplay Leak",
-      "summaryFa": "گزارش بلومبرگ حاکی از آن است که اولین تریلر بازی مرد آهنی EA در ابتدا قرار بود در مراسم The Game Awards هفته آینده پخش شود، اما پس از افشای یک گیم پلی در ماه آگوست، از برنامه های رویداد حذف شد. دیروز، سه بازی Marvel Games، EA و Motive Studios بالاخره اولین تریلر بازی موردانتظار Iron Man خود را منتشر کردند. نیازی به گفتن نیست که طرفداران هیاهویی داشتند – اما با توجه به اینکه The Game Awards در نزدیکی است، اعلامیه در زمان عجیبی منتشر شد. ارائه سالانه جوایز بازی Geoff Keighley مکان شماره یک برای ناشران و استودیوهای بازی است تا بتوانند خود را به نمایش بگذارند. این گزارش در حوزهٔ معرفی و تریلر بازی‌ها توسط رسانهٔ معتبر IGN منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: معرفی و تریلر (معرفی و تریلر بازی‌ها)",
-        "منبع اصلی انتشار: IGN"
-      ],
-      "image": "https://assets-prd.ignimgs.com/2026/12/02/iron-man-1796229948938.jpg",
-      "sourceId": "ign",
-      "sourceName": "IGN",
-      "sourceHomepage": "https://www.ign.com/",
-      "url": "https://www.ign.com/articles/marvels-iron-man-was-reportedly-removed-from-the-game-awards-following-gameplay-leak",
-      "publishedAt": "2026-12-04T21:34:32+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "gaming-final-treasure-hours-schedule-in-the-fortn-3b308762",
-      "channel": "gaming",
-      "category": "releases",
-      "categoryFa": "معرفی و تریلر",
-      "titleFa": "برنامه ساعات پایانی گنج در فصل کوتاه فورتنایت فصل 7",
-      "titleEn": "Final treasure hours schedule in the Fortnite Chapter 7 mini season",
-      "summaryFa": "Fortnite به سنت رویدادهای ساعتی ویژه شنبه در طول فصل مینی فصل 7 ادامه می‌دهد، اگرچه این بار آنها ساعت‌های گنج هستند که حول فصل «شکارچیان گنج» با موضوع دزدان دریایی متمرکز شده‌اند. در این ساعات، اسپرایت‌های خاصی با افزایش نرخ سقوط مواجه می‌شوند و شما با آیتم‌های ویژه وارد بازی خواهید شد. این گزارش در حوزهٔ معرفی و تریلر بازی‌ها توسط رسانهٔ معتبر Polygon منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: معرفی و تریلر (معرفی و تریلر بازی‌ها)",
-        "منبع اصلی انتشار: Polygon"
-      ],
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/jlee_261202_1001_fn_finalhours.jpg",
-      "sourceId": "polygon",
-      "sourceName": "Polygon",
-      "sourceHomepage": "https://www.polygon.com/",
-      "url": "https://www.polygon.com/fornite-treasure-hours-chapter-7-mini-season-c7ms/",
-      "publishedAt": "2026-12-04T21:28:34+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "gaming-more-game-devs-are-using-gen-ai-compared-t-6d2cc956",
-      "channel": "gaming",
-      "category": "industry",
-      "categoryFa": "استودیوها و صنعت",
-      "titleFa": "توسعه دهندگان بازی های بیشتری نسبت به سال گذشته از هوش مصنوعی استفاده می کنند، اما اکثر آنها فکر می کنند که تأثیر \"منفی\" دارد",
-      "titleEn": "More game devs are using gen AI compared to last year, but most think it has a \"negative\" impact",
-      "summaryFa": "یک نظرسنجی بزرگ از توسعه‌دهندگان بازی از GDC نشان می‌دهد که 40 درصد از توسعه‌دهندگان بازی از ابزارهای هوش مصنوعی در کار خود استفاده می‌کنند، اگرچه 55 درصد از پاسخ‌دهندگان هنوز احساس می‌کنند که این فناوری بر صنعت بازی‌ها تأثیر منفی می‌گذارد. می توانید گزارش نوامبر 2026 GDC را برای خودتان بخوانید. از 2600 \"متخصص صنعت بازی\" مورد بررسی، حدود 63٪ در ایالات متحده زندگی می کنند که مطمئناً نظرات گزارش شده را شکل می دهد. هنگامی که مثلاً بازارهای ایالات متحده و آسیا را در کنار هم قرار دهید، درمان و کاربرد هوش مصنوعی، به ویژه در بازی‌ها، می‌تواند بسیار متفاوت باشد و این می‌تواند منجر به شلاق زدن شود. این گزارش در حوزهٔ صنعت گیم و استودیوها توسط رسانهٔ معتبر GamesRadar+ منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: استودیوها و صنعت (صنعت گیم و استودیوها)",
-        "منبع اصلی انتشار: GamesRadar+"
-      ],
-      "image": "https://cdn.mos.cms.futurecdn.net/wFokGvws2KDtyenct2Y46E-1920-80.jpg",
-      "sourceId": "gamesradar",
-      "sourceName": "GamesRadar+",
-      "sourceHomepage": "https://www.gamesradar.com/",
-      "url": "https://www.gamesradar.com/games/more-game-devs-are-using-gen-ai-compared-to-last-year-but-survey-finds-most-still-think-it-has-a-negative-impact-on-the-industry/",
-      "publishedAt": "2026-12-04T21:22:42+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "gaming-carly-rae-jepsen-plays-gta-6-in-new-video-e57fc033",
-      "channel": "gaming",
-      "category": "releases",
-      "categoryFa": "معرفی و تریلر",
-      "titleFa": "Carly Rae Jepsen GTA 6 را در ویدیوی جدید با یکی از بهترین ماموریت های بازی بازی می کند.",
-      "titleEn": "Carly Rae Jepsen Plays GTA 6 in New Video Featuring One of the Game's Best Missions",
-      "summaryFa": "ستاره پاپ Carly Rae Jepsen ممکن است یکی از بزرگترین طرفداران GTA 6 باشد، و برای اثبات آن، او ویدیویی از خود در حال بازی در یکی از بهترین ماموریت های فصل 1 به اشتراک گذاشت. هشدار! اسپویلرهای لایت برای GTA 6 دنبال می شوند. جپسن در چند هفته گذشته خبرساز شده است، اما دلیلش این نیست که او در حال انتشار موسیقی جدید است (اگر چه او این کار را در سپتامبر انجام داد). این گزارش در حوزهٔ معرفی و تریلر بازی‌ها توسط رسانهٔ معتبر IGN منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: معرفی و تریلر (معرفی و تریلر بازی‌ها)",
-        "منبع اصلی انتشار: IGN"
-      ],
-      "image": "https://assets-prd.ignimgs.com/2026/12/04/carly-rae-jepsen-playing-gta-6-1796418380444.png",
-      "sourceId": "ign",
-      "sourceName": "IGN",
-      "sourceHomepage": "https://www.ign.com/",
-      "url": "https://www.ign.com/articles/carly-rae-jepsen-plays-gta-6-in-new-video-featuring-one-of-the-games-best-missions",
-      "publishedAt": "2026-12-04T21:15:28+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "gaming-in-gta-6-the-most-dangerous-crime-is-texti-4e28ea1a",
-      "channel": "gaming",
-      "category": "releases",
-      "categoryFa": "معرفی و تریلر",
-      "titleFa": "در GTA 6 خطرناک ترین جنایت پیامک و رانندگی است",
-      "titleEn": "In GTA 6, The Most Dangerous Crime Is Texting And Driving",
-      "summaryFa": "اولین باری که در حین رانندگی در Grand Theft Auto 6 تلفن همراهم را بیرون آوردم باعث ترس های جزئی شد. همانطور که هر کسی که بازی را انجام داده است، می‌داند، نمایش صفحه گوشی جیسون یا لوسیا شما را وارد حالت اول شخص می‌کند، که در ابتدا به عنوان یک انتخاب طراحی نامتجانس و نامتجانس به نظر می‌رسد. اما این یکی از راه‌هایی بود که GTA 6 من را بر آن داشت تا واقعاً به نحوه تعاملم با جعبه شنی بازی فکر کنم. GTA 4 و 5 به‌طور پیش‌فرض، گوشی شخصیت شما را به‌عنوان بخش نسبتاً غیر مزاحم HUD بازی داشتند، به‌طوری‌که تلفن در قسمت پایین سمت راست صفحه نمایش ظاهر می‌شود تا بتوانید در آن جابجا شوید. این گزارش در حوزهٔ معرفی و تریلر بازی‌ها توسط رسانهٔ معتبر GameSpot منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: معرفی و تریلر (معرفی و تریلر بازی‌ها)",
-        "منبع اصلی انتشار: GameSpot"
-      ],
-      "image": "https://www.gamespot.com/wp-content/uploads/2026/12/Jason_Duval_04.jpg?w=300",
-      "sourceId": "gamespot",
-      "sourceName": "GameSpot",
-      "sourceHomepage": "https://www.gamespot.com/",
-      "url": "https://www.gamespot.com/articles/in-gta-6-the-most-dangerous-crime-is-texting-and-driving/",
-      "publishedAt": "2026-12-04T21:08:20+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "gaming-here-s-everything-we-know-will-be-at-the-g-c4a1f846",
-      "channel": "gaming",
-      "category": "releases",
-      "categoryFa": "معرفی و تریلر",
-      "titleFa": "در اینجا همه چیزهایی است که می دانیم امسال در جوایز بازی خواهد بود (تا کنون)",
-      "titleEn": "Here’s Everything We Know Will Be At The Game Awards This Year (So Far)",
-      "summaryFa": "با تعطیلات، The Game Awards، نمایش سالانه جوایز/پیش‌پرده‌های عجیب و غریب به میزبانی جف کیگلی می‌آید. نسخه 2026 TGA در 10 دسامبر منتشر می شود، اما تیزر رسانه های اجتماعی از قبل شروع به رشد کرده است - برخی توسط شرکت های سازنده بازی ها و برخی توسط خود کیگلی. ما در حال جمع‌آوری همه تیزهایی هستیم که می‌توانیم اینجا پیدا کنیم، بنابراین می‌توانید بدانید (برخی از) چه چیزهایی را در زمان شروع The Game Awards در 10 دسامبر انتظار دارید. پیش نمایش قرار است در ساعت 4:30 بعد از ظهر به وقت شرقی / 7:30 بعد از ظهر به وقت شرقی آغاز شود و نمایش اصلی در ساعت 5 بعد از ظهر PT / 8 بعد از ظهر به وقت شرقی آغاز شود. این گزارش در حوزهٔ معرفی و تریلر بازی‌ها توسط رسانهٔ معتبر GameSpot منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: معرفی و تریلر (معرفی و تریلر بازی‌ها)",
-        "منبع اصلی انتشار: GameSpot"
-      ],
-      "image": "https://www.gamespot.com/wp-content/uploads/2026/12/witcher.jpg?w=300",
-      "sourceId": "gamespot",
-      "sourceName": "GameSpot",
-      "sourceHomepage": "https://www.gamespot.com/",
-      "url": "https://www.gamespot.com/articles/heres-everything-we-know-will-be-at-the-game-awards-this-year-so-far/",
-      "publishedAt": "2026-12-04T20:53:01+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "gaming-pok-mon-gets-runway-ready-with-30th-annive-a8146fa8",
-      "channel": "gaming",
-      "category": "console",
-      "categoryFa": "کنسول و انحصاری‌ها",
-      "titleFa": "پوکمون با 30 سالگی GCDS لوکس مد فشن آماده می شود",
-      "titleEn": "Pokémon Gets Runway Ready With 30th Anniversary GCDS Luxury Fashion Collab",
-      "summaryFa": "برند ایتالیایی پوشاک خیابانی لوکس GCDS (مخفف کلمه God Can't Destroy Streetwear و Giuliano Calza Design Studio) در جشن سی‌امین سالگرد پوکمون، گرمای امسال را با مجموعه‌ای از کپسول‌های ویژه به ارمغان می‌آورد. طرفداران پوکمون امسال بسیار خوب غذا می خورند، زیرا فرنچایز پرچمدار هیولا گیر نینتندو همچنان به همکاری با برندهای بزرگی مانند Fender، Puma، G-Shock، Crocs و بسیاری دیگر به افتخار سی امین سالگرد خود ادامه می دهد. (مرد، من احساس پیری می کنم.) اکنون می توانیم GCDS را به آن لیست اضافه کنیم. این برند که در سال 2015 توسط برادران جولیانو و جوردانو کالزا تأسیس شد، شناخته شده است. این گزارش در حوزهٔ کنسول‌ها و عناوین انحصاری توسط رسانهٔ معتبر IGN منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: کنسول و انحصاری‌ها (کنسول‌ها و عناوین انحصاری)",
-        "منبع اصلی انتشار: IGN"
-      ],
-      "image": "https://assets-prd.ignimgs.com/2026/12/04/pokemon-gcds-fashion-collab-1796416411773.jpg",
-      "sourceId": "ign",
-      "sourceName": "IGN",
-      "sourceHomepage": "https://www.ign.com/",
-      "url": "https://www.ign.com/articles/pokemon-gets-runway-ready-with-30th-anniversary-gcds-luxury-fashion-collab",
-      "publishedAt": "2026-12-04T20:36:33+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "gaming-arkham-horror-the-card-game-is-coming-to-p-939ef8be",
-      "channel": "gaming",
-      "category": "pc",
-      "categoryFa": "PC و استیم",
-      "titleFa": "Arkham Horror: The Card Game در سال 2027 برای رایانه های شخصی و مک عرضه می شود",
-      "titleEn": "Arkham Horror: The Card Game Is Coming to PC and Mac in 2027",
-      "summaryFa": "بازی مشترک معروف Arkham Horror: The Card Game که امروز در جریان «گزارش در پرواز» بازی‌های فانتزی پرواز در PAX Unplugged معرفی شد، از روی میز پرش کرده و همه فرقه‌ها، شیاطین و طرفداران وحشت‌های الدریچ را سال آینده به رایانه‌های شخصی و مک می‌آورد. Arkham Horror: The Card Game که در ابتدا یک دهه پیش منتشر شد، در دهه 1920 در شهری کوچک در ماساچوست به نام Arkham می گذرد، جایی که همه چیز آنطور که به نظر می رسد نیست و خطرات در تاریکی کمین می کنند. بخش سازنده عرشه، بازی کارت بازرگانی بخشی، کمپین در حال تکامل بخشی، این اقتباس دیجیتال جدید توسط Tree Fort Games در حال توسعه است. راه اندازی با. این گزارش در حوزهٔ بازی‌های PC و استیم توسط رسانهٔ معتبر IGN منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: PC و استیم (بازی‌های PC و استیم)",
-        "منبع اصلی انتشار: IGN"
-      ],
-      "image": "https://assets-prd.ignimgs.com/2026/12/04/arkham-horror-tcg-de-screenshot-pc-mac-01-1920x1080-1796408776166.png",
-      "sourceId": "ign",
-      "sourceName": "IGN",
-      "sourceHomepage": "https://www.ign.com/",
-      "url": "https://www.ign.com/articles/arkham-horror-the-card-game-is-coming-to-pc-and-mac-in-2027",
-      "publishedAt": "2026-12-04T20:30:00+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "gaming-fortnite-confirms-extended-treasure-hours-3acbca56",
-      "channel": "gaming",
-      "category": "pc",
-      "categoryFa": "PC و استیم",
-      "titleFa": "Fortnite چند ساعت پس از کمپین طرفداران برای Pirate Token در پایان فصل، تمدید Treasure را تایید کرد",
-      "titleEn": "Fortnite Confirms Extended Treasure Hours After Fans Campaign for the Pirate Token at Season's End",
-      "summaryFa": "اپیک گیمز رسماً Extended Treasure Hours را پس از درخواست بازیکنان Fortnite برای نرخ‌های افت بیشتر برای Pirate Token تایید کرد. پس از اینکه طرفداران #ExtendTheTreasureHour در رسانه‌های اجتماعی ترند شدند، توسعه‌دهنده تجربه بازی چندنفره بسیار محبوب، به‌روزرسانی را ارائه کرد که جامعه امیدوار بود ببیند. Epic در پست خود اعلام کرد که ساعات گنجینه بیشتری امشب از ساعت 18:00 تا 9:00 بعد از ظهر به وقت شرقی برگزار می‌شود و نرخ‌ها را هم برای Pirate Token و هم برای Gold Outfits افزایش می‌دهد. خود این پست به طور مشخص به هشتگ یا هزاران طرفدار و سازنده محتوا که از آن حمایت کردند اشاره نکرده است، در عوض. این گزارش در حوزهٔ بازی‌های PC و استیم توسط رسانهٔ معتبر IGN منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: PC و استیم (بازی‌های PC و استیم)",
-        "منبع اصلی انتشار: IGN"
-      ],
-      "image": "https://assets-prd.ignimgs.com/2026/12/04/fortnite-extended-treasure-hours-1796413748466.png",
-      "sourceId": "ign",
-      "sourceName": "IGN",
-      "sourceHomepage": "https://www.ign.com/",
-      "url": "https://www.ign.com/articles/fortnite-confirms-extended-treasure-hours-after-fans-campaign-for-the-pirate-token-at-seasons-end",
-      "publishedAt": "2026-12-04T20:17:04+00:00",
       "alsoReportedBy": [],
       "featured": false
     }
