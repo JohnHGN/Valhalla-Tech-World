@@ -19,17 +19,17 @@
     <link rel="icon" href="assets/brand/favicon-dark-512.png?v=20261129" type="image/png" media="(prefers-color-scheme: dark)" />
     <link rel="icon" href="assets/brand/favicon-light-512.png?v=20261129" type="image/png" media="(prefers-color-scheme: light)" />
     <link rel="apple-touch-icon" href="assets/brand/favicon-dark-512.png?v=20261129" />
-    <script src="theme.js?v=20261205-thm-v12"></script>
-    <link rel="stylesheet" href="styles.css?v=20261205-thm-v12" />
-    <link rel="stylesheet" href="news.css?v=20261205-thm-v12" />
-    <link rel="stylesheet" href="bazaar.css?v=20261205-thm-v12" />
-    <script src="assets/avamovie/live-banners.js?v=20261205-thm-v12" defer></script>
-    <script src="assets/news/tech-news.js?v=20261205-thm-v12" defer></script>
-    <script src="assets/news/gaming-news.js?v=20261205-thm-v12" defer></script>
-    <script src="assets/bazaar/catalog.js?v=20261205-thm-v12" defer></script>
-    <script src="script.js?v=20261205-thm-v12" defer></script>
-    <script src="news.js?v=20261205-thm-v12" defer></script>
-    <script src="bazaar.js?v=20261205-thm-v12" defer></script>
+    <script src="theme.js?v=20261205-thm-v13"></script>
+    <link rel="stylesheet" href="styles.css?v=20261205-thm-v13" />
+    <link rel="stylesheet" href="news.css?v=20261205-thm-v13" />
+    <link rel="stylesheet" href="bazaar.css?v=20261205-thm-v13" />
+    <script src="assets/avamovie/live-banners.js?v=20261205-thm-v13" defer></script>
+    <script src="assets/news/tech-news.js?v=20261205-thm-v13" defer></script>
+    <script src="assets/news/gaming-news.js?v=20261205-thm-v13" defer></script>
+    <script src="assets/bazaar/catalog.js?v=20261205-thm-v13" defer></script>
+    <script src="script.js?v=20261205-thm-v13" defer></script>
+    <script src="news.js?v=20261205-thm-v13" defer></script>
+    <script src="bazaar.js?v=20261205-thm-v13" defer></script>
   </head>
   <body>
     <!-- فیلتر انکسار شیشه مایع (Liquid Glass Refraction) -->
@@ -1553,10 +1553,11 @@
                 <input
                   type="search"
                   data-bazaar-search
-                  placeholder="نام کالا را بنویسید: RTX 5080، MacBook M4، PS5 Pro، مانیتور OLED، کیبورد..."
+                  placeholder="نام هر کالایی را بنویسید: iPhone 15، PS5 Slim، RTX 4060، AirPods Pro، لپ‌تاپ..."
                   autocomplete="off"
                 />
                 <button type="button" class="bazaar-search-clear" data-bazaar-clear hidden aria-label="پاک کردن جست‌وجو">&times;</button>
+                <button type="button" class="bazaar-search-submit" data-bazaar-live-btn>جست‌وجوی بازار</button>
               </div>
               <p class="bazaar-disclaimer">
                 <span aria-hidden="true">ℹ️</span>
@@ -1583,9 +1584,11 @@
               </div>
             </div>
 
-            <div class="bazaar-metasearch-box reveal" data-bazaar-metasearch></div>
+            <div class="bazaar-live-panel reveal" data-bazaar-live-sellers hidden></div>
 
             <div class="bazaar-grid" data-bazaar-grid></div>
+
+            <div class="bazaar-metasearch-box reveal" data-bazaar-metasearch></div>
 
             <div class="bazaar-footer-cta reveal">
               <a class="btn btn-hud btn-hud-accent" href="bazaar.html" target="_blank" rel="noopener noreferrer">

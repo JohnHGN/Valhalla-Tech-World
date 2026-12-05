@@ -72,6 +72,33 @@
   cursor: pointer;
   display: inline-grid;
   place-items: center;
+  flex-shrink: 0;
+}
+
+.bazaar-search-clear[hidden] {
+  display: none;
+}
+
+.bazaar-search-submit {
+  appearance: none;
+  border: 1px solid rgba(var(--accent-rgb), 0.55);
+  background: linear-gradient(135deg, rgba(var(--accent-rgb), 0.24), rgba(var(--accent-rgb), 0.1));
+  color: var(--accent-text);
+  border-radius: 12px;
+  padding: 9px 16px;
+  font-family: inherit;
+  font-size: 0.84rem;
+  font-weight: 800;
+  cursor: pointer;
+  white-space: nowrap;
+  flex-shrink: 0;
+  transition: transform 0.18s ease, box-shadow 0.2s ease, background 0.2s ease;
+}
+
+.bazaar-search-submit:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 18px rgba(var(--accent-rgb), 0.24);
+  background: linear-gradient(135deg, rgba(var(--accent-rgb), 0.34), rgba(var(--accent-rgb), 0.16));
 }
 
 .bazaar-disclaimer {
@@ -814,6 +841,220 @@
   padding-top: 6px;
 }
 
+/* ==================== پنل زنده فروشندگان جست‌وجو ==================== */
+.bazaar-live-panel {
+  margin-bottom: 24px;
+  padding: 18px 20px;
+  border-radius: 20px;
+  border: 1px solid rgba(var(--accent-rgb), 0.32);
+  background: var(--surface);
+  box-shadow: 0 18px 42px rgba(0, 0, 0, 0.2);
+}
+
+.bazaar-live-panel[hidden] {
+  display: none;
+}
+
+.bazaar-live-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.bazaar-live-title-group {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.bazaar-live-title-group h3 {
+  margin: 0;
+  font-size: 1.02rem;
+  font-weight: 800;
+  color: var(--text);
+}
+
+.bazaar-live-title-group span {
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+}
+
+.bazaar-live-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.bazaar-live-stats-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.bazaar-live-stat-pill {
+  padding: 6px 12px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: rgba(var(--accent-rgb), 0.06);
+  font-size: 0.78rem;
+  color: var(--text-secondary);
+}
+
+.bazaar-live-stat-pill strong {
+  color: var(--accent-text);
+  font-weight: 800;
+}
+
+.bazaar-live-offers-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-height: 460px;
+  overflow-y: auto;
+  padding-inline-end: 4px;
+}
+
+.bazaar-live-offer-row {
+  display: grid;
+  grid-template-columns: 48px minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 12px;
+  border-radius: 14px;
+  border: 1px solid var(--border);
+  background: var(--bg-soft, rgba(255, 255, 255, 0.02));
+  transition: border-color 0.2s ease, transform 0.16s ease;
+}
+
+.bazaar-live-offer-row:hover {
+  border-color: rgba(var(--accent-rgb), 0.45);
+}
+
+.bazaar-live-offer-row.is-cheapest {
+  border-color: rgba(var(--accent-rgb), 0.55);
+  background: rgba(var(--accent-rgb), 0.09);
+}
+
+.bazaar-live-offer-thumb {
+  width: 48px;
+  height: 48px;
+  border-radius: 10px;
+  overflow: hidden;
+  display: grid;
+  place-items: center;
+  background: rgba(var(--accent-rgb), 0.06);
+  border: 1px solid rgba(var(--accent-rgb), 0.14);
+}
+
+.bazaar-live-offer-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.bazaar-live-offer-meta {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.bazaar-live-offer-store {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.85rem;
+  font-weight: 800;
+  color: var(--text);
+}
+
+.bazaar-live-offer-city {
+  font-size: 0.72rem;
+  font-weight: 500;
+  color: var(--text-muted);
+}
+
+.bazaar-live-offer-title {
+  font-size: 0.78rem;
+  color: var(--text-secondary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.bazaar-live-offer-buy {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.bazaar-live-offer-price {
+  font-size: 0.9rem;
+  font-weight: 800;
+  color: var(--accent-text);
+  white-space: nowrap;
+}
+
+.bazaar-live-show-more {
+  margin-top: 12px;
+  width: 100%;
+  justify-content: center;
+}
+
+.bazaar-live-loading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 22px;
+  font-size: 0.88rem;
+  color: var(--accent-text);
+}
+
+.bazaar-live-spinner {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  border: 2px solid rgba(var(--accent-rgb), 0.25);
+  border-top-color: var(--accent);
+  animation: bazaarSpin 0.75s linear infinite;
+}
+
+@keyframes bazaarSpin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.bazaar-spread-box {
+  padding: 16px 18px;
+  border-radius: 16px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.bazaar-spread-box h3 {
+  margin: 0;
+  font-size: 0.94rem;
+  font-weight: 800;
+}
+
+.bazaar-spread-metrics {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+}
+
 /* ==================== تم روشن (Light Mode Overrides) ==================== */
 html[data-theme="light"] .bazaar-card {
   background: #FFFFFF;
@@ -871,6 +1112,24 @@ html[data-theme="light"] .bazaar-brand-tag {
 
 @media (max-width: 680px) {
   .bazaar-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .bazaar-search-submit {
+    padding: 8px 11px;
+    font-size: 0.76rem;
+  }
+
+  .bazaar-live-offer-row {
+    grid-template-columns: 42px minmax(0, 1fr);
+  }
+
+  .bazaar-live-offer-buy {
+    grid-column: 1 / -1;
+    justify-content: space-between;
+  }
+
+  .bazaar-spread-metrics {
     grid-template-columns: 1fr;
   }
 

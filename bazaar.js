@@ -10,6 +10,8 @@
 (function () {
   "use strict";
 
+  const LIVE_API_BASE = "https://valhalla-bazaar-api.knjhgbtbp9.workers.dev";
+
   function escapeHtml(val) {
     return String(val || "")
       .replace(/&/g, "&amp;")
@@ -330,19 +332,33 @@
 
     const aedToman = Math.round((product.aedPrice || 0) * (fx.aedToToman || 82369));
     const usdToman = Math.round((product.usdPrice || 0) * (fx.usdToToman || 302500));
+    const isLive = Boolean(product.isLiveResult);
+    const estUsdLive = fx.usdToToman > 0 ? Math.round((product.minPriceToman || 0) / fx.usdToToman) : 0;
+    const estAedLive = fx.aedToToman > 0 ? Math.round((product.minPriceToman || 0) / fx.aedToToman) : 0;
 
-    const globalHtml = (product.globalStores || [])
-      .map(
-        (g) => `
+    const globalHtml = isLive
+      ? `<a class="bazaar-store-launch-btn is-global" href="https://www.amazon.com/s?k=${encodeURIComponent(product.titleFa)}" target="_blank" rel="noopener noreferrer"><span dir="ltr">Amazon US</span><small>جست‌وجو</small><span aria-hidden="true">↗</span></a>`
+      : (product.globalStores || [])
+          .map(
+            (g) => `
         <a class="bazaar-store-launch-btn is-global" href="${escapeHtml(g.url)}" target="_blank" rel="noopener noreferrer">
           <span dir="ltr">${escapeHtml(g.storeName)}</span>
           <small dir="ltr">${g.currency === "AED" ? formatAed(g.price) : formatUsd(g.price)}</small>
           <span aria-hidden="true">↗</span>
         </a>`
-      )
-      .join("");
+          )
+          .join("");
 
-    const specsHtml = (product.specs || [])
+    const specsList =
+      product.specs && product.specs.length
+        ? product.specs
+        : [
+            ["تعداد فروشنده مستقیم", `${(product.stores || []).length} فروشگاه`],
+            ["ارزان‌ترین عرضه‌کننده", product.bestStoreName || "—"],
+            ["سقف قیمت ثبت‌شده", product.maxPriceToman > 0 ? `${formatToman(product.maxPriceToman)} تومان` : "—"],
+          ];
+
+    const specsHtml = specsList
       .map(
         ([k, v]) => `
         <div class="bazaar-spec-item">
@@ -352,33 +368,14 @@
       )
       .join("");
 
-    body.innerHTML = `
-      <div class="bazaar-detail-top">
-        <div class="bazaar-detail-thumb">
-          <img src="${escapeHtml(imgSrc)}" alt="${escapeHtml(product.titleFa)}" onerror="this.onerror=null;this.src='${fallbackSrc}'" />
-        </div>
-        <div class="bazaar-detail-info">
-          <span class="section-label">${escapeHtml(product.categoryFa)} · ${escapeHtml(product.brand)}</span>
-          <h2 id="bazaar-modal-title">${escapeHtml(product.titleFa)}</h2>
-          <p class="bazaar-detail-en">${escapeHtml(product.titleEn)}</p>
-          <p class="bazaar-detail-summary">${escapeHtml(product.summaryFa)}</p>
-          <div class="bazaar-detail-price-cards">
-            <div class="bazaar-mini-stat is-best">
-              <span>${product.minPriceToman > 0 ? `کمترین قیمت (${escapeHtml(product.bestStoreName)})` : "وضعیت بازار ایران"}</span>
-              <strong>${product.minPriceToman > 0 ? `${formatToman(product.minPriceToman)} تومان` : "در حال استعلام قیمت"}</strong>
-            </div>
-            <div class="bazaar-mini-stat">
-              <span>نرخ دلاری (Amazon US)</span>
-              <strong dir="ltr">${formatUsd(product.usdPrice)} <small style="font-weight:500;opacity:0.75">(≈ ${formatToman(usdToman)} ت)</small></strong>
-            </div>
-            <div class="bazaar-mini-stat">
-              <span>نرخ درهم (Amazon.ae)</span>
-              <strong dir="ltr">${formatAed(product.aedPrice)} <small style="font-weight:500;opacity:0.75">(≈ ${formatToman(aedToman)} ت)</small></strong>
-            </div>
-          </div>
-        </div>
-      </div>
+    const storePrices = (product.stores || []).map((s) => Number(s.priceToman || 0)).filter((n) => n > 0);
+    const avgStorePrice = storePrices.length
+      ? Math.round(storePrices.reduce((a, b) => a + b, 0) / storePrices.length)
+      : product.minPriceToman || 0;
 
+    const middleHistoryOrSpread =
+      !isLive && Array.isArray(product.history) && product.history.length >= 2
+        ? `
       <div class="bazaar-chart-card">
         <div class="bazaar-chart-head">
           <h3>نمودار تغییرات قیمت کالا</h3>
@@ -392,7 +389,54 @@
         </div>
         <div class="bazaar-chart-stats" id="bazaar-chart-stats"></div>
         <div class="bazaar-chart-svg-wrap" id="bazaar-chart-wrap"></div>
+      </div>`
+        : `
+      <div class="bazaar-spread-box">
+        <h3>بازهٔ لحظه‌ای قیمت در فروشگاه‌های مستقیم</h3>
+        <div class="bazaar-spread-metrics">
+          <div class="bazaar-mini-stat is-best">
+            <span>کمترین قیمت فعلی</span>
+            <strong>${formatToman(product.minPriceToman)} تومان</strong>
+          </div>
+          <div class="bazaar-mini-stat">
+            <span>میانگین فروشندگان</span>
+            <strong>${formatToman(avgStorePrice)} تومان</strong>
+          </div>
+          <div class="bazaar-mini-stat">
+            <span>بیشترین قیمت ثبت‌شده</span>
+            <strong>${formatToman(product.maxPriceToman || product.minPriceToman)} تومان</strong>
+          </div>
+        </div>
+      </div>`;
+
+    body.innerHTML = `
+      <div class="bazaar-detail-top">
+        <div class="bazaar-detail-thumb">
+          <img src="${escapeHtml(imgSrc)}" alt="${escapeHtml(product.titleFa)}" onerror="this.onerror=null;this.src='${fallbackSrc}'" />
+        </div>
+        <div class="bazaar-detail-info">
+          <span class="section-label">${escapeHtml(product.categoryFa || "جست‌وجوی بازار")} · ${escapeHtml(product.brand || "")}</span>
+          <h2 id="bazaar-modal-title">${escapeHtml(product.titleFa)}</h2>
+          ${product.titleEn ? `<p class="bazaar-detail-en">${escapeHtml(product.titleEn)}</p>` : ""}
+          <p class="bazaar-detail-summary">${escapeHtml(product.summaryFa || "مقایسهٔ زندهٔ قیمت و خرید مستقیم از فروشگاه‌های عرضه‌کننده در بازار ایران")}</p>
+          <div class="bazaar-detail-price-cards">
+            <div class="bazaar-mini-stat is-best">
+              <span>${product.minPriceToman > 0 ? `کمترین قیمت (${escapeHtml(product.bestStoreName)})` : "وضعیت بازار ایران"}</span>
+              <strong>${product.minPriceToman > 0 ? `${formatToman(product.minPriceToman)} تومان` : "در حال استعلام قیمت"}</strong>
+            </div>
+            <div class="bazaar-mini-stat">
+              <span>${isLive ? "معادل دلاری تقریبی" : "نرخ دلاری (Amazon US)"}</span>
+              <strong dir="ltr">${isLive ? formatUsd(estUsdLive) : `${formatUsd(product.usdPrice)} <small style="font-weight:500;opacity:0.75">(≈ ${formatToman(usdToman)} ت)</small>`}</strong>
+            </div>
+            <div class="bazaar-mini-stat">
+              <span>${isLive ? "معادل درهم تقریبی" : "نرخ درهم (Amazon.ae)"}</span>
+              <strong dir="ltr">${isLive ? formatAed(estAedLive) : `${formatAed(product.aedPrice)} <small style="font-weight:500;opacity:0.75">(≈ ${formatToman(aedToman)} ت)</small>`}</strong>
+            </div>
+          </div>
+        </div>
       </div>
+
+      ${middleHistoryOrSpread}
 
       <div class="bazaar-detail-grid">
         <div class="bazaar-panel-box">
@@ -409,18 +453,20 @@
           <div class="bazaar-global-row">${globalHtml}</div>
         </div>
         <div class="bazaar-panel-box">
-          <h3>خلاصه مشخصات و ویژگی‌های فنی</h3>
+          <h3>خلاصه مشخصات و اطلاعات محصول</h3>
           <div class="bazaar-specs-table">${specsHtml}</div>
         </div>
       </div>
     `;
 
-    renderPriceChart(
-      body.querySelector("#bazaar-chart-wrap"),
-      body.querySelector("#bazaar-chart-stats"),
-      product.history,
-      modalState.range
-    );
+    if (!isLive && Array.isArray(product.history) && product.history.length >= 2) {
+      renderPriceChart(
+        body.querySelector("#bazaar-chart-wrap"),
+        body.querySelector("#bazaar-chart-stats"),
+        product.history,
+        modalState.range
+      );
+    }
   }
 
   function openProductModal(rawProduct, customUsd, baseUsd, fx) {
@@ -452,13 +498,27 @@
     let syncedBaseUsd = Number(data.fx?.usdToToman || 302500);
     let customUsdToman = syncedBaseUsd;
 
+    let liveQuery = "";
+    let liveLoading = false;
+    let liveError = "";
+    let liveOffers = [];
+    let liveProducts = [];
+    let liveSort = "asc";
+    let liveShowAll = false;
+    let liveAbort = null;
+    let liveDebounceTimer = null;
+    let liveSeq = 0;
+    const liveCache = new Map();
+
     const searchInput = mountEl.querySelector("[data-bazaar-search]");
     const clearBtn = mountEl.querySelector("[data-bazaar-clear]");
+    const liveBtn = mountEl.querySelector("[data-bazaar-live-btn]");
     const usdInput = mountEl.querySelector("[data-bazaar-usd-input]");
     const fxResetBtn = mountEl.querySelector("[data-bazaar-fx-reset]");
     const aedBadge = mountEl.querySelector("[data-bazaar-aed-rate]");
     const catsWrap = mountEl.querySelector("[data-bazaar-cats]");
     const sortWrap = mountEl.querySelector("[data-bazaar-sort-row]");
+    const liveSellersBox = mountEl.querySelector("[data-bazaar-live-sellers]");
     const metaBox = mountEl.querySelector("[data-bazaar-metasearch]");
     const gridEl = mountEl.querySelector("[data-bazaar-grid]");
 
@@ -471,6 +531,177 @@
         aedToToman: Math.round(customUsdToman / usdToAed),
         usdToAed,
       };
+    }
+
+    function clearLiveSearch() {
+      if (liveAbort) {
+        liveAbort.abort();
+        liveAbort = null;
+      }
+      liveQuery = "";
+      liveLoading = false;
+      liveError = "";
+      liveOffers = [];
+      liveProducts = [];
+      liveShowAll = false;
+      renderLiveSellersPanel();
+    }
+
+    async function runLiveSearch(rawQuery) {
+      const q = String(rawQuery || "").trim();
+      if (q.length < 2) {
+        clearLiveSearch();
+        render();
+        return;
+      }
+
+      liveQuery = q;
+      liveShowAll = false;
+      liveError = "";
+
+      if (liveCache.has(q)) {
+        const cached = liveCache.get(q);
+        liveLoading = false;
+        liveOffers = cached.offers || [];
+        liveProducts = (cached.products || []).map(prepareProductSellers);
+        renderLiveSellersPanel();
+        render();
+        return;
+      }
+
+      if (liveAbort) liveAbort.abort();
+      liveAbort = new AbortController();
+      const mySeq = ++liveSeq;
+      liveLoading = true;
+      liveOffers = [];
+      liveProducts = [];
+      renderLiveSellersPanel();
+      render();
+
+      try {
+        const res = await fetch(`${LIVE_API_BASE}/search?q=${encodeURIComponent(q)}`, {
+          signal: liveAbort.signal,
+        });
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        const payload = await res.json();
+        if (mySeq !== liveSeq) return;
+
+        const cleanOffers = (payload.offers || []).filter((o) => o && o.storeName && o.priceToman > 0 && o.url);
+        const cleanProds = (payload.products || []).map(prepareProductSellers);
+
+        liveCache.set(q, { offers: cleanOffers, products: cleanProds });
+        liveOffers = cleanOffers;
+        liveProducts = cleanProds;
+        liveLoading = false;
+      } catch (err) {
+        if (err && err.name === "AbortError") return;
+        if (mySeq !== liveSeq) return;
+        liveLoading = false;
+        liveError = "خطا در ارتباط لحظه‌ای با فروشگاه‌ها؛ می‌توانید از کلیدهای جست‌وجوی مستقیم فروشگاه‌ها در پایین استفاده کنید.";
+      }
+      renderLiveSellersPanel();
+      render();
+    }
+
+    function renderLiveSellersPanel() {
+      if (!liveSellersBox) return;
+      if (!liveQuery) {
+        liveSellersBox.hidden = true;
+        liveSellersBox.innerHTML = "";
+        return;
+      }
+
+      liveSellersBox.hidden = false;
+
+      if (liveLoading) {
+        liveSellersBox.innerHTML = `
+          <div class="bazaar-live-loading">
+            <span class="bazaar-live-spinner" aria-hidden="true"></span>
+            <span>در حال استعلام زندهٔ «${escapeHtml(liveQuery)}» از فروشگاه‌های معتبر ایران...</span>
+          </div>`;
+        return;
+      }
+
+      if (liveError) {
+        liveSellersBox.innerHTML = `<div class="news-empty-state">${escapeHtml(liveError)}</div>`;
+        return;
+      }
+
+      if (!liveOffers.length) {
+        liveSellersBox.innerHTML = `
+          <div class="bazaar-live-head">
+            <div class="bazaar-live-title-group">
+              <h3>فروشندگان مستقیم برای «${escapeHtml(liveQuery)}»</h3>
+              <span>پیشنهاد مستقیمی با این عبارت یافت نشد؛ املای انگلیسی یا مدل دقیق‌تر را امتحان کنید یا از لینک‌های فروشگاه‌ها در پایین استفاده نمایید.</span>
+            </div>
+            <div class="bazaar-live-actions">
+              <button type="button" class="news-pill" data-live-reset>بازگشت به ویترین برگزیده</button>
+            </div>
+          </div>`;
+        return;
+      }
+
+      const sortedOffers = [...liveOffers].sort((a, b) =>
+        liveSort === "desc" ? b.priceToman - a.priceToman : a.priceToman - b.priceToman
+      );
+      const minPrice = Math.min(...sortedOffers.map((o) => o.priceToman));
+      const maxPrice = Math.max(...sortedOffers.map((o) => o.priceToman));
+      const avgPrice = Math.round(sortedOffers.reduce((acc, o) => acc + o.priceToman, 0) / sortedOffers.length);
+
+      const visibleLimit = liveShowAll ? sortedOffers.length : 14;
+      const visibleRows = sortedOffers.slice(0, visibleLimit);
+
+      const rowsHtml = visibleRows
+        .map((o) => {
+          const isCheapest = o.priceToman === minPrice;
+          return `
+            <div class="bazaar-live-offer-row${isCheapest ? " is-cheapest" : ""}">
+              <div class="bazaar-live-offer-thumb">
+                <img src="${escapeHtml(o.image || makeFallbackProductArt("hardware", o.storeName))}" alt="${escapeHtml(o.title)}" loading="lazy" decoding="async" />
+              </div>
+              <div class="bazaar-live-offer-meta">
+                <div class="bazaar-live-offer-store">
+                  <span>${escapeHtml(o.storeName)}${isCheapest ? " · کمترین قیمت" : ""}</span>
+                  ${o.city ? `<span class="bazaar-live-offer-city">${escapeHtml(o.city)}</span>` : ""}
+                </div>
+                <div class="bazaar-live-offer-title" title="${escapeHtml(o.title)}">${escapeHtml(o.title)}</div>
+              </div>
+              <div class="bazaar-live-offer-buy">
+                <span class="bazaar-live-offer-price">${formatToman(o.priceToman)} تومان</span>
+                <a class="btn btn-hud btn-sm${isCheapest ? " btn-hud-accent" : ""}" href="${escapeHtml(o.url)}" target="_blank" rel="noopener noreferrer">
+                  <span>خرید</span>
+                  <span aria-hidden="true">↗</span>
+                </a>
+              </div>
+            </div>`;
+        })
+        .join("");
+
+      const moreBtnHtml =
+        sortedOffers.length > visibleLimit
+          ? `<button type="button" class="btn btn-hud bazaar-live-show-more" data-live-more>نمایش همهٔ ${toFaDigits(sortedOffers.length)} فروشنده (${toFaDigits(sortedOffers.length - visibleLimit)} مورد دیگر)</button>`
+          : "";
+
+      liveSellersBox.innerHTML = `
+        <div class="bazaar-live-head">
+          <div class="bazaar-live-title-group">
+            <h3>لیست فروشندگان و قیمت‌های لحظه‌ای «${escapeHtml(liveQuery)}» (${toFaDigits(sortedOffers.length)} پیشنهاد)</h3>
+            <span>استعلام مستقیم و لحظه‌ای از فروشگاه‌های معتبر ایران · برای خرید مستقیماً وارد صفحه محصول در سایت فروشنده شوید</span>
+          </div>
+          <div class="bazaar-live-actions">
+            <button type="button" class="news-pill${liveSort === "asc" ? " is-active" : ""}" data-live-sort="asc">ارزان‌ترین</button>
+            <button type="button" class="news-pill${liveSort === "desc" ? " is-active" : ""}" data-live-sort="desc">گران‌ترین</button>
+            <button type="button" class="news-pill" data-live-reset>بازگشت به ویترین</button>
+          </div>
+        </div>
+        <div class="bazaar-live-stats-bar">
+          <span class="bazaar-live-stat-pill">کمترین قیمت: <strong>${formatToman(minPrice)} تومان</strong></span>
+          <span class="bazaar-live-stat-pill">میانگین بازار: <strong>${formatToman(avgPrice)} تومان</strong></span>
+          <span class="bazaar-live-stat-pill">بیشترین قیمت: <strong>${formatToman(maxPrice)} تومان</strong></span>
+        </div>
+        <div class="bazaar-live-offers-grid">${rowsHtml}</div>
+        ${moreBtnHtml}
+      `;
     }
 
     function renderMetaSearch(query) {
@@ -504,10 +735,18 @@
       metaBox.innerHTML = `
         <div class="bazaar-metasearch-head">
           <strong>${cleanQ ? `جست‌وجوی مستقیم «${escapeHtml(cleanQ)}» در فروشگاه‌های ایران و جهان` : "ورود مستقیم به فروشگاه‌های معتبر ایران و جهان"}</strong>
-          <span>برای خرید یا بررسی مدل‌های متنوع‌تر، عبارت جست‌وجوی شما مستقیماً در وب‌سایت هر فروشگاه باز می‌شود</span>
+          <span>برای بررسی مدل‌های بیشتر، عبارت جست‌وجوی شما مستقیماً در وب‌سایت هر فروشگاه باز می‌شود</span>
         </div>
         <div class="bazaar-store-launchers">${iranBtns}${globalBtns}</div>
       `;
+    }
+
+    function getActiveProductPool() {
+      const curated = (data.products || []).map(prepareProductSellers);
+      if (liveQuery && liveProducts.length) {
+        return [...curated, ...liveProducts];
+      }
+      return curated;
     }
 
     function render() {
@@ -549,15 +788,19 @@
         })
         .map(prepareProductSellers);
 
+      if (liveQuery && liveProducts.length) {
+        list = [...list, ...liveProducts];
+      }
+
       if (activeSort === "price-asc") {
         list.sort((a, b) => (a.minPriceToman || 9e12) - (b.minPriceToman || 9e12));
       } else if (activeSort === "price-desc") {
         list.sort((a, b) => b.minPriceToman - a.minPriceToman);
-      } else {
+      } else if (!liveQuery) {
         list.sort((a, b) => b.salesScore - a.salesScore);
       }
 
-      if (!isStandalone && !q && activeCat === "all") {
+      if (!isStandalone && !q && !liveQuery && activeCat === "all") {
         list = list.slice(0, 6);
       }
 
@@ -565,44 +808,53 @@
 
       if (gridEl) {
         if (!list.length) {
-          gridEl.innerHTML = `<div class="news-empty-state">محصولی با این عنوان در کاتالوگ برگزیده پیدا نشد؛ از دکمه‌های بالای همین بخش برای جست‌وجوی مستقیم «${escapeHtml(searchQuery)}» در فروشگاه‌های ایران و جهان استفاده کنید.</div>`;
+          gridEl.innerHTML = liveLoading
+            ? ""
+            : `<div class="news-empty-state">محصولی با این عنوان پیدا نشد؛ املای دیگر یا کلیدهای فروشگاه‌های پایین را امتحان کنید.</div>`;
         } else {
           gridEl.innerHTML = list
             .map((prod) => {
-              const fallbackSrc = makeFallbackProductArt(prod.category, prod.brand);
+              const isLive = Boolean(prod.isLiveResult);
+              const fallbackSrc = makeFallbackProductArt(prod.category || "hardware", prod.brand);
               const imgSrc = prod.image || fallbackSrc;
-              const pct30 = computeTrendPct(prod.history, 30);
+              const pct30 = isLive ? 0 : computeTrendPct(prod.history, 30);
               const trendClass = pct30 <= -0.3 ? " is-down" : pct30 >= 0.3 ? " is-up" : "";
-              const trendLabel = pct30 === 0 ? "ثابت ۳۰ روزه" : `${pct30 > 0 ? "+" : ""}${pct30.toFixed(1)}% (۳۰d)`;
-              const usdEqToman = Math.round(prod.usdPrice * fx.usdToToman);
+              const trendLabel = isLive
+                ? `${toFaDigits((prod.stores || []).length)} فروشنده مستقیم`
+                : pct30 === 0
+                  ? "ثابت ۳۰ روزه"
+                  : `${pct30 > 0 ? "+" : ""}${pct30.toFixed(1)}% (۳۰d)`;
+              const usdVal = isLive && fx.usdToToman > 0 ? Math.round((prod.minPriceToman || 0) / fx.usdToToman) : prod.usdPrice;
+              const aedVal = isLive && fx.aedToToman > 0 ? Math.round((prod.minPriceToman || 0) / fx.aedToToman) : prod.aedPrice;
+              const usdEqToman = isLive ? prod.minPriceToman : Math.round((prod.usdPrice || 0) * fx.usdToToman);
 
               return `
                 <article class="bazaar-card" data-bazaar-id="${escapeHtml(prod.id)}">
-                  <div class="bazaar-card-media" role="button" tabindex="0" data-open-bazaar="${escapeHtml(prod.id)}" aria-label="مشاهده مشخصات و نمودار قیمت ${escapeHtml(prod.titleFa)}">
+                  <div class="bazaar-card-media" role="button" tabindex="0" data-open-bazaar="${escapeHtml(prod.id)}" aria-label="مشاهده مشخصات و لیست فروشندگان ${escapeHtml(prod.titleFa)}">
                     <div class="bazaar-card-top-tags">
-                      <span class="bazaar-cat-tag">${escapeHtml(prod.categoryFa)}</span>
-                      <span class="bazaar-brand-tag">${escapeHtml(prod.brand)}</span>
+                      <span class="bazaar-cat-tag">${escapeHtml(prod.categoryFa || "جست‌وجوی زنده بازار")}</span>
+                      <span class="bazaar-brand-tag">${escapeHtml(prod.brand || "")}</span>
                     </div>
                     <img src="${escapeHtml(imgSrc)}" alt="${escapeHtml(prod.titleFa)}" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='${fallbackSrc}'" />
                     <span class="bazaar-trend-pill${trendClass}">${escapeHtml(trendLabel)}</span>
                   </div>
                   <div class="bazaar-card-body">
                     <h3 class="bazaar-card-title">${escapeHtml(prod.titleFa)}</h3>
-                    <p class="bazaar-card-summary">${escapeHtml(prod.summaryFa)}</p>
+                    <p class="bazaar-card-summary">${escapeHtml(prod.summaryFa || "مقایسهٔ زندهٔ قیمت بین فروشندگان مستقیم بازار ایران با به‌روزرسانی لحظه‌ای")}</p>
                     <div class="bazaar-price-box">
                       <div class="bazaar-iran-price">
-                        <span>${prod.minPriceToman > 0 ? `کمترین قیمت (${(prod.stores || []).length} فروشگاه مستقیم):` : "وضعیت بازار ایران:"}</span>
+                        <span>${prod.minPriceToman > 0 ? `کمترین قیمت (${toFaDigits((prod.stores || []).length)} فروشگاه مستقیم):` : "وضعیت بازار ایران:"}</span>
                         <strong>${prod.minPriceToman > 0 ? `${formatToman(prod.minPriceToman)} تومان` : "در حال استعلام قیمت"}</strong>
                       </div>
                       <div class="bazaar-global-fx">
-                        <span>دلاری: <b dir="ltr">${formatUsd(prod.usdPrice)}</b></span>
-                        <span>درهم: <b dir="ltr">${formatAed(prod.aedPrice)}</b></span>
-                        <span title="برآورد معادل دلاری به نرخ واردشده">معادل ≈ <b>${formatToman(usdEqToman)}</b> ت</span>
+                        <span>${isLive ? "معادل دلاری:" : "دلاری:"} <b dir="ltr">${formatUsd(usdVal)}</b></span>
+                        <span>${isLive ? "درهم:" : "درهم:"} <b dir="ltr">${formatAed(aedVal)}</b></span>
+                        ${!isLive ? `<span title="برآورد معادل دلاری به نرخ واردشده">معادل ≈ <b>${formatToman(usdEqToman)}</b> ت</span>` : ""}
                       </div>
                     </div>
                     <div class="bazaar-card-actions">
                       <button type="button" class="btn btn-hud" data-open-bazaar="${escapeHtml(prod.id)}">
-                        <span>مشاهده محصول</span>
+                        <span>${isLive ? "فروشندگان و قیمت" : "مشاهده محصول"}</span>
                       </button>
                       ${
                         prod.bestBuyUrl
@@ -634,15 +886,67 @@
     searchInput?.addEventListener("input", () => {
       searchQuery = searchInput.value || "";
       if (clearBtn) clearBtn.hidden = !searchQuery.trim();
+      clearTimeout(liveDebounceTimer);
+      const trimmed = searchQuery.trim();
+      if (trimmed.length < 2) {
+        clearLiveSearch();
+        render();
+        return;
+      }
       render();
+      liveDebounceTimer = setTimeout(() => {
+        runLiveSearch(trimmed);
+      }, 600);
+    });
+
+    searchInput?.addEventListener("keydown", (e) => {
+      if (e.key === "Enter") {
+        e.preventDefault();
+        clearTimeout(liveDebounceTimer);
+        runLiveSearch(searchInput.value);
+      }
+    });
+
+    liveBtn?.addEventListener("click", () => {
+      clearTimeout(liveDebounceTimer);
+      const val = (searchInput?.value || "").trim();
+      if (val.length >= 2) {
+        runLiveSearch(val);
+      } else {
+        searchInput?.focus();
+      }
     });
 
     clearBtn?.addEventListener("click", () => {
+      clearTimeout(liveDebounceTimer);
       if (searchInput) searchInput.value = "";
       searchQuery = "";
       clearBtn.hidden = true;
+      clearLiveSearch();
       render();
       searchInput?.focus();
+    });
+
+    liveSellersBox?.addEventListener("click", (e) => {
+      const sortBtn = e.target.closest("[data-live-sort]");
+      if (sortBtn) {
+        liveSort = sortBtn.dataset.liveSort;
+        renderLiveSellersPanel();
+        return;
+      }
+      if (e.target.closest("[data-live-more]")) {
+        liveShowAll = true;
+        renderLiveSellersPanel();
+        return;
+      }
+      if (e.target.closest("[data-live-reset]")) {
+        clearTimeout(liveDebounceTimer);
+        if (searchInput) searchInput.value = "";
+        searchQuery = "";
+        if (clearBtn) clearBtn.hidden = true;
+        clearLiveSearch();
+        render();
+      }
     });
 
     const handleUsdUpdate = () => {
@@ -680,7 +984,7 @@
     mountEl.addEventListener("click", (e) => {
       const trigger = e.target.closest("[data-open-bazaar]");
       if (!trigger) return;
-      const rawProd = (data.products || []).find((p) => p.id === trigger.dataset.openBazaar);
+      const rawProd = getActiveProductPool().find((p) => p.id === trigger.dataset.openBazaar);
       if (rawProd) openProductModal(rawProd, customUsdToman, syncedBaseUsd, currentFx());
     });
 
@@ -689,7 +993,7 @@
         const trigger = e.target.closest(".bazaar-card-media[data-open-bazaar]");
         if (trigger) {
           e.preventDefault();
-          const rawProd = (data.products || []).find((p) => p.id === trigger.dataset.openBazaar);
+          const rawProd = getActiveProductPool().find((p) => p.id === trigger.dataset.openBazaar);
           if (rawProd) openProductModal(rawProd, customUsdToman, syncedBaseUsd, currentFx());
         }
       }
