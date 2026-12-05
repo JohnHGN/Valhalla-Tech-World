@@ -1,0 +1,34 @@
+name: Sync Valhalla Bazaar Prices & FX
+
+on:
+  schedule:
+    - cron: "0 6,18 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync-bazaar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Sync market prices, FX & 180-day history
+        run: python3 scripts/sync_bazaar.py
+
+      - name: Commit updated bazaar catalog if changed
+        run: |
+          if ! git diff --quiet assets/bazaar/; then
+            git config user.name "Valhalla Bazaar Bot"
+            git config user.email "actions@users.noreply.github.com"
+            git add assets/bazaar/
+            git commit -m "chore(bazaar): auto-sync market prices & history"
+            git push
+          fi
