@@ -1,11 +1,11 @@
 {
-  "version": 1,
+  "version": 2,
   "titleFa": "بازارگردی والهالا",
   "titleEn": "VALHALLA BAZAAR · MARKET EXPLORER",
   "disclaimerFa": "مجموعهٔ والهالا هیچ‌گونه مسئولیتی در قبال محصولات، نوسانات قیمت، موجودی و شرایط فروشندگان موجود در بازار ندارد و این بخش تنها برای راحتی، شفافیت نرخ ارز و مقایسهٔ سریع‌تر شما فراهم شده است.",
   "fxDefaults": {
-    "usdToToman": 82500,
-    "aedToToman": 22460,
+    "usdToToman": 302500,
+    "aedToToman": 82369,
     "usdToAed": 3.6725
   },
   "categories": [
@@ -18,15 +18,9 @@
   ],
   "iranStores": [
     {
-      "id": "torob",
-      "nameFa": "ترب",
-      "badge": "موتور جست‌وجوی کالا",
-      "searchUrl": "https://torob.com/search/?query={q}"
-    },
-    {
       "id": "digikala",
       "nameFa": "دیجی‌کالا",
-      "badge": "بزرگ‌ترین مارکت‌پلیس",
+      "badge": "فروشگاه مستقیم + ارسال سریع",
       "searchUrl": "https://www.digikala.com/search/?q={q}"
     },
     {
@@ -48,22 +42,28 @@
       "searchUrl": "https://meghdadit.com/productlist/?q={q}"
     },
     {
-      "id": "emalls",
-      "nameFa": "ایمالز",
-      "badge": "مقایسه قیمت فروشگاه‌ها",
-      "searchUrl": "https://emalls.ir/Search.aspx?q={q}"
-    },
-    {
       "id": "exogame",
       "nameFa": "اگزوگیم",
-      "badge": "تجهیزات گیمینگ و کنسول",
+      "badge": "تخصصی گیمینگ و کنسول",
       "searchUrl": "https://exo.ir/index.php?route=product/search&search={q}"
     },
     {
-      "id": "mobileir",
-      "nameFa": "Mobile.ir",
-      "badge": "مرجع قیمت موبایل",
-      "searchUrl": "https://www.mobile.ir/phones/search.aspx?terms={q}"
+      "id": "fafait",
+      "nameFa": "فافا آی‌تی",
+      "badge": "قطعات کامپیوتر و شبکه",
+      "searchUrl": "https://fafait.net/product/search?q={q}"
+    },
+    {
+      "id": "plaza",
+      "nameFa": "پلازا دیجیتال",
+      "badge": "موبایل، تبلت و گجت",
+      "searchUrl": "https://www.plaza.ir/search/{q}"
+    },
+    {
+      "id": "dgland",
+      "nameFa": "دی‌جی‌لند",
+      "badge": "کالای دیجیتال با گارانتی",
+      "searchUrl": "https://dgland.com/search?q={q}"
     }
   ],
   "globalStores": [
