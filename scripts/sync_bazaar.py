@@ -723,6 +723,98 @@ def fetch_torob_live_product(prod: dict[str, Any], usd_to_toman: int) -> dict[st
     }
 
 
+def _match_store_candidate(title: str, price_toman: int, prod: dict[str, Any], usd_to_toman: int) -> bool:
+    low = (title or "").lower()
+    must_tokens = [t.lower() for t in prod.get("mustContain", [])]
+    if must_tokens and not all(tok in low for tok in must_tokens):
+        return False
+    if not prod.get("isAccessory") and any(bad in low for bad in BAD_MATCH_ACCESSORY_WORDS + ("استوک", "کارکرده", "used", "open box", "اکسسوری")):
+        return False
+    min_p = int(prod["usdPrice"] * usd_to_toman * 0.42)
+    max_p = int(prod["usdPrice"] * usd_to_toman * 2.45)
+    return min_p <= price_toman <= max_p
+
+
+def fetch_exo_direct_offer(prod: dict[str, Any], usd_to_toman: int) -> dict[str, Any] | None:
+    q = urllib.parse.quote(prod.get("titleEn") or prod["query"])
+    # Shorten query cleanly for OpenCart search
+    short_q = urllib.parse.quote(" ".join((prod.get("query") or prod["titleEn"]).split()[:4]))
+    u = f"https://exo.ir/index.php?route=product/search&search={short_q}"
+    body = curl_text(u, timeout=10)
+    if not body or "carousel-product" not in body:
+        return None
+    matches: list[dict[str, Any]] = []
+    for blk in body.split("carousel-product")[1:12]:
+        ml = re.search(r'href="(https://exo\.ir/product/[^"]+)"', blk)
+        mt = re.search(r'title="([^"]+)"', blk)
+        mp = re.search(r'([0-9۰-۹,،]{6,15})\s*تومان', blk)
+        if not (ml and mp):
+            continue
+        raw_p = mp.group(1).replace(",", "").replace("،", "")
+        ascii_p = "".join(str("۰۱۲۳۴۵۶۷۸۹".index(c)) if c in "۰۱۲۳۴۵۶۷۸۹" else c for c in raw_p)
+        try:
+            price_val = int(ascii_p)
+        except ValueError:
+            continue
+        title = html.unescape(mt.group(1).strip()) if mt else prod["titleFa"]
+        if not _match_store_candidate(title, price_val, prod, usd_to_toman):
+            continue
+        matches.append({
+            "storeName": "اگزو گیم",
+            "priceToman": price_val,
+            "warranty": title[:62] + " · گارانتی اصالت",
+            "inStock": True,
+            "url": ml.group(1),
+        })
+    if not matches:
+        return None
+    matches.sort(key=lambda x: x["priceToman"])
+    return matches[0]
+
+
+def fetch_technolife_direct_offer(prod: dict[str, Any], usd_to_toman: int) -> dict[str, Any] | None:
+    short_q = urllib.parse.quote(" ".join((prod.get("query") or prod["titleEn"]).split()[:5]))
+    u = f"https://www.technolife.ir/product/list/search?keywords={short_q}"
+    body = curl_text(u, timeout=10)
+    if not body:
+        return None
+    nm = re.search(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', body, re.S)
+    if not nm:
+        return None
+    try:
+        nd = json.loads(nm.group(1))
+    except Exception:
+        return None
+    queries = nd.get("props", {}).get("pageProps", {}).get("dehydratedState", {}).get("queries", [])
+    matches: list[dict[str, Any]] = []
+    for qry in queries:
+        data = (qry.get("state") or {}).get("data") or {}
+        if not isinstance(data, dict) or "pages" not in data:
+            continue
+        for pg in data["pages"]:
+            for it in pg.get("results") or []:
+                if not it.get("available"):
+                    continue
+                price_val = int(it.get("discounted_price") or it.get("normal_price") or 0)
+                title = (it.get("name") or "").strip()
+                if not _match_store_candidate(title, price_val, prod, usd_to_toman):
+                    continue
+                code = str(it.get("code") or "").replace("TLP-", "").strip()
+                slug = re.sub(r"\s+", "-", title)[:58]
+                url = f"https://www.technolife.ir/product-{code}/{urllib.parse.quote(slug)}" if code else u
+                matches.append({
+                    "storeName": "تکنولایف",
+                    "priceToman": price_val,
+                    "warranty": title[:62] + " · گارانتی رسمی",
+                    "inStock": True,
+                    "url": url,
+                })
+    if not matches:
+        return None
+    matches.sort(key=lambda x: x["priceToman"])
+    return matches[0]
+
+
 # ==================== حذف پس‌زمینه و تولید PNG ترنسپرنت بدون وابستگی خارجی ====================
 def _paeth(a: int, b: int, c: int) -> int:
     p = a + b - c
@@ -993,7 +1085,8 @@ def load_json(path: pathlib.Path, default: Any) -> Any:
 def main() -> None:
     parser = argparse.ArgumentParser(description="Sync Valhalla Bazaar Market")
     parser.add_argument("--refresh-images", action="store_true", help="Re-download & regenerate transparent PNGs")
-    parser.add_argument("--only-gaps", action="store_true", help="Only fetch products missing live images or < 4 sellers")
+    parser.add_argument("--only-gaps", action="store_true", help="Only fetch Torob for products with < 4 direct sellers")
+    parser.add_argument("--skip-torob", action="store_true", help="Skip Torob queries and sync direct store endpoints only")
     args = parser.parse_args()
 
     BAZAAR_DIR.mkdir(parents=True, exist_ok=True)
@@ -1014,36 +1107,60 @@ def main() -> None:
         prev_item = prev_by_id.get(pid)
         cached_png = PRODUCTS_IMG_DIR / f"{pid}.png"
         has_img = cached_png.exists() and cached_png.stat().st_size > 2000
-        has_rich_prev = prev_item and len(prev_item.get("stores") or []) >= 4 and has_img
 
-        if args.only_gaps and has_rich_prev and not args.refresh_images:
-            stores_out = prev_item["stores"]
-            img_path = f"assets/bazaar/products/{pid}.png"
+        merged_by_shop: dict[str, dict[str, Any]] = {}
+
+        # Retain previously verified direct product links if still realistic (skip synthetic search URLs)
+        for pst in (prev_item or {}).get("stores") or []:
+            u = pst.get("url") or ""
+            sname = (pst.get("storeName") or "").strip()
+            p_val = int(pst.get("priceToman") or 0)
+            if sname and u and "search" not in u.lower() and "productlist" not in u.lower() and "google.com" not in u.lower():
+                if int(prod["usdPrice"] * fx["usdToToman"] * 0.42) <= p_val <= int(prod["usdPrice"] * fx["usdToToman"] * 2.45):
+                    merged_by_shop[sname] = pst
+
+        # Live fetch directly from Technolife + ExoGame (real store prices & direct product URLs)
+        tl_offer = fetch_technolife_direct_offer(prod, fx["usdToToman"])
+        if tl_offer:
+            merged_by_shop[tl_offer["storeName"]] = tl_offer
+
+        exo_offer = fetch_exo_direct_offer(prod, fx["usdToToman"])
+        if exo_offer:
+            merged_by_shop[exo_offer["storeName"]] = exo_offer
+
+        # Live multi-seller aggregation via Torob API (unless --skip-torob or satisfied --only-gaps)
+        torob_live = None
+        if not args.skip_torob and not (args.only_gaps and len(merged_by_shop) >= 4):
+            time.sleep(0.35)
+            torob_live = fetch_torob_live_product(prod, fx["usdToToman"])
+            if torob_live and torob_live["stores"]:
+                for tst in torob_live["stores"]:
+                    sname = tst["storeName"]
+                    # Don't overwrite exact direct Techno/Exo matches with generic ones
+                    if sname not in merged_by_shop or tst["priceToman"] < merged_by_shop[sname]["priceToman"]:
+                        merged_by_shop[sname] = tst
+
+        stores_out = list(merged_by_shop.values())
+        if stores_out:
             live_hits += 1
         else:
-            time.sleep(0.35)
-            live = fetch_torob_live_product(prod, fx["usdToToman"])
-            if live and live["stores"]:
-                live_hits += 1
-                stores_out = live["stores"]
-                img_path = build_transparent_product_png(pid, live["image_url"], force=args.refresh_images)
-            elif prev_item and prev_item.get("stores"):
-                stores_out = prev_item["stores"]
-                img_path = f"assets/bazaar/products/{pid}.png" if has_img else prev_item.get("image", "")
-            else:
-                est_base = int(round((prod["usdPrice"] * fx["usdToToman"] * 1.12) / 100000) * 100000)
-                stores_out = [
-                    {
-                        "storeName": st["nameFa"],
-                        "priceToman": int(round((est_base * st["mult"]) / 50000) * 50000),
-                        "warranty": st["warranty"],
-                        "inStock": True,
-                        "url": st["url"],
-                    }
-                    for st in prod["fallbackStores"]
-                ]
-                stores_out.sort(key=lambda s: s["priceToman"])
-                img_path = f"assets/bazaar/products/{pid}.png" if has_img else ""
+            est_base = int(round((prod["usdPrice"] * fx["usdToToman"] * 1.12) / 100000) * 100000)
+            stores_out = [
+                {
+                    "storeName": st["nameFa"],
+                    "priceToman": int(round((est_base * st["mult"]) / 50000) * 50000),
+                    "warranty": st["warranty"],
+                    "inStock": True,
+                    "url": st["url"],
+                }
+                for st in prod["fallbackStores"]
+            ]
+
+        stores_out.sort(key=lambda s: s["priceToman"])
+        if torob_live and torob_live.get("image_url") and (args.refresh_images or not has_img):
+            img_path = build_transparent_product_png(pid, torob_live["image_url"], force=args.refresh_images)
+        else:
+            img_path = f"assets/bazaar/products/{pid}.png" if has_img else ""
 
         total_offers += len(stores_out)
         min_toman = stores_out[0]["priceToman"]
