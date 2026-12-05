@@ -1,0 +1,591 @@
+/**
+ * Valhalla Bazaar Live Multi-Store Search & Price Comparison Worker
+ * Aggregates real-time offers across major Iranian online retailers & multi-vendor shops:
+ *   - Technolife (technolife.ir)
+ *   - Basalam multi-vendor shops (search.basalam.com)
+ *   - ExoGame (exo.ir)
+ *   - FafaIT (fafait.net)
+ *   - Direct WooCommerce partners (call2tech.com, loadingpc.com, amiranexp.com, hamora-pc.shop)
+ */
+
+const UA =
+  "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36";
+
+const EXCLUDED_KEYWORDS = [
+  "ترب",
+  "torob",
+  "دیجی پی",
+  "دیجی‌پی",
+  "digipay",
+  "اسنپ پی",
+  "اسنپ‌پی",
+  "snapppay",
+  "ایمالز",
+  "emalls",
+  "ازکی",
+  "تارا",
+  "قسط",
+  "اقساط",
+  "اعتباری",
+  "بای چک",
+  "وندار",
+];
+
+const ACCESSORY_REJECT_WORDS = [
+  "کاور",
+  "قاب گوشی",
+  "قاب ",
+  "گلس",
+  "محافظ صفحه",
+  "برچسب",
+  "استیکر",
+  "اسکین",
+  "هولدر",
+  "استند",
+  "پایه نگهدارنده",
+  "پایه شارژ",
+  "فن خنک",
+  "خنک کننده",
+  "شارژر دسته",
+  "کیف کنسول",
+  "کیف ",
+  "کوله",
+  "بند ساعت",
+  "آداپتور خالی",
+  "کارتن خالی",
+  "جعبه خالی",
+  "طرح اصلی",
+  "طرح ",
+  "طرح اپل",
+  "سوپرکپی",
+  "سوپر کپی",
+  "های کپی",
+  "فیک",
+  "کلون",
+  "دکوراتیو",
+  "دوربین جلو",
+  "دوربین پشت",
+  "رینگ دور لنز",
+  "باتری روکاری",
+  "باطری",
+  "فلت ",
+  "ال سی دی",
+  "insert",
+  "sticker",
+  "***",
+];
+
+function corsHeaders(extra = {}) {
+  return {
+    "Access-Control-Allow-Origin": "*",
+    "Access-Control-Allow-Methods": "GET, OPTIONS",
+    "Access-Control-Allow-Headers": "Content-Type",
+    "Content-Type": "application/json; charset=utf-8",
+    ...extra,
+  };
+}
+
+function jsonResponse(payload, status = 200, maxAge = 180) {
+  return new Response(JSON.stringify(payload), {
+    status,
+    headers: corsHeaders(
+      status === 200
+        ? { "Cache-Control": `public, max-age=${maxAge}` }
+        : { "Cache-Control": "no-store" }
+    ),
+  });
+}
+
+function toAsciiDigits(str) {
+  return String(str || "")
+    .replace(/[۰-۹]/g, (c) => String("۰۱۲۳۴۵۶۷۸۹".indexOf(c)))
+    .replace(/[٠-٩]/g, (c) => String("٠١٢٣٤٥٦٧٨٩".indexOf(c)));
+}
+
+function normalizeBilingual(str) {
+  return toAsciiDigits(str)
+    .replace(/[يی]/g, "ی")
+    .replace(/[كک]/g, "ک")
+    .replace(/[\u200c\u200f]+/g, " ")
+    .toLowerCase()
+    .replace(/پلی\s*استیشن\s*5|playstation\s*5/g, "ps5")
+    .replace(/پلی\s*استیشن\s*4|playstation\s*4/g, "ps4")
+    .replace(/ایکس\s*باکس/g, "xbox")
+    .replace(/آیفون/g, "iphone")
+    .replace(/سامسونگ/g, "samsung")
+    .replace(/گلکسی/g, "galaxy")
+    .replace(/شیائومی/g, "xiaomi")
+    .replace(/ایسوس/g, "asus")
+    .replace(/لنوو/g, "lenovo")
+    .replace(/مک\s*بوک/g, "macbook")
+    .replace(/اسلیم/g, "slim")
+    .replace(/استاندارد|دیسک\s*خور/g, "standard")
+    .replace(/دیجیتال/g, "digital")
+    .replace(/پرو\b/g, "pro")
+    .replace(/اولترا|الترا/g, "ultra")
+    .replace(/مکس/g, "max")
+    .replace(/ایرپاد/g, "airpods")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
+function hasExcludedWord(str) {
+  const norm = normalizeBilingual(str);
+  return EXCLUDED_KEYWORDS.some((kw) => norm.includes(normalizeBilingual(kw)));
+}
+
+function decodeHtmlEntities(s) {
+  return String(s || "")
+    .replace(/&amp;/g, "&")
+    .replace(/&quot;/g, '"')
+    .replace(/&#39;/g, "'")
+    .replace(/&#8211;/g, "-")
+    .replace(/&#8217;/g, "'")
+    .replace(/&lt;/g, "<")
+    .replace(/&gt;/g, ">")
+    .replace(/&#(\d+);/g, (_, d) => String.fromCharCode(Number(d)));
+}
+
+function canonicalShopName(name) {
+  const s = String(name || "").trim();
+  if (s === "اگزو گیم" || s === "فروشگاه اگزو گیم") return "اگزوگیم";
+  if (s === "تکنو لایف") return "تکنولایف";
+  if (s === "دیجی کالا") return "دیجی‌کالا";
+  if (s === "فافا آی تی") return "فافا آی‌تی";
+  return s;
+}
+
+async function fetchWithTimeout(url, opts = {}, ms = 6500) {
+  const controller = new AbortController();
+  const id = setTimeout(() => controller.abort(), ms);
+  try {
+    return await fetch(url, {
+      ...opts,
+      signal: controller.signal,
+      headers: {
+        "User-Agent": UA,
+        Accept: "application/json, text/html;q=0.9, */*;q=0.8",
+        ...(opts.headers || {}),
+      },
+    });
+  } finally {
+    clearTimeout(id);
+  }
+}
+
+async function searchTechnolife(query) {
+  try {
+    const shortQ = query.split(/\s+/).slice(0, 5).join(" ");
+    const u = `https://www.technolife.ir/product/list/search?keywords=${encodeURIComponent(shortQ)}`;
+    const res = await fetchWithTimeout(u, {}, 6500);
+    if (!res.ok) return [];
+    const html = await res.text();
+    const m = html.match(/<script id="__NEXT_DATA__"[^>]*>([\s\S]*?)<\/script>/);
+    if (!m) return [];
+    const nd = JSON.parse(m[1]);
+    const queries = nd?.props?.pageProps?.dehydratedState?.queries || [];
+    const out = [];
+    for (const q of queries) {
+      const pages = q?.state?.data?.pages;
+      if (!Array.isArray(pages)) continue;
+      for (const pg of pages) {
+        for (const it of pg?.results || []) {
+          if (!it?.available) continue;
+          const price = Number(it.discounted_price || it.normal_price || 0);
+          if (price < 50000) continue;
+          const title = String(it.name || "").trim();
+          const code = String(it.code || "").replace("TLP-", "").trim();
+          const slug = encodeURIComponent(title.replace(/\s+/g, "-").slice(0, 58));
+          const url = code ? `https://www.technolife.ir/product-${code}/${slug}` : u;
+          const image = it.image
+            ? it.image.startsWith("http")
+              ? it.image
+              : `https://www.technolife.ir${it.image}`
+            : "";
+          out.push({
+            storeName: "تکنولایف",
+            city: "تهران · ارسال سراسری",
+            title,
+            priceToman: price,
+            warranty: "گارانتی رسمی + تضمین اصالت تکنولایف",
+            image,
+            url,
+            source: "technolife",
+            trustedRetail: true,
+          });
+          if (out.length >= 16) return out;
+        }
+      }
+    }
+    return out;
+  } catch {
+    return [];
+  }
+}
+
+async function searchBasalam(query, page = 0) {
+  try {
+    const from = page * 30;
+    const u = `https://search.basalam.com/ai-engine/api/v2.0/product/search?q=${encodeURIComponent(query)}&from=${from}&size=30`;
+    const res = await fetchWithTimeout(u, {}, 6500);
+    if (!res.ok) return [];
+    const data = await res.json();
+    const products = Array.isArray(data?.products) ? data.products : [];
+    const out = [];
+    for (const it of products) {
+      if (it?.IsAvailable === false || it?.IsSaleable === false) continue;
+      const rial = Number(it?.price || 0);
+      const price = Math.round(rial / 10);
+      if (price < 50000) continue;
+      const vendorName = canonicalShopName(it?.vendor?.name || "");
+      if (!vendorName || hasExcludedWord(vendorName)) continue;
+      const city = String(it?.vendor?.owner?.city || "").trim();
+      const title = String(it?.name || "").trim();
+      const slug = it?.vendor?.identifier || "";
+      const pid = it?.id || "";
+      const url = slug && pid ? `https://basalam.com/${slug}/product/${pid}` : `https://basalam.com/p/${pid}`;
+      out.push({
+        storeName: vendorName,
+        city: city ? `فروشگاه مستقیم · ${city}` : "فروشگاه مستقیم",
+        title,
+        priceToman: price,
+        warranty: city ? `ارسال از ${city} · تضمین تحویل` : "ارسال مستقیم فروشگاه",
+        image: it?.photo?.MEDIUM || it?.photo?.SMALL || "",
+        url,
+        source: "basalam",
+        trustedRetail: false,
+      });
+    }
+    return out;
+  } catch {
+    return [];
+  }
+}
+
+async function searchExoGame(query) {
+  try {
+    const shortQ = query.split(/\s+/).slice(0, 4).join(" ");
+    const u = `https://exo.ir/index.php?route=product/search&search=${encodeURIComponent(shortQ)}`;
+    const res = await fetchWithTimeout(u, {}, 6000);
+    if (!res.ok) return [];
+    const html = await res.text();
+    if (!html.includes("carousel-product")) return [];
+    const blocks = html.split("carousel-product").slice(1, 12);
+    const out = [];
+    for (const blk of blocks) {
+      const ml = blk.match(/href="(https:\/\/exo\.ir\/product\/[^"]+)"/);
+      const mt = blk.match(/title="([^"]+)"/);
+      const mp = blk.match(/([0-9۰-۹,،]{5,15})\s*تومان/);
+      const mi = blk.match(/(?:data-src|src)="(https:\/\/exo\.ir\/image\/[^"]+)"/);
+      if (!ml || !mp) continue;
+      const price = Number(toAsciiDigits(mp[1]).replace(/[,،]/g, ""));
+      if (!price || price < 50000) continue;
+      const title = decodeHtmlEntities(mt ? mt[1].trim() : query);
+      out.push({
+        storeName: "اگزوگیم",
+        city: "تهران · تخصصی گیمینگ و PC",
+        title,
+        priceToman: price,
+        warranty: "تضمین اصالت و گارانتی اگزوگیم",
+        image: mi ? mi[1] : "",
+        url: ml[1],
+        source: "exogame",
+        trustedRetail: true,
+      });
+      if (out.length >= 8) break;
+    }
+    return out;
+  } catch {
+    return [];
+  }
+}
+
+async function searchFafaIT(query) {
+  try {
+    const shortQ = query.split(/\s+/).slice(0, 4).join(" ");
+    const u = `https://fafait.net/search?q=${encodeURIComponent(shortQ)}`;
+    const res = await fetchWithTimeout(u, {}, 6500);
+    if (!res.ok) return [];
+    const html = await res.text();
+    const out = [];
+    const cardRe = /<a[^>]+href="(\/product\/[^"]+)"[^>]*>([\s\S]{0,2200})<\/a>/g;
+    let match;
+    while ((match = cardRe.exec(html)) !== null) {
+      const blk = match[2];
+      const titleM = blk.match(/<span class="text-body mt-4 mb-1 font-normal">([^<]+)<\/span>/);
+      const priceM = blk.match(/price">([^<]+)<\/span>/);
+      if (!titleM || !priceM) continue;
+      if (priceM[1].includes("اتمام")) continue;
+      const digits = toAsciiDigits(priceM[1]).replace(/[^\d]/g, "");
+      const price = Number(digits);
+      if (!price || price < 50000) continue;
+      const imgM = blk.match(/src="(https:\/\/liara\.fafait\.net\/[^"]+)"/);
+      out.push({
+        storeName: "فافا آی‌تی",
+        city: "تهران و شیراز · گارانتی رسمی",
+        title: decodeHtmlEntities(titleM[1].trim()),
+        priceToman: price,
+        warranty: "فروشگاه تخصصی سخت‌افزار و دیجیتال فافا آی‌تی",
+        image: imgM ? imgM[1] : "",
+        url: `https://fafait.net${match[1]}`,
+        source: "fafait",
+        trustedRetail: true,
+      });
+      if (out.length >= 8) break;
+    }
+    return out;
+  } catch {
+    return [];
+  }
+}
+
+async function searchWooStore(origin, storeName, cityLabel, query) {
+  try {
+    const shortQ = query.split(/\s+/).slice(0, 4).join(" ");
+    const u = `${origin}/wp-json/wc/store/v1/products?search=${encodeURIComponent(shortQ)}&per_page=8`;
+    const res = await fetchWithTimeout(u, {}, 5000);
+    if (!res.ok) return [];
+    const data = await res.json();
+    if (!Array.isArray(data)) return [];
+    const out = [];
+    for (const p of data) {
+      if (!p?.is_in_stock) continue;
+      const rawVal = Number(p?.prices?.price || 0);
+      if (!rawVal) continue;
+      const minorUnit = Number(p?.prices?.currency_minor_unit || 0);
+      let price = minorUnit > 0 ? rawVal / Math.pow(10, minorUnit) : rawVal;
+      if (String(p?.prices?.currency_code || "").toUpperCase() === "IRR") {
+        price = Math.round(price / 10);
+      }
+      price = Math.round(price);
+      if (price < 50000) continue;
+      const title = decodeHtmlEntities(String(p.name || "").trim());
+      if (!title || !p.permalink) continue;
+      out.push({
+        storeName,
+        city: cityLabel,
+        title,
+        priceToman: price,
+        warranty: `موجود در انبار ${storeName}`,
+        image: p?.images?.[0]?.src || "",
+        url: p.permalink,
+        source: "woo",
+        trustedRetail: true,
+      });
+    }
+    return out;
+  } catch {
+    return [];
+  }
+}
+
+function scoreRelevance(itemTitle, query) {
+  const normTitle = normalizeBilingual(itemTitle);
+  const normQ = normalizeBilingual(query);
+  const tokens = normQ.split(/\s+/).filter((t) => t.length >= 1);
+  if (!tokens.length) return 10;
+
+  // Enforce every search token matches for clean results (e.g. "RTX 4060" won't hit "RTX 5070")
+  for (const tok of tokens) {
+    if (!normTitle.includes(tok)) return -100;
+  }
+
+  let score = tokens.length * 35;
+  if (normTitle.includes(normQ)) score += 45;
+
+  const queryHasAcc = ACCESSORY_REJECT_WORDS.some((w) => normQ.includes(normalizeBilingual(w)));
+  if (!queryHasAcc) {
+    for (const w of ACCESSORY_REJECT_WORDS) {
+      if (normTitle.includes(normalizeBilingual(w))) return -120;
+    }
+  }
+  return score;
+}
+
+function buildClusterKey(title) {
+  const norm = normalizeBilingual(title)
+    .replace(
+      /\b(گوشی|موبایل|کنسول|بازی|لپ تاپ|کارت گرافیک|مانیتور|کیبورد|ماوس|مدل|ظرفیت|حافظه|رم|رنگ|مشکی|سفید|آبی|تیتانیوم|دو سیم کارت|دوسیم کارت|رجیستر شده|رجیستر نشده|نات اکتیو|پلمپ|ریجن|اروپا|آمریکا|ژاپن|ویتنام|چین|با گارانتی|گارانتی|ارسال فوری|فول بازی|آکبند|نو|یک ترابایت|ترابایت|گیگابایت)\b/g,
+      " "
+    )
+    .replace(/[^\w\u0600-\u06FF]+/g, " ")
+    .trim();
+  const toks = norm.split(/\s+/).filter((w) => w.length >= 2);
+  return toks.slice(0, 4).join("-") || "product";
+}
+
+function clusterProducts(scoredOffers) {
+  const groups = new Map();
+  for (const off of scoredOffers) {
+    const key = buildClusterKey(off.title);
+    if (!groups.has(key)) {
+      groups.set(key, {
+        id: `live-${key}`,
+        titleFa: off.title,
+        titleEn: "",
+        image: off.image || "",
+        stores: [],
+        bestScore: off._score,
+      });
+    }
+    const grp = groups.get(key);
+    if (!grp.image && off.image) grp.image = off.image;
+    if (off._score > grp.bestScore || (off.trustedRetail && !grp._hasTrusted)) {
+      grp.titleFa = off.title;
+      grp.bestScore = off._score;
+      if (off.trustedRetail) grp._hasTrusted = true;
+    }
+    const existing = grp.stores.find((s) => s.storeName === off.storeName);
+    if (!existing) {
+      grp.stores.push({
+        storeName: off.storeName,
+        priceToman: off.priceToman,
+        warranty: `${off.title.slice(0, 56)} · ${off.city}`,
+        productTitle: off.title,
+        inStock: true,
+        url: off.url,
+      });
+    } else if (off.priceToman < existing.priceToman) {
+      existing.priceToman = off.priceToman;
+      existing.url = off.url;
+      existing.warranty = `${off.title.slice(0, 56)} · ${off.city}`;
+    }
+  }
+
+  const out = [];
+  for (const grp of groups.values()) {
+    grp.stores.sort((a, b) => a.priceToman - b.priceToman);
+    out.push({
+      id: grp.id,
+      titleFa: grp.titleFa,
+      titleEn: grp.titleEn,
+      categoryFa: "جست‌وجوی زنده بازار",
+      brand: grp.stores.length > 1 ? `${grp.stores.length} فروشگاه` : grp.stores[0].storeName,
+      image: grp.image,
+      minPriceToman: grp.stores[0].priceToman,
+      maxPriceToman: grp.stores[grp.stores.length - 1].priceToman,
+      bestStoreName: grp.stores[0].storeName,
+      bestBuyUrl: grp.stores[0].url,
+      stores: grp.stores,
+      isLiveResult: true,
+      _rank: grp.bestScore + Math.min(grp.stores.length, 6) * 12 + (grp._hasTrusted ? 20 : 0),
+    });
+  }
+  out.sort((a, b) => b._rank - a._rank);
+  return out.slice(0, 24);
+}
+
+async function handleSearch(url) {
+  const q = String(url.searchParams.get("q") || "").trim();
+  const page = Math.max(0, Math.min(3, Number(url.searchParams.get("page") || 0) || 0));
+  if (q.length < 2 || q.length > 120) {
+    return jsonResponse({ error: "عبارت جست‌وجو باید بین ۲ تا ۱۲۰ کاراکتر باشد." }, 400);
+  }
+
+  const [tl, bs, exo, fafa, call2, loadpc, amiran, hamora] = await Promise.all([
+    page === 0 ? searchTechnolife(q) : Promise.resolve([]),
+    searchBasalam(q, page),
+    page === 0 ? searchExoGame(q) : Promise.resolve([]),
+    page === 0 ? searchFafaIT(q) : Promise.resolve([]),
+    page === 0 ? searchWooStore("https://call2tech.com", "کال تو تک", "فروشگاه کال تو تک", q) : Promise.resolve([]),
+    page === 0 ? searchWooStore("https://loadingpc.com", "لودینگ پی‌سی", "فروشگاه سخت‌افزار لودینگ پی‌سی", q) : Promise.resolve([]),
+    page === 0 ? searchWooStore("https://amiranexp.com", "امیران اکسپرس", "فروشگاه موبایل امیران اکسپرس", q) : Promise.resolve([]),
+    page === 0 ? searchWooStore("https://hamora-pc.shop", "حامورا پی‌سی", "فروشگاه قطعات حامورا پی‌سی", q) : Promise.resolve([]),
+  ]);
+
+  const rawAll = [...tl, ...bs, ...exo, ...fafa, ...call2, ...loadpc, ...amiran, ...hamora];
+
+  const scored = [];
+  const seenUrl = new Set();
+  for (const off of rawAll) {
+    if (!off.url || seenUrl.has(off.url)) continue;
+    if (hasExcludedWord(off.storeName) || hasExcludedWord(off.title)) continue;
+    const sc = scoreRelevance(off.title, q);
+    if (sc < 0) continue;
+    seenUrl.add(off.url);
+    scored.push({ ...off, _score: sc });
+  }
+
+  // Outlier floor guard: when trusted retail hits exist (Technolife/ExoGame/FafaIT/WC), drop < 7% extreme junk/cases
+  const trustedPrices = scored.filter((o) => o.trustedRetail).map((o) => o.priceToman).sort((a, b) => a - b);
+  const floorAnchor = trustedPrices.length ? trustedPrices[0] : 0;
+  const cleaned = floorAnchor > 0 ? scored.filter((o) => o.priceToman >= floorAnchor * 0.07) : scored;
+
+  const offers = cleaned
+    .map((o) => ({
+      storeName: o.storeName,
+      city: o.city,
+      title: o.title,
+      priceToman: o.priceToman,
+      warranty: o.warranty,
+      image: o.image,
+      url: o.url,
+    }))
+    .sort((a, b) => a.priceToman - b.priceToman);
+
+  const products = clusterProducts(cleaned);
+
+  console.log(
+    JSON.stringify({
+      message: "bazaar multi-store search v2",
+      q,
+      page,
+      rawCount: rawAll.length,
+      matchedOffers: offers.length,
+      clusteredProducts: products.length,
+    })
+  );
+
+  return jsonResponse({
+    ok: true,
+    query: q,
+    page,
+    totalOffers: offers.length,
+    totalProducts: products.length,
+    offers,
+    products,
+  });
+}
+
+export default {
+  async fetch(request, env, ctx) {
+    if (request.method === "OPTIONS") {
+      return new Response(null, { status: 204, headers: corsHeaders() });
+    }
+    if (request.method !== "GET") {
+      return jsonResponse({ error: "Method Not Allowed" }, 405);
+    }
+
+    const url = new URL(request.url);
+    if (url.pathname === "/health" || url.pathname === "/") {
+      return jsonResponse(
+        {
+          ok: true,
+          service: "valhalla-bazaar-api",
+          version: 2,
+          sources: ["technolife", "basalam", "exogame", "fafait", "call2tech", "loadingpc", "amiranexp", "hamora"],
+          time: new Date().toISOString(),
+        },
+        200,
+        30
+      );
+    }
+
+    const cache = caches.default;
+    const cacheKey = new Request(url.toString(), { method: "GET" });
+    const cached = await cache.match(cacheKey);
+    if (cached) return cached;
+
+    let response;
+    if (url.pathname === "/search") {
+      response = await handleSearch(url);
+    } else {
+      response = jsonResponse({ error: "Not Found" }, 404);
+    }
+
+    if (response.status === 200) {
+      ctx.waitUntil(cache.put(cacheKey, response.clone()));
+    }
+    return response;
+  },
+};
