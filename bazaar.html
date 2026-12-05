@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="بازارگردی والهالا — جست‌وجو و مقایسه قیمت محصولات تکنولوژی، سخت‌افزار، لپ‌تاپ و کنسول در فروشگاه‌های ایران همراه با نرخ دلاری و درهمی و نمودار تغییرات قیمت."
+    />
+    <title>Valhalla Bazaar · بازارگردی و مقایسه قیمت کالا</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Orbitron:wght@500;600;700;800&family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" href="assets/brand/valhalla-icon-dark.svg?v=20261202" type="image/svg+xml" />
+    <link rel="icon" href="assets/brand/favicon-dark-512.png?v=20261202" type="image/png" media="(prefers-color-scheme: dark)" />
+    <link rel="icon" href="assets/brand/favicon-light-512.png?v=20261202" type="image/png" media="(prefers-color-scheme: light)" />
+    <link rel="apple-touch-icon" href="assets/brand/favicon-dark-512.png?v=20261202" />
+    <script src="theme.js?v=20261205-thm-v9"></script>
+    <link rel="stylesheet" href="styles.css?v=20261205-thm-v9" />
+    <link rel="stylesheet" href="news.css?v=20261205-thm-v9" />
+    <link rel="stylesheet" href="bazaar.css?v=20261205-thm-v9" />
+    <script src="assets/bazaar/catalog.js?v=20261205-thm-v9" defer></script>
+    <script src="bazaar.js?v=20261205-thm-v9" defer></script>
+  </head>
+  <body class="news-standalone-page" data-bazaar-page>
+    <header class="navbar topbar">
+      <div class="nav-inner">
+        <div class="nav-actions nav-actions-right">
+          <a class="btn btn-hud btn-hud-accent" href="index.html">
+            <span class="hud-btn-frame" aria-hidden="true">
+              <span class="cta-corner cta-tl"></span>
+              <span class="cta-corner cta-tr"></span>
+              <span class="cta-corner cta-bl"></span>
+              <span class="cta-corner cta-br"></span>
+            </span>
+            <span aria-hidden="true">→</span>
+            <span>بازگشت به سایت</span>
+            <span class="cta-hud-line" aria-hidden="true"></span>
+          </a>
+
+          <a class="btn btn-hud" href="tech-news.html">
+            <span>تازه‌های تکنولوژی</span>
+            <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+
+        <a class="brand" href="index.html" aria-label="Valhalla، بازگشت به صفحه اصلی">
+          <img
+            src="assets/brand/valhalla-icon-dark-transparent.svg"
+            alt="لوگوی Valhalla"
+            class="brand-logo"
+            width="40"
+            height="40"
+          />
+          <span class="brand-copy">
+            <strong dir="ltr" lang="en">VALHALLA</strong>
+          </span>
+        </a>
+
+        <div class="nav-actions nav-actions-left">
+          <a class="btn btn-hud" href="gaming-news.html">
+            <span>آخرین‌های ویدیوگیم</span>
+            <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="news-page-hero" aria-labelledby="bazaar-page-title">
+        <div class="news-page-hero-bg" aria-hidden="true"></div>
+        <div class="container news-page-hero-inner">
+          <span class="section-label">VALHALLA BAZAAR · MARKET EXPLORER</span>
+          <h1 id="bazaar-page-title" class="news-page-title">
+            بازارگردی <span class="text-gradient">تکنولوژی، سخت‌افزار و گیمینگ</span>
+          </h1>
+          <p class="news-page-desc">
+            نام هر کالا را جست‌وجو کنید تا قیمت آن را در فروشگاه‌های ایرانی، نرخ دلاری و درهمی در فروشگاه‌های بین‌المللی (Amazon، eBay، Newegg) و نمودار نوسانات ۶ ماهه بررسی کنید.
+          </p>
+        </div>
+      </section>
+
+      <section class="section bazaar-section">
+        <div class="container">
+          <div class="bazaar-search-shell">
+            <div class="bazaar-search-bar">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <circle cx="11" cy="11" r="7" />
+                <path d="m20 20-3.5-3.5" stroke-linecap="round" />
+              </svg>
+              <input
+                type="search"
+                data-bazaar-search
+                placeholder="جست‌وجوی هر محصول: RTX 5080، MacBook M4، PS5 Pro، مانیتور OLED، گوشی..."
+                autocomplete="off"
+              />
+              <button type="button" class="bazaar-search-clear" data-bazaar-clear hidden aria-label="پاک کردن جست‌وجو">&times;</button>
+            </div>
+            <p class="bazaar-disclaimer">
+              <span aria-hidden="true">ℹ️</span>
+              <span><strong>نکته مهم:</strong> مجموعهٔ والهالا هیچ‌گونه مسئولیتی در قبال محصولات، قیمت‌ها و اصالت کالاهای موجود در بازار ندارد و این بخش تنها برای راحتی و مقایسهٔ سریع‌تر شما فراهم شده است.</span>
+            </p>
+          </div>
+
+          <div class="bazaar-fx-strip">
+            <label class="bazaar-fx-input-wrap" title="در صورت نیاز می‌توانید نرخ روز دلار را تغییر دهید تا معادل تومانی قیمت‌های دلاری و درهمی لحظه‌ای محاسبه شود">
+              <span>نرخ مرجع دلار (تومان):</span>
+              <input type="number" min="10000" max="500000" step="100" data-bazaar-usd-input />
+            </label>
+            <span class="bazaar-fx-chip">نرخ محاسبه‌شدهٔ درهم: <strong data-bazaar-aed-rate>—</strong></span>
+          </div>
+
+          <div class="bazaar-controls-stack">
+            <div class="bazaar-pill-row" data-bazaar-cats role="group" aria-label="دسته‌بندی محصولات بازارگردی"></div>
+            <div class="bazaar-sort-bar" data-bazaar-sort-row role="group" aria-label="مرتب‌سازی قیمت و محبوبیت">
+              <span class="bazaar-sort-label">مرتب‌سازی:</span>
+              <button type="button" class="news-pill is-active" data-bazaar-sort="bestselling" aria-pressed="true">پرفروش‌ترین</button>
+              <button type="button" class="news-pill" data-bazaar-sort="price-asc" aria-pressed="false">کم به زیاد (ارزان‌ترین)</button>
+              <button type="button" class="news-pill" data-bazaar-sort="price-desc" aria-pressed="false">زیاد به کم (گران‌ترین)</button>
+            </div>
+          </div>
+
+          <div class="bazaar-metasearch-box" data-bazaar-metasearch></div>
+
+          <div class="bazaar-grid" data-bazaar-grid></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand-col">
+            <a class="brand footer-brand" href="index.html">
+              <img src="assets/brand/valhalla-logo-dark-transparent.svg" alt="لوگوی Valhalla" class="brand-logo footer-logo" width="64" height="64" />
+              <span class="brand-copy">
+                <strong dir="ltr" lang="en">VALHALLA</strong>
+                <span>قلمرو فناوری، دانش و نوآوری</span>
+              </span>
+            </a>
+            <p class="footer-tagline">
+              فراتر از فناوری، فراتر از مرزها · <bdi lang="en">Beyond Technology, Beyond Limits</bdi>
+            </p>
+          </div>
+          <div class="footer-col">
+            <h4>بخش‌های سایت</h4>
+            <ul>
+              <li><a href="bazaar.html">بازارگردی والهالا</a></li>
+              <li><a href="tech-news.html">تازه‌های تکنولوژی ↗</a></li>
+              <li><a href="gaming-news.html">آخرین‌های ویدیوگیم ↗</a></li>
+              <li><a href="gallery.html">گالری تصاویر دسکتاپ ↗</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>ارتباط و شبکه‌ها</h4>
+            <ul>
+              <li><a href="https://t.me/Valhalla_HQ" target="_blank" rel="noopener noreferrer">کانال تلگرام @Valhalla_HQ</a></li>
+              <li><a href="https://www.instagram.com/Valhalla_HQ/" target="_blank" rel="noopener noreferrer">اینستاگرام @Valhalla_HQ</a></li>
+              <li><a href="https://www.youtube.com/@valhalla_tw" target="_blank" rel="noopener noreferrer">یوتیوب @valhalla_tw</a></li>
+              <li><a href="mailto:ValhallaTech.HQ@gmail.com">ValhallaTech.HQ@gmail.com</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span>© 2026 Valhalla Bazaar.</span>
+          <span class="footer-handles" dir="ltr">@Valhalla_HQ</span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

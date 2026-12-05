@@ -19,14 +19,17 @@
     <link rel="icon" href="assets/brand/favicon-dark-512.png?v=20261129" type="image/png" media="(prefers-color-scheme: dark)" />
     <link rel="icon" href="assets/brand/favicon-light-512.png?v=20261129" type="image/png" media="(prefers-color-scheme: light)" />
     <link rel="apple-touch-icon" href="assets/brand/favicon-dark-512.png?v=20261129" />
-    <script src="theme.js?v=20261205-thm-v8"></script>
-    <link rel="stylesheet" href="styles.css?v=20261205-thm-v8" />
-    <link rel="stylesheet" href="news.css?v=20261205-thm-v8" />
-    <script src="assets/avamovie/live-banners.js?v=20261205-thm-v8" defer></script>
-    <script src="assets/news/tech-news.js?v=20261205-thm-v8" defer></script>
-    <script src="assets/news/gaming-news.js?v=20261205-thm-v8" defer></script>
-    <script src="script.js?v=20261205-thm-v8" defer></script>
-    <script src="news.js?v=20261205-thm-v8" defer></script>
+    <script src="theme.js?v=20261205-thm-v9"></script>
+    <link rel="stylesheet" href="styles.css?v=20261205-thm-v9" />
+    <link rel="stylesheet" href="news.css?v=20261205-thm-v9" />
+    <link rel="stylesheet" href="bazaar.css?v=20261205-thm-v9" />
+    <script src="assets/avamovie/live-banners.js?v=20261205-thm-v9" defer></script>
+    <script src="assets/news/tech-news.js?v=20261205-thm-v9" defer></script>
+    <script src="assets/news/gaming-news.js?v=20261205-thm-v9" defer></script>
+    <script src="assets/bazaar/catalog.js?v=20261205-thm-v9" defer></script>
+    <script src="script.js?v=20261205-thm-v9" defer></script>
+    <script src="news.js?v=20261205-thm-v9" defer></script>
+    <script src="bazaar.js?v=20261205-thm-v9" defer></script>
   </head>
   <body>
     <!-- فیلتر انکسار شیشه مایع (Liquid Glass Refraction) -->
@@ -169,6 +172,7 @@
           <a href="#articles" class="mobile-link">مقالات و آکادمی (۲۴ راهنما)</a>
           <a href="#tech-news" class="mobile-link">تازه‌های تکنولوژی (Tech News)</a>
           <a href="#gaming-news" class="mobile-link">آخرین‌های ویدیوگیم (Gaming News)</a>
+          <a href="#bazaar" class="mobile-link">بازارگردی والهالا (مقایسه قیمت بازار)</a>
           <a href="#podcasts" class="mobile-link">پادکست‌های والهالا</a>
           <a href="https://t.me/Valhalla_HQ" target="_blank" rel="noopener noreferrer" class="mobile-link">کانال تلگرام @Valhalla_HQ ↗</a>
           <a href="#contact" class="mobile-link">ارتباط با ما</a>
@@ -264,6 +268,17 @@
             </svg>
           </span>
           <span class="side-dock-label">اخبار ویدیوگیم</span>
+        </a>
+
+        <a href="#bazaar" class="side-dock-item" data-dock-target="bazaar" title="بازارگردی و مقایسه قیمت">
+          <span class="side-dock-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/>
+              <path d="M3 6h18"/>
+              <path d="M16 10a4 4 0 0 1-8 0"/>
+            </svg>
+          </span>
+          <span class="side-dock-label">بازارگردی</span>
         </a>
 
         <a href="#podcasts" class="side-dock-item" data-dock-target="podcasts" title="پادکست">
@@ -393,6 +408,10 @@
               <a href="#gaming-news" class="hud-strip-item">
                 <span class="hud-strip-code">07</span>
                 <span class="hud-strip-text">آخرین‌های ویدیوگیم</span>
+              </a>
+              <a href="#bazaar" class="hud-strip-item">
+                <span class="hud-strip-code">08</span>
+                <span class="hud-strip-text">بازارگردی</span>
               </a>
             </div>
 
@@ -1514,8 +1533,74 @@
           </div>
         </section>
 
+        <!-- بخش ۳.۷: بازارگردی والهالا (جست‌وجوی بازار ایران + نرخ دلاری و درهم + نمودار قیمت + لیست فروشندگان) -->
+        <section class="section bazaar-section" id="bazaar" data-bazaar-home aria-labelledby="bazaar-title">
+          <div class="container">
+            <div class="section-head reveal">
+              <span class="section-label">VALHALLA BAZAAR · MARKET EXPLORER</span>
+              <h2 id="bazaar-title" class="section-title">بازارگردی والهالا</h2>
+              <p class="section-sub">
+                مقایسهٔ قیمت قطعات کامپیوتر، لپ‌تاپ، کنسول، لوازم گیمینگ و پرچمداران تکنولوژی در فروشگاه‌های ایران همراه با نرخ دلاری و درهمی و نمودار تغییرات قیمت
+              </p>
+            </div>
+
+            <div class="bazaar-search-shell reveal">
+              <div class="bazaar-search-bar">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <circle cx="11" cy="11" r="7" />
+                  <path d="m20 20-3.5-3.5" stroke-linecap="round" />
+                </svg>
+                <input
+                  type="search"
+                  data-bazaar-search
+                  placeholder="نام کالا را بنویسید: RTX 5080، MacBook M4، PS5 Pro، مانیتور OLED، کیبورد..."
+                  autocomplete="off"
+                />
+                <button type="button" class="bazaar-search-clear" data-bazaar-clear hidden aria-label="پاک کردن جست‌وجو">&times;</button>
+              </div>
+              <p class="bazaar-disclaimer">
+                <span aria-hidden="true">ℹ️</span>
+                <span><strong>نکته مهم:</strong> مجموعهٔ والهالا هیچ‌گونه مسئولیتی در قبال محصولات، قیمت‌ها و شرایط فروشگاه‌های موجود در بازار ندارد و این بخش تنها برای راحتی شما فراهم شده است.</span>
+              </p>
+            </div>
+
+            <div class="bazaar-fx-strip reveal">
+              <label class="bazaar-fx-input-wrap" title="با تغییر نرخ روز دلار، معادل تومانی قیمت‌های دلاری و درهمی به‌روز می‌شود">
+                <span>نرخ مرجع دلار (تومان):</span>
+                <input type="number" min="10000" max="500000" step="100" data-bazaar-usd-input />
+              </label>
+              <span class="bazaar-fx-chip">نرخ درهم امارات: <strong data-bazaar-aed-rate>—</strong></span>
+            </div>
+
+            <div class="bazaar-controls-stack reveal">
+              <div class="bazaar-pill-row" data-bazaar-cats role="group" aria-label="دسته‌بندی کالاهای بازارگردی"></div>
+              <div class="bazaar-sort-bar" data-bazaar-sort-row role="group" aria-label="مرتب‌سازی قیمت و فروش">
+                <span class="bazaar-sort-label">مرتب‌سازی:</span>
+                <button type="button" class="news-pill is-active" data-bazaar-sort="bestselling" aria-pressed="true">پرفروش‌ترین</button>
+                <button type="button" class="news-pill" data-bazaar-sort="price-asc" aria-pressed="false">کم به زیاد (ارزان‌ترین)</button>
+                <button type="button" class="news-pill" data-bazaar-sort="price-desc" aria-pressed="false">زیاد به کم (گران‌ترین)</button>
+              </div>
+            </div>
+
+            <div class="bazaar-metasearch-box reveal" data-bazaar-metasearch></div>
+
+            <div class="bazaar-grid" data-bazaar-grid></div>
+
+            <div class="bazaar-footer-cta reveal">
+              <a class="btn btn-hud btn-hud-accent" href="bazaar.html" target="_blank" rel="noopener noreferrer">
+                <span class="hud-btn-frame" aria-hidden="true">
+                  <span class="cta-corner cta-tl"></span>
+                  <span class="cta-corner cta-br"></span>
+                </span>
+                <span>ورود به صفحه اختصاصی بازارگردی و مشاهده همه کالاها</span>
+                <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </div>
+        </section>
+
         <!-- بخش ۴: پادکست‌های والهالا -->
-        <section class="section podcast-section" id="podcasts" aria-labelledby="podcasts-title">
+        <section class="section section-alt podcast-section" id="podcasts" aria-labelledby="podcasts-title">
           <div class="container">
             <div class="section-head reveal">
               <span class="section-label">VALHALLA AUDIO</span>
@@ -1535,7 +1620,7 @@
         </section>
 
         <!-- بخش ۵: ارتباط با ما -->
-        <section class="section section-alt contact-section" id="contact" aria-labelledby="contact-title">
+        <section class="section contact-section" id="contact" aria-labelledby="contact-title">
           <div class="container">
             <div class="section-head reveal">
               <span class="section-label">ENTER THE NETWORK</span>
@@ -1805,6 +1890,7 @@
               <li><a href="#articles">مقالات آموزشی</a></li>
               <li><a href="#tech-news">تازه‌های تکنولوژی</a> · <a href="tech-news.html" target="_blank" rel="noopener noreferrer">صفحه کامل ↗</a></li>
               <li><a href="#gaming-news">آخرین‌های ویدیوگیم</a> · <a href="gaming-news.html" target="_blank" rel="noopener noreferrer">صفحه کامل ↗</a></li>
+              <li><a href="#bazaar">بازارگردی والهالا</a> · <a href="bazaar.html" target="_blank" rel="noopener noreferrer">صفحه کامل ↗</a></li>
               <li><a href="#podcasts">پادکست‌های والهالا</a></li>
             </ul>
           </div>

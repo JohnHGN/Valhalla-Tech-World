@@ -476,6 +476,36 @@ function buildSearchIndex() {
     inVpnView: false
   });
 
+  searchIndex.push({
+    id: "bazaar",
+    title: "بازارگردی والهالا · جست‌وجو و مقایسه قیمت بازار",
+    desc: "مقایسه قیمت قطعات PC، لپ‌تاپ، کنسول و موبایل در فروشگاه‌های ایران همراه با نرخ دلاری و درهم و نمودار تغییرات قیمت",
+    haystack: "بازارگردی ترب دیجی کالا تکنولایف لیون کامپیوتر مقداد اگزو آمازون amazon ebay نرخ دلار درهم نمودار قیمت کارت گرافیک کنسول لپ تاپ",
+    inVpnView: false
+  });
+
+  searchIndex.push({
+    id: "bazaar-portal",
+    externalHref: "bazaar.html",
+    title: "صفحه اختصاصی بازارگردی والهالا (Valhalla Bazaar ↗)",
+    desc: "موتور جست‌وجوی پیشرفته محصولات تکنولوژی و گیم در مارکت‌پلیس‌های ایران و جهان",
+    haystack: "صفحه اختصاصی بازارگردی مقایسه قیمت",
+    inVpnView: false
+  });
+
+  if (window.__VALHALLA_BAZAAR__ && Array.isArray(window.__VALHALLA_BAZAAR__.products)) {
+    window.__VALHALLA_BAZAAR__.products.forEach((p) => {
+      searchIndex.push({
+        id: p.id,
+        externalHref: `bazaar.html?product=${encodeURIComponent(p.id)}`,
+        title: `${p.titleFa} · بازارگردی`,
+        desc: `از ${Number(p.minPriceToman || 0).toLocaleString("fa-IR")} تومان · $${p.usdPrice} / ${p.aedPrice} AED`,
+        haystack: `${p.titleFa} ${p.titleEn} ${p.brand} ${p.categoryFa} ${p.summaryFa}`.toLowerCase(),
+        inVpnView: false
+      });
+    });
+  }
+
   [window.__VALHALLA_TECH_NEWS__, window.__VALHALLA_GAMING_NEWS__].forEach((feed) => {
     if (!feed || !Array.isArray(feed.articles)) return;
     const pageFile = feed.channel === "gaming" ? "gaming-news.html" : "tech-news.html";
