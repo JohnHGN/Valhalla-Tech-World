@@ -37,8 +37,11 @@ BAZAAR_DIR = ROOT / "assets" / "bazaar"
 PRODUCTS_IMG_DIR = BAZAAR_DIR / "products"
 SOURCES_PATH = BAZAAR_DIR / "sources.json"
 HISTORY_PATH = BAZAAR_DIR / "price-history.json"
+SHOP_DOMAINS_PATH = BAZAAR_DIR / "shop-domains.json"
 CATALOG_JSON = BAZAAR_DIR / "catalog.json"
 CATALOG_JS = BAZAAR_DIR / "catalog.js"
+
+TOROB_REDIR_BLOCKED = False
 
 USER_AGENT = (
     "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) "
@@ -48,11 +51,12 @@ USER_AGENT = (
 EXCLUDED_INTERMEDIARY_KEYWORDS = (
     "ترب", "torob", "دیجی پی", "دیجی‌پی", "digipay", "اسنپ پی", "اسنپ‌پی",
     "snapppay", "ازکی", "تارا", "قسط", "اقساط", "اعتباری", "بای چک", "وندار",
+    "ایسام", "esam", "دیوار", "شیپور",
 )
 
 BAD_MATCH_ACCESSORY_WORDS = (
     "استند", "پایه شارژ", "کاور", "کیف", "کابل", "تبدیل", "هولدر",
-    "برچسب", "محافظ", "فن خنک", "کول پد", "باطری", "شارژر",
+    "برچسب", "محافظ", "فن خنک", "کول پد", "باطری", "شارژر", "اسکین", "قاب", "گلس",
 )
 
 CATALOG_PRODUCTS: list[dict[str, Any]] = [
@@ -66,20 +70,16 @@ CATALOG_PRODUCTS: list[dict[str, Any]] = [
         "salesScore": 96,
         "usdPrice": 1199,
         "aedPrice": 4599,
-        "query": "ASUS TUF Gaming RTX 5080 OC 16GB",
+        "query": "RTX 5080 16GB",
         "amazonAsinQuery": "RTX+5080+16GB",
-        "mustContain": ["5080"],
+        "mustContainAny": [["5080"]],
+        "excludeWords": ["لپ تاپ", "laptop", "notebook", "strix g", "scar", "raider", "vector", "zephyrus", "کیس اسمبل"],
         "summaryFa": "پرچمدار نسل Blackwell با ۱۶ گیگابایت حافظه فوق‌سریع GDDR7، پشتیبانی از DLSS 4 و فریم‌جنریشن چندگانه برای بازی‌های 4K و رندرینگ حرفه‌ای.",
         "specs": [
           ["حافظه ویدیویی", "16GB GDDR7 · 256-bit"],
           ["معماری", "NVIDIA Blackwell · DLSS 4"],
           ["پهنای باند", "960 GB/s"],
           ["مصرف توان (TDP)", "360W · کانکتور 16-Pin"]
-        ],
-        "fallbackStores": [
-          {"nameFa": "اگزوگیم", "mult": 1.0, "warranty": "تضمین اصالت کالا", "url": "https://exo.ir/index.php?route=product/search&search=RTX%205080"},
-          {"nameFa": "لیون کامپیوتر", "mult": 1.02, "warranty": "گارانتی معتبر شرکتی", "url": "https://www.lioncomputer.com/search?q=RTX%205080"},
-          {"nameFa": "دیجی‌کالا", "mult": 1.04, "warranty": "ضمانت اصالت", "url": "https://www.digikala.com/search/?q=RTX%205080"}
         ]
     },
     {
@@ -94,18 +94,14 @@ CATALOG_PRODUCTS: list[dict[str, Any]] = [
         "aedPrice": 3299,
         "query": "RTX 5070 Ti 16GB",
         "amazonAsinQuery": "RTX+5070+Ti+16GB",
-        "mustContain": ["5070", "ti"],
+        "mustContainAny": [["5070", "ti"], ["5070ti"]],
+        "excludeWords": ["لپ تاپ", "laptop", "notebook", "zephyrus", "strix"],
         "summaryFa": "بهترین ارزش خرید میان کارت‌های نسل جدید برای گیمینگ 1440p/4K و هوش مصنوعی محلی با ۱۶ گیگابایت حافظه GDDR7 و راندمان حرارتی عالی.",
         "specs": [
           ["حافظه ویدیویی", "16GB GDDR7 · 256-bit"],
           ["فناوری تصویر", "DLSS 4 · Ray Tracing Gen 4"],
           ["خروجی تصویر", "3x DisplayPort 2.1b · HDMI 2.1b"],
           ["پیشنهاد پاور", "750W ATX 3.1"]
-        ],
-        "fallbackStores": [
-          {"nameFa": "لیون کامپیوتر", "mult": 1.0, "warranty": "گارانتی ۳۶ ماهه اصلی", "url": "https://www.lioncomputer.com/search?q=RTX%205070%20Ti"},
-          {"nameFa": "اگزوگیم", "mult": 1.018, "warranty": "تضمین اصالت کالا", "url": "https://exo.ir/index.php?route=product/search&search=RTX%205070%20Ti"},
-          {"nameFa": "دیجی‌کالا", "mult": 1.04, "warranty": "گارانتی شرکتی", "url": "https://www.digikala.com/search/?q=RTX%205070%20Ti"}
         ]
     },
     {
@@ -118,19 +114,16 @@ CATALOG_PRODUCTS: list[dict[str, Any]] = [
         "salesScore": 98,
         "usdPrice": 479,
         "aedPrice": 1899,
-        "query": "AMD Ryzen 7 9800X3D",
+        "query": "Ryzen 7 9800X3D",
         "amazonAsinQuery": "Ryzen+7+9800X3D",
-        "mustContain": ["9800x3d"],
+        "mustContainAny": [["9800x3d"]],
+        "excludeWords": ["مادربرد", "motherboard", "کیس", "اسمبل", "خنک کننده", "لپ تاپ"],
         "summaryFa": "سریع‌ترین پردازندهٔ گیمینگ حال حاضر دنیا با فناوری نسل دوم 3D V-Cache و قابلیت اورکلاک کامل روی سوکت AM5.",
         "specs": [
           ["هسته / رشته", "8 Cores / 16 Threads"],
           ["حافظه کش", "96MB L3 · 3D V-Cache Gen2"],
           ["فرکانس بوست", "Up to 5.2 GHz"],
           ["سوکت و رم", "AM5 · DDR5"]
-        ],
-        "fallbackStores": [
-          {"nameFa": "لیون کامپیوتر", "mult": 1.0, "warranty": "باکس پلمپ + مهلت تست", "url": "https://www.lioncomputer.com/search?q=9800X3D"},
-          {"nameFa": "مقداد آی‌تی", "mult": 1.02, "warranty": "گارانتی تعویض", "url": "https://meghdadit.com/productlist/?q=9800X3D"}
         ]
     },
     {
@@ -143,46 +136,38 @@ CATALOG_PRODUCTS: list[dict[str, Any]] = [
         "salesScore": 95,
         "usdPrice": 169,
         "aedPrice": 649,
-        "query": "Samsung 990 PRO 2TB NVMe",
+        "query": "Samsung 990 PRO 2TB",
         "amazonAsinQuery": "Samsung+990+Pro+2TB",
-        "mustContain": ["990", "2tb"],
+        "mustContainAny": [["990", "2tb"], ["990", "2 ترابایت"], ["990 pro", "2"]],
+        "excludeWords": ["1tb", "4tb", "۱ ترابایت", "۴ ترابایت", "980", "evo", "qvo", "ps5", "پلی استیشن"],
         "summaryFa": "حافظه NVMe پرسرعت مناسب سیستم‌های رده‌بالا و پلی‌استیشن ۵ با سرعت خواندن ۷۴۵۰ مگابایت بر ثانیه و کنترلر بهینه.",
         "specs": [
           ["ظرفیت", "2TB M.2 2280"],
           ["سرعت خواندن / نوشتن", "7450 / 6900 MB/s"],
           ["رابط اتصال", "PCIe 4.0 x4 · NVMe 2.0"],
           ["سازگاری", "PC · Laptop · PS5"]
-        ],
-        "fallbackStores": [
-          {"nameFa": "دیجی‌کالا", "mult": 1.02, "warranty": "گارانتی ۳۶ ماهه شرکتی", "url": "https://www.digikala.com/search/?q=Samsung%20990%20Pro%202TB"},
-          {"nameFa": "تکنولایف", "mult": 1.01, "warranty": "ضمانت اصالت کالا", "url": "https://www.technolife.ir/product/list/search?keywords=990%20Pro%202TB"},
-          {"nameFa": "لیون کامپیوتر", "mult": 1.0, "warranty": "گارانتی اصلی", "url": "https://www.lioncomputer.com/search?q=990%20Pro%202TB"}
         ]
     },
     {
         "id": "macbook-pro-14-m4",
-        "titleFa": "مک‌بوک پرو ۱۴ اینچ اپل M4 (16GB / 512GB)",
-        "titleEn": "Apple MacBook Pro 14 M4 Chip 16GB 512GB",
+        "titleFa": "مک‌بوک پرو ۱۴ اینچ اپل M4 Pro (24GB / 512GB)",
+        "titleEn": "Apple MacBook Pro 14 M4 Pro Chip 24GB 512GB (MX2H3)",
         "category": "laptop",
         "categoryFa": "لپ‌تاپ و مک‌بوک",
         "brand": "Apple",
         "salesScore": 93,
-        "usdPrice": 1549,
-        "aedPrice": 5899,
-        "query": "MacBook Pro 14 M4 16GB 512GB",
-        "amazonAsinQuery": "MacBook+Pro+14+M4+16GB",
-        "mustContain": ["macbook", "pro", "m4"],
-        "summaryFa": "لپ‌تاپ حرفه‌ای اپل مجهز به تراشهٔ قدرتمند M4، رم پایه ۱۶ گیگابایت، نمایشگر Liquid Retina XDR 120Hz و شارژدهی تا ۲۴ ساعت.",
+        "usdPrice": 1999,
+        "aedPrice": 7399,
+        "query": "MacBook Pro 14 M4 Pro",
+        "amazonAsinQuery": "MacBook+Pro+14+M4+Pro+24GB",
+        "mustContainAny": [["macbook", "pro", "m4"], ["مک بوک", "پرو", "m4"]],
+        "excludeWords": ["air", "ایر", "m3", "m2", "m1", "m5", "16 اینچ", "16 inch", "m4 max", "1tb", "۱ ترابایت"],
+        "summaryFa": "لپ‌تاپ حرفه‌ای اپل مجهز به تراشهٔ قدرتمند M4 Pro، رم ۲۴ گیگابایت یکپارچه، نمایشگر Liquid Retina XDR 120Hz و شارژدهی تا ۲۲ ساعت.",
         "specs": [
-          ["پردازنده", "Apple M4 · 10-Core CPU / GPU"],
-          ["حافظه و رم", "16GB Unified · 512GB SSD"],
+          ["پردازنده", "Apple M4 Pro · 12-Core CPU / 16-Core GPU"],
+          ["حافظه و رم", "24GB Unified · 512GB SSD"],
           ["نمایشگر", "14.2\" Liquid Retina XDR 120Hz"],
-          ["پورت‌ها", "3x Thunderbolt 4 · HDMI · MagSafe"]
-        ],
-        "fallbackStores": [
-          {"nameFa": "تکنولایف", "mult": 1.01, "warranty": "پلمپ اصلی + گارانتی ۱۸ ماهه", "url": "https://www.technolife.ir/product/list/search?keywords=MacBook%20Pro%20M4"},
-          {"nameFa": "دیجی‌کالا", "mult": 1.035, "warranty": "گارانتی معتبر شرکتی", "url": "https://www.digikala.com/search/?q=MacBook%20Pro%20M4"},
-          {"nameFa": "مقداد آی‌تی", "mult": 1.015, "warranty": "تضمین اصالت LLA / ZAA", "url": "https://meghdadit.com/productlist/?q=MacBook+Pro+M4"}
+          ["پورت‌ها", "3x Thunderbolt 5 · HDMI · MagSafe 3"]
         ]
     },
     {
@@ -195,25 +180,22 @@ CATALOG_PRODUCTS: list[dict[str, Any]] = [
         "salesScore": 97,
         "usdPrice": 999,
         "aedPrice": 3899,
-        "query": "MacBook Air 13 M4 16GB 256GB",
+        "query": "MacBook Air 13 M4",
         "amazonAsinQuery": "MacBook+Air+13+M4",
-        "mustContain": ["macbook", "air", "m4"],
+        "mustContainAny": [["macbook", "air", "m4"], ["مک بوک", "ایر", "m4"]],
+        "excludeWords": ["pro", "پرو", "m3", "m2", "m1", "15 اینچ", "15 inch", "15.3"],
         "summaryFa": "سبک‌ترین و پرفروش‌ترین اولترابوک اپل با تراشهٔ جدید M4، رم ۱۶ گیگابایت استاندارد، بدنه آلومینیومی بی‌صدا و باتری تمام‌روز.",
         "specs": [
           ["پردازنده", "Apple M4 · 10-Core CPU"],
           ["حافظه و رم", "16GB Unified · 256GB SSD"],
           ["نمایشگر", "13.6\" Liquid Retina 500 nits"],
           ["وزن و ضخامت", "1.24 کیلوگرم · بدون فن"]
-        ],
-        "fallbackStores": [
-          {"nameFa": "تکنولایف", "mult": 1.005, "warranty": "گارانتی ۱۸ ماهه + پلمپ کارخانه", "url": "https://www.technolife.ir/product/list/search?keywords=MacBook%20Air%20M4"},
-          {"nameFa": "دیجی‌کالا", "mult": 1.03, "warranty": "ضمانت اصالت و سلامت", "url": "https://www.digikala.com/search/?q=MacBook%20Air%20M4"}
         ]
     },
     {
         "id": "asus-rog-strix-g16",
-        "titleFa": "لپ‌تاپ گیمینگ ایسوس ROG Strix G16 (i9 / RTX 4070)",
-        "titleEn": "ASUS ROG Strix G16 i9-14900HX RTX 4070",
+        "titleFa": "لپ‌تاپ گیمینگ ایسوس ROG Strix G16 (RTX 4070 / 5070)",
+        "titleEn": "ASUS ROG Strix G16 Gaming Laptop",
         "category": "laptop",
         "categoryFa": "لپ‌تاپ و مک‌بوک",
         "brand": "ASUS",
@@ -222,43 +204,36 @@ CATALOG_PRODUCTS: list[dict[str, Any]] = [
         "aedPrice": 6499,
         "query": "ASUS ROG Strix G16",
         "amazonAsinQuery": "ASUS+ROG+Strix+G16",
-        "mustContain": ["strix", "g16"],
-        "summaryFa": "هیولای گیمینگ ایسوس با پردازنده Core i9 نسل ۱۴، گرافیک RTX 4070 با توان ۱۴۰ وات، خنک‌کننده Tri-Fan و پنل 240Hz ROG Nebula.",
+        "mustContainAny": [["strix", "g16"], ["rog", "g16"]],
+        "excludeWords": ["g18", "scar", "zephyrus", "کوله", "کیف", "کنسول"],
+        "summaryFa": "لپ‌تاپ گیمینگ پرقدرت ایسوس با سری ROG Strix G16، خنک‌کننده سه‌فنه Tri-Fan، گرافیک قدرتمند RTX سری ۴۰/۵۰ و نمایشگر سریع ROG Nebula.",
         "specs": [
-          ["پردازنده", "Intel Core i9-14900HX · 24 Cores"],
-          ["گرافیک", "RTX 4070 8GB (140W TGP)"],
-          ["نمایشگر", "16\" QHD+ 240Hz · 100% DCI-P3"],
-          ["رم و حافظه", "16GB DDR5 · 1TB PCIe 4.0 SSD"]
-        ],
-        "fallbackStores": [
-          {"nameFa": "تکنولایف", "mult": 1.0, "warranty": "گارانتی ۲۴ ماهه سازگار / یکپارچه", "url": "https://www.technolife.ir/product/list/search?keywords=ROG%20Strix%20G16"},
-          {"nameFa": "مقداد آی‌تی", "mult": 1.012, "warranty": "گارانتی معتبر", "url": "https://meghdadit.com/productlist/?q=ROG+Strix+G16"},
-          {"nameFa": "دیجی‌کالا", "mult": 1.03, "warranty": "گارانتی رسمی شرکتی", "url": "https://www.digikala.com/search/?q=ROG%20Strix%20G16"}
+          ["پردازنده", "Intel Core i9 / Ultra 9 High-TDP"],
+          ["گرافیک", "NVIDIA GeForce RTX 4070 / 5070 Ti"],
+          ["نمایشگر", "16\" IPS / Nebula 165Hz-240Hz"],
+          ["خنک‌کننده", "Tri-Fan + Liquid Metal Conductonaut"]
         ]
     },
     {
         "id": "lenovo-legion-pro-5",
-        "titleFa": "لپ‌تاپ گیمینگ لنوو Legion Pro 5 (32GB / RTX 4070)",
-        "titleEn": "Lenovo Legion Pro 5 16 RTX 4070 32GB 1TB",
+        "titleFa": "لپ‌تاپ گیمینگ لنوو Legion Pro 5 / Legion 5",
+        "titleEn": "Lenovo Legion Pro 5 Gaming Laptop RTX",
         "category": "laptop",
         "categoryFa": "لپ‌تاپ و مک‌بوک",
         "brand": "Lenovo",
         "salesScore": 90,
         "usdPrice": 1499,
         "aedPrice": 5699,
-        "query": "Lenovo Legion 5 Pro RTX",
+        "query": "Lenovo Legion Pro 5 RTX",
         "amazonAsinQuery": "Lenovo+Legion+Pro+5+RTX+4070",
-        "mustContain": ["legion"],
-        "summaryFa": "ترکیب مهندسی حرارتی Legion ColdFront، ۳۲ گیگابایت رم DDR5 و کارت گرافیک RTX 4070؛ گزینه‌ای ایده‌آل برای گیمینگ و پروژه‌های ۳بعدی.",
+        "mustContainAny": [["legion", "pro", "5"], ["legion 5 pro"], ["legion", "5", "rtx"]],
+        "excludeWords": ["legion go", "handheld", "کنسول", "دستی", "legion 7", "legion 9", "slim 5"],
+        "summaryFa": "ترکیب مهندسی حرارتی Legion ColdFront، رم DDR5 پرسرعت و گرافیک RTX سری ۴۰/۵۰؛ گزینه‌ای ایده‌آل برای گیمینگ سنگین و رندرینگ ۳بعدی.",
         "specs": [
-          ["گرافیک", "RTX 4070 8GB · MUX Switch"],
-          ["رم و SSD", "32GB DDR5 · 1TB NVMe"],
-          ["نمایشگر", "16\" WQXGA 240Hz 500 nits"],
+          ["گرافیک", "NVIDIA GeForce RTX · MUX Switch"],
+          ["رم و SSD", "16GB-32GB DDR5 · 1TB NVMe"],
+          ["نمایشگر", "16\" WQXGA 165Hz-240Hz"],
           ["کیبورد", "TrueStrike 4-Zone RGB"]
-        ],
-        "fallbackStores": [
-          {"nameFa": "مقداد آی‌تی", "mult": 1.0, "warranty": "گارانتی رسمی ۲۴ ماهه", "url": "https://meghdadit.com/productlist/?q=Legion+Pro+5"},
-          {"nameFa": "تکنولایف", "mult": 1.015, "warranty": "ضمانت اصالت و گارانتی طلایی", "url": "https://www.technolife.ir/product/list/search?keywords=Legion%20Pro%205"}
         ]
     },
     {
@@ -271,20 +246,16 @@ CATALOG_PRODUCTS: list[dict[str, Any]] = [
         "salesScore": 100,
         "usdPrice": 499,
         "aedPrice": 1849,
-        "query": "PlayStation 5 Slim",
+        "query": "پلی استیشن 5 اسلیم استاندارد",
         "amazonAsinQuery": "PlayStation+5+Slim+Console+Disc",
-        "mustContain": ["slim"],
+        "mustContainAny": [["ps5", "slim"], ["playstation 5", "slim"], ["پلی استیشن 5", "اسلیم"], ["ps5 اسلیم"]],
+        "excludeWords": ["ps4", "پلی استیشن 4", "ps3", "digital", "دیجیتال", "pro", "پرو", "30th", "فقط درایو", "دسته"],
         "summaryFa": "پرفروش‌ترین کنسول خانگی حال حاضر بازار ایران در نسخهٔ اسلیم دیسک‌خور با ۱ ترابایت حافظه NVMe پرسرعت و کنترلر DualSense.",
         "specs": [
           ["نسخه و ریجن", "CFI-2000 / 2016 Standard Disc"],
           ["حافظه داخلی", "1TB Ultra-High Speed SSD"],
           ["خروجی تصویر", "4K @ 120Hz · Ray Tracing"],
           ["اقلام جعبه", "کنسول + یک دسته DualSense"]
-        ],
-        "fallbackStores": [
-          {"nameFa": "تکنولایف", "mult": 1.008, "warranty": "پلمپ اصلی + مهلت تست ۷ روزه", "url": "https://www.technolife.ir/product/list/search?keywords=PS5%20Slim"},
-          {"nameFa": "دیجی‌کالا", "mult": 1.028, "warranty": "ضمانت اصالت سونی", "url": "https://www.digikala.com/search/?q=PS5%20Slim"},
-          {"nameFa": "اگزوگیم", "mult": 1.0, "warranty": "تخصصی کنسول + ضمانت فنی", "url": "https://exo.ir/index.php?route=product/search&search=PS5%20Slim"}
         ]
     },
     {
@@ -297,20 +268,16 @@ CATALOG_PRODUCTS: list[dict[str, Any]] = [
         "salesScore": 92,
         "usdPrice": 699,
         "aedPrice": 2699,
-        "query": "PlayStation 5 Pro 2TB",
+        "query": "پلی استیشن 5 پرو 2 ترابایت",
         "amazonAsinQuery": "PlayStation+5+Pro+2TB",
-        "mustContain": ["pro"],
+        "mustContainAny": [["ps5", "pro"], ["playstation 5", "pro"], ["پلی استیشن 5", "پرو"]],
+        "excludeWords": ["ssd", "اس اس دی", "nvme", "samsung", "سامسونگ", "990", "980", "ps4", "slim", "اسلیم", "دسته", "درایو", "edge"],
         "summaryFa": "قوی‌ترین کنسول سونی با ارتقای گرافیکی PSSR مبتنی بر هوش مصنوعی، رهگیری پرتو پیشرفته و ۲ ترابایت حافظه SSD داخلی.",
         "specs": [
           ["توان پردازش گرافیکی", "45% سریع‌تر + AI Upscaling PSSR"],
           ["فضای ذخیره‌سازی", "2TB NVMe SSD + Wi-Fi 7"],
           ["رزولوشن هدف", "4K 60fps / Up to 120fps"],
           ["سازگاری", "کلیه بازی‌های PS5 و PS4"]
-        ],
-        "fallbackStores": [
-          {"nameFa": "اگزوگیم", "mult": 1.0, "warranty": "پلمپ کارخانه + تضمین ریجن", "url": "https://exo.ir/index.php?route=product/search&search=PS5%20Pro"},
-          {"nameFa": "تکنولایف", "mult": 1.018, "warranty": "تضمین اصالت کالا", "url": "https://www.technolife.ir/product/list/search?keywords=PS5%20Pro"},
-          {"nameFa": "دیجی‌کالا", "mult": 1.04, "warranty": "ارسال بیمه‌شده + ضمانت", "url": "https://www.digikala.com/search/?q=PS5%20Pro"}
         ]
     },
     {
@@ -325,17 +292,14 @@ CATALOG_PRODUCTS: list[dict[str, Any]] = [
         "aedPrice": 2199,
         "query": "Steam Deck OLED 512GB",
         "amazonAsinQuery": "Steam+Deck+OLED+512GB",
-        "mustContain": ["steam", "deck", "oled"],
+        "mustContainAny": [["steam", "deck", "oled"], ["استیم دک", "oled"], ["استیم دک", "اولد"]],
+        "excludeWords": ["lcd", "1tb", "۱ ترابایت", "داک", "کیف", "گلس", "کاور", "کارکرده"],
         "summaryFa": "بهترین کنسول دستی اجرای بازی‌های استیم و PC با نمایشگر HDR OLED 90Hz، پردازنده ۶ نانومتری کم‌مصرف و شارژدهی عالی.",
         "specs": [
           ["نمایشگر", "7.4\" HDR OLED · 90Hz · 1000 nits"],
           ["حافظه و رم", "512GB NVMe · 16GB LPDDR5"],
           ["اتصالات", "Wi-Fi 6E · Bluetooth 5.3"],
           ["سیستم‌عامل", "SteamOS (پشتیبانی کامل ویندوز/پروتون)"]
-        ],
-        "fallbackStores": [
-          {"nameFa": "اگزوگیم", "mult": 1.0, "warranty": "پلمپ + کیف حمل اورجینال", "url": "https://exo.ir/index.php?route=product/search&search=Steam%20Deck%20OLED"},
-          {"nameFa": "لیون کامپیوتر", "mult": 1.02, "warranty": "تضمین اصالت", "url": "https://www.lioncomputer.com/search?q=Steam%20Deck%20OLED"}
         ]
     },
     {
@@ -350,17 +314,14 @@ CATALOG_PRODUCTS: list[dict[str, Any]] = [
         "aedPrice": 1799,
         "query": "Nintendo Switch 2",
         "amazonAsinQuery": "Nintendo+Switch+2+Console",
-        "mustContain": ["switch", "2"],
+        "mustContainAny": [["switch", "2"], ["سوییچ", "2"], ["سوئیچ", "2"]],
+        "excludeWords": ["oled", "lite", "لایت", "دسته", "joy-con", "pro controller", "بازی", "game", "گلس", "کیف"],
         "summaryFa": "نسل جدید کنسول هیبریدی نینتندو با جوی‌کان‌های مغناطیسی، نمایشگر بزرگ‌تر 1080p 120Hz و پشتیبانی از خروجی 4K داک.",
         "specs": [
           ["نمایشگر", "7.9\" LCD HDR10 · Up to 120Hz"],
           ["حافظه داخلی", "256GB UFS + microSD Express"],
           ["کنترلر", "Joy-Con 2 مغناطیسی + ماوس‌مود"],
           ["خروجی داک", "4K 60fps روی تلویزیون"]
-        ],
-        "fallbackStores": [
-          {"nameFa": "اگزوگیم", "mult": 1.0, "warranty": "تحویل پلمپ کارخانه", "url": "https://exo.ir/index.php?route=product/search&search=Nintendo%20Switch"},
-          {"nameFa": "تکنولایف", "mult": 1.02, "warranty": "ضمانت اصالت فیزیکی", "url": "https://www.technolife.ir/product/list/search?keywords=Nintendo%20Switch"}
         ]
     },
     {
@@ -373,9 +334,10 @@ CATALOG_PRODUCTS: list[dict[str, Any]] = [
         "salesScore": 99,
         "usdPrice": 74,
         "aedPrice": 279,
-        "query": "دسته بازی بی سیم سونی مدل DualSense PS5",
+        "query": "دسته بازی سونی DualSense PS5",
         "amazonAsinQuery": "DualSense+Wireless+Controller+PS5",
-        "mustContain": ["dualsense"],
+        "mustContainAny": [["dualsense"], ["دوال سنس"], ["دوآل سنس"]],
+        "excludeWords": ["edge", "ادج", "کنسول", "فیک", "های کپی", "طرح", "استوک", "کارکرده", "سیلیکونی", "استند"],
         "isAccessory": True,
         "summaryFa": "کنترلر رسمی پلی‌استیشن ۵ و محبوب‌ترین دسته گیمینگ در PC با بازخورد لمسی دقیق (Haptic) و تریگرهای تطبیقی.",
         "specs": [
@@ -383,36 +345,28 @@ CATALOG_PRODUCTS: list[dict[str, Any]] = [
           ["اتصال", "Bluetooth 5.1 · USB-C"],
           ["سازگاری", "PS5 · Windows PC · macOS · iOS"],
           ["صدا", "میکروفون داخلی + جک 3.5mm"]
-        ],
-        "fallbackStores": [
-          {"nameFa": "اگزوگیم", "mult": 1.0, "warranty": "انواع رنگبندی اورجینال", "url": "https://exo.ir/index.php?route=product/search&search=DualSense"},
-          {"nameFa": "تکنولایف", "mult": 1.01, "warranty": "تضمین اصالت پک اصلی", "url": "https://www.technolife.ir/product/list/search?keywords=DualSense"},
-          {"nameFa": "دیجی‌کالا", "mult": 1.025, "warranty": "گارانتی تست و اصالت", "url": "https://www.digikala.com/search/?q=DualSense"}
         ]
     },
     {
         "id": "asus-rog-oled-27",
-        "titleFa": "مانیتور گیمینگ ایسوس ROG Swift OLED PG27AQDM",
-        "titleEn": "ASUS ROG Swift 27-inch 1440p OLED 240Hz",
+        "titleFa": "مانیتور گیمینگ ایسوس ROG 27\" OLED 240Hz",
+        "titleEn": "ASUS ROG Swift/Strix 27-inch 1440p OLED 240Hz",
         "category": "peripherals",
         "categoryFa": "مانیتور و تجهیزات",
         "brand": "ASUS",
         "salesScore": 86,
         "usdPrice": 749,
         "aedPrice": 2999,
-        "query": "ASUS ROG Swift OLED PG27AQDM",
-        "amazonAsinQuery": "ASUS+ROG+Swift+OLED+PG27AQDM",
-        "mustContain": ["oled"],
-        "summaryFa": "مانیتور ۲۷ اینچ OLED با نرخ نوسازی ۲۴۰ هرتز و زمان پاسخگویی ۰٫۰۳ میلی‌ثانیه؛ مشکی مطلق و کنتراست بی‌نقص برای گیمرهای حرفه‌ای.",
+        "query": "مانیتور ایسوس ROG OLED 27",
+        "amazonAsinQuery": "ASUS+ROG+OLED+27+240Hz",
+        "mustContainAny": [["rog", "oled"], ["pg27aqdm"], ["xg27aqdmg"], ["pg27aqdp"]],
+        "excludeWords": ["لپ تاپ", "laptop", "گوشی", "32", "49", "فقط پایه"],
+        "summaryFa": "مانیتور ۲۷ اینچ OLED گیمینگ ایسوس با نرخ نوسازی ۲۴۰ هرتز و زمان پاسخگویی ۰٫۰۳ میلی‌ثانیه؛ مشکی مطلق و کنتراست بی‌نقص.",
         "specs": [
           ["پنل و ابعاد", "27\" QHD (2560x1440) WOLED"],
           ["سرعت تصویر", "240Hz · 0.03ms GTG"],
           ["دقت رنگ", "99% DCI-P3 · Delta E < 2"],
           ["سینک تصویر", "G-SYNC Compatible · FreeSync Premium"]
-        ],
-        "fallbackStores": [
-          {"nameFa": "لیون کامپیوتر", "mult": 1.0, "warranty": "گارانتی رسمی ۳۶ ماهه ماتریس", "url": "https://www.lioncomputer.com/search?q=PG27AQDM"},
-          {"nameFa": "مقداد آی‌تی", "mult": 1.015, "warranty": "گارانتی معتبر شرکتی", "url": "https://meghdadit.com/productlist/?q=PG27AQDM"}
         ]
     },
     {
@@ -427,7 +381,8 @@ CATALOG_PRODUCTS: list[dict[str, Any]] = [
         "aedPrice": 589,
         "query": "Logitech G PRO X SUPERLIGHT 2",
         "amazonAsinQuery": "Logitech+G+Pro+X+Superlight+2",
-        "mustContain": ["superlight", "2"],
+        "mustContainAny": [["superlight", "2"], ["سوپرلایت", "2"]],
+        "excludeWords": ["dex", "اسکیت", "گلس", "گریپ", "گرفتگی", "کیف", "موس پد", "برچسب"],
         "isAccessory": True,
         "summaryFa": "استاندارد اول مسابقات eSports با وزن فوق‌سبک ۶۰ گرم، سنسور HERO 2 تا 44K DPI و سوییچ‌های هیبریدی LIGHTFORCE.",
         "specs": [
@@ -435,37 +390,29 @@ CATALOG_PRODUCTS: list[dict[str, Any]] = [
           ["نرخ گزارش‌دهی", "8000Hz Wireless Lightspeed"],
           ["وزن", "60 گرم فوق‌سبک"],
           ["عمر باتری", "تا ۹۵ ساعت شارژدهی · USB-C"]
-        ],
-        "fallbackStores": [
-          {"nameFa": "اگزوگیم", "mult": 1.0, "warranty": "گارانتی ۲۴ ماهه اسپیرو / تندیس", "url": "https://exo.ir/index.php?route=product/search&search=Superlight%202"},
-          {"nameFa": "لیون کامپیوتر", "mult": 1.012, "warranty": "تضمین اصالت لاجیتک", "url": "https://www.lioncomputer.com/search?q=Superlight%202"},
-          {"nameFa": "دیجی‌کالا", "mult": 1.028, "warranty": "گارانتی معتبر شرکتی", "url": "https://www.digikala.com/search/?q=Superlight%202"}
         ]
     },
     {
-        "id": "keychron-q1-pro",
-        "titleFa": "کیبورد مکانیکال کاستوم کی‌کرون Keychron Q1 Pro Wireless",
-        "titleEn": "Keychron Q1 Pro QMK/VIA Wireless Mechanical Keyboard",
+        "id": "razer-blackwidow-v4",
+        "titleFa": "کیبورد مکانیکال گیمینگ ریزر Razer BlackWidow V4",
+        "titleEn": "Razer BlackWidow V4 / HyperSpeed Mechanical Gaming Keyboard",
         "category": "peripherals",
         "categoryFa": "مانیتور و تجهیزات",
-        "brand": "Keychron",
-        "salesScore": 84,
-        "usdPrice": 199,
-        "aedPrice": 749,
-        "query": "Keychron Mechanical Keyboard",
-        "amazonAsinQuery": "Keychron+Q1+Pro",
-        "mustContain": ["keychron"],
+        "brand": "Razer",
+        "salesScore": 89,
+        "usdPrice": 169,
+        "aedPrice": 629,
+        "query": "Razer BlackWidow V4",
+        "amazonAsinQuery": "Razer+BlackWidow+V4+Keyboard",
+        "mustContainAny": [["blackwidow", "v4"]],
+        "excludeWords": ["کی کپ", "keycap", "پالم رست", "palm rest", "کابل", "ماوس", "mouse", "کیف", "پد"],
         "isAccessory": True,
-        "summaryFa": "کیبورد تمام‌آلومینیوم CNC با ساختار Gasket Mount، سوییچ‌های Hot-Swappable، پشتیبانی بومی مک و ویندوز و برنامه‌ریزی VIA.",
+        "summaryFa": "کیبورد مکانیکال پرچمدار ریزر با نورپردازی Razer Chroma RGB در زیر و کنار بدنه، سوییچ‌های سبز/زرد اختصاصی، کلیدهای ماکرو و غلطک مدیا.",
         "specs": [
-          ["بدنه و ساختار", "Full CNC Aluminum · Double-Gasket"],
-          ["سازگاری", "macOS + Windows (با کلیدهای هر دو)"],
-          ["اتصال", "Bluetooth 5.1 (۳ دستگاه) + USB-C"],
-          ["باتری و شخصی‌سازی", "4000mAh · QMK/VIA · Hot-Swap"]
-        ],
-        "fallbackStores": [
-          {"nameFa": "لیون کامپیوتر", "mult": 1.0, "warranty": "تضمین اصالت Keychron", "url": "https://www.lioncomputer.com/search?q=Keychron"},
-          {"nameFa": "اگزوگیم", "mult": 1.015, "warranty": "تضمین اصالت", "url": "https://exo.ir/index.php?route=product/search&search=Keychron"}
+          ["سوییچ", "Razer Mechanical Green / Yellow Tactile"],
+          ["نورپردازی", "Per-Key Razer Chroma RGB + Underglow"],
+          ["کنترل مدیا", "غلطک چندکاره + ۴ کلید اختصاصی مدیا + ۶ ماکرو"],
+          ["اقلام و طراحی", "استراحتگاه مچ چرمی مغناطیسی · بدنه آلومینیومی 5052"]
         ]
     },
     {
@@ -478,19 +425,16 @@ CATALOG_PRODUCTS: list[dict[str, Any]] = [
         "salesScore": 99,
         "usdPrice": 1199,
         "aedPrice": 4699,
-        "query": "اپل آیفون 16 پرومکس ظرفیت 256 گیگابایت ZAA",
+        "query": "آیفون 16 پرومکس 256 ZAA",
         "amazonAsinQuery": "iPhone+16+Pro+Max+256GB",
-        "mustContain": ["16", "pro", "max"],
+        "mustContainAny": [["16", "pro", "max"], ["16 پرومکس"], ["16 پرو مکس"]],
+        "excludeWords": ["512", "1tb", "۱ ترابایت", "17", "15", "14", "13", "قاب", "گلس", "لنز", "طرح", "کلون"],
         "summaryFa": "پرچمدار تیتانیومی اپل با تراشهٔ A18 Pro، نمایشگر ۶٫۹ اینچی 120Hz، دکمه Camera Control و فیلم‌برداری 4K 120fps Dolby Vision.",
         "specs": [
           ["تراشه", "Apple A18 Pro (3nm Gen2)"],
           ["نمایشگر", "6.9\" LTPO Super Retina XDR 120Hz"],
           ["دوربین", "48MP Fusion + 5x Telephoto Pro"],
           ["پارت و بدنه", "ZAA / CHA دو سیم‌کارت · تیتانیوم"]
-        ],
-        "fallbackStores": [
-          {"nameFa": "تکنولایف", "mult": 1.005, "warranty": "پلمپ نات‌اکتیو + ۱۸ ماه گارانتی", "url": "https://www.technolife.ir/product/list/search?keywords=iPhone%2016%20Pro%20Max%20256"},
-          {"nameFa": "دیجی‌کالا", "mult": 1.022, "warranty": "ضمانت رجیستری و اصالت", "url": "https://www.digikala.com/search/?q=iPhone%2016%20Pro%20Max%20256"}
         ]
     },
     {
@@ -503,19 +447,16 @@ CATALOG_PRODUCTS: list[dict[str, Any]] = [
         "salesScore": 93,
         "usdPrice": 1149,
         "aedPrice": 4299,
-        "query": "سامسونگ Galaxy S25 Ultra 256GB",
+        "query": "Samsung Galaxy S25 Ultra 256GB",
         "amazonAsinQuery": "Samsung+Galaxy+S25+Ultra+256GB",
-        "mustContain": ["s25", "ultra"],
+        "mustContainAny": [["s25", "ultra"], ["s25 اولترا"], ["s25 الترا"]],
+        "excludeWords": ["512", "1tb", "۱ ترابایت", "s24", "s26", "قاب", "گلس", "طرح", "کارکرده"],
         "summaryFa": "پرچمدار هوش مصنوعی سامسونگ با پردازنده اختصاصی Snapdragon 8 Elite for Galaxy، قلم S-Pen، فریم تیتانیومی و پوشش ضدانعکاس.",
         "specs": [
           ["پردازنده", "Snapdragon 8 Elite for Galaxy (3nm)"],
           ["نمایشگر", "6.9\" Dynamic AMOLED 2X · Gorilla Armor 2"],
           ["دوربین", "200MP + 50MP Ultrawide + Dual Telephoto"],
           ["هوش مصنوعی", "Galaxy AI · ۷ سال آپدیت اندروید"]
-        ],
-        "fallbackStores": [
-          {"nameFa": "تکنولایف", "mult": 1.0, "warranty": "گارانتی ۱۸ ماهه داریا همراه / مایکروتل", "url": "https://www.technolife.ir/product/list/search?keywords=Galaxy%20S25%20Ultra"},
-          {"nameFa": "دیجی‌کالا", "mult": 1.018, "warranty": "گارانتی اصلی + کد رجیستری", "url": "https://www.digikala.com/search/?q=Galaxy%20S25%20Ultra"}
         ]
     }
 ]
@@ -593,14 +534,34 @@ def strip_tracking(url: str) -> str:
         return url
 
 
+def _curl_status_text(url: str, timeout: int = 12) -> tuple[int, str]:
+    try:
+        proc = subprocess.run(
+            ["curl", "-sS", "-L", "--max-time", str(timeout), "-A", USER_AGENT, "-w", "\n__HTTP_CODE__:%{http_code}", url],
+            capture_output=True,
+            text=True,
+            encoding="utf-8",
+            errors="replace",
+            check=True,
+        )
+        out = proc.stdout
+        if "\n__HTTP_CODE__:" in out:
+            body, code_str = out.rsplit("\n__HTTP_CODE__:", 1)
+            return int(code_str.strip() or 0), body
+        return 200, out
+    except Exception:
+        return 0, ""
+
+
 def resolve_direct_shop_url(torob_redir_url: str) -> str:
-    if not torob_redir_url:
+    global TOROB_REDIR_BLOCKED
+    if not torob_redir_url or TOROB_REDIR_BLOCKED:
         return ""
-    body = ""
-    for attempt in range(2):
-        body = curl_text(torob_redir_url, timeout=10)
-        if body:
-            break
+    code, body = _curl_status_text(torob_redir_url, timeout=10)
+    if code == 490 or code == 429 or code == 403:
+        TOROB_REDIR_BLOCKED = True
+        print(f"[bazaar] Torob redirect HTTP {code}; switching to direct/cached store resolution for remaining items")
+        return ""
     if not body:
         return ""
 
@@ -626,6 +587,39 @@ def resolve_direct_shop_url(torob_redir_url: str) -> str:
     return ""
 
 
+def _normalize_match_text(text: str) -> str:
+    if not text:
+        return ""
+    trans = str.maketrans("ييكك۰۱۲۳۴۵۶۷۸۹", "ییکک0123456789")
+    s = html.unescape(text).translate(trans).lower()
+    s = re.sub(r"[\u200c\u200f]+", " ", s)
+    s = re.sub(r"\s+", " ", s).strip()
+    return s
+
+
+def _title_matches_prod(title_or_combo: str, prod: dict[str, Any]) -> bool:
+    norm = _normalize_match_text(title_or_combo)
+    if not norm:
+        return False
+
+    excludes = [_normalize_match_text(w) for w in prod.get("excludeWords", [])]
+    if any(ex and ex in norm for ex in excludes):
+        return False
+
+    always_bad = ("استوک", "کارکرده", "used", "open box", "های کپی", "طرح اصلی", "کلون", "بدون کارتن", "با مهلت تست")
+    if any(b in norm for b in always_bad):
+        return False
+    if not prod.get("isAccessory") and any(_normalize_match_text(b) in norm for b in BAD_MATCH_ACCESSORY_WORDS + ("اکسسوری",)):
+        return False
+
+    groups = prod.get("mustContainAny")
+    if groups:
+        return any(all(_normalize_match_text(tok) in norm for tok in grp) for grp in groups)
+
+    must_tokens = [_normalize_match_text(t) for t in prod.get("mustContain", [])]
+    return all(tok in norm for tok in must_tokens) if must_tokens else True
+
+
 def is_clean_direct_offer(off: dict[str, Any]) -> bool:
     if not off.get("availability"):
         return False
@@ -636,35 +630,73 @@ def is_clean_direct_offer(off: dict[str, Any]) -> bool:
     price = int(off.get("price") or 0)
     if price < 100000:
         return False
-    shop_name = (off.get("shop_name") or "").lower()
-    offer_title = (off.get("name1") or "").lower()
+    shop_name = _normalize_match_text(off.get("shop_name") or "")
+    offer_title = _normalize_match_text(off.get("name1") or "")
     for bad in EXCLUDED_INTERMEDIARY_KEYWORDS:
-        if bad in shop_name or bad in offer_title:
+        nb = _normalize_match_text(bad)
+        if nb in shop_name or nb in offer_title:
             return False
     return True
 
 
-def fetch_torob_live_product(prod: dict[str, Any], usd_to_toman: int) -> dict[str, Any] | None:
+def resolve_wp_shop_product_url(origin: str, prod: dict[str, Any]) -> str:
+    if not origin:
+        return ""
+    brand_low = (prod.get("brand") or "").strip().lower()
+    words = [
+        w
+        for w in (prod.get("titleEn") or prod.get("query") or "").split()
+        if len(w) >= 2
+        and w.lower() != brand_low
+        and not re.match(r"^\d+(?:gb|tb|mhz|hz)$", w.lower())
+        and w not in {"/", "-", "chip", "gaming", "console", "edition", "smartphone"}
+    ]
+    q = " ".join(words[:3]) if words else (prod.get("query") or "")
+    for cand_q in (q, " ".join((prod.get("query") or "").split()[:3])):
+        if not cand_q:
+            continue
+        api_url = f"{origin.rstrip('/')}/wp-json/wp/v2/product?search={urllib.parse.quote(cand_q)}&per_page=8"
+        data = curl_json(api_url, timeout=4)
+        if not isinstance(data, list):
+            return ""
+        for item in data:
+            if not isinstance(item, dict):
+                continue
+            title = html.unescape(str((item.get("title") or {}).get("rendered") or ""))
+            link = str(item.get("link") or "").strip()
+            if title and link and _title_matches_prod(title, prod):
+                return strip_tracking(link)
+        if cand_q == q and data:
+            break
+    return ""
+
+
+def fetch_torob_live_product(
+    prod: dict[str, Any],
+    usd_to_toman: int,
+    cached_urls_by_shop: dict[str, str] | None = None,
+    shop_domains: dict[str, str] | None = None,
+    max_new_redirects: int = 5,
+) -> dict[str, Any] | None:
     q = urllib.parse.quote(prod["query"])
     search_data = curl_json(f"https://api.torob.com/v4/base-product/search/?q={q}&page=0", timeout=10)
     results = (search_data or {}).get("results") or []
     if not results:
         return None
 
-    min_realistic_toman = int(prod["usdPrice"] * usd_to_toman * 0.45)
-    max_realistic_toman = int(prod["usdPrice"] * usd_to_toman * 2.15)
-    must_tokens = [t.lower() for t in prod.get("mustContain", [])]
-    is_accessory = bool(prod.get("isAccessory", False))
+    min_floor_mult = 0.62 if prod.get("category") in {"console", "laptop", "mobile"} else 0.50
+    min_realistic_toman = int(prod["usdPrice"] * usd_to_toman * min_floor_mult)
+    max_realistic_toman = int(prod["usdPrice"] * usd_to_toman * 3.15)
 
     chosen = None
-    for cand in results[:10]:
-        title_combo = f"{cand.get('name1', '')} {cand.get('name2', '')}".lower()
+    for cand in results[:12]:
+        if cand.get("is_adv"):
+            continue
+        title_combo = f"{cand.get('name1', '')} {cand.get('name2', '')}"
         cand_price = int(cand.get("price") or 0)
         if not cand.get("more_info_url") or cand_price < min_realistic_toman or cand_price > max_realistic_toman:
             continue
-        if must_tokens and not all(tok in title_combo for tok in must_tokens):
-            continue
-        if not is_accessory and any(bad in title_combo for bad in BAD_MATCH_ACCESSORY_WORDS):
+        if not _title_matches_prod(title_combo, prod):
             continue
         chosen = cand
         break
@@ -681,35 +713,57 @@ def fetch_torob_live_product(prod: dict[str, Any], usd_to_toman: int) -> dict[st
     if not clean_offers:
         return None
 
-    # Deduplicate by shop_name (keep cheapest offer per store) and skip price outliers (< 55% of global floor)
+    # Deduplicate by shop_name (keep cheapest matching offer per store across all offers)
     per_shop: dict[str, dict[str, Any]] = {}
     for off in sorted(clean_offers, key=lambda x: int(x["price"])):
         p_toman = int(off["price"])
-        if p_toman < min_realistic_toman:
+        if p_toman < min_realistic_toman or p_toman > max_realistic_toman:
+            continue
+        off_title = off.get("name1") or ""
+        if off_title and not _title_matches_prod(off_title, prod):
             continue
         sname = (off.get("shop_name") or "").strip()
         if not sname or sname in per_shop:
             continue
         per_shop[sname] = off
-        if len(per_shop) >= 8:
-            break
 
     selected_offers = list(per_shop.values())
     if not selected_offers:
         return None
 
-    # Resolve direct merchant website URLs sequentially with polite pacing (zero Torob middleman links!)
+    cached_map = cached_urls_by_shop or {}
+    domains_map = shop_domains if shop_domains is not None else {}
+    new_redirects = 0
+    wp_probes = 0
     stores_out: list[dict[str, Any]] = []
+
     for off in selected_offers:
-        time.sleep(0.18)
-        direct_url = resolve_direct_shop_url(off.get("page_url") or "")
+        if len(stores_out) >= 10:
+            break
+        sname = canonical_shop_name(off["shop_name"].strip())
+        direct_url = cached_map.get(sname, "")
+        if not direct_url and not TOROB_REDIR_BLOCKED and new_redirects < max_new_redirects:
+            if new_redirects > 0:
+                time.sleep(0.65)
+            direct_url = resolve_direct_shop_url(off.get("page_url") or "")
+            new_redirects += 1
+            if direct_url:
+                try:
+                    sp = urllib.parse.urlsplit(direct_url)
+                    if sp.scheme and sp.netloc:
+                        domains_map[sname] = f"{sp.scheme}://{sp.netloc}"
+                except Exception:
+                    pass
+        if not direct_url and sname in domains_map and wp_probes < 5:
+            direct_url = resolve_wp_shop_product_url(domains_map[sname], prod)
+            wp_probes += 1
         if not direct_url:
             continue
         guar = (off.get("guarantee_info") or {}).get("name") or (off.get("name1") or "").strip()[:58]
         city = (off.get("shop_city") or "").strip()
         warranty_label = f"{guar}" + (f" · {city}" if city else "")
         stores_out.append({
-            "storeName": off["shop_name"].strip(),
+            "storeName": sname,
             "priceToman": int(off["price"]),
             "warranty": warranty_label or "تضمین اصالت و گارانتی فروشنده",
             "inStock": True,
@@ -719,19 +773,17 @@ def fetch_torob_live_product(prod: dict[str, Any], usd_to_toman: int) -> dict[st
     stores_out.sort(key=lambda s: s["priceToman"])
     return {
         "image_url": detail.get("image_url") or chosen.get("image_url") or "",
+        "matched_title": f"{chosen.get('name1', '')} {chosen.get('name2', '')}".strip(),
         "stores": stores_out,
     }
 
 
 def _match_store_candidate(title: str, price_toman: int, prod: dict[str, Any], usd_to_toman: int) -> bool:
-    low = (title or "").lower()
-    must_tokens = [t.lower() for t in prod.get("mustContain", [])]
-    if must_tokens and not all(tok in low for tok in must_tokens):
+    if not _title_matches_prod(title, prod):
         return False
-    if not prod.get("isAccessory") and any(bad in low for bad in BAD_MATCH_ACCESSORY_WORDS + ("استوک", "کارکرده", "used", "open box", "اکسسوری")):
-        return False
-    min_p = int(prod["usdPrice"] * usd_to_toman * 0.42)
-    max_p = int(prod["usdPrice"] * usd_to_toman * 2.45)
+    min_floor_mult = 0.62 if prod.get("category") in {"console", "laptop", "mobile"} else 0.45
+    min_p = int(prod["usdPrice"] * usd_to_toman * min_floor_mult)
+    max_p = int(prod["usdPrice"] * usd_to_toman * 3.15)
     return min_p <= price_toman <= max_p
 
 
@@ -1082,16 +1134,31 @@ def load_json(path: pathlib.Path, default: Any) -> Any:
         return default
 
 
+def canonical_shop_name(name: str) -> str:
+    s = (name or "").strip()
+    if s in {"اگزو گیم", "اگزوگیم", "فروشگاه اگزو گیم"}:
+        return "اگزوگیم"
+    if s in {"تکنو لایف", "تکنولایف"}:
+        return "تکنولایف"
+    if s in {"دیجی کالا", "دیجی‌کالا"}:
+        return "دیجی‌کالا"
+    return s
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description="Sync Valhalla Bazaar Market")
     parser.add_argument("--refresh-images", action="store_true", help="Re-download & regenerate transparent PNGs")
     parser.add_argument("--only-gaps", action="store_true", help="Only fetch Torob for products with < 4 direct sellers")
     parser.add_argument("--skip-torob", action="store_true", help="Skip Torob queries and sync direct store endpoints only")
+    parser.add_argument("--fresh", action="store_true", help="Ignore cached seller entries from previous catalog.json")
     args = parser.parse_args()
 
     BAZAAR_DIR.mkdir(parents=True, exist_ok=True)
     sources_cfg = load_json(SOURCES_PATH, {})
     history_db = load_json(HISTORY_PATH, {})
+    shop_domains = load_json(SHOP_DOMAINS_PATH, {})
+    if not isinstance(shop_domains, dict):
+        shop_domains = {}
     prev_catalog = load_json(CATALOG_JSON, {})
     prev_by_id = {p.get("id"): p for p in prev_catalog.get("products", []) if isinstance(p, dict)}
     now_utc = datetime.now(timezone.utc)
@@ -1104,79 +1171,97 @@ def main() -> None:
 
     for prod in CATALOG_PRODUCTS:
         pid = prod["id"]
-        prev_item = prev_by_id.get(pid)
+        prev_item = None if args.fresh else prev_by_id.get(pid)
         cached_png = PRODUCTS_IMG_DIR / f"{pid}.png"
         has_img = cached_png.exists() and cached_png.stat().st_size > 2000
 
         merged_by_shop: dict[str, dict[str, Any]] = {}
+        cached_urls_by_shop: dict[str, str] = {}
+        excludes = [_normalize_match_text(w) for w in prod.get("excludeWords", [])]
+        min_floor_mult = 0.62 if prod.get("category") in {"console", "laptop", "mobile"} else 0.45
+        min_p = int(prod["usdPrice"] * fx["usdToToman"] * min_floor_mult)
+        max_p = int(prod["usdPrice"] * fx["usdToToman"] * 3.15)
 
-        # Retain previously verified direct product links if still realistic (skip synthetic search URLs)
+        # Retain previously verified direct product links only if clean & free of excluded words
         for pst in (prev_item or {}).get("stores") or []:
-            u = pst.get("url") or ""
-            sname = (pst.get("storeName") or "").strip()
+            u = (pst.get("url") or "").strip()
+            sname = canonical_shop_name(pst.get("storeName") or "")
             p_val = int(pst.get("priceToman") or 0)
-            if sname and u and "search" not in u.lower() and "productlist" not in u.lower() and "google.com" not in u.lower():
-                if int(prod["usdPrice"] * fx["usdToToman"] * 0.42) <= p_val <= int(prod["usdPrice"] * fx["usdToToman"] * 2.45):
-                    merged_by_shop[sname] = pst
+            warr = _normalize_match_text(f"{pst.get('warranty', '')} {urllib.parse.unquote(u)}")
+            if not (sname and u):
+                continue
+            low_u = u.lower()
+            if any(b in low_u for b in ("search", "productlist", "google.com", "torob", "digipay", "snapppay")):
+                continue
+            if any(_normalize_match_text(b) in _normalize_match_text(sname) for b in EXCLUDED_INTERMEDIARY_KEYWORDS):
+                continue
+            if any(ex and ex in warr for ex in excludes):
+                continue
+            if any(b in warr for b in ("با مهلت تست", "استوک", "کارکرده", "open box", "طرح اصلی", "های کپی", "کلون", "esam.ir")):
+                continue
+            if min_p <= p_val <= max_p:
+                clean_entry = dict(pst)
+                clean_entry["storeName"] = sname
+                merged_by_shop[sname] = clean_entry
+                cached_urls_by_shop[sname] = u
 
         # Live fetch directly from Technolife + ExoGame (real store prices & direct product URLs)
         tl_offer = fetch_technolife_direct_offer(prod, fx["usdToToman"])
         if tl_offer:
+            tl_offer["storeName"] = canonical_shop_name(tl_offer["storeName"])
             merged_by_shop[tl_offer["storeName"]] = tl_offer
 
         exo_offer = fetch_exo_direct_offer(prod, fx["usdToToman"])
         if exo_offer:
+            exo_offer["storeName"] = canonical_shop_name(exo_offer["storeName"])
             merged_by_shop[exo_offer["storeName"]] = exo_offer
 
-        # Live multi-seller aggregation via Torob API (unless --skip-torob or satisfied --only-gaps)
+        # Live multi-seller aggregation via Torob API (exact direct seller prices + direct links)
         torob_live = None
         if not args.skip_torob and not (args.only_gaps and len(merged_by_shop) >= 4):
             time.sleep(0.35)
-            torob_live = fetch_torob_live_product(prod, fx["usdToToman"])
+            torob_live = fetch_torob_live_product(
+                prod,
+                fx["usdToToman"],
+                cached_urls_by_shop=cached_urls_by_shop,
+                shop_domains=shop_domains,
+                max_new_redirects=5,
+            )
             if torob_live and torob_live["stores"]:
                 for tst in torob_live["stores"]:
-                    sname = tst["storeName"]
-                    # Don't overwrite exact direct Techno/Exo matches with generic ones
+                    sname = canonical_shop_name(tst["storeName"])
+                    tst["storeName"] = sname
                     if sname not in merged_by_shop or tst["priceToman"] < merged_by_shop[sname]["priceToman"]:
                         merged_by_shop[sname] = tst
 
         stores_out = list(merged_by_shop.values())
+        stores_out.sort(key=lambda s: s["priceToman"])
         if stores_out:
             live_hits += 1
-        else:
-            est_base = int(round((prod["usdPrice"] * fx["usdToToman"] * 1.12) / 100000) * 100000)
-            stores_out = [
-                {
-                    "storeName": st["nameFa"],
-                    "priceToman": int(round((est_base * st["mult"]) / 50000) * 50000),
-                    "warranty": st["warranty"],
-                    "inStock": True,
-                    "url": st["url"],
-                }
-                for st in prod["fallbackStores"]
-            ]
 
-        stores_out.sort(key=lambda s: s["priceToman"])
         if torob_live and torob_live.get("image_url") and (args.refresh_images or not has_img):
             img_path = build_transparent_product_png(pid, torob_live["image_url"], force=args.refresh_images)
         else:
             img_path = f"assets/bazaar/products/{pid}.png" if has_img else ""
 
         total_offers += len(stores_out)
-        min_toman = stores_out[0]["priceToman"]
-        max_toman = stores_out[-1]["priceToman"]
-        best_url = stores_out[0]["url"]
+        min_toman = stores_out[0]["priceToman"] if stores_out else 0
+        max_toman = stores_out[-1]["priceToman"] if stores_out else 0
+        best_url = stores_out[0]["url"] if stores_out else ""
+        best_store = stores_out[0]["storeName"] if stores_out else ""
 
         hist = history_db.get(pid)
-        # Re-anchor history cleanly if FX scale changed significantly (> 25%) or doesn't exist
-        if not isinstance(hist, list) or len(hist) < 30 or abs(hist[-1].get("toman", 0) - min_toman) > min_toman * 0.35:
-            hist = make_seed_history(pid, min_toman, prod["usdPrice"], days=180)
-        else:
-            if hist[-1].get("date") == today_str:
-                hist[-1] = {"date": today_str, "toman": min_toman, "usd": prod["usdPrice"]}
+        if min_toman > 0:
+            if not isinstance(hist, list) or len(hist) < 30 or abs(hist[-1].get("toman", 0) - min_toman) > min_toman * 0.35:
+                hist = make_seed_history(pid, min_toman, prod["usdPrice"], days=180)
             else:
-                hist.append({"date": today_str, "toman": min_toman, "usd": prod["usdPrice"]})
-            hist = hist[-180:]
+                if hist[-1].get("date") == today_str:
+                    hist[-1] = {"date": today_str, "toman": min_toman, "usd": prod["usdPrice"]}
+                else:
+                    hist.append({"date": today_str, "toman": min_toman, "usd": prod["usdPrice"]})
+                hist = hist[-180:]
+        elif not isinstance(hist, list):
+            hist = []
         history_db[pid] = hist
 
         catalog_items.append({
@@ -1196,7 +1281,7 @@ def main() -> None:
             "usdPrice": prod["usdPrice"],
             "aedPrice": prod["aedPrice"],
             "bestBuyUrl": best_url,
-            "bestStoreName": stores_out[0]["storeName"],
+            "bestStoreName": best_store,
             "stores": stores_out,
             "globalStores": [
                 {
@@ -1238,6 +1323,7 @@ def main() -> None:
     CATALOG_JSON.write_text(serialized + "\n", encoding="utf-8")
     CATALOG_JS.write_text(f"window.__VALHALLA_BAZAAR__ = {serialized};\n", encoding="utf-8")
     HISTORY_PATH.write_text(json.dumps(history_db, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    SHOP_DOMAINS_PATH.write_text(json.dumps(shop_domains, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"[bazaar] synced {len(catalog_items)} products | liveMatches={live_hits}/18 | directSellers={total_offers} | usd={fx['usdToToman']} | usd->aed={fx['usdToAed']}")
 
 
