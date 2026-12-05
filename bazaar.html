@@ -18,12 +18,12 @@
     <link rel="icon" href="assets/brand/favicon-dark-512.png?v=20261202" type="image/png" media="(prefers-color-scheme: dark)" />
     <link rel="icon" href="assets/brand/favicon-light-512.png?v=20261202" type="image/png" media="(prefers-color-scheme: light)" />
     <link rel="apple-touch-icon" href="assets/brand/favicon-dark-512.png?v=20261202" />
-    <script src="theme.js?v=20261205-thm-v9"></script>
-    <link rel="stylesheet" href="styles.css?v=20261205-thm-v9" />
-    <link rel="stylesheet" href="news.css?v=20261205-thm-v9" />
-    <link rel="stylesheet" href="bazaar.css?v=20261205-thm-v9" />
-    <script src="assets/bazaar/catalog.js?v=20261205-thm-v9" defer></script>
-    <script src="bazaar.js?v=20261205-thm-v9" defer></script>
+    <script src="theme.js?v=20261205-thm-v10"></script>
+    <link rel="stylesheet" href="styles.css?v=20261205-thm-v10" />
+    <link rel="stylesheet" href="news.css?v=20261205-thm-v10" />
+    <link rel="stylesheet" href="bazaar.css?v=20261205-thm-v10" />
+    <script src="assets/bazaar/catalog.js?v=20261205-thm-v10" defer></script>
+    <script src="bazaar.js?v=20261205-thm-v10" defer></script>
   </head>
   <body class="news-standalone-page" data-bazaar-page>
     <header class="navbar topbar">
@@ -106,11 +106,12 @@
           </div>
 
           <div class="bazaar-fx-strip">
-            <label class="bazaar-fx-input-wrap" title="در صورت نیاز می‌توانید نرخ روز دلار را تغییر دهید تا معادل تومانی قیمت‌های دلاری و درهمی لحظه‌ای محاسبه شود">
+            <label class="bazaar-fx-input-wrap" title="با تغییر نرخ روز دلار، تمام قیمت‌های تومانی کالاها، فروشندگان، نمودار و نرخ‌های دلاری/درهمی به‌روز می‌شوند">
               <span>نرخ مرجع دلار (تومان):</span>
-              <input type="number" min="10000" max="500000" step="100" data-bazaar-usd-input />
+              <input type="text" inputmode="numeric" data-bazaar-usd-input />
             </label>
             <span class="bazaar-fx-chip">نرخ محاسبه‌شدهٔ درهم: <strong data-bazaar-aed-rate>—</strong></span>
+            <button type="button" class="bazaar-fx-reset" data-bazaar-fx-reset hidden>بازنشانی نرخ زنده</button>
           </div>
 
           <div class="bazaar-controls-stack">

@@ -3,7 +3,8 @@
    Powers:
      - Embedded #bazaar section in index.html
      - Dedicated bazaar.html standalone marketplace hub
-     - Live multi-store search launcher (Iran + Amazon/eBay/Newegg)
+     - Automatic live recalculation of ALL Toman/USD/AED prices & charts on Dollar rate edit
+     - Direct merchant seller list + Valhalla internal seller price sort tabs
      - 5-range interactive SVG price history chart (1D / 7D / 30D / 90D / 180D)
    ========================================================= */
 (function () {
@@ -16,6 +17,13 @@
       .replace(/>/g, "&gt;")
       .replace(/"/g, "&quot;")
       .replace(/'/g, "&#39;");
+  }
+
+  function normalizeAsciiDigits(str) {
+    return String(str || "")
+      .replace(/[۰-۹]/g, (ch) => String("۰۱۲۳۴۵۶۷۸۹".indexOf(ch)))
+      .replace(/[٠-٩]/g, (ch) => String("٠١٢٣٤٥٦٧٨٩".indexOf(ch)))
+      .replace(/[^\d]/g, "");
   }
 
   function toFaDigits(val) {
@@ -49,14 +57,44 @@
   function makeFallbackProductArt(category, brand) {
     const label = encodeURIComponent(brand || "VALHALLA");
     const tagMap = {
-      hardware: "GPU / HARDWARE",
+      hardware: "PC HARDWARE",
       laptop: "LAPTOP / MAC",
       console: "CONSOLE / GAMING",
       peripherals: "DISPLAY / GEAR",
       mobile: "FLAGSHIP MOBILE",
     };
     const sub = encodeURIComponent(tagMap[category] || "TECH GEAR");
-    return `data:image/svg+xml;charset=UTF-8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 420 280'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0%25' stop-color='%23102428'/><stop offset='100%25' stop-color='%230b0e10'/></linearGradient></defs><rect width='420' height='280' rx='18' fill='url(%23g)'/><rect x='26' y='26' width='368' height='228' rx='12' fill='none' stroke='%2316D0BA' stroke-opacity='0.28' stroke-width='1.5' stroke-dasharray='6 6'/><text x='210' y='132' fill='%2316D0BA' font-family='sans-serif' font-size='26' font-weight='800' text-anchor='middle'>${label}</text><text x='210' y='168' fill='%23CBD5E1' fill-opacity='0.78' font-family='sans-serif' font-size='13' font-weight='600' text-anchor='middle'>${sub}</text></svg>`;
+    return `data:image/svg+xml;charset=UTF-8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 420 260'><rect x='24' y='24' width='372' height='212' rx='18' fill='none' stroke='%2316D0BA' stroke-opacity='0.34' stroke-width='1.5' stroke-dasharray='6 6'/><text x='210' y='124' fill='%2316D0BA' font-family='sans-serif' font-size='26' font-weight='800' text-anchor='middle'>${label}</text><text x='210' y='158' fill='%2364748B' font-family='sans-serif' font-size='13' font-weight='600' text-anchor='middle'>${sub}</text></svg>`;
+  }
+
+  function roundTomanClean(val) {
+    return Math.max(50000, Math.round(val / 50000) * 50000);
+  }
+
+  function scaleProductByFx(prod, customUsdToman, fallbackBaseUsd) {
+    const baseUsd = Number(prod.syncedUsdRate || fallbackBaseUsd || customUsdToman || 1);
+    const ratio = baseUsd > 0 ? customUsdToman / baseUsd : 1;
+    const scalePrice = (p) => (Math.abs(ratio - 1) < 0.0005 ? p : roundTomanClean(p * ratio));
+
+    const scaledStores = (prod.stores || []).map((st) => ({
+      ...st,
+      priceToman: scalePrice(Number(st.priceToman || 0)),
+    }));
+    const sortedStores = [...scaledStores].sort((a, b) => a.priceToman - b.priceToman);
+    const scaledHistory = (prod.history || []).map((pt) => ({
+      ...pt,
+      toman: scalePrice(Number(pt.toman || 0)),
+    }));
+
+    return {
+      ...prod,
+      minPriceToman: sortedStores[0]?.priceToman ?? scalePrice(prod.minPriceToman),
+      maxPriceToman: sortedStores[sortedStores.length - 1]?.priceToman ?? scalePrice(prod.maxPriceToman),
+      bestBuyUrl: sortedStores[0]?.url || prod.bestBuyUrl,
+      bestStoreName: sortedStores[0]?.storeName || prod.bestStoreName,
+      stores: sortedStores,
+      history: scaledHistory,
+    };
   }
 
   function computeTrendPct(history, days) {
@@ -79,7 +117,7 @@
       return hours.map((lbl, idx) => {
         const t = idx / (hours.length - 1);
         const ripple = Math.sin(t * Math.PI * 2) * (endVal * 0.004);
-        const val = idx === hours.length - 1 ? endVal : Math.round((startVal + (endVal - startVal) * t + ripple) / 50000) * 50000;
+        const val = idx === hours.length - 1 ? endVal : roundTomanClean(startVal + (endVal - startVal) * t + ripple);
         return { label: lbl, toman: val, usd: latest.usd };
       });
     }
@@ -185,8 +223,35 @@
     }, { passive: true });
   }
 
-  /* ==================== مودال مشاهده مشخصات، فروشندگان و نمودار قیمت ==================== */
-  let modalState = { product: null, range: "30d", fx: null };
+  /* ==================== مودال مشاهده مشخصات، لیست فروشندگان مستقیم و نمودار قیمت ==================== */
+  let modalState = { rawProduct: null, baseUsd: 302500, customUsd: 302500, fx: null, range: "30d", sellerSort: "asc" };
+
+  function buildSellersListHtml(stores, sellerSort) {
+    const sorted = [...stores].sort((a, b) =>
+      sellerSort === "desc" ? b.priceToman - a.priceToman : a.priceToman - b.priceToman
+    );
+    const minPrice = Math.min(...sorted.map((s) => s.priceToman));
+
+    return sorted
+      .map((s) => {
+        const isCheapest = s.priceToman === minPrice;
+        return `
+        <div class="bazaar-seller-row${isCheapest ? " is-cheapest" : ""}">
+          <div class="bazaar-seller-info">
+            <strong>${escapeHtml(s.storeName)} ${isCheapest ? "· کمترین قیمت" : ""}</strong>
+            <small>${escapeHtml(s.warranty)}</small>
+          </div>
+          <div class="bazaar-seller-buy">
+            <span class="bazaar-seller-price">${formatToman(s.priceToman)} تومان</span>
+            <a class="btn btn-hud btn-sm${isCheapest ? " btn-hud-accent" : ""}" href="${escapeHtml(s.url)}" target="_blank" rel="noopener noreferrer">
+              <span>خرید</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </div>`;
+      })
+      .join("");
+  }
 
   function ensureDetailModal() {
     let modal = document.getElementById("bazaar-detail-modal");
@@ -218,20 +283,38 @@
         close();
         return;
       }
+
       const rangeBtn = e.target.closest("[data-chart-range]");
-      if (rangeBtn && modalState.product) {
+      if (rangeBtn && modalState.rawProduct) {
         modalState.range = rangeBtn.dataset.chartRange;
         modal.querySelectorAll("[data-chart-range]").forEach((btn) => {
           const active = btn.dataset.chartRange === modalState.range;
           btn.classList.toggle("is-active", active);
           btn.setAttribute("aria-pressed", String(active));
         });
+        const scaled = scaleProductByFx(modalState.rawProduct, modalState.customUsd, modalState.baseUsd);
         renderPriceChart(
           modal.querySelector("#bazaar-chart-wrap"),
           modal.querySelector("#bazaar-chart-stats"),
-          modalState.product.history,
+          scaled.history,
           modalState.range
         );
+        return;
+      }
+
+      const sellerSortBtn = e.target.closest("[data-seller-sort]");
+      if (sellerSortBtn && modalState.rawProduct) {
+        modalState.sellerSort = sellerSortBtn.dataset.sellerSort;
+        modal.querySelectorAll("[data-seller-sort]").forEach((btn) => {
+          const active = btn.dataset.sellerSort === modalState.sellerSort;
+          btn.classList.toggle("is-active", active);
+          btn.setAttribute("aria-pressed", String(active));
+        });
+        const scaled = scaleProductByFx(modalState.rawProduct, modalState.customUsd, modalState.baseUsd);
+        const listEl = modal.querySelector("#bazaar-sellers-list");
+        if (listEl) {
+          listEl.innerHTML = buildSellersListHtml(scaled.stores || [], modalState.sellerSort);
+        }
       }
     });
 
@@ -242,35 +325,17 @@
     return modal;
   }
 
-  function openProductModal(product, fx) {
-    if (!product) return;
-    modalState = { product, range: "30d", fx };
+  function renderModalContent() {
     const modal = ensureDetailModal();
+    if (!modalState.rawProduct) return;
+    const product = scaleProductByFx(modalState.rawProduct, modalState.customUsd, modalState.baseUsd);
+    const fx = modalState.fx;
     const body = modal.querySelector("#bazaar-modal-body");
     const fallbackSrc = makeFallbackProductArt(product.category, product.brand);
     const imgSrc = product.image || fallbackSrc;
 
-    const aedToman = Math.round((product.aedPrice || 0) * (fx.aedToToman || 22460));
-    const usdToman = Math.round((product.usdPrice || 0) * (fx.usdToToman || 82500));
-
-    const sellersHtml = (product.stores || [])
-      .map(
-        (s, idx) => `
-        <div class="bazaar-seller-row${idx === 0 ? " is-cheapest" : ""}">
-          <div class="bazaar-seller-info">
-            <strong>${escapeHtml(s.storeName)} ${idx === 0 ? "· کمترین قیمت" : ""}</strong>
-            <small>${escapeHtml(s.warranty)}</small>
-          </div>
-          <div class="bazaar-seller-buy">
-            <span class="bazaar-seller-price">${formatToman(s.priceToman)} تومان</span>
-            <a class="btn btn-hud btn-sm${idx === 0 ? " btn-hud-accent" : ""}" href="${escapeHtml(s.url)}" target="_blank" rel="noopener noreferrer">
-              <span>خرید</span>
-              <span aria-hidden="true">↗</span>
-            </a>
-          </div>
-        </div>`
-      )
-      .join("");
+    const aedToman = Math.round((product.aedPrice || 0) * (fx.aedToToman || 82369));
+    const usdToman = Math.round((product.usdPrice || 0) * (fx.usdToToman || 302500));
 
     const globalHtml = (product.globalStores || [])
       .map(
@@ -305,15 +370,15 @@
           <p class="bazaar-detail-summary">${escapeHtml(product.summaryFa)}</p>
           <div class="bazaar-detail-price-cards">
             <div class="bazaar-mini-stat is-best">
-              <span>کمترین قیمت بازار ایران (${escapeHtml(product.bestStoreName)})</span>
+              <span>کمترین قیمت (${escapeHtml(product.bestStoreName)})</span>
               <strong>${formatToman(product.minPriceToman)} تومان</strong>
             </div>
             <div class="bazaar-mini-stat">
-              <span>نرخ دلاری جهانی (Amazon US)</span>
+              <span>نرخ دلاری (Amazon US)</span>
               <strong dir="ltr">${formatUsd(product.usdPrice)} <small style="font-weight:500;opacity:0.75">(≈ ${formatToman(usdToman)} ت)</small></strong>
             </div>
             <div class="bazaar-mini-stat">
-              <span>نرخ درهم امارات (Amazon.ae)</span>
+              <span>نرخ درهم (Amazon.ae)</span>
               <strong dir="ltr">${formatAed(product.aedPrice)} <small style="font-weight:500;opacity:0.75">(≈ ${formatToman(aedToman)} ت)</small></strong>
             </div>
           </div>
@@ -324,11 +389,11 @@
         <div class="bazaar-chart-head">
           <h3>نمودار تغییرات قیمت کالا</h3>
           <div class="bazaar-range-tabs" role="group" aria-label="بازه زمانی تغییرات قیمت">
-            <button type="button" class="news-pill" data-chart-range="1d" aria-pressed="false">روزانه</button>
-            <button type="button" class="news-pill" data-chart-range="7d" aria-pressed="false">هفتگی</button>
-            <button type="button" class="news-pill is-active" data-chart-range="30d" aria-pressed="true">ماهانه</button>
-            <button type="button" class="news-pill" data-chart-range="90d" aria-pressed="false">۳ ماهه</button>
-            <button type="button" class="news-pill" data-chart-range="180d" aria-pressed="false">۶ ماهه</button>
+            <button type="button" class="news-pill${modalState.range === "1d" ? " is-active" : ""}" data-chart-range="1d" aria-pressed="${modalState.range === "1d"}">روزانه</button>
+            <button type="button" class="news-pill${modalState.range === "7d" ? " is-active" : ""}" data-chart-range="7d" aria-pressed="${modalState.range === "7d"}">هفتگی</button>
+            <button type="button" class="news-pill${modalState.range === "30d" ? " is-active" : ""}" data-chart-range="30d" aria-pressed="${modalState.range === "30d"}">ماهانه</button>
+            <button type="button" class="news-pill${modalState.range === "90d" ? " is-active" : ""}" data-chart-range="90d" aria-pressed="${modalState.range === "90d"}">۳ ماهه</button>
+            <button type="button" class="news-pill${modalState.range === "180d" ? " is-active" : ""}" data-chart-range="180d" aria-pressed="${modalState.range === "180d"}">۶ ماهه</button>
           </div>
         </div>
         <div class="bazaar-chart-stats" id="bazaar-chart-stats"></div>
@@ -337,8 +402,16 @@
 
       <div class="bazaar-detail-grid">
         <div class="bazaar-panel-box">
-          <h3>لیست فروشندگان در بازار ایران و مرجع‌های خارجی</h3>
-          <div class="bazaar-sellers-list">${sellersHtml}</div>
+          <div class="bazaar-sellers-head">
+            <h3>فروشگاه‌های عرضه‌کننده (${(product.stores || []).length} فروشگاه مستقیم)</h3>
+            <div class="bazaar-seller-sort-tabs" role="group" aria-label="مرتب‌سازی قیمت فروشندگان">
+              <button type="button" class="news-pill${modalState.sellerSort === "asc" ? " is-active" : ""}" data-seller-sort="asc" aria-pressed="${modalState.sellerSort === "asc"}">ارزان‌ترین</button>
+              <button type="button" class="news-pill${modalState.sellerSort === "desc" ? " is-active" : ""}" data-seller-sort="desc" aria-pressed="${modalState.sellerSort === "desc"}">گران‌ترین</button>
+            </div>
+          </div>
+          <div class="bazaar-sellers-list" id="bazaar-sellers-list">
+            ${buildSellersListHtml(product.stores || [], modalState.sellerSort)}
+          </div>
           <div class="bazaar-global-row">${globalHtml}</div>
         </div>
         <div class="bazaar-panel-box">
@@ -352,9 +425,22 @@
       body.querySelector("#bazaar-chart-wrap"),
       body.querySelector("#bazaar-chart-stats"),
       product.history,
-      "30d"
+      modalState.range
     );
+  }
 
+  function openProductModal(rawProduct, customUsd, baseUsd, fx) {
+    if (!rawProduct) return;
+    modalState = {
+      rawProduct,
+      baseUsd,
+      customUsd,
+      fx,
+      range: "30d",
+      sellerSort: "asc",
+    };
+    const modal = ensureDetailModal();
+    renderModalContent();
     modal.hidden = false;
     modal.querySelector(".bazaar-modal-dialog").scrollTop = 0;
     document.body.style.overflow = "hidden";
@@ -369,11 +455,13 @@
     let activeCat = "all";
     let activeSort = "bestselling";
     let searchQuery = "";
-    let customUsdToman = Number(data.fx?.usdToToman || 82500);
+    let syncedBaseUsd = Number(data.fx?.usdToToman || 302500);
+    let customUsdToman = syncedBaseUsd;
 
     const searchInput = mountEl.querySelector("[data-bazaar-search]");
     const clearBtn = mountEl.querySelector("[data-bazaar-clear]");
     const usdInput = mountEl.querySelector("[data-bazaar-usd-input]");
+    const fxResetBtn = mountEl.querySelector("[data-bazaar-fx-reset]");
     const aedBadge = mountEl.querySelector("[data-bazaar-aed-rate]");
     const catsWrap = mountEl.querySelector("[data-bazaar-cats]");
     const sortWrap = mountEl.querySelector("[data-bazaar-sort-row]");
@@ -421,8 +509,8 @@
 
       metaBox.innerHTML = `
         <div class="bazaar-metasearch-head">
-          <strong>${cleanQ ? `جست‌وجوی مستقیم «${escapeHtml(cleanQ)}» در فروشگاه‌های ایران و جهان` : "جست‌وجوی سریع محصول در تمام مارکت‌پلیس‌های معتبر ایران و جهان"}</strong>
-          <span>اگر محصول دقیق مدنظرتان در لیست زیر نیست، با یک کلیک همان عبارت را هم‌زمان در ترب، دیجی‌کالا، آمازون و سایر فروشگاه‌ها ببینید</span>
+          <strong>${cleanQ ? `جست‌وجوی مستقیم «${escapeHtml(cleanQ)}» در فروشگاه‌های ایران و جهان` : "ورود مستقیم به فروشگاه‌های معتبر ایران و جهان"}</strong>
+          <span>برای خرید یا بررسی مدل‌های متنوع‌تر، عبارت جست‌وجوی شما مستقیماً در وب‌سایت هر فروشگاه باز می‌شود</span>
         </div>
         <div class="bazaar-store-launchers">${iranBtns}${globalBtns}</div>
       `;
@@ -432,6 +520,9 @@
       const fx = currentFx();
       if (aedBadge) {
         aedBadge.textContent = `${formatToman(fx.aedToToman)} تومان`;
+      }
+      if (fxResetBtn) {
+        fxResetBtn.hidden = Math.abs(customUsdToman - syncedBaseUsd) < 50;
       }
 
       if (catsWrap && Array.isArray(data.categories)) {
@@ -453,14 +544,16 @@
       });
 
       const q = searchQuery.trim().toLowerCase();
-      let list = (data.products || []).filter((p) => {
-        if (activeCat !== "all" && p.category !== activeCat) return false;
-        if (q) {
-          const hay = `${p.titleFa} ${p.titleEn} ${p.brand} ${p.categoryFa} ${p.summaryFa}`.toLowerCase();
-          if (!hay.includes(q)) return false;
-        }
-        return true;
-      });
+      let list = (data.products || [])
+        .filter((p) => {
+          if (activeCat !== "all" && p.category !== activeCat) return false;
+          if (q) {
+            const hay = `${p.titleFa} ${p.titleEn} ${p.brand} ${p.categoryFa} ${p.summaryFa}`.toLowerCase();
+            if (!hay.includes(q)) return false;
+          }
+          return true;
+        })
+        .map((p) => scaleProductByFx(p, customUsdToman, syncedBaseUsd));
 
       if (activeSort === "price-asc") {
         list.sort((a, b) => a.minPriceToman - b.minPriceToman);
@@ -478,7 +571,7 @@
 
       if (gridEl) {
         if (!list.length) {
-          gridEl.innerHTML = `<div class="news-empty-state">محصولی با این عنوان در کاتالوگ برگزیده پیدا نشد؛ از دکمه‌های بالای همین بخش برای جست‌وجوی مستقیم «${escapeHtml(searchQuery)}» در ترب، دیجی‌کالا، آمازون و سایر فروشگاه‌ها استفاده کنید.</div>`;
+          gridEl.innerHTML = `<div class="news-empty-state">محصولی با این عنوان در کاتالوگ برگزیده پیدا نشد؛ از دکمه‌های بالای همین بخش برای جست‌وجوی مستقیم «${escapeHtml(searchQuery)}» در فروشگاه‌های ایران و جهان استفاده کنید.</div>`;
         } else {
           gridEl.innerHTML = list
             .map((prod) => {
@@ -504,13 +597,13 @@
                     <p class="bazaar-card-summary">${escapeHtml(prod.summaryFa)}</p>
                     <div class="bazaar-price-box">
                       <div class="bazaar-iran-price">
-                        <span>کمترین قیمت بازار (${(prod.stores || []).length} فروشگاه):</span>
+                        <span>کمترین قیمت (${(prod.stores || []).length} فروشگاه مستقیم):</span>
                         <strong>${formatToman(prod.minPriceToman)} تومان</strong>
                       </div>
                       <div class="bazaar-global-fx">
                         <span>دلاری: <b dir="ltr">${formatUsd(prod.usdPrice)}</b></span>
                         <span>درهم: <b dir="ltr">${formatAed(prod.aedPrice)}</b></span>
-                        <span title="برآورد معادل دلاری به نرخ روز">معادل ≈ <b>${formatToman(usdEqToman)}</b> ت</span>
+                        <span title="برآورد معادل دلاری به نرخ واردشده">معادل ≈ <b>${formatToman(usdEqToman)}</b> ت</span>
                       </div>
                     </div>
                     <div class="bazaar-card-actions">
@@ -518,7 +611,7 @@
                         <span>مشاهده محصول</span>
                       </button>
                       <a class="btn btn-hud btn-hud-accent" href="${escapeHtml(prod.bestBuyUrl)}" target="_blank" rel="noopener noreferrer">
-                        <span>خرید (${escapeHtml(prod.bestStoreName)})</span>
+                        <span>خرید از ${escapeHtml(prod.bestStoreName)}</span>
                         <span aria-hidden="true">↗</span>
                       </a>
                     </div>
@@ -527,6 +620,14 @@
             })
             .join("");
         }
+      }
+
+      // Sync open modal prices & chart automatically if user changes Dollar rate while modal is open
+      const modal = document.getElementById("bazaar-detail-modal");
+      if (modal && !modal.hidden && modalState.rawProduct) {
+        modalState.customUsd = customUsdToman;
+        modalState.fx = fx;
+        renderModalContent();
       }
     }
 
@@ -544,12 +645,22 @@
       searchInput?.focus();
     });
 
-    usdInput?.addEventListener("input", () => {
-      const val = Number(String(usdInput.value).replace(/[^\d]/g, ""));
-      if (val >= 10000 && val <= 500000) {
+    const handleUsdUpdate = () => {
+      const digits = normalizeAsciiDigits(usdInput?.value);
+      const val = Number(digits);
+      if (val >= 10000 && val <= 5000000) {
         customUsdToman = val;
         render();
       }
+    };
+
+    usdInput?.addEventListener("input", handleUsdUpdate);
+    usdInput?.addEventListener("change", handleUsdUpdate);
+
+    fxResetBtn?.addEventListener("click", () => {
+      customUsdToman = syncedBaseUsd;
+      if (usdInput) usdInput.value = String(syncedBaseUsd);
+      render();
     });
 
     catsWrap?.addEventListener("click", (e) => {
@@ -569,8 +680,8 @@
     mountEl.addEventListener("click", (e) => {
       const trigger = e.target.closest("[data-open-bazaar]");
       if (!trigger) return;
-      const prod = (data.products || []).find((p) => p.id === trigger.dataset.openBazaar);
-      if (prod) openProductModal(prod, currentFx());
+      const rawProd = (data.products || []).find((p) => p.id === trigger.dataset.openBazaar);
+      if (rawProd) openProductModal(rawProd, customUsdToman, syncedBaseUsd, currentFx());
     });
 
     mountEl.addEventListener("keydown", (e) => {
@@ -578,8 +689,8 @@
         const trigger = e.target.closest(".bazaar-card-media[data-open-bazaar]");
         if (trigger) {
           e.preventDefault();
-          const prod = (data.products || []).find((p) => p.id === trigger.dataset.openBazaar);
-          if (prod) openProductModal(prod, currentFx());
+          const rawProd = (data.products || []).find((p) => p.id === trigger.dataset.openBazaar);
+          if (rawProd) openProductModal(rawProd, customUsdToman, syncedBaseUsd, currentFx());
         }
       }
     });
@@ -591,7 +702,7 @@
     const deepProd = params.get("product");
     if (deepProd && isStandalone) {
       const found = (data.products || []).find((p) => p.id === deepProd);
-      if (found) openProductModal(found, currentFx());
+      if (found) openProductModal(found, customUsdToman, syncedBaseUsd, currentFx());
     }
 
     // Silent background fetch to pick up latest GitHub Actions price sync
@@ -599,7 +710,13 @@
       .then((res) => (res.ok ? res.json() : null))
       .then((fresh) => {
         if (fresh && Array.isArray(fresh.products)) {
+          const userWasDefault = Math.abs(customUsdToman - syncedBaseUsd) < 50;
           data = fresh;
+          syncedBaseUsd = Number(fresh.fx?.usdToToman || 302500);
+          if (userWasDefault) {
+            customUsdToman = syncedBaseUsd;
+            if (usdInput) usdInput.value = String(syncedBaseUsd);
+          }
           render();
         }
       })

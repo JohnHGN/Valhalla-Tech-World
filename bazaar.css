@@ -277,20 +277,21 @@
 
 .bazaar-card-media {
   position: relative;
-  height: 205px;
-  background: radial-gradient(circle at 50% 45%, rgba(var(--accent-rgb), 0.10), #0c1012 78%);
+  height: 215px;
+  background: radial-gradient(circle at 50% 54%, rgba(var(--accent-rgb), 0.14), transparent 74%);
+  border-bottom: 1px solid var(--border);
   display: grid;
   place-items: center;
-  padding: 18px;
+  padding: 20px 18px 16px;
   overflow: hidden;
   cursor: pointer;
 }
 
 .bazaar-card-media img {
-  max-width: 84%;
-  max-height: 158px;
+  max-width: 82%;
+  max-height: 162px;
   object-fit: contain;
-  filter: drop-shadow(0 12px 22px rgba(0, 0, 0, 0.45));
+  filter: drop-shadow(0 12px 24px rgba(0, 0, 0, 0.36));
   transition: transform 0.35s ease;
 }
 
@@ -526,7 +527,7 @@
   height: 230px;
   border-radius: 16px;
   border: 1px solid var(--border);
-  background: radial-gradient(circle at 50% 45%, rgba(var(--accent-rgb), 0.12), #0d1113 80%);
+  background: radial-gradient(circle at 50% 52%, rgba(var(--accent-rgb), 0.14), transparent 74%);
   display: grid;
   place-items: center;
   padding: 18px;
@@ -536,6 +537,7 @@
   max-width: 90%;
   max-height: 185px;
   object-fit: contain;
+  filter: drop-shadow(0 14px 26px rgba(0, 0, 0, 0.32));
 }
 
 .bazaar-detail-info {
@@ -692,10 +694,44 @@
   font-size: 0.98rem;
 }
 
+.bazaar-sellers-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.bazaar-seller-sort-tabs {
+  display: inline-flex;
+  gap: 6px;
+}
+
+.bazaar-seller-sort-tabs .news-pill {
+  padding: 4px 10px;
+  font-size: 0.72rem;
+}
+
 .bazaar-sellers-list {
   display: flex;
   flex-direction: column;
   gap: 9px;
+  max-height: 340px;
+  overflow-y: auto;
+  padding-left: 4px;
+}
+
+.bazaar-fx-reset {
+  appearance: none;
+  border: 1px solid rgba(var(--accent-rgb), 0.36);
+  background: rgba(var(--accent-rgb), 0.10);
+  color: var(--accent-text);
+  border-radius: var(--radius-pill);
+  padding: 4px 10px;
+  font-family: inherit;
+  font-size: 0.72rem;
+  font-weight: 700;
+  cursor: pointer;
 }
 
 .bazaar-seller-row {
@@ -808,7 +844,7 @@ html[data-theme="light"] .bazaar-modal-backdrop {
 
 html[data-theme="light"] .bazaar-card-media,
 html[data-theme="light"] .bazaar-detail-thumb {
-  background: radial-gradient(circle at 50% 45%, rgba(var(--accent-rgb), 0.09), #E6EEF0 84%);
+  background: radial-gradient(circle at 50% 54%, rgba(var(--accent-rgb), 0.11), transparent 74%);
 }
 
 html[data-theme="light"] .bazaar-cat-tag {
