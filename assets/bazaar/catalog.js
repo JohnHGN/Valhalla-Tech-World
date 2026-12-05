@@ -1,13 +1,14 @@
 window.__VALHALLA_BAZAAR__ = {
-  "updatedAt": "2026-12-05T06:28:28.714709+00:00",
+  "updatedAt": "2026-12-05T23:43:12.179722+00:00",
   "disclaimerFa": "مجموعهٔ والهالا هیچ‌گونه مسئولیتی در قبال محصولات، نوسانات قیمت، موجودی و شرایط فروشندگان موجود در بازار ندارد و این بخش تنها برای راحتی، شفافیت نرخ ارز و مقایسهٔ سریع‌تر شما فراهم شده است.",
   "fx": {
-    "usdToToman": 82500,
-    "aedToToman": 22464,
+    "usdToToman": 299900,
+    "aedToToman": 81661,
     "usdToAed": 3.6725,
-    "noteFa": "همگام با open.er-api (دلار/درهم زنده)"
+    "noteFa": "نرخ زنده بازار تتر/دلار + نرخ جهانی درهم"
   },
-  "liveStoreMatches": 0,
+  "liveRetailMatches": 15,
+  "totalDirectSellers": 54,
   "categories": [
     {
       "id": "all",
@@ -36,15 +37,9 @@ window.__VALHALLA_BAZAAR__ = {
   ],
   "iranStores": [
     {
-      "id": "torob",
-      "nameFa": "ترب",
-      "badge": "موتور جست‌وجوی کالا",
-      "searchUrl": "https://torob.com/search/?query={q}"
-    },
-    {
       "id": "digikala",
       "nameFa": "دیجی‌کالا",
-      "badge": "بزرگ‌ترین مارکت‌پلیس",
+      "badge": "فروشگاه مستقیم + ارسال سریع",
       "searchUrl": "https://www.digikala.com/search/?q={q}"
     },
     {
@@ -66,22 +61,28 @@ window.__VALHALLA_BAZAAR__ = {
       "searchUrl": "https://meghdadit.com/productlist/?q={q}"
     },
     {
-      "id": "emalls",
-      "nameFa": "ایمالز",
-      "badge": "مقایسه قیمت فروشگاه‌ها",
-      "searchUrl": "https://emalls.ir/Search.aspx?q={q}"
-    },
-    {
       "id": "exogame",
       "nameFa": "اگزوگیم",
-      "badge": "تجهیزات گیمینگ و کنسول",
+      "badge": "تخصصی گیمینگ و کنسول",
       "searchUrl": "https://exo.ir/index.php?route=product/search&search={q}"
     },
     {
-      "id": "mobileir",
-      "nameFa": "Mobile.ir",
-      "badge": "مرجع قیمت موبایل",
-      "searchUrl": "https://www.mobile.ir/phones/search.aspx?terms={q}"
+      "id": "fafait",
+      "nameFa": "فافا آی‌تی",
+      "badge": "قطعات کامپیوتر و شبکه",
+      "searchUrl": "https://fafait.net/product/search?q={q}"
+    },
+    {
+      "id": "plaza",
+      "nameFa": "پلازا دیجیتال",
+      "badge": "موبایل، تبلت و گجت",
+      "searchUrl": "https://www.plaza.ir/search/{q}"
+    },
+    {
+      "id": "dgland",
+      "nameFa": "دی‌جی‌لند",
+      "badge": "کالای دیجیتال با گارانتی",
+      "searchUrl": "https://dgland.com/search?q={q}"
     }
   ],
   "globalStores": [
@@ -120,7 +121,7 @@ window.__VALHALLA_BAZAAR__ = {
       "categoryFa": "گرافیک و قطعات PC",
       "brand": "NVIDIA",
       "salesScore": 96,
-      "image": "",
+      "image": "assets/bazaar/products/rtx-5080-16gb.png",
       "summaryFa": "پرچمدار نسل Blackwell با ۱۶ گیگابایت حافظه فوق‌سریع GDDR7، پشتیبانی از DLSS 4 و فریم‌جنریشن چندگانه برای بازی‌های 4K و رندرینگ حرفه‌ای.",
       "specs": [
         [
@@ -140,47 +141,41 @@ window.__VALHALLA_BAZAAR__ = {
           "360W · کانکتور 16-Pin"
         ]
       ],
-      "minPriceToman": 123500000,
-      "maxPriceToman": 131350000,
+      "syncedUsdRate": 299900,
+      "minPriceToman": 702000000,
+      "maxPriceToman": 799900000,
       "usdPrice": 1199,
       "aedPrice": 4599,
-      "bestBuyUrl": "https://torob.com/search/?query=RTX%205080",
-      "bestStoreName": "فروشندگان ترب",
+      "bestBuyUrl": "https://zamanit.ir/product/کارت-گرافیک-زوتک-مدل-zotac-rtx-5080-amp-extreme-infinity/",
+      "bestStoreName": "زمان آی تی",
       "stores": [
         {
-          "storeName": "فروشندگان ترب",
-          "priceToman": 123500000,
-          "warranty": "مقایسه فروشندگان سراسر ایران",
+          "storeName": "زمان آی تی",
+          "priceToman": 702000000,
+          "warranty": "کارت گرافیک زوتک مدل ZOTAC RTX 5080 AMP Extreme INFINITY",
           "inStock": true,
-          "url": "https://torob.com/search/?query=RTX%205080"
+          "url": "https://zamanit.ir/product/کارت-گرافیک-زوتک-مدل-zotac-rtx-5080-amp-extreme-infinity/"
         },
         {
-          "storeName": "لیون کامپیوتر",
-          "priceToman": 124500000,
-          "warranty": "گارانتی ۳۶ ماهه شرکتی",
+          "storeName": "آترین کالا",
+          "priceToman": 706860000,
+          "warranty": "کارت گرافیک RTX 5080 ZOTAC GAMING AMP Extreme INFINITY 16G",
           "inStock": true,
-          "url": "https://www.lioncomputer.com/search?q=RTX%205080"
-        },
-        {
-          "storeName": "مقداد آی‌تی",
-          "priceToman": 127250000,
-          "warranty": "گارانتی معتبر الماس / حامی",
-          "inStock": true,
-          "url": "https://meghdadit.com/productlist/?q=RTX+5080"
+          "url": "https://atrinkala.com/zotac-rtx-5080-gaming-amp-extreme-infinity-16gb"
         },
         {
           "storeName": "تکنولایف",
-          "priceToman": 128850000,
-          "warranty": "ضمانت اصالت و سلامت فیزیکی",
+          "priceToman": 739500000,
+          "warranty": "کارت گرافیک ایسوس مدل ProArt GeForce RTX 5080 16GB GDDR7 OC Ed · گارانتی رسمی",
           "inStock": true,
-          "url": "https://www.technolife.ir/product/list/search?keywords=RTX%205080"
+          "url": "https://www.technolife.ir/product-588908/%DA%A9%D8%A7%D8%B1%D8%AA-%DA%AF%D8%B1%D8%A7%D9%81%DB%8C%DA%A9-%D8%A7%DB%8C%D8%B3%D9%88%D8%B3-%D9%85%D8%AF%D9%84-ProArt-GeForce-RTX-5080-16GB-GDDR7-O"
         },
         {
-          "storeName": "دیجی‌کالا",
-          "priceToman": 131350000,
-          "warranty": "گارانتی اصلی + ارسال سریع",
+          "storeName": "اگزوگیم",
+          "priceToman": 799900000,
+          "warranty": "کارت گرافیک MSI RTX 5080 16G Ventus 3X OC · گارانتی اصالت",
           "inStock": true,
-          "url": "https://www.digikala.com/search/?q=RTX%205080"
+          "url": "https://exo.ir/product/msi-rtx-5080-16g-ventus-3x-oc"
         }
       ],
       "globalStores": [
@@ -206,902 +201,902 @@ window.__VALHALLA_BAZAAR__ = {
       "history": [
         {
           "date": "2026-06-09",
-          "toman": 115400000,
+          "toman": 633100000,
           "usd": 1157.4
         },
         {
           "date": "2026-06-10",
-          "toman": 115400000,
+          "toman": 633200000,
           "usd": 1156.57
         },
         {
           "date": "2026-06-11",
-          "toman": 115400000,
+          "toman": 633600000,
           "usd": 1155.79
         },
         {
           "date": "2026-06-12",
-          "toman": 115500000,
+          "toman": 634200000,
           "usd": 1155.06
         },
         {
           "date": "2026-06-13",
-          "toman": 115600000,
+          "toman": 635000000,
           "usd": 1154.39
         },
         {
           "date": "2026-06-14",
-          "toman": 115800000,
+          "toman": 636000000,
           "usd": 1153.77
         },
         {
           "date": "2026-06-15",
-          "toman": 115900000,
+          "toman": 637000000,
           "usd": 1153.22
         },
         {
           "date": "2026-06-16",
-          "toman": 116100000,
+          "toman": 638100000,
           "usd": 1152.72
         },
         {
           "date": "2026-06-17",
-          "toman": 116300000,
+          "toman": 639100000,
           "usd": 1152.29
         },
         {
           "date": "2026-06-18",
-          "toman": 116400000,
+          "toman": 640100000,
           "usd": 1151.92
         },
         {
           "date": "2026-06-19",
-          "toman": 116600000,
+          "toman": 641000000,
           "usd": 1151.61
         },
         {
           "date": "2026-06-20",
-          "toman": 116700000,
+          "toman": 641800000,
           "usd": 1151.37
         },
         {
           "date": "2026-06-21",
-          "toman": 116700000,
+          "toman": 642400000,
           "usd": 1151.19
         },
         {
           "date": "2026-06-22",
-          "toman": 116800000,
+          "toman": 642800000,
           "usd": 1151.08
         },
         {
           "date": "2026-06-23",
-          "toman": 116800000,
+          "toman": 643100000,
           "usd": 1151.04
         },
         {
           "date": "2026-06-24",
-          "toman": 116800000,
+          "toman": 643300000,
           "usd": 1151.06
         },
         {
           "date": "2026-06-25",
-          "toman": 116800000,
+          "toman": 643400000,
           "usd": 1151.15
         },
         {
           "date": "2026-06-26",
-          "toman": 116800000,
+          "toman": 643400000,
           "usd": 1151.31
         },
         {
           "date": "2026-06-27",
-          "toman": 116800000,
+          "toman": 643300000,
           "usd": 1151.53
         },
         {
           "date": "2026-06-28",
-          "toman": 116800000,
+          "toman": 643300000,
           "usd": 1151.82
         },
         {
           "date": "2026-06-29",
-          "toman": 116700000,
+          "toman": 643300000,
           "usd": 1152.17
         },
         {
           "date": "2026-06-30",
-          "toman": 116700000,
+          "toman": 643500000,
           "usd": 1152.58
         },
         {
           "date": "2026-07-01",
-          "toman": 116800000,
+          "toman": 643800000,
           "usd": 1153.06
         },
         {
           "date": "2026-07-02",
-          "toman": 116800000,
+          "toman": 644300000,
           "usd": 1153.59
         },
         {
           "date": "2026-07-03",
-          "toman": 117000000,
+          "toman": 645100000,
           "usd": 1154.19
         },
         {
           "date": "2026-07-04",
-          "toman": 117100000,
+          "toman": 646100000,
           "usd": 1154.84
         },
         {
           "date": "2026-07-05",
-          "toman": 117300000,
+          "toman": 647600000,
           "usd": 1155.55
         },
         {
           "date": "2026-07-06",
-          "toman": 117600000,
+          "toman": 649300000,
           "usd": 1156.32
         },
         {
           "date": "2026-07-07",
-          "toman": 118000000,
+          "toman": 651400000,
           "usd": 1157.13
         },
         {
           "date": "2026-07-08",
-          "toman": 118400000,
+          "toman": 653900000,
           "usd": 1158.0
         },
         {
           "date": "2026-07-09",
-          "toman": 118900000,
+          "toman": 656700000,
           "usd": 1158.91
         },
         {
           "date": "2026-07-10",
-          "toman": 119400000,
+          "toman": 659800000,
           "usd": 1159.87
         },
         {
           "date": "2026-07-11",
-          "toman": 120000000,
+          "toman": 663200000,
           "usd": 1160.87
         },
         {
           "date": "2026-07-12",
-          "toman": 120600000,
+          "toman": 666800000,
           "usd": 1161.91
         },
         {
           "date": "2026-07-13",
-          "toman": 121200000,
+          "toman": 670600000,
           "usd": 1162.98
         },
         {
           "date": "2026-07-14",
-          "toman": 121900000,
+          "toman": 674500000,
           "usd": 1164.09
         },
         {
           "date": "2026-07-15",
-          "toman": 122600000,
+          "toman": 678400000,
           "usd": 1165.23
         },
         {
           "date": "2026-07-16",
-          "toman": 123200000,
+          "toman": 682300000,
           "usd": 1166.39
         },
         {
           "date": "2026-07-17",
-          "toman": 123900000,
+          "toman": 686100000,
           "usd": 1167.58
         },
         {
           "date": "2026-07-18",
-          "toman": 124500000,
+          "toman": 689800000,
           "usd": 1168.79
         },
         {
           "date": "2026-07-19",
-          "toman": 125100000,
+          "toman": 693200000,
           "usd": 1170.02
         },
         {
           "date": "2026-07-20",
-          "toman": 125600000,
+          "toman": 696300000,
           "usd": 1171.26
         },
         {
           "date": "2026-07-21",
-          "toman": 126000000,
+          "toman": 699000000,
           "usd": 1172.51
         },
         {
           "date": "2026-07-22",
-          "toman": 126400000,
+          "toman": 701400000,
           "usd": 1173.77
         },
         {
           "date": "2026-07-23",
-          "toman": 126800000,
+          "toman": 703300000,
           "usd": 1175.03
         },
         {
           "date": "2026-07-24",
-          "toman": 127000000,
+          "toman": 704800000,
           "usd": 1176.3
         },
         {
           "date": "2026-07-25",
-          "toman": 127200000,
+          "toman": 705900000,
           "usd": 1177.55
         },
         {
           "date": "2026-07-26",
-          "toman": 127300000,
+          "toman": 706500000,
           "usd": 1178.81
         },
         {
           "date": "2026-07-27",
-          "toman": 127300000,
+          "toman": 706700000,
           "usd": 1180.05
         },
         {
           "date": "2026-07-28",
-          "toman": 127200000,
+          "toman": 706500000,
           "usd": 1181.27
         },
         {
           "date": "2026-07-29",
-          "toman": 127100000,
+          "toman": 705900000,
           "usd": 1182.48
         },
         {
           "date": "2026-07-30",
-          "toman": 126900000,
+          "toman": 705000000,
           "usd": 1183.67
         },
         {
           "date": "2026-07-31",
-          "toman": 126700000,
+          "toman": 703900000,
           "usd": 1184.84
         },
         {
           "date": "2026-08-01",
-          "toman": 126400000,
+          "toman": 702500000,
           "usd": 1185.97
         },
         {
           "date": "2026-08-02",
-          "toman": 126100000,
+          "toman": 701000000,
           "usd": 1187.08
         },
         {
           "date": "2026-08-03",
-          "toman": 125800000,
+          "toman": 699400000,
           "usd": 1188.16
         },
         {
           "date": "2026-08-04",
-          "toman": 125500000,
+          "toman": 697800000,
           "usd": 1189.19
         },
         {
           "date": "2026-08-05",
-          "toman": 125200000,
+          "toman": 696200000,
           "usd": 1190.19
         },
         {
           "date": "2026-08-06",
-          "toman": 124900000,
+          "toman": 694700000,
           "usd": 1191.15
         },
         {
           "date": "2026-08-07",
-          "toman": 124700000,
+          "toman": 693400000,
           "usd": 1192.06
         },
         {
           "date": "2026-08-08",
-          "toman": 124400000,
+          "toman": 692100000,
           "usd": 1192.92
         },
         {
           "date": "2026-08-09",
-          "toman": 124200000,
+          "toman": 691000000,
           "usd": 1193.74
         },
         {
           "date": "2026-08-10",
-          "toman": 124000000,
+          "toman": 690200000,
           "usd": 1194.5
         },
         {
           "date": "2026-08-11",
-          "toman": 123900000,
+          "toman": 689500000,
           "usd": 1195.21
         },
         {
           "date": "2026-08-12",
-          "toman": 123800000,
+          "toman": 688900000,
           "usd": 1195.86
         },
         {
           "date": "2026-08-13",
-          "toman": 123700000,
+          "toman": 688500000,
           "usd": 1196.46
         },
         {
           "date": "2026-08-14",
-          "toman": 123600000,
+          "toman": 688200000,
           "usd": 1196.99
         },
         {
           "date": "2026-08-15",
-          "toman": 123600000,
+          "toman": 688000000,
           "usd": 1197.47
         },
         {
           "date": "2026-08-16",
-          "toman": 123500000,
+          "toman": 687900000,
           "usd": 1197.88
         },
         {
           "date": "2026-08-17",
-          "toman": 123400000,
+          "toman": 687700000,
           "usd": 1198.23
         },
         {
           "date": "2026-08-18",
-          "toman": 123400000,
+          "toman": 687400000,
           "usd": 1198.52
         },
         {
           "date": "2026-08-19",
-          "toman": 123300000,
+          "toman": 687100000,
           "usd": 1198.74
         },
         {
           "date": "2026-08-20",
-          "toman": 123200000,
+          "toman": 686600000,
           "usd": 1198.89
         },
         {
           "date": "2026-08-21",
-          "toman": 123000000,
+          "toman": 685900000,
           "usd": 1198.98
         },
         {
           "date": "2026-08-22",
-          "toman": 122800000,
+          "toman": 684900000,
           "usd": 1199.0
         },
         {
           "date": "2026-08-23",
-          "toman": 122600000,
+          "toman": 683700000,
           "usd": 1198.95
         },
         {
           "date": "2026-08-24",
-          "toman": 122300000,
+          "toman": 682300000,
           "usd": 1198.84
         },
         {
           "date": "2026-08-25",
-          "toman": 122000000,
+          "toman": 680500000,
           "usd": 1198.67
         },
         {
           "date": "2026-08-26",
-          "toman": 121600000,
+          "toman": 678500000,
           "usd": 1198.42
         },
         {
           "date": "2026-08-27",
-          "toman": 121200000,
+          "toman": 676200000,
           "usd": 1198.11
         },
         {
           "date": "2026-08-28",
-          "toman": 120700000,
+          "toman": 673600000,
           "usd": 1197.74
         },
         {
           "date": "2026-08-29",
-          "toman": 120200000,
+          "toman": 670900000,
           "usd": 1197.31
         },
         {
           "date": "2026-08-30",
-          "toman": 119700000,
+          "toman": 668000000,
           "usd": 1196.81
         },
         {
           "date": "2026-08-31",
-          "toman": 119200000,
+          "toman": 665100000,
           "usd": 1196.25
         },
         {
           "date": "2026-09-01",
-          "toman": 118600000,
+          "toman": 662100000,
           "usd": 1195.64
         },
         {
           "date": "2026-09-02",
-          "toman": 118100000,
+          "toman": 659100000,
           "usd": 1194.97
         },
         {
           "date": "2026-09-03",
-          "toman": 117500000,
+          "toman": 656200000,
           "usd": 1194.24
         },
         {
           "date": "2026-09-04",
-          "toman": 117000000,
+          "toman": 653600000,
           "usd": 1193.46
         },
         {
           "date": "2026-09-05",
-          "toman": 116600000,
+          "toman": 651100000,
           "usd": 1192.62
         },
         {
           "date": "2026-09-06",
-          "toman": 116200000,
+          "toman": 649000000,
           "usd": 1191.74
         },
         {
           "date": "2026-09-07",
-          "toman": 115800000,
+          "toman": 647200000,
           "usd": 1190.81
         },
         {
           "date": "2026-09-08",
-          "toman": 115600000,
+          "toman": 645800000,
           "usd": 1189.84
         },
         {
           "date": "2026-09-09",
-          "toman": 115400000,
+          "toman": 644800000,
           "usd": 1188.83
         },
         {
           "date": "2026-09-10",
-          "toman": 115300000,
+          "toman": 644300000,
           "usd": 1187.78
         },
         {
           "date": "2026-09-11",
-          "toman": 115200000,
+          "toman": 644300000,
           "usd": 1186.69
         },
         {
           "date": "2026-09-12",
-          "toman": 115300000,
+          "toman": 644700000,
           "usd": 1185.57
         },
         {
           "date": "2026-09-13",
-          "toman": 115400000,
+          "toman": 645600000,
           "usd": 1184.43
         },
         {
           "date": "2026-09-14",
-          "toman": 115700000,
+          "toman": 647000000,
           "usd": 1183.25
         },
         {
           "date": "2026-09-15",
-          "toman": 115900000,
+          "toman": 648700000,
           "usd": 1182.06
         },
         {
           "date": "2026-09-16",
-          "toman": 116300000,
+          "toman": 650800000,
           "usd": 1180.84
         },
         {
           "date": "2026-09-17",
-          "toman": 116700000,
+          "toman": 653200000,
           "usd": 1179.61
         },
         {
           "date": "2026-09-18",
-          "toman": 117100000,
+          "toman": 655900000,
           "usd": 1178.36
         },
         {
           "date": "2026-09-19",
-          "toman": 117600000,
+          "toman": 658700000,
           "usd": 1177.11
         },
         {
           "date": "2026-09-20",
-          "toman": 118100000,
+          "toman": 661600000,
           "usd": 1175.85
         },
         {
           "date": "2026-09-21",
-          "toman": 118600000,
+          "toman": 664600000,
           "usd": 1174.59
         },
         {
           "date": "2026-09-22",
-          "toman": 119100000,
+          "toman": 667600000,
           "usd": 1173.32
         },
         {
           "date": "2026-09-23",
-          "toman": 119600000,
+          "toman": 670500000,
           "usd": 1172.07
         },
         {
           "date": "2026-09-24",
-          "toman": 120100000,
+          "toman": 673200000,
           "usd": 1170.82
         },
         {
           "date": "2026-09-25",
-          "toman": 120500000,
+          "toman": 675800000,
           "usd": 1169.58
         },
         {
           "date": "2026-09-26",
-          "toman": 120900000,
+          "toman": 678200000,
           "usd": 1168.36
         },
         {
           "date": "2026-09-27",
-          "toman": 121200000,
+          "toman": 680400000,
           "usd": 1167.16
         },
         {
           "date": "2026-09-28",
-          "toman": 121600000,
+          "toman": 682400000,
           "usd": 1165.98
         },
         {
           "date": "2026-09-29",
-          "toman": 121800000,
+          "toman": 684100000,
           "usd": 1164.82
         },
         {
           "date": "2026-09-30",
-          "toman": 122100000,
+          "toman": 685600000,
           "usd": 1163.69
         },
         {
           "date": "2026-10-01",
-          "toman": 122300000,
+          "toman": 686800000,
           "usd": 1162.6
         },
         {
           "date": "2026-10-02",
-          "toman": 122500000,
+          "toman": 687900000,
           "usd": 1161.53
         },
         {
           "date": "2026-10-03",
-          "toman": 122600000,
+          "toman": 688900000,
           "usd": 1160.51
         },
         {
           "date": "2026-10-04",
-          "toman": 122700000,
+          "toman": 689800000,
           "usd": 1159.52
         },
         {
           "date": "2026-10-05",
-          "toman": 122900000,
+          "toman": 690600000,
           "usd": 1158.58
         },
         {
           "date": "2026-10-06",
-          "toman": 123000000,
+          "toman": 691400000,
           "usd": 1157.69
         },
         {
           "date": "2026-10-07",
-          "toman": 123100000,
+          "toman": 692200000,
           "usd": 1156.84
         },
         {
           "date": "2026-10-08",
-          "toman": 123200000,
+          "toman": 693200000,
           "usd": 1156.04
         },
         {
           "date": "2026-10-09",
-          "toman": 123400000,
+          "toman": 694300000,
           "usd": 1155.3
         },
         {
           "date": "2026-10-10",
-          "toman": 123600000,
+          "toman": 695500000,
           "usd": 1154.61
         },
         {
           "date": "2026-10-11",
-          "toman": 123800000,
+          "toman": 696900000,
           "usd": 1153.97
         },
         {
           "date": "2026-10-12",
-          "toman": 124100000,
+          "toman": 698600000,
           "usd": 1153.4
         },
         {
           "date": "2026-10-13",
-          "toman": 124400000,
+          "toman": 700400000,
           "usd": 1152.88
         },
         {
           "date": "2026-10-14",
-          "toman": 124800000,
+          "toman": 702500000,
           "usd": 1152.43
         },
         {
           "date": "2026-10-15",
-          "toman": 125100000,
+          "toman": 704800000,
           "usd": 1152.03
         },
         {
           "date": "2026-10-16",
-          "toman": 125500000,
+          "toman": 707200000,
           "usd": 1151.71
         },
         {
           "date": "2026-10-17",
-          "toman": 126000000,
+          "toman": 709800000,
           "usd": 1151.44
         },
         {
           "date": "2026-10-18",
-          "toman": 126400000,
+          "toman": 712400000,
           "usd": 1151.25
         },
         {
           "date": "2026-10-19",
-          "toman": 126900000,
+          "toman": 715100000,
           "usd": 1151.11
         },
         {
           "date": "2026-10-20",
-          "toman": 127300000,
+          "toman": 717700000,
           "usd": 1151.05
         },
         {
           "date": "2026-10-21",
-          "toman": 127700000,
+          "toman": 720300000,
           "usd": 1151.05
         },
         {
           "date": "2026-10-22",
-          "toman": 128100000,
+          "toman": 722700000,
           "usd": 1151.12
         },
         {
           "date": "2026-10-23",
-          "toman": 128500000,
+          "toman": 724900000,
           "usd": 1151.25
         },
         {
           "date": "2026-10-24",
-          "toman": 128800000,
+          "toman": 726800000,
           "usd": 1151.45
         },
         {
           "date": "2026-10-25",
-          "toman": 129100000,
+          "toman": 728400000,
           "usd": 1151.71
         },
         {
           "date": "2026-10-26",
-          "toman": 129200000,
+          "toman": 729600000,
           "usd": 1152.04
         },
         {
           "date": "2026-10-27",
-          "toman": 129400000,
+          "toman": 730400000,
           "usd": 1152.44
         },
         {
           "date": "2026-10-28",
-          "toman": 129400000,
+          "toman": 730700000,
           "usd": 1152.89
         },
         {
           "date": "2026-10-29",
-          "toman": 129400000,
+          "toman": 730600000,
           "usd": 1153.41
         },
         {
           "date": "2026-10-30",
-          "toman": 129200000,
+          "toman": 730000000,
           "usd": 1153.98
         },
         {
           "date": "2026-10-31",
-          "toman": 129000000,
+          "toman": 728900000,
           "usd": 1154.62
         },
         {
           "date": "2026-11-01",
-          "toman": 128700000,
+          "toman": 727400000,
           "usd": 1155.31
         },
         {
           "date": "2026-11-02",
-          "toman": 128400000,
+          "toman": 725500000,
           "usd": 1156.06
         },
         {
           "date": "2026-11-03",
-          "toman": 128000000,
+          "toman": 723300000,
           "usd": 1156.86
         },
         {
           "date": "2026-11-04",
-          "toman": 127500000,
+          "toman": 720700000,
           "usd": 1157.7
         },
         {
           "date": "2026-11-05",
-          "toman": 127000000,
+          "toman": 717800000,
           "usd": 1158.6
         },
         {
           "date": "2026-11-06",
-          "toman": 126400000,
+          "toman": 714800000,
           "usd": 1159.54
         },
         {
           "date": "2026-11-07",
-          "toman": 125800000,
+          "toman": 711600000,
           "usd": 1160.53
         },
         {
           "date": "2026-11-08",
-          "toman": 125200000,
+          "toman": 708400000,
           "usd": 1161.56
         },
         {
           "date": "2026-11-09",
-          "toman": 124700000,
+          "toman": 705200000,
           "usd": 1162.62
         },
         {
           "date": "2026-11-10",
-          "toman": 124100000,
+          "toman": 702100000,
           "usd": 1163.72
         },
         {
           "date": "2026-11-11",
-          "toman": 123500000,
+          "toman": 699200000,
           "usd": 1164.84
         },
         {
           "date": "2026-11-12",
-          "toman": 123000000,
+          "toman": 696400000,
           "usd": 1166.0
         },
         {
           "date": "2026-11-13",
-          "toman": 122600000,
+          "toman": 693900000,
           "usd": 1167.18
         },
         {
           "date": "2026-11-14",
-          "toman": 122100000,
+          "toman": 691600000,
           "usd": 1168.39
         },
         {
           "date": "2026-11-15",
-          "toman": 121800000,
+          "toman": 689600000,
           "usd": 1169.61
         },
         {
           "date": "2026-11-16",
-          "toman": 121500000,
+          "toman": 688000000,
           "usd": 1170.85
         },
         {
           "date": "2026-11-17",
-          "toman": 121200000,
+          "toman": 686600000,
           "usd": 1172.09
         },
         {
           "date": "2026-11-18",
-          "toman": 121000000,
+          "toman": 685600000,
           "usd": 1173.35
         },
         {
           "date": "2026-11-19",
-          "toman": 120800000,
+          "toman": 684800000,
           "usd": 1174.61
         },
         {
           "date": "2026-11-20",
-          "toman": 120700000,
+          "toman": 684300000,
           "usd": 1175.87
         },
         {
           "date": "2026-11-21",
-          "toman": 120600000,
+          "toman": 684000000,
           "usd": 1177.13
         },
         {
           "date": "2026-11-22",
-          "toman": 120600000,
+          "toman": 683800000,
           "usd": 1178.39
         },
         {
           "date": "2026-11-23",
-          "toman": 120600000,
+          "toman": 683800000,
           "usd": 1179.63
         },
         {
           "date": "2026-11-24",
-          "toman": 120500000,
+          "toman": 683800000,
           "usd": 1180.87
         },
         {
           "date": "2026-11-25",
-          "toman": 120500000,
+          "toman": 683800000,
           "usd": 1182.08
         },
         {
           "date": "2026-11-26",
-          "toman": 120500000,
+          "toman": 683800000,
           "usd": 1183.28
         },
         {
           "date": "2026-11-27",
-          "toman": 120500000,
+          "toman": 683700000,
           "usd": 1184.45
         },
         {
           "date": "2026-11-28",
-          "toman": 120400000,
+          "toman": 683500000,
           "usd": 1185.6
         },
         {
           "date": "2026-11-29",
-          "toman": 120300000,
+          "toman": 683200000,
           "usd": 1186.72
         },
         {
           "date": "2026-11-30",
-          "toman": 120200000,
+          "toman": 682700000,
           "usd": 1187.8
         },
         {
           "date": "2026-12-01",
-          "toman": 120100000,
+          "toman": 682000000,
           "usd": 1188.85
         },
         {
           "date": "2026-12-02",
-          "toman": 119900000,
+          "toman": 681200000,
           "usd": 1189.86
         },
         {
           "date": "2026-12-03",
-          "toman": 119700000,
+          "toman": 680200000,
           "usd": 1190.83
         },
         {
           "date": "2026-12-04",
-          "toman": 119500000,
+          "toman": 679100000,
           "usd": 1191.76
         },
         {
           "date": "2026-12-05",
-          "toman": 123500000,
+          "toman": 702000000,
           "usd": 1199
         }
       ]
@@ -1114,7 +1109,7 @@ window.__VALHALLA_BAZAAR__ = {
       "categoryFa": "گرافیک و قطعات PC",
       "brand": "NVIDIA",
       "salesScore": 94,
-      "image": "",
+      "image": "assets/bazaar/products/rtx-5070-ti-16gb.png",
       "summaryFa": "بهترین ارزش خرید میان کارت‌های نسل جدید برای گیمینگ 1440p/4K و هوش مصنوعی محلی با ۱۶ گیگابایت حافظه GDDR7 و راندمان حرارتی عالی.",
       "specs": [
         [
@@ -1134,40 +1129,62 @@ window.__VALHALLA_BAZAAR__ = {
           "750W ATX 3.1"
         ]
       ],
-      "minPriceToman": 89250000,
-      "maxPriceToman": 93850000,
+      "syncedUsdRate": 299900,
+      "minPriceToman": 554000000,
+      "maxPriceToman": 727844000,
       "usdPrice": 849,
       "aedPrice": 3299,
-      "bestBuyUrl": "https://torob.com/search/?query=RTX%205070%20Ti",
-      "bestStoreName": "فروشندگان ترب",
+      "bestBuyUrl": "https://mahsootech.com/product/16757/کارت-گرافیک-ایسوس-مدل-asus-prime-rtx-5070-ti-16gb-oc/",
+      "bestStoreName": "ماهسوتک",
       "stores": [
         {
-          "storeName": "فروشندگان ترب",
-          "priceToman": 89250000,
-          "warranty": "استعلام کف قیمت بازار",
+          "storeName": "ماهسوتک",
+          "priceToman": 554000000,
+          "warranty": "کارت گرافیک ایسوس مدل ASUS PRIME RTX 5070 Ti 16GB OC ا ASU",
           "inStock": true,
-          "url": "https://torob.com/search/?query=RTX%205070%20Ti"
+          "url": "https://mahsootech.com/product/16757/کارت-گرافیک-ایسوس-مدل-asus-prime-rtx-5070-ti-16gb-oc/"
         },
         {
-          "storeName": "لیون کامپیوتر",
-          "priceToman": 89800000,
-          "warranty": "گارانتی ۳۶ ماهه اصلی",
+          "storeName": "لودینگ پی سی",
+          "priceToman": 570000000,
+          "warranty": "کارت گرافیک ایسوس مدل PRIME GeForce RTX 5070 Ti 16GB GDDR7",
           "inStock": true,
-          "url": "https://www.lioncomputer.com/search?q=RTX%205070%20Ti"
+          "url": "https://loadingpc.com/product/کارت-گرافیک-ایسوس-مدل-prime-geforce-rtx-5070-ti-16gb-gddr7-oc-edition/"
+        },
+        {
+          "storeName": "لامرد سیستم",
+          "priceToman": 575000000,
+          "warranty": "کارت گرافیک ایسوس GEFORCE PRIME RTX 5070 TI 16GB OC",
+          "inStock": true,
+          "url": "https://lamerdsystem.com/کارت-گرافیک-ایسوس-prime-rtx-5070-ti-16gb-oc/"
+        },
+        {
+          "storeName": "دیجیتال رایا",
+          "priceToman": 575000000,
+          "warranty": "کارت گرافیک ایسوس Prime GeForce RTX 5070 TI OC Edition 16G",
+          "inStock": true,
+          "url": "https://digitalraya.ir/product/asus-prime-geforce-rtx-5070-ti-oc-edition-16gb-gddr7-256bit-graphic-card"
+        },
+        {
+          "storeName": "نئون پی سی",
+          "priceToman": 580000000,
+          "warranty": "کارت گرافیک ایسوس حافظه۱۶ گیگابایت ASUS PRIME GeForce RTX™",
+          "inStock": true,
+          "url": "https://neon-pc.ir/product/73/کارت-گرافیک-ایسوس-حافظه۱۶-گیگابایت-asus-prime-geforce-rtxtm-5070-ti-16gb-gddr7-oc-edition/"
         },
         {
           "storeName": "اگزوگیم",
-          "priceToman": 91400000,
-          "warranty": "تضمین اصالت کالا",
+          "priceToman": 599900000,
+          "warranty": "کارت گرافیک MSI RTX 5070 Ti 16G Shadow 3X OC · گارانتی اصالت",
           "inStock": true,
-          "url": "https://exo.ir/index.php?route=product/search&search=RTX%205070%20Ti"
+          "url": "https://exo.ir/product/msi-rtx-5070-ti-16g-shadow-3x-oc"
         },
         {
-          "storeName": "دیجی‌کالا",
-          "priceToman": 93850000,
-          "warranty": "گارانتی شرکتی + ضمانت ۷ روزه",
+          "storeName": "تکنولایف",
+          "priceToman": 727844000,
+          "warranty": "کارت گرافیک ایسوس مدل PRIME GeForce RTX 5070 Ti 16GB GDDR7 OC · گارانتی رسمی",
           "inStock": true,
-          "url": "https://www.digikala.com/search/?q=RTX%205070%20Ti"
+          "url": "https://www.technolife.ir/product-259429/%DA%A9%D8%A7%D8%B1%D8%AA-%DA%AF%D8%B1%D8%A7%D9%81%DB%8C%DA%A9-%D8%A7%DB%8C%D8%B3%D9%88%D8%B3-%D9%85%D8%AF%D9%84-PRIME-GeForce-RTX-5070-Ti-16GB-GDDR7"
         }
       ],
       "globalStores": [
@@ -1193,902 +1210,902 @@ window.__VALHALLA_BAZAAR__ = {
       "history": [
         {
           "date": "2026-06-09",
-          "toman": 88100000,
+          "toman": 533800000,
           "usd": 816.47
         },
         {
           "date": "2026-06-10",
-          "toman": 88300000,
+          "toman": 535600000,
           "usd": 816.85
         },
         {
           "date": "2026-06-11",
-          "toman": 88600000,
+          "toman": 537300000,
           "usd": 817.27
         },
         {
           "date": "2026-06-12",
-          "toman": 88900000,
+          "toman": 539000000,
           "usd": 817.73
         },
         {
           "date": "2026-06-13",
-          "toman": 89100000,
+          "toman": 540600000,
           "usd": 818.23
         },
         {
           "date": "2026-06-14",
-          "toman": 89300000,
+          "toman": 542000000,
           "usd": 818.77
         },
         {
           "date": "2026-06-15",
-          "toman": 89500000,
+          "toman": 543200000,
           "usd": 819.35
         },
         {
           "date": "2026-06-16",
-          "toman": 89700000,
+          "toman": 544300000,
           "usd": 819.96
         },
         {
           "date": "2026-06-17",
-          "toman": 89800000,
+          "toman": 545100000,
           "usd": 820.61
         },
         {
           "date": "2026-06-18",
-          "toman": 89900000,
+          "toman": 545900000,
           "usd": 821.29
         },
         {
           "date": "2026-06-19",
-          "toman": 90000000,
+          "toman": 546400000,
           "usd": 822.0
         },
         {
           "date": "2026-06-20",
-          "toman": 90000000,
+          "toman": 546900000,
           "usd": 822.73
         },
         {
           "date": "2026-06-21",
-          "toman": 90100000,
+          "toman": 547200000,
           "usd": 823.49
         },
         {
           "date": "2026-06-22",
-          "toman": 90100000,
+          "toman": 547500000,
           "usd": 824.28
         },
         {
           "date": "2026-06-23",
-          "toman": 90100000,
+          "toman": 547700000,
           "usd": 825.08
         },
         {
           "date": "2026-06-24",
-          "toman": 90200000,
+          "toman": 547900000,
           "usd": 825.91
         },
         {
           "date": "2026-06-25",
-          "toman": 90200000,
+          "toman": 548200000,
           "usd": 826.75
         },
         {
           "date": "2026-06-26",
-          "toman": 90300000,
+          "toman": 548600000,
           "usd": 827.61
         },
         {
           "date": "2026-06-27",
-          "toman": 90300000,
+          "toman": 549100000,
           "usd": 828.47
         },
         {
           "date": "2026-06-28",
-          "toman": 90400000,
+          "toman": 549700000,
           "usd": 829.35
         },
         {
           "date": "2026-06-29",
-          "toman": 90500000,
+          "toman": 550500000,
           "usd": 830.24
         },
         {
           "date": "2026-06-30",
-          "toman": 90700000,
+          "toman": 551500000,
           "usd": 831.13
         },
         {
           "date": "2026-07-01",
-          "toman": 90900000,
+          "toman": 552700000,
           "usd": 832.02
         },
         {
           "date": "2026-07-02",
-          "toman": 91100000,
+          "toman": 554100000,
           "usd": 832.92
         },
         {
           "date": "2026-07-03",
-          "toman": 91300000,
+          "toman": 555700000,
           "usd": 833.81
         },
         {
           "date": "2026-07-04",
-          "toman": 91600000,
+          "toman": 557400000,
           "usd": 834.7
         },
         {
           "date": "2026-07-05",
-          "toman": 91900000,
+          "toman": 559300000,
           "usd": 835.57
         },
         {
           "date": "2026-07-06",
-          "toman": 92200000,
+          "toman": 561300000,
           "usd": 836.44
         },
         {
           "date": "2026-07-07",
-          "toman": 92500000,
+          "toman": 563400000,
           "usd": 837.3
         },
         {
           "date": "2026-07-08",
-          "toman": 92800000,
+          "toman": 565500000,
           "usd": 838.14
         },
         {
           "date": "2026-07-09",
-          "toman": 93200000,
+          "toman": 567600000,
           "usd": 838.97
         },
         {
           "date": "2026-07-10",
-          "toman": 93500000,
+          "toman": 569600000,
           "usd": 839.77
         },
         {
           "date": "2026-07-11",
-          "toman": 93800000,
+          "toman": 571500000,
           "usd": 840.56
         },
         {
           "date": "2026-07-12",
-          "toman": 94000000,
+          "toman": 573200000,
           "usd": 841.32
         },
         {
           "date": "2026-07-13",
-          "toman": 94300000,
+          "toman": 574600000,
           "usd": 842.05
         },
         {
           "date": "2026-07-14",
-          "toman": 94400000,
+          "toman": 575800000,
           "usd": 842.76
         },
         {
           "date": "2026-07-15",
-          "toman": 94600000,
+          "toman": 576700000,
           "usd": 843.44
         },
         {
           "date": "2026-07-16",
-          "toman": 94600000,
+          "toman": 577300000,
           "usd": 844.08
         },
         {
           "date": "2026-07-17",
-          "toman": 94700000,
+          "toman": 577500000,
           "usd": 844.69
         },
         {
           "date": "2026-07-18",
-          "toman": 94600000,
+          "toman": 577400000,
           "usd": 845.27
         },
         {
           "date": "2026-07-19",
-          "toman": 94600000,
+          "toman": 576900000,
           "usd": 845.81
         },
         {
           "date": "2026-07-20",
-          "toman": 94400000,
+          "toman": 576100000,
           "usd": 846.31
         },
         {
           "date": "2026-07-21",
-          "toman": 94200000,
+          "toman": 574900000,
           "usd": 846.78
         },
         {
           "date": "2026-07-22",
-          "toman": 94000000,
+          "toman": 573500000,
           "usd": 847.2
         },
         {
           "date": "2026-07-23",
-          "toman": 93700000,
+          "toman": 571800000,
           "usd": 847.58
         },
         {
           "date": "2026-07-24",
-          "toman": 93400000,
+          "toman": 569800000,
           "usd": 847.91
         },
         {
           "date": "2026-07-25",
-          "toman": 93000000,
+          "toman": 567700000,
           "usd": 848.21
         },
         {
           "date": "2026-07-26",
-          "toman": 92600000,
+          "toman": 565500000,
           "usd": 848.45
         },
         {
           "date": "2026-07-27",
-          "toman": 92300000,
+          "toman": 563200000,
           "usd": 848.66
         },
         {
           "date": "2026-07-28",
-          "toman": 91900000,
+          "toman": 560900000,
           "usd": 848.81
         },
         {
           "date": "2026-07-29",
-          "toman": 91500000,
+          "toman": 558700000,
           "usd": 848.92
         },
         {
           "date": "2026-07-30",
-          "toman": 91100000,
+          "toman": 556500000,
           "usd": 848.98
         },
         {
           "date": "2026-07-31",
-          "toman": 90800000,
+          "toman": 554400000,
           "usd": 849.0
         },
         {
           "date": "2026-08-01",
-          "toman": 90500000,
+          "toman": 552500000,
           "usd": 848.97
         },
         {
           "date": "2026-08-02",
-          "toman": 90200000,
+          "toman": 550800000,
           "usd": 848.89
         },
         {
           "date": "2026-08-03",
-          "toman": 89900000,
+          "toman": 549300000,
           "usd": 848.76
         },
         {
           "date": "2026-08-04",
-          "toman": 89700000,
+          "toman": 548100000,
           "usd": 848.59
         },
         {
           "date": "2026-08-05",
-          "toman": 89500000,
+          "toman": 547000000,
           "usd": 848.37
         },
         {
           "date": "2026-08-06",
-          "toman": 89400000,
+          "toman": 546200000,
           "usd": 848.11
         },
         {
           "date": "2026-08-07",
-          "toman": 89300000,
+          "toman": 545500000,
           "usd": 847.8
         },
         {
           "date": "2026-08-08",
-          "toman": 89200000,
+          "toman": 545100000,
           "usd": 847.45
         },
         {
           "date": "2026-08-09",
-          "toman": 89100000,
+          "toman": 544800000,
           "usd": 847.06
         },
         {
           "date": "2026-08-10",
-          "toman": 89100000,
+          "toman": 544600000,
           "usd": 846.62
         },
         {
           "date": "2026-08-11",
-          "toman": 89100000,
+          "toman": 544400000,
           "usd": 846.15
         },
         {
           "date": "2026-08-12",
-          "toman": 89000000,
+          "toman": 544300000,
           "usd": 845.63
         },
         {
           "date": "2026-08-13",
-          "toman": 89000000,
+          "toman": 544300000,
           "usd": 845.08
         },
         {
           "date": "2026-08-14",
-          "toman": 89000000,
+          "toman": 544100000,
           "usd": 844.49
         },
         {
           "date": "2026-08-15",
-          "toman": 88900000,
+          "toman": 543900000,
           "usd": 843.86
         },
         {
           "date": "2026-08-16",
-          "toman": 88900000,
+          "toman": 543600000,
           "usd": 843.21
         },
         {
           "date": "2026-08-17",
-          "toman": 88800000,
+          "toman": 543100000,
           "usd": 842.52
         },
         {
           "date": "2026-08-18",
-          "toman": 88700000,
+          "toman": 542500000,
           "usd": 841.8
         },
         {
           "date": "2026-08-19",
-          "toman": 88500000,
+          "toman": 541700000,
           "usd": 841.06
         },
         {
           "date": "2026-08-20",
-          "toman": 88400000,
+          "toman": 540800000,
           "usd": 840.29
         },
         {
           "date": "2026-08-21",
-          "toman": 88200000,
+          "toman": 539700000,
           "usd": 839.5
         },
         {
           "date": "2026-08-22",
-          "toman": 88000000,
+          "toman": 538500000,
           "usd": 838.69
         },
         {
           "date": "2026-08-23",
-          "toman": 87800000,
+          "toman": 537200000,
           "usd": 837.85
         },
         {
           "date": "2026-08-24",
-          "toman": 87500000,
+          "toman": 535800000,
           "usd": 837.01
         },
         {
           "date": "2026-08-25",
-          "toman": 87300000,
+          "toman": 534400000,
           "usd": 836.15
         },
         {
           "date": "2026-08-26",
-          "toman": 87000000,
+          "toman": 533000000,
           "usd": 835.27
         },
         {
           "date": "2026-08-27",
-          "toman": 86800000,
+          "toman": 531600000,
           "usd": 834.39
         },
         {
           "date": "2026-08-28",
-          "toman": 86600000,
+          "toman": 530300000,
           "usd": 833.5
         },
         {
           "date": "2026-08-29",
-          "toman": 86400000,
+          "toman": 529200000,
           "usd": 832.61
         },
         {
           "date": "2026-08-30",
-          "toman": 86200000,
+          "toman": 528300000,
           "usd": 831.72
         },
         {
           "date": "2026-08-31",
-          "toman": 86100000,
+          "toman": 527600000,
           "usd": 830.82
         },
         {
           "date": "2026-09-01",
-          "toman": 86000000,
+          "toman": 527200000,
           "usd": 829.93
         },
         {
           "date": "2026-09-02",
-          "toman": 86000000,
+          "toman": 527000000,
           "usd": 829.05
         },
         {
           "date": "2026-09-03",
-          "toman": 86000000,
+          "toman": 527200000,
           "usd": 828.17
         },
         {
           "date": "2026-09-04",
-          "toman": 86100000,
+          "toman": 527800000,
           "usd": 827.31
         },
         {
           "date": "2026-09-05",
-          "toman": 86200000,
+          "toman": 528700000,
           "usd": 826.46
         },
         {
           "date": "2026-09-06",
-          "toman": 86400000,
+          "toman": 529900000,
           "usd": 825.62
         },
         {
           "date": "2026-09-07",
-          "toman": 86600000,
+          "toman": 531400000,
           "usd": 824.8
         },
         {
           "date": "2026-09-08",
-          "toman": 86900000,
+          "toman": 533200000,
           "usd": 824.0
         },
         {
           "date": "2026-09-09",
-          "toman": 87200000,
+          "toman": 535300000,
           "usd": 823.23
         },
         {
           "date": "2026-09-10",
-          "toman": 87600000,
+          "toman": 537600000,
           "usd": 822.47
         },
         {
           "date": "2026-09-11",
-          "toman": 88000000,
+          "toman": 540100000,
           "usd": 821.75
         },
         {
           "date": "2026-09-12",
-          "toman": 88400000,
+          "toman": 542700000,
           "usd": 821.05
         },
         {
           "date": "2026-09-13",
-          "toman": 88800000,
+          "toman": 545400000,
           "usd": 820.38
         },
         {
           "date": "2026-09-14",
-          "toman": 89300000,
+          "toman": 548100000,
           "usd": 819.75
         },
         {
           "date": "2026-09-15",
-          "toman": 89700000,
+          "toman": 550800000,
           "usd": 819.15
         },
         {
           "date": "2026-09-16",
-          "toman": 90100000,
+          "toman": 553300000,
           "usd": 818.58
         },
         {
           "date": "2026-09-17",
-          "toman": 90500000,
+          "toman": 555800000,
           "usd": 818.06
         },
         {
           "date": "2026-09-18",
-          "toman": 90800000,
+          "toman": 558000000,
           "usd": 817.57
         },
         {
           "date": "2026-09-19",
-          "toman": 91100000,
+          "toman": 560100000,
           "usd": 817.12
         },
         {
           "date": "2026-09-20",
-          "toman": 91400000,
+          "toman": 561900000,
           "usd": 816.71
         },
         {
           "date": "2026-09-21",
-          "toman": 91600000,
+          "toman": 563400000,
           "usd": 816.35
         },
         {
           "date": "2026-09-22",
-          "toman": 91800000,
+          "toman": 564600000,
           "usd": 816.02
         },
         {
           "date": "2026-09-23",
-          "toman": 92000000,
+          "toman": 565600000,
           "usd": 815.75
         },
         {
           "date": "2026-09-24",
-          "toman": 92100000,
+          "toman": 566300000,
           "usd": 815.51
         },
         {
           "date": "2026-09-25",
-          "toman": 92100000,
+          "toman": 566800000,
           "usd": 815.33
         },
         {
           "date": "2026-09-26",
-          "toman": 92200000,
+          "toman": 567100000,
           "usd": 815.19
         },
         {
           "date": "2026-09-27",
-          "toman": 92200000,
+          "toman": 567200000,
           "usd": 815.09
         },
         {
           "date": "2026-09-28",
-          "toman": 92100000,
+          "toman": 567100000,
           "usd": 815.05
         },
         {
           "date": "2026-09-29",
-          "toman": 92100000,
+          "toman": 566900000,
           "usd": 815.05
         },
         {
           "date": "2026-09-30",
-          "toman": 92100000,
+          "toman": 566600000,
           "usd": 815.09
         },
         {
           "date": "2026-10-01",
-          "toman": 92000000,
+          "toman": 566400000,
           "usd": 815.19
         },
         {
           "date": "2026-10-02",
-          "toman": 91900000,
+          "toman": 566100000,
           "usd": 815.33
         },
         {
           "date": "2026-10-03",
-          "toman": 91900000,
+          "toman": 565900000,
           "usd": 815.52
         },
         {
           "date": "2026-10-04",
-          "toman": 91900000,
+          "toman": 565700000,
           "usd": 815.75
         },
         {
           "date": "2026-10-05",
-          "toman": 91800000,
+          "toman": 565700000,
           "usd": 816.03
         },
         {
           "date": "2026-10-06",
-          "toman": 91800000,
+          "toman": 565800000,
           "usd": 816.35
         },
         {
           "date": "2026-10-07",
-          "toman": 91900000,
+          "toman": 566000000,
           "usd": 816.71
         },
         {
           "date": "2026-10-08",
-          "toman": 91900000,
+          "toman": 566400000,
           "usd": 817.12
         },
         {
           "date": "2026-10-09",
-          "toman": 92000000,
+          "toman": 566900000,
           "usd": 817.57
         },
         {
           "date": "2026-10-10",
-          "toman": 92100000,
+          "toman": 567500000,
           "usd": 818.06
         },
         {
           "date": "2026-10-11",
-          "toman": 92200000,
+          "toman": 568200000,
           "usd": 818.59
         },
         {
           "date": "2026-10-12",
-          "toman": 92300000,
+          "toman": 568900000,
           "usd": 819.16
         },
         {
           "date": "2026-10-13",
-          "toman": 92400000,
+          "toman": 569700000,
           "usd": 819.76
         },
         {
           "date": "2026-10-14",
-          "toman": 92500000,
+          "toman": 570500000,
           "usd": 820.39
         },
         {
           "date": "2026-10-15",
-          "toman": 92600000,
+          "toman": 571300000,
           "usd": 821.06
         },
         {
           "date": "2026-10-16",
-          "toman": 92700000,
+          "toman": 571900000,
           "usd": 821.76
         },
         {
           "date": "2026-10-17",
-          "toman": 92800000,
+          "toman": 572400000,
           "usd": 822.48
         },
         {
           "date": "2026-10-18",
-          "toman": 92800000,
+          "toman": 572700000,
           "usd": 823.23
         },
         {
           "date": "2026-10-19",
-          "toman": 92800000,
+          "toman": 572800000,
           "usd": 824.01
         },
         {
           "date": "2026-10-20",
-          "toman": 92800000,
+          "toman": 572600000,
           "usd": 824.81
         },
         {
           "date": "2026-10-21",
-          "toman": 92700000,
+          "toman": 572200000,
           "usd": 825.63
         },
         {
           "date": "2026-10-22",
-          "toman": 92600000,
+          "toman": 571400000,
           "usd": 826.47
         },
         {
           "date": "2026-10-23",
-          "toman": 92400000,
+          "toman": 570400000,
           "usd": 827.32
         },
         {
           "date": "2026-10-24",
-          "toman": 92200000,
+          "toman": 569000000,
           "usd": 828.18
         },
         {
           "date": "2026-10-25",
-          "toman": 91900000,
+          "toman": 567400000,
           "usd": 829.06
         },
         {
           "date": "2026-10-26",
-          "toman": 91600000,
+          "toman": 565500000,
           "usd": 829.94
         },
         {
           "date": "2026-10-27",
-          "toman": 91200000,
+          "toman": 563300000,
           "usd": 830.83
         },
         {
           "date": "2026-10-28",
-          "toman": 90800000,
+          "toman": 560900000,
           "usd": 831.73
         },
         {
           "date": "2026-10-29",
-          "toman": 90400000,
+          "toman": 558300000,
           "usd": 832.62
         },
         {
           "date": "2026-10-30",
-          "toman": 89900000,
+          "toman": 555700000,
           "usd": 833.51
         },
         {
           "date": "2026-10-31",
-          "toman": 89500000,
+          "toman": 552900000,
           "usd": 834.4
         },
         {
           "date": "2026-11-01",
-          "toman": 89000000,
+          "toman": 550200000,
           "usd": 835.28
         },
         {
           "date": "2026-11-02",
-          "toman": 88600000,
+          "toman": 547500000,
           "usd": 836.15
         },
         {
           "date": "2026-11-03",
-          "toman": 88100000,
+          "toman": 544900000,
           "usd": 837.02
         },
         {
           "date": "2026-11-04",
-          "toman": 87700000,
+          "toman": 542400000,
           "usd": 837.86
         },
         {
           "date": "2026-11-05",
-          "toman": 87400000,
+          "toman": 540100000,
           "usd": 838.69
         },
         {
           "date": "2026-11-06",
-          "toman": 87000000,
+          "toman": 538100000,
           "usd": 839.51
         },
         {
           "date": "2026-11-07",
-          "toman": 86700000,
+          "toman": 536400000,
           "usd": 840.3
         },
         {
           "date": "2026-11-08",
-          "toman": 86500000,
+          "toman": 534900000,
           "usd": 841.07
         },
         {
           "date": "2026-11-09",
-          "toman": 86300000,
+          "toman": 533800000,
           "usd": 841.81
         },
         {
           "date": "2026-11-10",
-          "toman": 86100000,
+          "toman": 532900000,
           "usd": 842.53
         },
         {
           "date": "2026-11-11",
-          "toman": 86000000,
+          "toman": 532400000,
           "usd": 843.21
         },
         {
           "date": "2026-11-12",
-          "toman": 86000000,
+          "toman": 532200000,
           "usd": 843.87
         },
         {
           "date": "2026-11-13",
-          "toman": 86000000,
+          "toman": 532200000,
           "usd": 844.49
         },
         {
           "date": "2026-11-14",
-          "toman": 86000000,
+          "toman": 532500000,
           "usd": 845.08
         },
         {
           "date": "2026-11-15",
-          "toman": 86100000,
+          "toman": 533100000,
           "usd": 845.64
         },
         {
           "date": "2026-11-16",
-          "toman": 86200000,
+          "toman": 533800000,
           "usd": 846.15
         },
         {
           "date": "2026-11-17",
-          "toman": 86300000,
+          "toman": 534600000,
           "usd": 846.63
         },
         {
           "date": "2026-11-18",
-          "toman": 86500000,
+          "toman": 535500000,
           "usd": 847.06
         },
         {
           "date": "2026-11-19",
-          "toman": 86600000,
+          "toman": 536500000,
           "usd": 847.46
         },
         {
           "date": "2026-11-20",
-          "toman": 86800000,
+          "toman": 537400000,
           "usd": 847.81
         },
         {
           "date": "2026-11-21",
-          "toman": 86900000,
+          "toman": 538300000,
           "usd": 848.11
         },
         {
           "date": "2026-11-22",
-          "toman": 87000000,
+          "toman": 539200000,
           "usd": 848.38
         },
         {
           "date": "2026-11-23",
-          "toman": 87100000,
+          "toman": 539900000,
           "usd": 848.59
         },
         {
           "date": "2026-11-24",
-          "toman": 87200000,
+          "toman": 540500000,
           "usd": 848.77
         },
         {
           "date": "2026-11-25",
-          "toman": 87300000,
+          "toman": 541000000,
           "usd": 848.89
         },
         {
           "date": "2026-11-26",
-          "toman": 87300000,
+          "toman": 541300000,
           "usd": 848.97
         },
         {
           "date": "2026-11-27",
-          "toman": 87300000,
+          "toman": 541500000,
           "usd": 849.0
         },
         {
           "date": "2026-11-28",
-          "toman": 87300000,
+          "toman": 541600000,
           "usd": 848.98
         },
         {
           "date": "2026-11-29",
-          "toman": 87300000,
+          "toman": 541600000,
           "usd": 848.92
         },
         {
           "date": "2026-11-30",
-          "toman": 87300000,
+          "toman": 541500000,
           "usd": 848.81
         },
         {
           "date": "2026-12-01",
-          "toman": 87300000,
+          "toman": 541300000,
           "usd": 848.65
         },
         {
           "date": "2026-12-02",
-          "toman": 87200000,
+          "toman": 541200000,
           "usd": 848.45
         },
         {
           "date": "2026-12-03",
-          "toman": 87200000,
+          "toman": 541000000,
           "usd": 848.2
         },
         {
           "date": "2026-12-04",
-          "toman": 87200000,
+          "toman": 541000000,
           "usd": 847.91
         },
         {
           "date": "2026-12-05",
-          "toman": 89250000,
+          "toman": 554000000,
           "usd": 849
         }
       ]
@@ -2101,7 +2118,7 @@ window.__VALHALLA_BAZAAR__ = {
       "categoryFa": "گرافیک و قطعات PC",
       "brand": "AMD",
       "salesScore": 98,
-      "image": "",
+      "image": "assets/bazaar/products/ryzen-7-9800x3d.png",
       "summaryFa": "سریع‌ترین پردازندهٔ گیمینگ حال حاضر دنیا با فناوری نسل دوم 3D V-Cache و قابلیت اورکلاک کامل روی سوکت AM5.",
       "specs": [
         [
@@ -2121,40 +2138,55 @@ window.__VALHALLA_BAZAAR__ = {
           "AM5 · DDR5"
         ]
       ],
-      "minPriceToman": 47400000,
-      "maxPriceToman": 48850000,
+      "syncedUsdRate": 299900,
+      "minPriceToman": 108000000,
+      "maxPriceToman": 117300000,
       "usdPrice": 479,
       "aedPrice": 1899,
-      "bestBuyUrl": "https://torob.com/search/?query=9800X3D",
-      "bestStoreName": "فروشندگان ترب",
+      "bestBuyUrl": "https://adorait.com/product/amd-ryzen-7-9800x3d-tray",
+      "bestStoreName": "آدورا ای تی",
       "stores": [
         {
-          "storeName": "فروشندگان ترب",
-          "priceToman": 47400000,
-          "warranty": "فروشندگان معتبر تهران و شهرستان",
+          "storeName": "آدورا ای تی",
+          "priceToman": 108000000,
+          "warranty": "پردازنده ای ام دی Ryzen 7 9800X3D Tray ا AMD Ryzen 7 9800X",
           "inStock": true,
-          "url": "https://torob.com/search/?query=9800X3D"
+          "url": "https://adorait.com/product/amd-ryzen-7-9800x3d-tray"
         },
         {
-          "storeName": "لیون کامپیوتر",
-          "priceToman": 47900000,
-          "warranty": "باکس پلمپ + مهلت تست",
+          "storeName": "آپانا آی تی",
+          "priceToman": 109900000,
+          "warranty": "پردازنده ای ام دی مدل Ryzen 7 9800X3D Tray",
           "inStock": true,
-          "url": "https://www.lioncomputer.com/search?q=9800X3D"
+          "url": "https://apanait.com/product/پردازنده-ای-ام-دی-مدل-ryzen-7-9800x3d-tray/"
         },
         {
-          "storeName": "ایمالز",
-          "priceToman": 48600000,
-          "warranty": "مقایسه هم‌زمان فروشگاه‌ها",
+          "storeName": "گلکسی پیکسل",
+          "priceToman": 110500000,
+          "warranty": "پردازنده کامپیوتر ای ام دی مدل Ryzen 7 9800X3D Tray",
           "inStock": true,
-          "url": "https://emalls.ir/Search.aspx?q=9800X3D"
+          "url": "https://galexypixel.com/پردازنده-کامپیوتر-ای-ام-دی-مدل-ryzen-7-9800x3d-tray/"
         },
         {
-          "storeName": "مقداد آی‌تی",
-          "priceToman": 48850000,
-          "warranty": "گارانتی تعویض",
+          "storeName": "لودینگ پی سی",
+          "priceToman": 111000000,
+          "warranty": "پردازنده ای ام دی مدل Ryzen 7 9800X3D بدون باکس",
           "inStock": true,
-          "url": "https://meghdadit.com/productlist/?q=9800X3D"
+          "url": "https://loadingpc.com/product/پردازنده-ای-ام-دی-مدل-ryzen-7-9800x3d/"
+        },
+        {
+          "storeName": "داستل",
+          "priceToman": 111498000,
+          "warranty": "پردازنده ای ام دی Ryzen 7 9800X3D بدون باکس ا AMD Ryzen 7 ",
+          "inStock": true,
+          "url": "https://www.dostell.com/products/dp-12000/amd-ryzen-7-9800x3d-granite-ridge-am5-4-7ghz-tray-cpu"
+        },
+        {
+          "storeName": "اگزوگیم",
+          "priceToman": 117300000,
+          "warranty": "پردازنده AMD Ryzen 7 9800X3D - Tray · گارانتی اصالت",
+          "inStock": true,
+          "url": "https://exo.ir/product/amd-ryzen-7-9800x3d-tray"
         }
       ],
       "globalStores": [
@@ -2180,902 +2212,902 @@ window.__VALHALLA_BAZAAR__ = {
       "history": [
         {
           "date": "2026-06-09",
-          "toman": 45600000,
+          "toman": 99900000,
           "usd": 469.18
         },
         {
           "date": "2026-06-10",
-          "toman": 45700000,
+          "toman": 100200000,
           "usd": 469.69
         },
         {
           "date": "2026-06-11",
-          "toman": 45800000,
+          "toman": 100400000,
           "usd": 470.19
         },
         {
           "date": "2026-06-12",
-          "toman": 45900000,
+          "toman": 100600000,
           "usd": 470.69
         },
         {
           "date": "2026-06-13",
-          "toman": 46000000,
+          "toman": 100700000,
           "usd": 471.19
         },
         {
           "date": "2026-06-14",
-          "toman": 46000000,
+          "toman": 100800000,
           "usd": 471.68
         },
         {
           "date": "2026-06-15",
-          "toman": 46000000,
+          "toman": 100900000,
           "usd": 472.17
         },
         {
           "date": "2026-06-16",
-          "toman": 46000000,
+          "toman": 101000000,
           "usd": 472.65
         },
         {
           "date": "2026-06-17",
-          "toman": 46000000,
+          "toman": 101000000,
           "usd": 473.12
         },
         {
           "date": "2026-06-18",
-          "toman": 46000000,
+          "toman": 101000000,
           "usd": 473.58
         },
         {
           "date": "2026-06-19",
-          "toman": 46000000,
+          "toman": 101000000,
           "usd": 474.03
         },
         {
           "date": "2026-06-20",
-          "toman": 46000000,
+          "toman": 101000000,
           "usd": 474.46
         },
         {
           "date": "2026-06-21",
-          "toman": 46000000,
+          "toman": 101000000,
           "usd": 474.89
         },
         {
           "date": "2026-06-22",
-          "toman": 46000000,
+          "toman": 101000000,
           "usd": 475.29
         },
         {
           "date": "2026-06-23",
-          "toman": 46000000,
+          "toman": 101100000,
           "usd": 475.68
         },
         {
           "date": "2026-06-24",
-          "toman": 46000000,
+          "toman": 101200000,
           "usd": 476.06
         },
         {
           "date": "2026-06-25",
-          "toman": 46100000,
+          "toman": 101300000,
           "usd": 476.41
         },
         {
           "date": "2026-06-26",
-          "toman": 46100000,
+          "toman": 101400000,
           "usd": 476.75
         },
         {
           "date": "2026-06-27",
-          "toman": 46200000,
+          "toman": 101600000,
           "usd": 477.06
         },
         {
           "date": "2026-06-28",
-          "toman": 46300000,
+          "toman": 101800000,
           "usd": 477.35
         },
         {
           "date": "2026-06-29",
-          "toman": 46400000,
+          "toman": 102100000,
           "usd": 477.63
         },
         {
           "date": "2026-06-30",
-          "toman": 46500000,
+          "toman": 102300000,
           "usd": 477.87
         },
         {
           "date": "2026-07-01",
-          "toman": 46600000,
+          "toman": 102600000,
           "usd": 478.1
         },
         {
           "date": "2026-07-02",
-          "toman": 46700000,
+          "toman": 102800000,
           "usd": 478.3
         },
         {
           "date": "2026-07-03",
-          "toman": 46800000,
+          "toman": 103100000,
           "usd": 478.48
         },
         {
           "date": "2026-07-04",
-          "toman": 46900000,
+          "toman": 103400000,
           "usd": 478.63
         },
         {
           "date": "2026-07-05",
-          "toman": 47000000,
+          "toman": 103600000,
           "usd": 478.76
         },
         {
           "date": "2026-07-06",
-          "toman": 47100000,
+          "toman": 103800000,
           "usd": 478.86
         },
         {
           "date": "2026-07-07",
-          "toman": 47100000,
+          "toman": 103900000,
           "usd": 478.93
         },
         {
           "date": "2026-07-08",
-          "toman": 47200000,
+          "toman": 104100000,
           "usd": 478.98
         },
         {
           "date": "2026-07-09",
-          "toman": 47200000,
+          "toman": 104100000,
           "usd": 479.0
         },
         {
           "date": "2026-07-10",
-          "toman": 47200000,
+          "toman": 104100000,
           "usd": 478.99
         },
         {
           "date": "2026-07-11",
-          "toman": 47100000,
+          "toman": 104100000,
           "usd": 478.96
         },
         {
           "date": "2026-07-12",
-          "toman": 47100000,
+          "toman": 103900000,
           "usd": 478.9
         },
         {
           "date": "2026-07-13",
-          "toman": 47000000,
+          "toman": 103800000,
           "usd": 478.82
         },
         {
           "date": "2026-07-14",
-          "toman": 46900000,
+          "toman": 103500000,
           "usd": 478.71
         },
         {
           "date": "2026-07-15",
-          "toman": 46700000,
+          "toman": 103200000,
           "usd": 478.57
         },
         {
           "date": "2026-07-16",
-          "toman": 46600000,
+          "toman": 102900000,
           "usd": 478.41
         },
         {
           "date": "2026-07-17",
-          "toman": 46400000,
+          "toman": 102500000,
           "usd": 478.22
         },
         {
           "date": "2026-07-18",
-          "toman": 46200000,
+          "toman": 102100000,
           "usd": 478.01
         },
         {
           "date": "2026-07-19",
-          "toman": 46000000,
+          "toman": 101700000,
           "usd": 477.78
         },
         {
           "date": "2026-07-20",
-          "toman": 45800000,
+          "toman": 101300000,
           "usd": 477.52
         },
         {
           "date": "2026-07-21",
-          "toman": 45600000,
+          "toman": 100800000,
           "usd": 477.24
         },
         {
           "date": "2026-07-22",
-          "toman": 45400000,
+          "toman": 100400000,
           "usd": 476.94
         },
         {
           "date": "2026-07-23",
-          "toman": 45200000,
+          "toman": 100000000,
           "usd": 476.61
         },
         {
           "date": "2026-07-24",
-          "toman": 45000000,
+          "toman": 99600000,
           "usd": 476.27
         },
         {
           "date": "2026-07-25",
-          "toman": 44900000,
+          "toman": 99200000,
           "usd": 475.91
         },
         {
           "date": "2026-07-26",
-          "toman": 44700000,
+          "toman": 98900000,
           "usd": 475.53
         },
         {
           "date": "2026-07-27",
-          "toman": 44600000,
+          "toman": 98700000,
           "usd": 475.13
         },
         {
           "date": "2026-07-28",
-          "toman": 44500000,
+          "toman": 98500000,
           "usd": 474.72
         },
         {
           "date": "2026-07-29",
-          "toman": 44400000,
+          "toman": 98400000,
           "usd": 474.29
         },
         {
           "date": "2026-07-30",
-          "toman": 44400000,
+          "toman": 98300000,
           "usd": 473.85
         },
         {
           "date": "2026-07-31",
-          "toman": 44400000,
+          "toman": 98200000,
           "usd": 473.4
         },
         {
           "date": "2026-08-01",
-          "toman": 44400000,
+          "toman": 98300000,
           "usd": 472.93
         },
         {
           "date": "2026-08-02",
-          "toman": 44400000,
+          "toman": 98300000,
           "usd": 472.46
         },
         {
           "date": "2026-08-03",
-          "toman": 44400000,
+          "toman": 98400000,
           "usd": 471.98
         },
         {
           "date": "2026-08-04",
-          "toman": 44500000,
+          "toman": 98600000,
           "usd": 471.49
         },
         {
           "date": "2026-08-05",
-          "toman": 44600000,
+          "toman": 98700000,
           "usd": 470.99
         },
         {
           "date": "2026-08-06",
-          "toman": 44600000,
+          "toman": 98900000,
           "usd": 470.49
         },
         {
           "date": "2026-08-07",
-          "toman": 44700000,
+          "toman": 99100000,
           "usd": 469.99
         },
         {
           "date": "2026-08-08",
-          "toman": 44800000,
+          "toman": 99300000,
           "usd": 469.49
         },
         {
           "date": "2026-08-09",
-          "toman": 44800000,
+          "toman": 99500000,
           "usd": 468.98
         },
         {
           "date": "2026-08-10",
-          "toman": 44900000,
+          "toman": 99700000,
           "usd": 468.48
         },
         {
           "date": "2026-08-11",
-          "toman": 45000000,
+          "toman": 99800000,
           "usd": 467.98
         },
         {
           "date": "2026-08-12",
-          "toman": 45000000,
+          "toman": 99900000,
           "usd": 467.48
         },
         {
           "date": "2026-08-13",
-          "toman": 45000000,
+          "toman": 100000000,
           "usd": 466.99
         },
         {
           "date": "2026-08-14",
-          "toman": 45000000,
+          "toman": 100100000,
           "usd": 466.51
         },
         {
           "date": "2026-08-15",
-          "toman": 45000000,
+          "toman": 100100000,
           "usd": 466.03
         },
         {
           "date": "2026-08-16",
-          "toman": 45000000,
+          "toman": 100100000,
           "usd": 465.57
         },
         {
           "date": "2026-08-17",
-          "toman": 45000000,
+          "toman": 100100000,
           "usd": 465.11
         },
         {
           "date": "2026-08-18",
-          "toman": 45000000,
+          "toman": 100100000,
           "usd": 464.66
         },
         {
           "date": "2026-08-19",
-          "toman": 45000000,
+          "toman": 100000000,
           "usd": 464.23
         },
         {
           "date": "2026-08-20",
-          "toman": 44900000,
+          "toman": 99900000,
           "usd": 463.82
         },
         {
           "date": "2026-08-21",
-          "toman": 44900000,
+          "toman": 99900000,
           "usd": 463.42
         },
         {
           "date": "2026-08-22",
-          "toman": 44900000,
+          "toman": 99900000,
           "usd": 463.03
         },
         {
           "date": "2026-08-23",
-          "toman": 44800000,
+          "toman": 99800000,
           "usd": 462.66
         },
         {
           "date": "2026-08-24",
-          "toman": 44800000,
+          "toman": 99800000,
           "usd": 462.32
         },
         {
           "date": "2026-08-25",
-          "toman": 44800000,
+          "toman": 99900000,
           "usd": 461.99
         },
         {
           "date": "2026-08-26",
-          "toman": 44900000,
+          "toman": 100000000,
           "usd": 461.68
         },
         {
           "date": "2026-08-27",
-          "toman": 44900000,
+          "toman": 100100000,
           "usd": 461.39
         },
         {
           "date": "2026-08-28",
-          "toman": 45000000,
+          "toman": 100300000,
           "usd": 461.13
         },
         {
           "date": "2026-08-29",
-          "toman": 45100000,
+          "toman": 100500000,
           "usd": 460.89
         },
         {
           "date": "2026-08-30",
-          "toman": 45200000,
+          "toman": 100800000,
           "usd": 460.67
         },
         {
           "date": "2026-08-31",
-          "toman": 45300000,
+          "toman": 101100000,
           "usd": 460.48
         },
         {
           "date": "2026-09-01",
-          "toman": 45500000,
+          "toman": 101500000,
           "usd": 460.31
         },
         {
           "date": "2026-09-02",
-          "toman": 45700000,
+          "toman": 102000000,
           "usd": 460.17
         },
         {
           "date": "2026-09-03",
-          "toman": 45900000,
+          "toman": 102400000,
           "usd": 460.05
         },
         {
           "date": "2026-09-04",
-          "toman": 46100000,
+          "toman": 102900000,
           "usd": 459.96
         },
         {
           "date": "2026-09-05",
-          "toman": 46300000,
+          "toman": 103500000,
           "usd": 459.89
         },
         {
           "date": "2026-09-06",
-          "toman": 46500000,
+          "toman": 104000000,
           "usd": 459.85
         },
         {
           "date": "2026-09-07",
-          "toman": 46800000,
+          "toman": 104500000,
           "usd": 459.84
         },
         {
           "date": "2026-09-08",
-          "toman": 47000000,
+          "toman": 105100000,
           "usd": 459.85
         },
         {
           "date": "2026-09-09",
-          "toman": 47200000,
+          "toman": 105600000,
           "usd": 459.89
         },
         {
           "date": "2026-09-10",
-          "toman": 47400000,
+          "toman": 106100000,
           "usd": 459.96
         },
         {
           "date": "2026-09-11",
-          "toman": 47600000,
+          "toman": 106500000,
           "usd": 460.06
         },
         {
           "date": "2026-09-12",
-          "toman": 47700000,
+          "toman": 106900000,
           "usd": 460.17
         },
         {
           "date": "2026-09-13",
-          "toman": 47900000,
+          "toman": 107200000,
           "usd": 460.32
         },
         {
           "date": "2026-09-14",
-          "toman": 48000000,
+          "toman": 107500000,
           "usd": 460.49
         },
         {
           "date": "2026-09-15",
-          "toman": 48100000,
+          "toman": 107700000,
           "usd": 460.68
         },
         {
           "date": "2026-09-16",
-          "toman": 48200000,
+          "toman": 107900000,
           "usd": 460.9
         },
         {
           "date": "2026-09-17",
-          "toman": 48200000,
+          "toman": 108000000,
           "usd": 461.15
         },
         {
           "date": "2026-09-18",
-          "toman": 48200000,
+          "toman": 108000000,
           "usd": 461.41
         },
         {
           "date": "2026-09-19",
-          "toman": 48200000,
+          "toman": 108000000,
           "usd": 461.7
         },
         {
           "date": "2026-09-20",
-          "toman": 48100000,
+          "toman": 108000000,
           "usd": 462.01
         },
         {
           "date": "2026-09-21",
-          "toman": 48100000,
+          "toman": 107800000,
           "usd": 462.34
         },
         {
           "date": "2026-09-22",
-          "toman": 48000000,
+          "toman": 107700000,
           "usd": 462.69
         },
         {
           "date": "2026-09-23",
-          "toman": 47900000,
+          "toman": 107500000,
           "usd": 463.06
         },
         {
           "date": "2026-09-24",
-          "toman": 47800000,
+          "toman": 107300000,
           "usd": 463.44
         },
         {
           "date": "2026-09-25",
-          "toman": 47700000,
+          "toman": 107100000,
           "usd": 463.84
         },
         {
           "date": "2026-09-26",
-          "toman": 47600000,
+          "toman": 106900000,
           "usd": 464.26
         },
         {
           "date": "2026-09-27",
-          "toman": 47500000,
+          "toman": 106800000,
           "usd": 464.69
         },
         {
           "date": "2026-09-28",
-          "toman": 47500000,
+          "toman": 106600000,
           "usd": 465.14
         },
         {
           "date": "2026-09-29",
-          "toman": 47400000,
+          "toman": 106400000,
           "usd": 465.59
         },
         {
           "date": "2026-09-30",
-          "toman": 47300000,
+          "toman": 106300000,
           "usd": 466.06
         },
         {
           "date": "2026-10-01",
-          "toman": 47300000,
+          "toman": 106200000,
           "usd": 466.54
         },
         {
           "date": "2026-10-02",
-          "toman": 47200000,
+          "toman": 106200000,
           "usd": 467.02
         },
         {
           "date": "2026-10-03",
-          "toman": 47200000,
+          "toman": 106100000,
           "usd": 467.52
         },
         {
           "date": "2026-10-04",
-          "toman": 47200000,
+          "toman": 106100000,
           "usd": 468.01
         },
         {
           "date": "2026-10-05",
-          "toman": 47200000,
+          "toman": 106200000,
           "usd": 468.51
         },
         {
           "date": "2026-10-06",
-          "toman": 47200000,
+          "toman": 106200000,
           "usd": 469.02
         },
         {
           "date": "2026-10-07",
-          "toman": 47200000,
+          "toman": 106300000,
           "usd": 469.52
         },
         {
           "date": "2026-10-08",
-          "toman": 47300000,
+          "toman": 106400000,
           "usd": 470.02
         },
         {
           "date": "2026-10-09",
-          "toman": 47300000,
+          "toman": 106500000,
           "usd": 470.53
         },
         {
           "date": "2026-10-10",
-          "toman": 47300000,
+          "toman": 106500000,
           "usd": 471.03
         },
         {
           "date": "2026-10-11",
-          "toman": 47300000,
+          "toman": 106600000,
           "usd": 471.52
         },
         {
           "date": "2026-10-12",
-          "toman": 47300000,
+          "toman": 106600000,
           "usd": 472.01
         },
         {
           "date": "2026-10-13",
-          "toman": 47300000,
+          "toman": 106700000,
           "usd": 472.49
         },
         {
           "date": "2026-10-14",
-          "toman": 47300000,
+          "toman": 106600000,
           "usd": 472.96
         },
         {
           "date": "2026-10-15",
-          "toman": 47300000,
+          "toman": 106600000,
           "usd": 473.43
         },
         {
           "date": "2026-10-16",
-          "toman": 47200000,
+          "toman": 106500000,
           "usd": 473.88
         },
         {
           "date": "2026-10-17",
-          "toman": 47100000,
+          "toman": 106300000,
           "usd": 474.32
         },
         {
           "date": "2026-10-18",
-          "toman": 47000000,
+          "toman": 106100000,
           "usd": 474.75
         },
         {
           "date": "2026-10-19",
-          "toman": 46900000,
+          "toman": 105900000,
           "usd": 475.16
         },
         {
           "date": "2026-10-20",
-          "toman": 46800000,
+          "toman": 105600000,
           "usd": 475.55
         },
         {
           "date": "2026-10-21",
-          "toman": 46600000,
+          "toman": 105200000,
           "usd": 475.93
         },
         {
           "date": "2026-10-22",
-          "toman": 46500000,
+          "toman": 104900000,
           "usd": 476.29
         },
         {
           "date": "2026-10-23",
-          "toman": 46300000,
+          "toman": 104500000,
           "usd": 476.64
         },
         {
           "date": "2026-10-24",
-          "toman": 46100000,
+          "toman": 104100000,
           "usd": 476.96
         },
         {
           "date": "2026-10-25",
-          "toman": 45900000,
+          "toman": 103800000,
           "usd": 477.26
         },
         {
           "date": "2026-10-26",
-          "toman": 45800000,
+          "toman": 103400000,
           "usd": 477.54
         },
         {
           "date": "2026-10-27",
-          "toman": 45600000,
+          "toman": 103000000,
           "usd": 477.79
         },
         {
           "date": "2026-10-28",
-          "toman": 45400000,
+          "toman": 102700000,
           "usd": 478.03
         },
         {
           "date": "2026-10-29",
-          "toman": 45300000,
+          "toman": 102400000,
           "usd": 478.24
         },
         {
           "date": "2026-10-30",
-          "toman": 45200000,
+          "toman": 102200000,
           "usd": 478.42
         },
         {
           "date": "2026-10-31",
-          "toman": 45100000,
+          "toman": 102000000,
           "usd": 478.58
         },
         {
           "date": "2026-11-01",
-          "toman": 45000000,
+          "toman": 101800000,
           "usd": 478.72
         },
         {
           "date": "2026-11-02",
-          "toman": 45000000,
+          "toman": 101800000,
           "usd": 478.83
         },
         {
           "date": "2026-11-03",
-          "toman": 45000000,
+          "toman": 101700000,
           "usd": 478.91
         },
         {
           "date": "2026-11-04",
-          "toman": 45000000,
+          "toman": 101800000,
           "usd": 478.96
         },
         {
           "date": "2026-11-05",
-          "toman": 45000000,
+          "toman": 101900000,
           "usd": 478.99
         },
         {
           "date": "2026-11-06",
-          "toman": 45100000,
+          "toman": 102100000,
           "usd": 479.0
         },
         {
           "date": "2026-11-07",
-          "toman": 45200000,
+          "toman": 102400000,
           "usd": 478.98
         },
         {
           "date": "2026-11-08",
-          "toman": 45300000,
+          "toman": 102600000,
           "usd": 478.93
         },
         {
           "date": "2026-11-09",
-          "toman": 45500000,
+          "toman": 103000000,
           "usd": 478.85
         },
         {
           "date": "2026-11-10",
-          "toman": 45600000,
+          "toman": 103300000,
           "usd": 478.75
         },
         {
           "date": "2026-11-11",
-          "toman": 45800000,
+          "toman": 103700000,
           "usd": 478.62
         },
         {
           "date": "2026-11-12",
-          "toman": 45900000,
+          "toman": 104100000,
           "usd": 478.47
         },
         {
           "date": "2026-11-13",
-          "toman": 46100000,
+          "toman": 104600000,
           "usd": 478.29
         },
         {
           "date": "2026-11-14",
-          "toman": 46300000,
+          "toman": 105000000,
           "usd": 478.09
         },
         {
           "date": "2026-11-15",
-          "toman": 46400000,
+          "toman": 105300000,
           "usd": 477.86
         },
         {
           "date": "2026-11-16",
-          "toman": 46600000,
+          "toman": 105700000,
           "usd": 477.61
         },
         {
           "date": "2026-11-17",
-          "toman": 46700000,
+          "toman": 106100000,
           "usd": 477.34
         },
         {
           "date": "2026-11-18",
-          "toman": 46900000,
+          "toman": 106400000,
           "usd": 477.04
         },
         {
           "date": "2026-11-19",
-          "toman": 47000000,
+          "toman": 106600000,
           "usd": 476.72
         },
         {
           "date": "2026-11-20",
-          "toman": 47100000,
+          "toman": 106900000,
           "usd": 476.39
         },
         {
           "date": "2026-11-21",
-          "toman": 47100000,
+          "toman": 107100000,
           "usd": 476.03
         },
         {
           "date": "2026-11-22",
-          "toman": 47200000,
+          "toman": 107200000,
           "usd": 475.66
         },
         {
           "date": "2026-11-23",
-          "toman": 47200000,
+          "toman": 107300000,
           "usd": 475.27
         },
         {
           "date": "2026-11-24",
-          "toman": 47300000,
+          "toman": 107400000,
           "usd": 474.86
         },
         {
           "date": "2026-11-25",
-          "toman": 47300000,
+          "toman": 107500000,
           "usd": 474.44
         },
         {
           "date": "2026-11-26",
-          "toman": 47300000,
+          "toman": 107600000,
           "usd": 474.0
         },
         {
           "date": "2026-11-27",
-          "toman": 47300000,
+          "toman": 107600000,
           "usd": 473.55
         },
         {
           "date": "2026-11-28",
-          "toman": 47300000,
+          "toman": 107700000,
           "usd": 473.09
         },
         {
           "date": "2026-11-29",
-          "toman": 47300000,
+          "toman": 107700000,
           "usd": 472.62
         },
         {
           "date": "2026-11-30",
-          "toman": 47400000,
+          "toman": 107800000,
           "usd": 472.14
         },
         {
           "date": "2026-12-01",
-          "toman": 47400000,
+          "toman": 107900000,
           "usd": 471.65
         },
         {
           "date": "2026-12-02",
-          "toman": 47400000,
+          "toman": 108000000,
           "usd": 471.16
         },
         {
           "date": "2026-12-03",
-          "toman": 47500000,
+          "toman": 108200000,
           "usd": 470.66
         },
         {
           "date": "2026-12-04",
-          "toman": 47600000,
+          "toman": 108400000,
           "usd": 470.16
         },
         {
           "date": "2026-12-05",
-          "toman": 47400000,
+          "toman": 108000000,
           "usd": 479
         }
       ]
@@ -3088,7 +3120,7 @@ window.__VALHALLA_BAZAAR__ = {
       "categoryFa": "گرافیک و قطعات PC",
       "brand": "Samsung",
       "salesScore": 95,
-      "image": "",
+      "image": "assets/bazaar/products/samsung-990-pro-2tb.png",
       "summaryFa": "حافظه NVMe پرسرعت مناسب سیستم‌های رده‌بالا و پلی‌استیشن ۵ با سرعت خواندن ۷۴۵۰ مگابایت بر ثانیه و کنترلر بهینه.",
       "specs": [
         [
@@ -3108,40 +3140,27 @@ window.__VALHALLA_BAZAAR__ = {
           "PC · Laptop · PS5"
         ]
       ],
-      "minPriceToman": 16150000,
-      "maxPriceToman": 16750000,
+      "syncedUsdRate": 299900,
+      "minPriceToman": 88000000,
+      "maxPriceToman": 132610000,
       "usdPrice": 169,
       "aedPrice": 649,
-      "bestBuyUrl": "https://torob.com/search/?query=Samsung%20990%20Pro%202TB",
-      "bestStoreName": "فروشندگان ترب",
+      "bestBuyUrl": "https://hs-pc.ir/product/374/حافظه-اس-اس-دی-اینترنال-سامسونگ-مدل-990pro-m2-2280-nvme-ظرفیت-2-ترابایت/",
+      "bestStoreName": "هرمیداس",
       "stores": [
         {
-          "storeName": "فروشندگان ترب",
-          "priceToman": 16150000,
-          "warranty": "بهترین قیمت فروشگاه‌های ایران",
+          "storeName": "هرمیداس",
+          "priceToman": 88000000,
+          "warranty": "حافظه اس اس دی اینترنال سامسونگ مدل 990PRO M.2 2280 NVMe ظ",
           "inStock": true,
-          "url": "https://torob.com/search/?query=Samsung%20990%20Pro%202TB"
+          "url": "https://hs-pc.ir/product/374/حافظه-اس-اس-دی-اینترنال-سامسونگ-مدل-990pro-m2-2280-nvme-ظرفیت-2-ترابایت/"
         },
         {
-          "storeName": "لیون کامپیوتر",
-          "priceToman": 16400000,
-          "warranty": "گارانتی اصلی",
+          "storeName": "اگزوگیم",
+          "priceToman": 132610000,
+          "warranty": "حافظه اس اس دی SAMSUNG 990 PRO Heatsink 2TB · گارانتی اصالت",
           "inStock": true,
-          "url": "https://www.lioncomputer.com/search?q=990%20Pro%202TB"
-        },
-        {
-          "storeName": "تکنولایف",
-          "priceToman": 16550000,
-          "warranty": "ضمانت اصالت کالا",
-          "inStock": true,
-          "url": "https://www.technolife.ir/product/list/search?keywords=990%20Pro%202TB"
-        },
-        {
-          "storeName": "دیجی‌کالا",
-          "priceToman": 16750000,
-          "warranty": "گارانتی ۳۶ ماهه آواژنگ/فراسیستم",
-          "inStock": true,
-          "url": "https://www.digikala.com/search/?q=Samsung%20990%20Pro%202TB"
+          "url": "https://exo.ir/product/حافظه-اس-اس-دی-samsung-990-pro-heatsink-2tb"
         }
       ],
       "globalStores": [
@@ -3167,924 +3186,924 @@ window.__VALHALLA_BAZAAR__ = {
       "history": [
         {
           "date": "2026-06-09",
-          "toman": 16100000,
+          "toman": 85300000,
           "usd": 165.62
         },
         {
           "date": "2026-06-10",
-          "toman": 16200000,
+          "toman": 85600000,
           "usd": 165.8
         },
         {
           "date": "2026-06-11",
-          "toman": 16200000,
+          "toman": 85900000,
           "usd": 165.98
         },
         {
           "date": "2026-06-12",
-          "toman": 16300000,
+          "toman": 86100000,
           "usd": 166.15
         },
         {
           "date": "2026-06-13",
-          "toman": 16300000,
+          "toman": 86200000,
           "usd": 166.33
         },
         {
           "date": "2026-06-14",
-          "toman": 16300000,
+          "toman": 86400000,
           "usd": 166.5
         },
         {
           "date": "2026-06-15",
-          "toman": 16300000,
+          "toman": 86500000,
           "usd": 166.67
         },
         {
           "date": "2026-06-16",
-          "toman": 16300000,
+          "toman": 86600000,
           "usd": 166.84
         },
         {
           "date": "2026-06-17",
-          "toman": 16400000,
+          "toman": 86600000,
           "usd": 167.0
         },
         {
           "date": "2026-06-18",
-          "toman": 16400000,
+          "toman": 86700000,
           "usd": 167.16
         },
         {
           "date": "2026-06-19",
-          "toman": 16400000,
+          "toman": 86700000,
           "usd": 167.32
         },
         {
           "date": "2026-06-20",
-          "toman": 16400000,
+          "toman": 86800000,
           "usd": 167.47
         },
         {
           "date": "2026-06-21",
-          "toman": 16400000,
+          "toman": 86800000,
           "usd": 167.62
         },
         {
           "date": "2026-06-22",
-          "toman": 16400000,
+          "toman": 86900000,
           "usd": 167.76
         },
         {
           "date": "2026-06-23",
-          "toman": 16400000,
+          "toman": 86900000,
           "usd": 167.89
         },
         {
           "date": "2026-06-24",
-          "toman": 16400000,
+          "toman": 87000000,
           "usd": 168.02
         },
         {
           "date": "2026-06-25",
-          "toman": 16400000,
+          "toman": 87100000,
           "usd": 168.14
         },
         {
           "date": "2026-06-26",
-          "toman": 16400000,
+          "toman": 87300000,
           "usd": 168.26
         },
         {
           "date": "2026-06-27",
-          "toman": 16500000,
+          "toman": 87400000,
           "usd": 168.36
         },
         {
           "date": "2026-06-28",
-          "toman": 16500000,
+          "toman": 87600000,
           "usd": 168.46
         },
         {
           "date": "2026-06-29",
-          "toman": 16500000,
+          "toman": 87700000,
           "usd": 168.56
         },
         {
           "date": "2026-06-30",
-          "toman": 16600000,
+          "toman": 87900000,
           "usd": 168.64
         },
         {
           "date": "2026-07-01",
-          "toman": 16600000,
+          "toman": 88100000,
           "usd": 168.72
         },
         {
           "date": "2026-07-02",
-          "toman": 16600000,
+          "toman": 88300000,
           "usd": 168.78
         },
         {
           "date": "2026-07-03",
-          "toman": 16700000,
+          "toman": 88500000,
           "usd": 168.84
         },
         {
           "date": "2026-07-04",
-          "toman": 16700000,
+          "toman": 88600000,
           "usd": 168.89
         },
         {
           "date": "2026-07-05",
-          "toman": 16700000,
+          "toman": 88800000,
           "usd": 168.93
         },
         {
           "date": "2026-07-06",
-          "toman": 16700000,
+          "toman": 88900000,
           "usd": 168.96
         },
         {
           "date": "2026-07-07",
-          "toman": 16700000,
+          "toman": 88900000,
           "usd": 168.98
         },
         {
           "date": "2026-07-08",
-          "toman": 16700000,
+          "toman": 89000000,
           "usd": 169.0
         },
         {
           "date": "2026-07-09",
-          "toman": 16700000,
+          "toman": 88900000,
           "usd": 169.0
         },
         {
           "date": "2026-07-10",
-          "toman": 16700000,
+          "toman": 88800000,
           "usd": 168.99
         },
         {
           "date": "2026-07-11",
-          "toman": 16700000,
+          "toman": 88700000,
           "usd": 168.98
         },
         {
           "date": "2026-07-12",
-          "toman": 16600000,
+          "toman": 88500000,
           "usd": 168.95
         },
         {
           "date": "2026-07-13",
-          "toman": 16600000,
+          "toman": 88300000,
           "usd": 168.92
         },
         {
           "date": "2026-07-14",
-          "toman": 16500000,
+          "toman": 88000000,
           "usd": 168.88
         },
         {
           "date": "2026-07-15",
-          "toman": 16500000,
+          "toman": 87700000,
           "usd": 168.82
         },
         {
           "date": "2026-07-16",
-          "toman": 16400000,
+          "toman": 87300000,
           "usd": 168.76
         },
         {
           "date": "2026-07-17",
-          "toman": 16300000,
+          "toman": 86900000,
           "usd": 168.69
         },
         {
           "date": "2026-07-18",
-          "toman": 16200000,
+          "toman": 86400000,
           "usd": 168.61
         },
         {
           "date": "2026-07-19",
-          "toman": 16200000,
+          "toman": 86000000,
           "usd": 168.53
         },
         {
           "date": "2026-07-20",
-          "toman": 16100000,
+          "toman": 85500000,
           "usd": 168.43
         },
         {
           "date": "2026-07-21",
-          "toman": 16000000,
+          "toman": 85100000,
           "usd": 168.33
         },
         {
           "date": "2026-07-22",
-          "toman": 15900000,
+          "toman": 84600000,
           "usd": 168.22
         },
         {
           "date": "2026-07-23",
-          "toman": 15800000,
+          "toman": 84200000,
           "usd": 168.1
         },
         {
           "date": "2026-07-24",
-          "toman": 15700000,
+          "toman": 83800000,
           "usd": 167.98
         },
         {
           "date": "2026-07-25",
-          "toman": 15700000,
+          "toman": 83400000,
           "usd": 167.85
         },
         {
           "date": "2026-07-26",
-          "toman": 15600000,
+          "toman": 83000000,
           "usd": 167.71
         },
         {
           "date": "2026-07-27",
-          "toman": 15500000,
+          "toman": 82800000,
           "usd": 167.57
         },
         {
           "date": "2026-07-28",
-          "toman": 15500000,
+          "toman": 82500000,
           "usd": 167.42
         },
         {
           "date": "2026-07-29",
-          "toman": 15400000,
+          "toman": 82300000,
           "usd": 167.27
         },
         {
           "date": "2026-07-30",
-          "toman": 15400000,
+          "toman": 82100000,
           "usd": 167.11
         },
         {
           "date": "2026-07-31",
-          "toman": 15400000,
+          "toman": 82000000,
           "usd": 166.95
         },
         {
           "date": "2026-08-01",
-          "toman": 15400000,
+          "toman": 82000000,
           "usd": 166.78
         },
         {
           "date": "2026-08-02",
-          "toman": 15400000,
+          "toman": 82000000,
           "usd": 166.61
         },
         {
           "date": "2026-08-03",
-          "toman": 15400000,
+          "toman": 82000000,
           "usd": 166.44
         },
         {
           "date": "2026-08-04",
-          "toman": 15400000,
+          "toman": 82000000,
           "usd": 166.27
         },
         {
           "date": "2026-08-05",
-          "toman": 15400000,
+          "toman": 82100000,
           "usd": 166.09
         },
         {
           "date": "2026-08-06",
-          "toman": 15400000,
+          "toman": 82200000,
           "usd": 165.92
         },
         {
           "date": "2026-08-07",
-          "toman": 15400000,
+          "toman": 82300000,
           "usd": 165.74
         },
         {
           "date": "2026-08-08",
-          "toman": 15400000,
+          "toman": 82400000,
           "usd": 165.56
         },
         {
           "date": "2026-08-09",
-          "toman": 15500000,
+          "toman": 82500000,
           "usd": 165.38
         },
         {
           "date": "2026-08-10",
-          "toman": 15500000,
+          "toman": 82600000,
           "usd": 165.21
         },
         {
           "date": "2026-08-11",
-          "toman": 15500000,
+          "toman": 82700000,
           "usd": 165.03
         },
         {
           "date": "2026-08-12",
-          "toman": 15500000,
+          "toman": 82800000,
           "usd": 164.86
         },
         {
           "date": "2026-08-13",
-          "toman": 15500000,
+          "toman": 82900000,
           "usd": 164.68
         },
         {
           "date": "2026-08-14",
-          "toman": 15500000,
+          "toman": 82900000,
           "usd": 164.51
         },
         {
           "date": "2026-08-15",
-          "toman": 15500000,
+          "toman": 82900000,
           "usd": 164.35
         },
         {
           "date": "2026-08-16",
-          "toman": 15500000,
+          "toman": 82900000,
           "usd": 164.18
         },
         {
           "date": "2026-08-17",
-          "toman": 15500000,
+          "toman": 82900000,
           "usd": 164.03
         },
         {
           "date": "2026-08-18",
-          "toman": 15500000,
+          "toman": 82900000,
           "usd": 163.87
         },
         {
           "date": "2026-08-19",
-          "toman": 15500000,
+          "toman": 82900000,
           "usd": 163.72
         },
         {
           "date": "2026-08-20",
-          "toman": 15500000,
+          "toman": 82800000,
           "usd": 163.58
         },
         {
           "date": "2026-08-21",
-          "toman": 15500000,
+          "toman": 82800000,
           "usd": 163.44
         },
         {
           "date": "2026-08-22",
-          "toman": 15500000,
+          "toman": 82800000,
           "usd": 163.3
         },
         {
           "date": "2026-08-23",
-          "toman": 15500000,
+          "toman": 82800000,
           "usd": 163.18
         },
         {
           "date": "2026-08-24",
-          "toman": 15500000,
+          "toman": 82900000,
           "usd": 163.06
         },
         {
           "date": "2026-08-25",
-          "toman": 15500000,
+          "toman": 83000000,
           "usd": 162.95
         },
         {
           "date": "2026-08-26",
-          "toman": 15500000,
+          "toman": 83100000,
           "usd": 162.84
         },
         {
           "date": "2026-08-27",
-          "toman": 15500000,
+          "toman": 83300000,
           "usd": 162.74
         },
         {
           "date": "2026-08-28",
-          "toman": 15600000,
+          "toman": 83500000,
           "usd": 162.65
         },
         {
           "date": "2026-08-29",
-          "toman": 15600000,
+          "toman": 83700000,
           "usd": 162.57
         },
         {
           "date": "2026-08-30",
-          "toman": 15700000,
+          "toman": 84000000,
           "usd": 162.5
         },
         {
           "date": "2026-08-31",
-          "toman": 15700000,
+          "toman": 84400000,
           "usd": 162.44
         },
         {
           "date": "2026-09-01",
-          "toman": 15800000,
+          "toman": 84800000,
           "usd": 162.38
         },
         {
           "date": "2026-09-02",
-          "toman": 15900000,
+          "toman": 85200000,
           "usd": 162.33
         },
         {
           "date": "2026-09-03",
-          "toman": 16000000,
+          "toman": 85600000,
           "usd": 162.3
         },
         {
           "date": "2026-09-04",
-          "toman": 16000000,
+          "toman": 86100000,
           "usd": 162.27
         },
         {
           "date": "2026-09-05",
-          "toman": 16100000,
+          "toman": 86600000,
           "usd": 162.25
         },
         {
           "date": "2026-09-06",
-          "toman": 16200000,
+          "toman": 87100000,
           "usd": 162.24
         },
         {
           "date": "2026-09-07",
-          "toman": 16300000,
+          "toman": 87600000,
           "usd": 162.24
         },
         {
           "date": "2026-09-08",
-          "toman": 16400000,
+          "toman": 88100000,
           "usd": 162.25
         },
         {
           "date": "2026-09-09",
-          "toman": 16500000,
+          "toman": 88500000,
           "usd": 162.27
         },
         {
           "date": "2026-09-10",
-          "toman": 16600000,
+          "toman": 89000000,
           "usd": 162.3
         },
         {
           "date": "2026-09-11",
-          "toman": 16600000,
+          "toman": 89400000,
           "usd": 162.33
         },
         {
           "date": "2026-09-12",
-          "toman": 16700000,
+          "toman": 89700000,
           "usd": 162.38
         },
         {
           "date": "2026-09-13",
-          "toman": 16700000,
+          "toman": 90000000,
           "usd": 162.44
         },
         {
           "date": "2026-09-14",
-          "toman": 16800000,
+          "toman": 90300000,
           "usd": 162.5
         },
         {
           "date": "2026-09-15",
-          "toman": 16800000,
+          "toman": 90500000,
           "usd": 162.57
         },
         {
           "date": "2026-09-16",
-          "toman": 16800000,
+          "toman": 90600000,
           "usd": 162.65
         },
         {
           "date": "2026-09-17",
-          "toman": 16900000,
+          "toman": 90700000,
           "usd": 162.74
         },
         {
           "date": "2026-09-18",
-          "toman": 16900000,
+          "toman": 90800000,
           "usd": 162.84
         },
         {
           "date": "2026-09-19",
-          "toman": 16900000,
+          "toman": 90700000,
           "usd": 162.95
         },
         {
           "date": "2026-09-20",
-          "toman": 16800000,
+          "toman": 90700000,
           "usd": 163.06
         },
         {
           "date": "2026-09-21",
-          "toman": 16800000,
+          "toman": 90600000,
           "usd": 163.18
         },
         {
           "date": "2026-09-22",
-          "toman": 16800000,
+          "toman": 90400000,
           "usd": 163.3
         },
         {
           "date": "2026-09-23",
-          "toman": 16800000,
+          "toman": 90300000,
           "usd": 163.44
         },
         {
           "date": "2026-09-24",
-          "toman": 16700000,
+          "toman": 90100000,
           "usd": 163.58
         },
         {
           "date": "2026-09-25",
-          "toman": 16700000,
+          "toman": 89900000,
           "usd": 163.72
         },
         {
           "date": "2026-09-26",
-          "toman": 16700000,
+          "toman": 89700000,
           "usd": 163.87
         },
         {
           "date": "2026-09-27",
-          "toman": 16600000,
+          "toman": 89500000,
           "usd": 164.03
         },
         {
           "date": "2026-09-28",
-          "toman": 16600000,
+          "toman": 89300000,
           "usd": 164.18
         },
         {
           "date": "2026-09-29",
-          "toman": 16500000,
+          "toman": 89200000,
           "usd": 164.35
         },
         {
           "date": "2026-09-30",
-          "toman": 16500000,
+          "toman": 89000000,
           "usd": 164.51
         },
         {
           "date": "2026-10-01",
-          "toman": 16500000,
+          "toman": 88900000,
           "usd": 164.68
         },
         {
           "date": "2026-10-02",
-          "toman": 16500000,
+          "toman": 88800000,
           "usd": 164.86
         },
         {
           "date": "2026-10-03",
-          "toman": 16400000,
+          "toman": 88700000,
           "usd": 165.03
         },
         {
           "date": "2026-10-04",
-          "toman": 16400000,
+          "toman": 88600000,
           "usd": 165.21
         },
         {
           "date": "2026-10-05",
-          "toman": 16400000,
+          "toman": 88600000,
           "usd": 165.38
         },
         {
           "date": "2026-10-06",
-          "toman": 16400000,
+          "toman": 88500000,
           "usd": 165.56
         },
         {
           "date": "2026-10-07",
-          "toman": 16400000,
+          "toman": 88500000,
           "usd": 165.74
         },
         {
           "date": "2026-10-08",
-          "toman": 16400000,
+          "toman": 88500000,
           "usd": 165.92
         },
         {
           "date": "2026-10-09",
-          "toman": 16400000,
+          "toman": 88400000,
           "usd": 166.09
         },
         {
           "date": "2026-10-10",
-          "toman": 16400000,
+          "toman": 88400000,
           "usd": 166.27
         },
         {
           "date": "2026-10-11",
-          "toman": 16400000,
+          "toman": 88300000,
           "usd": 166.44
         },
         {
           "date": "2026-10-12",
-          "toman": 16300000,
+          "toman": 88300000,
           "usd": 166.61
         },
         {
           "date": "2026-10-13",
-          "toman": 16300000,
+          "toman": 88200000,
           "usd": 166.78
         },
         {
           "date": "2026-10-14",
-          "toman": 16300000,
+          "toman": 88000000,
           "usd": 166.95
         },
         {
           "date": "2026-10-15",
-          "toman": 16300000,
+          "toman": 87900000,
           "usd": 167.11
         },
         {
           "date": "2026-10-16",
-          "toman": 16200000,
+          "toman": 87700000,
           "usd": 167.27
         },
         {
           "date": "2026-10-17",
-          "toman": 16200000,
+          "toman": 87400000,
           "usd": 167.42
         },
         {
           "date": "2026-10-18",
-          "toman": 16100000,
+          "toman": 87200000,
           "usd": 167.57
         },
         {
           "date": "2026-10-19",
-          "toman": 16100000,
+          "toman": 86900000,
           "usd": 167.71
         },
         {
           "date": "2026-10-20",
-          "toman": 16000000,
+          "toman": 86500000,
           "usd": 167.85
         },
         {
           "date": "2026-10-21",
-          "toman": 15900000,
+          "toman": 86200000,
           "usd": 167.98
         },
         {
           "date": "2026-10-22",
-          "toman": 15900000,
+          "toman": 85800000,
           "usd": 168.1
         },
         {
           "date": "2026-10-23",
-          "toman": 15800000,
+          "toman": 85400000,
           "usd": 168.22
         },
         {
           "date": "2026-10-24",
-          "toman": 15700000,
+          "toman": 85000000,
           "usd": 168.33
         },
         {
           "date": "2026-10-25",
-          "toman": 15600000,
+          "toman": 84600000,
           "usd": 168.43
         },
         {
           "date": "2026-10-26",
-          "toman": 15600000,
+          "toman": 84200000,
           "usd": 168.53
         },
         {
           "date": "2026-10-27",
-          "toman": 15500000,
+          "toman": 83800000,
           "usd": 168.61
         },
         {
           "date": "2026-10-28",
-          "toman": 15400000,
+          "toman": 83500000,
           "usd": 168.69
         },
         {
           "date": "2026-10-29",
-          "toman": 15400000,
+          "toman": 83200000,
           "usd": 168.76
         },
         {
           "date": "2026-10-30",
-          "toman": 15300000,
+          "toman": 83000000,
           "usd": 168.82
         },
         {
           "date": "2026-10-31",
-          "toman": 15300000,
+          "toman": 82800000,
           "usd": 168.88
         },
         {
           "date": "2026-11-01",
-          "toman": 15300000,
+          "toman": 82600000,
           "usd": 168.92
         },
         {
           "date": "2026-11-02",
-          "toman": 15200000,
+          "toman": 82500000,
           "usd": 168.95
         },
         {
           "date": "2026-11-03",
-          "toman": 15200000,
+          "toman": 82500000,
           "usd": 168.98
         },
         {
           "date": "2026-11-04",
-          "toman": 15200000,
+          "toman": 82500000,
           "usd": 168.99
         },
         {
           "date": "2026-11-05",
-          "toman": 15200000,
+          "toman": 82600000,
           "usd": 169.0
         },
         {
           "date": "2026-11-06",
-          "toman": 15300000,
+          "toman": 82700000,
           "usd": 169.0
         },
         {
           "date": "2026-11-07",
-          "toman": 15300000,
+          "toman": 82900000,
           "usd": 168.98
         },
         {
           "date": "2026-11-08",
-          "toman": 15300000,
+          "toman": 83200000,
           "usd": 168.96
         },
         {
           "date": "2026-11-09",
-          "toman": 15400000,
+          "toman": 83400000,
           "usd": 168.93
         },
         {
           "date": "2026-11-10",
-          "toman": 15400000,
+          "toman": 83800000,
           "usd": 168.89
         },
         {
           "date": "2026-11-11",
-          "toman": 15500000,
+          "toman": 84100000,
           "usd": 168.84
         },
         {
           "date": "2026-11-12",
-          "toman": 15600000,
+          "toman": 84400000,
           "usd": 168.78
         },
         {
           "date": "2026-11-13",
-          "toman": 15600000,
+          "toman": 84800000,
           "usd": 168.72
         },
         {
           "date": "2026-11-14",
-          "toman": 15700000,
+          "toman": 85100000,
           "usd": 168.64
         },
         {
           "date": "2026-11-15",
-          "toman": 15700000,
+          "toman": 85500000,
           "usd": 168.56
         },
         {
           "date": "2026-11-16",
-          "toman": 15800000,
+          "toman": 85800000,
           "usd": 168.46
         },
         {
           "date": "2026-11-17",
-          "toman": 15900000,
+          "toman": 86100000,
           "usd": 168.36
         },
         {
           "date": "2026-11-18",
-          "toman": 15900000,
+          "toman": 86400000,
           "usd": 168.26
         },
         {
           "date": "2026-11-19",
-          "toman": 16000000,
+          "toman": 86700000,
           "usd": 168.14
         },
         {
           "date": "2026-11-20",
-          "toman": 16000000,
+          "toman": 86900000,
           "usd": 168.02
         },
         {
           "date": "2026-11-21",
-          "toman": 16000000,
+          "toman": 87200000,
           "usd": 167.89
         },
         {
           "date": "2026-11-22",
-          "toman": 16100000,
+          "toman": 87300000,
           "usd": 167.76
         },
         {
           "date": "2026-11-23",
-          "toman": 16100000,
+          "toman": 87500000,
           "usd": 167.62
         },
         {
           "date": "2026-11-24",
-          "toman": 16100000,
+          "toman": 87600000,
           "usd": 167.47
         },
         {
           "date": "2026-11-25",
-          "toman": 16100000,
+          "toman": 87700000,
           "usd": 167.32
         },
         {
           "date": "2026-11-26",
-          "toman": 16100000,
+          "toman": 87900000,
           "usd": 167.16
         },
         {
           "date": "2026-11-27",
-          "toman": 16200000,
+          "toman": 88000000,
           "usd": 167.0
         },
         {
           "date": "2026-11-28",
-          "toman": 16200000,
+          "toman": 88100000,
           "usd": 166.84
         },
         {
           "date": "2026-11-29",
-          "toman": 16200000,
+          "toman": 88200000,
           "usd": 166.67
         },
         {
           "date": "2026-11-30",
-          "toman": 16200000,
+          "toman": 88300000,
           "usd": 166.5
         },
         {
           "date": "2026-12-01",
-          "toman": 16200000,
+          "toman": 88400000,
           "usd": 166.33
         },
         {
           "date": "2026-12-02",
-          "toman": 16300000,
+          "toman": 88600000,
           "usd": 166.15
         },
         {
           "date": "2026-12-03",
-          "toman": 16300000,
+          "toman": 88800000,
           "usd": 165.98
         },
         {
           "date": "2026-12-04",
-          "toman": 16300000,
+          "toman": 89000000,
           "usd": 165.8
         },
         {
           "date": "2026-12-05",
-          "toman": 16150000,
+          "toman": 88000000,
           "usd": 169
         }
       ]
     },
     {
       "id": "macbook-pro-14-m4",
-      "titleFa": "مک‌بوک پرو ۱۴ اینچ اپل M4 (16GB / 512GB)",
-      "titleEn": "Apple MacBook Pro 14 M4 Chip 16GB 512GB",
+      "titleFa": "مک‌بوک پرو ۱۴ اینچ اپل M4 Pro (24GB / 512GB)",
+      "titleEn": "Apple MacBook Pro 14 M4 Pro Chip 24GB 512GB (MX2H3)",
       "category": "laptop",
       "categoryFa": "لپ‌تاپ و مک‌بوک",
       "brand": "Apple",
       "salesScore": 93,
       "image": "",
-      "summaryFa": "لپ‌تاپ حرفه‌ای اپل مجهز به تراشهٔ قدرتمند M4، رم پایه ۱۶ گیگابایت، نمایشگر Liquid Retina XDR 120Hz و شارژدهی تا ۲۴ ساعت.",
+      "summaryFa": "لپ‌تاپ حرفه‌ای اپل مجهز به تراشهٔ قدرتمند M4 Pro، رم ۲۴ گیگابایت یکپارچه، نمایشگر Liquid Retina XDR 120Hz و شارژدهی تا ۲۲ ساعت.",
       "specs": [
         [
           "پردازنده",
-          "Apple M4 · 10-Core CPU / GPU"
+          "Apple M4 Pro · 12-Core CPU / 16-Core GPU"
         ],
         [
           "حافظه و رم",
-          "16GB Unified · 512GB SSD"
+          "24GB Unified · 512GB SSD"
         ],
         [
           "نمایشگر",
@@ -4092,63 +4111,35 @@ window.__VALHALLA_BAZAAR__ = {
         ],
         [
           "پورت‌ها",
-          "3x Thunderbolt 4 · HDMI · MagSafe"
+          "3x Thunderbolt 5 · HDMI · MagSafe 3"
         ]
       ],
-      "minPriceToman": 145350000,
-      "maxPriceToman": 151650000,
-      "usdPrice": 1549,
-      "aedPrice": 5899,
-      "bestBuyUrl": "https://torob.com/search/?query=MacBook%20Pro%20M4",
-      "bestStoreName": "فروشندگان ترب",
-      "stores": [
-        {
-          "storeName": "فروشندگان ترب",
-          "priceToman": 145350000,
-          "warranty": "کف قیمت بازار اپل ایران",
-          "inStock": true,
-          "url": "https://torob.com/search/?query=MacBook%20Pro%20M4"
-        },
-        {
-          "storeName": "تکنولایف",
-          "priceToman": 147950000,
-          "warranty": "پلمپ اصلی + گارانتی ۱۸ ماهه",
-          "inStock": true,
-          "url": "https://www.technolife.ir/product/list/search?keywords=MacBook%20Pro%20M4"
-        },
-        {
-          "storeName": "مقداد آی‌تی",
-          "priceToman": 148700000,
-          "warranty": "تضمین اصالت LLA / ZAA",
-          "inStock": true,
-          "url": "https://meghdadit.com/productlist/?q=MacBook+Pro+M4"
-        },
-        {
-          "storeName": "دیجی‌کالا",
-          "priceToman": 151650000,
-          "warranty": "گارانتی معتبر شرکتی",
-          "inStock": true,
-          "url": "https://www.digikala.com/search/?q=MacBook%20Pro%20M4"
-        }
-      ],
+      "syncedUsdRate": 299900,
+      "minPriceToman": 0,
+      "maxPriceToman": 0,
+      "usdPrice": 1999,
+      "aedPrice": 7399,
+      "bestBuyUrl": "",
+      "bestStoreName": "",
+      "stores": [],
       "globalStores": [
         {
           "storeName": "Amazon US",
           "currency": "USD",
-          "price": 1549,
-          "url": "https://www.amazon.com/s?k=MacBook+Pro+14+M4+16GB"
+          "price": 1999,
+          "url": "https://www.amazon.com/s?k=MacBook+Pro+14+M4+Pro+24GB"
         },
         {
           "storeName": "Amazon UAE",
           "currency": "AED",
-          "price": 5899,
-          "url": "https://www.amazon.ae/s?k=MacBook+Pro+14+M4+16GB"
+          "price": 7399,
+          "url": "https://www.amazon.ae/s?k=MacBook+Pro+14+M4+Pro+24GB"
         },
         {
           "storeName": "eBay",
           "currency": "USD",
-          "price": 1595.47,
-          "url": "https://www.ebay.com/sch/i.html?_nkw=MacBook+Pro+14+M4+16GB"
+          "price": 2058.97,
+          "url": "https://www.ebay.com/sch/i.html?_nkw=MacBook+Pro+14+M4+Pro+24GB"
         }
       ],
       "history": [
@@ -5062,7 +5053,7 @@ window.__VALHALLA_BAZAAR__ = {
       "categoryFa": "لپ‌تاپ و مک‌بوک",
       "brand": "Apple",
       "salesScore": 97,
-      "image": "",
+      "image": "assets/bazaar/products/macbook-air-13-m4.png",
       "summaryFa": "سبک‌ترین و پرفروش‌ترین اولترابوک اپل با تراشهٔ جدید M4، رم ۱۶ گیگابایت استاندارد، بدنه آلومینیومی بی‌صدا و باتری تمام‌روز.",
       "specs": [
         [
@@ -5082,40 +5073,48 @@ window.__VALHALLA_BAZAAR__ = {
           "1.24 کیلوگرم · بدون فن"
         ]
       ],
-      "minPriceToman": 93850000,
-      "maxPriceToman": 97650000,
+      "syncedUsdRate": 299900,
+      "minPriceToman": 281900000,
+      "maxPriceToman": 483340000,
       "usdPrice": 999,
       "aedPrice": 3899,
-      "bestBuyUrl": "https://torob.com/search/?query=MacBook%20Air%20M4",
-      "bestStoreName": "فروشندگان ترب",
+      "bestBuyUrl": "https://digiplusbushehr.com/product/2449443",
+      "bestStoreName": "دیجی پلاس بوشهر",
       "stores": [
         {
-          "storeName": "فروشندگان ترب",
-          "priceToman": 93850000,
-          "warranty": "استعلام لحظه‌ای بازار",
+          "storeName": "دیجی پلاس بوشهر",
+          "priceToman": 281900000,
+          "warranty": "لپ تاپ 13.6 اینچی اپل مدل MacBook Air MW0Y3 2025 LLA-M4-16",
           "inStock": true,
-          "url": "https://torob.com/search/?query=MacBook%20Air%20M4"
+          "url": "https://digiplusbushehr.com/product/2449443"
         },
         {
-          "storeName": "تکنولایف",
-          "priceToman": 95250000,
-          "warranty": "گارانتی ۱۸ ماهه + پلمپ کارخانه",
+          "storeName": "پرشین سیستم البرز",
+          "priceToman": 350000000,
+          "warranty": "مک بوک ایر MACBOOK AIR M4 RAM 16 GB SSD 256 13.6 INCH",
           "inStock": true,
-          "url": "https://www.technolife.ir/product/list/search?keywords=MacBook%20Air%20M4"
+          "url": "https://persiansystemalborz.ir/مک-بوک-ایر-macbook-air-m4-ram-16-gb-ssd-256-13-6-inch/"
         },
         {
-          "storeName": "ایمالز",
-          "priceToman": 95750000,
-          "warranty": "مقایسه آنلاین فروشندگان",
+          "storeName": "آیفونچی",
+          "priceToman": 365000000,
+          "warranty": "مک‌بوک ایر ۱۳ اینچی اپل مدل MacBook Air M4 MW123 - رنگ مید",
           "inStock": true,
-          "url": "https://emalls.ir/Search.aspx?q=MacBook%20Air%20M4"
+          "url": "https://iphonechi.com/macbook-air/13781-apple-13-macbook-air-m4-midnight-MW123.html"
         },
         {
-          "storeName": "دیجی‌کالا",
-          "priceToman": 97650000,
-          "warranty": "ضمانت اصالت و سلامت",
+          "storeName": "تکنیو",
+          "priceToman": 382200000,
+          "warranty": "لپ تاپ 13 اینچی اپل مدل MacBook Air M4 MC6T4 LLA - 16/256 ",
           "inStock": true,
-          "url": "https://www.digikala.com/search/?q=MacBook%20Air%20M4"
+          "url": "https://technio.ir/product/لپ-تاپ-13-اینچی-اپل-مدل-macbook-air-m4-mc6t4-16-256-sky-blue-2025/"
+        },
+        {
+          "storeName": "ورتکس گیم",
+          "priceToman": 483340000,
+          "warranty": "لپ تاپ 13.6 اینچی اپل مدل MacBook Air MC6T4 2025 LLA-M4-16",
+          "inStock": true,
+          "url": "https://vortex.ir/product-dkp-19142062-لپ-تاپ-136-اینچی-اپل-مدل-macbook-air-mc6t4-2025-lla-m4-16gb-ram-256gb-ssd?search=+&page=38"
         }
       ],
       "globalStores": [
@@ -5141,968 +5140,990 @@ window.__VALHALLA_BAZAAR__ = {
       "history": [
         {
           "date": "2026-06-09",
-          "toman": 89200000,
+          "toman": 259900000,
           "usd": 959.8
         },
         {
           "date": "2026-06-10",
-          "toman": 89400000,
+          "toman": 260400000,
           "usd": 959.54
         },
         {
           "date": "2026-06-11",
-          "toman": 89500000,
+          "toman": 261000000,
           "usd": 959.33
         },
         {
           "date": "2026-06-12",
-          "toman": 89700000,
+          "toman": 261600000,
           "usd": 959.18
         },
         {
           "date": "2026-06-13",
-          "toman": 89900000,
+          "toman": 262300000,
           "usd": 959.08
         },
         {
           "date": "2026-06-14",
-          "toman": 90100000,
+          "toman": 262900000,
           "usd": 959.04
         },
         {
           "date": "2026-06-15",
-          "toman": 90300000,
+          "toman": 263500000,
           "usd": 959.05
         },
         {
           "date": "2026-06-16",
-          "toman": 90500000,
+          "toman": 264100000,
           "usd": 959.12
         },
         {
           "date": "2026-06-17",
-          "toman": 90700000,
+          "toman": 264700000,
           "usd": 959.25
         },
         {
           "date": "2026-06-18",
-          "toman": 90800000,
+          "toman": 265100000,
           "usd": 959.43
         },
         {
           "date": "2026-06-19",
-          "toman": 90900000,
+          "toman": 265500000,
           "usd": 959.66
         },
         {
           "date": "2026-06-20",
-          "toman": 91000000,
+          "toman": 265800000,
           "usd": 959.94
         },
         {
           "date": "2026-06-21",
-          "toman": 91100000,
+          "toman": 266100000,
           "usd": 960.28
         },
         {
           "date": "2026-06-22",
-          "toman": 91100000,
+          "toman": 266300000,
           "usd": 960.67
         },
         {
           "date": "2026-06-23",
-          "toman": 91200000,
+          "toman": 266400000,
           "usd": 961.12
         },
         {
           "date": "2026-06-24",
-          "toman": 91200000,
+          "toman": 266500000,
           "usd": 961.61
         },
         {
           "date": "2026-06-25",
-          "toman": 91200000,
+          "toman": 266600000,
           "usd": 962.15
         },
         {
           "date": "2026-06-26",
-          "toman": 91200000,
+          "toman": 266700000,
           "usd": 962.73
         },
         {
           "date": "2026-06-27",
-          "toman": 91200000,
+          "toman": 266800000,
           "usd": 963.37
         },
         {
           "date": "2026-06-28",
-          "toman": 91300000,
+          "toman": 266900000,
           "usd": 964.04
         },
         {
           "date": "2026-06-29",
-          "toman": 91300000,
+          "toman": 267100000,
           "usd": 964.76
         },
         {
           "date": "2026-06-30",
-          "toman": 91400000,
+          "toman": 267300000,
           "usd": 965.51
         },
         {
           "date": "2026-07-01",
-          "toman": 91500000,
+          "toman": 267700000,
           "usd": 966.31
         },
         {
           "date": "2026-07-02",
-          "toman": 91600000,
+          "toman": 268200000,
           "usd": 967.14
         },
         {
           "date": "2026-07-03",
-          "toman": 91800000,
+          "toman": 268700000,
           "usd": 968.0
         },
         {
           "date": "2026-07-04",
-          "toman": 92000000,
+          "toman": 269400000,
           "usd": 968.89
         },
         {
           "date": "2026-07-05",
-          "toman": 92300000,
+          "toman": 270200000,
           "usd": 969.81
         },
         {
           "date": "2026-07-06",
-          "toman": 92600000,
+          "toman": 271200000,
           "usd": 970.76
         },
         {
           "date": "2026-07-07",
-          "toman": 92900000,
+          "toman": 272200000,
           "usd": 971.73
         },
         {
           "date": "2026-07-08",
-          "toman": 93300000,
+          "toman": 273400000,
           "usd": 972.71
         },
         {
           "date": "2026-07-09",
-          "toman": 93700000,
+          "toman": 274600000,
           "usd": 973.72
         },
         {
           "date": "2026-07-10",
-          "toman": 94100000,
+          "toman": 276000000,
           "usd": 974.74
         },
         {
           "date": "2026-07-11",
-          "toman": 94500000,
+          "toman": 277300000,
           "usd": 975.78
         },
         {
           "date": "2026-07-12",
-          "toman": 95000000,
+          "toman": 278700000,
           "usd": 976.82
         },
         {
           "date": "2026-07-13",
-          "toman": 95400000,
+          "toman": 280000000,
           "usd": 977.87
         },
         {
           "date": "2026-07-14",
-          "toman": 95800000,
+          "toman": 281400000,
           "usd": 978.92
         },
         {
           "date": "2026-07-15",
-          "toman": 96200000,
+          "toman": 282600000,
           "usd": 979.97
         },
         {
           "date": "2026-07-16",
-          "toman": 96600000,
+          "toman": 283800000,
           "usd": 981.02
         },
         {
           "date": "2026-07-17",
-          "toman": 96900000,
+          "toman": 284900000,
           "usd": 982.06
         },
         {
           "date": "2026-07-18",
-          "toman": 97200000,
+          "toman": 285800000,
           "usd": 983.1
         },
         {
           "date": "2026-07-19",
-          "toman": 97500000,
+          "toman": 286500000,
           "usd": 984.12
         },
         {
           "date": "2026-07-20",
-          "toman": 97700000,
+          "toman": 287100000,
           "usd": 985.13
         },
         {
           "date": "2026-07-21",
-          "toman": 97800000,
+          "toman": 287600000,
           "usd": 986.12
         },
         {
           "date": "2026-07-22",
-          "toman": 97900000,
+          "toman": 287800000,
           "usd": 987.1
         },
         {
           "date": "2026-07-23",
-          "toman": 97900000,
+          "toman": 287800000,
           "usd": 988.05
         },
         {
           "date": "2026-07-24",
-          "toman": 97800000,
+          "toman": 287700000,
           "usd": 988.97
         },
         {
           "date": "2026-07-25",
-          "toman": 97700000,
+          "toman": 287400000,
           "usd": 989.87
         },
         {
           "date": "2026-07-26",
-          "toman": 97500000,
+          "toman": 287000000,
           "usd": 990.74
         },
         {
           "date": "2026-07-27",
-          "toman": 97300000,
+          "toman": 286400000,
           "usd": 991.57
         },
         {
           "date": "2026-07-28",
-          "toman": 97100000,
+          "toman": 285800000,
           "usd": 992.37
         },
         {
           "date": "2026-07-29",
-          "toman": 96800000,
+          "toman": 285000000,
           "usd": 993.14
         },
         {
           "date": "2026-07-30",
-          "toman": 96500000,
+          "toman": 284200000,
           "usd": 993.86
         },
         {
           "date": "2026-07-31",
-          "toman": 96200000,
+          "toman": 283300000,
           "usd": 994.54
         },
         {
           "date": "2026-08-01",
-          "toman": 95900000,
+          "toman": 282400000,
           "usd": 995.19
         },
         {
           "date": "2026-08-02",
-          "toman": 95600000,
+          "toman": 281500000,
           "usd": 995.78
         },
         {
           "date": "2026-08-03",
-          "toman": 95300000,
+          "toman": 280700000,
           "usd": 996.33
         },
         {
           "date": "2026-08-04",
-          "toman": 95000000,
+          "toman": 279900000,
           "usd": 996.83
         },
         {
           "date": "2026-08-05",
-          "toman": 94800000,
+          "toman": 279200000,
           "usd": 997.28
         },
         {
           "date": "2026-08-06",
-          "toman": 94500000,
+          "toman": 278500000,
           "usd": 997.68
         },
         {
           "date": "2026-08-07",
-          "toman": 94300000,
+          "toman": 278000000,
           "usd": 998.03
         },
         {
           "date": "2026-08-08",
-          "toman": 94200000,
+          "toman": 277500000,
           "usd": 998.33
         },
         {
           "date": "2026-08-09",
-          "toman": 94000000,
+          "toman": 277100000,
           "usd": 998.57
         },
         {
           "date": "2026-08-10",
-          "toman": 93900000,
+          "toman": 276900000,
           "usd": 998.76
         },
         {
           "date": "2026-08-11",
-          "toman": 93800000,
+          "toman": 276600000,
           "usd": 998.9
         },
         {
           "date": "2026-08-12",
-          "toman": 93800000,
+          "toman": 276500000,
           "usd": 998.98
         },
         {
           "date": "2026-08-13",
-          "toman": 93700000,
+          "toman": 276300000,
           "usd": 999.0
         },
         {
           "date": "2026-08-14",
-          "toman": 93700000,
+          "toman": 276200000,
           "usd": 998.97
         },
         {
           "date": "2026-08-15",
-          "toman": 93600000,
+          "toman": 276200000,
           "usd": 998.88
         },
         {
           "date": "2026-08-16",
-          "toman": 93600000,
+          "toman": 276100000,
           "usd": 998.74
         },
         {
           "date": "2026-08-17",
-          "toman": 93500000,
+          "toman": 275900000,
           "usd": 998.54
         },
         {
           "date": "2026-08-18",
-          "toman": 93400000,
+          "toman": 275700000,
           "usd": 998.29
         },
         {
           "date": "2026-08-19",
-          "toman": 93300000,
+          "toman": 275500000,
           "usd": 997.99
         },
         {
           "date": "2026-08-20",
-          "toman": 93200000,
+          "toman": 275100000,
           "usd": 997.63
         },
         {
           "date": "2026-08-21",
-          "toman": 93000000,
+          "toman": 274700000,
           "usd": 997.22
         },
         {
           "date": "2026-08-22",
-          "toman": 92900000,
+          "toman": 274200000,
           "usd": 996.77
         },
         {
           "date": "2026-08-23",
-          "toman": 92600000,
+          "toman": 273500000,
           "usd": 996.26
         },
         {
           "date": "2026-08-24",
-          "toman": 92400000,
+          "toman": 272800000,
           "usd": 995.7
         },
         {
           "date": "2026-08-25",
-          "toman": 92100000,
+          "toman": 272000000,
           "usd": 995.1
         },
         {
           "date": "2026-08-26",
-          "toman": 91800000,
+          "toman": 271100000,
           "usd": 994.45
         },
         {
           "date": "2026-08-27",
-          "toman": 91500000,
+          "toman": 270200000,
           "usd": 993.76
         },
         {
           "date": "2026-08-28",
-          "toman": 91100000,
+          "toman": 269200000,
           "usd": 993.03
         },
         {
           "date": "2026-08-29",
-          "toman": 90800000,
+          "toman": 268200000,
           "usd": 992.27
         },
         {
           "date": "2026-08-30",
-          "toman": 90400000,
+          "toman": 267200000,
           "usd": 991.46
         },
         {
           "date": "2026-08-31",
-          "toman": 90100000,
+          "toman": 266200000,
           "usd": 990.62
         },
         {
           "date": "2026-09-01",
-          "toman": 89800000,
+          "toman": 265300000,
           "usd": 989.75
         },
         {
           "date": "2026-09-02",
-          "toman": 89500000,
+          "toman": 264500000,
           "usd": 988.85
         },
         {
           "date": "2026-09-03",
-          "toman": 89200000,
+          "toman": 263800000,
           "usd": 987.92
         },
         {
           "date": "2026-09-04",
-          "toman": 89000000,
+          "toman": 263200000,
           "usd": 986.96
         },
         {
           "date": "2026-09-05",
-          "toman": 88900000,
+          "toman": 262800000,
           "usd": 985.99
         },
         {
           "date": "2026-09-06",
-          "toman": 88800000,
+          "toman": 262500000,
           "usd": 984.99
         },
         {
           "date": "2026-09-07",
-          "toman": 88700000,
+          "toman": 262400000,
           "usd": 983.98
         },
         {
           "date": "2026-09-08",
-          "toman": 88700000,
+          "toman": 262500000,
           "usd": 982.95
         },
         {
           "date": "2026-09-09",
-          "toman": 88800000,
+          "toman": 262800000,
           "usd": 981.92
         },
         {
           "date": "2026-09-10",
-          "toman": 88900000,
+          "toman": 263300000,
           "usd": 980.87
         },
         {
           "date": "2026-09-11",
-          "toman": 89100000,
+          "toman": 263900000,
           "usd": 979.82
         },
         {
           "date": "2026-09-12",
-          "toman": 89400000,
+          "toman": 264700000,
           "usd": 978.77
         },
         {
           "date": "2026-09-13",
-          "toman": 89700000,
+          "toman": 265600000,
           "usd": 977.72
         },
         {
           "date": "2026-09-14",
-          "toman": 90000000,
+          "toman": 266700000,
           "usd": 976.67
         },
         {
           "date": "2026-09-15",
-          "toman": 90400000,
+          "toman": 267800000,
           "usd": 975.63
         },
         {
           "date": "2026-09-16",
-          "toman": 90800000,
+          "toman": 269100000,
           "usd": 974.6
         },
         {
           "date": "2026-09-17",
-          "toman": 91200000,
+          "toman": 270300000,
           "usd": 973.58
         },
         {
           "date": "2026-09-18",
-          "toman": 91600000,
+          "toman": 271600000,
           "usd": 972.58
         },
         {
           "date": "2026-09-19",
-          "toman": 92000000,
+          "toman": 272900000,
           "usd": 971.59
         },
         {
           "date": "2026-09-20",
-          "toman": 92400000,
+          "toman": 274100000,
           "usd": 970.63
         },
         {
           "date": "2026-09-21",
-          "toman": 92800000,
+          "toman": 275300000,
           "usd": 969.68
         },
         {
           "date": "2026-09-22",
-          "toman": 93100000,
+          "toman": 276500000,
           "usd": 968.77
         },
         {
           "date": "2026-09-23",
-          "toman": 93500000,
+          "toman": 277500000,
           "usd": 967.88
         },
         {
           "date": "2026-09-24",
-          "toman": 93800000,
+          "toman": 278400000,
           "usd": 967.02
         },
         {
           "date": "2026-09-25",
-          "toman": 94000000,
+          "toman": 279200000,
           "usd": 966.2
         },
         {
           "date": "2026-09-26",
-          "toman": 94200000,
+          "toman": 279900000,
           "usd": 965.41
         },
         {
           "date": "2026-09-27",
-          "toman": 94400000,
+          "toman": 280500000,
           "usd": 964.66
         },
         {
           "date": "2026-09-28",
-          "toman": 94600000,
+          "toman": 281000000,
           "usd": 963.95
         },
         {
           "date": "2026-09-29",
-          "toman": 94700000,
+          "toman": 281300000,
           "usd": 963.28
         },
         {
           "date": "2026-09-30",
-          "toman": 94800000,
+          "toman": 281600000,
           "usd": 962.65
         },
         {
           "date": "2026-10-01",
-          "toman": 94800000,
+          "toman": 281900000,
           "usd": 962.07
         },
         {
           "date": "2026-10-02",
-          "toman": 94900000,
+          "toman": 282100000,
           "usd": 961.54
         },
         {
           "date": "2026-10-03",
-          "toman": 94900000,
+          "toman": 282200000,
           "usd": 961.05
         },
         {
           "date": "2026-10-04",
-          "toman": 94900000,
+          "toman": 282400000,
           "usd": 960.62
         },
         {
           "date": "2026-10-05",
-          "toman": 95000000,
+          "toman": 282500000,
           "usd": 960.23
         },
         {
           "date": "2026-10-06",
-          "toman": 95000000,
+          "toman": 282700000,
           "usd": 959.9
         },
         {
           "date": "2026-10-07",
-          "toman": 95100000,
+          "toman": 282900000,
           "usd": 959.62
         },
         {
           "date": "2026-10-08",
-          "toman": 95200000,
+          "toman": 283200000,
           "usd": 959.4
         },
         {
           "date": "2026-10-09",
-          "toman": 95300000,
+          "toman": 283600000,
           "usd": 959.23
         },
         {
           "date": "2026-10-10",
-          "toman": 95400000,
+          "toman": 284000000,
           "usd": 959.11
         },
         {
           "date": "2026-10-11",
-          "toman": 95600000,
+          "toman": 284500000,
           "usd": 959.05
         },
         {
           "date": "2026-10-12",
-          "toman": 95700000,
+          "toman": 285100000,
           "usd": 959.04
         },
         {
           "date": "2026-10-13",
-          "toman": 95900000,
+          "toman": 285800000,
           "usd": 959.09
         },
         {
           "date": "2026-10-14",
-          "toman": 96200000,
+          "toman": 286500000,
           "usd": 959.2
         },
         {
           "date": "2026-10-15",
-          "toman": 96400000,
+          "toman": 287200000,
           "usd": 959.36
         },
         {
           "date": "2026-10-16",
-          "toman": 96600000,
+          "toman": 288000000,
           "usd": 959.57
         },
         {
           "date": "2026-10-17",
-          "toman": 96900000,
+          "toman": 288800000,
           "usd": 959.84
         },
         {
           "date": "2026-10-18",
-          "toman": 97100000,
+          "toman": 289600000,
           "usd": 960.16
         },
         {
           "date": "2026-10-19",
-          "toman": 97300000,
+          "toman": 290300000,
           "usd": 960.54
         },
         {
           "date": "2026-10-20",
-          "toman": 97500000,
+          "toman": 290900000,
           "usd": 960.96
         },
         {
           "date": "2026-10-21",
-          "toman": 97700000,
+          "toman": 291500000,
           "usd": 961.44
         },
         {
           "date": "2026-10-22",
-          "toman": 97900000,
+          "toman": 291900000,
           "usd": 961.96
         },
         {
           "date": "2026-10-23",
-          "toman": 97900000,
+          "toman": 292200000,
           "usd": 962.53
         },
         {
           "date": "2026-10-24",
-          "toman": 98000000,
+          "toman": 292400000,
           "usd": 963.15
         },
         {
           "date": "2026-10-25",
-          "toman": 98000000,
+          "toman": 292400000,
           "usd": 963.81
         },
         {
           "date": "2026-10-26",
-          "toman": 97900000,
+          "toman": 292200000,
           "usd": 964.51
         },
         {
           "date": "2026-10-27",
-          "toman": 97800000,
+          "toman": 291900000,
           "usd": 965.26
         },
         {
           "date": "2026-10-28",
-          "toman": 97600000,
+          "toman": 291400000,
           "usd": 966.04
         },
         {
           "date": "2026-10-29",
-          "toman": 97300000,
+          "toman": 290700000,
           "usd": 966.86
         },
         {
           "date": "2026-10-30",
-          "toman": 97000000,
+          "toman": 289800000,
           "usd": 967.71
         },
         {
           "date": "2026-10-31",
-          "toman": 96700000,
+          "toman": 288800000,
           "usd": 968.59
         },
         {
           "date": "2026-11-01",
-          "toman": 96300000,
+          "toman": 287700000,
           "usd": 969.5
         },
         {
           "date": "2026-11-02",
-          "toman": 95900000,
+          "toman": 286500000,
           "usd": 970.44
         },
         {
           "date": "2026-11-03",
-          "toman": 95400000,
+          "toman": 285200000,
           "usd": 971.4
         },
         {
           "date": "2026-11-04",
-          "toman": 95000000,
+          "toman": 283900000,
           "usd": 972.38
         },
         {
           "date": "2026-11-05",
-          "toman": 94500000,
+          "toman": 282500000,
           "usd": 973.38
         },
         {
           "date": "2026-11-06",
-          "toman": 94000000,
+          "toman": 281200000,
           "usd": 974.4
         },
         {
           "date": "2026-11-07",
-          "toman": 93600000,
+          "toman": 279900000,
           "usd": 975.43
         },
         {
           "date": "2026-11-08",
-          "toman": 93200000,
+          "toman": 278600000,
           "usd": 976.47
         },
         {
           "date": "2026-11-09",
-          "toman": 92800000,
+          "toman": 277500000,
           "usd": 977.52
         },
         {
           "date": "2026-11-10",
-          "toman": 92400000,
+          "toman": 276400000,
           "usd": 978.57
         },
         {
           "date": "2026-11-11",
-          "toman": 92100000,
+          "toman": 275500000,
           "usd": 979.62
         },
         {
           "date": "2026-11-12",
-          "toman": 91800000,
+          "toman": 274700000,
           "usd": 980.67
         },
         {
           "date": "2026-11-13",
-          "toman": 91600000,
+          "toman": 274100000,
           "usd": 981.71
         },
         {
           "date": "2026-11-14",
-          "toman": 91400000,
+          "toman": 273500000,
           "usd": 982.75
         },
         {
           "date": "2026-11-15",
-          "toman": 91200000,
+          "toman": 273200000,
           "usd": 983.78
         },
         {
           "date": "2026-11-16",
-          "toman": 91100000,
+          "toman": 272900000,
           "usd": 984.79
         },
         {
           "date": "2026-11-17",
-          "toman": 91100000,
+          "toman": 272800000,
           "usd": 985.79
         },
         {
           "date": "2026-11-18",
-          "toman": 91100000,
+          "toman": 272800000,
           "usd": 986.77
         },
         {
           "date": "2026-11-19",
-          "toman": 91100000,
+          "toman": 272800000,
           "usd": 987.73
         },
         {
           "date": "2026-11-20",
-          "toman": 91100000,
+          "toman": 273000000,
           "usd": 988.67
         },
         {
           "date": "2026-11-21",
-          "toman": 91100000,
+          "toman": 273100000,
           "usd": 989.57
         },
         {
           "date": "2026-11-22",
-          "toman": 91200000,
+          "toman": 273300000,
           "usd": 990.45
         },
         {
           "date": "2026-11-23",
-          "toman": 91300000,
+          "toman": 273600000,
           "usd": 991.3
         },
         {
           "date": "2026-11-24",
-          "toman": 91300000,
+          "toman": 273800000,
           "usd": 992.11
         },
         {
           "date": "2026-11-25",
-          "toman": 91300000,
+          "toman": 273900000,
           "usd": 992.89
         },
         {
           "date": "2026-11-26",
-          "toman": 91400000,
+          "toman": 274000000,
           "usd": 993.62
         },
         {
           "date": "2026-11-27",
-          "toman": 91400000,
+          "toman": 274100000,
           "usd": 994.32
         },
         {
           "date": "2026-11-28",
-          "toman": 91400000,
+          "toman": 274100000,
           "usd": 994.98
         },
         {
           "date": "2026-11-29",
-          "toman": 91300000,
+          "toman": 274000000,
           "usd": 995.59
         },
         {
           "date": "2026-11-30",
-          "toman": 91300000,
+          "toman": 273900000,
           "usd": 996.15
         },
         {
           "date": "2026-12-01",
-          "toman": 91200000,
+          "toman": 273700000,
           "usd": 996.67
         },
         {
           "date": "2026-12-02",
-          "toman": 91100000,
+          "toman": 273500000,
           "usd": 997.14
         },
         {
           "date": "2026-12-03",
-          "toman": 91000000,
+          "toman": 273200000,
           "usd": 997.56
         },
         {
           "date": "2026-12-04",
-          "toman": 90900000,
+          "toman": 272900000,
           "usd": 997.92
         },
         {
           "date": "2026-12-05",
-          "toman": 93850000,
+          "toman": 281900000,
           "usd": 999
         }
       ]
     },
     {
       "id": "asus-rog-strix-g16",
-      "titleFa": "لپ‌تاپ گیمینگ ایسوس ROG Strix G16 (i9 / RTX 4070)",
-      "titleEn": "ASUS ROG Strix G16 i9-14900HX RTX 4070",
+      "titleFa": "لپ‌تاپ گیمینگ ایسوس ROG Strix G16 (RTX 4070 / 5070)",
+      "titleEn": "ASUS ROG Strix G16 Gaming Laptop",
       "category": "laptop",
       "categoryFa": "لپ‌تاپ و مک‌بوک",
       "brand": "ASUS",
       "salesScore": 91,
-      "image": "",
-      "summaryFa": "هیولای گیمینگ ایسوس با پردازنده Core i9 نسل ۱۴، گرافیک RTX 4070 با توان ۱۴۰ وات، خنک‌کننده Tri-Fan و پنل 240Hz ROG Nebula.",
+      "image": "assets/bazaar/products/asus-rog-strix-g16.png",
+      "summaryFa": "لپ‌تاپ گیمینگ پرقدرت ایسوس با سری ROG Strix G16، خنک‌کننده سه‌فنه Tri-Fan، گرافیک قدرتمند RTX سری ۴۰/۵۰ و نمایشگر سریع ROG Nebula.",
       "specs": [
         [
           "پردازنده",
-          "Intel Core i9-14900HX · 24 Cores"
+          "Intel Core i9 / Ultra 9 High-TDP"
         ],
         [
           "گرافیک",
-          "RTX 4070 8GB (140W TGP)"
+          "NVIDIA GeForce RTX 4070 / 5070 Ti"
         ],
         [
           "نمایشگر",
-          "16\" QHD+ 240Hz · 100% DCI-P3"
+          "16\" IPS / Nebula 165Hz-240Hz"
         ],
         [
-          "رم و حافظه",
-          "16GB DDR5 · 1TB PCIe 4.0 SSD"
+          "خنک‌کننده",
+          "Tri-Fan + Liquid Metal Conductonaut"
         ]
       ],
-      "minPriceToman": 137350000,
-      "maxPriceToman": 143150000,
+      "syncedUsdRate": 299900,
+      "minPriceToman": 521000000,
+      "maxPriceToman": 924000000,
       "usdPrice": 1699,
       "aedPrice": 6499,
-      "bestBuyUrl": "https://torob.com/search/?query=ROG%20Strix%20G16",
-      "bestStoreName": "فروشندگان ترب",
+      "bestBuyUrl": "https://www.technolife.ir/product-174358/%D9%84%D9%BE%E2%80%8C-%D8%AA%D8%A7%D9%BE-%D8%A7%DB%8C%D8%B3%D9%88%D8%B3-16-%D8%A7%DB%8C%D9%86%DA%86%DB%8C-%D9%85%D8%AF%D9%84-ROG-Strix-G16-G615JMR-i7-14650H",
+      "bestStoreName": "تکنولایف",
       "stores": [
         {
-          "storeName": "فروشندگان ترب",
-          "priceToman": 137350000,
-          "warranty": "مقایسه قیمت فروشگاه‌ها",
-          "inStock": true,
-          "url": "https://torob.com/search/?query=ROG%20Strix%20G16"
-        },
-        {
           "storeName": "تکنولایف",
-          "priceToman": 139000000,
-          "warranty": "گارانتی ۲۴ ماهه سازگار / یکپارچه",
+          "priceToman": 521000000,
+          "warranty": "لپ‌ تاپ ایسوس 16 اینچی مدل ROG Strix G16 G615JMR i7 14650HX 12 · گارانتی رسمی",
           "inStock": true,
-          "url": "https://www.technolife.ir/product/list/search?keywords=ROG%20Strix%20G16"
+          "url": "https://www.technolife.ir/product-174358/%D9%84%D9%BE%E2%80%8C-%D8%AA%D8%A7%D9%BE-%D8%A7%DB%8C%D8%B3%D9%88%D8%B3-16-%D8%A7%DB%8C%D9%86%DA%86%DB%8C-%D9%85%D8%AF%D9%84-ROG-Strix-G16-G615JMR-i7-14650H"
         },
         {
-          "storeName": "مقداد آی‌تی",
-          "priceToman": 140650000,
-          "warranty": "گارانتی معتبر + کیف اورجینال",
+          "storeName": "ایفا تکنو",
+          "priceToman": 690200000,
+          "warranty": "لپ تاپ ایسوس مدل ROG Strix G16 G614FR - R9 9955HX 16GB 1TB",
           "inStock": true,
-          "url": "https://meghdadit.com/productlist/?q=ROG+Strix+G16"
+          "url": "https://ifatechno.com/product/لپ-تاپ-ایسوس-مدل-rog-strix-g16-g614fr-r9-9955hx3d-16gb-1tb-rtx5070-ti-12gb/"
         },
         {
-          "storeName": "دیجی‌کالا",
-          "priceToman": 143150000,
-          "warranty": "گارانتی رسمی شرکتی",
+          "storeName": "سبیت",
+          "priceToman": 704000000,
+          "warranty": "لپ تاپ 16 اینچی گیمینگ راگ استریکس ایسوس مدل ROG Strix G16",
           "inStock": true,
-          "url": "https://www.digikala.com/search/?q=ROG%20Strix%20G16"
+          "url": "https://cebit.ir/product/asus-rog-strix-g16-2025-g614fr-ryzen-9-9955hx-16g-1t-ssd-12g-rtx-5070-ti-wuxga-165hz-rgb-gaming-laptop"
+        },
+        {
+          "storeName": "پردیس استور",
+          "priceToman": 720000000,
+          "warranty": "لپ تاپ گیمینگ ایسوس ROG Strix G16 G614FR-X (2025)",
+          "inStock": true,
+          "url": "https://www.pardisstore.com/product/لپ-تاپ-گیمینگ-ایسوس-rog-strix-g16-g614fr-x-2025/"
+        },
+        {
+          "storeName": "افراشاپ",
+          "priceToman": 720000000,
+          "warranty": "لپ تاپ گیمینگ ایسوس ROG Strix G16 G614FR-X",
+          "inStock": true,
+          "url": "https://afraa.shop/product/afp-92436-rog-strix-g16-g614fr-x-2025/"
+        },
+        {
+          "storeName": "کالا آمد",
+          "priceToman": 730167000,
+          "warranty": "لپ تاپ گیمینگ ۱۶ اینچ ایسوس مدل ROG Strix G16 G614FR Ryzen",
+          "inStock": true,
+          "url": "https://kalaamad.com/product/28072/asus-rog-strix-g16-g614fr-16-inch-gaming-laptop-ryzen-9-1tb-ssd-16gb-ram-rtx-5070-ti"
+        },
+        {
+          "storeName": "اگزوگیم",
+          "priceToman": 924000000,
+          "warranty": "لپ تاپ ASUS ROG Strix G16 (2025) G614PR - MD · گارانتی اصالت",
+          "inStock": true,
+          "url": "https://exo.ir/product/asus-rog-strix-g16-2025-g614pr-md"
         }
       ],
       "globalStores": [
@@ -6110,986 +6131,980 @@ window.__VALHALLA_BAZAAR__ = {
           "storeName": "Amazon US",
           "currency": "USD",
           "price": 1699,
-          "url": "https://www.amazon.com/s?k=ASUS+ROG+Strix+G16+RTX+4070"
+          "url": "https://www.amazon.com/s?k=ASUS+ROG+Strix+G16"
         },
         {
           "storeName": "Amazon UAE",
           "currency": "AED",
           "price": 6499,
-          "url": "https://www.amazon.ae/s?k=ASUS+ROG+Strix+G16+RTX+4070"
+          "url": "https://www.amazon.ae/s?k=ASUS+ROG+Strix+G16"
         },
         {
           "storeName": "eBay",
           "currency": "USD",
           "price": 1749.97,
-          "url": "https://www.ebay.com/sch/i.html?_nkw=ASUS+ROG+Strix+G16+RTX+4070"
+          "url": "https://www.ebay.com/sch/i.html?_nkw=ASUS+ROG+Strix+G16"
         }
       ],
       "history": [
         {
           "date": "2026-06-09",
-          "toman": 135900000,
+          "toman": 497500000,
           "usd": 1684.65
         },
         {
           "date": "2026-06-10",
-          "toman": 135900000,
+          "toman": 497700000,
           "usd": 1686.09
         },
         {
           "date": "2026-06-11",
-          "toman": 135900000,
+          "toman": 497700000,
           "usd": 1687.46
         },
         {
           "date": "2026-06-12",
-          "toman": 135800000,
+          "toman": 497500000,
           "usd": 1688.77
         },
         {
           "date": "2026-06-13",
-          "toman": 135700000,
+          "toman": 497200000,
           "usd": 1690.02
         },
         {
           "date": "2026-06-14",
-          "toman": 135600000,
+          "toman": 496700000,
           "usd": 1691.19
         },
         {
           "date": "2026-06-15",
-          "toman": 135400000,
+          "toman": 496300000,
           "usd": 1692.3
         },
         {
           "date": "2026-06-16",
-          "toman": 135300000,
+          "toman": 495800000,
           "usd": 1693.33
         },
         {
           "date": "2026-06-17",
-          "toman": 135100000,
+          "toman": 495300000,
           "usd": 1694.28
         },
         {
           "date": "2026-06-18",
-          "toman": 135000000,
+          "toman": 494900000,
           "usd": 1695.15
         },
         {
           "date": "2026-06-19",
-          "toman": 134900000,
+          "toman": 494600000,
           "usd": 1695.93
         },
         {
           "date": "2026-06-20",
-          "toman": 134800000,
+          "toman": 494400000,
           "usd": 1696.63
         },
         {
           "date": "2026-06-21",
-          "toman": 134700000,
+          "toman": 494300000,
           "usd": 1697.24
         },
         {
           "date": "2026-06-22",
-          "toman": 134700000,
+          "toman": 494400000,
           "usd": 1697.77
         },
         {
           "date": "2026-06-23",
-          "toman": 134800000,
+          "toman": 494700000,
           "usd": 1698.2
         },
         {
           "date": "2026-06-24",
-          "toman": 134900000,
+          "toman": 495100000,
           "usd": 1698.54
         },
         {
           "date": "2026-06-25",
-          "toman": 135000000,
+          "toman": 495700000,
           "usd": 1698.79
         },
         {
           "date": "2026-06-26",
-          "toman": 135100000,
+          "toman": 496300000,
           "usd": 1698.94
         },
         {
           "date": "2026-06-27",
-          "toman": 135300000,
+          "toman": 497100000,
           "usd": 1699.0
         },
         {
           "date": "2026-06-28",
-          "toman": 135500000,
+          "toman": 498000000,
           "usd": 1698.96
         },
         {
           "date": "2026-06-29",
-          "toman": 135700000,
+          "toman": 498900000,
           "usd": 1698.84
         },
         {
           "date": "2026-06-30",
-          "toman": 135900000,
+          "toman": 499700000,
           "usd": 1698.61
         },
         {
           "date": "2026-07-01",
-          "toman": 136100000,
+          "toman": 500600000,
           "usd": 1698.3
         },
         {
           "date": "2026-07-02",
-          "toman": 136300000,
+          "toman": 501300000,
           "usd": 1697.89
         },
         {
           "date": "2026-07-03",
-          "toman": 136400000,
+          "toman": 501900000,
           "usd": 1697.39
         },
         {
           "date": "2026-07-04",
-          "toman": 136500000,
+          "toman": 502300000,
           "usd": 1696.8
         },
         {
           "date": "2026-07-05",
-          "toman": 136500000,
+          "toman": 502600000,
           "usd": 1696.13
         },
         {
           "date": "2026-07-06",
-          "toman": 136500000,
+          "toman": 502600000,
           "usd": 1695.36
         },
         {
           "date": "2026-07-07",
-          "toman": 136400000,
+          "toman": 502300000,
           "usd": 1694.52
         },
         {
           "date": "2026-07-08",
-          "toman": 136300000,
+          "toman": 501800000,
           "usd": 1693.59
         },
         {
           "date": "2026-07-09",
-          "toman": 136000000,
+          "toman": 501100000,
           "usd": 1692.58
         },
         {
           "date": "2026-07-10",
-          "toman": 135700000,
+          "toman": 500100000,
           "usd": 1691.5
         },
         {
           "date": "2026-07-11",
-          "toman": 135400000,
+          "toman": 498800000,
           "usd": 1690.34
         },
         {
           "date": "2026-07-12",
-          "toman": 135000000,
+          "toman": 497300000,
           "usd": 1689.11
         },
         {
           "date": "2026-07-13",
-          "toman": 134500000,
+          "toman": 495700000,
           "usd": 1687.82
         },
         {
           "date": "2026-07-14",
-          "toman": 134000000,
+          "toman": 493900000,
           "usd": 1686.46
         },
         {
           "date": "2026-07-15",
-          "toman": 133500000,
+          "toman": 492000000,
           "usd": 1685.04
         },
         {
           "date": "2026-07-16",
-          "toman": 133000000,
+          "toman": 490100000,
           "usd": 1683.57
         },
         {
           "date": "2026-07-17",
-          "toman": 132400000,
+          "toman": 488100000,
           "usd": 1682.05
         },
         {
           "date": "2026-07-18",
-          "toman": 131900000,
+          "toman": 486200000,
           "usd": 1680.47
         },
         {
           "date": "2026-07-19",
-          "toman": 131400000,
+          "toman": 484300000,
           "usd": 1678.86
         },
         {
           "date": "2026-07-20",
-          "toman": 130900000,
+          "toman": 482700000,
           "usd": 1677.21
         },
         {
           "date": "2026-07-21",
-          "toman": 130500000,
+          "toman": 481100000,
           "usd": 1675.52
         },
         {
           "date": "2026-07-22",
-          "toman": 130100000,
+          "toman": 479900000,
           "usd": 1673.81
         },
         {
           "date": "2026-07-23",
-          "toman": 129800000,
+          "toman": 478800000,
           "usd": 1672.07
         },
         {
           "date": "2026-07-24",
-          "toman": 129600000,
+          "toman": 478000000,
           "usd": 1670.31
         },
         {
           "date": "2026-07-25",
-          "toman": 129400000,
+          "toman": 477500000,
           "usd": 1668.53
         },
         {
           "date": "2026-07-26",
-          "toman": 129300000,
+          "toman": 477300000,
           "usd": 1666.75
         },
         {
           "date": "2026-07-27",
-          "toman": 129300000,
+          "toman": 477400000,
           "usd": 1664.96
         },
         {
           "date": "2026-07-28",
-          "toman": 129400000,
+          "toman": 477800000,
           "usd": 1663.17
         },
         {
           "date": "2026-07-29",
-          "toman": 129500000,
+          "toman": 478400000,
           "usd": 1661.39
         },
         {
           "date": "2026-07-30",
-          "toman": 129700000,
+          "toman": 479200000,
           "usd": 1659.62
         },
         {
           "date": "2026-07-31",
-          "toman": 129900000,
+          "toman": 480200000,
           "usd": 1657.86
         },
         {
           "date": "2026-08-01",
-          "toman": 130200000,
+          "toman": 481300000,
           "usd": 1656.12
         },
         {
           "date": "2026-08-02",
-          "toman": 130500000,
+          "toman": 482600000,
           "usd": 1654.41
         },
         {
           "date": "2026-08-03",
-          "toman": 130900000,
+          "toman": 483900000,
           "usd": 1652.72
         },
         {
           "date": "2026-08-04",
-          "toman": 131200000,
+          "toman": 485200000,
           "usd": 1651.07
         },
         {
           "date": "2026-08-05",
-          "toman": 131500000,
+          "toman": 486500000,
           "usd": 1649.46
         },
         {
           "date": "2026-08-06",
-          "toman": 131800000,
+          "toman": 487800000,
           "usd": 1647.89
         },
         {
           "date": "2026-08-07",
-          "toman": 132100000,
+          "toman": 488900000,
           "usd": 1646.37
         },
         {
           "date": "2026-08-08",
-          "toman": 132300000,
+          "toman": 490000000,
           "usd": 1644.9
         },
         {
           "date": "2026-08-09",
-          "toman": 132500000,
+          "toman": 490800000,
           "usd": 1643.49
         },
         {
           "date": "2026-08-10",
-          "toman": 132700000,
+          "toman": 491600000,
           "usd": 1642.14
         },
         {
           "date": "2026-08-11",
-          "toman": 132800000,
+          "toman": 492100000,
           "usd": 1640.85
         },
         {
           "date": "2026-08-12",
-          "toman": 132900000,
+          "toman": 492500000,
           "usd": 1639.62
         },
         {
           "date": "2026-08-13",
-          "toman": 132900000,
+          "toman": 492700000,
           "usd": 1638.47
         },
         {
           "date": "2026-08-14",
-          "toman": 132900000,
+          "toman": 492800000,
           "usd": 1637.39
         },
         {
           "date": "2026-08-15",
-          "toman": 132900000,
+          "toman": 492800000,
           "usd": 1636.39
         },
         {
           "date": "2026-08-16",
-          "toman": 132800000,
+          "toman": 492700000,
           "usd": 1635.46
         },
         {
           "date": "2026-08-17",
-          "toman": 132800000,
+          "toman": 492500000,
           "usd": 1634.62
         },
         {
           "date": "2026-08-18",
-          "toman": 132700000,
+          "toman": 492400000,
           "usd": 1633.87
         },
         {
           "date": "2026-08-19",
-          "toman": 132600000,
+          "toman": 492300000,
           "usd": 1633.2
         },
         {
           "date": "2026-08-20",
-          "toman": 132600000,
+          "toman": 492200000,
           "usd": 1632.61
         },
         {
           "date": "2026-08-21",
-          "toman": 132600000,
+          "toman": 492300000,
           "usd": 1632.12
         },
         {
           "date": "2026-08-22",
-          "toman": 132600000,
+          "toman": 492500000,
           "usd": 1631.72
         },
         {
           "date": "2026-08-23",
-          "toman": 132700000,
+          "toman": 492900000,
           "usd": 1631.41
         },
         {
           "date": "2026-08-24",
-          "toman": 132800000,
+          "toman": 493500000,
           "usd": 1631.19
         },
         {
           "date": "2026-08-25",
-          "toman": 133000000,
+          "toman": 494300000,
           "usd": 1631.07
         },
         {
           "date": "2026-08-26",
-          "toman": 133300000,
+          "toman": 495300000,
           "usd": 1631.04
         },
         {
           "date": "2026-08-27",
-          "toman": 133600000,
+          "toman": 496600000,
           "usd": 1631.11
         },
         {
           "date": "2026-08-28",
-          "toman": 133900000,
+          "toman": 498100000,
           "usd": 1631.27
         },
         {
           "date": "2026-08-29",
-          "toman": 134300000,
+          "toman": 499800000,
           "usd": 1631.52
         },
         {
           "date": "2026-08-30",
-          "toman": 134800000,
+          "toman": 501600000,
           "usd": 1631.87
         },
         {
           "date": "2026-08-31",
-          "toman": 135300000,
+          "toman": 503600000,
           "usd": 1632.31
         },
         {
           "date": "2026-09-01",
-          "toman": 135800000,
+          "toman": 505700000,
           "usd": 1632.83
         },
         {
           "date": "2026-09-02",
-          "toman": 136400000,
+          "toman": 507900000,
           "usd": 1633.45
         },
         {
           "date": "2026-09-03",
-          "toman": 136900000,
+          "toman": 510100000,
           "usd": 1634.16
         },
         {
           "date": "2026-09-04",
-          "toman": 137500000,
+          "toman": 512200000,
           "usd": 1634.95
         },
         {
           "date": "2026-09-05",
-          "toman": 138000000,
+          "toman": 514300000,
           "usd": 1635.82
         },
         {
           "date": "2026-09-06",
-          "toman": 138500000,
+          "toman": 516300000,
           "usd": 1636.78
         },
         {
           "date": "2026-09-07",
-          "toman": 138900000,
+          "toman": 518000000,
           "usd": 1637.81
         },
         {
           "date": "2026-09-08",
-          "toman": 139300000,
+          "toman": 519600000,
           "usd": 1638.92
         },
         {
           "date": "2026-09-09",
-          "toman": 139600000,
+          "toman": 520900000,
           "usd": 1640.1
         },
         {
           "date": "2026-09-10",
-          "toman": 139900000,
+          "toman": 522000000,
           "usd": 1641.35
         },
         {
           "date": "2026-09-11",
-          "toman": 140100000,
+          "toman": 522700000,
           "usd": 1642.67
         },
         {
           "date": "2026-09-12",
-          "toman": 140100000,
+          "toman": 523200000,
           "usd": 1644.05
         },
         {
           "date": "2026-09-13",
-          "toman": 140200000,
+          "toman": 523300000,
           "usd": 1645.48
         },
         {
           "date": "2026-09-14",
-          "toman": 140100000,
+          "toman": 523200000,
           "usd": 1646.97
         },
         {
           "date": "2026-09-15",
-          "toman": 140000000,
+          "toman": 522800000,
           "usd": 1648.51
         },
         {
           "date": "2026-09-16",
-          "toman": 139800000,
+          "toman": 522100000,
           "usd": 1650.1
         },
         {
           "date": "2026-09-17",
-          "toman": 139500000,
+          "toman": 521200000,
           "usd": 1651.73
         },
         {
           "date": "2026-09-18",
-          "toman": 139200000,
+          "toman": 520100000,
           "usd": 1653.39
         },
         {
           "date": "2026-09-19",
-          "toman": 138800000,
+          "toman": 518900000,
           "usd": 1655.09
         },
         {
           "date": "2026-09-20",
-          "toman": 138500000,
+          "toman": 517600000,
           "usd": 1656.81
         },
         {
           "date": "2026-09-21",
-          "toman": 138100000,
+          "toman": 516300000,
           "usd": 1658.56
         },
         {
           "date": "2026-09-22",
-          "toman": 137700000,
+          "toman": 514900000,
           "usd": 1660.32
         },
         {
           "date": "2026-09-23",
-          "toman": 137300000,
+          "toman": 513600000,
           "usd": 1662.1
         },
         {
           "date": "2026-09-24",
-          "toman": 137000000,
+          "toman": 512300000,
           "usd": 1663.89
         },
         {
           "date": "2026-09-25",
-          "toman": 136600000,
+          "toman": 511200000,
           "usd": 1665.67
         },
         {
           "date": "2026-09-26",
-          "toman": 136400000,
+          "toman": 510200000,
           "usd": 1667.46
         },
         {
           "date": "2026-09-27",
-          "toman": 136100000,
+          "toman": 509400000,
           "usd": 1669.24
         },
         {
           "date": "2026-09-28",
-          "toman": 135900000,
+          "toman": 508800000,
           "usd": 1671.01
         },
         {
           "date": "2026-09-29",
-          "toman": 135800000,
+          "toman": 508400000,
           "usd": 1672.76
         },
         {
           "date": "2026-09-30",
-          "toman": 135700000,
+          "toman": 508100000,
           "usd": 1674.49
         },
         {
           "date": "2026-10-01",
-          "toman": 135700000,
+          "toman": 508000000,
           "usd": 1676.2
         },
         {
           "date": "2026-10-02",
-          "toman": 135700000,
+          "toman": 508100000,
           "usd": 1677.87
         },
         {
           "date": "2026-10-03",
-          "toman": 135700000,
+          "toman": 508300000,
           "usd": 1679.51
         },
         {
           "date": "2026-10-04",
-          "toman": 135700000,
+          "toman": 508700000,
           "usd": 1681.11
         },
         {
           "date": "2026-10-05",
-          "toman": 135800000,
+          "toman": 509100000,
           "usd": 1682.66
         },
         {
           "date": "2026-10-06",
-          "toman": 135900000,
+          "toman": 509500000,
           "usd": 1684.16
         },
         {
           "date": "2026-10-07",
-          "toman": 136000000,
+          "toman": 509900000,
           "usd": 1685.61
         },
         {
           "date": "2026-10-08",
-          "toman": 136100000,
+          "toman": 510300000,
           "usd": 1687.01
         },
         {
           "date": "2026-10-09",
-          "toman": 136100000,
+          "toman": 510500000,
           "usd": 1688.34
         },
         {
           "date": "2026-10-10",
-          "toman": 136100000,
+          "toman": 510700000,
           "usd": 1689.61
         },
         {
           "date": "2026-10-11",
-          "toman": 136100000,
+          "toman": 510700000,
           "usd": 1690.81
         },
         {
           "date": "2026-10-12",
-          "toman": 136000000,
+          "toman": 510500000,
           "usd": 1691.94
         },
         {
           "date": "2026-10-13",
-          "toman": 135900000,
+          "toman": 510200000,
           "usd": 1692.99
         },
         {
           "date": "2026-10-14",
-          "toman": 135700000,
+          "toman": 509700000,
           "usd": 1693.97
         },
         {
           "date": "2026-10-15",
-          "toman": 135500000,
+          "toman": 508900000,
           "usd": 1694.87
         },
         {
           "date": "2026-10-16",
-          "toman": 135200000,
+          "toman": 508000000,
           "usd": 1695.68
         },
         {
           "date": "2026-10-17",
-          "toman": 134900000,
+          "toman": 506900000,
           "usd": 1696.41
         },
         {
           "date": "2026-10-18",
-          "toman": 134600000,
+          "toman": 505700000,
           "usd": 1697.05
         },
         {
           "date": "2026-10-19",
-          "toman": 134200000,
+          "toman": 504300000,
           "usd": 1697.6
         },
         {
           "date": "2026-10-20",
-          "toman": 133800000,
+          "toman": 502900000,
           "usd": 1698.06
         },
         {
           "date": "2026-10-21",
-          "toman": 133400000,
+          "toman": 501500000,
           "usd": 1698.44
         },
         {
           "date": "2026-10-22",
-          "toman": 133000000,
+          "toman": 500000000,
           "usd": 1698.71
         },
         {
           "date": "2026-10-23",
-          "toman": 132600000,
+          "toman": 498600000,
           "usd": 1698.9
         },
         {
           "date": "2026-10-24",
-          "toman": 132200000,
+          "toman": 497400000,
           "usd": 1698.99
         },
         {
           "date": "2026-10-25",
-          "toman": 131900000,
+          "toman": 496300000,
           "usd": 1698.99
         },
         {
           "date": "2026-10-26",
-          "toman": 131600000,
+          "toman": 495300000,
           "usd": 1698.89
         },
         {
           "date": "2026-10-27",
-          "toman": 131400000,
+          "toman": 494600000,
           "usd": 1698.7
         },
         {
           "date": "2026-10-28",
-          "toman": 131300000,
+          "toman": 494200000,
           "usd": 1698.41
         },
         {
           "date": "2026-10-29",
-          "toman": 131200000,
+          "toman": 494100000,
           "usd": 1698.04
         },
         {
           "date": "2026-10-30",
-          "toman": 131200000,
+          "toman": 494200000,
           "usd": 1697.57
         },
         {
           "date": "2026-10-31",
-          "toman": 131300000,
+          "toman": 494700000,
           "usd": 1697.01
         },
         {
           "date": "2026-11-01",
-          "toman": 131500000,
+          "toman": 495400000,
           "usd": 1696.36
         },
         {
           "date": "2026-11-02",
-          "toman": 131800000,
+          "toman": 496500000,
           "usd": 1695.63
         },
         {
           "date": "2026-11-03",
-          "toman": 132100000,
+          "toman": 497800000,
           "usd": 1694.81
         },
         {
           "date": "2026-11-04",
-          "toman": 132500000,
+          "toman": 499300000,
           "usd": 1693.91
         },
         {
           "date": "2026-11-05",
-          "toman": 132900000,
+          "toman": 501100000,
           "usd": 1692.93
         },
         {
           "date": "2026-11-06",
-          "toman": 133400000,
+          "toman": 503000000,
           "usd": 1691.87
         },
         {
           "date": "2026-11-07",
-          "toman": 133900000,
+          "toman": 505000000,
           "usd": 1690.73
         },
         {
           "date": "2026-11-08",
-          "toman": 134400000,
+          "toman": 507100000,
           "usd": 1689.53
         },
         {
           "date": "2026-11-09",
-          "toman": 134900000,
+          "toman": 509300000,
           "usd": 1688.26
         },
         {
           "date": "2026-11-10",
-          "toman": 135500000,
+          "toman": 511400000,
           "usd": 1686.92
         },
         {
           "date": "2026-11-11",
-          "toman": 136000000,
+          "toman": 513400000,
           "usd": 1685.52
         },
         {
           "date": "2026-11-12",
-          "toman": 136500000,
+          "toman": 515300000,
           "usd": 1684.07
         },
         {
           "date": "2026-11-13",
-          "toman": 136900000,
+          "toman": 517100000,
           "usd": 1682.56
         },
         {
           "date": "2026-11-14",
-          "toman": 137300000,
+          "toman": 518700000,
           "usd": 1681.0
         },
         {
           "date": "2026-11-15",
-          "toman": 137600000,
+          "toman": 520100000,
           "usd": 1679.4
         },
         {
           "date": "2026-11-16",
-          "toman": 137900000,
+          "toman": 521300000,
           "usd": 1677.76
         },
         {
           "date": "2026-11-17",
-          "toman": 138200000,
+          "toman": 522200000,
           "usd": 1676.09
         },
         {
           "date": "2026-11-18",
-          "toman": 138300000,
+          "toman": 523000000,
           "usd": 1674.38
         },
         {
           "date": "2026-11-19",
-          "toman": 138400000,
+          "toman": 523500000,
           "usd": 1672.65
         },
         {
           "date": "2026-11-20",
-          "toman": 138500000,
+          "toman": 523900000,
           "usd": 1670.9
         },
         {
           "date": "2026-11-21",
-          "toman": 138500000,
+          "toman": 524100000,
           "usd": 1669.13
         },
         {
           "date": "2026-11-22",
-          "toman": 138500000,
+          "toman": 524100000,
           "usd": 1667.35
         },
         {
           "date": "2026-11-23",
-          "toman": 138500000,
+          "toman": 524100000,
           "usd": 1665.56
         },
         {
           "date": "2026-11-24",
-          "toman": 138400000,
+          "toman": 524000000,
           "usd": 1663.77
         },
         {
           "date": "2026-11-25",
-          "toman": 138400000,
+          "toman": 523900000,
           "usd": 1661.98
         },
         {
           "date": "2026-11-26",
-          "toman": 138300000,
+          "toman": 523800000,
           "usd": 1660.21
         },
         {
           "date": "2026-11-27",
-          "toman": 138300000,
+          "toman": 523800000,
           "usd": 1658.44
         },
         {
           "date": "2026-11-28",
-          "toman": 138300000,
+          "toman": 523900000,
           "usd": 1656.7
         },
         {
           "date": "2026-11-29",
-          "toman": 138300000,
+          "toman": 524100000,
           "usd": 1654.98
         },
         {
           "date": "2026-11-30",
-          "toman": 138400000,
+          "toman": 524400000,
           "usd": 1653.28
         },
         {
           "date": "2026-12-01",
-          "toman": 138500000,
+          "toman": 524900000,
           "usd": 1651.62
         },
         {
           "date": "2026-12-02",
-          "toman": 138600000,
+          "toman": 525600000,
           "usd": 1649.99
         },
         {
           "date": "2026-12-03",
-          "toman": 138800000,
+          "toman": 526400000,
           "usd": 1648.41
         },
         {
           "date": "2026-12-04",
-          "toman": 139100000,
+          "toman": 527400000,
           "usd": 1646.87
         },
         {
           "date": "2026-12-05",
-          "toman": 137350000,
+          "toman": 521000000,
           "usd": 1699
         }
       ]
     },
     {
       "id": "lenovo-legion-pro-5",
-      "titleFa": "لپ‌تاپ گیمینگ لنوو Legion Pro 5 (32GB / RTX 4070)",
-      "titleEn": "Lenovo Legion Pro 5 16 RTX 4070 32GB 1TB",
+      "titleFa": "لپ‌تاپ گیمینگ لنوو Legion Pro 5 / Legion 5",
+      "titleEn": "Lenovo Legion Pro 5 Gaming Laptop RTX",
       "category": "laptop",
       "categoryFa": "لپ‌تاپ و مک‌بوک",
       "brand": "Lenovo",
       "salesScore": 90,
-      "image": "",
-      "summaryFa": "ترکیب مهندسی حرارتی Legion ColdFront، ۳۲ گیگابایت رم DDR5 و کارت گرافیک RTX 4070؛ گزینه‌ای ایده‌آل برای گیمینگ و پروژه‌های ۳بعدی.",
+      "image": "assets/bazaar/products/lenovo-legion-pro-5.png",
+      "summaryFa": "ترکیب مهندسی حرارتی Legion ColdFront، رم DDR5 پرسرعت و گرافیک RTX سری ۴۰/۵۰؛ گزینه‌ای ایده‌آل برای گیمینگ سنگین و رندرینگ ۳بعدی.",
       "specs": [
         [
           "گرافیک",
-          "RTX 4070 8GB · MUX Switch"
+          "NVIDIA GeForce RTX · MUX Switch"
         ],
         [
           "رم و SSD",
-          "32GB DDR5 · 1TB NVMe"
+          "16GB-32GB DDR5 · 1TB NVMe"
         ],
         [
           "نمایشگر",
-          "16\" WQXGA 240Hz 500 nits"
+          "16\" WQXGA 165Hz-240Hz"
         ],
         [
           "کیبورد",
           "TrueStrike 4-Zone RGB"
         ]
       ],
-      "minPriceToman": 121300000,
-      "maxPriceToman": 124950000,
+      "syncedUsdRate": 299900,
+      "minPriceToman": 423000000,
+      "maxPriceToman": 1008000000,
       "usdPrice": 1499,
       "aedPrice": 5699,
-      "bestBuyUrl": "https://torob.com/search/?query=Legion%20Pro%205",
-      "bestStoreName": "فروشندگان ترب",
+      "bestBuyUrl": "https://www.technolife.ir/product-619098/%D9%84%D9%BE-%D8%AA%D8%A7%D9%BE-%D9%84%D9%86%D9%88%D9%88-15.3-%D8%A7%DB%8C%D9%86%DA%86%DB%8C-%D9%85%D8%AF%D9%84-Legion-5-i7-13650HX-16GB-1TB-RT",
+      "bestStoreName": "تکنولایف",
       "stores": [
         {
-          "storeName": "فروشندگان ترب",
-          "priceToman": 121300000,
-          "warranty": "استعلام کمترین قیمت",
-          "inStock": true,
-          "url": "https://torob.com/search/?query=Legion%20Pro%205"
-        },
-        {
-          "storeName": "مقداد آی‌تی",
-          "priceToman": 122500000,
-          "warranty": "گارانتی رسمی ۲۴ ماهه",
-          "inStock": true,
-          "url": "https://meghdadit.com/productlist/?q=Legion+Pro+5"
-        },
-        {
           "storeName": "تکنولایف",
-          "priceToman": 124350000,
-          "warranty": "ضمانت اصالت و گارانتی طلایی",
+          "priceToman": 423000000,
+          "warranty": "لپ تاپ لنوو 15.3 اینچی مدل Legion 5 i7 13650HX 16GB 1TB RTX 50 · گارانتی رسمی",
           "inStock": true,
-          "url": "https://www.technolife.ir/product/list/search?keywords=Legion%20Pro%205"
+          "url": "https://www.technolife.ir/product-619098/%D9%84%D9%BE-%D8%AA%D8%A7%D9%BE-%D9%84%D9%86%D9%88%D9%88-15.3-%D8%A7%DB%8C%D9%86%DA%86%DB%8C-%D9%85%D8%AF%D9%84-Legion-5-i7-13650HX-16GB-1TB-RT"
         },
         {
-          "storeName": "لیون کامپیوتر",
-          "priceToman": 124950000,
-          "warranty": "تضمین سلامت و گارانتی",
+          "storeName": "نگارسیستم لامرد",
+          "priceToman": 850000000,
+          "warranty": "LENOVO LEGION Pro 5 16IAX10 - Core Ultra 9 275HX - 32GB (O",
           "inStock": true,
-          "url": "https://www.lioncomputer.com/search?q=Legion%20Pro%205"
+          "url": "https://negar-system.com/lenovo-legion-pro-5-16iax10-core-ultra-9-275hx-rtx5070-8gb-32gb-ddr5-5600mhz-1tb-ssd-oled-165hz-16-inch-laptop/"
+        },
+        {
+          "storeName": "اگزوگیم",
+          "priceToman": 1008000000,
+          "warranty": "لپ تاپ Lenovo Legion Pro 7 (2025) 16IAX10H - XB · گارانتی اصالت",
+          "inStock": true,
+          "url": "https://exo.ir/product/lenovo-legion-pro-7-2025-16iax10h-xb"
         }
       ],
       "globalStores": [
@@ -7115,915 +7130,915 @@ window.__VALHALLA_BAZAAR__ = {
       "history": [
         {
           "date": "2026-06-09",
-          "toman": 115100000,
+          "toman": 386300000,
           "usd": 1469.39
         },
         {
           "date": "2026-06-10",
-          "toman": 114700000,
+          "toman": 385000000,
           "usd": 1467.81
         },
         {
           "date": "2026-06-11",
-          "toman": 114400000,
+          "toman": 384000000,
           "usd": 1466.24
         },
         {
           "date": "2026-06-12",
-          "toman": 114100000,
+          "toman": 383100000,
           "usd": 1464.67
         },
         {
           "date": "2026-06-13",
-          "toman": 113900000,
+          "toman": 382400000,
           "usd": 1463.11
         },
         {
           "date": "2026-06-14",
-          "toman": 113700000,
+          "toman": 381900000,
           "usd": 1461.58
         },
         {
           "date": "2026-06-15",
-          "toman": 113600000,
+          "toman": 381500000,
           "usd": 1460.06
         },
         {
           "date": "2026-06-16",
-          "toman": 113500000,
+          "toman": 381300000,
           "usd": 1458.56
         },
         {
           "date": "2026-06-17",
-          "toman": 113400000,
+          "toman": 381100000,
           "usd": 1457.1
         },
         {
           "date": "2026-06-18",
-          "toman": 113400000,
+          "toman": 381100000,
           "usd": 1455.67
         },
         {
           "date": "2026-06-19",
-          "toman": 113300000,
+          "toman": 381000000,
           "usd": 1454.27
         },
         {
           "date": "2026-06-20",
-          "toman": 113300000,
+          "toman": 381000000,
           "usd": 1452.92
         },
         {
           "date": "2026-06-21",
-          "toman": 113300000,
+          "toman": 380900000,
           "usd": 1451.61
         },
         {
           "date": "2026-06-22",
-          "toman": 113200000,
+          "toman": 380900000,
           "usd": 1450.35
         },
         {
           "date": "2026-06-23",
-          "toman": 113100000,
+          "toman": 380700000,
           "usd": 1449.14
         },
         {
           "date": "2026-06-24",
-          "toman": 113100000,
+          "toman": 380500000,
           "usd": 1447.99
         },
         {
           "date": "2026-06-25",
-          "toman": 112900000,
+          "toman": 380200000,
           "usd": 1446.89
         },
         {
           "date": "2026-06-26",
-          "toman": 112800000,
+          "toman": 379800000,
           "usd": 1445.86
         },
         {
           "date": "2026-06-27",
-          "toman": 112600000,
+          "toman": 379300000,
           "usd": 1444.89
         },
         {
           "date": "2026-06-28",
-          "toman": 112500000,
+          "toman": 378800000,
           "usd": 1443.99
         },
         {
           "date": "2026-06-29",
-          "toman": 112300000,
+          "toman": 378200000,
           "usd": 1443.15
         },
         {
           "date": "2026-06-30",
-          "toman": 112100000,
+          "toman": 377500000,
           "usd": 1442.39
         },
         {
           "date": "2026-07-01",
-          "toman": 111900000,
+          "toman": 376900000,
           "usd": 1441.7
         },
         {
           "date": "2026-07-02",
-          "toman": 111700000,
+          "toman": 376300000,
           "usd": 1441.09
         },
         {
           "date": "2026-07-03",
-          "toman": 111500000,
+          "toman": 375700000,
           "usd": 1440.56
         },
         {
           "date": "2026-07-04",
-          "toman": 111300000,
+          "toman": 375200000,
           "usd": 1440.1
         },
         {
           "date": "2026-07-05",
-          "toman": 111200000,
+          "toman": 374900000,
           "usd": 1439.72
         },
         {
           "date": "2026-07-06",
-          "toman": 111100000,
+          "toman": 374700000,
           "usd": 1439.43
         },
         {
           "date": "2026-07-07",
-          "toman": 111100000,
+          "toman": 374700000,
           "usd": 1439.22
         },
         {
           "date": "2026-07-08",
-          "toman": 111100000,
+          "toman": 375000000,
           "usd": 1439.09
         },
         {
           "date": "2026-07-09",
-          "toman": 111200000,
+          "toman": 375400000,
           "usd": 1439.04
         },
         {
           "date": "2026-07-10",
-          "toman": 111400000,
+          "toman": 376100000,
           "usd": 1439.08
         },
         {
           "date": "2026-07-11",
-          "toman": 111700000,
+          "toman": 377100000,
           "usd": 1439.2
         },
         {
           "date": "2026-07-12",
-          "toman": 112000000,
+          "toman": 378400000,
           "usd": 1439.4
         },
         {
           "date": "2026-07-13",
-          "toman": 112400000,
+          "toman": 379900000,
           "usd": 1439.68
         },
         {
           "date": "2026-07-14",
-          "toman": 112900000,
+          "toman": 381700000,
           "usd": 1440.05
         },
         {
           "date": "2026-07-15",
-          "toman": 113500000,
+          "toman": 383700000,
           "usd": 1440.49
         },
         {
           "date": "2026-07-16",
-          "toman": 114100000,
+          "toman": 385900000,
           "usd": 1441.02
         },
         {
           "date": "2026-07-17",
-          "toman": 114700000,
+          "toman": 388200000,
           "usd": 1441.62
         },
         {
           "date": "2026-07-18",
-          "toman": 115400000,
+          "toman": 390700000,
           "usd": 1442.3
         },
         {
           "date": "2026-07-19",
-          "toman": 116100000,
+          "toman": 393300000,
           "usd": 1443.05
         },
         {
           "date": "2026-07-20",
-          "toman": 116900000,
+          "toman": 396000000,
           "usd": 1443.87
         },
         {
           "date": "2026-07-21",
-          "toman": 117600000,
+          "toman": 398600000,
           "usd": 1444.77
         },
         {
           "date": "2026-07-22",
-          "toman": 118300000,
+          "toman": 401200000,
           "usd": 1445.73
         },
         {
           "date": "2026-07-23",
-          "toman": 119000000,
+          "toman": 403800000,
           "usd": 1446.75
         },
         {
           "date": "2026-07-24",
-          "toman": 119700000,
+          "toman": 406200000,
           "usd": 1447.84
         },
         {
           "date": "2026-07-25",
-          "toman": 120300000,
+          "toman": 408400000,
           "usd": 1448.98
         },
         {
           "date": "2026-07-26",
-          "toman": 120900000,
+          "toman": 410500000,
           "usd": 1450.19
         },
         {
           "date": "2026-07-27",
-          "toman": 121400000,
+          "toman": 412300000,
           "usd": 1451.44
         },
         {
           "date": "2026-07-28",
-          "toman": 121800000,
+          "toman": 414000000,
           "usd": 1452.74
         },
         {
           "date": "2026-07-29",
-          "toman": 122200000,
+          "toman": 415400000,
           "usd": 1454.09
         },
         {
           "date": "2026-07-30",
-          "toman": 122500000,
+          "toman": 416500000,
           "usd": 1455.48
         },
         {
           "date": "2026-07-31",
-          "toman": 122800000,
+          "toman": 417400000,
           "usd": 1456.91
         },
         {
           "date": "2026-08-01",
-          "toman": 122900000,
+          "toman": 418100000,
           "usd": 1458.37
         },
         {
           "date": "2026-08-02",
-          "toman": 123000000,
+          "toman": 418600000,
           "usd": 1459.85
         },
         {
           "date": "2026-08-03",
-          "toman": 123100000,
+          "toman": 418900000,
           "usd": 1461.37
         },
         {
           "date": "2026-08-04",
-          "toman": 123100000,
+          "toman": 419000000,
           "usd": 1462.91
         },
         {
           "date": "2026-08-05",
-          "toman": 123100000,
+          "toman": 419000000,
           "usd": 1464.46
         },
         {
           "date": "2026-08-06",
-          "toman": 123000000,
+          "toman": 418900000,
           "usd": 1466.02
         },
         {
           "date": "2026-08-07",
-          "toman": 123000000,
+          "toman": 418800000,
           "usd": 1467.6
         },
         {
           "date": "2026-08-08",
-          "toman": 122900000,
+          "toman": 418600000,
           "usd": 1469.18
         },
         {
           "date": "2026-08-09",
-          "toman": 122800000,
+          "toman": 418400000,
           "usd": 1470.75
         },
         {
           "date": "2026-08-10",
-          "toman": 122700000,
+          "toman": 418200000,
           "usd": 1472.33
         },
         {
           "date": "2026-08-11",
-          "toman": 122700000,
+          "toman": 418100000,
           "usd": 1473.89
         },
         {
           "date": "2026-08-12",
-          "toman": 122600000,
+          "toman": 418000000,
           "usd": 1475.44
         },
         {
           "date": "2026-08-13",
-          "toman": 122600000,
+          "toman": 418100000,
           "usd": 1476.97
         },
         {
           "date": "2026-08-14",
-          "toman": 122600000,
+          "toman": 418100000,
           "usd": 1478.48
         },
         {
           "date": "2026-08-15",
-          "toman": 122600000,
+          "toman": 418300000,
           "usd": 1479.97
         },
         {
           "date": "2026-08-16",
-          "toman": 122700000,
+          "toman": 418500000,
           "usd": 1481.42
         },
         {
           "date": "2026-08-17",
-          "toman": 122700000,
+          "toman": 418800000,
           "usd": 1482.84
         },
         {
           "date": "2026-08-18",
-          "toman": 122800000,
+          "toman": 419100000,
           "usd": 1484.22
         },
         {
           "date": "2026-08-19",
-          "toman": 122900000,
+          "toman": 419500000,
           "usd": 1485.56
         },
         {
           "date": "2026-08-20",
-          "toman": 123000000,
+          "toman": 419800000,
           "usd": 1486.85
         },
         {
           "date": "2026-08-21",
-          "toman": 123000000,
+          "toman": 420100000,
           "usd": 1488.1
         },
         {
           "date": "2026-08-22",
-          "toman": 123000000,
+          "toman": 420200000,
           "usd": 1489.29
         },
         {
           "date": "2026-08-23",
-          "toman": 123000000,
+          "toman": 420300000,
           "usd": 1490.42
         },
         {
           "date": "2026-08-24",
-          "toman": 123000000,
+          "toman": 420300000,
           "usd": 1491.5
         },
         {
           "date": "2026-08-25",
-          "toman": 122900000,
+          "toman": 420100000,
           "usd": 1492.51
         },
         {
           "date": "2026-08-26",
-          "toman": 122800000,
+          "toman": 419600000,
           "usd": 1493.46
         },
         {
           "date": "2026-08-27",
-          "toman": 122600000,
+          "toman": 419000000,
           "usd": 1494.34
         },
         {
           "date": "2026-08-28",
-          "toman": 122300000,
+          "toman": 418200000,
           "usd": 1495.15
         },
         {
           "date": "2026-08-29",
-          "toman": 122000000,
+          "toman": 417100000,
           "usd": 1495.89
         },
         {
           "date": "2026-08-30",
-          "toman": 121600000,
+          "toman": 415800000,
           "usd": 1496.55
         },
         {
           "date": "2026-08-31",
-          "toman": 121100000,
+          "toman": 414300000,
           "usd": 1497.14
         },
         {
           "date": "2026-09-01",
-          "toman": 120600000,
+          "toman": 412700000,
           "usd": 1497.64
         },
         {
           "date": "2026-09-02",
-          "toman": 120100000,
+          "toman": 410800000,
           "usd": 1498.07
         },
         {
           "date": "2026-09-03",
-          "toman": 119500000,
+          "toman": 408800000,
           "usd": 1498.42
         },
         {
           "date": "2026-09-04",
-          "toman": 118800000,
+          "toman": 406600000,
           "usd": 1498.69
         },
         {
           "date": "2026-09-05",
-          "toman": 118200000,
+          "toman": 404400000,
           "usd": 1498.88
         },
         {
           "date": "2026-09-06",
-          "toman": 117500000,
+          "toman": 402100000,
           "usd": 1498.98
         },
         {
           "date": "2026-09-07",
-          "toman": 116800000,
+          "toman": 399900000,
           "usd": 1499.0
         },
         {
           "date": "2026-09-08",
-          "toman": 116200000,
+          "toman": 397700000,
           "usd": 1498.93
         },
         {
           "date": "2026-09-09",
-          "toman": 115500000,
+          "toman": 395600000,
           "usd": 1498.79
         },
         {
           "date": "2026-09-10",
-          "toman": 115000000,
+          "toman": 393700000,
           "usd": 1498.56
         },
         {
           "date": "2026-09-11",
-          "toman": 114400000,
+          "toman": 391900000,
           "usd": 1498.25
         },
         {
           "date": "2026-09-12",
-          "toman": 114000000,
+          "toman": 390300000,
           "usd": 1497.85
         },
         {
           "date": "2026-09-13",
-          "toman": 113500000,
+          "toman": 389000000,
           "usd": 1497.38
         },
         {
           "date": "2026-09-14",
-          "toman": 113200000,
+          "toman": 387900000,
           "usd": 1496.83
         },
         {
           "date": "2026-09-15",
-          "toman": 113000000,
+          "toman": 387100000,
           "usd": 1496.21
         },
         {
           "date": "2026-09-16",
-          "toman": 112800000,
+          "toman": 386600000,
           "usd": 1495.5
         },
         {
           "date": "2026-09-17",
-          "toman": 112700000,
+          "toman": 386300000,
           "usd": 1494.73
         },
         {
           "date": "2026-09-18",
-          "toman": 112700000,
+          "toman": 386300000,
           "usd": 1493.88
         },
         {
           "date": "2026-09-19",
-          "toman": 112700000,
+          "toman": 386600000,
           "usd": 1492.96
         },
         {
           "date": "2026-09-20",
-          "toman": 112800000,
+          "toman": 387100000,
           "usd": 1491.98
         },
         {
           "date": "2026-09-21",
-          "toman": 113000000,
+          "toman": 387800000,
           "usd": 1490.93
         },
         {
           "date": "2026-09-22",
-          "toman": 113200000,
+          "toman": 388700000,
           "usd": 1489.83
         },
         {
           "date": "2026-09-23",
-          "toman": 113500000,
+          "toman": 389700000,
           "usd": 1488.66
         },
         {
           "date": "2026-09-24",
-          "toman": 113800000,
+          "toman": 390800000,
           "usd": 1487.44
         },
         {
           "date": "2026-09-25",
-          "toman": 114100000,
+          "toman": 392000000,
           "usd": 1486.17
         },
         {
           "date": "2026-09-26",
-          "toman": 114500000,
+          "toman": 393200000,
           "usd": 1484.85
         },
         {
           "date": "2026-09-27",
-          "toman": 114800000,
+          "toman": 394500000,
           "usd": 1483.49
         },
         {
           "date": "2026-09-28",
-          "toman": 115100000,
+          "toman": 395700000,
           "usd": 1482.09
         },
         {
           "date": "2026-09-29",
-          "toman": 115400000,
+          "toman": 396800000,
           "usd": 1480.65
         },
         {
           "date": "2026-09-30",
-          "toman": 115700000,
+          "toman": 397900000,
           "usd": 1479.18
         },
         {
           "date": "2026-10-01",
-          "toman": 116000000,
+          "toman": 398900000,
           "usd": 1477.68
         },
         {
           "date": "2026-10-02",
-          "toman": 116200000,
+          "toman": 399800000,
           "usd": 1476.16
         },
         {
           "date": "2026-10-03",
-          "toman": 116400000,
+          "toman": 400600000,
           "usd": 1474.62
         },
         {
           "date": "2026-10-04",
-          "toman": 116600000,
+          "toman": 401300000,
           "usd": 1473.06
         },
         {
           "date": "2026-10-05",
-          "toman": 116700000,
+          "toman": 401900000,
           "usd": 1471.49
         },
         {
           "date": "2026-10-06",
-          "toman": 116900000,
+          "toman": 402500000,
           "usd": 1469.92
         },
         {
           "date": "2026-10-07",
-          "toman": 117000000,
+          "toman": 403100000,
           "usd": 1468.34
         },
         {
           "date": "2026-10-08",
-          "toman": 117100000,
+          "toman": 403600000,
           "usd": 1466.76
         },
         {
           "date": "2026-10-09",
-          "toman": 117300000,
+          "toman": 404100000,
           "usd": 1465.19
         },
         {
           "date": "2026-10-10",
-          "toman": 117400000,
+          "toman": 404700000,
           "usd": 1463.63
         },
         {
           "date": "2026-10-11",
-          "toman": 117600000,
+          "toman": 405400000,
           "usd": 1462.09
         },
         {
           "date": "2026-10-12",
-          "toman": 117800000,
+          "toman": 406200000,
           "usd": 1460.56
         },
         {
           "date": "2026-10-13",
-          "toman": 118000000,
+          "toman": 407000000,
           "usd": 1459.06
         },
         {
           "date": "2026-10-14",
-          "toman": 118300000,
+          "toman": 408100000,
           "usd": 1457.58
         },
         {
           "date": "2026-10-15",
-          "toman": 118600000,
+          "toman": 409300000,
           "usd": 1456.14
         },
         {
           "date": "2026-10-16",
-          "toman": 119000000,
+          "toman": 410600000,
           "usd": 1454.73
         },
         {
           "date": "2026-10-17",
-          "toman": 119400000,
+          "toman": 412200000,
           "usd": 1453.37
         },
         {
           "date": "2026-10-18",
-          "toman": 119800000,
+          "toman": 413900000,
           "usd": 1452.04
         },
         {
           "date": "2026-10-19",
-          "toman": 120400000,
+          "toman": 415800000,
           "usd": 1450.77
         },
         {
           "date": "2026-10-20",
-          "toman": 120900000,
+          "toman": 417800000,
           "usd": 1449.54
         },
         {
           "date": "2026-10-21",
-          "toman": 121500000,
+          "toman": 419900000,
           "usd": 1448.37
         },
         {
           "date": "2026-10-22",
-          "toman": 122100000,
+          "toman": 422200000,
           "usd": 1447.25
         },
         {
           "date": "2026-10-23",
-          "toman": 122800000,
+          "toman": 424400000,
           "usd": 1446.2
         },
         {
           "date": "2026-10-24",
-          "toman": 123400000,
+          "toman": 426800000,
           "usd": 1445.21
         },
         {
           "date": "2026-10-25",
-          "toman": 124000000,
+          "toman": 429100000,
           "usd": 1444.28
         },
         {
           "date": "2026-10-26",
-          "toman": 124600000,
+          "toman": 431300000,
           "usd": 1443.42
         },
         {
           "date": "2026-10-27",
-          "toman": 125200000,
+          "toman": 433400000,
           "usd": 1442.64
         },
         {
           "date": "2026-10-28",
-          "toman": 125800000,
+          "toman": 435400000,
           "usd": 1441.93
         },
         {
           "date": "2026-10-29",
-          "toman": 126300000,
+          "toman": 437200000,
           "usd": 1441.29
         },
         {
           "date": "2026-10-30",
-          "toman": 126700000,
+          "toman": 438800000,
           "usd": 1440.73
         },
         {
           "date": "2026-10-31",
-          "toman": 127100000,
+          "toman": 440200000,
           "usd": 1440.24
         },
         {
           "date": "2026-11-01",
-          "toman": 127400000,
+          "toman": 441300000,
           "usd": 1439.84
         },
         {
           "date": "2026-11-02",
-          "toman": 127600000,
+          "toman": 442000000,
           "usd": 1439.52
         },
         {
           "date": "2026-11-03",
-          "toman": 127700000,
+          "toman": 442500000,
           "usd": 1439.28
         },
         {
           "date": "2026-11-04",
-          "toman": 127700000,
+          "toman": 442700000,
           "usd": 1439.12
         },
         {
           "date": "2026-11-05",
-          "toman": 127700000,
+          "toman": 442600000,
           "usd": 1439.05
         },
         {
           "date": "2026-11-06",
-          "toman": 127500000,
+          "toman": 442300000,
           "usd": 1439.05
         },
         {
           "date": "2026-11-07",
-          "toman": 127300000,
+          "toman": 441600000,
           "usd": 1439.15
         },
         {
           "date": "2026-11-08",
-          "toman": 127000000,
+          "toman": 440800000,
           "usd": 1439.32
         },
         {
           "date": "2026-11-09",
-          "toman": 126700000,
+          "toman": 439700000,
           "usd": 1439.58
         },
         {
           "date": "2026-11-10",
-          "toman": 126300000,
+          "toman": 438500000,
           "usd": 1439.91
         },
         {
           "date": "2026-11-11",
-          "toman": 125900000,
+          "toman": 437100000,
           "usd": 1440.33
         },
         {
           "date": "2026-11-12",
-          "toman": 125500000,
+          "toman": 435700000,
           "usd": 1440.83
         },
         {
           "date": "2026-11-13",
-          "toman": 125000000,
+          "toman": 434200000,
           "usd": 1441.41
         },
         {
           "date": "2026-11-14",
-          "toman": 124600000,
+          "toman": 432600000,
           "usd": 1442.06
         },
         {
           "date": "2026-11-15",
-          "toman": 124100000,
+          "toman": 431200000,
           "usd": 1442.79
         },
         {
           "date": "2026-11-16",
-          "toman": 123700000,
+          "toman": 429700000,
           "usd": 1443.59
         },
         {
           "date": "2026-11-17",
-          "toman": 123300000,
+          "toman": 428400000,
           "usd": 1444.46
         },
         {
           "date": "2026-11-18",
-          "toman": 122900000,
+          "toman": 427100000,
           "usd": 1445.4
         },
         {
           "date": "2026-11-19",
-          "toman": 122600000,
+          "toman": 426000000,
           "usd": 1446.4
         },
         {
           "date": "2026-11-20",
-          "toman": 122200000,
+          "toman": 425000000,
           "usd": 1447.47
         },
         {
           "date": "2026-11-21",
-          "toman": 122000000,
+          "toman": 424200000,
           "usd": 1448.6
         },
         {
           "date": "2026-11-22",
-          "toman": 121700000,
+          "toman": 423400000,
           "usd": 1449.78
         },
         {
           "date": "2026-11-23",
-          "toman": 121500000,
+          "toman": 422800000,
           "usd": 1451.02
         },
         {
           "date": "2026-11-24",
-          "toman": 121400000,
+          "toman": 422300000,
           "usd": 1452.3
         },
         {
           "date": "2026-11-25",
-          "toman": 121200000,
+          "toman": 421800000,
           "usd": 1453.64
         },
         {
           "date": "2026-11-26",
-          "toman": 121100000,
+          "toman": 421500000,
           "usd": 1455.01
         },
         {
           "date": "2026-11-27",
-          "toman": 120900000,
+          "toman": 421100000,
           "usd": 1456.43
         },
         {
           "date": "2026-11-28",
-          "toman": 120800000,
+          "toman": 420800000,
           "usd": 1457.88
         },
         {
           "date": "2026-11-29",
-          "toman": 120700000,
+          "toman": 420400000,
           "usd": 1459.36
         },
         {
           "date": "2026-11-30",
-          "toman": 120500000,
+          "toman": 419900000,
           "usd": 1460.86
         },
         {
           "date": "2026-12-01",
-          "toman": 120400000,
+          "toman": 419400000,
           "usd": 1462.39
         },
         {
           "date": "2026-12-02",
-          "toman": 120200000,
+          "toman": 418800000,
           "usd": 1463.94
         },
         {
           "date": "2026-12-03",
-          "toman": 119900000,
+          "toman": 418100000,
           "usd": 1465.5
         },
         {
           "date": "2026-12-04",
-          "toman": 119700000,
+          "toman": 417200000,
           "usd": 1467.07
         },
         {
           "date": "2026-12-05",
-          "toman": 121300000,
+          "toman": 423000000,
           "usd": 1499
         }
       ]
     },
     {
       "id": "ps5-slim-disc",
-      "titleFa": "کنسول بازی سونی PlayStation 5 Slim (درایو دیسک‌خور · ۱ ترابایت)",
+      "titleFa": "کنسول بازی سونی PlayStation 5 Slim (دیسک‌خور · ۱ ترابایت)",
       "titleEn": "Sony PlayStation 5 Slim Console Disc Edition 1TB",
       "category": "console",
       "categoryFa": "کنسول و گیمینگ",
       "brand": "Sony",
       "salesScore": 100,
-      "image": "",
+      "image": "assets/bazaar/products/ps5-slim-disc.png",
       "summaryFa": "پرفروش‌ترین کنسول خانگی حال حاضر بازار ایران در نسخهٔ اسلیم دیسک‌خور با ۱ ترابایت حافظه NVMe پرسرعت و کنترلر DualSense.",
       "specs": [
         [
@@ -8043,40 +8058,55 @@ window.__VALHALLA_BAZAAR__ = {
           "کنسول + یک دسته DualSense"
         ]
       ],
-      "minPriceToman": 44250000,
-      "maxPriceToman": 46050000,
+      "syncedUsdRate": 299900,
+      "minPriceToman": 223000000,
+      "maxPriceToman": 259900000,
       "usdPrice": 499,
       "aedPrice": 1849,
-      "bestBuyUrl": "https://torob.com/search/?query=PS5%20Slim",
-      "bestStoreName": "فروشندگان ترب",
+      "bestBuyUrl": "https://console.pixo6.com/product/پلی-استیشن-5-اسلیم-دیسک-خور-ps5-standard/",
+      "bestStoreName": "پیکسو شیش کنسول",
       "stores": [
         {
-          "storeName": "فروشندگان ترب",
-          "priceToman": 44250000,
-          "warranty": "مقایسه فروشندگان معتبر",
+          "storeName": "پیکسو شیش کنسول",
+          "priceToman": 223000000,
+          "warranty": "پلی استیشن 5 اسلیم دیسک خور 1 ترابایت (ps5-standard) پلمپ ",
           "inStock": true,
-          "url": "https://torob.com/search/?query=PS5%20Slim"
+          "url": "https://console.pixo6.com/product/پلی-استیشن-5-اسلیم-دیسک-خور-ps5-standard/"
         },
         {
-          "storeName": "اگزوگیم",
-          "priceToman": 44800000,
-          "warranty": "تخصصی کنسول + ضمانت فنی",
+          "storeName": "شیک مارکت شوش",
+          "priceToman": 230000000,
+          "warranty": "کنسول بازی سونی مدل PlayStation 5 Slim ریجن اروپا سری 2016",
           "inStock": true,
-          "url": "https://exo.ir/index.php?route=product/search&search=PS5%20Slim"
+          "url": "https://shikmarketshosh.ir/product/401/کنسول-بازی-سونی-مدل-playstation-5-slim-ریجن-اروپا-سری-2016a/"
+        },
+        {
+          "storeName": "سرزمین بازی استور",
+          "priceToman": 233999000,
+          "warranty": "پلی استیشن 5 اسلیم استاندارد CFI-2016 یک ترابایت",
+          "inStock": true,
+          "url": "https://sarzamineh-bazi.ir/product/خرید-پلی-استیشن-5-اسلیم-استاندارد-cfi-2016-یک-ت/"
+        },
+        {
+          "storeName": "تکنو سام",
+          "priceToman": 234000000,
+          "warranty": "کنسول بازی سونی مدل PlayStation 5 Slim ظرفیت یک ترابایت ری",
+          "inStock": true,
+          "url": "https://technosam.ir/product/18146"
+        },
+        {
+          "storeName": "دکتر گیم استور",
+          "priceToman": 239000000,
+          "warranty": "کنسول بازی سونی مدل PlayStation 5 Slim Standard Edition ظر",
+          "inStock": true,
+          "url": "https://doctorgamestore.ir/product/322/کنسول-بازی-سونی-مدل-playstation-5-slim-standard-edition-ظرفیت-1-ترا-ریجن-2116-اروپا/?vid=292"
         },
         {
           "storeName": "تکنولایف",
-          "priceToman": 45150000,
-          "warranty": "پلمپ اصلی + مهلت تست ۷ روزه",
+          "priceToman": 259900000,
+          "warranty": "پلی استیشن 5 اسلیم دیسک خور اروپا CFI-2116 · گارانتی رسمی",
           "inStock": true,
-          "url": "https://www.technolife.ir/product/list/search?keywords=PS5%20Slim"
-        },
-        {
-          "storeName": "دیجی‌کالا",
-          "priceToman": 46050000,
-          "warranty": "ضمانت اصالت سونی",
-          "inStock": true,
-          "url": "https://www.digikala.com/search/?q=PS5%20Slim"
+          "url": "https://www.technolife.ir/product-479621/%D9%BE%D9%84%DB%8C-%D8%A7%D8%B3%D8%AA%DB%8C%D8%B4%D9%86-5-%D8%A7%D8%B3%D9%84%DB%8C%D9%85-%D8%AF%DB%8C%D8%B3%DA%A9-%D8%AE%D9%88%D8%B1-%D8%A7%D8%B1%D9%88%D9%BE%D8%A7-CFI-2116"
         }
       ],
       "globalStores": [
@@ -8102,902 +8132,902 @@ window.__VALHALLA_BAZAAR__ = {
       "history": [
         {
           "date": "2026-06-09",
-          "toman": 40500000,
+          "toman": 195700000,
           "usd": 479.12
         },
         {
           "date": "2026-06-10",
-          "toman": 40600000,
+          "toman": 196300000,
           "usd": 479.07
         },
         {
           "date": "2026-06-11",
-          "toman": 40800000,
+          "toman": 196900000,
           "usd": 479.04
         },
         {
           "date": "2026-06-12",
-          "toman": 40900000,
+          "toman": 197600000,
           "usd": 479.04
         },
         {
           "date": "2026-06-13",
-          "toman": 41000000,
+          "toman": 198200000,
           "usd": 479.07
         },
         {
           "date": "2026-06-14",
-          "toman": 41100000,
+          "toman": 198800000,
           "usd": 479.13
         },
         {
           "date": "2026-06-15",
-          "toman": 41200000,
+          "toman": 199300000,
           "usd": 479.21
         },
         {
           "date": "2026-06-16",
-          "toman": 41300000,
+          "toman": 199800000,
           "usd": 479.32
         },
         {
           "date": "2026-06-17",
-          "toman": 41400000,
+          "toman": 200300000,
           "usd": 479.46
         },
         {
           "date": "2026-06-18",
-          "toman": 41400000,
+          "toman": 200700000,
           "usd": 479.63
         },
         {
           "date": "2026-06-19",
-          "toman": 41500000,
+          "toman": 201000000,
           "usd": 479.82
         },
         {
           "date": "2026-06-20",
-          "toman": 41500000,
+          "toman": 201200000,
           "usd": 480.03
         },
         {
           "date": "2026-06-21",
-          "toman": 41500000,
+          "toman": 201400000,
           "usd": 480.27
         },
         {
           "date": "2026-06-22",
-          "toman": 41600000,
+          "toman": 201500000,
           "usd": 480.54
         },
         {
           "date": "2026-06-23",
-          "toman": 41600000,
+          "toman": 201600000,
           "usd": 480.83
         },
         {
           "date": "2026-06-24",
-          "toman": 41600000,
+          "toman": 201700000,
           "usd": 481.14
         },
         {
           "date": "2026-06-25",
-          "toman": 41600000,
+          "toman": 201700000,
           "usd": 481.47
         },
         {
           "date": "2026-06-26",
-          "toman": 41600000,
+          "toman": 201800000,
           "usd": 481.83
         },
         {
           "date": "2026-06-27",
-          "toman": 41600000,
+          "toman": 201800000,
           "usd": 482.2
         },
         {
           "date": "2026-06-28",
-          "toman": 41600000,
+          "toman": 201900000,
           "usd": 482.59
         },
         {
           "date": "2026-06-29",
-          "toman": 41600000,
+          "toman": 202100000,
           "usd": 483.0
         },
         {
           "date": "2026-06-30",
-          "toman": 41600000,
+          "toman": 202300000,
           "usd": 483.43
         },
         {
           "date": "2026-07-01",
-          "toman": 41700000,
+          "toman": 202500000,
           "usd": 483.87
         },
         {
           "date": "2026-07-02",
-          "toman": 41700000,
+          "toman": 202900000,
           "usd": 484.33
         },
         {
           "date": "2026-07-03",
-          "toman": 41800000,
+          "toman": 203400000,
           "usd": 484.8
         },
         {
           "date": "2026-07-04",
-          "toman": 41900000,
+          "toman": 203900000,
           "usd": 485.28
         },
         {
           "date": "2026-07-05",
-          "toman": 42000000,
+          "toman": 204600000,
           "usd": 485.77
         },
         {
           "date": "2026-07-06",
-          "toman": 42200000,
+          "toman": 205300000,
           "usd": 486.28
         },
         {
           "date": "2026-07-07",
-          "toman": 42300000,
+          "toman": 206100000,
           "usd": 486.78
         },
         {
           "date": "2026-07-08",
-          "toman": 42500000,
+          "toman": 207000000,
           "usd": 487.3
         },
         {
           "date": "2026-07-09",
-          "toman": 42700000,
+          "toman": 208000000,
           "usd": 487.82
         },
         {
           "date": "2026-07-10",
-          "toman": 42900000,
+          "toman": 209000000,
           "usd": 488.34
         },
         {
           "date": "2026-07-11",
-          "toman": 43100000,
+          "toman": 210000000,
           "usd": 488.87
         },
         {
           "date": "2026-07-12",
-          "toman": 43200000,
+          "toman": 211000000,
           "usd": 489.39
         },
         {
           "date": "2026-07-13",
-          "toman": 43400000,
+          "toman": 212000000,
           "usd": 489.92
         },
         {
           "date": "2026-07-14",
-          "toman": 43600000,
+          "toman": 212900000,
           "usd": 490.44
         },
         {
           "date": "2026-07-15",
-          "toman": 43800000,
+          "toman": 213800000,
           "usd": 490.96
         },
         {
           "date": "2026-07-16",
-          "toman": 43900000,
+          "toman": 214600000,
           "usd": 491.47
         },
         {
           "date": "2026-07-17",
-          "toman": 44100000,
+          "toman": 215300000,
           "usd": 491.98
         },
         {
           "date": "2026-07-18",
-          "toman": 44200000,
+          "toman": 215900000,
           "usd": 492.47
         },
         {
           "date": "2026-07-19",
-          "toman": 44200000,
+          "toman": 216400000,
           "usd": 492.96
         },
         {
           "date": "2026-07-20",
-          "toman": 44300000,
+          "toman": 216700000,
           "usd": 493.44
         },
         {
           "date": "2026-07-21",
-          "toman": 44300000,
+          "toman": 216900000,
           "usd": 493.9
         },
         {
           "date": "2026-07-22",
-          "toman": 44300000,
+          "toman": 217000000,
           "usd": 494.35
         },
         {
           "date": "2026-07-23",
-          "toman": 44300000,
+          "toman": 216900000,
           "usd": 494.79
         },
         {
           "date": "2026-07-24",
-          "toman": 44300000,
+          "toman": 216700000,
           "usd": 495.21
         },
         {
           "date": "2026-07-25",
-          "toman": 44200000,
+          "toman": 216400000,
           "usd": 495.61
         },
         {
           "date": "2026-07-26",
-          "toman": 44100000,
+          "toman": 216000000,
           "usd": 496.0
         },
         {
           "date": "2026-07-27",
-          "toman": 44000000,
+          "toman": 215500000,
           "usd": 496.37
         },
         {
           "date": "2026-07-28",
-          "toman": 43900000,
+          "toman": 215000000,
           "usd": 496.71
         },
         {
           "date": "2026-07-29",
-          "toman": 43800000,
+          "toman": 214400000,
           "usd": 497.03
         },
         {
           "date": "2026-07-30",
-          "toman": 43600000,
+          "toman": 213800000,
           "usd": 497.34
         },
         {
           "date": "2026-07-31",
-          "toman": 43500000,
+          "toman": 213200000,
           "usd": 497.62
         },
         {
           "date": "2026-08-01",
-          "toman": 43400000,
+          "toman": 212600000,
           "usd": 497.87
         },
         {
           "date": "2026-08-02",
-          "toman": 43300000,
+          "toman": 212000000,
           "usd": 498.1
         },
         {
           "date": "2026-08-03",
-          "toman": 43100000,
+          "toman": 211500000,
           "usd": 498.31
         },
         {
           "date": "2026-08-04",
-          "toman": 43000000,
+          "toman": 211000000,
           "usd": 498.49
         },
         {
           "date": "2026-08-05",
-          "toman": 43000000,
+          "toman": 210600000,
           "usd": 498.64
         },
         {
           "date": "2026-08-06",
-          "toman": 42900000,
+          "toman": 210300000,
           "usd": 498.77
         },
         {
           "date": "2026-08-07",
-          "toman": 42800000,
+          "toman": 210100000,
           "usd": 498.87
         },
         {
           "date": "2026-08-08",
-          "toman": 42800000,
+          "toman": 209900000,
           "usd": 498.94
         },
         {
           "date": "2026-08-09",
-          "toman": 42800000,
+          "toman": 209900000,
           "usd": 498.98
         },
         {
           "date": "2026-08-10",
-          "toman": 42700000,
+          "toman": 209900000,
           "usd": 499.0
         },
         {
           "date": "2026-08-11",
-          "toman": 42700000,
+          "toman": 209900000,
           "usd": 498.99
         },
         {
           "date": "2026-08-12",
-          "toman": 42800000,
+          "toman": 210000000,
           "usd": 498.95
         },
         {
           "date": "2026-08-13",
-          "toman": 42800000,
+          "toman": 210100000,
           "usd": 498.89
         },
         {
           "date": "2026-08-14",
-          "toman": 42800000,
+          "toman": 210200000,
           "usd": 498.79
         },
         {
           "date": "2026-08-15",
-          "toman": 42800000,
+          "toman": 210300000,
           "usd": 498.67
         },
         {
           "date": "2026-08-16",
-          "toman": 42800000,
+          "toman": 210500000,
           "usd": 498.53
         },
         {
           "date": "2026-08-17",
-          "toman": 42800000,
+          "toman": 210500000,
           "usd": 498.35
         },
         {
           "date": "2026-08-18",
-          "toman": 42800000,
+          "toman": 210500000,
           "usd": 498.15
         },
         {
           "date": "2026-08-19",
-          "toman": 42800000,
+          "toman": 210500000,
           "usd": 497.93
         },
         {
           "date": "2026-08-20",
-          "toman": 42800000,
+          "toman": 210400000,
           "usd": 497.68
         },
         {
           "date": "2026-08-21",
-          "toman": 42700000,
+          "toman": 210200000,
           "usd": 497.41
         },
         {
           "date": "2026-08-22",
-          "toman": 42600000,
+          "toman": 209900000,
           "usd": 497.11
         },
         {
           "date": "2026-08-23",
-          "toman": 42600000,
+          "toman": 209600000,
           "usd": 496.79
         },
         {
           "date": "2026-08-24",
-          "toman": 42500000,
+          "toman": 209200000,
           "usd": 496.45
         },
         {
           "date": "2026-08-25",
-          "toman": 42400000,
+          "toman": 208700000,
           "usd": 496.09
         },
         {
           "date": "2026-08-26",
-          "toman": 42300000,
+          "toman": 208100000,
           "usd": 495.71
         },
         {
           "date": "2026-08-27",
-          "toman": 42100000,
+          "toman": 207600000,
           "usd": 495.31
         },
         {
           "date": "2026-08-28",
-          "toman": 42000000,
+          "toman": 206900000,
           "usd": 494.9
         },
         {
           "date": "2026-08-29",
-          "toman": 41900000,
+          "toman": 206300000,
           "usd": 494.46
         },
         {
           "date": "2026-08-30",
-          "toman": 41700000,
+          "toman": 205700000,
           "usd": 494.02
         },
         {
           "date": "2026-08-31",
-          "toman": 41600000,
+          "toman": 205200000,
           "usd": 493.55
         },
         {
           "date": "2026-09-01",
-          "toman": 41500000,
+          "toman": 204700000,
           "usd": 493.08
         },
         {
           "date": "2026-09-02",
-          "toman": 41400000,
+          "toman": 204200000,
           "usd": 492.59
         },
         {
           "date": "2026-09-03",
-          "toman": 41300000,
+          "toman": 203900000,
           "usd": 492.1
         },
         {
           "date": "2026-09-04",
-          "toman": 41300000,
+          "toman": 203600000,
           "usd": 491.6
         },
         {
           "date": "2026-09-05",
-          "toman": 41200000,
+          "toman": 203500000,
           "usd": 491.08
         },
         {
           "date": "2026-09-06",
-          "toman": 41200000,
+          "toman": 203500000,
           "usd": 490.57
         },
         {
           "date": "2026-09-07",
-          "toman": 41300000,
+          "toman": 203700000,
           "usd": 490.05
         },
         {
           "date": "2026-09-08",
-          "toman": 41300000,
+          "toman": 203900000,
           "usd": 489.52
         },
         {
           "date": "2026-09-09",
-          "toman": 41400000,
+          "toman": 204300000,
           "usd": 489.0
         },
         {
           "date": "2026-09-10",
-          "toman": 41500000,
+          "toman": 204900000,
           "usd": 488.47
         },
         {
           "date": "2026-09-11",
-          "toman": 41600000,
+          "toman": 205500000,
           "usd": 487.95
         },
         {
           "date": "2026-09-12",
-          "toman": 41700000,
+          "toman": 206300000,
           "usd": 487.43
         },
         {
           "date": "2026-09-13",
-          "toman": 41900000,
+          "toman": 207100000,
           "usd": 486.91
         },
         {
           "date": "2026-09-14",
-          "toman": 42100000,
+          "toman": 208100000,
           "usd": 486.4
         },
         {
           "date": "2026-09-15",
-          "toman": 42200000,
+          "toman": 209000000,
           "usd": 485.9
         },
         {
           "date": "2026-09-16",
-          "toman": 42400000,
+          "toman": 210000000,
           "usd": 485.4
         },
         {
           "date": "2026-09-17",
-          "toman": 42600000,
+          "toman": 211000000,
           "usd": 484.92
         },
         {
           "date": "2026-09-18",
-          "toman": 42800000,
+          "toman": 212100000,
           "usd": 484.45
         },
         {
           "date": "2026-09-19",
-          "toman": 43000000,
+          "toman": 213000000,
           "usd": 483.99
         },
         {
           "date": "2026-09-20",
-          "toman": 43200000,
+          "toman": 213900000,
           "usd": 483.54
         },
         {
           "date": "2026-09-21",
-          "toman": 43300000,
+          "toman": 214800000,
           "usd": 483.11
         },
         {
           "date": "2026-09-22",
-          "toman": 43500000,
+          "toman": 215600000,
           "usd": 482.69
         },
         {
           "date": "2026-09-23",
-          "toman": 43600000,
+          "toman": 216300000,
           "usd": 482.29
         },
         {
           "date": "2026-09-24",
-          "toman": 43700000,
+          "toman": 216900000,
           "usd": 481.92
         },
         {
           "date": "2026-09-25",
-          "toman": 43800000,
+          "toman": 217400000,
           "usd": 481.56
         },
         {
           "date": "2026-09-26",
-          "toman": 43900000,
+          "toman": 217800000,
           "usd": 481.22
         },
         {
           "date": "2026-09-27",
-          "toman": 43900000,
+          "toman": 218100000,
           "usd": 480.9
         },
         {
           "date": "2026-09-28",
-          "toman": 44000000,
+          "toman": 218400000,
           "usd": 480.61
         },
         {
           "date": "2026-09-29",
-          "toman": 44000000,
+          "toman": 218600000,
           "usd": 480.34
         },
         {
           "date": "2026-09-30",
-          "toman": 44000000,
+          "toman": 218700000,
           "usd": 480.09
         },
         {
           "date": "2026-10-01",
-          "toman": 44000000,
+          "toman": 218700000,
           "usd": 479.87
         },
         {
           "date": "2026-10-02",
-          "toman": 44000000,
+          "toman": 218800000,
           "usd": 479.67
         },
         {
           "date": "2026-10-03",
-          "toman": 44000000,
+          "toman": 218800000,
           "usd": 479.5
         },
         {
           "date": "2026-10-04",
-          "toman": 44000000,
+          "toman": 218900000,
           "usd": 479.36
         },
         {
           "date": "2026-10-05",
-          "toman": 44000000,
+          "toman": 218900000,
           "usd": 479.24
         },
         {
           "date": "2026-10-06",
-          "toman": 44000000,
+          "toman": 219000000,
           "usd": 479.15
         },
         {
           "date": "2026-10-07",
-          "toman": 44100000,
+          "toman": 219200000,
           "usd": 479.08
         },
         {
           "date": "2026-10-08",
-          "toman": 44100000,
+          "toman": 219400000,
           "usd": 479.05
         },
         {
           "date": "2026-10-09",
-          "toman": 44100000,
+          "toman": 219700000,
           "usd": 479.04
         },
         {
           "date": "2026-10-10",
-          "toman": 44200000,
+          "toman": 220000000,
           "usd": 479.06
         },
         {
           "date": "2026-10-11",
-          "toman": 44300000,
+          "toman": 220400000,
           "usd": 479.11
         },
         {
           "date": "2026-10-12",
-          "toman": 44300000,
+          "toman": 220900000,
           "usd": 479.18
         },
         {
           "date": "2026-10-13",
-          "toman": 44400000,
+          "toman": 221400000,
           "usd": 479.28
         },
         {
           "date": "2026-10-14",
-          "toman": 44500000,
+          "toman": 222000000,
           "usd": 479.41
         },
         {
           "date": "2026-10-15",
-          "toman": 44700000,
+          "toman": 222600000,
           "usd": 479.57
         },
         {
           "date": "2026-10-16",
-          "toman": 44800000,
+          "toman": 223200000,
           "usd": 479.75
         },
         {
           "date": "2026-10-17",
-          "toman": 44900000,
+          "toman": 223800000,
           "usd": 479.96
         },
         {
           "date": "2026-10-18",
-          "toman": 45000000,
+          "toman": 224400000,
           "usd": 480.19
         },
         {
           "date": "2026-10-19",
-          "toman": 45100000,
+          "toman": 225000000,
           "usd": 480.45
         },
         {
           "date": "2026-10-20",
-          "toman": 45200000,
+          "toman": 225500000,
           "usd": 480.73
         },
         {
           "date": "2026-10-21",
-          "toman": 45300000,
+          "toman": 225900000,
           "usd": 481.03
         },
         {
           "date": "2026-10-22",
-          "toman": 45300000,
+          "toman": 226200000,
           "usd": 481.36
         },
         {
           "date": "2026-10-23",
-          "toman": 45300000,
+          "toman": 226500000,
           "usd": 481.71
         },
         {
           "date": "2026-10-24",
-          "toman": 45400000,
+          "toman": 226600000,
           "usd": 482.07
         },
         {
           "date": "2026-10-25",
-          "toman": 45300000,
+          "toman": 226500000,
           "usd": 482.46
         },
         {
           "date": "2026-10-26",
-          "toman": 45300000,
+          "toman": 226400000,
           "usd": 482.86
         },
         {
           "date": "2026-10-27",
-          "toman": 45200000,
+          "toman": 226100000,
           "usd": 483.29
         },
         {
           "date": "2026-10-28",
-          "toman": 45200000,
+          "toman": 225700000,
           "usd": 483.72
         },
         {
           "date": "2026-10-29",
-          "toman": 45000000,
+          "toman": 225200000,
           "usd": 484.18
         },
         {
           "date": "2026-10-30",
-          "toman": 44900000,
+          "toman": 224600000,
           "usd": 484.64
         },
         {
           "date": "2026-10-31",
-          "toman": 44800000,
+          "toman": 223900000,
           "usd": 485.12
         },
         {
           "date": "2026-11-01",
-          "toman": 44600000,
+          "toman": 223100000,
           "usd": 485.61
         },
         {
           "date": "2026-11-02",
-          "toman": 44400000,
+          "toman": 222300000,
           "usd": 486.11
         },
         {
           "date": "2026-11-03",
-          "toman": 44200000,
+          "toman": 221400000,
           "usd": 486.61
         },
         {
           "date": "2026-11-04",
-          "toman": 44000000,
+          "toman": 220500000,
           "usd": 487.13
         },
         {
           "date": "2026-11-05",
-          "toman": 43900000,
+          "toman": 219600000,
           "usd": 487.65
         },
         {
           "date": "2026-11-06",
-          "toman": 43700000,
+          "toman": 218800000,
           "usd": 488.17
         },
         {
           "date": "2026-11-07",
-          "toman": 43500000,
+          "toman": 218000000,
           "usd": 488.69
         },
         {
           "date": "2026-11-08",
-          "toman": 43400000,
+          "toman": 217300000,
           "usd": 489.22
         },
         {
           "date": "2026-11-09",
-          "toman": 43200000,
+          "toman": 216600000,
           "usd": 489.74
         },
         {
           "date": "2026-11-10",
-          "toman": 43100000,
+          "toman": 216100000,
           "usd": 490.27
         },
         {
           "date": "2026-11-11",
-          "toman": 43000000,
+          "toman": 215600000,
           "usd": 490.78
         },
         {
           "date": "2026-11-12",
-          "toman": 42900000,
+          "toman": 215300000,
           "usd": 491.3
         },
         {
           "date": "2026-11-13",
-          "toman": 42900000,
+          "toman": 215000000,
           "usd": 491.81
         },
         {
           "date": "2026-11-14",
-          "toman": 42800000,
+          "toman": 214900000,
           "usd": 492.31
         },
         {
           "date": "2026-11-15",
-          "toman": 42800000,
+          "toman": 214900000,
           "usd": 492.8
         },
         {
           "date": "2026-11-16",
-          "toman": 42800000,
+          "toman": 215000000,
           "usd": 493.28
         },
         {
           "date": "2026-11-17",
-          "toman": 42900000,
+          "toman": 215200000,
           "usd": 493.75
         },
         {
           "date": "2026-11-18",
-          "toman": 42900000,
+          "toman": 215400000,
           "usd": 494.21
         },
         {
           "date": "2026-11-19",
-          "toman": 43000000,
+          "toman": 215700000,
           "usd": 494.65
         },
         {
           "date": "2026-11-20",
-          "toman": 43000000,
+          "toman": 216000000,
           "usd": 495.07
         },
         {
           "date": "2026-11-21",
-          "toman": 43100000,
+          "toman": 216400000,
           "usd": 495.48
         },
         {
           "date": "2026-11-22",
-          "toman": 43100000,
+          "toman": 216700000,
           "usd": 495.87
         },
         {
           "date": "2026-11-23",
-          "toman": 43200000,
+          "toman": 217100000,
           "usd": 496.25
         },
         {
           "date": "2026-11-24",
-          "toman": 43200000,
+          "toman": 217400000,
           "usd": 496.6
         },
         {
           "date": "2026-11-25",
-          "toman": 43300000,
+          "toman": 217600000,
           "usd": 496.93
         },
         {
           "date": "2026-11-26",
-          "toman": 43300000,
+          "toman": 217800000,
           "usd": 497.24
         },
         {
           "date": "2026-11-27",
-          "toman": 43300000,
+          "toman": 218000000,
           "usd": 497.53
         },
         {
           "date": "2026-11-28",
-          "toman": 43300000,
+          "toman": 218100000,
           "usd": 497.79
         },
         {
           "date": "2026-11-29",
-          "toman": 43300000,
+          "toman": 218100000,
           "usd": 498.03
         },
         {
           "date": "2026-11-30",
-          "toman": 43300000,
+          "toman": 218100000,
           "usd": 498.24
         },
         {
           "date": "2026-12-01",
-          "toman": 43300000,
+          "toman": 218000000,
           "usd": 498.43
         },
         {
           "date": "2026-12-02",
-          "toman": 43300000,
+          "toman": 217900000,
           "usd": 498.59
         },
         {
           "date": "2026-12-03",
-          "toman": 43200000,
+          "toman": 217700000,
           "usd": 498.73
         },
         {
           "date": "2026-12-04",
-          "toman": 43200000,
+          "toman": 217500000,
           "usd": 498.84
         },
         {
           "date": "2026-12-05",
-          "toman": 44250000,
+          "toman": 223000000,
           "usd": 499
         }
       ]
@@ -9010,7 +9040,7 @@ window.__VALHALLA_BAZAAR__ = {
       "categoryFa": "کنسول و گیمینگ",
       "brand": "Sony",
       "salesScore": 92,
-      "image": "",
+      "image": "assets/bazaar/products/ps5-pro-2tb.png",
       "summaryFa": "قوی‌ترین کنسول سونی با ارتقای گرافیکی PSSR مبتنی بر هوش مصنوعی، رهگیری پرتو پیشرفته و ۲ ترابایت حافظه SSD داخلی.",
       "specs": [
         [
@@ -9030,40 +9060,48 @@ window.__VALHALLA_BAZAAR__ = {
           "کلیه بازی‌های PS5 و PS4"
         ]
       ],
-      "minPriceToman": 65900000,
-      "maxPriceToman": 69150000,
+      "syncedUsdRate": 299900,
+      "minPriceToman": 381999000,
+      "maxPriceToman": 405400000,
       "usdPrice": 699,
       "aedPrice": 2699,
-      "bestBuyUrl": "https://torob.com/search/?query=PS5%20Pro",
-      "bestStoreName": "فروشندگان ترب",
+      "bestBuyUrl": "https://sarzamineh-bazi.ir/product/خرید-پلی-استیشن-5-پرو-cfi-7000/",
+      "bestStoreName": "سرزمین بازی استور",
       "stores": [
         {
-          "storeName": "فروشندگان ترب",
-          "priceToman": 65900000,
-          "warranty": "بهترین قیمت نقدی",
+          "storeName": "سرزمین بازی استور",
+          "priceToman": 381999000,
+          "warranty": "پلی استیشن 5 پرو CFI-7000 دو ترابایت",
           "inStock": true,
-          "url": "https://torob.com/search/?query=PS5%20Pro"
+          "url": "https://sarzamineh-bazi.ir/product/خرید-پلی-استیشن-5-پرو-cfi-7000/"
         },
         {
-          "storeName": "اگزوگیم",
-          "priceToman": 66500000,
-          "warranty": "پلمپ کارخانه + تضمین ریجن",
+          "storeName": "پیکسو شیش کنسول",
+          "priceToman": 400000000,
+          "warranty": "پلی استیشن 5 پرو 2 ترابایت(ps5pro) پلمپ اصلی (10 روز ضمانت",
           "inStock": true,
-          "url": "https://exo.ir/index.php?route=product/search&search=PS5%20Pro"
+          "url": "https://console.pixo6.com/product/پلی-استیشن-5-پرو-دیجیتال-ps5pro-پلمپ-اصلی-7-رو/"
         },
         {
-          "storeName": "تکنولایف",
-          "priceToman": 67700000,
-          "warranty": "تضمین اصالت کالا",
+          "storeName": "لوکسری",
+          "priceToman": 400000000,
+          "warranty": "کنسول بازی سونی مدل PlayStation 5 Pro ظرفیت 2 ترابایت ریجن",
           "inStock": true,
-          "url": "https://www.technolife.ir/product/list/search?keywords=PS5%20Pro"
+          "url": "https://irluxory.ir/product/کنسول-بازی-سونی-مدل-playstation-5-pro-ظرفیت-2-ترابایت-ر/"
         },
         {
-          "storeName": "دیجی‌کالا",
-          "priceToman": 69150000,
-          "warranty": "ارسال بیمه‌شده + ضمانت",
+          "storeName": "گیم استاف",
+          "priceToman": 405000000,
+          "warranty": "پلی استیشن 5 پرو 2 ترابایت با گارانتی (پلمپ) با ضمانت و مه",
           "inStock": true,
-          "url": "https://www.digikala.com/search/?q=PS5%20Pro"
+          "url": "https://gameztuff.ir/ps5-pro-sony"
+        },
+        {
+          "storeName": "لپ تاپ سیستانا",
+          "priceToman": 405400000,
+          "warranty": "کنسول پلی استیشن 5 پرو",
+          "inStock": true,
+          "url": "https://sistanalaptop.ir/product/کنسول-پلی-استیشن-5-پرو/"
         }
       ],
       "globalStores": [
@@ -9089,902 +9127,902 @@ window.__VALHALLA_BAZAAR__ = {
       "history": [
         {
           "date": "2026-06-09",
-          "toman": 61500000,
+          "toman": 344600000,
           "usd": 672.58
         },
         {
           "date": "2026-06-10",
-          "toman": 61500000,
+          "toman": 345000000,
           "usd": 672.26
         },
         {
           "date": "2026-06-11",
-          "toman": 61600000,
+          "toman": 345400000,
           "usd": 671.98
         },
         {
           "date": "2026-06-12",
-          "toman": 61700000,
+          "toman": 346100000,
           "usd": 671.73
         },
         {
           "date": "2026-06-13",
-          "toman": 61800000,
+          "toman": 346700000,
           "usd": 671.52
         },
         {
           "date": "2026-06-14",
-          "toman": 61900000,
+          "toman": 347500000,
           "usd": 671.35
         },
         {
           "date": "2026-06-15",
-          "toman": 62000000,
+          "toman": 348200000,
           "usd": 671.22
         },
         {
           "date": "2026-06-16",
-          "toman": 62200000,
+          "toman": 349000000,
           "usd": 671.12
         },
         {
           "date": "2026-06-17",
-          "toman": 62300000,
+          "toman": 349700000,
           "usd": 671.06
         },
         {
           "date": "2026-06-18",
-          "toman": 62400000,
+          "toman": 350300000,
           "usd": 671.04
         },
         {
           "date": "2026-06-19",
-          "toman": 62500000,
+          "toman": 350900000,
           "usd": 671.06
         },
         {
           "date": "2026-06-20",
-          "toman": 62500000,
+          "toman": 351400000,
           "usd": 671.12
         },
         {
           "date": "2026-06-21",
-          "toman": 62600000,
+          "toman": 351900000,
           "usd": 671.21
         },
         {
           "date": "2026-06-22",
-          "toman": 62700000,
+          "toman": 352300000,
           "usd": 671.35
         },
         {
           "date": "2026-06-23",
-          "toman": 62700000,
+          "toman": 352600000,
           "usd": 671.52
         },
         {
           "date": "2026-06-24",
-          "toman": 62700000,
+          "toman": 352800000,
           "usd": 671.73
         },
         {
           "date": "2026-06-25",
-          "toman": 62800000,
+          "toman": 353000000,
           "usd": 671.98
         },
         {
           "date": "2026-06-26",
-          "toman": 62800000,
+          "toman": 353200000,
           "usd": 672.26
         },
         {
           "date": "2026-06-27",
-          "toman": 62800000,
+          "toman": 353500000,
           "usd": 672.58
         },
         {
           "date": "2026-06-28",
-          "toman": 62800000,
+          "toman": 353700000,
           "usd": 672.93
         },
         {
           "date": "2026-06-29",
-          "toman": 62900000,
+          "toman": 354100000,
           "usd": 673.32
         },
         {
           "date": "2026-06-30",
-          "toman": 63000000,
+          "toman": 354500000,
           "usd": 673.74
         },
         {
           "date": "2026-07-01",
-          "toman": 63000000,
+          "toman": 355100000,
           "usd": 674.19
         },
         {
           "date": "2026-07-02",
-          "toman": 63100000,
+          "toman": 355800000,
           "usd": 674.67
         },
         {
           "date": "2026-07-03",
-          "toman": 63300000,
+          "toman": 356600000,
           "usd": 675.17
         },
         {
           "date": "2026-07-04",
-          "toman": 63400000,
+          "toman": 357600000,
           "usd": 675.71
         },
         {
           "date": "2026-07-05",
-          "toman": 63600000,
+          "toman": 358800000,
           "usd": 676.27
         },
         {
           "date": "2026-07-06",
-          "toman": 63900000,
+          "toman": 360200000,
           "usd": 676.86
         },
         {
           "date": "2026-07-07",
-          "toman": 64100000,
+          "toman": 361800000,
           "usd": 677.47
         },
         {
           "date": "2026-07-08",
-          "toman": 64400000,
+          "toman": 363500000,
           "usd": 678.1
         },
         {
           "date": "2026-07-09",
-          "toman": 64700000,
+          "toman": 365400000,
           "usd": 678.74
         },
         {
           "date": "2026-07-10",
-          "toman": 65100000,
+          "toman": 367400000,
           "usd": 679.41
         },
         {
           "date": "2026-07-11",
-          "toman": 65400000,
+          "toman": 369400000,
           "usd": 680.09
         },
         {
           "date": "2026-07-12",
-          "toman": 65800000,
+          "toman": 371600000,
           "usd": 680.79
         },
         {
           "date": "2026-07-13",
-          "toman": 66100000,
+          "toman": 373800000,
           "usd": 681.49
         },
         {
           "date": "2026-07-14",
-          "toman": 66500000,
+          "toman": 375900000,
           "usd": 682.21
         },
         {
           "date": "2026-07-15",
-          "toman": 66800000,
+          "toman": 378100000,
           "usd": 682.94
         },
         {
           "date": "2026-07-16",
-          "toman": 67200000,
+          "toman": 380100000,
           "usd": 683.67
         },
         {
           "date": "2026-07-17",
-          "toman": 67500000,
+          "toman": 382000000,
           "usd": 684.4
         },
         {
           "date": "2026-07-18",
-          "toman": 67800000,
+          "toman": 383700000,
           "usd": 685.14
         },
         {
           "date": "2026-07-19",
-          "toman": 68000000,
+          "toman": 385300000,
           "usd": 685.87
         },
         {
           "date": "2026-07-20",
-          "toman": 68300000,
+          "toman": 386600000,
           "usd": 686.61
         },
         {
           "date": "2026-07-21",
-          "toman": 68400000,
+          "toman": 387700000,
           "usd": 687.33
         },
         {
           "date": "2026-07-22",
-          "toman": 68600000,
+          "toman": 388500000,
           "usd": 688.06
         },
         {
           "date": "2026-07-23",
-          "toman": 68700000,
+          "toman": 389100000,
           "usd": 688.77
         },
         {
           "date": "2026-07-24",
-          "toman": 68700000,
+          "toman": 389400000,
           "usd": 689.47
         },
         {
           "date": "2026-07-25",
-          "toman": 68700000,
+          "toman": 389500000,
           "usd": 690.17
         },
         {
           "date": "2026-07-26",
-          "toman": 68700000,
+          "toman": 389300000,
           "usd": 690.84
         },
         {
           "date": "2026-07-27",
-          "toman": 68600000,
+          "toman": 388900000,
           "usd": 691.5
         },
         {
           "date": "2026-07-28",
-          "toman": 68500000,
+          "toman": 388300000,
           "usd": 692.15
         },
         {
           "date": "2026-07-29",
-          "toman": 68300000,
+          "toman": 387600000,
           "usd": 692.77
         },
         {
           "date": "2026-07-30",
-          "toman": 68200000,
+          "toman": 386600000,
           "usd": 693.37
         },
         {
           "date": "2026-07-31",
-          "toman": 68000000,
+          "toman": 385600000,
           "usd": 693.95
         },
         {
           "date": "2026-08-01",
-          "toman": 67800000,
+          "toman": 384500000,
           "usd": 694.5
         },
         {
           "date": "2026-08-02",
-          "toman": 67600000,
+          "toman": 383400000,
           "usd": 695.03
         },
         {
           "date": "2026-08-03",
-          "toman": 67400000,
+          "toman": 382300000,
           "usd": 695.53
         },
         {
           "date": "2026-08-04",
-          "toman": 67200000,
+          "toman": 381200000,
           "usd": 696.0
         },
         {
           "date": "2026-08-05",
-          "toman": 67000000,
+          "toman": 380100000,
           "usd": 696.44
         },
         {
           "date": "2026-08-06",
-          "toman": 66800000,
+          "toman": 379100000,
           "usd": 696.85
         },
         {
           "date": "2026-08-07",
-          "toman": 66600000,
+          "toman": 378200000,
           "usd": 697.22
         },
         {
           "date": "2026-08-08",
-          "toman": 66500000,
+          "toman": 377400000,
           "usd": 697.57
         },
         {
           "date": "2026-08-09",
-          "toman": 66300000,
+          "toman": 376700000,
           "usd": 697.87
         },
         {
           "date": "2026-08-10",
-          "toman": 66200000,
+          "toman": 376000000,
           "usd": 698.15
         },
         {
           "date": "2026-08-11",
-          "toman": 66100000,
+          "toman": 375500000,
           "usd": 698.38
         },
         {
           "date": "2026-08-12",
-          "toman": 66000000,
+          "toman": 375100000,
           "usd": 698.58
         },
         {
           "date": "2026-08-13",
-          "toman": 65900000,
+          "toman": 374700000,
           "usd": 698.74
         },
         {
           "date": "2026-08-14",
-          "toman": 65900000,
+          "toman": 374400000,
           "usd": 698.86
         },
         {
           "date": "2026-08-15",
-          "toman": 65800000,
+          "toman": 374000000,
           "usd": 698.95
         },
         {
           "date": "2026-08-16",
-          "toman": 65700000,
+          "toman": 373700000,
           "usd": 698.99
         },
         {
           "date": "2026-08-17",
-          "toman": 65700000,
+          "toman": 373400000,
           "usd": 699.0
         },
         {
           "date": "2026-08-18",
-          "toman": 65600000,
+          "toman": 373000000,
           "usd": 698.97
         },
         {
           "date": "2026-08-19",
-          "toman": 65500000,
+          "toman": 372500000,
           "usd": 698.9
         },
         {
           "date": "2026-08-20",
-          "toman": 65400000,
+          "toman": 371900000,
           "usd": 698.79
         },
         {
           "date": "2026-08-21",
-          "toman": 65200000,
+          "toman": 371200000,
           "usd": 698.64
         },
         {
           "date": "2026-08-22",
-          "toman": 65100000,
+          "toman": 370300000,
           "usd": 698.45
         },
         {
           "date": "2026-08-23",
-          "toman": 64900000,
+          "toman": 369300000,
           "usd": 698.23
         },
         {
           "date": "2026-08-24",
-          "toman": 64700000,
+          "toman": 368200000,
           "usd": 697.97
         },
         {
           "date": "2026-08-25",
-          "toman": 64500000,
+          "toman": 367000000,
           "usd": 697.68
         },
         {
           "date": "2026-08-26",
-          "toman": 64200000,
+          "toman": 365600000,
           "usd": 697.35
         },
         {
           "date": "2026-08-27",
-          "toman": 64000000,
+          "toman": 364200000,
           "usd": 696.98
         },
         {
           "date": "2026-08-28",
-          "toman": 63700000,
+          "toman": 362600000,
           "usd": 696.59
         },
         {
           "date": "2026-08-29",
-          "toman": 63400000,
+          "toman": 361000000,
           "usd": 696.16
         },
         {
           "date": "2026-08-30",
-          "toman": 63100000,
+          "toman": 359400000,
           "usd": 695.7
         },
         {
           "date": "2026-08-31",
-          "toman": 62800000,
+          "toman": 357800000,
           "usd": 695.21
         },
         {
           "date": "2026-09-01",
-          "toman": 62500000,
+          "toman": 356300000,
           "usd": 694.69
         },
         {
           "date": "2026-09-02",
-          "toman": 62300000,
+          "toman": 354900000,
           "usd": 694.15
         },
         {
           "date": "2026-09-03",
-          "toman": 62000000,
+          "toman": 353500000,
           "usd": 693.58
         },
         {
           "date": "2026-09-04",
-          "toman": 61800000,
+          "toman": 352400000,
           "usd": 692.98
         },
         {
           "date": "2026-09-05",
-          "toman": 61700000,
+          "toman": 351400000,
           "usd": 692.37
         },
         {
           "date": "2026-09-06",
-          "toman": 61500000,
+          "toman": 350700000,
           "usd": 691.73
         },
         {
           "date": "2026-09-07",
-          "toman": 61400000,
+          "toman": 350100000,
           "usd": 691.08
         },
         {
           "date": "2026-09-08",
-          "toman": 61400000,
+          "toman": 349900000,
           "usd": 690.4
         },
         {
           "date": "2026-09-09",
-          "toman": 61400000,
+          "toman": 349900000,
           "usd": 689.72
         },
         {
           "date": "2026-09-10",
-          "toman": 61400000,
+          "toman": 350200000,
           "usd": 689.02
         },
         {
           "date": "2026-09-11",
-          "toman": 61500000,
+          "toman": 350700000,
           "usd": 688.31
         },
         {
           "date": "2026-09-12",
-          "toman": 61600000,
+          "toman": 351500000,
           "usd": 687.59
         },
         {
           "date": "2026-09-13",
-          "toman": 61800000,
+          "toman": 352600000,
           "usd": 686.86
         },
         {
           "date": "2026-09-14",
-          "toman": 62000000,
+          "toman": 353800000,
           "usd": 686.13
         },
         {
           "date": "2026-09-15",
-          "toman": 62200000,
+          "toman": 355300000,
           "usd": 685.39
         },
         {
           "date": "2026-09-16",
-          "toman": 62500000,
+          "toman": 356900000,
           "usd": 684.66
         },
         {
           "date": "2026-09-17",
-          "toman": 62800000,
+          "toman": 358600000,
           "usd": 683.92
         },
         {
           "date": "2026-09-18",
-          "toman": 63100000,
+          "toman": 360400000,
           "usd": 683.19
         },
         {
           "date": "2026-09-19",
-          "toman": 63400000,
+          "toman": 362200000,
           "usd": 682.46
         },
         {
           "date": "2026-09-20",
-          "toman": 63700000,
+          "toman": 364100000,
           "usd": 681.74
         },
         {
           "date": "2026-09-21",
-          "toman": 64000000,
+          "toman": 365900000,
           "usd": 681.03
         },
         {
           "date": "2026-09-22",
-          "toman": 64300000,
+          "toman": 367700000,
           "usd": 680.33
         },
         {
           "date": "2026-09-23",
-          "toman": 64600000,
+          "toman": 369400000,
           "usd": 679.65
         },
         {
           "date": "2026-09-24",
-          "toman": 64800000,
+          "toman": 371000000,
           "usd": 678.98
         },
         {
           "date": "2026-09-25",
-          "toman": 65100000,
+          "toman": 372500000,
           "usd": 678.32
         },
         {
           "date": "2026-09-26",
-          "toman": 65300000,
+          "toman": 373800000,
           "usd": 677.68
         },
         {
           "date": "2026-09-27",
-          "toman": 65500000,
+          "toman": 375000000,
           "usd": 677.07
         },
         {
           "date": "2026-09-28",
-          "toman": 65600000,
+          "toman": 376000000,
           "usd": 676.47
         },
         {
           "date": "2026-09-29",
-          "toman": 65800000,
+          "toman": 377000000,
           "usd": 675.9
         },
         {
           "date": "2026-09-30",
-          "toman": 65900000,
+          "toman": 377800000,
           "usd": 675.36
         },
         {
           "date": "2026-10-01",
-          "toman": 66000000,
+          "toman": 378500000,
           "usd": 674.84
         },
         {
           "date": "2026-10-02",
-          "toman": 66100000,
+          "toman": 379100000,
           "usd": 674.35
         },
         {
           "date": "2026-10-03",
-          "toman": 66200000,
+          "toman": 379600000,
           "usd": 673.89
         },
         {
           "date": "2026-10-04",
-          "toman": 66300000,
+          "toman": 380200000,
           "usd": 673.46
         },
         {
           "date": "2026-10-05",
-          "toman": 66400000,
+          "toman": 380700000,
           "usd": 673.06
         },
         {
           "date": "2026-10-06",
-          "toman": 66400000,
+          "toman": 381200000,
           "usd": 672.7
         },
         {
           "date": "2026-10-07",
-          "toman": 66500000,
+          "toman": 381800000,
           "usd": 672.37
         },
         {
           "date": "2026-10-08",
-          "toman": 66600000,
+          "toman": 382400000,
           "usd": 672.07
         },
         {
           "date": "2026-10-09",
-          "toman": 66700000,
+          "toman": 383100000,
           "usd": 671.81
         },
         {
           "date": "2026-10-10",
-          "toman": 66900000,
+          "toman": 383900000,
           "usd": 671.59
         },
         {
           "date": "2026-10-11",
-          "toman": 67000000,
+          "toman": 384800000,
           "usd": 671.4
         },
         {
           "date": "2026-10-12",
-          "toman": 67200000,
+          "toman": 385800000,
           "usd": 671.26
         },
         {
           "date": "2026-10-13",
-          "toman": 67300000,
+          "toman": 386900000,
           "usd": 671.15
         },
         {
           "date": "2026-10-14",
-          "toman": 67500000,
+          "toman": 388100000,
           "usd": 671.07
         },
         {
           "date": "2026-10-15",
-          "toman": 67700000,
+          "toman": 389300000,
           "usd": 671.04
         },
         {
           "date": "2026-10-16",
-          "toman": 67900000,
+          "toman": 390600000,
           "usd": 671.05
         },
         {
           "date": "2026-10-17",
-          "toman": 68200000,
+          "toman": 391900000,
           "usd": 671.09
         },
         {
           "date": "2026-10-18",
-          "toman": 68400000,
+          "toman": 393200000,
           "usd": 671.18
         },
         {
           "date": "2026-10-19",
-          "toman": 68600000,
+          "toman": 394400000,
           "usd": 671.3
         },
         {
           "date": "2026-10-20",
-          "toman": 68800000,
+          "toman": 395600000,
           "usd": 671.46
         },
         {
           "date": "2026-10-21",
-          "toman": 68900000,
+          "toman": 396600000,
           "usd": 671.66
         },
         {
           "date": "2026-10-22",
-          "toman": 69100000,
+          "toman": 397500000,
           "usd": 671.89
         },
         {
           "date": "2026-10-23",
-          "toman": 69200000,
+          "toman": 398300000,
           "usd": 672.16
         },
         {
           "date": "2026-10-24",
-          "toman": 69300000,
+          "toman": 398800000,
           "usd": 672.47
         },
         {
           "date": "2026-10-25",
-          "toman": 69300000,
+          "toman": 399100000,
           "usd": 672.81
         },
         {
           "date": "2026-10-26",
-          "toman": 69300000,
+          "toman": 399200000,
           "usd": 673.18
         },
         {
           "date": "2026-10-27",
-          "toman": 69300000,
+          "toman": 399000000,
           "usd": 673.59
         },
         {
           "date": "2026-10-28",
-          "toman": 69200000,
+          "toman": 398600000,
           "usd": 674.03
         },
         {
           "date": "2026-10-29",
-          "toman": 69100000,
+          "toman": 397900000,
           "usd": 674.5
         },
         {
           "date": "2026-10-30",
-          "toman": 68900000,
+          "toman": 396900000,
           "usd": 675.0
         },
         {
           "date": "2026-10-31",
-          "toman": 68700000,
+          "toman": 395800000,
           "usd": 675.53
         },
         {
           "date": "2026-11-01",
-          "toman": 68400000,
+          "toman": 394400000,
           "usd": 676.08
         },
         {
           "date": "2026-11-02",
-          "toman": 68100000,
+          "toman": 392800000,
           "usd": 676.66
         },
         {
           "date": "2026-11-03",
-          "toman": 67800000,
+          "toman": 391000000,
           "usd": 677.26
         },
         {
           "date": "2026-11-04",
-          "toman": 67500000,
+          "toman": 389200000,
           "usd": 677.88
         },
         {
           "date": "2026-11-05",
-          "toman": 67100000,
+          "toman": 387300000,
           "usd": 678.53
         },
         {
           "date": "2026-11-06",
-          "toman": 66800000,
+          "toman": 385300000,
           "usd": 679.19
         },
         {
           "date": "2026-11-07",
-          "toman": 66400000,
+          "toman": 383300000,
           "usd": 679.86
         },
         {
           "date": "2026-11-08",
-          "toman": 66100000,
+          "toman": 381300000,
           "usd": 680.55
         },
         {
           "date": "2026-11-09",
-          "toman": 65800000,
+          "toman": 379400000,
           "usd": 681.26
         },
         {
           "date": "2026-11-10",
-          "toman": 65400000,
+          "toman": 377700000,
           "usd": 681.97
         },
         {
           "date": "2026-11-11",
-          "toman": 65100000,
+          "toman": 376000000,
           "usd": 682.69
         },
         {
           "date": "2026-11-12",
-          "toman": 64900000,
+          "toman": 374500000,
           "usd": 683.42
         },
         {
           "date": "2026-11-13",
-          "toman": 64600000,
+          "toman": 373200000,
           "usd": 684.16
         },
         {
           "date": "2026-11-14",
-          "toman": 64400000,
+          "toman": 372000000,
           "usd": 684.89
         },
         {
           "date": "2026-11-15",
-          "toman": 64200000,
+          "toman": 371100000,
           "usd": 685.63
         },
         {
           "date": "2026-11-16",
-          "toman": 64100000,
+          "toman": 370300000,
           "usd": 686.36
         },
         {
           "date": "2026-11-17",
-          "toman": 64000000,
+          "toman": 369700000,
           "usd": 687.09
         },
         {
           "date": "2026-11-18",
-          "toman": 63900000,
+          "toman": 369300000,
           "usd": 687.82
         },
         {
           "date": "2026-11-19",
-          "toman": 63800000,
+          "toman": 369000000,
           "usd": 688.53
         },
         {
           "date": "2026-11-20",
-          "toman": 63800000,
+          "toman": 368800000,
           "usd": 689.24
         },
         {
           "date": "2026-11-21",
-          "toman": 63800000,
+          "toman": 368700000,
           "usd": 689.94
         },
         {
           "date": "2026-11-22",
-          "toman": 63800000,
+          "toman": 368700000,
           "usd": 690.62
         },
         {
           "date": "2026-11-23",
-          "toman": 63700000,
+          "toman": 368700000,
           "usd": 691.28
         },
         {
           "date": "2026-11-24",
-          "toman": 63700000,
+          "toman": 368800000,
           "usd": 691.93
         },
         {
           "date": "2026-11-25",
-          "toman": 63700000,
+          "toman": 368800000,
           "usd": 692.56
         },
         {
           "date": "2026-11-26",
-          "toman": 63700000,
+          "toman": 368800000,
           "usd": 693.17
         },
         {
           "date": "2026-11-27",
-          "toman": 63700000,
+          "toman": 368700000,
           "usd": 693.76
         },
         {
           "date": "2026-11-28",
-          "toman": 63700000,
+          "toman": 368600000,
           "usd": 694.32
         },
         {
           "date": "2026-11-29",
-          "toman": 63600000,
+          "toman": 368400000,
           "usd": 694.86
         },
         {
           "date": "2026-11-30",
-          "toman": 63600000,
+          "toman": 368200000,
           "usd": 695.37
         },
         {
           "date": "2026-12-01",
-          "toman": 63500000,
+          "toman": 367900000,
           "usd": 695.85
         },
         {
           "date": "2026-12-02",
-          "toman": 63400000,
+          "toman": 367500000,
           "usd": 696.3
         },
         {
           "date": "2026-12-03",
-          "toman": 63300000,
+          "toman": 367000000,
           "usd": 696.72
         },
         {
           "date": "2026-12-04",
-          "toman": 63200000,
+          "toman": 366500000,
           "usd": 697.1
         },
         {
           "date": "2026-12-05",
-          "toman": 65900000,
+          "toman": 381999000,
           "usd": 699
         }
       ]
@@ -9997,7 +10035,7 @@ window.__VALHALLA_BAZAAR__ = {
       "categoryFa": "کنسول و گیمینگ",
       "brand": "Valve",
       "salesScore": 88,
-      "image": "",
+      "image": "assets/bazaar/products/steam-deck-oled-512.png",
       "summaryFa": "بهترین کنسول دستی اجرای بازی‌های استیم و PC با نمایشگر HDR OLED 90Hz، پردازنده ۶ نانومتری کم‌مصرف و شارژدهی عالی.",
       "specs": [
         [
@@ -10017,40 +10055,27 @@ window.__VALHALLA_BAZAAR__ = {
           "SteamOS (پشتیبانی کامل ویندوز/پروتون)"
         ]
       ],
-      "minPriceToman": 50800000,
-      "maxPriceToman": 53500000,
+      "syncedUsdRate": 299900,
+      "minPriceToman": 277000000,
+      "maxPriceToman": 325130000,
       "usdPrice": 549,
       "aedPrice": 2199,
-      "bestBuyUrl": "https://torob.com/search/?query=Steam%20Deck%20OLED",
-      "bestStoreName": "فروشندگان ترب",
+      "bestBuyUrl": "https://mirajanebi.ir/product/استیم-دک-oled-ولو،-۵۱۲-گیگابایت/",
+      "bestStoreName": "میرا جانبی",
       "stores": [
         {
-          "storeName": "فروشندگان ترب",
-          "priceToman": 50800000,
-          "warranty": "مقایسه قیمت ایران",
+          "storeName": "میرا جانبی",
+          "priceToman": 277000000,
+          "warranty": "استیم دک OLED ولو، ۵۱۲ گیگابایت",
           "inStock": true,
-          "url": "https://torob.com/search/?query=Steam%20Deck%20OLED"
+          "url": "https://mirajanebi.ir/product/استیم-دک-oled-ولو،-۵۱۲-گیگابایت/"
         },
         {
           "storeName": "اگزوگیم",
-          "priceToman": 51200000,
-          "warranty": "پلمپ + کیف حمل اورجینال",
+          "priceToman": 325130000,
+          "warranty": "کنسول Valve Steam Deck OLED - 512GB · گارانتی اصالت",
           "inStock": true,
-          "url": "https://exo.ir/index.php?route=product/search&search=Steam%20Deck%20OLED"
-        },
-        {
-          "storeName": "لیون کامپیوتر",
-          "priceToman": 52200000,
-          "warranty": "تضمین اصالت",
-          "inStock": true,
-          "url": "https://www.lioncomputer.com/search?q=Steam%20Deck%20OLED"
-        },
-        {
-          "storeName": "دیجی‌کالا",
-          "priceToman": 53500000,
-          "warranty": "ضمانت ۷ روزه تست",
-          "inStock": true,
-          "url": "https://www.digikala.com/search/?q=Steam%20Deck%20OLED"
+          "url": "https://exo.ir/product/valve-steam-deck-oled-512gb"
         }
       ],
       "globalStores": [
@@ -10076,902 +10101,902 @@ window.__VALHALLA_BAZAAR__ = {
       "history": [
         {
           "date": "2026-06-09",
-          "toman": 49900000,
+          "toman": 261000000,
           "usd": 546.0
         },
         {
           "date": "2026-06-10",
-          "toman": 49900000,
+          "toman": 261300000,
           "usd": 546.38
         },
         {
           "date": "2026-06-11",
-          "toman": 50000000,
+          "toman": 261500000,
           "usd": 546.75
         },
         {
           "date": "2026-06-12",
-          "toman": 50000000,
+          "toman": 261500000,
           "usd": 547.08
         },
         {
           "date": "2026-06-13",
-          "toman": 49900000,
+          "toman": 261500000,
           "usd": 547.4
         },
         {
           "date": "2026-06-14",
-          "toman": 49900000,
+          "toman": 261400000,
           "usd": 547.69
         },
         {
           "date": "2026-06-15",
-          "toman": 49900000,
+          "toman": 261300000,
           "usd": 547.95
         },
         {
           "date": "2026-06-16",
-          "toman": 49800000,
+          "toman": 261100000,
           "usd": 548.18
         },
         {
           "date": "2026-06-17",
-          "toman": 49800000,
+          "toman": 261000000,
           "usd": 548.38
         },
         {
           "date": "2026-06-18",
-          "toman": 49800000,
+          "toman": 260800000,
           "usd": 548.56
         },
         {
           "date": "2026-06-19",
-          "toman": 49700000,
+          "toman": 260700000,
           "usd": 548.71
         },
         {
           "date": "2026-06-20",
-          "toman": 49700000,
+          "toman": 260700000,
           "usd": 548.83
         },
         {
           "date": "2026-06-21",
-          "toman": 49700000,
+          "toman": 260700000,
           "usd": 548.91
         },
         {
           "date": "2026-06-22",
-          "toman": 49700000,
+          "toman": 260700000,
           "usd": 548.97
         },
         {
           "date": "2026-06-23",
-          "toman": 49700000,
+          "toman": 260900000,
           "usd": 549.0
         },
         {
           "date": "2026-06-24",
-          "toman": 49700000,
+          "toman": 261000000,
           "usd": 548.99
         },
         {
           "date": "2026-06-25",
-          "toman": 49700000,
+          "toman": 261200000,
           "usd": 548.96
         },
         {
           "date": "2026-06-26",
-          "toman": 49800000,
+          "toman": 261400000,
           "usd": 548.9
         },
         {
           "date": "2026-06-27",
-          "toman": 49800000,
+          "toman": 261600000,
           "usd": 548.8
         },
         {
           "date": "2026-06-28",
-          "toman": 49800000,
+          "toman": 261900000,
           "usd": 548.68
         },
         {
           "date": "2026-06-29",
-          "toman": 49900000,
+          "toman": 262100000,
           "usd": 548.52
         },
         {
           "date": "2026-06-30",
-          "toman": 49900000,
+          "toman": 262200000,
           "usd": 548.34
         },
         {
           "date": "2026-07-01",
-          "toman": 49900000,
+          "toman": 262300000,
           "usd": 548.13
         },
         {
           "date": "2026-07-02",
-          "toman": 49900000,
+          "toman": 262300000,
           "usd": 547.89
         },
         {
           "date": "2026-07-03",
-          "toman": 49800000,
+          "toman": 262200000,
           "usd": 547.62
         },
         {
           "date": "2026-07-04",
-          "toman": 49800000,
+          "toman": 261900000,
           "usd": 547.33
         },
         {
           "date": "2026-07-05",
-          "toman": 49700000,
+          "toman": 261600000,
           "usd": 547.01
         },
         {
           "date": "2026-07-06",
-          "toman": 49600000,
+          "toman": 261100000,
           "usd": 546.67
         },
         {
           "date": "2026-07-07",
-          "toman": 49500000,
+          "toman": 260400000,
           "usd": 546.3
         },
         {
           "date": "2026-07-08",
-          "toman": 49300000,
+          "toman": 259600000,
           "usd": 545.91
         },
         {
           "date": "2026-07-09",
-          "toman": 49100000,
+          "toman": 258700000,
           "usd": 545.5
         },
         {
           "date": "2026-07-10",
-          "toman": 48900000,
+          "toman": 257600000,
           "usd": 545.06
         },
         {
           "date": "2026-07-11",
-          "toman": 48700000,
+          "toman": 256500000,
           "usd": 544.61
         },
         {
           "date": "2026-07-12",
-          "toman": 48500000,
+          "toman": 255200000,
           "usd": 544.14
         },
         {
           "date": "2026-07-13",
-          "toman": 48200000,
+          "toman": 253900000,
           "usd": 543.65
         },
         {
           "date": "2026-07-14",
-          "toman": 47900000,
+          "toman": 252500000,
           "usd": 543.15
         },
         {
           "date": "2026-07-15",
-          "toman": 47700000,
+          "toman": 251200000,
           "usd": 542.63
         },
         {
           "date": "2026-07-16",
-          "toman": 47400000,
+          "toman": 249800000,
           "usd": 542.1
         },
         {
           "date": "2026-07-17",
-          "toman": 47200000,
+          "toman": 248500000,
           "usd": 541.55
         },
         {
           "date": "2026-07-18",
-          "toman": 46900000,
+          "toman": 247200000,
           "usd": 541.0
         },
         {
           "date": "2026-07-19",
-          "toman": 46700000,
+          "toman": 246000000,
           "usd": 540.44
         },
         {
           "date": "2026-07-20",
-          "toman": 46500000,
+          "toman": 245000000,
           "usd": 539.87
         },
         {
           "date": "2026-07-21",
-          "toman": 46300000,
+          "toman": 244100000,
           "usd": 539.3
         },
         {
           "date": "2026-07-22",
-          "toman": 46200000,
+          "toman": 243300000,
           "usd": 538.73
         },
         {
           "date": "2026-07-23",
-          "toman": 46000000,
+          "toman": 242700000,
           "usd": 538.15
         },
         {
           "date": "2026-07-24",
-          "toman": 46000000,
+          "toman": 242300000,
           "usd": 537.57
         },
         {
           "date": "2026-07-25",
-          "toman": 45900000,
+          "toman": 242100000,
           "usd": 536.99
         },
         {
           "date": "2026-07-26",
-          "toman": 45900000,
+          "toman": 242000000,
           "usd": 536.42
         },
         {
           "date": "2026-07-27",
-          "toman": 45900000,
+          "toman": 242200000,
           "usd": 535.85
         },
         {
           "date": "2026-07-28",
-          "toman": 45900000,
+          "toman": 242400000,
           "usd": 535.29
         },
         {
           "date": "2026-07-29",
-          "toman": 46000000,
+          "toman": 242900000,
           "usd": 534.73
         },
         {
           "date": "2026-07-30",
-          "toman": 46100000,
+          "toman": 243500000,
           "usd": 534.18
         },
         {
           "date": "2026-07-31",
-          "toman": 46200000,
+          "toman": 244100000,
           "usd": 533.65
         },
         {
           "date": "2026-08-01",
-          "toman": 46300000,
+          "toman": 244900000,
           "usd": 533.12
         },
         {
           "date": "2026-08-02",
-          "toman": 46500000,
+          "toman": 245700000,
           "usd": 532.61
         },
         {
           "date": "2026-08-03",
-          "toman": 46600000,
+          "toman": 246600000,
           "usd": 532.12
         },
         {
           "date": "2026-08-04",
-          "toman": 46800000,
+          "toman": 247500000,
           "usd": 531.64
         },
         {
           "date": "2026-08-05",
-          "toman": 46900000,
+          "toman": 248400000,
           "usd": 531.18
         },
         {
           "date": "2026-08-06",
-          "toman": 47100000,
+          "toman": 249200000,
           "usd": 530.74
         },
         {
           "date": "2026-08-07",
-          "toman": 47200000,
+          "toman": 250000000,
           "usd": 530.31
         },
         {
           "date": "2026-08-08",
-          "toman": 47300000,
+          "toman": 250800000,
           "usd": 529.91
         },
         {
           "date": "2026-08-09",
-          "toman": 47500000,
+          "toman": 251500000,
           "usd": 529.53
         },
         {
           "date": "2026-08-10",
-          "toman": 47600000,
+          "toman": 252200000,
           "usd": 529.18
         },
         {
           "date": "2026-08-11",
-          "toman": 47700000,
+          "toman": 252700000,
           "usd": 528.85
         },
         {
           "date": "2026-08-12",
-          "toman": 47700000,
+          "toman": 253200000,
           "usd": 528.54
         },
         {
           "date": "2026-08-13",
-          "toman": 47800000,
+          "toman": 253700000,
           "usd": 528.26
         },
         {
           "date": "2026-08-14",
-          "toman": 47900000,
+          "toman": 254100000,
           "usd": 528.01
         },
         {
           "date": "2026-08-15",
-          "toman": 47900000,
+          "toman": 254500000,
           "usd": 527.79
         },
         {
           "date": "2026-08-16",
-          "toman": 48000000,
+          "toman": 254900000,
           "usd": 527.59
         },
         {
           "date": "2026-08-17",
-          "toman": 48100000,
+          "toman": 255200000,
           "usd": 527.43
         },
         {
           "date": "2026-08-18",
-          "toman": 48100000,
+          "toman": 255700000,
           "usd": 527.29
         },
         {
           "date": "2026-08-19",
-          "toman": 48200000,
+          "toman": 256100000,
           "usd": 527.18
         },
         {
           "date": "2026-08-20",
-          "toman": 48300000,
+          "toman": 256600000,
           "usd": 527.1
         },
         {
           "date": "2026-08-21",
-          "toman": 48400000,
+          "toman": 257200000,
           "usd": 527.06
         },
         {
           "date": "2026-08-22",
-          "toman": 48500000,
+          "toman": 257900000,
           "usd": 527.04
         },
         {
           "date": "2026-08-23",
-          "toman": 48600000,
+          "toman": 258700000,
           "usd": 527.05
         },
         {
           "date": "2026-08-24",
-          "toman": 48800000,
+          "toman": 259600000,
           "usd": 527.1
         },
         {
           "date": "2026-08-25",
-          "toman": 48900000,
+          "toman": 260600000,
           "usd": 527.17
         },
         {
           "date": "2026-08-26",
-          "toman": 49100000,
+          "toman": 261700000,
           "usd": 527.28
         },
         {
           "date": "2026-08-27",
-          "toman": 49400000,
+          "toman": 262900000,
           "usd": 527.41
         },
         {
           "date": "2026-08-28",
-          "toman": 49600000,
+          "toman": 264200000,
           "usd": 527.57
         },
         {
           "date": "2026-08-29",
-          "toman": 49800000,
+          "toman": 265600000,
           "usd": 527.77
         },
         {
           "date": "2026-08-30",
-          "toman": 50100000,
+          "toman": 267100000,
           "usd": 527.99
         },
         {
           "date": "2026-08-31",
-          "toman": 50300000,
+          "toman": 268500000,
           "usd": 528.23
         },
         {
           "date": "2026-09-01",
-          "toman": 50600000,
+          "toman": 270000000,
           "usd": 528.51
         },
         {
           "date": "2026-09-02",
-          "toman": 50900000,
+          "toman": 271500000,
           "usd": 528.81
         },
         {
           "date": "2026-09-03",
-          "toman": 51100000,
+          "toman": 272900000,
           "usd": 529.14
         },
         {
           "date": "2026-09-04",
-          "toman": 51300000,
+          "toman": 274300000,
           "usd": 529.49
         },
         {
           "date": "2026-09-05",
-          "toman": 51600000,
+          "toman": 275600000,
           "usd": 529.87
         },
         {
           "date": "2026-09-06",
-          "toman": 51800000,
+          "toman": 276700000,
           "usd": 530.27
         },
         {
           "date": "2026-09-07",
-          "toman": 51900000,
+          "toman": 277700000,
           "usd": 530.69
         },
         {
           "date": "2026-09-08",
-          "toman": 52100000,
+          "toman": 278600000,
           "usd": 531.13
         },
         {
           "date": "2026-09-09",
-          "toman": 52200000,
+          "toman": 279200000,
           "usd": 531.59
         },
         {
           "date": "2026-09-10",
-          "toman": 52300000,
+          "toman": 279700000,
           "usd": 532.06
         },
         {
           "date": "2026-09-11",
-          "toman": 52300000,
+          "toman": 280000000,
           "usd": 532.56
         },
         {
           "date": "2026-09-12",
-          "toman": 52300000,
+          "toman": 280100000,
           "usd": 533.07
         },
         {
           "date": "2026-09-13",
-          "toman": 52300000,
+          "toman": 280000000,
           "usd": 533.59
         },
         {
           "date": "2026-09-14",
-          "toman": 52200000,
+          "toman": 279700000,
           "usd": 534.12
         },
         {
           "date": "2026-09-15",
-          "toman": 52100000,
+          "toman": 279300000,
           "usd": 534.67
         },
         {
           "date": "2026-09-16",
-          "toman": 52000000,
+          "toman": 278700000,
           "usd": 535.22
         },
         {
           "date": "2026-09-17",
-          "toman": 51900000,
+          "toman": 278000000,
           "usd": 535.79
         },
         {
           "date": "2026-09-18",
-          "toman": 51700000,
+          "toman": 277200000,
           "usd": 536.36
         },
         {
           "date": "2026-09-19",
-          "toman": 51500000,
+          "toman": 276300000,
           "usd": 536.93
         },
         {
           "date": "2026-09-20",
-          "toman": 51400000,
+          "toman": 275300000,
           "usd": 537.51
         },
         {
           "date": "2026-09-21",
-          "toman": 51200000,
+          "toman": 274400000,
           "usd": 538.08
         },
         {
           "date": "2026-09-22",
-          "toman": 51000000,
+          "toman": 273400000,
           "usd": 538.66
         },
         {
           "date": "2026-09-23",
-          "toman": 50800000,
+          "toman": 272400000,
           "usd": 539.24
         },
         {
           "date": "2026-09-24",
-          "toman": 50600000,
+          "toman": 271500000,
           "usd": 539.81
         },
         {
           "date": "2026-09-25",
-          "toman": 50400000,
+          "toman": 270700000,
           "usd": 540.38
         },
         {
           "date": "2026-09-26",
-          "toman": 50300000,
+          "toman": 269900000,
           "usd": 540.94
         },
         {
           "date": "2026-09-27",
-          "toman": 50200000,
+          "toman": 269200000,
           "usd": 541.49
         },
         {
           "date": "2026-09-28",
-          "toman": 50000000,
+          "toman": 268700000,
           "usd": 542.04
         },
         {
           "date": "2026-09-29",
-          "toman": 49900000,
+          "toman": 268200000,
           "usd": 542.57
         },
         {
           "date": "2026-09-30",
-          "toman": 49800000,
+          "toman": 267700000,
           "usd": 543.09
         },
         {
           "date": "2026-10-01",
-          "toman": 49800000,
+          "toman": 267400000,
           "usd": 543.59
         },
         {
           "date": "2026-10-02",
-          "toman": 49700000,
+          "toman": 267100000,
           "usd": 544.08
         },
         {
           "date": "2026-10-03",
-          "toman": 49700000,
+          "toman": 266900000,
           "usd": 544.56
         },
         {
           "date": "2026-10-04",
-          "toman": 49600000,
+          "toman": 266700000,
           "usd": 545.01
         },
         {
           "date": "2026-10-05",
-          "toman": 49600000,
+          "toman": 266600000,
           "usd": 545.45
         },
         {
           "date": "2026-10-06",
-          "toman": 49500000,
+          "toman": 266400000,
           "usd": 545.86
         },
         {
           "date": "2026-10-07",
-          "toman": 49500000,
+          "toman": 266300000,
           "usd": 546.26
         },
         {
           "date": "2026-10-08",
-          "toman": 49500000,
+          "toman": 266100000,
           "usd": 546.63
         },
         {
           "date": "2026-10-09",
-          "toman": 49400000,
+          "toman": 265800000,
           "usd": 546.97
         },
         {
           "date": "2026-10-10",
-          "toman": 49300000,
+          "toman": 265500000,
           "usd": 547.3
         },
         {
           "date": "2026-10-11",
-          "toman": 49200000,
+          "toman": 265100000,
           "usd": 547.59
         },
         {
           "date": "2026-10-12",
-          "toman": 49100000,
+          "toman": 264700000,
           "usd": 547.86
         },
         {
           "date": "2026-10-13",
-          "toman": 49000000,
+          "toman": 264100000,
           "usd": 548.1
         },
         {
           "date": "2026-10-14",
-          "toman": 48900000,
+          "toman": 263500000,
           "usd": 548.32
         },
         {
           "date": "2026-10-15",
-          "toman": 48800000,
+          "toman": 262800000,
           "usd": 548.51
         },
         {
           "date": "2026-10-16",
-          "toman": 48600000,
+          "toman": 262000000,
           "usd": 548.66
         },
         {
           "date": "2026-10-17",
-          "toman": 48500000,
+          "toman": 261200000,
           "usd": 548.79
         },
         {
           "date": "2026-10-18",
-          "toman": 48300000,
+          "toman": 260400000,
           "usd": 548.89
         },
         {
           "date": "2026-10-19",
-          "toman": 48100000,
+          "toman": 259500000,
           "usd": 548.95
         },
         {
           "date": "2026-10-20",
-          "toman": 48000000,
+          "toman": 258700000,
           "usd": 548.99
         },
         {
           "date": "2026-10-21",
-          "toman": 47800000,
+          "toman": 257900000,
           "usd": 549.0
         },
         {
           "date": "2026-10-22",
-          "toman": 47700000,
+          "toman": 257100000,
           "usd": 548.98
         },
         {
           "date": "2026-10-23",
-          "toman": 47500000,
+          "toman": 256500000,
           "usd": 548.92
         },
         {
           "date": "2026-10-24",
-          "toman": 47400000,
+          "toman": 256000000,
           "usd": 548.84
         },
         {
           "date": "2026-10-25",
-          "toman": 47300000,
+          "toman": 255600000,
           "usd": 548.72
         },
         {
           "date": "2026-10-26",
-          "toman": 47300000,
+          "toman": 255300000,
           "usd": 548.58
         },
         {
           "date": "2026-10-27",
-          "toman": 47300000,
+          "toman": 255200000,
           "usd": 548.41
         },
         {
           "date": "2026-10-28",
-          "toman": 47300000,
+          "toman": 255400000,
           "usd": 548.2
         },
         {
           "date": "2026-10-29",
-          "toman": 47300000,
+          "toman": 255600000,
           "usd": 547.97
         },
         {
           "date": "2026-10-30",
-          "toman": 47400000,
+          "toman": 256100000,
           "usd": 547.72
         },
         {
           "date": "2026-10-31",
-          "toman": 47500000,
+          "toman": 256800000,
           "usd": 547.43
         },
         {
           "date": "2026-11-01",
-          "toman": 47600000,
+          "toman": 257700000,
           "usd": 547.12
         },
         {
           "date": "2026-11-02",
-          "toman": 47800000,
+          "toman": 258700000,
           "usd": 546.78
         },
         {
           "date": "2026-11-03",
-          "toman": 48000000,
+          "toman": 259800000,
           "usd": 546.42
         },
         {
           "date": "2026-11-04",
-          "toman": 48200000,
+          "toman": 261100000,
           "usd": 546.04
         },
         {
           "date": "2026-11-05",
-          "toman": 48500000,
+          "toman": 262600000,
           "usd": 545.64
         },
         {
           "date": "2026-11-06",
-          "toman": 48800000,
+          "toman": 264000000,
           "usd": 545.21
         },
         {
           "date": "2026-11-07",
-          "toman": 49000000,
+          "toman": 265600000,
           "usd": 544.76
         },
         {
           "date": "2026-11-08",
-          "toman": 49300000,
+          "toman": 267200000,
           "usd": 544.3
         },
         {
           "date": "2026-11-09",
-          "toman": 49600000,
+          "toman": 268700000,
           "usd": 543.81
         },
         {
           "date": "2026-11-10",
-          "toman": 49800000,
+          "toman": 270300000,
           "usd": 543.31
         },
         {
           "date": "2026-11-11",
-          "toman": 50100000,
+          "toman": 271800000,
           "usd": 542.8
         },
         {
           "date": "2026-11-12",
-          "toman": 50400000,
+          "toman": 273200000,
           "usd": 542.27
         },
         {
           "date": "2026-11-13",
-          "toman": 50600000,
+          "toman": 274500000,
           "usd": 541.74
         },
         {
           "date": "2026-11-14",
-          "toman": 50800000,
+          "toman": 275700000,
           "usd": 541.19
         },
         {
           "date": "2026-11-15",
-          "toman": 51000000,
+          "toman": 276800000,
           "usd": 540.63
         },
         {
           "date": "2026-11-16",
-          "toman": 51200000,
+          "toman": 277800000,
           "usd": 540.06
         },
         {
           "date": "2026-11-17",
-          "toman": 51300000,
+          "toman": 278600000,
           "usd": 539.49
         },
         {
           "date": "2026-11-18",
-          "toman": 51400000,
+          "toman": 279400000,
           "usd": 538.92
         },
         {
           "date": "2026-11-19",
-          "toman": 51500000,
+          "toman": 280000000,
           "usd": 538.34
         },
         {
           "date": "2026-11-20",
-          "toman": 51600000,
+          "toman": 280600000,
           "usd": 537.76
         },
         {
           "date": "2026-11-21",
-          "toman": 51700000,
+          "toman": 281000000,
           "usd": 537.19
         },
         {
           "date": "2026-11-22",
-          "toman": 51800000,
+          "toman": 281400000,
           "usd": 536.61
         },
         {
           "date": "2026-11-23",
-          "toman": 51800000,
+          "toman": 281700000,
           "usd": 536.04
         },
         {
           "date": "2026-11-24",
-          "toman": 51800000,
+          "toman": 282000000,
           "usd": 535.47
         },
         {
           "date": "2026-11-25",
-          "toman": 51900000,
+          "toman": 282300000,
           "usd": 534.92
         },
         {
           "date": "2026-11-26",
-          "toman": 51900000,
+          "toman": 282600000,
           "usd": 534.37
         },
         {
           "date": "2026-11-27",
-          "toman": 52000000,
+          "toman": 283000000,
           "usd": 533.83
         },
         {
           "date": "2026-11-28",
-          "toman": 52000000,
+          "toman": 283300000,
           "usd": 533.3
         },
         {
           "date": "2026-11-29",
-          "toman": 52100000,
+          "toman": 283800000,
           "usd": 532.78
         },
         {
           "date": "2026-11-30",
-          "toman": 52200000,
+          "toman": 284200000,
           "usd": 532.28
         },
         {
           "date": "2026-12-01",
-          "toman": 52300000,
+          "toman": 284800000,
           "usd": 531.8
         },
         {
           "date": "2026-12-02",
-          "toman": 52400000,
+          "toman": 285400000,
           "usd": 531.33
         },
         {
           "date": "2026-12-03",
-          "toman": 52500000,
+          "toman": 286000000,
           "usd": 530.88
         },
         {
           "date": "2026-12-04",
-          "toman": 52600000,
+          "toman": 286700000,
           "usd": 530.45
         },
         {
           "date": "2026-12-05",
-          "toman": 50800000,
+          "toman": 277000000,
           "usd": 549
         }
       ]
@@ -11004,40 +11029,20 @@ window.__VALHALLA_BAZAAR__ = {
           "4K 60fps روی تلویزیون"
         ]
       ],
-      "minPriceToman": 47200000,
-      "maxPriceToman": 48450000,
+      "syncedUsdRate": 299900,
+      "minPriceToman": 164000000,
+      "maxPriceToman": 164000000,
       "usdPrice": 449,
       "aedPrice": 1799,
-      "bestBuyUrl": "https://torob.com/search/?query=Nintendo%20Switch%202",
-      "bestStoreName": "فروشندگان ترب",
+      "bestBuyUrl": "https://www.technolife.ir/product-76719/%DA%A9%D9%86%D8%B3%D9%88%D9%84-%D9%86%DB%8C%D9%86%D8%AA%D9%86%D8%AF%D9%88-%D8%B3%D9%88%DB%8C%DB%8C%DA%86-2-%D9%85%D8%B4%DA%A9%DB%8C",
+      "bestStoreName": "تکنولایف",
       "stores": [
         {
-          "storeName": "فروشندگان ترب",
-          "priceToman": 47200000,
-          "warranty": "کف قیمت فروشگاه‌ها",
-          "inStock": true,
-          "url": "https://torob.com/search/?query=Nintendo%20Switch%202"
-        },
-        {
-          "storeName": "اگزوگیم",
-          "priceToman": 47500000,
-          "warranty": "تحویل پلمپ کارخانه",
-          "inStock": true,
-          "url": "https://exo.ir/index.php?route=product/search&search=Nintendo%20Switch%202"
-        },
-        {
-          "storeName": "ایمالز",
-          "priceToman": 48000000,
-          "warranty": "لیست فروشندگان معتبر",
-          "inStock": true,
-          "url": "https://emalls.ir/Search.aspx?q=Nintendo%20Switch%202"
-        },
-        {
           "storeName": "تکنولایف",
-          "priceToman": 48450000,
-          "warranty": "ضمانت اصالت فیزیکی",
+          "priceToman": 164000000,
+          "warranty": "کنسول نینتندو سوییچ 2 مشکی · گارانتی رسمی",
           "inStock": true,
-          "url": "https://www.technolife.ir/product/list/search?keywords=Nintendo%20Switch%202"
+          "url": "https://www.technolife.ir/product-76719/%DA%A9%D9%86%D8%B3%D9%88%D9%84-%D9%86%DB%8C%D9%86%D8%AA%D9%86%D8%AF%D9%88-%D8%B3%D9%88%DB%8C%DB%8C%DA%86-2-%D9%85%D8%B4%DA%A9%DB%8C"
         }
       ],
       "globalStores": [
@@ -11063,902 +11068,902 @@ window.__VALHALLA_BAZAAR__ = {
       "history": [
         {
           "date": "2026-06-09",
-          "toman": 46000000,
+          "toman": 155800000,
           "usd": 432.19
         },
         {
           "date": "2026-06-10",
-          "toman": 46200000,
+          "toman": 156400000,
           "usd": 432.43
         },
         {
           "date": "2026-06-11",
-          "toman": 46400000,
+          "toman": 156900000,
           "usd": 432.69
         },
         {
           "date": "2026-06-12",
-          "toman": 46500000,
+          "toman": 157500000,
           "usd": 432.98
         },
         {
           "date": "2026-06-13",
-          "toman": 46600000,
+          "toman": 157900000,
           "usd": 433.28
         },
         {
           "date": "2026-06-14",
-          "toman": 46800000,
+          "toman": 158400000,
           "usd": 433.6
         },
         {
           "date": "2026-06-15",
-          "toman": 46900000,
+          "toman": 158800000,
           "usd": 433.94
         },
         {
           "date": "2026-06-16",
-          "toman": 47000000,
+          "toman": 159100000,
           "usd": 434.3
         },
         {
           "date": "2026-06-17",
-          "toman": 47000000,
+          "toman": 159400000,
           "usd": 434.67
         },
         {
           "date": "2026-06-18",
-          "toman": 47100000,
+          "toman": 159700000,
           "usd": 435.06
         },
         {
           "date": "2026-06-19",
-          "toman": 47200000,
+          "toman": 159900000,
           "usd": 435.46
         },
         {
           "date": "2026-06-20",
-          "toman": 47200000,
+          "toman": 160000000,
           "usd": 435.87
         },
         {
           "date": "2026-06-21",
-          "toman": 47200000,
+          "toman": 160200000,
           "usd": 436.3
         },
         {
           "date": "2026-06-22",
-          "toman": 47300000,
+          "toman": 160300000,
           "usd": 436.73
         },
         {
           "date": "2026-06-23",
-          "toman": 47300000,
+          "toman": 160400000,
           "usd": 437.17
         },
         {
           "date": "2026-06-24",
-          "toman": 47300000,
+          "toman": 160600000,
           "usd": 437.63
         },
         {
           "date": "2026-06-25",
-          "toman": 47400000,
+          "toman": 160700000,
           "usd": 438.09
         },
         {
           "date": "2026-06-26",
-          "toman": 47400000,
+          "toman": 160900000,
           "usd": 438.55
         },
         {
           "date": "2026-06-27",
-          "toman": 47400000,
+          "toman": 161100000,
           "usd": 439.02
         },
         {
           "date": "2026-06-28",
-          "toman": 47500000,
+          "toman": 161300000,
           "usd": 439.49
         },
         {
           "date": "2026-06-29",
-          "toman": 47600000,
+          "toman": 161600000,
           "usd": 439.96
         },
         {
           "date": "2026-06-30",
-          "toman": 47700000,
+          "toman": 162000000,
           "usd": 440.43
         },
         {
           "date": "2026-07-01",
-          "toman": 47800000,
+          "toman": 162400000,
           "usd": 440.91
         },
         {
           "date": "2026-07-02",
-          "toman": 47900000,
+          "toman": 162900000,
           "usd": 441.38
         },
         {
           "date": "2026-07-03",
-          "toman": 48100000,
+          "toman": 163400000,
           "usd": 441.84
         },
         {
           "date": "2026-07-04",
-          "toman": 48200000,
+          "toman": 164000000,
           "usd": 442.3
         },
         {
           "date": "2026-07-05",
-          "toman": 48400000,
+          "toman": 164600000,
           "usd": 442.75
         },
         {
           "date": "2026-07-06",
-          "toman": 48600000,
+          "toman": 165200000,
           "usd": 443.2
         },
         {
           "date": "2026-07-07",
-          "toman": 48700000,
+          "toman": 165800000,
           "usd": 443.64
         },
         {
           "date": "2026-07-08",
-          "toman": 48900000,
+          "toman": 166400000,
           "usd": 444.07
         },
         {
           "date": "2026-07-09",
-          "toman": 49100000,
+          "toman": 167000000,
           "usd": 444.48
         },
         {
           "date": "2026-07-10",
-          "toman": 49200000,
+          "toman": 167600000,
           "usd": 444.89
         },
         {
           "date": "2026-07-11",
-          "toman": 49400000,
+          "toman": 168100000,
           "usd": 445.28
         },
         {
           "date": "2026-07-12",
-          "toman": 49500000,
+          "toman": 168600000,
           "usd": 445.65
         },
         {
           "date": "2026-07-13",
-          "toman": 49600000,
+          "toman": 169000000,
           "usd": 446.01
         },
         {
           "date": "2026-07-14",
-          "toman": 49700000,
+          "toman": 169300000,
           "usd": 446.36
         },
         {
           "date": "2026-07-15",
-          "toman": 49800000,
+          "toman": 169500000,
           "usd": 446.68
         },
         {
           "date": "2026-07-16",
-          "toman": 49800000,
+          "toman": 169600000,
           "usd": 446.99
         },
         {
           "date": "2026-07-17",
-          "toman": 49800000,
+          "toman": 169600000,
           "usd": 447.28
         },
         {
           "date": "2026-07-18",
-          "toman": 49700000,
+          "toman": 169500000,
           "usd": 447.55
         },
         {
           "date": "2026-07-19",
-          "toman": 49700000,
+          "toman": 169300000,
           "usd": 447.79
         },
         {
           "date": "2026-07-20",
-          "toman": 49600000,
+          "toman": 168900000,
           "usd": 448.02
         },
         {
           "date": "2026-07-21",
-          "toman": 49400000,
+          "toman": 168500000,
           "usd": 448.22
         },
         {
           "date": "2026-07-22",
-          "toman": 49300000,
+          "toman": 168000000,
           "usd": 448.4
         },
         {
           "date": "2026-07-23",
-          "toman": 49100000,
+          "toman": 167500000,
           "usd": 448.56
         },
         {
           "date": "2026-07-24",
-          "toman": 48900000,
+          "toman": 166800000,
           "usd": 448.7
         },
         {
           "date": "2026-07-25",
-          "toman": 48700000,
+          "toman": 166200000,
           "usd": 448.81
         },
         {
           "date": "2026-07-26",
-          "toman": 48500000,
+          "toman": 165400000,
           "usd": 448.89
         },
         {
           "date": "2026-07-27",
-          "toman": 48300000,
+          "toman": 164700000,
           "usd": 448.95
         },
         {
           "date": "2026-07-28",
-          "toman": 48100000,
+          "toman": 164000000,
           "usd": 448.99
         },
         {
           "date": "2026-07-29",
-          "toman": 47900000,
+          "toman": 163300000,
           "usd": 449.0
         },
         {
           "date": "2026-07-30",
-          "toman": 47700000,
+          "toman": 162700000,
           "usd": 448.99
         },
         {
           "date": "2026-07-31",
-          "toman": 47500000,
+          "toman": 162100000,
           "usd": 448.95
         },
         {
           "date": "2026-08-01",
-          "toman": 47300000,
+          "toman": 161500000,
           "usd": 448.88
         },
         {
           "date": "2026-08-02",
-          "toman": 47200000,
+          "toman": 161000000,
           "usd": 448.8
         },
         {
           "date": "2026-08-03",
-          "toman": 47100000,
+          "toman": 160600000,
           "usd": 448.69
         },
         {
           "date": "2026-08-04",
-          "toman": 46900000,
+          "toman": 160200000,
           "usd": 448.55
         },
         {
           "date": "2026-08-05",
-          "toman": 46800000,
+          "toman": 159900000,
           "usd": 448.39
         },
         {
           "date": "2026-08-06",
-          "toman": 46800000,
+          "toman": 159600000,
           "usd": 448.21
         },
         {
           "date": "2026-08-07",
-          "toman": 46700000,
+          "toman": 159500000,
           "usd": 448.0
         },
         {
           "date": "2026-08-08",
-          "toman": 46700000,
+          "toman": 159300000,
           "usd": 447.77
         },
         {
           "date": "2026-08-09",
-          "toman": 46600000,
+          "toman": 159200000,
           "usd": 447.52
         },
         {
           "date": "2026-08-10",
-          "toman": 46600000,
+          "toman": 159200000,
           "usd": 447.25
         },
         {
           "date": "2026-08-11",
-          "toman": 46600000,
+          "toman": 159100000,
           "usd": 446.96
         },
         {
           "date": "2026-08-12",
-          "toman": 46600000,
+          "toman": 159100000,
           "usd": 446.65
         },
         {
           "date": "2026-08-13",
-          "toman": 46600000,
+          "toman": 159100000,
           "usd": 446.33
         },
         {
           "date": "2026-08-14",
-          "toman": 46500000,
+          "toman": 159000000,
           "usd": 445.98
         },
         {
           "date": "2026-08-15",
-          "toman": 46500000,
+          "toman": 158900000,
           "usd": 445.62
         },
         {
           "date": "2026-08-16",
-          "toman": 46500000,
+          "toman": 158800000,
           "usd": 445.24
         },
         {
           "date": "2026-08-17",
-          "toman": 46400000,
+          "toman": 158700000,
           "usd": 444.85
         },
         {
           "date": "2026-08-18",
-          "toman": 46400000,
+          "toman": 158500000,
           "usd": 444.45
         },
         {
           "date": "2026-08-19",
-          "toman": 46300000,
+          "toman": 158300000,
           "usd": 444.03
         },
         {
           "date": "2026-08-20",
-          "toman": 46200000,
+          "toman": 158000000,
           "usd": 443.6
         },
         {
           "date": "2026-08-21",
-          "toman": 46100000,
+          "toman": 157700000,
           "usd": 443.16
         },
         {
           "date": "2026-08-22",
-          "toman": 46000000,
+          "toman": 157300000,
           "usd": 442.72
         },
         {
           "date": "2026-08-23",
-          "toman": 45900000,
+          "toman": 156900000,
           "usd": 442.26
         },
         {
           "date": "2026-08-24",
-          "toman": 45800000,
+          "toman": 156600000,
           "usd": 441.8
         },
         {
           "date": "2026-08-25",
-          "toman": 45600000,
+          "toman": 156200000,
           "usd": 441.33
         },
         {
           "date": "2026-08-26",
-          "toman": 45500000,
+          "toman": 155800000,
           "usd": 440.86
         },
         {
           "date": "2026-08-27",
-          "toman": 45400000,
+          "toman": 155400000,
           "usd": 440.39
         },
         {
           "date": "2026-08-28",
-          "toman": 45300000,
+          "toman": 155100000,
           "usd": 439.92
         },
         {
           "date": "2026-08-29",
-          "toman": 45200000,
+          "toman": 154900000,
           "usd": 439.45
         },
         {
           "date": "2026-08-30",
-          "toman": 45200000,
+          "toman": 154700000,
           "usd": 438.98
         },
         {
           "date": "2026-08-31",
-          "toman": 45100000,
+          "toman": 154600000,
           "usd": 438.51
         },
         {
           "date": "2026-09-01",
-          "toman": 45100000,
+          "toman": 154500000,
           "usd": 438.05
         },
         {
           "date": "2026-09-02",
-          "toman": 45100000,
+          "toman": 154600000,
           "usd": 437.59
         },
         {
           "date": "2026-09-03",
-          "toman": 45200000,
+          "toman": 154800000,
           "usd": 437.14
         },
         {
           "date": "2026-09-04",
-          "toman": 45200000,
+          "toman": 155000000,
           "usd": 436.69
         },
         {
           "date": "2026-09-05",
-          "toman": 45300000,
+          "toman": 155400000,
           "usd": 436.26
         },
         {
           "date": "2026-09-06",
-          "toman": 45500000,
+          "toman": 155800000,
           "usd": 435.83
         },
         {
           "date": "2026-09-07",
-          "toman": 45600000,
+          "toman": 156400000,
           "usd": 435.42
         },
         {
           "date": "2026-09-08",
-          "toman": 45800000,
+          "toman": 157000000,
           "usd": 435.02
         },
         {
           "date": "2026-09-09",
-          "toman": 46000000,
+          "toman": 157800000,
           "usd": 434.64
         },
         {
           "date": "2026-09-10",
-          "toman": 46200000,
+          "toman": 158500000,
           "usd": 434.27
         },
         {
           "date": "2026-09-11",
-          "toman": 46400000,
+          "toman": 159300000,
           "usd": 433.91
         },
         {
           "date": "2026-09-12",
-          "toman": 46700000,
+          "toman": 160200000,
           "usd": 433.57
         },
         {
           "date": "2026-09-13",
-          "toman": 46900000,
+          "toman": 161000000,
           "usd": 433.25
         },
         {
           "date": "2026-09-14",
-          "toman": 47100000,
+          "toman": 161900000,
           "usd": 432.95
         },
         {
           "date": "2026-09-15",
-          "toman": 47400000,
+          "toman": 162700000,
           "usd": 432.67
         },
         {
           "date": "2026-09-16",
-          "toman": 47600000,
+          "toman": 163500000,
           "usd": 432.41
         },
         {
           "date": "2026-09-17",
-          "toman": 47800000,
+          "toman": 164300000,
           "usd": 432.17
         },
         {
           "date": "2026-09-18",
-          "toman": 48000000,
+          "toman": 164900000,
           "usd": 431.95
         },
         {
           "date": "2026-09-19",
-          "toman": 48200000,
+          "toman": 165500000,
           "usd": 431.75
         },
         {
           "date": "2026-09-20",
-          "toman": 48300000,
+          "toman": 166100000,
           "usd": 431.58
         },
         {
           "date": "2026-09-21",
-          "toman": 48400000,
+          "toman": 166500000,
           "usd": 431.43
         },
         {
           "date": "2026-09-22",
-          "toman": 48500000,
+          "toman": 166900000,
           "usd": 431.3
         },
         {
           "date": "2026-09-23",
-          "toman": 48600000,
+          "toman": 167200000,
           "usd": 431.2
         },
         {
           "date": "2026-09-24",
-          "toman": 48700000,
+          "toman": 167400000,
           "usd": 431.13
         },
         {
           "date": "2026-09-25",
-          "toman": 48700000,
+          "toman": 167500000,
           "usd": 431.07
         },
         {
           "date": "2026-09-26",
-          "toman": 48700000,
+          "toman": 167600000,
           "usd": 431.04
         },
         {
           "date": "2026-09-27",
-          "toman": 48700000,
+          "toman": 167600000,
           "usd": 431.04
         },
         {
           "date": "2026-09-28",
-          "toman": 48700000,
+          "toman": 167600000,
           "usd": 431.06
         },
         {
           "date": "2026-09-29",
-          "toman": 48700000,
+          "toman": 167500000,
           "usd": 431.11
         },
         {
           "date": "2026-09-30",
-          "toman": 48600000,
+          "toman": 167500000,
           "usd": 431.18
         },
         {
           "date": "2026-10-01",
-          "toman": 48600000,
+          "toman": 167400000,
           "usd": 431.28
         },
         {
           "date": "2026-10-02",
-          "toman": 48600000,
+          "toman": 167300000,
           "usd": 431.4
         },
         {
           "date": "2026-10-03",
-          "toman": 48600000,
+          "toman": 167300000,
           "usd": 431.54
         },
         {
           "date": "2026-10-04",
-          "toman": 48600000,
+          "toman": 167200000,
           "usd": 431.71
         },
         {
           "date": "2026-10-05",
-          "toman": 48500000,
+          "toman": 167200000,
           "usd": 431.9
         },
         {
           "date": "2026-10-06",
-          "toman": 48600000,
+          "toman": 167300000,
           "usd": 432.11
         },
         {
           "date": "2026-10-07",
-          "toman": 48600000,
+          "toman": 167400000,
           "usd": 432.35
         },
         {
           "date": "2026-10-08",
-          "toman": 48600000,
+          "toman": 167500000,
           "usd": 432.6
         },
         {
           "date": "2026-10-09",
-          "toman": 48600000,
+          "toman": 167600000,
           "usd": 432.88
         },
         {
           "date": "2026-10-10",
-          "toman": 48700000,
+          "toman": 167800000,
           "usd": 433.18
         },
         {
           "date": "2026-10-11",
-          "toman": 48700000,
+          "toman": 168000000,
           "usd": 433.49
         },
         {
           "date": "2026-10-12",
-          "toman": 48800000,
+          "toman": 168200000,
           "usd": 433.83
         },
         {
           "date": "2026-10-13",
-          "toman": 48800000,
+          "toman": 168400000,
           "usd": 434.18
         },
         {
           "date": "2026-10-14",
-          "toman": 48900000,
+          "toman": 168600000,
           "usd": 434.54
         },
         {
           "date": "2026-10-15",
-          "toman": 48900000,
+          "toman": 168800000,
           "usd": 434.93
         },
         {
           "date": "2026-10-16",
-          "toman": 49000000,
+          "toman": 168900000,
           "usd": 435.32
         },
         {
           "date": "2026-10-17",
-          "toman": 49000000,
+          "toman": 169000000,
           "usd": 435.73
         },
         {
           "date": "2026-10-18",
-          "toman": 49000000,
+          "toman": 169100000,
           "usd": 436.15
         },
         {
           "date": "2026-10-19",
-          "toman": 49000000,
+          "toman": 169000000,
           "usd": 436.58
         },
         {
           "date": "2026-10-20",
-          "toman": 48900000,
+          "toman": 168900000,
           "usd": 437.03
         },
         {
           "date": "2026-10-21",
-          "toman": 48900000,
+          "toman": 168700000,
           "usd": 437.48
         },
         {
           "date": "2026-10-22",
-          "toman": 48800000,
+          "toman": 168400000,
           "usd": 437.93
         },
         {
           "date": "2026-10-23",
-          "toman": 48600000,
+          "toman": 168000000,
           "usd": 438.39
         },
         {
           "date": "2026-10-24",
-          "toman": 48500000,
+          "toman": 167500000,
           "usd": 438.86
         },
         {
           "date": "2026-10-25",
-          "toman": 48300000,
+          "toman": 167000000,
           "usd": 439.33
         },
         {
           "date": "2026-10-26",
-          "toman": 48100000,
+          "toman": 166300000,
           "usd": 439.8
         },
         {
           "date": "2026-10-27",
-          "toman": 47900000,
+          "toman": 165600000,
           "usd": 440.28
         },
         {
           "date": "2026-10-28",
-          "toman": 47700000,
+          "toman": 164900000,
           "usd": 440.75
         },
         {
           "date": "2026-10-29",
-          "toman": 47500000,
+          "toman": 164100000,
           "usd": 441.22
         },
         {
           "date": "2026-10-30",
-          "toman": 47200000,
+          "toman": 163200000,
           "usd": 441.69
         },
         {
           "date": "2026-10-31",
-          "toman": 47000000,
+          "toman": 162400000,
           "usd": 442.15
         },
         {
           "date": "2026-11-01",
-          "toman": 46700000,
+          "toman": 161600000,
           "usd": 442.6
         },
         {
           "date": "2026-11-02",
-          "toman": 46500000,
+          "toman": 160800000,
           "usd": 443.05
         },
         {
           "date": "2026-11-03",
-          "toman": 46300000,
+          "toman": 160000000,
           "usd": 443.49
         },
         {
           "date": "2026-11-04",
-          "toman": 46100000,
+          "toman": 159300000,
           "usd": 443.92
         },
         {
           "date": "2026-11-05",
-          "toman": 45900000,
+          "toman": 158600000,
           "usd": 444.34
         },
         {
           "date": "2026-11-06",
-          "toman": 45700000,
+          "toman": 158100000,
           "usd": 444.75
         },
         {
           "date": "2026-11-07",
-          "toman": 45500000,
+          "toman": 157600000,
           "usd": 445.15
         },
         {
           "date": "2026-11-08",
-          "toman": 45400000,
+          "toman": 157200000,
           "usd": 445.53
         },
         {
           "date": "2026-11-09",
-          "toman": 45300000,
+          "toman": 156900000,
           "usd": 445.89
         },
         {
           "date": "2026-11-10",
-          "toman": 45300000,
+          "toman": 156700000,
           "usd": 446.24
         },
         {
           "date": "2026-11-11",
-          "toman": 45200000,
+          "toman": 156600000,
           "usd": 446.58
         },
         {
           "date": "2026-11-12",
-          "toman": 45200000,
+          "toman": 156600000,
           "usd": 446.89
         },
         {
           "date": "2026-11-13",
-          "toman": 45300000,
+          "toman": 156700000,
           "usd": 447.18
         },
         {
           "date": "2026-11-14",
-          "toman": 45300000,
+          "toman": 156900000,
           "usd": 447.46
         },
         {
           "date": "2026-11-15",
-          "toman": 45300000,
+          "toman": 157100000,
           "usd": 447.71
         },
         {
           "date": "2026-11-16",
-          "toman": 45400000,
+          "toman": 157300000,
           "usd": 447.95
         },
         {
           "date": "2026-11-17",
-          "toman": 45500000,
+          "toman": 157600000,
           "usd": 448.16
         },
         {
           "date": "2026-11-18",
-          "toman": 45600000,
+          "toman": 157900000,
           "usd": 448.35
         },
         {
           "date": "2026-11-19",
-          "toman": 45700000,
+          "toman": 158200000,
           "usd": 448.51
         },
         {
           "date": "2026-11-20",
-          "toman": 45700000,
+          "toman": 158600000,
           "usd": 448.65
         },
         {
           "date": "2026-11-21",
-          "toman": 45800000,
+          "toman": 158900000,
           "usd": 448.77
         },
         {
           "date": "2026-11-22",
-          "toman": 45900000,
+          "toman": 159100000,
           "usd": 448.87
         },
         {
           "date": "2026-11-23",
-          "toman": 46000000,
+          "toman": 159400000,
           "usd": 448.93
         },
         {
           "date": "2026-11-24",
-          "toman": 46000000,
+          "toman": 159600000,
           "usd": 448.98
         },
         {
           "date": "2026-11-25",
-          "toman": 46100000,
+          "toman": 159800000,
           "usd": 449.0
         },
         {
           "date": "2026-11-26",
-          "toman": 46100000,
+          "toman": 159900000,
           "usd": 448.99
         },
         {
           "date": "2026-11-27",
-          "toman": 46100000,
+          "toman": 160000000,
           "usd": 448.96
         },
         {
           "date": "2026-11-28",
-          "toman": 46100000,
+          "toman": 160100000,
           "usd": 448.91
         },
         {
           "date": "2026-11-29",
-          "toman": 46100000,
+          "toman": 160100000,
           "usd": 448.83
         },
         {
           "date": "2026-11-30",
-          "toman": 46100000,
+          "toman": 160100000,
           "usd": 448.73
         },
         {
           "date": "2026-12-01",
-          "toman": 46100000,
+          "toman": 160100000,
           "usd": 448.6
         },
         {
           "date": "2026-12-02",
-          "toman": 46100000,
+          "toman": 160100000,
           "usd": 448.45
         },
         {
           "date": "2026-12-03",
-          "toman": 46100000,
+          "toman": 160200000,
           "usd": 448.27
         },
         {
           "date": "2026-12-04",
-          "toman": 46100000,
+          "toman": 160200000,
           "usd": 448.07
         },
         {
           "date": "2026-12-05",
-          "toman": 47200000,
+          "toman": 164000000,
           "usd": 449
         }
       ]
@@ -11991,40 +11996,27 @@ window.__VALHALLA_BAZAAR__ = {
           "میکروفون داخلی + جک 3.5mm"
         ]
       ],
-      "minPriceToman": 6550000,
-      "maxPriceToman": 6800000,
+      "syncedUsdRate": 299900,
+      "minPriceToman": 17000000,
+      "maxPriceToman": 18300000,
       "usdPrice": 74,
       "aedPrice": 279,
-      "bestBuyUrl": "https://torob.com/search/?query=DualSense",
-      "bestStoreName": "فروشندگان ترب",
+      "bestBuyUrl": "https://www.technolife.ir/product-8768/%D8%AF%D8%B3%D8%AA%D9%87-PS5-%D8%B3%D9%81%DB%8C%D8%AF-%D9%85%D8%AF%D9%84-DualSense-White---%D8%A7%D8%B5%D9%84",
+      "bestStoreName": "تکنولایف",
       "stores": [
         {
-          "storeName": "فروشندگان ترب",
-          "priceToman": 6550000,
-          "warranty": "کمترین قیمت ایران",
+          "storeName": "تکنولایف",
+          "priceToman": 17000000,
+          "warranty": "دسته PS5 سفید مدل DualSense White - اصل · گارانتی رسمی",
           "inStock": true,
-          "url": "https://torob.com/search/?query=DualSense"
+          "url": "https://www.technolife.ir/product-8768/%D8%AF%D8%B3%D8%AA%D9%87-PS5-%D8%B3%D9%81%DB%8C%D8%AF-%D9%85%D8%AF%D9%84-DualSense-White---%D8%A7%D8%B5%D9%84"
         },
         {
           "storeName": "اگزوگیم",
-          "priceToman": 6650000,
-          "warranty": "انواع رنگبندی اورجینال",
+          "priceToman": 18300000,
+          "warranty": "دسته بازی SONY PS5 DualSense - Volcanic Red · گارانتی اصالت",
           "inStock": true,
-          "url": "https://exo.ir/index.php?route=product/search&search=DualSense"
-        },
-        {
-          "storeName": "تکنولایف",
-          "priceToman": 6700000,
-          "warranty": "تضمین اصالت پک اصلی",
-          "inStock": true,
-          "url": "https://www.technolife.ir/product/list/search?keywords=DualSense"
-        },
-        {
-          "storeName": "دیجی‌کالا",
-          "priceToman": 6800000,
-          "warranty": "گارانتی تست و اصالت",
-          "inStock": true,
-          "url": "https://www.digikala.com/search/?q=DualSense"
+          "url": "https://exo.ir/product/sony-ps5-dualsense-volcanic-red"
         }
       ],
       "globalStores": [
@@ -12050,916 +12042,916 @@ window.__VALHALLA_BAZAAR__ = {
       "history": [
         {
           "date": "2026-06-09",
-          "toman": 6100000,
+          "toman": 15300000,
           "usd": 71.19
         },
         {
           "date": "2026-06-10",
-          "toman": 6100000,
+          "toman": 15300000,
           "usd": 71.16
         },
         {
           "date": "2026-06-11",
-          "toman": 6100000,
+          "toman": 15300000,
           "usd": 71.13
         },
         {
           "date": "2026-06-12",
-          "toman": 6100000,
+          "toman": 15400000,
           "usd": 71.1
         },
         {
           "date": "2026-06-13",
-          "toman": 6100000,
+          "toman": 15400000,
           "usd": 71.08
         },
         {
           "date": "2026-06-14",
-          "toman": 6200000,
+          "toman": 15400000,
           "usd": 71.07
         },
         {
           "date": "2026-06-15",
-          "toman": 6200000,
+          "toman": 15500000,
           "usd": 71.05
         },
         {
           "date": "2026-06-16",
-          "toman": 6200000,
+          "toman": 15500000,
           "usd": 71.04
         },
         {
           "date": "2026-06-17",
-          "toman": 6200000,
+          "toman": 15500000,
           "usd": 71.04
         },
         {
           "date": "2026-06-18",
-          "toman": 6200000,
+          "toman": 15600000,
           "usd": 71.04
         },
         {
           "date": "2026-06-19",
-          "toman": 6200000,
+          "toman": 15600000,
           "usd": 71.04
         },
         {
           "date": "2026-06-20",
-          "toman": 6200000,
+          "toman": 15600000,
           "usd": 71.05
         },
         {
           "date": "2026-06-21",
-          "toman": 6200000,
+          "toman": 15600000,
           "usd": 71.06
         },
         {
           "date": "2026-06-22",
-          "toman": 6200000,
+          "toman": 15600000,
           "usd": 71.08
         },
         {
           "date": "2026-06-23",
-          "toman": 6200000,
+          "toman": 15600000,
           "usd": 71.1
         },
         {
           "date": "2026-06-24",
-          "toman": 6200000,
+          "toman": 15700000,
           "usd": 71.12
         },
         {
           "date": "2026-06-25",
-          "toman": 6200000,
+          "toman": 15700000,
           "usd": 71.15
         },
         {
           "date": "2026-06-26",
-          "toman": 6200000,
+          "toman": 15700000,
           "usd": 71.18
         },
         {
           "date": "2026-06-27",
-          "toman": 6200000,
+          "toman": 15700000,
           "usd": 71.22
         },
         {
           "date": "2026-06-28",
-          "toman": 6200000,
+          "toman": 15700000,
           "usd": 71.26
         },
         {
           "date": "2026-06-29",
-          "toman": 6200000,
+          "toman": 15700000,
           "usd": 71.3
         },
         {
           "date": "2026-06-30",
-          "toman": 6200000,
+          "toman": 15700000,
           "usd": 71.35
         },
         {
           "date": "2026-07-01",
-          "toman": 6200000,
+          "toman": 15700000,
           "usd": 71.4
         },
         {
           "date": "2026-07-02",
-          "toman": 6200000,
+          "toman": 15700000,
           "usd": 71.45
         },
         {
           "date": "2026-07-03",
-          "toman": 6300000,
+          "toman": 15700000,
           "usd": 71.5
         },
         {
           "date": "2026-07-04",
-          "toman": 6300000,
+          "toman": 15800000,
           "usd": 71.56
         },
         {
           "date": "2026-07-05",
-          "toman": 6300000,
+          "toman": 15800000,
           "usd": 71.62
         },
         {
           "date": "2026-07-06",
-          "toman": 6300000,
+          "toman": 15900000,
           "usd": 71.69
         },
         {
           "date": "2026-07-07",
-          "toman": 6300000,
+          "toman": 15900000,
           "usd": 71.75
         },
         {
           "date": "2026-07-08",
-          "toman": 6300000,
+          "toman": 16000000,
           "usd": 71.82
         },
         {
           "date": "2026-07-09",
-          "toman": 6400000,
+          "toman": 16100000,
           "usd": 71.89
         },
         {
           "date": "2026-07-10",
-          "toman": 6400000,
+          "toman": 16100000,
           "usd": 71.96
         },
         {
           "date": "2026-07-11",
-          "toman": 6400000,
+          "toman": 16200000,
           "usd": 72.03
         },
         {
           "date": "2026-07-12",
-          "toman": 6500000,
+          "toman": 16300000,
           "usd": 72.11
         },
         {
           "date": "2026-07-13",
-          "toman": 6500000,
+          "toman": 16400000,
           "usd": 72.18
         },
         {
           "date": "2026-07-14",
-          "toman": 6500000,
+          "toman": 16500000,
           "usd": 72.26
         },
         {
           "date": "2026-07-15",
-          "toman": 6600000,
+          "toman": 16500000,
           "usd": 72.34
         },
         {
           "date": "2026-07-16",
-          "toman": 6600000,
+          "toman": 16600000,
           "usd": 72.41
         },
         {
           "date": "2026-07-17",
-          "toman": 6600000,
+          "toman": 16700000,
           "usd": 72.49
         },
         {
           "date": "2026-07-18",
-          "toman": 6600000,
+          "toman": 16800000,
           "usd": 72.57
         },
         {
           "date": "2026-07-19",
-          "toman": 6700000,
+          "toman": 16800000,
           "usd": 72.65
         },
         {
           "date": "2026-07-20",
-          "toman": 6700000,
+          "toman": 16900000,
           "usd": 72.72
         },
         {
           "date": "2026-07-21",
-          "toman": 6700000,
+          "toman": 16900000,
           "usd": 72.8
         },
         {
           "date": "2026-07-22",
-          "toman": 6700000,
+          "toman": 17000000,
           "usd": 72.88
         },
         {
           "date": "2026-07-23",
-          "toman": 6700000,
+          "toman": 17000000,
           "usd": 72.95
         },
         {
           "date": "2026-07-24",
-          "toman": 6700000,
+          "toman": 17000000,
           "usd": 73.03
         },
         {
           "date": "2026-07-25",
-          "toman": 6700000,
+          "toman": 17000000,
           "usd": 73.1
         },
         {
           "date": "2026-07-26",
-          "toman": 6700000,
+          "toman": 17000000,
           "usd": 73.17
         },
         {
           "date": "2026-07-27",
-          "toman": 6700000,
+          "toman": 16900000,
           "usd": 73.24
         },
         {
           "date": "2026-07-28",
-          "toman": 6700000,
+          "toman": 16900000,
           "usd": 73.31
         },
         {
           "date": "2026-07-29",
-          "toman": 6700000,
+          "toman": 16900000,
           "usd": 73.37
         },
         {
           "date": "2026-07-30",
-          "toman": 6600000,
+          "toman": 16800000,
           "usd": 73.43
         },
         {
           "date": "2026-07-31",
-          "toman": 6600000,
+          "toman": 16800000,
           "usd": 73.49
         },
         {
           "date": "2026-08-01",
-          "toman": 6600000,
+          "toman": 16800000,
           "usd": 73.55
         },
         {
           "date": "2026-08-02",
-          "toman": 6600000,
+          "toman": 16700000,
           "usd": 73.6
         },
         {
           "date": "2026-08-03",
-          "toman": 6600000,
+          "toman": 16700000,
           "usd": 73.66
         },
         {
           "date": "2026-08-04",
-          "toman": 6600000,
+          "toman": 16600000,
           "usd": 73.7
         },
         {
           "date": "2026-08-05",
-          "toman": 6500000,
+          "toman": 16600000,
           "usd": 73.75
         },
         {
           "date": "2026-08-06",
-          "toman": 6500000,
+          "toman": 16600000,
           "usd": 73.79
         },
         {
           "date": "2026-08-07",
-          "toman": 6500000,
+          "toman": 16500000,
           "usd": 73.83
         },
         {
           "date": "2026-08-08",
-          "toman": 6500000,
+          "toman": 16500000,
           "usd": 73.86
         },
         {
           "date": "2026-08-09",
-          "toman": 6500000,
+          "toman": 16500000,
           "usd": 73.89
         },
         {
           "date": "2026-08-10",
-          "toman": 6500000,
+          "toman": 16500000,
           "usd": 73.92
         },
         {
           "date": "2026-08-11",
-          "toman": 6500000,
+          "toman": 16500000,
           "usd": 73.94
         },
         {
           "date": "2026-08-12",
-          "toman": 6500000,
+          "toman": 16400000,
           "usd": 73.96
         },
         {
           "date": "2026-08-13",
-          "toman": 6500000,
+          "toman": 16400000,
           "usd": 73.98
         },
         {
           "date": "2026-08-14",
-          "toman": 6500000,
+          "toman": 16400000,
           "usd": 73.99
         },
         {
           "date": "2026-08-15",
-          "toman": 6500000,
+          "toman": 16400000,
           "usd": 74.0
         },
         {
           "date": "2026-08-16",
-          "toman": 6500000,
+          "toman": 16400000,
           "usd": 74.0
         },
         {
           "date": "2026-08-17",
-          "toman": 6500000,
+          "toman": 16400000,
           "usd": 74.0
         },
         {
           "date": "2026-08-18",
-          "toman": 6500000,
+          "toman": 16400000,
           "usd": 73.99
         },
         {
           "date": "2026-08-19",
-          "toman": 6500000,
+          "toman": 16400000,
           "usd": 73.98
         },
         {
           "date": "2026-08-20",
-          "toman": 6500000,
+          "toman": 16400000,
           "usd": 73.97
         },
         {
           "date": "2026-08-21",
-          "toman": 6500000,
+          "toman": 16400000,
           "usd": 73.95
         },
         {
           "date": "2026-08-22",
-          "toman": 6400000,
+          "toman": 16400000,
           "usd": 73.93
         },
         {
           "date": "2026-08-23",
-          "toman": 6400000,
+          "toman": 16400000,
           "usd": 73.91
         },
         {
           "date": "2026-08-24",
-          "toman": 6400000,
+          "toman": 16300000,
           "usd": 73.88
         },
         {
           "date": "2026-08-25",
-          "toman": 6400000,
+          "toman": 16300000,
           "usd": 73.84
         },
         {
           "date": "2026-08-26",
-          "toman": 6400000,
+          "toman": 16200000,
           "usd": 73.81
         },
         {
           "date": "2026-08-27",
-          "toman": 6400000,
+          "toman": 16200000,
           "usd": 73.77
         },
         {
           "date": "2026-08-28",
-          "toman": 6300000,
+          "toman": 16100000,
           "usd": 73.72
         },
         {
           "date": "2026-08-29",
-          "toman": 6300000,
+          "toman": 16100000,
           "usd": 73.68
         },
         {
           "date": "2026-08-30",
-          "toman": 6300000,
+          "toman": 16000000,
           "usd": 73.63
         },
         {
           "date": "2026-08-31",
-          "toman": 6300000,
+          "toman": 15900000,
           "usd": 73.57
         },
         {
           "date": "2026-09-01",
-          "toman": 6200000,
+          "toman": 15900000,
           "usd": 73.52
         },
         {
           "date": "2026-09-02",
-          "toman": 6200000,
+          "toman": 15800000,
           "usd": 73.46
         },
         {
           "date": "2026-09-03",
-          "toman": 6200000,
+          "toman": 15800000,
           "usd": 73.4
         },
         {
           "date": "2026-09-04",
-          "toman": 6200000,
+          "toman": 15700000,
           "usd": 73.33
         },
         {
           "date": "2026-09-05",
-          "toman": 6200000,
+          "toman": 15700000,
           "usd": 73.27
         },
         {
           "date": "2026-09-06",
-          "toman": 6100000,
+          "toman": 15700000,
           "usd": 73.2
         },
         {
           "date": "2026-09-07",
-          "toman": 6100000,
+          "toman": 15700000,
           "usd": 73.13
         },
         {
           "date": "2026-09-08",
-          "toman": 6100000,
+          "toman": 15700000,
           "usd": 73.06
         },
         {
           "date": "2026-09-09",
-          "toman": 6100000,
+          "toman": 15700000,
           "usd": 72.98
         },
         {
           "date": "2026-09-10",
-          "toman": 6100000,
+          "toman": 15700000,
           "usd": 72.91
         },
         {
           "date": "2026-09-11",
-          "toman": 6200000,
+          "toman": 15700000,
           "usd": 72.83
         },
         {
           "date": "2026-09-12",
-          "toman": 6200000,
+          "toman": 15700000,
           "usd": 72.76
         },
         {
           "date": "2026-09-13",
-          "toman": 6200000,
+          "toman": 15800000,
           "usd": 72.68
         },
         {
           "date": "2026-09-14",
-          "toman": 6200000,
+          "toman": 15800000,
           "usd": 72.6
         },
         {
           "date": "2026-09-15",
-          "toman": 6200000,
+          "toman": 15900000,
           "usd": 72.52
         },
         {
           "date": "2026-09-16",
-          "toman": 6200000,
+          "toman": 16000000,
           "usd": 72.45
         },
         {
           "date": "2026-09-17",
-          "toman": 6300000,
+          "toman": 16000000,
           "usd": 72.37
         },
         {
           "date": "2026-09-18",
-          "toman": 6300000,
+          "toman": 16100000,
           "usd": 72.29
         },
         {
           "date": "2026-09-19",
-          "toman": 6300000,
+          "toman": 16200000,
           "usd": 72.21
         },
         {
           "date": "2026-09-20",
-          "toman": 6400000,
+          "toman": 16300000,
           "usd": 72.14
         },
         {
           "date": "2026-09-21",
-          "toman": 6400000,
+          "toman": 16300000,
           "usd": 72.06
         },
         {
           "date": "2026-09-22",
-          "toman": 6400000,
+          "toman": 16400000,
           "usd": 71.99
         },
         {
           "date": "2026-09-23",
-          "toman": 6400000,
+          "toman": 16500000,
           "usd": 71.92
         },
         {
           "date": "2026-09-24",
-          "toman": 6500000,
+          "toman": 16500000,
           "usd": 71.85
         },
         {
           "date": "2026-09-25",
-          "toman": 6500000,
+          "toman": 16600000,
           "usd": 71.78
         },
         {
           "date": "2026-09-26",
-          "toman": 6500000,
+          "toman": 16600000,
           "usd": 71.71
         },
         {
           "date": "2026-09-27",
-          "toman": 6500000,
+          "toman": 16700000,
           "usd": 71.65
         },
         {
           "date": "2026-09-28",
-          "toman": 6500000,
+          "toman": 16700000,
           "usd": 71.59
         },
         {
           "date": "2026-09-29",
-          "toman": 6500000,
+          "toman": 16700000,
           "usd": 71.53
         },
         {
           "date": "2026-09-30",
-          "toman": 6500000,
+          "toman": 16700000,
           "usd": 71.47
         },
         {
           "date": "2026-10-01",
-          "toman": 6500000,
+          "toman": 16800000,
           "usd": 71.42
         },
         {
           "date": "2026-10-02",
-          "toman": 6500000,
+          "toman": 16800000,
           "usd": 71.37
         },
         {
           "date": "2026-10-03",
-          "toman": 6500000,
+          "toman": 16800000,
           "usd": 71.32
         },
         {
           "date": "2026-10-04",
-          "toman": 6500000,
+          "toman": 16800000,
           "usd": 71.28
         },
         {
           "date": "2026-10-05",
-          "toman": 6500000,
+          "toman": 16800000,
           "usd": 71.24
         },
         {
           "date": "2026-10-06",
-          "toman": 6600000,
+          "toman": 16800000,
           "usd": 71.2
         },
         {
           "date": "2026-10-07",
-          "toman": 6600000,
+          "toman": 16800000,
           "usd": 71.17
         },
         {
           "date": "2026-10-08",
-          "toman": 6600000,
+          "toman": 16800000,
           "usd": 71.14
         },
         {
           "date": "2026-10-09",
-          "toman": 6600000,
+          "toman": 16900000,
           "usd": 71.11
         },
         {
           "date": "2026-10-10",
-          "toman": 6600000,
+          "toman": 16900000,
           "usd": 71.09
         },
         {
           "date": "2026-10-11",
-          "toman": 6600000,
+          "toman": 16900000,
           "usd": 71.07
         },
         {
           "date": "2026-10-12",
-          "toman": 6600000,
+          "toman": 17000000,
           "usd": 71.06
         },
         {
           "date": "2026-10-13",
-          "toman": 6600000,
+          "toman": 17000000,
           "usd": 71.05
         },
         {
           "date": "2026-10-14",
-          "toman": 6600000,
+          "toman": 17000000,
           "usd": 71.04
         },
         {
           "date": "2026-10-15",
-          "toman": 6600000,
+          "toman": 17100000,
           "usd": 71.04
         },
         {
           "date": "2026-10-16",
-          "toman": 6700000,
+          "toman": 17100000,
           "usd": 71.04
         },
         {
           "date": "2026-10-17",
-          "toman": 6700000,
+          "toman": 17200000,
           "usd": 71.05
         },
         {
           "date": "2026-10-18",
-          "toman": 6700000,
+          "toman": 17300000,
           "usd": 71.06
         },
         {
           "date": "2026-10-19",
-          "toman": 6700000,
+          "toman": 17300000,
           "usd": 71.07
         },
         {
           "date": "2026-10-20",
-          "toman": 6700000,
+          "toman": 17400000,
           "usd": 71.09
         },
         {
           "date": "2026-10-21",
-          "toman": 6800000,
+          "toman": 17400000,
           "usd": 71.12
         },
         {
           "date": "2026-10-22",
-          "toman": 6800000,
+          "toman": 17400000,
           "usd": 71.14
         },
         {
           "date": "2026-10-23",
-          "toman": 6800000,
+          "toman": 17500000,
           "usd": 71.17
         },
         {
           "date": "2026-10-24",
-          "toman": 6800000,
+          "toman": 17500000,
           "usd": 71.21
         },
         {
           "date": "2026-10-25",
-          "toman": 6800000,
+          "toman": 17500000,
           "usd": 71.25
         },
         {
           "date": "2026-10-26",
-          "toman": 6800000,
+          "toman": 17500000,
           "usd": 71.29
         },
         {
           "date": "2026-10-27",
-          "toman": 6800000,
+          "toman": 17500000,
           "usd": 71.33
         },
         {
           "date": "2026-10-28",
-          "toman": 6800000,
+          "toman": 17500000,
           "usd": 71.38
         },
         {
           "date": "2026-10-29",
-          "toman": 6800000,
+          "toman": 17500000,
           "usd": 71.43
         },
         {
           "date": "2026-10-30",
-          "toman": 6800000,
+          "toman": 17500000,
           "usd": 71.49
         },
         {
           "date": "2026-10-31",
-          "toman": 6800000,
+          "toman": 17400000,
           "usd": 71.54
         },
         {
           "date": "2026-11-01",
-          "toman": 6700000,
+          "toman": 17400000,
           "usd": 71.6
         },
         {
           "date": "2026-11-02",
-          "toman": 6700000,
+          "toman": 17300000,
           "usd": 71.66
         },
         {
           "date": "2026-11-03",
-          "toman": 6700000,
+          "toman": 17200000,
           "usd": 71.73
         },
         {
           "date": "2026-11-04",
-          "toman": 6600000,
+          "toman": 17200000,
           "usd": 71.8
         },
         {
           "date": "2026-11-05",
-          "toman": 6600000,
+          "toman": 17100000,
           "usd": 71.87
         },
         {
           "date": "2026-11-06",
-          "toman": 6600000,
+          "toman": 17000000,
           "usd": 71.94
         },
         {
           "date": "2026-11-07",
-          "toman": 6600000,
+          "toman": 16900000,
           "usd": 72.01
         },
         {
           "date": "2026-11-08",
-          "toman": 6500000,
+          "toman": 16900000,
           "usd": 72.08
         },
         {
           "date": "2026-11-09",
-          "toman": 6500000,
+          "toman": 16800000,
           "usd": 72.16
         },
         {
           "date": "2026-11-10",
-          "toman": 6500000,
+          "toman": 16700000,
           "usd": 72.23
         },
         {
           "date": "2026-11-11",
-          "toman": 6500000,
+          "toman": 16700000,
           "usd": 72.31
         },
         {
           "date": "2026-11-12",
-          "toman": 6400000,
+          "toman": 16600000,
           "usd": 72.39
         },
         {
           "date": "2026-11-13",
-          "toman": 6400000,
+          "toman": 16600000,
           "usd": 72.46
         },
         {
           "date": "2026-11-14",
-          "toman": 6400000,
+          "toman": 16600000,
           "usd": 72.54
         },
         {
           "date": "2026-11-15",
-          "toman": 6400000,
+          "toman": 16500000,
           "usd": 72.62
         },
         {
           "date": "2026-11-16",
-          "toman": 6400000,
+          "toman": 16500000,
           "usd": 72.7
         },
         {
           "date": "2026-11-17",
-          "toman": 6400000,
+          "toman": 16500000,
           "usd": 72.78
         },
         {
           "date": "2026-11-18",
-          "toman": 6400000,
+          "toman": 16500000,
           "usd": 72.85
         },
         {
           "date": "2026-11-19",
-          "toman": 6400000,
+          "toman": 16500000,
           "usd": 72.93
         },
         {
           "date": "2026-11-20",
-          "toman": 6400000,
+          "toman": 16500000,
           "usd": 73.0
         },
         {
           "date": "2026-11-21",
-          "toman": 6400000,
+          "toman": 16500000,
           "usd": 73.07
         },
         {
           "date": "2026-11-22",
-          "toman": 6400000,
+          "toman": 16500000,
           "usd": 73.15
         },
         {
           "date": "2026-11-23",
-          "toman": 6400000,
+          "toman": 16500000,
           "usd": 73.22
         },
         {
           "date": "2026-11-24",
-          "toman": 6400000,
+          "toman": 16500000,
           "usd": 73.28
         },
         {
           "date": "2026-11-25",
-          "toman": 6400000,
+          "toman": 16600000,
           "usd": 73.35
         },
         {
           "date": "2026-11-26",
-          "toman": 6400000,
+          "toman": 16600000,
           "usd": 73.41
         },
         {
           "date": "2026-11-27",
-          "toman": 6400000,
+          "toman": 16600000,
           "usd": 73.47
         },
         {
           "date": "2026-11-28",
-          "toman": 6400000,
+          "toman": 16600000,
           "usd": 73.53
         },
         {
           "date": "2026-11-29",
-          "toman": 6400000,
+          "toman": 16600000,
           "usd": 73.59
         },
         {
           "date": "2026-11-30",
-          "toman": 6400000,
+          "toman": 16600000,
           "usd": 73.64
         },
         {
           "date": "2026-12-01",
-          "toman": 6400000,
+          "toman": 16600000,
           "usd": 73.69
         },
         {
           "date": "2026-12-02",
-          "toman": 6400000,
+          "toman": 16500000,
           "usd": 73.74
         },
         {
           "date": "2026-12-03",
-          "toman": 6400000,
+          "toman": 16500000,
           "usd": 73.78
         },
         {
           "date": "2026-12-04",
-          "toman": 6400000,
+          "toman": 16500000,
           "usd": 73.82
         },
         {
           "date": "2026-12-05",
-          "toman": 6550000,
+          "toman": 17000000,
           "usd": 74
         }
       ]
     },
     {
       "id": "asus-rog-oled-27",
-      "titleFa": "مانیتور گیمینگ ایسوس ROG Swift OLED PG27AQDM",
-      "titleEn": "ASUS ROG Swift 27-inch 1440p OLED 240Hz",
+      "titleFa": "مانیتور گیمینگ ایسوس ROG 27\" OLED 240Hz",
+      "titleEn": "ASUS ROG Swift/Strix 27-inch 1440p OLED 240Hz",
       "category": "peripherals",
       "categoryFa": "مانیتور و تجهیزات",
       "brand": "ASUS",
       "salesScore": 86,
       "image": "",
-      "summaryFa": "مانیتور ۲۷ اینچ OLED با نرخ نوسازی ۲۴۰ هرتز و زمان پاسخگویی ۰٫۰۳ میلی‌ثانیه؛ مشکی مطلق و کنتراست بی‌نقص برای گیمرهای حرفه‌ای.",
+      "summaryFa": "مانیتور ۲۷ اینچ OLED گیمینگ ایسوس با نرخ نوسازی ۲۴۰ هرتز و زمان پاسخگویی ۰٫۰۳ میلی‌ثانیه؛ مشکی مطلق و کنتراست بی‌نقص.",
       "specs": [
         [
           "پنل و ابعاد",
@@ -12978,40 +12970,27 @@ window.__VALHALLA_BAZAAR__ = {
           "G-SYNC Compatible · FreeSync Premium"
         ]
       ],
-      "minPriceToman": 73900000,
-      "maxPriceToman": 76750000,
+      "syncedUsdRate": 299900,
+      "minPriceToman": 190000000,
+      "maxPriceToman": 196000000,
       "usdPrice": 749,
       "aedPrice": 2999,
-      "bestBuyUrl": "https://torob.com/search/?query=PG27AQDM",
-      "bestStoreName": "فروشندگان ترب",
+      "bestBuyUrl": "https://exo.ir/product/asus-rog-strix-oled-xg27aqdmgr",
+      "bestStoreName": "اگزوگیم",
       "stores": [
         {
-          "storeName": "فروشندگان ترب",
-          "priceToman": 73900000,
-          "warranty": "استعلام قیمت بازار",
+          "storeName": "اگزوگیم",
+          "priceToman": 190000000,
+          "warranty": "مانیتور ASUS ROG Strix OLED XG27AQDMGR · گارانتی اصالت",
           "inStock": true,
-          "url": "https://torob.com/search/?query=PG27AQDM"
+          "url": "https://exo.ir/product/asus-rog-strix-oled-xg27aqdmgr"
         },
         {
-          "storeName": "لیون کامپیوتر",
-          "priceToman": 74500000,
-          "warranty": "گارانتی رسمی ۳۶ ماهه ماتریس",
+          "storeName": "تکنولایف",
+          "priceToman": 196000000,
+          "warranty": "مانیتور 27 اینچ ایسوس مدل ROG Strix OLED XG27ACDMS · گارانتی رسمی",
           "inStock": true,
-          "url": "https://www.lioncomputer.com/search?q=PG27AQDM"
-        },
-        {
-          "storeName": "مقداد آی‌تی",
-          "priceToman": 75600000,
-          "warranty": "گارانتی معتبر شرکتی",
-          "inStock": true,
-          "url": "https://meghdadit.com/productlist/?q=PG27AQDM"
-        },
-        {
-          "storeName": "دیجی‌کالا",
-          "priceToman": 76750000,
-          "warranty": "ارسال ویژه + گارانتی اصلی",
-          "inStock": true,
-          "url": "https://www.digikala.com/search/?q=ROG%20OLED%20Monitor"
+          "url": "https://www.technolife.ir/product-301085/%D9%85%D8%A7%D9%86%DB%8C%D8%AA%D9%88%D8%B1-27-%D8%A7%DB%8C%D9%86%DA%86-%D8%A7%DB%8C%D8%B3%D9%88%D8%B3-%D9%85%D8%AF%D9%84-ROG-Strix-OLED-XG27ACDMS"
         }
       ],
       "globalStores": [
@@ -13019,920 +12998,920 @@ window.__VALHALLA_BAZAAR__ = {
           "storeName": "Amazon US",
           "currency": "USD",
           "price": 749,
-          "url": "https://www.amazon.com/s?k=ASUS+ROG+Swift+OLED+PG27AQDM"
+          "url": "https://www.amazon.com/s?k=ASUS+ROG+OLED+27+240Hz"
         },
         {
           "storeName": "Amazon UAE",
           "currency": "AED",
           "price": 2999,
-          "url": "https://www.amazon.ae/s?k=ASUS+ROG+Swift+OLED+PG27AQDM"
+          "url": "https://www.amazon.ae/s?k=ASUS+ROG+OLED+27+240Hz"
         },
         {
           "storeName": "eBay",
           "currency": "USD",
           "price": 771.47,
-          "url": "https://www.ebay.com/sch/i.html?_nkw=ASUS+ROG+Swift+OLED+PG27AQDM"
+          "url": "https://www.ebay.com/sch/i.html?_nkw=ASUS+ROG+OLED+27+240Hz"
         }
       ],
       "history": [
         {
           "date": "2026-06-09",
-          "toman": 68500000,
+          "toman": 168800000,
           "usd": 720.3
         },
         {
           "date": "2026-06-10",
-          "toman": 68700000,
+          "toman": 169400000,
           "usd": 720.63
         },
         {
           "date": "2026-06-11",
-          "toman": 68900000,
+          "toman": 170000000,
           "usd": 721.01
         },
         {
           "date": "2026-06-12",
-          "toman": 69200000,
+          "toman": 170600000,
           "usd": 721.41
         },
         {
           "date": "2026-06-13",
-          "toman": 69400000,
+          "toman": 171100000,
           "usd": 721.86
         },
         {
           "date": "2026-06-14",
-          "toman": 69500000,
+          "toman": 171600000,
           "usd": 722.33
         },
         {
           "date": "2026-06-15",
-          "toman": 69700000,
+          "toman": 172000000,
           "usd": 722.84
         },
         {
           "date": "2026-06-16",
-          "toman": 69800000,
+          "toman": 172400000,
           "usd": 723.38
         },
         {
           "date": "2026-06-17",
-          "toman": 69900000,
+          "toman": 172700000,
           "usd": 723.95
         },
         {
           "date": "2026-06-18",
-          "toman": 70000000,
+          "toman": 172900000,
           "usd": 724.55
         },
         {
           "date": "2026-06-19",
-          "toman": 70000000,
+          "toman": 173100000,
           "usd": 725.18
         },
         {
           "date": "2026-06-20",
-          "toman": 70000000,
+          "toman": 173200000,
           "usd": 725.82
         },
         {
           "date": "2026-06-21",
-          "toman": 70000000,
+          "toman": 173300000,
           "usd": 726.5
         },
         {
           "date": "2026-06-22",
-          "toman": 70000000,
+          "toman": 173300000,
           "usd": 727.19
         },
         {
           "date": "2026-06-23",
-          "toman": 70000000,
+          "toman": 173300000,
           "usd": 727.9
         },
         {
           "date": "2026-06-24",
-          "toman": 70000000,
+          "toman": 173400000,
           "usd": 728.63
         },
         {
           "date": "2026-06-25",
-          "toman": 70000000,
+          "toman": 173400000,
           "usd": 729.37
         },
         {
           "date": "2026-06-26",
-          "toman": 70100000,
+          "toman": 173500000,
           "usd": 730.13
         },
         {
           "date": "2026-06-27",
-          "toman": 70100000,
+          "toman": 173600000,
           "usd": 730.89
         },
         {
           "date": "2026-06-28",
-          "toman": 70100000,
+          "toman": 173800000,
           "usd": 731.67
         },
         {
           "date": "2026-06-29",
-          "toman": 70200000,
+          "toman": 174000000,
           "usd": 732.45
         },
         {
           "date": "2026-06-30",
-          "toman": 70300000,
+          "toman": 174300000,
           "usd": 733.24
         },
         {
           "date": "2026-07-01",
-          "toman": 70500000,
+          "toman": 174700000,
           "usd": 734.02
         },
         {
           "date": "2026-07-02",
-          "toman": 70600000,
+          "toman": 175200000,
           "usd": 734.81
         },
         {
           "date": "2026-07-03",
-          "toman": 70800000,
+          "toman": 175700000,
           "usd": 735.6
         },
         {
           "date": "2026-07-04",
-          "toman": 71000000,
+          "toman": 176300000,
           "usd": 736.38
         },
         {
           "date": "2026-07-05",
-          "toman": 71200000,
+          "toman": 176900000,
           "usd": 737.16
         },
         {
           "date": "2026-07-06",
-          "toman": 71500000,
+          "toman": 177600000,
           "usd": 737.92
         },
         {
           "date": "2026-07-07",
-          "toman": 71800000,
+          "toman": 178300000,
           "usd": 738.68
         },
         {
           "date": "2026-07-08",
-          "toman": 72000000,
+          "toman": 179000000,
           "usd": 739.42
         },
         {
           "date": "2026-07-09",
-          "toman": 72300000,
+          "toman": 179800000,
           "usd": 740.15
         },
         {
           "date": "2026-07-10",
-          "toman": 72600000,
+          "toman": 180500000,
           "usd": 740.86
         },
         {
           "date": "2026-07-11",
-          "toman": 72800000,
+          "toman": 181200000,
           "usd": 741.55
         },
         {
           "date": "2026-07-12",
-          "toman": 73000000,
+          "toman": 181800000,
           "usd": 742.22
         },
         {
           "date": "2026-07-13",
-          "toman": 73200000,
+          "toman": 182300000,
           "usd": 742.87
         },
         {
           "date": "2026-07-14",
-          "toman": 73400000,
+          "toman": 182800000,
           "usd": 743.49
         },
         {
           "date": "2026-07-15",
-          "toman": 73500000,
+          "toman": 183200000,
           "usd": 744.09
         },
         {
           "date": "2026-07-16",
-          "toman": 73600000,
+          "toman": 183500000,
           "usd": 744.66
         },
         {
           "date": "2026-07-17",
-          "toman": 73700000,
+          "toman": 183700000,
           "usd": 745.2
         },
         {
           "date": "2026-07-18",
-          "toman": 73700000,
+          "toman": 183700000,
           "usd": 745.71
         },
         {
           "date": "2026-07-19",
-          "toman": 73600000,
+          "toman": 183700000,
           "usd": 746.19
         },
         {
           "date": "2026-07-20",
-          "toman": 73600000,
+          "toman": 183500000,
           "usd": 746.63
         },
         {
           "date": "2026-07-21",
-          "toman": 73500000,
+          "toman": 183200000,
           "usd": 747.04
         },
         {
           "date": "2026-07-22",
-          "toman": 73300000,
+          "toman": 182900000,
           "usd": 747.41
         },
         {
           "date": "2026-07-23",
-          "toman": 73100000,
+          "toman": 182500000,
           "usd": 747.75
         },
         {
           "date": "2026-07-24",
-          "toman": 72900000,
+          "toman": 181900000,
           "usd": 748.04
         },
         {
           "date": "2026-07-25",
-          "toman": 72700000,
+          "toman": 181400000,
           "usd": 748.3
         },
         {
           "date": "2026-07-26",
-          "toman": 72400000,
+          "toman": 180800000,
           "usd": 748.52
         },
         {
           "date": "2026-07-27",
-          "toman": 72200000,
+          "toman": 180200000,
           "usd": 748.7
         },
         {
           "date": "2026-07-28",
-          "toman": 71900000,
+          "toman": 179600000,
           "usd": 748.83
         },
         {
           "date": "2026-07-29",
-          "toman": 71700000,
+          "toman": 179000000,
           "usd": 748.93
         },
         {
           "date": "2026-07-30",
-          "toman": 71500000,
+          "toman": 178500000,
           "usd": 748.99
         },
         {
           "date": "2026-07-31",
-          "toman": 71200000,
+          "toman": 178000000,
           "usd": 749.0
         },
         {
           "date": "2026-08-01",
-          "toman": 71100000,
+          "toman": 177600000,
           "usd": 748.97
         },
         {
           "date": "2026-08-02",
-          "toman": 70900000,
+          "toman": 177200000,
           "usd": 748.9
         },
         {
           "date": "2026-08-03",
-          "toman": 70800000,
+          "toman": 176900000,
           "usd": 748.79
         },
         {
           "date": "2026-08-04",
-          "toman": 70700000,
+          "toman": 176700000,
           "usd": 748.64
         },
         {
           "date": "2026-08-05",
-          "toman": 70600000,
+          "toman": 176500000,
           "usd": 748.45
         },
         {
           "date": "2026-08-06",
-          "toman": 70600000,
+          "toman": 176500000,
           "usd": 748.22
         },
         {
           "date": "2026-08-07",
-          "toman": 70500000,
+          "toman": 176500000,
           "usd": 747.94
         },
         {
           "date": "2026-08-08",
-          "toman": 70600000,
+          "toman": 176500000,
           "usd": 747.63
         },
         {
           "date": "2026-08-09",
-          "toman": 70600000,
+          "toman": 176700000,
           "usd": 747.29
         },
         {
           "date": "2026-08-10",
-          "toman": 70600000,
+          "toman": 176800000,
           "usd": 746.9
         },
         {
           "date": "2026-08-11",
-          "toman": 70700000,
+          "toman": 177000000,
           "usd": 746.48
         },
         {
           "date": "2026-08-12",
-          "toman": 70700000,
+          "toman": 177200000,
           "usd": 746.03
         },
         {
           "date": "2026-08-13",
-          "toman": 70800000,
+          "toman": 177300000,
           "usd": 745.54
         },
         {
           "date": "2026-08-14",
-          "toman": 70800000,
+          "toman": 177500000,
           "usd": 745.02
         },
         {
           "date": "2026-08-15",
-          "toman": 70900000,
+          "toman": 177600000,
           "usd": 744.47
         },
         {
           "date": "2026-08-16",
-          "toman": 70900000,
+          "toman": 177700000,
           "usd": 743.89
         },
         {
           "date": "2026-08-17",
-          "toman": 70900000,
+          "toman": 177700000,
           "usd": 743.28
         },
         {
           "date": "2026-08-18",
-          "toman": 70900000,
+          "toman": 177700000,
           "usd": 742.65
         },
         {
           "date": "2026-08-19",
-          "toman": 70800000,
+          "toman": 177600000,
           "usd": 741.99
         },
         {
           "date": "2026-08-20",
-          "toman": 70700000,
+          "toman": 177500000,
           "usd": 741.32
         },
         {
           "date": "2026-08-21",
-          "toman": 70600000,
+          "toman": 177300000,
           "usd": 740.62
         },
         {
           "date": "2026-08-22",
-          "toman": 70500000,
+          "toman": 177000000,
           "usd": 739.9
         },
         {
           "date": "2026-08-23",
-          "toman": 70400000,
+          "toman": 176700000,
           "usd": 739.17
         },
         {
           "date": "2026-08-24",
-          "toman": 70200000,
+          "toman": 176300000,
           "usd": 738.42
         },
         {
           "date": "2026-08-25",
-          "toman": 70100000,
+          "toman": 176000000,
           "usd": 737.66
         },
         {
           "date": "2026-08-26",
-          "toman": 69900000,
+          "toman": 175600000,
           "usd": 736.89
         },
         {
           "date": "2026-08-27",
-          "toman": 69700000,
+          "toman": 175200000,
           "usd": 736.11
         },
         {
           "date": "2026-08-28",
-          "toman": 69600000,
+          "toman": 174900000,
           "usd": 735.33
         },
         {
           "date": "2026-08-29",
-          "toman": 69500000,
+          "toman": 174600000,
           "usd": 734.54
         },
         {
           "date": "2026-08-30",
-          "toman": 69300000,
+          "toman": 174300000,
           "usd": 733.75
         },
         {
           "date": "2026-08-31",
-          "toman": 69300000,
+          "toman": 174100000,
           "usd": 732.97
         },
         {
           "date": "2026-09-01",
-          "toman": 69200000,
+          "toman": 174000000,
           "usd": 732.18
         },
         {
           "date": "2026-09-02",
-          "toman": 69200000,
+          "toman": 174000000,
           "usd": 731.4
         },
         {
           "date": "2026-09-03",
-          "toman": 69200000,
+          "toman": 174100000,
           "usd": 730.63
         },
         {
           "date": "2026-09-04",
-          "toman": 69300000,
+          "toman": 174400000,
           "usd": 729.86
         },
         {
           "date": "2026-09-05",
-          "toman": 69400000,
+          "toman": 174700000,
           "usd": 729.11
         },
         {
           "date": "2026-09-06",
-          "toman": 69500000,
+          "toman": 175100000,
           "usd": 728.37
         },
         {
           "date": "2026-09-07",
-          "toman": 69700000,
+          "toman": 175600000,
           "usd": 727.65
         },
         {
           "date": "2026-09-08",
-          "toman": 69900000,
+          "toman": 176200000,
           "usd": 726.95
         },
         {
           "date": "2026-09-09",
-          "toman": 70200000,
+          "toman": 176900000,
           "usd": 726.26
         },
         {
           "date": "2026-09-10",
-          "toman": 70500000,
+          "toman": 177700000,
           "usd": 725.6
         },
         {
           "date": "2026-09-11",
-          "toman": 70800000,
+          "toman": 178500000,
           "usd": 724.96
         },
         {
           "date": "2026-09-12",
-          "toman": 71100000,
+          "toman": 179400000,
           "usd": 724.34
         },
         {
           "date": "2026-09-13",
-          "toman": 71400000,
+          "toman": 180300000,
           "usd": 723.75
         },
         {
           "date": "2026-09-14",
-          "toman": 71800000,
+          "toman": 181200000,
           "usd": 723.19
         },
         {
           "date": "2026-09-15",
-          "toman": 72100000,
+          "toman": 182100000,
           "usd": 722.66
         },
         {
           "date": "2026-09-16",
-          "toman": 72400000,
+          "toman": 182900000,
           "usd": 722.17
         },
         {
           "date": "2026-09-17",
-          "toman": 72700000,
+          "toman": 183700000,
           "usd": 721.7
         },
         {
           "date": "2026-09-18",
-          "toman": 73000000,
+          "toman": 184400000,
           "usd": 721.27
         },
         {
           "date": "2026-09-19",
-          "toman": 73200000,
+          "toman": 185100000,
           "usd": 720.87
         },
         {
           "date": "2026-09-20",
-          "toman": 73400000,
+          "toman": 185600000,
           "usd": 720.51
         },
         {
           "date": "2026-09-21",
-          "toman": 73600000,
+          "toman": 186100000,
           "usd": 720.19
         },
         {
           "date": "2026-09-22",
-          "toman": 73700000,
+          "toman": 186500000,
           "usd": 719.91
         },
         {
           "date": "2026-09-23",
-          "toman": 73800000,
+          "toman": 186800000,
           "usd": 719.66
         },
         {
           "date": "2026-09-24",
-          "toman": 73900000,
+          "toman": 187000000,
           "usd": 719.46
         },
         {
           "date": "2026-09-25",
-          "toman": 73900000,
+          "toman": 187200000,
           "usd": 719.29
         },
         {
           "date": "2026-09-26",
-          "toman": 73900000,
+          "toman": 187200000,
           "usd": 719.17
         },
         {
           "date": "2026-09-27",
-          "toman": 73900000,
+          "toman": 187200000,
           "usd": 719.09
         },
         {
           "date": "2026-09-28",
-          "toman": 73900000,
+          "toman": 187200000,
           "usd": 719.05
         },
         {
           "date": "2026-09-29",
-          "toman": 73800000,
+          "toman": 187100000,
           "usd": 719.05
         },
         {
           "date": "2026-09-30",
-          "toman": 73800000,
+          "toman": 187000000,
           "usd": 719.09
         },
         {
           "date": "2026-10-01",
-          "toman": 73700000,
+          "toman": 186900000,
           "usd": 719.17
         },
         {
           "date": "2026-10-02",
-          "toman": 73700000,
+          "toman": 186900000,
           "usd": 719.29
         },
         {
           "date": "2026-10-03",
-          "toman": 73700000,
+          "toman": 186800000,
           "usd": 719.46
         },
         {
           "date": "2026-10-04",
-          "toman": 73600000,
+          "toman": 186800000,
           "usd": 719.66
         },
         {
           "date": "2026-10-05",
-          "toman": 73600000,
+          "toman": 186800000,
           "usd": 719.91
         },
         {
           "date": "2026-10-06",
-          "toman": 73700000,
+          "toman": 186900000,
           "usd": 720.19
         },
         {
           "date": "2026-10-07",
-          "toman": 73700000,
+          "toman": 187000000,
           "usd": 720.52
         },
         {
           "date": "2026-10-08",
-          "toman": 73700000,
+          "toman": 187200000,
           "usd": 720.88
         },
         {
           "date": "2026-10-09",
-          "toman": 73800000,
+          "toman": 187500000,
           "usd": 721.27
         },
         {
           "date": "2026-10-10",
-          "toman": 73900000,
+          "toman": 187800000,
           "usd": 721.71
         },
         {
           "date": "2026-10-11",
-          "toman": 74100000,
+          "toman": 188100000,
           "usd": 722.17
         },
         {
           "date": "2026-10-12",
-          "toman": 74200000,
+          "toman": 188500000,
           "usd": 722.67
         },
         {
           "date": "2026-10-13",
-          "toman": 74300000,
+          "toman": 188900000,
           "usd": 723.2
         },
         {
           "date": "2026-10-14",
-          "toman": 74500000,
+          "toman": 189300000,
           "usd": 723.76
         },
         {
           "date": "2026-10-15",
-          "toman": 74600000,
+          "toman": 189700000,
           "usd": 724.35
         },
         {
           "date": "2026-10-16",
-          "toman": 74700000,
+          "toman": 190100000,
           "usd": 724.96
         },
         {
           "date": "2026-10-17",
-          "toman": 74800000,
+          "toman": 190400000,
           "usd": 725.61
         },
         {
           "date": "2026-10-18",
-          "toman": 74900000,
+          "toman": 190700000,
           "usd": 726.27
         },
         {
           "date": "2026-10-19",
-          "toman": 75000000,
+          "toman": 190900000,
           "usd": 726.95
         },
         {
           "date": "2026-10-20",
-          "toman": 75000000,
+          "toman": 191000000,
           "usd": 727.66
         },
         {
           "date": "2026-10-21",
-          "toman": 75000000,
+          "toman": 191000000,
           "usd": 728.38
         },
         {
           "date": "2026-10-22",
-          "toman": 75000000,
+          "toman": 191000000,
           "usd": 729.12
         },
         {
           "date": "2026-10-23",
-          "toman": 74900000,
+          "toman": 190800000,
           "usd": 729.87
         },
         {
           "date": "2026-10-24",
-          "toman": 74800000,
+          "toman": 190600000,
           "usd": 730.64
         },
         {
           "date": "2026-10-25",
-          "toman": 74600000,
+          "toman": 190200000,
           "usd": 731.41
         },
         {
           "date": "2026-10-26",
-          "toman": 74400000,
+          "toman": 189800000,
           "usd": 732.19
         },
         {
           "date": "2026-10-27",
-          "toman": 74200000,
+          "toman": 189200000,
           "usd": 732.97
         },
         {
           "date": "2026-10-28",
-          "toman": 74000000,
+          "toman": 188600000,
           "usd": 733.76
         },
         {
           "date": "2026-10-29",
-          "toman": 73700000,
+          "toman": 188000000,
           "usd": 734.55
         },
         {
           "date": "2026-10-30",
-          "toman": 73400000,
+          "toman": 187300000,
           "usd": 735.34
         },
         {
           "date": "2026-10-31",
-          "toman": 73100000,
+          "toman": 186600000,
           "usd": 736.12
         },
         {
           "date": "2026-11-01",
-          "toman": 72800000,
+          "toman": 185800000,
           "usd": 736.9
         },
         {
           "date": "2026-11-02",
-          "toman": 72500000,
+          "toman": 185100000,
           "usd": 737.67
         },
         {
           "date": "2026-11-03",
-          "toman": 72300000,
+          "toman": 184500000,
           "usd": 738.43
         },
         {
           "date": "2026-11-04",
-          "toman": 72000000,
+          "toman": 183800000,
           "usd": 739.17
         },
         {
           "date": "2026-11-05",
-          "toman": 71800000,
+          "toman": 183300000,
           "usd": 739.91
         },
         {
           "date": "2026-11-06",
-          "toman": 71600000,
+          "toman": 182800000,
           "usd": 740.62
         },
         {
           "date": "2026-11-07",
-          "toman": 71400000,
+          "toman": 182400000,
           "usd": 741.32
         },
         {
           "date": "2026-11-08",
-          "toman": 71300000,
+          "toman": 182100000,
           "usd": 742.0
         },
         {
           "date": "2026-11-09",
-          "toman": 71200000,
+          "toman": 181900000,
           "usd": 742.66
         },
         {
           "date": "2026-11-10",
-          "toman": 71100000,
+          "toman": 181800000,
           "usd": 743.29
         },
         {
           "date": "2026-11-11",
-          "toman": 71100000,
+          "toman": 181800000,
           "usd": 743.9
         },
         {
           "date": "2026-11-12",
-          "toman": 71100000,
+          "toman": 181900000,
           "usd": 744.48
         },
         {
           "date": "2026-11-13",
-          "toman": 71200000,
+          "toman": 182100000,
           "usd": 745.03
         },
         {
           "date": "2026-11-14",
-          "toman": 71300000,
+          "toman": 182400000,
           "usd": 745.54
         },
         {
           "date": "2026-11-15",
-          "toman": 71400000,
+          "toman": 182700000,
           "usd": 746.03
         },
         {
           "date": "2026-11-16",
-          "toman": 71500000,
+          "toman": 183100000,
           "usd": 746.49
         },
         {
           "date": "2026-11-17",
-          "toman": 71700000,
+          "toman": 183500000,
           "usd": 746.91
         },
         {
           "date": "2026-11-18",
-          "toman": 71800000,
+          "toman": 183900000,
           "usd": 747.29
         },
         {
           "date": "2026-11-19",
-          "toman": 72000000,
+          "toman": 184400000,
           "usd": 747.64
         },
         {
           "date": "2026-11-20",
-          "toman": 72100000,
+          "toman": 184800000,
           "usd": 747.95
         },
         {
           "date": "2026-11-21",
-          "toman": 72300000,
+          "toman": 185200000,
           "usd": 748.22
         },
         {
           "date": "2026-11-22",
-          "toman": 72400000,
+          "toman": 185600000,
           "usd": 748.45
         },
         {
           "date": "2026-11-23",
-          "toman": 72500000,
+          "toman": 185900000,
           "usd": 748.64
         },
         {
           "date": "2026-11-24",
-          "toman": 72600000,
+          "toman": 186200000,
           "usd": 748.79
         },
         {
           "date": "2026-11-25",
-          "toman": 72700000,
+          "toman": 186400000,
           "usd": 748.9
         },
         {
           "date": "2026-11-26",
-          "toman": 72700000,
+          "toman": 186600000,
           "usd": 748.97
         },
         {
           "date": "2026-11-27",
-          "toman": 72700000,
+          "toman": 186700000,
           "usd": 749.0
         },
         {
           "date": "2026-11-28",
-          "toman": 72700000,
+          "toman": 186700000,
           "usd": 748.99
         },
         {
           "date": "2026-11-29",
-          "toman": 72700000,
+          "toman": 186700000,
           "usd": 748.93
         },
         {
           "date": "2026-11-30",
-          "toman": 72700000,
+          "toman": 186700000,
           "usd": 748.83
         },
         {
           "date": "2026-12-01",
-          "toman": 72700000,
+          "toman": 186600000,
           "usd": 748.7
         },
         {
           "date": "2026-12-02",
-          "toman": 72600000,
+          "toman": 186600000,
           "usd": 748.52
         },
         {
           "date": "2026-12-03",
-          "toman": 72600000,
+          "toman": 186500000,
           "usd": 748.3
         },
         {
           "date": "2026-12-04",
-          "toman": 72500000,
+          "toman": 186500000,
           "usd": 748.04
         },
         {
           "date": "2026-12-05",
-          "toman": 73900000,
+          "toman": 190000000,
           "usd": 749
         }
       ]
@@ -13965,40 +13944,20 @@ window.__VALHALLA_BAZAAR__ = {
           "تا ۹۵ ساعت شارژدهی · USB-C"
         ]
       ],
-      "minPriceToman": 13600000,
-      "maxPriceToman": 14200000,
+      "syncedUsdRate": 299900,
+      "minPriceToman": 41900000,
+      "maxPriceToman": 41900000,
       "usdPrice": 159,
       "aedPrice": 589,
-      "bestBuyUrl": "https://torob.com/search/?query=Superlight%202",
-      "bestStoreName": "فروشندگان ترب",
+      "bestBuyUrl": "https://exo.ir/product/logitech-g-pro-x-superlight-2-wireless-black",
+      "bestStoreName": "اگزوگیم",
       "stores": [
         {
-          "storeName": "فروشندگان ترب",
-          "priceToman": 13600000,
-          "warranty": "بهترین قیمت ایران",
-          "inStock": true,
-          "url": "https://torob.com/search/?query=Superlight%202"
-        },
-        {
           "storeName": "اگزوگیم",
-          "priceToman": 13800000,
-          "warranty": "گارانتی ۲۴ ماهه اسپیرو / تندیس",
+          "priceToman": 41900000,
+          "warranty": "موس Logitech G Pro X Superlight 2 - Black · گارانتی اصالت",
           "inStock": true,
-          "url": "https://exo.ir/index.php?route=product/search&search=Superlight%202"
-        },
-        {
-          "storeName": "لیون کامپیوتر",
-          "priceToman": 13950000,
-          "warranty": "تضمین اصالت لاجیتک",
-          "inStock": true,
-          "url": "https://www.lioncomputer.com/search?q=Superlight%202"
-        },
-        {
-          "storeName": "دیجی‌کالا",
-          "priceToman": 14200000,
-          "warranty": "گارانتی معتبر شرکتی",
-          "inStock": true,
-          "url": "https://www.digikala.com/search/?q=Superlight%202"
+          "url": "https://exo.ir/product/logitech-g-pro-x-superlight-2-wireless-black"
         }
       ],
       "globalStores": [
@@ -14024,1890 +13983,1870 @@ window.__VALHALLA_BAZAAR__ = {
       "history": [
         {
           "date": "2026-06-09",
-          "toman": 14300000,
+          "toman": 43200000,
           "usd": 158.82
         },
         {
           "date": "2026-06-10",
-          "toman": 14300000,
+          "toman": 43200000,
           "usd": 158.87
         },
         {
           "date": "2026-06-11",
-          "toman": 14300000,
+          "toman": 43100000,
           "usd": 158.91
         },
         {
           "date": "2026-06-12",
-          "toman": 14300000,
+          "toman": 43000000,
           "usd": 158.95
         },
         {
           "date": "2026-06-13",
-          "toman": 14200000,
+          "toman": 42900000,
           "usd": 158.97
         },
         {
           "date": "2026-06-14",
-          "toman": 14200000,
+          "toman": 42900000,
           "usd": 158.99
         },
         {
           "date": "2026-06-15",
-          "toman": 14200000,
+          "toman": 42800000,
           "usd": 159.0
         },
         {
           "date": "2026-06-16",
-          "toman": 14200000,
+          "toman": 42700000,
           "usd": 159.0
         },
         {
           "date": "2026-06-17",
-          "toman": 14100000,
+          "toman": 42600000,
           "usd": 158.99
         },
         {
           "date": "2026-06-18",
-          "toman": 14100000,
+          "toman": 42600000,
           "usd": 158.97
         },
         {
           "date": "2026-06-19",
-          "toman": 14100000,
+          "toman": 42500000,
           "usd": 158.94
         },
         {
           "date": "2026-06-20",
-          "toman": 14100000,
+          "toman": 42500000,
           "usd": 158.91
         },
         {
           "date": "2026-06-21",
-          "toman": 14100000,
+          "toman": 42500000,
           "usd": 158.86
         },
         {
           "date": "2026-06-22",
-          "toman": 14100000,
+          "toman": 42500000,
           "usd": 158.81
         },
         {
           "date": "2026-06-23",
-          "toman": 14100000,
+          "toman": 42500000,
           "usd": 158.75
         },
         {
           "date": "2026-06-24",
-          "toman": 14100000,
+          "toman": 42500000,
           "usd": 158.68
         },
         {
           "date": "2026-06-25",
-          "toman": 14100000,
+          "toman": 42500000,
           "usd": 158.61
         },
         {
           "date": "2026-06-26",
-          "toman": 14100000,
+          "toman": 42500000,
           "usd": 158.52
         },
         {
           "date": "2026-06-27",
-          "toman": 14100000,
+          "toman": 42500000,
           "usd": 158.43
         },
         {
           "date": "2026-06-28",
-          "toman": 14100000,
+          "toman": 42500000,
           "usd": 158.33
         },
         {
           "date": "2026-06-29",
-          "toman": 14100000,
+          "toman": 42600000,
           "usd": 158.22
         },
         {
           "date": "2026-06-30",
-          "toman": 14100000,
+          "toman": 42500000,
           "usd": 158.11
         },
         {
           "date": "2026-07-01",
-          "toman": 14100000,
+          "toman": 42500000,
           "usd": 157.99
         },
         {
           "date": "2026-07-02",
-          "toman": 14100000,
+          "toman": 42500000,
           "usd": 157.87
         },
         {
           "date": "2026-07-03",
-          "toman": 14000000,
+          "toman": 42400000,
           "usd": 157.73
         },
         {
           "date": "2026-07-04",
-          "toman": 14000000,
+          "toman": 42400000,
           "usd": 157.6
         },
         {
           "date": "2026-07-05",
-          "toman": 14000000,
+          "toman": 42300000,
           "usd": 157.46
         },
         {
           "date": "2026-07-06",
-          "toman": 13900000,
+          "toman": 42200000,
           "usd": 157.31
         },
         {
           "date": "2026-07-07",
-          "toman": 13900000,
+          "toman": 42100000,
           "usd": 157.16
         },
         {
           "date": "2026-07-08",
-          "toman": 13900000,
+          "toman": 41900000,
           "usd": 157.01
         },
         {
           "date": "2026-07-09",
-          "toman": 13800000,
+          "toman": 41800000,
           "usd": 156.85
         },
         {
           "date": "2026-07-10",
-          "toman": 13800000,
+          "toman": 41600000,
           "usd": 156.69
         },
         {
           "date": "2026-07-11",
-          "toman": 13700000,
+          "toman": 41400000,
           "usd": 156.53
         },
         {
           "date": "2026-07-12",
-          "toman": 13600000,
+          "toman": 41200000,
           "usd": 156.36
         },
         {
           "date": "2026-07-13",
-          "toman": 13600000,
+          "toman": 41100000,
           "usd": 156.2
         },
         {
           "date": "2026-07-14",
-          "toman": 13500000,
+          "toman": 40900000,
           "usd": 156.03
         },
         {
           "date": "2026-07-15",
-          "toman": 13500000,
+          "toman": 40700000,
           "usd": 155.86
         },
         {
           "date": "2026-07-16",
-          "toman": 13400000,
+          "toman": 40600000,
           "usd": 155.7
         },
         {
           "date": "2026-07-17",
-          "toman": 13400000,
+          "toman": 40400000,
           "usd": 155.53
         },
         {
           "date": "2026-07-18",
-          "toman": 13300000,
+          "toman": 40300000,
           "usd": 155.36
         },
         {
           "date": "2026-07-19",
-          "toman": 13300000,
+          "toman": 40200000,
           "usd": 155.2
         },
         {
           "date": "2026-07-20",
-          "toman": 13200000,
+          "toman": 40100000,
           "usd": 155.04
         },
         {
           "date": "2026-07-21",
-          "toman": 13200000,
+          "toman": 40000000,
           "usd": 154.87
         },
         {
           "date": "2026-07-22",
-          "toman": 13200000,
+          "toman": 40000000,
           "usd": 154.72
         },
         {
           "date": "2026-07-23",
-          "toman": 13200000,
+          "toman": 40000000,
           "usd": 154.56
         },
         {
           "date": "2026-07-24",
-          "toman": 13200000,
+          "toman": 40000000,
           "usd": 154.41
         },
         {
           "date": "2026-07-25",
-          "toman": 13200000,
+          "toman": 40100000,
           "usd": 154.26
         },
         {
           "date": "2026-07-26",
-          "toman": 13200000,
+          "toman": 40100000,
           "usd": 154.12
         },
         {
           "date": "2026-07-27",
-          "toman": 13300000,
+          "toman": 40200000,
           "usd": 153.98
         },
         {
           "date": "2026-07-28",
-          "toman": 13300000,
+          "toman": 40300000,
           "usd": 153.84
         },
         {
           "date": "2026-07-29",
-          "toman": 13300000,
+          "toman": 40400000,
           "usd": 153.72
         },
         {
           "date": "2026-07-30",
-          "toman": 13400000,
+          "toman": 40500000,
           "usd": 153.59
         },
         {
           "date": "2026-07-31",
-          "toman": 13400000,
+          "toman": 40700000,
           "usd": 153.48
         },
         {
           "date": "2026-08-01",
-          "toman": 13500000,
+          "toman": 40800000,
           "usd": 153.37
         },
         {
           "date": "2026-08-02",
-          "toman": 13500000,
+          "toman": 40900000,
           "usd": 153.26
         },
         {
           "date": "2026-08-03",
-          "toman": 13500000,
+          "toman": 41000000,
           "usd": 153.17
         },
         {
           "date": "2026-08-04",
-          "toman": 13600000,
+          "toman": 41200000,
           "usd": 153.08
         },
         {
           "date": "2026-08-05",
-          "toman": 13600000,
+          "toman": 41300000,
           "usd": 153.0
         },
         {
           "date": "2026-08-06",
-          "toman": 13600000,
+          "toman": 41400000,
           "usd": 152.92
         },
         {
           "date": "2026-08-07",
-          "toman": 13700000,
+          "toman": 41400000,
           "usd": 152.86
         },
         {
           "date": "2026-08-08",
-          "toman": 13700000,
+          "toman": 41500000,
           "usd": 152.8
         },
         {
           "date": "2026-08-09",
-          "toman": 13700000,
+          "toman": 41600000,
           "usd": 152.75
         },
         {
           "date": "2026-08-10",
-          "toman": 13700000,
+          "toman": 41600000,
           "usd": 152.71
         },
         {
           "date": "2026-08-11",
-          "toman": 13700000,
+          "toman": 41600000,
           "usd": 152.68
         },
         {
           "date": "2026-08-12",
-          "toman": 13700000,
+          "toman": 41600000,
           "usd": 152.66
         },
         {
           "date": "2026-08-13",
-          "toman": 13700000,
+          "toman": 41600000,
           "usd": 152.65
         },
         {
           "date": "2026-08-14",
-          "toman": 13700000,
+          "toman": 41700000,
           "usd": 152.64
         },
         {
           "date": "2026-08-15",
-          "toman": 13700000,
+          "toman": 41700000,
           "usd": 152.64
         },
         {
           "date": "2026-08-16",
-          "toman": 13700000,
+          "toman": 41700000,
           "usd": 152.66
         },
         {
           "date": "2026-08-17",
-          "toman": 13700000,
+          "toman": 41700000,
           "usd": 152.68
         },
         {
           "date": "2026-08-18",
-          "toman": 13700000,
+          "toman": 41700000,
           "usd": 152.71
         },
         {
           "date": "2026-08-19",
-          "toman": 13700000,
+          "toman": 41700000,
           "usd": 152.75
         },
         {
           "date": "2026-08-20",
-          "toman": 13700000,
+          "toman": 41800000,
           "usd": 152.79
         },
         {
           "date": "2026-08-21",
-          "toman": 13700000,
+          "toman": 41800000,
           "usd": 152.85
         },
         {
           "date": "2026-08-22",
-          "toman": 13800000,
+          "toman": 41900000,
           "usd": 152.91
         },
         {
           "date": "2026-08-23",
-          "toman": 13800000,
+          "toman": 42000000,
           "usd": 152.98
         },
         {
           "date": "2026-08-24",
-          "toman": 13800000,
+          "toman": 42100000,
           "usd": 153.06
         },
         {
           "date": "2026-08-25",
-          "toman": 13900000,
+          "toman": 42200000,
           "usd": 153.15
         },
         {
           "date": "2026-08-26",
-          "toman": 13900000,
+          "toman": 42300000,
           "usd": 153.24
         },
         {
           "date": "2026-08-27",
-          "toman": 13900000,
+          "toman": 42400000,
           "usd": 153.35
         },
         {
           "date": "2026-08-28",
-          "toman": 14000000,
+          "toman": 42600000,
           "usd": 153.45
         },
         {
           "date": "2026-08-29",
-          "toman": 14000000,
+          "toman": 42700000,
           "usd": 153.57
         },
         {
           "date": "2026-08-30",
-          "toman": 14100000,
+          "toman": 42900000,
           "usd": 153.69
         },
         {
           "date": "2026-08-31",
-          "toman": 14100000,
+          "toman": 43000000,
           "usd": 153.82
         },
         {
           "date": "2026-09-01",
-          "toman": 14200000,
+          "toman": 43200000,
           "usd": 153.95
         },
         {
           "date": "2026-09-02",
-          "toman": 14200000,
+          "toman": 43300000,
           "usd": 154.09
         },
         {
           "date": "2026-09-03",
-          "toman": 14200000,
+          "toman": 43400000,
           "usd": 154.23
         },
         {
           "date": "2026-09-04",
-          "toman": 14300000,
+          "toman": 43500000,
           "usd": 154.38
         },
         {
           "date": "2026-09-05",
-          "toman": 14300000,
+          "toman": 43600000,
           "usd": 154.53
         },
         {
           "date": "2026-09-06",
-          "toman": 14300000,
+          "toman": 43700000,
           "usd": 154.68
         },
         {
           "date": "2026-09-07",
-          "toman": 14300000,
+          "toman": 43700000,
           "usd": 154.84
         },
         {
           "date": "2026-09-08",
-          "toman": 14300000,
+          "toman": 43700000,
           "usd": 155.0
         },
         {
           "date": "2026-09-09",
-          "toman": 14300000,
+          "toman": 43700000,
           "usd": 155.17
         },
         {
           "date": "2026-09-10",
-          "toman": 14300000,
+          "toman": 43600000,
           "usd": 155.33
         },
         {
           "date": "2026-09-11",
-          "toman": 14300000,
+          "toman": 43600000,
           "usd": 155.5
         },
         {
           "date": "2026-09-12",
-          "toman": 14300000,
+          "toman": 43500000,
           "usd": 155.66
         },
         {
           "date": "2026-09-13",
-          "toman": 14200000,
+          "toman": 43400000,
           "usd": 155.83
         },
         {
           "date": "2026-09-14",
-          "toman": 14200000,
+          "toman": 43200000,
           "usd": 156.0
         },
         {
           "date": "2026-09-15",
-          "toman": 14100000,
+          "toman": 43100000,
           "usd": 156.17
         },
         {
           "date": "2026-09-16",
-          "toman": 14100000,
+          "toman": 42900000,
           "usd": 156.33
         },
         {
           "date": "2026-09-17",
-          "toman": 14000000,
+          "toman": 42800000,
           "usd": 156.5
         },
         {
           "date": "2026-09-18",
-          "toman": 14000000,
+          "toman": 42600000,
           "usd": 156.66
         },
         {
           "date": "2026-09-19",
-          "toman": 13900000,
+          "toman": 42500000,
           "usd": 156.82
         },
         {
           "date": "2026-09-20",
-          "toman": 13900000,
+          "toman": 42300000,
           "usd": 156.98
         },
         {
           "date": "2026-09-21",
-          "toman": 13800000,
+          "toman": 42100000,
           "usd": 157.13
         },
         {
           "date": "2026-09-22",
-          "toman": 13800000,
+          "toman": 42000000,
           "usd": 157.28
         },
         {
           "date": "2026-09-23",
-          "toman": 13700000,
+          "toman": 41900000,
           "usd": 157.43
         },
         {
           "date": "2026-09-24",
-          "toman": 13700000,
+          "toman": 41800000,
           "usd": 157.57
         },
         {
           "date": "2026-09-25",
-          "toman": 13600000,
+          "toman": 41700000,
           "usd": 157.71
         },
         {
           "date": "2026-09-26",
-          "toman": 13600000,
+          "toman": 41600000,
           "usd": 157.84
         },
         {
           "date": "2026-09-27",
-          "toman": 13600000,
+          "toman": 41500000,
           "usd": 157.97
         },
         {
           "date": "2026-09-28",
-          "toman": 13600000,
+          "toman": 41500000,
           "usd": 158.09
         },
         {
           "date": "2026-09-29",
-          "toman": 13600000,
+          "toman": 41400000,
           "usd": 158.2
         },
         {
           "date": "2026-09-30",
-          "toman": 13600000,
+          "toman": 41400000,
           "usd": 158.31
         },
         {
           "date": "2026-10-01",
-          "toman": 13600000,
+          "toman": 41400000,
           "usd": 158.41
         },
         {
           "date": "2026-10-02",
-          "toman": 13500000,
+          "toman": 41400000,
           "usd": 158.5
         },
         {
           "date": "2026-10-03",
-          "toman": 13500000,
+          "toman": 41400000,
           "usd": 158.59
         },
         {
           "date": "2026-10-04",
-          "toman": 13500000,
+          "toman": 41400000,
           "usd": 158.67
         },
         {
           "date": "2026-10-05",
-          "toman": 13500000,
+          "toman": 41400000,
           "usd": 158.74
         },
         {
           "date": "2026-10-06",
-          "toman": 13500000,
+          "toman": 41400000,
           "usd": 158.8
         },
         {
           "date": "2026-10-07",
-          "toman": 13500000,
+          "toman": 41400000,
           "usd": 158.85
         },
         {
           "date": "2026-10-08",
-          "toman": 13500000,
+          "toman": 41400000,
           "usd": 158.9
         },
         {
           "date": "2026-10-09",
-          "toman": 13500000,
+          "toman": 41400000,
           "usd": 158.94
         },
         {
           "date": "2026-10-10",
-          "toman": 13500000,
+          "toman": 41300000,
           "usd": 158.97
         },
         {
           "date": "2026-10-11",
-          "toman": 13500000,
+          "toman": 41300000,
           "usd": 158.99
         },
         {
           "date": "2026-10-12",
-          "toman": 13500000,
+          "toman": 41200000,
           "usd": 159.0
         },
         {
           "date": "2026-10-13",
-          "toman": 13400000,
+          "toman": 41100000,
           "usd": 159.0
         },
         {
           "date": "2026-10-14",
-          "toman": 13400000,
+          "toman": 41000000,
           "usd": 158.99
         },
         {
           "date": "2026-10-15",
-          "toman": 13400000,
+          "toman": 40900000,
           "usd": 158.98
         },
         {
           "date": "2026-10-16",
-          "toman": 13300000,
+          "toman": 40800000,
           "usd": 158.95
         },
         {
           "date": "2026-10-17",
-          "toman": 13300000,
+          "toman": 40700000,
           "usd": 158.92
         },
         {
           "date": "2026-10-18",
-          "toman": 13300000,
+          "toman": 40600000,
           "usd": 158.88
         },
         {
           "date": "2026-10-19",
-          "toman": 13200000,
+          "toman": 40500000,
           "usd": 158.83
         },
         {
           "date": "2026-10-20",
-          "toman": 13200000,
+          "toman": 40400000,
           "usd": 158.77
         },
         {
           "date": "2026-10-21",
-          "toman": 13200000,
+          "toman": 40300000,
           "usd": 158.71
         },
         {
           "date": "2026-10-22",
-          "toman": 13100000,
+          "toman": 40200000,
           "usd": 158.63
         },
         {
           "date": "2026-10-23",
-          "toman": 13100000,
+          "toman": 40200000,
           "usd": 158.55
         },
         {
           "date": "2026-10-24",
-          "toman": 13100000,
+          "toman": 40200000,
           "usd": 158.46
         },
         {
           "date": "2026-10-25",
-          "toman": 13100000,
+          "toman": 40200000,
           "usd": 158.36
         },
         {
           "date": "2026-10-26",
-          "toman": 13100000,
+          "toman": 40200000,
           "usd": 158.26
         },
         {
           "date": "2026-10-27",
-          "toman": 13100000,
+          "toman": 40200000,
           "usd": 158.15
         },
         {
           "date": "2026-10-28",
-          "toman": 13100000,
+          "toman": 40300000,
           "usd": 158.03
         },
         {
           "date": "2026-10-29",
-          "toman": 13200000,
+          "toman": 40400000,
           "usd": 157.91
         },
         {
           "date": "2026-10-30",
-          "toman": 13200000,
+          "toman": 40500000,
           "usd": 157.78
         },
         {
           "date": "2026-10-31",
-          "toman": 13200000,
+          "toman": 40600000,
           "usd": 157.64
         },
         {
           "date": "2026-11-01",
-          "toman": 13300000,
+          "toman": 40800000,
           "usd": 157.5
         },
         {
           "date": "2026-11-02",
-          "toman": 13300000,
+          "toman": 40900000,
           "usd": 157.36
         },
         {
           "date": "2026-11-03",
-          "toman": 13400000,
+          "toman": 41100000,
           "usd": 157.21
         },
         {
           "date": "2026-11-04",
-          "toman": 13500000,
+          "toman": 41300000,
           "usd": 157.06
         },
         {
           "date": "2026-11-05",
-          "toman": 13500000,
+          "toman": 41500000,
           "usd": 156.9
         },
         {
           "date": "2026-11-06",
-          "toman": 13600000,
+          "toman": 41700000,
           "usd": 156.74
         },
         {
           "date": "2026-11-07",
-          "toman": 13600000,
+          "toman": 41900000,
           "usd": 156.58
         },
         {
           "date": "2026-11-08",
-          "toman": 13700000,
+          "toman": 42000000,
           "usd": 156.42
         },
         {
           "date": "2026-11-09",
-          "toman": 13700000,
+          "toman": 42200000,
           "usd": 156.25
         },
         {
           "date": "2026-11-10",
-          "toman": 13800000,
+          "toman": 42400000,
           "usd": 156.09
         },
         {
           "date": "2026-11-11",
-          "toman": 13800000,
+          "toman": 42500000,
           "usd": 155.92
         },
         {
           "date": "2026-11-12",
-          "toman": 13900000,
+          "toman": 42600000,
           "usd": 155.75
         },
         {
           "date": "2026-11-13",
-          "toman": 13900000,
+          "toman": 42700000,
           "usd": 155.59
         },
         {
           "date": "2026-11-14",
-          "toman": 13900000,
+          "toman": 42800000,
           "usd": 155.42
         },
         {
           "date": "2026-11-15",
-          "toman": 13900000,
+          "toman": 42800000,
           "usd": 155.25
         },
         {
           "date": "2026-11-16",
-          "toman": 13900000,
+          "toman": 42900000,
           "usd": 155.09
         },
         {
           "date": "2026-11-17",
-          "toman": 14000000,
+          "toman": 42900000,
           "usd": 154.93
         },
         {
           "date": "2026-11-18",
-          "toman": 14000000,
+          "toman": 42900000,
           "usd": 154.77
         },
         {
           "date": "2026-11-19",
-          "toman": 13900000,
+          "toman": 42900000,
           "usd": 154.61
         },
         {
           "date": "2026-11-20",
-          "toman": 13900000,
+          "toman": 42900000,
           "usd": 154.46
         },
         {
           "date": "2026-11-21",
-          "toman": 13900000,
+          "toman": 42800000,
           "usd": 154.31
         },
         {
           "date": "2026-11-22",
-          "toman": 13900000,
+          "toman": 42800000,
           "usd": 154.16
         },
         {
           "date": "2026-11-23",
-          "toman": 13900000,
+          "toman": 42800000,
           "usd": 154.02
         },
         {
           "date": "2026-11-24",
-          "toman": 13900000,
+          "toman": 42800000,
           "usd": 153.89
         },
         {
           "date": "2026-11-25",
-          "toman": 13900000,
+          "toman": 42700000,
           "usd": 153.76
         },
         {
           "date": "2026-11-26",
-          "toman": 13900000,
+          "toman": 42700000,
           "usd": 153.63
         },
         {
           "date": "2026-11-27",
-          "toman": 13900000,
+          "toman": 42700000,
           "usd": 153.52
         },
         {
           "date": "2026-11-28",
-          "toman": 13900000,
+          "toman": 42700000,
           "usd": 153.4
         },
         {
           "date": "2026-11-29",
-          "toman": 13900000,
+          "toman": 42700000,
           "usd": 153.3
         },
         {
           "date": "2026-11-30",
-          "toman": 13900000,
+          "toman": 42800000,
           "usd": 153.2
         },
         {
           "date": "2026-12-01",
-          "toman": 13900000,
+          "toman": 42800000,
           "usd": 153.11
         },
         {
           "date": "2026-12-02",
-          "toman": 13900000,
+          "toman": 42900000,
           "usd": 153.02
         },
         {
           "date": "2026-12-03",
-          "toman": 13900000,
+          "toman": 42900000,
           "usd": 152.95
         },
         {
           "date": "2026-12-04",
-          "toman": 14000000,
+          "toman": 43000000,
           "usd": 152.88
         },
         {
           "date": "2026-12-05",
-          "toman": 13600000,
+          "toman": 41900000,
           "usd": 159
         }
       ]
     },
     {
-      "id": "keychron-q1-pro",
-      "titleFa": "کیبورد مکانیکال کاستوم کی‌کرون Keychron Q1 Pro Wireless",
-      "titleEn": "Keychron Q1 Pro QMK/VIA Wireless Mechanical Keyboard",
+      "id": "razer-blackwidow-v4",
+      "titleFa": "کیبورد مکانیکال گیمینگ ریزر Razer BlackWidow V4",
+      "titleEn": "Razer BlackWidow V4 / HyperSpeed Mechanical Gaming Keyboard",
       "category": "peripherals",
       "categoryFa": "مانیتور و تجهیزات",
-      "brand": "Keychron",
-      "salesScore": 84,
+      "brand": "Razer",
+      "salesScore": 89,
       "image": "",
-      "summaryFa": "کیبورد تمام‌آلومینیوم CNC با ساختار Gasket Mount، سوییچ‌های Hot-Swappable، پشتیبانی بومی مک و ویندوز و برنامه‌ریزی VIA.",
+      "summaryFa": "کیبورد مکانیکال پرچمدار ریزر با نورپردازی Razer Chroma RGB در زیر و کنار بدنه، سوییچ‌های سبز/زرد اختصاصی، کلیدهای ماکرو و غلطک مدیا.",
       "specs": [
         [
-          "بدنه و ساختار",
-          "Full CNC Aluminum · Double-Gasket"
+          "سوییچ",
+          "Razer Mechanical Green / Yellow Tactile"
         ],
         [
-          "سازگاری",
-          "macOS + Windows (با کلیدهای هر دو)"
+          "نورپردازی",
+          "Per-Key Razer Chroma RGB + Underglow"
         ],
         [
-          "اتصال",
-          "Bluetooth 5.1 (۳ دستگاه) + USB-C"
+          "کنترل مدیا",
+          "غلطک چندکاره + ۴ کلید اختصاصی مدیا + ۶ ماکرو"
         ],
         [
-          "باتری و شخصی‌سازی",
-          "4000mAh · QMK/VIA · Hot-Swap"
+          "اقلام و طراحی",
+          "استراحتگاه مچ چرمی مغناطیسی · بدنه آلومینیومی 5052"
         ]
       ],
-      "minPriceToman": 17400000,
-      "maxPriceToman": 18300000,
-      "usdPrice": 199,
-      "aedPrice": 749,
-      "bestBuyUrl": "https://torob.com/search/?query=Keychron%20Q1%20Pro",
-      "bestStoreName": "فروشندگان ترب",
+      "syncedUsdRate": 299900,
+      "minPriceToman": 50600000,
+      "maxPriceToman": 50600000,
+      "usdPrice": 169,
+      "aedPrice": 629,
+      "bestBuyUrl": "https://exo.ir/product/razer-blackwidow-v4-hyperspeed-yellow-switch",
+      "bestStoreName": "اگزوگیم",
       "stores": [
         {
-          "storeName": "فروشندگان ترب",
-          "priceToman": 17400000,
-          "warranty": "استعلام فروشندگان",
-          "inStock": true,
-          "url": "https://torob.com/search/?query=Keychron%20Q1%20Pro"
-        },
-        {
-          "storeName": "لیون کامپیوتر",
-          "priceToman": 17600000,
-          "warranty": "تضمین اصالت Keychron",
-          "inStock": true,
-          "url": "https://www.lioncomputer.com/search?q=Keychron%20Q1%20Pro"
-        },
-        {
           "storeName": "اگزوگیم",
-          "priceToman": 17850000,
-          "warranty": "سوییچ Banana / Brown / Red",
+          "priceToman": 50600000,
+          "warranty": "کیبورد Razer BlackWidow V4 HyperSpeed - Yellow Switch · گارانتی اصالت",
           "inStock": true,
-          "url": "https://exo.ir/index.php?route=product/search&search=Keychron%20Q1"
-        },
-        {
-          "storeName": "دیجی‌کالا",
-          "priceToman": 18300000,
-          "warranty": "ارسال سریع + ضمانت اصالت",
-          "inStock": true,
-          "url": "https://www.digikala.com/search/?q=Keychron%20Q1%20Pro"
+          "url": "https://exo.ir/product/razer-blackwidow-v4-hyperspeed-yellow-switch"
         }
       ],
       "globalStores": [
         {
           "storeName": "Amazon US",
           "currency": "USD",
-          "price": 199,
-          "url": "https://www.amazon.com/s?k=Keychron+Q1+Pro"
+          "price": 169,
+          "url": "https://www.amazon.com/s?k=Razer+BlackWidow+V4+Keyboard"
         },
         {
           "storeName": "Amazon UAE",
           "currency": "AED",
-          "price": 749,
-          "url": "https://www.amazon.ae/s?k=Keychron+Q1+Pro"
+          "price": 629,
+          "url": "https://www.amazon.ae/s?k=Razer+BlackWidow+V4+Keyboard"
         },
         {
           "storeName": "eBay",
           "currency": "USD",
-          "price": 204.97,
-          "url": "https://www.ebay.com/sch/i.html?_nkw=Keychron+Q1+Pro"
+          "price": 174.07,
+          "url": "https://www.ebay.com/sch/i.html?_nkw=Razer+BlackWidow+V4+Keyboard"
         }
       ],
       "history": [
         {
           "date": "2026-06-09",
-          "toman": 18200000,
-          "usd": 198.99
+          "toman": 44400000,
+          "usd": 162.56
         },
         {
           "date": "2026-06-10",
-          "toman": 18200000,
-          "usd": 199.0
+          "toman": 44500000,
+          "usd": 162.64
         },
         {
           "date": "2026-06-11",
-          "toman": 18100000,
-          "usd": 199.0
+          "toman": 44700000,
+          "usd": 162.73
         },
         {
           "date": "2026-06-12",
-          "toman": 18100000,
-          "usd": 198.98
+          "toman": 44900000,
+          "usd": 162.82
         },
         {
           "date": "2026-06-13",
-          "toman": 18000000,
-          "usd": 198.96
+          "toman": 45100000,
+          "usd": 162.93
         },
         {
           "date": "2026-06-14",
-          "toman": 18000000,
-          "usd": 198.92
+          "toman": 45200000,
+          "usd": 163.04
         },
         {
           "date": "2026-06-15",
-          "toman": 18000000,
-          "usd": 198.88
+          "toman": 45300000,
+          "usd": 163.15
         },
         {
           "date": "2026-06-16",
-          "toman": 17900000,
-          "usd": 198.82
+          "toman": 45400000,
+          "usd": 163.28
         },
         {
           "date": "2026-06-17",
-          "toman": 17900000,
-          "usd": 198.75
+          "toman": 45500000,
+          "usd": 163.41
         },
         {
           "date": "2026-06-18",
-          "toman": 17900000,
-          "usd": 198.68
+          "toman": 45600000,
+          "usd": 163.55
         },
         {
           "date": "2026-06-19",
-          "toman": 17900000,
-          "usd": 198.59
+          "toman": 45700000,
+          "usd": 163.69
         },
         {
           "date": "2026-06-20",
-          "toman": 17900000,
-          "usd": 198.49
+          "toman": 45700000,
+          "usd": 163.84
         },
         {
           "date": "2026-06-21",
-          "toman": 17900000,
-          "usd": 198.38
+          "toman": 45800000,
+          "usd": 163.99
         },
         {
           "date": "2026-06-22",
-          "toman": 17900000,
-          "usd": 198.27
+          "toman": 45800000,
+          "usd": 164.15
         },
         {
           "date": "2026-06-23",
-          "toman": 17900000,
-          "usd": 198.14
+          "toman": 45800000,
+          "usd": 164.32
         },
         {
           "date": "2026-06-24",
-          "toman": 17900000,
-          "usd": 198.01
+          "toman": 45900000,
+          "usd": 164.48
         },
         {
           "date": "2026-06-25",
-          "toman": 17900000,
-          "usd": 197.86
+          "toman": 45900000,
+          "usd": 164.65
         },
         {
           "date": "2026-06-26",
-          "toman": 17900000,
-          "usd": 197.71
+          "toman": 46000000,
+          "usd": 164.82
         },
         {
           "date": "2026-06-27",
-          "toman": 17900000,
-          "usd": 197.56
+          "toman": 46000000,
+          "usd": 165.0
         },
         {
           "date": "2026-06-28",
-          "toman": 17900000,
-          "usd": 197.39
+          "toman": 46100000,
+          "usd": 165.17
         },
         {
           "date": "2026-06-29",
-          "toman": 17900000,
-          "usd": 197.22
+          "toman": 46200000,
+          "usd": 165.35
         },
         {
           "date": "2026-06-30",
-          "toman": 17900000,
-          "usd": 197.04
+          "toman": 46300000,
+          "usd": 165.53
         },
         {
           "date": "2026-07-01",
-          "toman": 17900000,
-          "usd": 196.86
+          "toman": 46400000,
+          "usd": 165.7
         },
         {
           "date": "2026-07-02",
-          "toman": 17900000,
-          "usd": 196.67
+          "toman": 46600000,
+          "usd": 165.88
         },
         {
           "date": "2026-07-03",
-          "toman": 17800000,
-          "usd": 196.48
+          "toman": 46700000,
+          "usd": 166.06
         },
         {
           "date": "2026-07-04",
-          "toman": 17800000,
-          "usd": 196.28
+          "toman": 46900000,
+          "usd": 166.23
         },
         {
           "date": "2026-07-05",
-          "toman": 17800000,
-          "usd": 196.08
+          "toman": 47100000,
+          "usd": 166.41
         },
         {
           "date": "2026-07-06",
-          "toman": 17700000,
-          "usd": 195.88
+          "toman": 47300000,
+          "usd": 166.58
         },
         {
           "date": "2026-07-07",
-          "toman": 17700000,
-          "usd": 195.67
+          "toman": 47500000,
+          "usd": 166.75
         },
         {
           "date": "2026-07-08",
-          "toman": 17600000,
-          "usd": 195.46
+          "toman": 47700000,
+          "usd": 166.92
         },
         {
           "date": "2026-07-09",
-          "toman": 17500000,
-          "usd": 195.25
+          "toman": 47900000,
+          "usd": 167.08
         },
         {
           "date": "2026-07-10",
-          "toman": 17500000,
-          "usd": 195.05
+          "toman": 48100000,
+          "usd": 167.24
         },
         {
           "date": "2026-07-11",
-          "toman": 17400000,
-          "usd": 194.84
+          "toman": 48300000,
+          "usd": 167.39
         },
         {
           "date": "2026-07-12",
-          "toman": 17300000,
-          "usd": 194.63
+          "toman": 48500000,
+          "usd": 167.54
         },
         {
           "date": "2026-07-13",
-          "toman": 17300000,
-          "usd": 194.42
+          "toman": 48600000,
+          "usd": 167.68
         },
         {
           "date": "2026-07-14",
-          "toman": 17200000,
-          "usd": 194.21
+          "toman": 48800000,
+          "usd": 167.82
         },
         {
           "date": "2026-07-15",
-          "toman": 17200000,
-          "usd": 194.01
+          "toman": 48900000,
+          "usd": 167.95
         },
         {
           "date": "2026-07-16",
-          "toman": 17100000,
-          "usd": 193.81
+          "toman": 48900000,
+          "usd": 168.08
         },
         {
           "date": "2026-07-17",
-          "toman": 17100000,
-          "usd": 193.61
+          "toman": 49000000,
+          "usd": 168.2
         },
         {
           "date": "2026-07-18",
-          "toman": 17000000,
-          "usd": 193.42
+          "toman": 49000000,
+          "usd": 168.31
         },
         {
           "date": "2026-07-19",
-          "toman": 17000000,
-          "usd": 193.23
+          "toman": 49000000,
+          "usd": 168.41
         },
         {
           "date": "2026-07-20",
-          "toman": 17000000,
-          "usd": 193.04
+          "toman": 48900000,
+          "usd": 168.51
         },
         {
           "date": "2026-07-21",
-          "toman": 17000000,
-          "usd": 192.86
+          "toman": 48800000,
+          "usd": 168.6
         },
         {
           "date": "2026-07-22",
-          "toman": 17000000,
-          "usd": 192.69
+          "toman": 48700000,
+          "usd": 168.68
         },
         {
           "date": "2026-07-23",
-          "toman": 17000000,
-          "usd": 192.52
+          "toman": 48600000,
+          "usd": 168.75
         },
         {
           "date": "2026-07-24",
-          "toman": 17100000,
-          "usd": 192.36
+          "toman": 48400000,
+          "usd": 168.81
         },
         {
           "date": "2026-07-25",
-          "toman": 17100000,
-          "usd": 192.21
+          "toman": 48300000,
+          "usd": 168.87
         },
         {
           "date": "2026-07-26",
-          "toman": 17100000,
-          "usd": 192.07
+          "toman": 48100000,
+          "usd": 168.91
         },
         {
           "date": "2026-07-27",
-          "toman": 17200000,
-          "usd": 191.93
+          "toman": 47900000,
+          "usd": 168.95
         },
         {
           "date": "2026-07-28",
-          "toman": 17200000,
-          "usd": 191.8
+          "toman": 47700000,
+          "usd": 168.97
         },
         {
           "date": "2026-07-29",
-          "toman": 17300000,
-          "usd": 191.68
+          "toman": 47600000,
+          "usd": 168.99
         },
         {
           "date": "2026-07-30",
-          "toman": 17300000,
-          "usd": 191.57
+          "toman": 47400000,
+          "usd": 169.0
         },
         {
           "date": "2026-07-31",
-          "toman": 17400000,
-          "usd": 191.47
+          "toman": 47300000,
+          "usd": 169.0
         },
         {
           "date": "2026-08-01",
-          "toman": 17400000,
-          "usd": 191.38
+          "toman": 47100000,
+          "usd": 168.99
         },
         {
           "date": "2026-08-02",
-          "toman": 17500000,
-          "usd": 191.3
+          "toman": 47000000,
+          "usd": 168.97
         },
         {
           "date": "2026-08-03",
-          "toman": 17500000,
-          "usd": 191.23
+          "toman": 46900000,
+          "usd": 168.94
         },
         {
           "date": "2026-08-04",
-          "toman": 17600000,
-          "usd": 191.17
+          "toman": 46800000,
+          "usd": 168.9
         },
         {
           "date": "2026-08-05",
-          "toman": 17600000,
-          "usd": 191.13
+          "toman": 46800000,
+          "usd": 168.85
         },
         {
           "date": "2026-08-06",
-          "toman": 17600000,
-          "usd": 191.09
+          "toman": 46800000,
+          "usd": 168.8
         },
         {
           "date": "2026-08-07",
-          "toman": 17600000,
-          "usd": 191.06
+          "toman": 46700000,
+          "usd": 168.73
         },
         {
           "date": "2026-08-08",
-          "toman": 17600000,
-          "usd": 191.05
+          "toman": 46700000,
+          "usd": 168.66
         },
         {
           "date": "2026-08-09",
-          "toman": 17700000,
-          "usd": 191.04
+          "toman": 46700000,
+          "usd": 168.57
         },
         {
           "date": "2026-08-10",
-          "toman": 17700000,
-          "usd": 191.05
+          "toman": 46800000,
+          "usd": 168.48
         },
         {
           "date": "2026-08-11",
-          "toman": 17600000,
-          "usd": 191.06
+          "toman": 46800000,
+          "usd": 168.38
         },
         {
           "date": "2026-08-12",
-          "toman": 17600000,
-          "usd": 191.09
+          "toman": 46800000,
+          "usd": 168.28
         },
         {
           "date": "2026-08-13",
-          "toman": 17600000,
-          "usd": 191.13
+          "toman": 46800000,
+          "usd": 168.17
         },
         {
           "date": "2026-08-14",
-          "toman": 17600000,
-          "usd": 191.18
+          "toman": 46900000,
+          "usd": 168.04
         },
         {
           "date": "2026-08-15",
-          "toman": 17600000,
-          "usd": 191.24
+          "toman": 46900000,
+          "usd": 167.92
         },
         {
           "date": "2026-08-16",
-          "toman": 17600000,
-          "usd": 191.31
+          "toman": 46900000,
+          "usd": 167.78
         },
         {
           "date": "2026-08-17",
-          "toman": 17600000,
-          "usd": 191.39
+          "toman": 46900000,
+          "usd": 167.64
         },
         {
           "date": "2026-08-18",
-          "toman": 17600000,
-          "usd": 191.48
+          "toman": 46900000,
+          "usd": 167.5
         },
         {
           "date": "2026-08-19",
-          "toman": 17600000,
-          "usd": 191.58
+          "toman": 46800000,
+          "usd": 167.35
         },
         {
           "date": "2026-08-20",
-          "toman": 17600000,
-          "usd": 191.69
+          "toman": 46800000,
+          "usd": 167.19
         },
         {
           "date": "2026-08-21",
-          "toman": 17600000,
-          "usd": 191.81
+          "toman": 46700000,
+          "usd": 167.03
         },
         {
           "date": "2026-08-22",
-          "toman": 17700000,
-          "usd": 191.94
+          "toman": 46600000,
+          "usd": 166.87
         },
         {
           "date": "2026-08-23",
-          "toman": 17700000,
-          "usd": 192.08
+          "toman": 46500000,
+          "usd": 166.7
         },
         {
           "date": "2026-08-24",
-          "toman": 17700000,
-          "usd": 192.23
+          "toman": 46400000,
+          "usd": 166.53
         },
         {
           "date": "2026-08-25",
-          "toman": 17800000,
-          "usd": 192.38
+          "toman": 46300000,
+          "usd": 166.36
         },
         {
           "date": "2026-08-26",
-          "toman": 17800000,
-          "usd": 192.54
+          "toman": 46200000,
+          "usd": 166.19
         },
         {
           "date": "2026-08-27",
-          "toman": 17900000,
-          "usd": 192.71
+          "toman": 46100000,
+          "usd": 166.01
         },
         {
           "date": "2026-08-28",
-          "toman": 17900000,
-          "usd": 192.88
+          "toman": 46100000,
+          "usd": 165.83
         },
         {
           "date": "2026-08-29",
-          "toman": 18000000,
-          "usd": 193.06
+          "toman": 46000000,
+          "usd": 165.65
         },
         {
           "date": "2026-08-30",
-          "toman": 18000000,
-          "usd": 193.24
+          "toman": 45900000,
+          "usd": 165.48
         },
         {
           "date": "2026-08-31",
-          "toman": 18100000,
-          "usd": 193.43
+          "toman": 45900000,
+          "usd": 165.3
         },
         {
           "date": "2026-09-01",
-          "toman": 18100000,
-          "usd": 193.63
+          "toman": 45900000,
+          "usd": 165.12
         },
         {
           "date": "2026-09-02",
-          "toman": 18100000,
-          "usd": 193.83
+          "toman": 45900000,
+          "usd": 164.95
         },
         {
           "date": "2026-09-03",
-          "toman": 18200000,
-          "usd": 194.03
+          "toman": 45900000,
+          "usd": 164.77
         },
         {
           "date": "2026-09-04",
-          "toman": 18200000,
-          "usd": 194.23
+          "toman": 46000000,
+          "usd": 164.6
         },
         {
           "date": "2026-09-05",
-          "toman": 18200000,
-          "usd": 194.44
+          "toman": 46100000,
+          "usd": 164.43
         },
         {
           "date": "2026-09-06",
-          "toman": 18200000,
-          "usd": 194.65
+          "toman": 46300000,
+          "usd": 164.27
         },
         {
           "date": "2026-09-07",
-          "toman": 18200000,
-          "usd": 194.86
+          "toman": 46400000,
+          "usd": 164.11
         },
         {
           "date": "2026-09-08",
-          "toman": 18200000,
-          "usd": 195.06
+          "toman": 46600000,
+          "usd": 163.95
         },
         {
           "date": "2026-09-09",
-          "toman": 18200000,
-          "usd": 195.27
+          "toman": 46800000,
+          "usd": 163.8
         },
         {
           "date": "2026-09-10",
-          "toman": 18100000,
-          "usd": 195.48
+          "toman": 47000000,
+          "usd": 163.65
         },
         {
           "date": "2026-09-11",
-          "toman": 18100000,
-          "usd": 195.69
+          "toman": 47300000,
+          "usd": 163.51
         },
         {
           "date": "2026-09-12",
-          "toman": 18000000,
-          "usd": 195.9
+          "toman": 47500000,
+          "usd": 163.37
         },
         {
           "date": "2026-09-13",
-          "toman": 18000000,
-          "usd": 196.1
+          "toman": 47800000,
+          "usd": 163.24
         },
         {
           "date": "2026-09-14",
-          "toman": 17900000,
-          "usd": 196.3
+          "toman": 48100000,
+          "usd": 163.12
         },
         {
           "date": "2026-09-15",
-          "toman": 17800000,
-          "usd": 196.5
+          "toman": 48300000,
+          "usd": 163.0
         },
         {
           "date": "2026-09-16",
-          "toman": 17800000,
-          "usd": 196.69
+          "toman": 48600000,
+          "usd": 162.9
         },
         {
           "date": "2026-09-17",
-          "toman": 17700000,
-          "usd": 196.88
+          "toman": 48800000,
+          "usd": 162.79
         },
         {
           "date": "2026-09-18",
-          "toman": 17600000,
-          "usd": 197.06
+          "toman": 49000000,
+          "usd": 162.7
         },
         {
           "date": "2026-09-19",
-          "toman": 17600000,
-          "usd": 197.24
+          "toman": 49200000,
+          "usd": 162.61
         },
         {
           "date": "2026-09-20",
-          "toman": 17500000,
-          "usd": 197.41
+          "toman": 49400000,
+          "usd": 162.54
         },
         {
           "date": "2026-09-21",
-          "toman": 17500000,
-          "usd": 197.57
+          "toman": 49500000,
+          "usd": 162.47
         },
         {
           "date": "2026-09-22",
-          "toman": 17400000,
-          "usd": 197.73
+          "toman": 49700000,
+          "usd": 162.41
         },
         {
           "date": "2026-09-23",
-          "toman": 17400000,
-          "usd": 197.88
+          "toman": 49800000,
+          "usd": 162.36
         },
         {
           "date": "2026-09-24",
-          "toman": 17300000,
-          "usd": 198.02
+          "toman": 49800000,
+          "usd": 162.32
         },
         {
           "date": "2026-09-25",
-          "toman": 17300000,
-          "usd": 198.15
+          "toman": 49900000,
+          "usd": 162.28
         },
         {
           "date": "2026-09-26",
-          "toman": 17300000,
-          "usd": 198.28
+          "toman": 49900000,
+          "usd": 162.26
         },
         {
           "date": "2026-09-27",
-          "toman": 17300000,
-          "usd": 198.39
+          "toman": 49900000,
+          "usd": 162.24
         },
         {
           "date": "2026-09-28",
-          "toman": 17300000,
-          "usd": 198.5
+          "toman": 50000000,
+          "usd": 162.24
         },
         {
           "date": "2026-09-29",
-          "toman": 17300000,
-          "usd": 198.6
+          "toman": 50000000,
+          "usd": 162.24
         },
         {
           "date": "2026-09-30",
-          "toman": 17300000,
-          "usd": 198.68
+          "toman": 49900000,
+          "usd": 162.26
         },
         {
           "date": "2026-10-01",
-          "toman": 17300000,
-          "usd": 198.76
+          "toman": 49900000,
+          "usd": 162.28
         },
         {
           "date": "2026-10-02",
-          "toman": 17300000,
-          "usd": 198.83
+          "toman": 49900000,
+          "usd": 162.31
         },
         {
           "date": "2026-10-03",
-          "toman": 17300000,
-          "usd": 198.88
+          "toman": 49900000,
+          "usd": 162.36
         },
         {
           "date": "2026-10-04",
-          "toman": 17300000,
-          "usd": 198.93
+          "toman": 49900000,
+          "usd": 162.41
         },
         {
           "date": "2026-10-05",
-          "toman": 17300000,
-          "usd": 198.96
+          "toman": 49900000,
+          "usd": 162.47
         },
         {
           "date": "2026-10-06",
-          "toman": 17300000,
-          "usd": 198.99
+          "toman": 50000000,
+          "usd": 162.53
         },
         {
           "date": "2026-10-07",
-          "toman": 17300000,
-          "usd": 199.0
+          "toman": 50000000,
+          "usd": 162.61
         },
         {
           "date": "2026-10-08",
-          "toman": 17300000,
-          "usd": 199.0
+          "toman": 50100000,
+          "usd": 162.7
         },
         {
           "date": "2026-10-09",
-          "toman": 17300000,
-          "usd": 198.99
+          "toman": 50100000,
+          "usd": 162.79
         },
         {
           "date": "2026-10-10",
-          "toman": 17300000,
-          "usd": 198.97
+          "toman": 50200000,
+          "usd": 162.89
         },
         {
           "date": "2026-10-11",
-          "toman": 17300000,
-          "usd": 198.94
+          "toman": 50300000,
+          "usd": 163.0
         },
         {
           "date": "2026-10-12",
-          "toman": 17300000,
-          "usd": 198.89
+          "toman": 50400000,
+          "usd": 163.11
         },
         {
           "date": "2026-10-13",
-          "toman": 17200000,
-          "usd": 198.84
+          "toman": 50500000,
+          "usd": 163.24
         },
         {
           "date": "2026-10-14",
-          "toman": 17200000,
-          "usd": 198.78
+          "toman": 50600000,
+          "usd": 163.37
         },
         {
           "date": "2026-10-15",
-          "toman": 17100000,
-          "usd": 198.7
+          "toman": 50700000,
+          "usd": 163.5
         },
         {
           "date": "2026-10-16",
-          "toman": 17100000,
-          "usd": 198.62
+          "toman": 50800000,
+          "usd": 163.64
         },
         {
           "date": "2026-10-17",
-          "toman": 17100000,
-          "usd": 198.52
+          "toman": 50900000,
+          "usd": 163.79
         },
         {
           "date": "2026-10-18",
-          "toman": 17000000,
-          "usd": 198.42
+          "toman": 50900000,
+          "usd": 163.94
         },
         {
           "date": "2026-10-19",
-          "toman": 17000000,
-          "usd": 198.31
+          "toman": 51000000,
+          "usd": 164.1
         },
         {
           "date": "2026-10-20",
-          "toman": 17000000,
-          "usd": 198.18
+          "toman": 51000000,
+          "usd": 164.26
         },
         {
           "date": "2026-10-21",
-          "toman": 16900000,
-          "usd": 198.05
+          "toman": 51000000,
+          "usd": 164.43
         },
         {
           "date": "2026-10-22",
-          "toman": 16900000,
-          "usd": 197.91
+          "toman": 50900000,
+          "usd": 164.59
         },
         {
           "date": "2026-10-23",
-          "toman": 16900000,
-          "usd": 197.76
+          "toman": 50900000,
+          "usd": 164.76
         },
         {
           "date": "2026-10-24",
-          "toman": 16900000,
-          "usd": 197.61
+          "toman": 50800000,
+          "usd": 164.94
         },
         {
           "date": "2026-10-25",
-          "toman": 16900000,
-          "usd": 197.45
+          "toman": 50700000,
+          "usd": 165.11
         },
         {
           "date": "2026-10-26",
-          "toman": 16900000,
-          "usd": 197.28
+          "toman": 50500000,
+          "usd": 165.29
         },
         {
           "date": "2026-10-27",
-          "toman": 17000000,
-          "usd": 197.1
+          "toman": 50400000,
+          "usd": 165.47
         },
         {
           "date": "2026-10-28",
-          "toman": 17000000,
-          "usd": 196.92
+          "toman": 50200000,
+          "usd": 165.64
         },
         {
           "date": "2026-10-29",
-          "toman": 17000000,
-          "usd": 196.73
+          "toman": 50000000,
+          "usd": 165.82
         },
         {
           "date": "2026-10-30",
-          "toman": 17100000,
-          "usd": 196.54
+          "toman": 49800000,
+          "usd": 166.0
         },
         {
           "date": "2026-10-31",
-          "toman": 17200000,
-          "usd": 196.35
+          "toman": 49600000,
+          "usd": 166.18
         },
         {
           "date": "2026-11-01",
-          "toman": 17200000,
-          "usd": 196.15
+          "toman": 49300000,
+          "usd": 166.35
         },
         {
           "date": "2026-11-02",
-          "toman": 17300000,
-          "usd": 195.94
+          "toman": 49100000,
+          "usd": 166.52
         },
         {
           "date": "2026-11-03",
-          "toman": 17400000,
-          "usd": 195.74
+          "toman": 48900000,
+          "usd": 166.69
         },
         {
           "date": "2026-11-04",
-          "toman": 17400000,
-          "usd": 195.53
+          "toman": 48800000,
+          "usd": 166.86
         },
         {
           "date": "2026-11-05",
-          "toman": 17500000,
-          "usd": 195.32
+          "toman": 48600000,
+          "usd": 167.02
         },
         {
           "date": "2026-11-06",
-          "toman": 17600000,
-          "usd": 195.12
+          "toman": 48400000,
+          "usd": 167.18
         },
         {
           "date": "2026-11-07",
-          "toman": 17600000,
-          "usd": 194.91
+          "toman": 48300000,
+          "usd": 167.34
         },
         {
           "date": "2026-11-08",
-          "toman": 17700000,
-          "usd": 194.7
+          "toman": 48200000,
+          "usd": 167.49
         },
         {
           "date": "2026-11-09",
-          "toman": 17700000,
-          "usd": 194.49
+          "toman": 48200000,
+          "usd": 167.64
         },
         {
           "date": "2026-11-10",
-          "toman": 17800000,
-          "usd": 194.28
+          "toman": 48100000,
+          "usd": 167.78
         },
         {
           "date": "2026-11-11",
-          "toman": 17800000,
-          "usd": 194.08
+          "toman": 48100000,
+          "usd": 167.91
         },
         {
           "date": "2026-11-12",
-          "toman": 17800000,
-          "usd": 193.87
+          "toman": 48100000,
+          "usd": 168.04
         },
         {
           "date": "2026-11-13",
-          "toman": 17900000,
-          "usd": 193.68
+          "toman": 48200000,
+          "usd": 168.16
         },
         {
           "date": "2026-11-14",
-          "toman": 17900000,
-          "usd": 193.48
+          "toman": 48200000,
+          "usd": 168.27
         },
         {
           "date": "2026-11-15",
-          "toman": 17900000,
-          "usd": 193.29
+          "toman": 48300000,
+          "usd": 168.38
         },
         {
           "date": "2026-11-16",
-          "toman": 17900000,
-          "usd": 193.1
+          "toman": 48400000,
+          "usd": 168.48
         },
         {
           "date": "2026-11-17",
-          "toman": 17800000,
-          "usd": 192.92
+          "toman": 48500000,
+          "usd": 168.57
         },
         {
           "date": "2026-11-18",
-          "toman": 17800000,
-          "usd": 192.75
+          "toman": 48700000,
+          "usd": 168.65
         },
         {
           "date": "2026-11-19",
-          "toman": 17800000,
-          "usd": 192.58
+          "toman": 48800000,
+          "usd": 168.73
         },
         {
           "date": "2026-11-20",
-          "toman": 17800000,
-          "usd": 192.42
+          "toman": 48900000,
+          "usd": 168.79
         },
         {
           "date": "2026-11-21",
-          "toman": 17800000,
-          "usd": 192.26
+          "toman": 49000000,
+          "usd": 168.85
         },
         {
           "date": "2026-11-22",
-          "toman": 17700000,
-          "usd": 192.11
+          "toman": 49100000,
+          "usd": 168.9
         },
         {
           "date": "2026-11-23",
-          "toman": 17700000,
-          "usd": 191.97
+          "toman": 49200000,
+          "usd": 168.94
         },
         {
           "date": "2026-11-24",
-          "toman": 17700000,
-          "usd": 191.84
+          "toman": 49300000,
+          "usd": 168.97
         },
         {
           "date": "2026-11-25",
-          "toman": 17700000,
-          "usd": 191.72
+          "toman": 49300000,
+          "usd": 168.99
         },
         {
           "date": "2026-11-26",
-          "toman": 17700000,
-          "usd": 191.61
+          "toman": 49400000,
+          "usd": 169.0
         },
         {
           "date": "2026-11-27",
-          "toman": 17700000,
-          "usd": 191.51
+          "toman": 49400000,
+          "usd": 169.0
         },
         {
           "date": "2026-11-28",
-          "toman": 17700000,
-          "usd": 191.41
+          "toman": 49500000,
+          "usd": 168.99
         },
         {
           "date": "2026-11-29",
-          "toman": 17700000,
-          "usd": 191.33
+          "toman": 49500000,
+          "usd": 168.98
         },
         {
           "date": "2026-11-30",
-          "toman": 17700000,
-          "usd": 191.26
+          "toman": 49500000,
+          "usd": 168.95
         },
         {
           "date": "2026-12-01",
-          "toman": 17700000,
-          "usd": 191.19
+          "toman": 49500000,
+          "usd": 168.91
         },
         {
           "date": "2026-12-02",
-          "toman": 17700000,
-          "usd": 191.14
+          "toman": 49500000,
+          "usd": 168.87
         },
         {
           "date": "2026-12-03",
-          "toman": 17700000,
-          "usd": 191.1
+          "toman": 49500000,
+          "usd": 168.82
         },
         {
           "date": "2026-12-04",
-          "toman": 17700000,
-          "usd": 191.07
+          "toman": 49500000,
+          "usd": 168.75
         },
         {
           "date": "2026-12-05",
-          "toman": 17400000,
-          "usd": 199
+          "toman": 50600000,
+          "usd": 169
         }
       ]
     },
@@ -15939,42 +15878,14 @@ window.__VALHALLA_BAZAAR__ = {
           "ZAA / CHA دو سیم‌کارت · تیتانیوم"
         ]
       ],
-      "minPriceToman": 111400000,
-      "maxPriceToman": 115000000,
+      "syncedUsdRate": 299900,
+      "minPriceToman": 0,
+      "maxPriceToman": 0,
       "usdPrice": 1199,
       "aedPrice": 4699,
-      "bestBuyUrl": "https://torob.com/search/?query=iPhone%2016%20Pro%20Max%20256",
-      "bestStoreName": "فروشندگان ترب",
-      "stores": [
-        {
-          "storeName": "فروشندگان ترب",
-          "priceToman": 111400000,
-          "warranty": "مقایسه کف قیمت رجیسترشده/بدون رجیستر",
-          "inStock": true,
-          "url": "https://torob.com/search/?query=iPhone%2016%20Pro%20Max%20256"
-        },
-        {
-          "storeName": "Mobile.ir",
-          "priceToman": 111950000,
-          "warranty": "فهرست فروشندگان معتبر بازار",
-          "inStock": true,
-          "url": "https://www.mobile.ir/phones/search.aspx?terms=iPhone%2016%20Pro%20Max"
-        },
-        {
-          "storeName": "تکنولایف",
-          "priceToman": 113050000,
-          "warranty": "پلمپ نات‌اکتیو + ۱۸ ماه گارانتی",
-          "inStock": true,
-          "url": "https://www.technolife.ir/product/list/search?keywords=iPhone%2016%20Pro%20Max%20256"
-        },
-        {
-          "storeName": "دیجی‌کالا",
-          "priceToman": 115000000,
-          "warranty": "ضمانت رجیستری و اصالت",
-          "inStock": true,
-          "url": "https://www.digikala.com/search/?q=iPhone%2016%20Pro%20Max%20256"
-        }
-      ],
+      "bestBuyUrl": "",
+      "bestStoreName": "",
+      "stores": [],
       "globalStores": [
         {
           "storeName": "Amazon US",
@@ -16926,42 +16837,14 @@ window.__VALHALLA_BAZAAR__ = {
           "Galaxy AI · ۷ سال آپدیت اندروید"
         ]
       ],
-      "minPriceToman": 102350000,
-      "maxPriceToman": 105350000,
+      "syncedUsdRate": 299900,
+      "minPriceToman": 0,
+      "maxPriceToman": 0,
       "usdPrice": 1149,
       "aedPrice": 4299,
-      "bestBuyUrl": "https://torob.com/search/?query=Galaxy%20S25%20Ultra",
-      "bestStoreName": "فروشندگان ترب",
-      "stores": [
-        {
-          "storeName": "فروشندگان ترب",
-          "priceToman": 102350000,
-          "warranty": "کمترین قیمت فروشگاه‌های مجاز",
-          "inStock": true,
-          "url": "https://torob.com/search/?query=Galaxy%20S25%20Ultra"
-        },
-        {
-          "storeName": "Mobile.ir",
-          "priceToman": 103000000,
-          "warranty": "نرخ فروشندگان موبایل ایران",
-          "inStock": true,
-          "url": "https://www.mobile.ir/phones/search.aspx?terms=Galaxy%20S25%20Ultra"
-        },
-        {
-          "storeName": "تکنولایف",
-          "priceToman": 103500000,
-          "warranty": "گارانتی ۱۸ ماهه داریا همراه / مایکروتل",
-          "inStock": true,
-          "url": "https://www.technolife.ir/product/list/search?keywords=Galaxy%20S25%20Ultra"
-        },
-        {
-          "storeName": "دیجی‌کالا",
-          "priceToman": 105350000,
-          "warranty": "گارانتی اصلی + کد رجیستری",
-          "inStock": true,
-          "url": "https://www.digikala.com/search/?q=Galaxy%20S25%20Ultra"
-        }
-      ],
+      "bestBuyUrl": "",
+      "bestStoreName": "",
+      "stores": [],
       "globalStores": [
         {
           "storeName": "Amazon US",
