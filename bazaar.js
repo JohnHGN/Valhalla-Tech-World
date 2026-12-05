@@ -71,12 +71,19 @@
     return Math.max(50000, Math.round(val / 50000) * 50000);
   }
 
+  function isCleanSeller(st) {
+    if (!st || !st.storeName || !st.priceToman) return false;
+    const s = `${st.storeName} ${st.url || ""}`.toLowerCase();
+    return !/(ترب|torob|دیجی‌پی|دیجی پی|digipay|اسنپ‌پی|اسنپ پی|snapppay|ایمالز|emalls)/i.test(s);
+  }
+
   function scaleProductByFx(prod, customUsdToman, fallbackBaseUsd) {
     const baseUsd = Number(prod.syncedUsdRate || fallbackBaseUsd || customUsdToman || 1);
     const ratio = baseUsd > 0 ? customUsdToman / baseUsd : 1;
     const scalePrice = (p) => (Math.abs(ratio - 1) < 0.0005 ? p : roundTomanClean(p * ratio));
 
-    const scaledStores = (prod.stores || []).map((st) => ({
+    const validStores = (prod.stores || []).filter(isCleanSeller);
+    const scaledStores = (validStores.length ? validStores : prod.stores || []).map((st) => ({
       ...st,
       priceToman: scalePrice(Number(st.priceToman || 0)),
     }));
@@ -610,8 +617,8 @@
                       <button type="button" class="btn btn-hud" data-open-bazaar="${escapeHtml(prod.id)}">
                         <span>مشاهده محصول</span>
                       </button>
-                      <a class="btn btn-hud btn-hud-accent" href="${escapeHtml(prod.bestBuyUrl)}" target="_blank" rel="noopener noreferrer">
-                        <span>خرید از ${escapeHtml(prod.bestStoreName)}</span>
+                      <a class="btn btn-hud btn-hud-accent" href="${escapeHtml(prod.bestBuyUrl)}" target="_blank" rel="noopener noreferrer" title="خرید مستقیم از ${escapeHtml(prod.bestStoreName)}">
+                        <span>خرید</span>
                         <span aria-hidden="true">↗</span>
                       </a>
                     </div>
