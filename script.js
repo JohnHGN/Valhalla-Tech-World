@@ -501,6 +501,23 @@ function buildSearchIndex() {
     inVpnView: false
   });
 
+  searchIndex.push({
+    id: "valhalla-forge",
+    title: "اسمبل هوشمند کامپیوتر والهالا (Valhalla Forge)",
+    desc: "پیشنهاد کانفیگ هوشمند، نمای زنده دوبعدی کیس، چک سازگاری و گلوگاه با قیمت تقریبی بازار",
+    haystack: "اسمبل هوشمند والهالا فورج valhalla forge کیس گرافیک پردازنده pc builder bottleneck سازگاری رندر گیمینگ هوش مصنوعی",
+    inVpnView: false
+  });
+
+  searchIndex.push({
+    id: "valhalla-forge-page",
+    externalHref: "forge.html",
+    title: "صفحه کامل اسمبل هوشمند (Valhalla Forge ↗)",
+    desc: "مقایسه دو کانفیگ A/B، شخصی‌سازی ARGB، کارت استوری ۹:۱۶ و پیش‌فاکتور PDF",
+    haystack: "صفحه اسمبل فورج پیش فاکتور مقایسه سیستم",
+    inVpnView: false
+  });
+
   if (window.__VALHALLA_BAZAAR__ && Array.isArray(window.__VALHALLA_BAZAAR__.products)) {
     window.__VALHALLA_BAZAAR__.products.forEach((p) => {
       searchIndex.push({
@@ -1684,7 +1701,9 @@ function initSideDockSpy() {
   const dockItems = Array.from(document.querySelectorAll(".side-dock-item[data-dock-target]"));
   if (!dockItems.length) return;
 
-  const sectionIds = ["services", "artbooks", "articles", "podcasts", "contact"];
+  const sectionIds = dockItems
+    .map((item) => item.dataset.dockTarget)
+    .filter((id) => id && id !== "top" && document.getElementById(id));
 
   const updateActiveDock = () => {
     const vpnView = document.getElementById("vpn-guide");
@@ -2260,9 +2279,30 @@ function initHeroLoadingBackdrop() {
   setTimeout(markLoaded, 9000);
 }
 
+/* ---------- همگام‌سازی ویترین صفحه اصلی Valhalla Forge با قیمت‌های زنده ---------- */
+function initForgeHomeWidget() {
+  const data = window.__VALHALLA_FORGE_PRICES__;
+  if (!data) return;
+
+  const pillEl = document.getElementById("forge-home-live-pill");
+  const countEl = document.getElementById("forge-home-count-stat");
+  const rateEl = document.getElementById("forge-home-rate-stat");
+
+  if (pillEl && data.liveAverageItems) {
+    pillEl.textContent = `قیمت تقریبی · ${Number(data.liveAverageItems).toLocaleString("fa-IR")} قطعه با میانگین زنده بازار`;
+  }
+  if (countEl && data.totalItems) {
+    countEl.textContent = `${Number(data.totalItems).toLocaleString("fa-IR")} قطعه اصلی و جانبی`;
+  }
+  if (rateEl && data.usdToToman) {
+    rateEl.textContent = `مرجع دلار ${Number(data.usdToToman).toLocaleString("fa-IR")} ت + فروشگاه‌های ایران`;
+  }
+}
+
 /* ---------- راه‌اندازی اولیه ---------- */
 function initValhallaApp() {
   initHeroLoadingBackdrop();
+  initForgeHomeWidget();
   syncPodcastPlayerTheme();
   initArtbooksGallery();
   initValhallaPetShowcase();

@@ -19,18 +19,19 @@
     <link rel="icon" href="assets/brand/favicon-dark-512.png?v=20261129" type="image/png" media="(prefers-color-scheme: dark)" />
     <link rel="icon" href="assets/brand/favicon-light-512.png?v=20261129" type="image/png" media="(prefers-color-scheme: light)" />
     <link rel="apple-touch-icon" href="assets/brand/favicon-dark-512.png?v=20261129" />
-    <script src="theme.js?v=20261206-thm-v18"></script>
-    <link rel="stylesheet" href="styles.css?v=20261206-thm-v18" />
-    <link rel="stylesheet" href="news.css?v=20261206-thm-v18" />
-    <link rel="stylesheet" href="bazaar.css?v=20261206-thm-v18" />
-    <script src="assets/farsisaz/live-games.js?v=20261206-thm-v18" defer></script>
-    <script src="assets/avamovie/live-banners.js?v=20261206-thm-v18" defer></script>
-    <script src="assets/news/tech-news.js?v=20261206-thm-v18" defer></script>
-    <script src="assets/news/gaming-news.js?v=20261206-thm-v18" defer></script>
-    <script src="assets/bazaar/catalog.js?v=20261206-thm-v18" defer></script>
-    <script src="script.js?v=20261206-thm-v18" defer></script>
-    <script src="news.js?v=20261206-thm-v18" defer></script>
-    <script src="bazaar.js?v=20261206-thm-v18" defer></script>
+    <script src="theme.js?v=20261206-thm-v19"></script>
+    <link rel="stylesheet" href="styles.css?v=20261206-thm-v19" />
+    <link rel="stylesheet" href="news.css?v=20261206-thm-v19" />
+    <link rel="stylesheet" href="bazaar.css?v=20261206-thm-v19" />
+    <script src="assets/farsisaz/live-games.js?v=20261206-thm-v19" defer></script>
+    <script src="assets/avamovie/live-banners.js?v=20261206-thm-v19" defer></script>
+    <script src="assets/news/tech-news.js?v=20261206-thm-v19" defer></script>
+    <script src="assets/news/gaming-news.js?v=20261206-thm-v19" defer></script>
+    <script src="assets/bazaar/catalog.js?v=20261206-thm-v19" defer></script>
+    <script src="assets/forge/catalog.js?v=20261206-thm-v19" defer></script>
+    <script src="script.js?v=20261206-thm-v19" defer></script>
+    <script src="news.js?v=20261206-thm-v19" defer></script>
+    <script src="bazaar.js?v=20261206-thm-v19" defer></script>
   </head>
   <body>
     <!-- فیلتر انکسار شیشه مایع (Liquid Glass Refraction) -->
@@ -174,6 +175,7 @@
           <a href="#tech-news" class="mobile-link">تازه‌های تکنولوژی (Tech News)</a>
           <a href="#gaming-news" class="mobile-link">آخرین‌های ویدیوگیم (Gaming News)</a>
           <a href="#bazaar" class="mobile-link">بازارگردی والهالا (مقایسه قیمت بازار)</a>
+          <a href="#valhalla-forge" class="mobile-link">اسمبل هوشمند والهالا (Valhalla Forge ↗)</a>
           <a href="#podcasts" class="mobile-link">پادکست‌های والهالا</a>
           <a href="https://t.me/Valhalla_HQ" target="_blank" rel="noopener noreferrer" class="mobile-link">کانال تلگرام @Valhalla_HQ ↗</a>
           <a href="#contact" class="mobile-link">ارتباط با ما</a>
@@ -280,6 +282,17 @@
             </svg>
           </span>
           <span class="side-dock-label">بازارگردی</span>
+        </a>
+
+        <a href="#valhalla-forge" class="side-dock-item" data-dock-target="valhalla-forge" title="اسمبل هوشمند والهالا (Valhalla Forge)">
+          <span class="side-dock-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="4" y="4" width="16" height="16" rx="2"/>
+              <rect x="9" y="9" width="6" height="6"/>
+              <path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3"/>
+            </svg>
+          </span>
+          <span class="side-dock-label">اسمبل Forge</span>
         </a>
 
         <a href="#podcasts" class="side-dock-item" data-dock-target="podcasts" title="پادکست">
@@ -413,6 +426,10 @@
               <a href="#bazaar" class="hud-strip-item">
                 <span class="hud-strip-code">08</span>
                 <span class="hud-strip-text">بازارگردی</span>
+              </a>
+              <a href="#valhalla-forge" class="hud-strip-item">
+                <span class="hud-strip-code">09</span>
+                <span class="hud-strip-text">اسمبل Forge</span>
               </a>
             </div>
 
@@ -1743,6 +1760,98 @@
           </div>
         </section>
 
+        <!-- بخش ۳-ج: اسمبل هوشمند والهالا (Valhalla Forge) -->
+        <section class="section" id="valhalla-forge" aria-labelledby="forge-home-title">
+          <div class="container">
+            <div class="section-head reveal">
+              <span class="section-label" dir="ltr" lang="en">VALHALLA FORGE · SMART PC ARCHITECT</span>
+              <h2 id="forge-home-title" class="section-title">اسمبل هوشمند کامپیوتر والهالا</h2>
+              <p class="section-desc">
+                کانفیگ پیشنهادی متناسب با کاربری و بودجهٔ تو همراه با نمای زندهٔ دوبعدی کیس، بررسی سازگاری و گلوگاه، اکوسیستم برند و برآورد قیمت تقریبی بر پایه میانگین لحظه‌ای بازار ایران.
+              </p>
+            </div>
+
+            <article class="forge-portal-card reveal">
+              <div>
+                <div class="forge-portal-head">
+                  <div class="forge-portal-emblem-box">
+                    <img
+                      src="assets/forge/logo/forge-emblem.png"
+                      alt="نشان اختصاصی Valhalla Forge"
+                      width="44"
+                      height="44"
+                      loading="lazy"
+                    />
+                  </div>
+                  <div>
+                    <span class="forge-portal-badge" id="forge-home-live-pill">میانگین لحظه‌ای بازار ایران · قیمت تقریبی</span>
+                    <h3 class="forge-portal-title">اسمبلر تخصصی و تحلیلگر سخت‌افزار Valhalla Forge</h3>
+                  </div>
+                </div>
+
+                <p class="forge-portal-desc">
+                  نیاز و ردهٔ بودجه را انتخاب کن یا مستقیم قطعات را تغییر بده؛ نقشهٔ دوبعدی کیس به‌صورت زنده ابعاد کارت گرافیک، کولر و جریان هوا را می‌سنجد و در نهایت خروجی مقایسه A/B، کارت استوری و پیش‌فاکتور PDF تحویل می‌دهد.
+                </p>
+
+                <div class="forge-portal-features">
+                  <span class="forge-portal-chip">🖥️ نمای زنده دوبعدی کیس + ARGB</span>
+                  <span class="forge-portal-chip">⚡ تحلیل گلوگاه 1080p / 1440p / 4K</span>
+                  <span class="forge-portal-chip">⚖️ مقایسه دو کانفیگ A و B</span>
+                  <span class="forge-portal-chip">🎧 جانبی، میز و ستاپ کامل</span>
+                </div>
+
+                <div class="forge-portal-presets" aria-label="شروع سریع اسمبل بر اساس کاربری">
+                  <a class="forge-portal-preset-link" href="forge.html?preset=gaming4k">🎮 گیمینگ 4K</a>
+                  <a class="forge-portal-preset-link" href="forge.html?preset=ai">🧠 هوش مصنوعی &amp; LLM</a>
+                  <a class="forge-portal-preset-link" href="forge.html?preset=render">🎬 رندر و تدوین</a>
+                  <a class="forge-portal-preset-link" href="forge.html?preset=engineering">📐 مهندسی و CAD</a>
+                  <a class="forge-portal-preset-link" href="forge.html?preset=balanced">⚡ اقتصادی هوشمند</a>
+                </div>
+
+                <div class="forge-portal-cta-row">
+                  <a class="forge-cta-molten" href="forge.html">
+                    <span>ورود به محیط کامل Valhalla Forge</span>
+                    <span aria-hidden="true">↗</span>
+                  </a>
+                </div>
+              </div>
+
+              <div class="forge-portal-preview">
+                <div class="forge-portal-logo-wrap">
+                  <img
+                    src="assets/forge/logo/forge-logo-wide.png"
+                    alt="لوگوی عریض Valhalla Forge"
+                    loading="lazy"
+                  />
+                </div>
+
+                <div class="forge-portal-stats">
+                  <div class="forge-portal-stat">
+                    <span>پایگاه داده سخت‌افزار</span>
+                    <strong id="forge-home-count-stat">۷۹ قطعه اصلی و جانبی</strong>
+                  </div>
+                  <div class="forge-portal-stat">
+                    <span>مرجع قیمت‌گذاری لحظه‌ای</span>
+                    <strong id="forge-home-rate-stat">میانگین فروشگاه‌های ایران</strong>
+                  </div>
+                  <div class="forge-portal-stat">
+                    <span>بررسی فنی و مهندسی</span>
+                    <strong>سازگاری + گلوگاه + رادار ۵ محوره</strong>
+                  </div>
+                  <div class="forge-portal-stat">
+                    <span>خروجی‌های اختصاصی</span>
+                    <strong>لینک اشتراک‌گذاری + استوری PNG + PDF</strong>
+                  </div>
+                </div>
+
+                <p class="forge-portal-note">
+                  نکته شفافیت: به‌دلیل فعال‌نبودن فروشگاه مستقیم والهالا، قیمت قطعات از میانگین معتبر بازار ایران استخراج شده و جمع کل سیستم به‌عنوان <strong>«قیمت تقریبی»</strong> نمایش داده می‌شود.
+                </p>
+              </div>
+            </article>
+          </div>
+        </section>
+
         <!-- بخش ۴: پادکست‌های والهالا -->
         <section class="section section-alt podcast-section" id="podcasts" aria-labelledby="podcasts-title">
           <div class="container">
@@ -2035,6 +2144,7 @@
               <li><a href="#tech-news">تازه‌های تکنولوژی</a> · <a href="tech-news.html" target="_blank" rel="noopener noreferrer">صفحه کامل ↗</a></li>
               <li><a href="#gaming-news">آخرین‌های ویدیوگیم</a> · <a href="gaming-news.html" target="_blank" rel="noopener noreferrer">صفحه کامل ↗</a></li>
               <li><a href="#bazaar">بازارگردی والهالا</a> · <a href="bazaar.html" target="_blank" rel="noopener noreferrer">صفحه کامل ↗</a></li>
+              <li><a href="#valhalla-forge">اسمبل هوشمند والهالا</a> · <a href="forge.html">ورود به Valhalla Forge ↗</a></li>
               <li><a href="#podcasts">پادکست‌های والهالا</a></li>
             </ul>
           </div>

@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="والهالا فورج (Valhalla Forge) — اسمبل هوشمند کامپیوتر، بررسی سازگاری و گلوگاه، نمای زنده دوبعدی کیس و برآورد قیمت تقریبی بر پایه میانگین لحظه‌ای بازار ایران."
+    />
+    <title>Valhalla Forge · اسمبل هوشمند و تحلیلگر سخت‌افزار والهالا</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700;800&family=Orbitron:wght@600;700;800&family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" href="assets/forge/logo/forge-emblem.png?v=20261206" type="image/png" />
+    <link rel="apple-touch-icon" href="assets/forge/logo/forge-emblem-dark.png?v=20261206" />
+    <script src="theme.js?v=20261206-thm-v19"></script>
+    <link rel="stylesheet" href="styles.css?v=20261206-thm-v19" />
+    <link rel="stylesheet" href="forge.css?v=20261206-thm-v19" />
+    <script src="assets/bazaar/catalog.js?v=20261206-thm-v19" defer></script>
+    <script src="assets/forge/catalog.js?v=20261206-thm-v19" defer></script>
+    <script src="forge.js?v=20261206-thm-v19" defer></script>
+  </head>
+  <body class="news-standalone-page forge-page" data-forge-page>
+    <div id="toast-container" class="forge-toast-wrap" aria-live="polite"></div>
+
+    <!-- نوار ناوبری یکپارچه والهالا -->
+    <header class="navbar topbar forge-topbar">
+      <div class="nav-inner">
+        <div class="nav-actions nav-actions-right">
+          <a class="btn btn-hud btn-hud-accent" href="index.html">
+            <span class="hud-btn-frame" aria-hidden="true">
+              <span class="cta-corner cta-tl"></span>
+              <span class="cta-corner cta-tr"></span>
+              <span class="cta-corner cta-bl"></span>
+              <span class="cta-corner cta-br"></span>
+            </span>
+            <span aria-hidden="true">→</span>
+            <span>بازگشت به سایت</span>
+            <span class="cta-hud-line" aria-hidden="true"></span>
+          </a>
+
+          <a class="btn btn-hud" href="bazaar.html">
+            <span>بازارگردی</span>
+            <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+
+        <a class="brand forge-brand-pill" href="index.html" aria-label="Valhalla Forge، بازگشت به سایت اصلی">
+          <img
+            src="assets/forge/logo/forge-emblem.png"
+            alt="لوگوی Valhalla Forge"
+            class="brand-logo"
+            width="40"
+            height="40"
+          />
+          <span class="brand-copy">
+            <strong dir="ltr" lang="en">VALHALLA</strong>
+          </span>
+          <span class="forge-brand-tag" dir="ltr" lang="en">FORGE</span>
+        </a>
+
+        <div class="nav-actions nav-actions-left">
+          <a class="btn btn-hud" href="tech-news.html">
+            <span>تازه‌های تکنولوژی</span>
+            <span aria-hidden="true">↗</span>
+          </a>
+          <a class="btn btn-hud" href="gaming-news.html">
+            <span>اخبار ویدیوگیم</span>
+            <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- هیروی فورج + اسلات مقایسه A/B + نوار پیشنهاد هوشمند و بودجه -->
+      <section class="forge-hero" aria-labelledby="forge-page-title">
+        <div class="forge-hero-inner">
+          <div class="forge-hero-top">
+            <div class="forge-hero-brand">
+              <div class="forge-logo-frame">
+                <img
+                  src="assets/forge/logo/forge-logo-wide.png"
+                  alt="لوگوی رسمی Valhalla Forge"
+                  class="forge-logo-wide-img"
+                />
+              </div>
+              <div class="forge-hero-copy">
+                <h1 id="forge-page-title">اسمبل هوشمند کامپیوتر، بررسی سازگاری و برآورد قیمت بازار</h1>
+                <p id="forge-sync-meta">
+                  پیشنهاد کانفیگ اختصاصی با نمای زندهٔ دوبعدی کیس، بررسی گلوگاه، اکوسیستم برند و میانگین لحظه‌ای قیمت قطعات در بازار ایران.
+                </p>
+              </div>
+            </div>
+
+            <div class="forge-slot-controls">
+              <div class="forge-slot-switch" role="group" aria-label="انتخاب اسلات کانفیگ A یا B">
+                <button type="button" id="slot-btn-A" class="forge-slot-btn is-active-a">
+                  <span class="dot-a" aria-hidden="true"></span>
+                  <span>کانفیگ A</span>
+                </button>
+                <button type="button" id="slot-btn-B" class="forge-slot-btn">
+                  <span class="dot-b" aria-hidden="true"></span>
+                  <span>کانفیگ B</span>
+                </button>
+              </div>
+
+              <button type="button" id="copy-slot-btn" class="forge-pill-btn" title="کپی کردن کانفیگ فعلی روی اسلات دیگر">
+                <span>📋</span>
+                <span id="copy-slot-label">کپی به B</span>
+              </button>
+
+              <button type="button" id="open-compare-btn" class="forge-pill-btn is-active-teal">
+                <span>⚖️</span>
+                <span>مقایسه A و B</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- نوار پیشنهاد هوشمند و سطح بودجه -->
+          <div class="forge-presets-bar">
+            <div class="forge-presets-list" role="group" aria-label="پیشنهادهای هوشمند کانفیگ">
+              <span class="forge-presets-label">⚡ پیشنهاد هوشمند:</span>
+              <button type="button" id="preset-gaming4k" data-preset="gaming4k" class="forge-pill-btn">🎮 گیمینگ 4K</button>
+              <button type="button" id="preset-ai" data-preset="ai" class="forge-pill-btn">🧠 هوش مصنوعی محلی</button>
+              <button type="button" id="preset-render" data-preset="render" class="forge-pill-btn">🎬 رندرینگ و تدوین</button>
+              <button type="button" id="preset-engineering" data-preset="engineering" class="forge-pill-btn">📐 مهندسی و شبیه‌سازی</button>
+              <button type="button" id="preset-balanced" data-preset="balanced" class="forge-pill-btn">💼 اقتصادی متوازن</button>
+            </div>
+
+            <div class="forge-budget-box">
+              <span>سطح بودجه:</span>
+              <input type="range" id="budget-slider" min="0" max="3" step="1" value="2" class="forge-slider" aria-label="تنظیم سطح بودجه" />
+              <span id="budget-slider-label" class="forge-budget-tier">حرفه‌ای</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- فضای کار دو ستونه: تنظیمات قطعات + ویجت زنده دوبعدی و قیمت تقریبی -->
+      <div class="forge-main-wrap">
+        <div class="forge-workspace">
+          <!-- ستون انتخاب و تحلیل -->
+          <section class="forge-config-col" aria-label="پیکربندی سیستم و تحلیل مهندسی">
+            <div class="forge-tabs" role="tablist" aria-label="بخش‌های اسمبل هوشمند">
+              <button type="button" id="tab-hardware" data-forge-tab="hardware" role="tab" aria-selected="true" class="forge-tab-btn is-active">
+                <span>⚙️</span><span>قطعات اصلی</span>
+              </button>
+              <button type="button" id="tab-aesthetic" data-forge-tab="aesthetic" role="tab" aria-selected="false" class="forge-tab-btn">
+                <span>🎨</span><span>شخصی‌سازی ظاهری</span>
+              </button>
+              <button type="button" id="tab-peripherals" data-forge-tab="peripherals" role="tab" aria-selected="false" class="forge-tab-btn">
+                <span>🖥️</span><span>جانبی و ستاپ</span>
+              </button>
+              <button type="button" id="tab-analysis" data-forge-tab="analysis" role="tab" aria-selected="false" class="forge-tab-btn">
+                <span>📊</span><span>تحلیل و اکوسیستم</span>
+              </button>
+            </div>
+
+            <!-- تب ۱: قطعات اصلی -->
+            <div id="panel-hardware" class="forge-tab-panel"></div>
+
+            <!-- تب ۲: شخصی‌سازی ظاهری -->
+            <div id="panel-aesthetic" class="forge-tab-panel" hidden>
+              <div class="forge-panel">
+                <div class="forge-section-title-row">
+                  <div>
+                    <h3>رنگ بدنه و شاسی کیس</h3>
+                    <p>تغییر پوشش رنگ فریم بیرونی و داخلی قاب کیس انتخابی در نمای زنده</p>
+                  </div>
+                  <span class="forge-chip-mini">CHASSIS FINISH</span>
+                </div>
+                <div id="style-caseColor" class="forge-grid-4"></div>
+              </div>
+
+              <div class="forge-panel">
+                <div class="forge-section-title-row">
+                  <div>
+                    <h3>تم نورپردازی داخلی (ARGB)</h3>
+                    <p>اعمال زنده روی فن‌ها، ماژول‌های رم، کارت گرافیک و پمپ کولر</p>
+                  </div>
+                  <label class="forge-color-picker-wrap">
+                    <span>رنگ دلخواه:</span>
+                    <input type="color" id="custom-rgb-picker" value="#f97316" aria-label="انتخاب رنگ دلخواه ARGB" />
+                  </label>
+                </div>
+                <div id="style-lighting" class="forge-grid-5"></div>
+
+                <div style="margin-top: 16px; padding-top: 14px; border-top: 1px solid var(--border);">
+                  <p style="margin: 0 0 10px; font-size: 0.78rem; font-weight: 700; color: var(--text-secondary);">افکت حرکتی نورپردازی:</p>
+                  <div id="style-effect" class="forge-grid-3"></div>
+                </div>
+              </div>
+
+              <div class="forge-grid-2">
+                <div class="forge-panel">
+                  <div class="forge-section-title-row">
+                    <div>
+                      <h3>کابل‌های اسلیو سفارشی</h3>
+                      <p>رنگ کابل‌های ۲۴ پین مادربرد و برق گرافیک</p>
+                    </div>
+                  </div>
+                  <div id="style-cables" class="forge-grid-2"></div>
+                </div>
+
+                <div class="forge-panel">
+                  <div class="forge-section-title-row">
+                    <div>
+                      <h3>نمایشگر پمپ واترکولینگ (LCD)</h3>
+                      <p>محتوای نمایش داده‌شده روی بلاک پردازنده</p>
+                    </div>
+                  </div>
+                  <div id="style-lcdMode" style="display: flex; flex-direction: column; gap: 8px;"></div>
+                </div>
+              </div>
+            </div>
+
+            <!-- تب ۳: جانبی و ستاپ -->
+            <div id="panel-peripherals" class="forge-tab-panel" hidden>
+              <div class="forge-panel forge-panel--accent" style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px;">
+                <div>
+                  <h3 style="margin: 0; font-size: 0.94rem; font-weight: 800;">انتخاب هوشمند قطعات جانبی و ستاپ (دومرحله‌ای)</h3>
+                  <p style="margin: 3px 0 0; font-size: 0.74rem; color: var(--text-secondary);">ابتدا دسته و برند دلخواه را انتخاب کنید، سپس بر اساس مشخصات فنی فیلتر و به ستاپ خود اضافه کنید.</p>
+                </div>
+                <label class="forge-owned-label" style="padding: 8px 12px;">
+                  <input type="checkbox" id="toggle-include-periph" />
+                  <span>محاسبه جانبی در جمع تقریبی کل</span>
+                </label>
+              </div>
+
+              <div id="monitor-match-banner" class="forge-alert" hidden></div>
+
+              <div id="selected-periphs-strip" class="forge-periph-strip"></div>
+
+              <div class="forge-panel" style="display: flex; flex-direction: column; gap: 14px;">
+                <div id="periph-cat-tabs" style="display: flex; flex-wrap: wrap; gap: 8px;"></div>
+
+                <div style="padding-top: 10px; border-top: 1px solid var(--border);">
+                  <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 8px;">
+                    <span style="font-size: 0.78rem; font-weight: 800; color: var(--accent-text);">مرحله ۱: انتخاب برند</span>
+                    <button type="button" id="reset-periph-filters" style="border: 0; background: transparent; color: var(--text-muted); font-size: 0.72rem; cursor: pointer; text-decoration: underline;">پاک‌سازی فیلترها</button>
+                  </div>
+                  <div id="periph-brand-chips" style="display: flex; flex-wrap: wrap; gap: 6px;"></div>
+                </div>
+
+                <div style="padding-top: 12px; border-top: 1px solid var(--border);">
+                  <span style="display: block; font-size: 0.78rem; font-weight: 800; color: var(--forge-hot); margin-bottom: 8px;">مرحله ۲: فیلتر بر اساس مشخصات فنی</span>
+                  <div id="periph-spec-filters" style="display: flex; flex-direction: column; gap: 8px;"></div>
+                </div>
+
+                <div style="padding-top: 12px; border-top: 1px solid var(--border);">
+                  <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 10px;">
+                    <span style="font-size: 0.78rem; font-weight: 700;">مدل‌های مطابق (<span id="periph-match-count" class="ltr-num" style="color: var(--accent-text);">0</span>)</span>
+                    <button type="button" id="clear-cur-periph-btn" style="border: 0; background: transparent; color: var(--text-muted); font-size: 0.72rem; cursor: pointer;">حذف انتخاب این دسته ✕</button>
+                  </div>
+                  <div id="periph-results-grid" class="forge-periph-grid"></div>
+                </div>
+              </div>
+            </div>
+
+            <!-- تب ۴: تحلیل و اکوسیستم -->
+            <div id="panel-analysis" class="forge-tab-panel" hidden>
+              <div class="forge-panel forge-panel--accent">
+                <div class="forge-section-title-row">
+                  <div>
+                    <h3>🔗 امتیاز هم‌افزایی اکوسیستم برند (Ecosystem Synergy)</h3>
+                    <p>هماهنگی نرم‌افزاری، کنترل یکپارچه RGB/فن‌ها و کاهش بار پس‌زمینه</p>
+                  </div>
+                  <span id="eco-score-badge" class="forge-chip-mini">SYNERGY: 85%</span>
+                </div>
+
+                <div class="forge-meter-track" style="margin-bottom: 12px;">
+                  <div id="eco-score-bar" class="forge-meter-fill" style="width: 75%;"></div>
+                </div>
+
+                <div id="eco-details-box" class="forge-ai-output" style="margin-bottom: 12px;"></div>
+
+                <div>
+                  <p style="margin: 0 0 8px; font-size: 0.74rem; font-weight: 700; color: var(--text-secondary);">⚡ یکپارچه‌سازی سریع اکوسیستم:</p>
+                  <div style="display: flex; flex-wrap: wrap; gap: 8px;">
+                    <button type="button" data-harmonize="ASUS ROG" class="forge-pill-btn">🔴 اکوسیستم ASUS ROG</button>
+                    <button type="button" data-harmonize="MSI" class="forge-pill-btn">🐉 اکوسیستم MSI</button>
+                    <button type="button" data-harmonize="Corsair" class="forge-pill-btn">⛵ اکوسیستم Corsair iCUE</button>
+                    <button type="button" data-harmonize-periph="Logitech G" class="forge-pill-btn">🖱️ ست جانبی Logitech G</button>
+                    <button type="button" data-harmonize-periph="Razer" class="forge-pill-btn">🐍 ست جانبی Razer Chroma</button>
+                  </div>
+                </div>
+              </div>
+
+              <div class="forge-panel">
+                <div class="forge-section-title-row">
+                  <div>
+                    <h3>نمودار راداری ۵ محوره (Bottleneck &amp; Balance)</h3>
+                    <p>ارزیابی CPU، GPU، RAM/SSD، خنک‌سازی/ایرفلو و پاور/اکوسیستم</p>
+                  </div>
+                  <span id="radar-overall-score" class="forge-chip-mini">SCORE: 92/100</span>
+                </div>
+
+                <div class="forge-radar-grid">
+                  <div style="display: flex; justify-content: center;">
+                    <svg id="radar-svg" viewBox="0 0 320 290" style="width: 100%; max-width: 300px; height: auto;"></svg>
+                  </div>
+                  <div style="display: flex; flex-direction: column; gap: 10px;">
+                    <div style="font-size: 0.78rem; font-weight: 800; color: var(--text-secondary);">وضعیت گلوگاه در رزولوشن‌های مختلف:</div>
+                    <div id="bottleneck-resolutions" style="display: flex; flex-direction: column; gap: 8px;"></div>
+                    <div id="bottleneck-fix-hint" hidden></div>
+                    <div id="axis-numeric-grid" class="forge-grid-2" style="gap: 8px; padding-top: 8px; border-top: 1px solid var(--border); font-size: 0.72rem;"></div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="forge-panel">
+                <div class="forge-section-title-row">
+                  <div>
+                    <h3>تخمین عملکرد واقعی (Gaming, AI/LLM &amp; Engineering)</h3>
+                    <p>فریم‌ریت بازی‌های روز + ظرفیت اجرای مدل‌های هوش مصنوعی محلی</p>
+                  </div>
+                  <div class="forge-slot-switch" role="group" aria-label="رزولوشن بنچمارک">
+                    <button type="button" id="res-btn-1080p" data-bench-res="1080p" class="forge-filter-btn">1080p</button>
+                    <button type="button" id="res-btn-1440p" data-bench-res="1440p" class="forge-filter-btn is-active">1440p</button>
+                    <button type="button" id="res-btn-4K" data-bench-res="4K" class="forge-filter-btn">4K</button>
+                  </div>
+                </div>
+
+                <div id="gaming-fps-container" style="display: flex; flex-direction: column; gap: 12px; margin-bottom: 16px;"></div>
+
+                <div style="padding-top: 14px; border-top: 1px solid var(--border);">
+                  <p style="margin: 0 0 10px; font-size: 0.78rem; font-weight: 800; color: var(--text-secondary);">توانایی رندرینگ، شبیه‌سازی مهندسی و هوش مصنوعی محلی:</p>
+                  <div id="productivity-grid" class="forge-grid-2"></div>
+                </div>
+              </div>
+
+              <div class="forge-panel forge-panel--hot">
+                <div class="forge-section-title-row">
+                  <div style="display: flex; align-items: center; gap: 10px;">
+                    <div style="width: 38px; height: 38px; border-radius: 11px; background: rgba(var(--forge-hot-rgb), 0.14); border: 1px solid rgba(var(--forge-hot-rgb), 0.42); display: grid; place-items: center;">🤖</div>
+                    <div>
+                      <h3>تحلیل کارشناسی مهندسی والهالا</h3>
+                      <p>نقد گلوگاه، فشار جریان هوای کیس، ابعاد فیزیکی و هم‌افزایی برند</p>
+                    </div>
+                  </div>
+                  <button type="button" id="run-ai-review-btn" class="forge-cta-molten" style="width: auto; padding: 9px 16px; font-size: 0.78rem;">
+                    ✨ شروع تحلیل کارشناسی
+                  </button>
+                </div>
+
+                <div id="ai-scan-state" class="forge-ai-scan" hidden>
+                  <div class="forge-meter-track" style="margin-bottom: 10px;">
+                    <div class="forge-ai-scan-bar"></div>
+                  </div>
+                  <p class="forge-mono" style="margin: 0; font-size: 0.72rem; color: var(--accent-text);">
+                    ANALYZING CHASSIS AIRFLOW, CLEARANCE, BOTTLENECK &amp; MARKET AVERAGES...
+                  </p>
+                </div>
+
+                <div id="ai-review-output" class="forge-ai-output">
+                  روی دکمهٔ <strong>«شروع تحلیل کارشناسی»</strong> کلیک کنید تا کانفیگ فعلی شما از نظر توازن سخت‌افزار، نبود گلوگاه، جریان هوای اختصاصی کیس، ابعاد فیزیکی و قیمت تقریبی نقد شود.
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- ستون کناری چسبان: نمای دوبعدی زنده + سازگاری + قیمت تقریبی -->
+          <aside class="forge-aside-col" id="forge-visualizer-aside" aria-label="نمای زنده کیس، بررسی سازگاری و برآورد قیمت">
+            <div class="forge-panel">
+              <div style="display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 12px;">
+                <div style="display: flex; align-items: center; gap: 8px; min-width: 0;">
+                  <span id="active-slot-dot" style="width: 10px; height: 10px; border-radius: 50%; background: var(--forge-hot); flex-shrink: 0;"></span>
+                  <h2 style="margin: 0; font-size: 0.92rem; font-weight: 800; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">
+                    نمای شماتیک زنده <span id="active-slot-badge" class="forge-mono" style="color: var(--forge-hot);">(A)</span>
+                  </h2>
+                </div>
+                <span id="hud-case-arch" class="forge-chip-mini">DUAL-CHAMBER</span>
+              </div>
+
+              <div id="visualizer-stage" class="forge-stage stage-dark">
+                <div id="rig-ambient-glow" class="forge-stage-glow"></div>
+
+                <div class="forge-hud-top">
+                  <div class="forge-hud-chip forge-hud-chip--teal" id="hud-temp">CPU ~42°C</div>
+                  <div class="forge-hud-chip forge-hud-chip--pressure" id="hud-pressure-badge">فشار مثبت بهینه</div>
+                </div>
+
+                <div class="forge-hud-bottom">
+                  <div class="forge-hud-chip forge-hud-chip--orange" id="hud-case-name">Lian Li O11 Dynamic EVO</div>
+                  <div class="forge-hud-chip" id="hud-gpu-label">RTX 4080 SUPER</div>
+                </div>
+
+                <svg id="pc-rig-svg" viewBox="0 0 460 340" xmlns="http://www.w3.org/2000/svg" aria-label="پیش‌نمایش دو‌بعدی اسمبل داخلی کیس"></svg>
+              </div>
+
+              <div class="forge-vp-controls">
+                <button type="button" id="vp-glass" data-vp="glass" class="forge-pill-btn"><span>🪟</span><span>پنل شیشه‌ای</span></button>
+                <button type="button" id="vp-room" data-vp="room" class="forge-pill-btn"><span>🌙</span><span id="vp-room-label">نور محیط</span></button>
+                <button type="button" id="vp-airflow" data-vp="airflow" class="forge-pill-btn"><span>🌊</span><span>جریان هوا</span></button>
+                <button type="button" id="vp-zoom" data-vp="zoom" class="forge-pill-btn"><span>🔍</span><span>بزرگ‌نمایی</span></button>
+              </div>
+
+              <div style="margin-top: 14px; display: flex; flex-direction: column; gap: 10px;">
+                <div id="compat-banner" class="forge-alert"></div>
+
+                <div class="forge-clearance-grid">
+                  <div id="clr-gpu" class="forge-clr-box"></div>
+                  <div id="clr-cooler" class="forge-clr-box"></div>
+                  <div id="clr-rad" class="forge-clr-box"></div>
+                </div>
+
+                <div class="forge-power-box">
+                  <div style="display: flex; align-items: center; justify-content: space-between; font-size: 0.76rem; margin-bottom: 6px;">
+                    <span style="color: var(--text-secondary);">مصرف تخمینی (با حاشیه امن ۲۵٪)</span>
+                    <span class="forge-mono" style="font-weight: 800;">
+                      <span id="power-draw" style="color: var(--forge-hot);">0W</span>
+                      <span style="color: var(--text-muted);"> / </span>
+                      <span id="power-capacity" style="color: var(--accent-text);">850W</span>
+                    </span>
+                  </div>
+                  <div class="forge-meter-track">
+                    <div id="power-bar" class="forge-meter-fill" style="width: 50%;"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- کارت جمع کل تقریبی بر اساس میانگین قیمت قطعات -->
+            <div class="forge-panel forge-price-card">
+              <div style="display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap;">
+                <span style="font-size: 0.78rem; font-weight: 800; color: var(--text-secondary);">برآورد قیمت تقریبی کل سیستم</span>
+                <span class="forge-approx-badge">میانگین قیمت بازار ایران</span>
+              </div>
+
+              <div class="forge-total-figure">
+                <strong id="total-price" class="ltr-num">0</strong>
+                <span>میلیون تومان (تقریبی)</span>
+              </div>
+
+              <div id="total-price-toman" style="font-size: 0.74rem; color: var(--text-muted);"></div>
+              <div id="owned-savings-line" hidden style="font-size: 0.76rem; color: var(--accent-text); font-weight: 700; margin-top: 4px;"></div>
+              <div id="periph-subtotal-line" hidden style="font-size: 0.74rem; color: var(--text-secondary); margin-top: 3px;"></div>
+
+              <p class="forge-price-note">
+                <strong>نکته مهم:</strong> فروشگاه مستقیم والهالا هنوز فعال نشده است؛ بنابراین قیمت هر قطعه برابر <strong>میانگین قیمت فروشگاه‌های معتبر ایران</strong> محاسبه می‌شود و مبلغ نهایی به‌عنوان <strong>قیمت تقریبی</strong> نمایش داده شده است.
+              </p>
+
+              <div class="forge-export-grid">
+                <button type="button" id="share-link-btn" class="forge-export-btn"><span>🔗</span><span>لینک اشتراک</span></button>
+                <button type="button" id="open-story-btn" class="forge-export-btn"><span>📱</span><span>کارت استوری</span></button>
+                <button type="button" id="open-invoice-btn" class="forge-export-btn"><span>📄</span><span>پیش‌فاکتور PDF</span></button>
+              </div>
+
+              <button type="button" id="open-order-btn" class="forge-cta-molten">
+                <span>✈️</span>
+                <span>استعلام قیمت روز / ثبت سفارش اسمبل</span>
+              </button>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </main>
+
+    <!-- نوار شناور موبایل -->
+    <div class="forge-mobile-dock" id="forge-mobile-dock">
+      <div>
+        <small style="display: block; font-size: 0.66rem; color: var(--text-muted);">قیمت تقریبی کل:</small>
+        <strong style="font-size: 0.92rem; color: var(--text);">
+          <span id="mobile-total-price" class="ltr-num">0</span> م‌ت
+        </strong>
+      </div>
+      <a href="#forge-visualizer-aside" class="forge-cta-molten" style="width: auto; padding: 8px 14px; font-size: 0.76rem;">
+        مشاهده کیس و خروجی ↗
+      </a>
+    </div>
+
+    <!-- مودال ۱: مقایسه A و B -->
+    <div id="compare-modal" class="forge-modal" role="dialog" aria-modal="true" aria-labelledby="compare-modal-title">
+      <div class="forge-modal-card">
+        <div class="forge-modal-head">
+          <div>
+            <h3 id="compare-modal-title">مقایسه تخصصی کانفیگ A و کانفیگ B</h3>
+            <p>مقایسه مستقیم قطعات، برآورد قیمت تقریبی، توان، فریم‌ریت و اکوسیستم</p>
+          </div>
+          <button type="button" class="forge-modal-close" data-close-modal="compare-modal" aria-label="بستن">✕</button>
+        </div>
+        <div id="compare-modal-body" class="forge-modal-body"></div>
+      </div>
+    </div>
+
+    <!-- مودال ۲: کارت استوری 9:16 -->
+    <div id="story-modal" class="forge-modal" role="dialog" aria-modal="true" aria-labelledby="story-modal-title">
+      <div class="forge-modal-card forge-modal-card--md">
+        <div class="forge-modal-head">
+          <div>
+            <h3 id="story-modal-title">کارت استوری اینستاگرام و تلگرام (9:16)</h3>
+            <p>خروجی تصویر باکیفیت 1080×1920 با لوگوی رسمی Valhalla Forge</p>
+          </div>
+          <button type="button" class="forge-modal-close" data-close-modal="story-modal" aria-label="بستن">✕</button>
+        </div>
+        <div class="forge-modal-body">
+          <div class="forge-grid-2" style="align-items: center;">
+            <div style="display: flex; justify-content: center;">
+              <canvas id="story-canvas" width="1080" height="1920" style="width: 100%; max-width: 260px; border-radius: 16px; border: 1px solid var(--border); box-shadow: 0 18px 40px rgba(0,0,0,0.4);"></canvas>
+            </div>
+            <div style="display: flex; flex-direction: column; gap: 12px;">
+              <div>
+                <label for="story-build-title" style="display: block; font-size: 0.76rem; font-weight: 700; margin-bottom: 6px;">نام اختصاصی سیستم روی کارت:</label>
+                <input type="text" id="story-build-title" value="VALHALLA BEAST" style="width: 100%; padding: 10px 12px; border-radius: 11px; border: 1px solid var(--border-strong); background: var(--surface-inset); color: var(--text); font-weight: 700;" />
+              </div>
+              <div class="forge-price-note" style="margin: 0;">
+                این کارت شامل نمای خلاصه کیس انتخابی، لیست قطعات، فریم‌ریت 1440p، امتیاز هوش مصنوعی، لوگوی Valhalla Forge و برآورد قیمت تقریبی بازار است.
+              </div>
+              <button type="button" id="download-story-btn" class="forge-cta-molten">⬇️ دانلود تصویر PNG برای استوری</button>
+              <button type="button" class="forge-pill-btn" style="justify-content: center;" data-close-modal="story-modal">بستن</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- مودال ۳: پیش‌فاکتور PDF -->
+    <div id="invoice-modal" class="forge-modal" role="dialog" aria-modal="true" aria-labelledby="invoice-modal-title">
+      <div class="forge-modal-card">
+        <div class="forge-modal-head no-print">
+          <div>
+            <h3 id="invoice-modal-title">پیش‌فاکتور تقریبی اسمبل Valhalla Forge</h3>
+            <p>قابل چاپ مستقیم یا ذخیره به صورت فایل PDF</p>
+          </div>
+          <div style="display: flex; align-items: center; gap: 8px;">
+            <button type="button" id="print-invoice-btn" class="forge-cta-molten" style="width: auto; padding: 8px 14px; font-size: 0.76rem;">🖨️ چاپ / ذخیره PDF</button>
+            <button type="button" class="forge-modal-close" data-close-modal="invoice-modal" aria-label="بستن">✕</button>
+          </div>
+        </div>
+        <div class="forge-modal-body" style="background: rgba(15, 23, 42, 0.45);">
+          <div id="print-invoice-area" class="forge-paper-invoice"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- مودال ۴: استعلام قیمت روز و سفارش تلگرام -->
+    <div id="order-modal" class="forge-modal" role="dialog" aria-modal="true" aria-labelledby="order-modal-title">
+      <div class="forge-modal-card forge-modal-card--sm">
+        <div class="forge-modal-head">
+          <div>
+            <h3 id="order-modal-title">استعلام قیمت روز / ثبت سفارش اسمبل</h3>
+            <p>متن آماده و مرتب برای ارسال مستقیم به پشتیبانی والهالا</p>
+          </div>
+          <button type="button" class="forge-modal-close" data-close-modal="order-modal" aria-label="بستن">✕</button>
+        </div>
+        <div class="forge-modal-body">
+          <div class="forge-alert forge-alert--teal">
+            متن زیر را کپی کرده و در تلگرام برای کارشناسان والهالا بفرستید تا قیمت دقیق لحظه‌ای، موجودی قطعات و هزینه اسمبل تخصصی برای شما استعلام شود.
+          </div>
+          <textarea id="order-message-text" readonly rows="12" style="width: 100%; padding: 12px; border-radius: 12px; border: 1px solid var(--border); background: var(--surface-inset); color: var(--text); font-size: 0.78rem; line-height: 1.7;"></textarea>
+          <div class="forge-grid-2">
+            <button type="button" id="copy-order-btn" class="forge-pill-btn" style="justify-content: center; padding: 11px;">📋 کپی متن سفارش</button>
+            <a href="https://t.me/Valhalla_Guard" target="_blank" rel="noopener noreferrer" id="send-telegram-order-link" class="forge-cta-molten" style="font-size: 0.78rem;">
+              ✈️ ارسال به تلگرام والهالا (@Valhalla_Guard)
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
