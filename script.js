@@ -683,307 +683,566 @@ function navigateToSearchResult(btn) {
   }, 60);
 }
 
-/* ---------- پس‌زمینه آسمان شب، شفق قطبی و ذرات آتش در تم تیره ---------- */
+/* ---------- پس‌زمینه واقعی آسمان شب، شفق قطبی حجمی (WebGL) و ذرات آتش با جریان گردابی ---------- */
 function initNightSkyCanvas() {
-  const canvas = document.getElementById("valhalla-night-sky");
-  if (!canvas) return;
-  const ctx = canvas.getContext("2d");
-  if (!ctx) return;
+  const skyCanvas = document.getElementById("valhalla-night-sky");
+  if (!skyCanvas) return;
 
-  const auraBuf = document.createElement("canvas");
-  const auraCtx = auraBuf.getContext("2d");
+  let emberCanvas = document.getElementById("valhalla-night-embers");
+  if (!emberCanvas) {
+    emberCanvas = document.createElement("canvas");
+    emberCanvas.id = "valhalla-night-embers";
+    emberCanvas.className = "valhalla-night-sky valhalla-night-embers";
+    emberCanvas.setAttribute("aria-hidden", "true");
+    skyCanvas.parentNode?.insertBefore(emberCanvas, skyCanvas.nextSibling);
+  }
+  const eCtx = emberCanvas.getContext("2d");
+
   const reduceMotion = window.matchMedia?.("(prefers-reduced-motion: reduce)")?.matches;
+  const isLightMode = () => document.documentElement.getAttribute("data-theme") === "light";
+
+  // 1. راه‌اندازی شیدر WebGL برای شفق قطبی حجمی واقعی + ستاره‌های چشمک‌زن
+  const gl =
+    skyCanvas.getContext("webgl", { alpha: false, antialias: false, depth: false, stencil: false, powerPreference: "low-power" }) ||
+    skyCanvas.getContext("experimental-webgl", { alpha: false, antialias: false, depth: false });
+
+  let glProg = null;
+  let glResLoc = null;
+  let glTimeLoc = null;
+
+  if (gl) {
+    const vertSrc = `
+      attribute vec2 aPos;
+      void main() {
+        gl_Position = vec4(aPos, 0.0, 1.0);
+      }
+    `;
+    const fragSrc = `
+      precision highp float;
+      uniform vec2 uRes;
+      uniform float uTime;
+
+      float hash12(vec2 p) {
+        vec3 p3 = fract(vec3(p.xyx) * 0.1031);
+        p3 += dot(p3, p3.yzx + 33.33);
+        return fract((p3.x + p3.y) * p3.z);
+      }
+
+      float vnoise(vec2 p) {
+        vec2 i = floor(p);
+        vec2 f = fract(p);
+        vec2 u = f * f * (3.0 - 2.0 * f);
+        float a = hash12(i);
+        float b = hash12(i + vec2(1.0, 0.0));
+        float c = hash12(i + vec2(0.0, 1.0));
+        float d = hash12(i + vec2(1.0, 1.0));
+        return mix(mix(a, b, u.x), mix(c, d, u.x), u.y);
+      }
+
+      float fbm(vec2 p) {
+        float v = 0.0;
+        float a = 0.5;
+        mat2 m = mat2(0.80, 0.60, -0.60, 0.80);
+        for (int i = 0; i < 4; i++) {
+          v += a * vnoise(p);
+          p = m * p * 2.03;
+          a *= 0.5;
+        }
+        return v;
+      }
+
+      // پرده شفق طبیعی با تاخوردگی ابریشمی، لبه‌های لطیف موج‌دار و پرتوهای عمودی محوشونده
+      vec4 auroraCurtain(vec2 uv, float xStart, float xEnd, float yStart, float yEnd, float waveAmp, float scaleX, float speed, float timeVal, float phase, float heightScale) {
+        float nx = clamp((uv.x - xStart) / max(0.01, xEnd - xStart), 0.0, 1.0);
+        float endMask = smoothstep(0.0, 0.22, uv.x - xStart) * smoothstep(0.0, 0.24, xEnd - uv.x);
+        if (endMask <= 0.001) return vec4(0.0);
+
+        // همگرایی طبیعی خطوط میدان مغناطیسی به سمت اوج آسمان
+        vec2 zenith = vec2(0.56, 1.42);
+        float shearX = uv.x + max(0.0, uv.y - yStart) * (zenith.x - uv.x) * 0.40;
+
+        // پیچش چندمقیاسی نرم و ارگانیک با عمق S شکل طبیعی (بدون لبه صاف خط‌کش‌مانند)
+        float nBroad = fbm(vec2(uv.x * scaleX + timeVal * speed, phase + timeVal * 0.014)) - 0.5;
+        float nMid   = fbm(vec2(uv.x * scaleX * 2.2 - timeVal * speed * 1.25, phase * 1.7 + timeVal * 0.022)) - 0.5;
+        float nSoft  = vnoise(vec2(uv.x * scaleX * 4.5 + timeVal * speed * 1.5, phase * 2.9 - timeVal * 0.026)) - 0.5;
+
+        float arch = mix(yStart, yEnd, smoothstep(0.0, 1.0, nx)) + 0.055 * sin(nx * 5.8 + phase);
+        float spineY = arch + nBroad * waveAmp + nMid * (waveAmp * 0.46) + nSoft * (waveAmp * 0.15);
+
+        // ضخامت و گره‌خوردگی موضعی نور هنگام چرخش پرده در پرسپکتیو
+        float slopeEst = abs(nMid) * 1.5 + abs(nSoft) * 0.65;
+        float foldPinch = 0.85 + clamp(slopeEst * 1.25, 0.0, 1.15);
+
+        float dy = uv.y - spineY;
+        if (dy < -0.048 || dy > 0.42 * heightScale + 0.09) return vec4(0.0);
+
+        float rX = shearX + nMid * 0.075;
+
+        // اشعه‌های ابریشمی عمودی با لبه‌های لطیف جوی
+        float rayBroad = fbm(vec2(rX * 16.0 + timeVal * 0.028, phase + dy * 0.25 - timeVal * 0.020));
+        float rayMed   = pow(clamp(vnoise(vec2(rX * 52.0 - timeVal * 0.046, phase * 1.4 + dy * 0.18 - timeVal * 0.028)), 0.0, 1.0), 1.25);
+        float rayFine  = vnoise(vec2(rX * 112.0 + timeVal * 0.062, phase * 2.3 + dy * 0.12 - timeVal * 0.032));
+        float pillars  = smoothstep(0.20, 0.88, rayBroad * 0.48 + rayMed * 0.36 + rayFine * 0.16);
+
+        // ارتفاع متغیر پرتوها و لبه‌ی پایینی مه آلود-درخشان (مشابه نوردهی واقعی عکاسی آسمان)
+        float rayHeight = (0.095 + 0.155 * fbm(vec2(rX * 4.8 - timeVal * 0.020, phase + 4.1))) * heightScale;
+        float lowerFeather = 0.016 + 0.012 * (1.0 - rayBroad);
+
+        float sharpCutBelow = smoothstep(-lowerFeather * 1.7, lowerFeather * 0.85, dy);
+        float rimGlow = exp(-dy * dy / (0.00028 + 0.00024 * (1.0 - rayBroad))) * smoothstep(-0.026, 0.008, dy);
+        float plume = sharpCutBelow * exp(-max(0.0, dy) / rayHeight);
+
+        // شکست‌های طبیعی و محو/روشن‌شدن امواج در طول پرده (برای جلوگیری از نوار ممتد یکنواخت)
+        float travelWave = smoothstep(0.22, 0.86, fbm(vec2(rX * 2.6 + timeVal * 0.040, phase + 8.3)));
+
+        float structure = plume * (0.20 + 1.12 * pillars) + rimGlow * (0.24 + 0.68 * rayBroad) * (0.35 + 0.65 * travelWave);
+        float intensity = endMask * foldPinch * (0.14 + 0.96 * travelWave) * structure;
+        float altT = clamp(dy / max(0.05, rayHeight * 1.15), 0.0, 1.0);
+
+        return vec4(intensity, altT, travelWave, rX);
+      }
+
+      void main() {
+        vec2 uv = gl_FragCoord.xy / uRes.xy;
+
+        // آسمان شب بسیار عمیق؛ نیمه پایینی سیاه خالص برای درخشش طبیعی اخگرها
+        vec3 col = mix(vec3(0.001, 0.002, 0.004), vec3(0.004, 0.012, 0.025), smoothstep(0.42, 0.98, uv.y));
+
+        // چرخه بسیار آهسته و طبیعی تغییر رنگ شفق در زمان (سبز زمردی <-> فیروزه‌ای <-> آبی قطبی <-> ارغوانی ظریف)
+        float tc = uTime * 0.042;
+        float sGreenCyan = 0.5 + 0.5 * sin(tc + uv.x * 1.3);
+        float sCyanBlue  = 0.5 + 0.5 * cos(tc * 0.73 + 1.1 + uv.x * 0.8);
+        float sViolet    = smoothstep(0.28, 0.90, 0.5 + 0.5 * sin(tc * 0.52 + 2.4));
+
+        vec3 cRimBase  = mix(vec3(0.10, 0.98, 0.54), vec3(0.06, 0.92, 0.78), sGreenCyan);
+        vec3 cMidBase  = mix(vec3(0.05, 0.80, 0.78), vec3(0.10, 0.70, 0.98), sCyanBlue);
+        vec3 cHighBase = mix(vec3(0.12, 0.42, 0.92), vec3(0.48, 0.22, 0.92), sViolet * 0.86);
+        vec3 cFringe   = vec3(0.68, 0.16, 0.58);
+
+        // ۱. پرده اصلی: خیز و تاب موج‌دار از میانه-چپ به سمت اوج بالای راست (کاملاً غیرخطی و ارگانیک)
+        vec4 r1 = auroraCurtain(uv, 0.07, 0.94, 0.67, 0.84, 0.145, 2.55, 0.020, uTime, 2.2, 1.12);
+        vec3 col1 = mix(cRimBase, cMidBase, smoothstep(0.03, 0.48, r1.y));
+        col1 = mix(col1, cHighBase, smoothstep(0.42, 0.98, r1.y) * (0.45 + 0.50 * sViolet));
+        col1 = mix(col1, cFringe, (1.0 - smoothstep(0.0, 0.09, r1.y)) * sViolet * r1.z * 0.30);
+
+        // ۲. پرده دوم مرتفع: پیچ‌خورده در بالای مرکز و راست آسمان
+        vec4 r2 = auroraCurtain(uv, 0.24, 0.96, 0.78, 0.93, 0.125, 2.95, -0.017, uTime, 6.4, 1.02);
+        vec3 col2 = mix(cRimBase * 0.65 + cMidBase * 0.35, cMidBase, smoothstep(0.02, 0.44, r2.y));
+        col2 = mix(col2, cHighBase, smoothstep(0.38, 0.95, r2.y) * 0.85);
+
+        // ۳. پرده سوم بسیار محو در سمت چپ
+        vec4 r3 = auroraCurtain(uv, 0.05, 0.52, 0.74, 0.83, 0.095, 2.2, 0.014, uTime, 9.6, 0.85);
+        vec3 col3 = mix(cRimBase, cHighBase, smoothstep(0.08, 0.85, r3.y));
+
+        // پخش نور جوی نرم در بالای آسمان
+        float haloN = fbm(vec2(uv.x * 2.0 + uTime * 0.010, uv.y * 2.0));
+        float haloMask = smoothstep(0.52, 0.78, uv.y) * smoothstep(1.02, 0.68, uv.y) * smoothstep(0.04, 0.28, uv.x) * smoothstep(0.96, 0.68, uv.x);
+        col += mix(cMidBase, cHighBase, 0.35) * haloMask * haloN * 0.095;
+
+        col += col1 * r1.x * 0.74;
+        col += col2 * r2.x * 0.58;
+        col += col3 * r3.x * 0.34;
+
+        col = col / (1.0 + col * 0.46);
+        gl_FragColor = vec4(col, 1.0);
+      }
+    `;
+
+    function compileShader(type, src) {
+      const sh = gl.createShader(type);
+      gl.shaderSource(sh, src);
+      gl.compileShader(sh);
+      if (!gl.getShaderParameter(sh, gl.COMPILE_STATUS)) {
+        gl.deleteShader(sh);
+        return null;
+      }
+      return sh;
+    }
+
+    const vs = compileShader(gl.VERTEX_SHADER, vertSrc);
+    const fs = compileShader(gl.FRAGMENT_SHADER, fragSrc);
+    if (vs && fs) {
+      glProg = gl.createProgram();
+      gl.attachShader(glProg, vs);
+      gl.attachShader(glProg, fs);
+      gl.linkProgram(glProg);
+      if (gl.getProgramParameter(glProg, gl.LINK_STATUS)) {
+        const buf = gl.createBuffer();
+        gl.bindBuffer(gl.ARRAY_BUFFER, buf);
+        gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1, -1, 1, -1, -1, 1, 1, 1]), gl.STATIC_DRAW);
+        const loc = gl.getAttribLocation(glProg, "aPos");
+        gl.enableVertexAttribArray(loc);
+        gl.vertexAttribPointer(loc, 2, gl.FLOAT, false, 0, 0);
+        glResLoc = gl.getUniformLocation(glProg, "uRes");
+        glTimeLoc = gl.getUniformLocation(glProg, "uTime");
+      } else {
+        glProg = null;
+      }
+    }
+  }
+
+  // Fallback Canvas2D ساده فقط در صورت نبودن WebGL
+  const s2d = !glProg ? skyCanvas.getContext("2d") : null;
+
+  // 2. میدان نویز گردابی ۲بعدی برای حرکت واقعی ذرات آتش و رشته‌های بخار
+  function hashNoise(ix, iy) {
+    const h = Math.sin(ix * 127.1 + iy * 311.7) * 43758.5453123;
+    return h - Math.floor(h);
+  }
+
+  function valueNoise2D(x, y) {
+    const ix = Math.floor(x);
+    const iy = Math.floor(y);
+    const fx = x - ix;
+    const fy = y - iy;
+    const ux = fx * fx * (3 - 2 * fx);
+    const uy = fy * fy * (3 - 2 * fy);
+    const a = hashNoise(ix, iy);
+    const b = hashNoise(ix + 1, iy);
+    const c = hashNoise(ix, iy + 1);
+    const d = hashNoise(ix + 1, iy + 1);
+    return a + (b - a) * ux + (c - a) * uy + (a - b - c + d) * ux * uy;
+  }
+
+  function curlFlow(px, py, t) {
+    const sc1 = 0.0023;
+    const sc2 = 0.0082;
+    const eps = 0.05;
+
+    const x1 = px * sc1;
+    const y1 = py * sc1 + t * 0.14;
+    const x2 = px * sc2 + 11.7;
+    const y2 = py * sc2 + t * 0.28;
+
+    const p1 = valueNoise2D(x1, y1 + eps) + 0.42 * valueNoise2D(x2, y2 + eps);
+    const p2 = valueNoise2D(x1, y1 - eps) + 0.42 * valueNoise2D(x2, y2 - eps);
+    const p3 = valueNoise2D(x1 + eps, y1) + 0.42 * valueNoise2D(x2 + eps, y2);
+    const p4 = valueNoise2D(x1 - eps, y1) + 0.42 * valueNoise2D(x2 - eps, y2);
+
+    const drift = Math.sin(t * 0.24 + py * 0.0028) * 12;
+    return {
+      vx: ((p1 - p2) / (2 * eps)) * 56 + drift,
+      vy: -((p3 - p4) / (2 * eps)) * 34,
+    };
+  }
 
   let width = 0;
   let height = 0;
-  let dpr = 1;
+  let eDpr = 1;
   let rafId = 0;
   let running = false;
   let stars = [];
   let embers = [];
-  let vapors = [];
+  let embersWisps = [];
   let lastTs = 0;
-
-  const isLightMode = () => document.documentElement.getAttribute("data-theme") === "light";
+  let simTime = 0;
 
   function buildStars() {
-    const area = width * height;
-    const count = Math.max(95, Math.min(200, Math.round(area / 9200)));
+    const count = Math.max(260, Math.min(420, Math.round((width * height) / 3400)));
     stars = Array.from({ length: count }, () => {
-      const bright = Math.random() < 0.07;
+      const tier = Math.random();
+      const bright = tier < 0.03;
+      const mid = !bright && tier < 0.32;
       return {
         x: Math.random() * width,
-        y: Math.pow(Math.random(), 1.15) * height * 0.84,
-        r: bright ? 1.1 + Math.random() * 0.45 : 0.42 + Math.random() * 0.82,
-        baseAlpha: bright ? 0.65 + Math.random() * 0.3 : 0.22 + Math.random() * 0.5,
+        y: Math.pow(Math.random(), 1.38) * height * 0.84,
+        r: bright ? 1.05 + Math.random() * 0.35 : mid ? 0.70 + Math.random() * 0.36 : 0.40 + Math.random() * 0.34,
+        baseA: bright ? 0.82 + Math.random() * 0.18 : mid ? 0.54 + Math.random() * 0.34 : 0.32 + Math.random() * 0.36,
         phase: Math.random() * Math.PI * 2,
-        speed: 0.45 + Math.random() * 1.45,
-        hue: Math.random() < 0.32 ? 195 : Math.random() < 0.55 ? 168 : 215,
-        sat: Math.random() < 0.4 ? 48 : 12,
+        phase2: Math.random() * Math.PI * 2,
+        spd: 0.45 + Math.random() * 1.35,
+        spd2: 1.1 + Math.random() * 1.9,
+        hue: Math.random() < 0.28 ? 202 : Math.random() < 0.55 ? 176 : 216,
         glint: bright,
       };
     });
   }
 
   function spawnEmber(prewarm = false) {
-    const vaporHues = [154, 174, 196]; // سبز زمردی، سبز-آبی شفقی، آبی یخی
+    const vaporHues = [152, 174, 196]; // سبز زمردی، فیروزه‌ای، آبی روشن
+    const startY = prewarm
+      ? height * (0.48 + Math.pow(Math.random(), 0.72) * 0.53)
+      : height * (0.91 + Math.random() * 0.11);
+    const initAngle = -Math.PI * 0.5 + (Math.random() - 0.5) * 1.35;
+    const initSpd = 14 + Math.random() * 28;
+    const x = Math.random() * width;
+    const maxLife = 3.2 + Math.random() * 4.8;
     return {
-      x: Math.random() * width,
-      y: prewarm ? height * (0.45 + Math.random() * 0.56) : height * (0.86 + Math.random() * 0.16),
-      r: 0.62 + Math.random() * 1.05,
-      vy: 14 + Math.random() * 24,
-      vx: (Math.random() - 0.5) * 9,
-      seed: Math.random() * 40,
-      swayAmp: 3.5 + Math.random() * 7.5,
-      swayFreq: 0.65 + Math.random() * 0.9,
-      life: prewarm ? Math.random() * 0.85 : 0,
-      maxLife: 4.5 + Math.random() * 5.2,
+      x,
+      y: startY,
+      vx: Math.cos(initAngle) * initSpd,
+      vy: Math.sin(initAngle) * initSpd,
+      buoyancy: 12 + Math.random() * 24,
+      flutterAmp: 14 + Math.random() * 28,
+      flutterFreq: 1.6 + Math.random() * 3.1,
+      radius: 0.52 + Math.pow(Math.random(), 1.4) * 0.90,
+      stretch: 0.75 + Math.random() * 0.70,
+      seed: Math.random() * 100,
+      flickFreq: 6.5 + Math.random() * 10.5,
+      tumbleFreq: 2.0 + Math.random() * 4.2,
+      life: prewarm ? Math.random() * maxLife * 0.55 : 0,
+      maxLife,
       vaporHue: vaporHues[Math.floor(Math.random() * vaporHues.length)],
-      vaporCooldown: Math.random() * 0.08,
+      wispTimer: Math.random() * 0.05,
+      trail: [{ x, y: startY }],
     };
   }
 
-  function buildEmbers() {
-    const count = Math.max(30, Math.min(62, Math.round(width / 26)));
-    embers = Array.from({ length: count }, () => spawnEmber(true));
-    vapors = [];
-  }
-
-  function resize() {
-    width = window.innerWidth || 1280;
-    height = window.innerHeight || 720;
-    dpr = Math.min(window.devicePixelRatio || 1, 1.75);
-    canvas.width = Math.round(width * dpr);
-    canvas.height = Math.round(height * dpr);
-    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-
-    auraBuf.width = Math.max(240, Math.round(width * 0.42));
-    auraBuf.height = Math.max(140, Math.round(height * 0.42));
-
-    buildStars();
-    buildEmbers();
-  }
-
-  function drawAurora(t) {
-    if (!auraCtx) return;
-    const aw = auraBuf.width;
-    const ah = auraBuf.height;
-    auraCtx.clearRect(0, 0, aw, ah);
-    auraCtx.globalCompositeOperation = "lighter";
-
-    // تغییر رنگ بسیار طبیعی و آرام شفق (سبز زمردی <-> سبز-آبی <-> آبی یخی <-> زمزمه بنفش بالایی)
-    const hueMain = 166 + 24 * Math.sin(t * 0.048) + 8 * Math.cos(t * 0.023);
-    const hueSec = 192 + 42 * Math.sin(t * 0.034 + 1.4);
-    const hueRidge = 256 + 22 * Math.sin(t * 0.028 + 2.6);
-
-    const curtains = [
-      {
-        yBase: ah * 0.42,
-        freqA: 5.2,
-        speedA: 0.14,
-        freqB: 10.6,
-        speedB: -0.19,
-        rayFreq: 38,
-        raySpeed: 0.42,
-        amp: ah * 0.13,
-        dropMin: ah * 0.24,
-        dropMax: ah * 0.44,
-        alphaScale: 0.24,
-        hueA: hueMain,
-        hueB: hueRidge,
-      },
-      {
-        yBase: ah * 0.34,
-        freqA: 4.1,
-        speedA: -0.11,
-        freqB: 8.4,
-        speedB: 0.15,
-        rayFreq: 46,
-        raySpeed: -0.34,
-        amp: ah * 0.10,
-        dropMin: ah * 0.18,
-        dropMax: ah * 0.38,
-        alphaScale: 0.20,
-        hueA: hueSec,
-        hueB: hueMain,
-      },
-    ];
-
-    const step = 3;
-    for (const c of curtains) {
-      for (let x = 0; x < aw; x += step) {
-        const nx = x / aw;
-        const edgeFade = Math.sin(nx * Math.PI);
-        if (edgeFade <= 0.02) continue;
-
-        const fold =
-          Math.sin(nx * c.freqA + t * c.speedA) * 0.65 +
-          Math.cos(nx * c.freqB + t * c.speedB) * 0.35;
-        const spineY = c.yBase + fold * c.amp;
-        const rayWave = 0.28 + 0.72 * Math.pow(Math.max(0, Math.sin(nx * c.rayFreq + t * c.raySpeed + Math.sin(nx * 9.0 + t * 0.1))), 1.75);
-        const hRay = c.dropMin + (c.dropMax - c.dropMin) * (0.5 + 0.5 * Math.sin(nx * 7.2 - t * 0.21));
-        const topY = spineY - hRay * 0.85;
-        const botY = spineY + hRay * 0.28;
-        const a = Math.pow(edgeFade, 0.85) * rayWave * c.alphaScale;
-        if (a < 0.004) continue;
-
-        const localHue = c.hueA + Math.sin(nx * 4.5 + t * 0.09) * 14;
-        const g = auraCtx.createLinearGradient(x, topY, x, botY);
-        g.addColorStop(0.0, `hsla(${c.hueB.toFixed(1)}, 82%, 58%, 0)`);
-        g.addColorStop(0.28, `hsla(${c.hueB.toFixed(1)}, 85%, 60%, ${(a * 0.38).toFixed(4)})`);
-        g.addColorStop(0.68, `hsla(${localHue.toFixed(1)}, 92%, 56%, ${a.toFixed(4)})`);
-        g.addColorStop(0.88, `hsla(${localHue.toFixed(1)}, 96%, 64%, ${(a * 1.15).toFixed(4)})`);
-        g.addColorStop(1.0, `hsla(${localHue.toFixed(1)}, 92%, 52%, 0)`);
-
-        auraCtx.fillStyle = g;
-        auraCtx.fillRect(x, topY, step + 1, botY - topY);
-      }
-    }
-
-    ctx.save();
-    ctx.globalCompositeOperation = "screen";
-    ctx.imageSmoothingEnabled = true;
-    ctx.drawImage(auraBuf, 0, 0, width, height * 0.44);
-    ctx.restore();
-  }
-
-  function stepAndDraw(ts) {
-    if (isLightMode()) {
-      running = false;
-      return;
-    }
-
-    const nowSec = ts * 0.001;
-    const dt = lastTs ? Math.min(0.05, (ts - lastTs) * 0.001) : 0.016;
-    lastTs = ts;
-
-    // 1. آسمان عمیق شب
-    const skyGrad = ctx.createLinearGradient(0, 0, 0, height);
-    skyGrad.addColorStop(0, "#02060d");
-    skyGrad.addColorStop(0.42, "#020408");
-    skyGrad.addColorStop(1, "#020203");
-    ctx.fillStyle = skyGrad;
-    ctx.fillRect(0, 0, width, height);
-
-    // 2. ستاره‌های چشمک‌زن (کم و زیاد شدن آرام نور)
-    for (let i = 0; i < stars.length; i++) {
-      const s = stars[i];
-      const pulse = 0.42 + 0.58 * Math.sin(nowSec * s.speed + s.phase);
-      const alpha = s.baseAlpha * pulse;
-      ctx.fillStyle = `hsla(${s.hue}, ${s.sat}%, 94%, ${alpha.toFixed(3)})`;
-      ctx.beginPath();
-      ctx.arc(s.x, s.y, s.r, 0, Math.PI * 2);
-      ctx.fill();
-
-      if (s.glint && alpha > 0.65) {
-        ctx.fillStyle = `rgba(210, 245, 255, ${(alpha * 0.35).toFixed(3)})`;
-        ctx.fillRect(s.x - s.r * 2.2, s.y - 0.3, s.r * 4.4, 0.6);
-        ctx.fillRect(s.x - 0.3, s.y - s.r * 2.2, 0.6, s.r * 4.4);
-      }
-    }
-
-    // 3. شفق قطبی متحرک با تغییر رنگ تدریجی
-    drawAurora(nowSec);
-
-    // 4. بخار و دود خیلی ریز سبز / آبی / سبز-آبی اطراف و پشت ذرات آتشی در حال محو شدن
-    for (let i = vapors.length - 1; i >= 0; i--) {
-      const v = vapors[i];
-      v.life += dt;
-      if (v.life >= v.maxLife) {
-        vapors.splice(i, 1);
+  function advanceParticles(dt, tSec, allowWisps = true) {
+    for (let i = embersWisps.length - 1; i >= 0; i--) {
+      const w = embersWisps[i];
+      w.life += dt;
+      if (w.life >= w.maxLife) {
+        embersWisps.splice(i, 1);
         continue;
       }
-      const p = v.life / v.maxLife;
-      v.x += v.vx * dt + Math.sin(nowSec * 1.4 + v.seed) * 1.8 * dt;
-      v.y -= v.vy * dt;
-      const rNow = v.r0 + p * v.rGrow;
-      const alphaNow = v.alpha * Math.sin(p * Math.PI) * (1 - p * 0.45);
-      if (alphaNow <= 0.002) continue;
-
-      const vg = ctx.createRadialGradient(v.x, v.y, 0, v.x, v.y, rNow);
-      vg.addColorStop(0, `hsla(${v.hue}, 88%, 62%, ${alphaNow.toFixed(4)})`);
-      vg.addColorStop(0.55, `hsla(${v.hue}, 84%, 52%, ${(alphaNow * 0.42).toFixed(4)})`);
-      vg.addColorStop(1, `hsla(${v.hue}, 80%, 46%, 0)`);
-      ctx.fillStyle = vg;
-      ctx.beginPath();
-      ctx.arc(v.x, v.y, rNow, 0, Math.PI * 2);
-      ctx.fill();
+      const flow = curlFlow(w.x, w.y, tSec);
+      w.vx += (flow.vx * 0.78 - w.vx) * dt * 2.5;
+      w.vy += (flow.vy * 0.65 - 8.5 - w.vy) * dt * 2.2;
+      w.x += w.vx * dt;
+      w.y += w.vy * dt;
     }
 
-    // 5. ذرات آتشی بسیار ریز صعودکننده از پایین به بالا
     for (let i = 0; i < embers.length; i++) {
       const em = embers[i];
       em.life += dt;
       const frac = em.life / em.maxLife;
 
-      if (frac >= 1 || em.y < -12) {
-        // آخرین بخار خیلی ریز سبز/آبی هنگام خاموش‌شدن کامل ذره
-        if (vapors.length < 180) {
-          vapors.push({
+      if (frac >= 1 || em.y < height * 0.30 || em.x < -36 || em.x > width + 36) {
+        if (allowWisps && embersWisps.length < 240) {
+          embersWisps.push({
             x: em.x,
             y: em.y,
-            vx: em.vx * 0.25,
-            vy: em.vy * 0.35,
-            r0: 1.5,
-            rGrow: 4.0,
-            alpha: 0.11,
+            vx: em.vx * 0.35 + (Math.random() - 0.5) * 8,
+            vy: em.vy * 0.30 - 4,
+            r0: 0.9,
+            rGrow: 2.8,
+            alpha: 0.19,
             hue: em.vaporHue,
             life: 0,
-            maxLife: 1.15,
-            seed: em.seed,
+            maxLife: 0.95 + Math.random() * 0.55,
           });
         }
         embers[i] = spawnEmber(false);
         continue;
       }
 
-      const driftX = Math.sin(nowSec * em.swayFreq + em.seed) * em.swayAmp;
-      em.x += (em.vx + driftX) * dt;
-      em.y -= em.vy * dt;
+      // جریان گردابی چندمقیاسی + بال‌بال‌زدن آیرودینامیک خاکستر سبک در هوا
+      const flow = curlFlow(em.x, em.y, tSec);
+      const coolFactor = Math.max(0.18, 1 - frac * 0.76);
+      const flutter = Math.sin(tSec * em.flutterFreq + em.seed) * em.flutterAmp;
+      const targetVx = flow.vx + flutter;
+      const targetVy = -em.buoyancy * coolFactor + flow.vy * 0.82;
 
-      // انتشار پیوسته و بسیار ریز دود/بخار سبز یا آبی پشت و اطراف ذره
-      em.vaporCooldown -= dt;
-      if (em.vaporCooldown <= 0 && vapors.length < 180 && frac > 0.15) {
-        em.vaporCooldown = 0.08 + Math.random() * 0.09;
-        const burnBoost = frac > 0.5 ? 1.35 : 0.85;
-        vapors.push({
-          x: em.x + (Math.random() - 0.5) * 2.8,
-          y: em.y + 1.2 + Math.random() * 2.4,
-          vx: (em.vx + driftX) * 0.18 + (Math.random() - 0.5) * 4,
-          vy: em.vy * 0.42,
-          r0: 1.1 + Math.random() * 0.9,
-          rGrow: 2.4 + Math.random() * 2.6,
-          alpha: (0.045 + Math.random() * 0.065) * burnBoost,
-          hue: em.vaporHue + (Math.random() - 0.5) * 12,
-          life: 0,
-          maxLife: 0.75 + Math.random() * 0.75,
-          seed: Math.random() * 20,
-        });
+      em.vx += (targetVx - em.vx) * dt * 2.3;
+      em.vy += (targetVy - em.vy) * dt * 1.9;
+      em.x += em.vx * dt;
+      em.y += em.vy * dt;
+
+      // ثبت مسیر واقعی برای دنباله بسیار ریز و ابریشمی بخار سبز/آبی/فیروزه‌ای
+      const head = em.trail[0];
+      if (!head || Math.hypot(em.x - head.x, em.y - head.y) >= 1.5) {
+        em.trail.unshift({ x: em.x, y: em.y });
+        if (em.trail.length > 9) em.trail.pop();
+      }
+      for (let k = 1; k < em.trail.length; k++) {
+        const tf = curlFlow(em.trail[k].x, em.trail[k].y, tSec);
+        em.trail[k].x += tf.vx * dt * 0.32;
+        em.trail[k].y += (tf.vy * 0.25 - 2.6) * dt;
       }
 
-      // Fade-in سریع و سوختن و محو شدن تدریجی ذره آتش
-      const lifeEnv = frac < 0.12 ? frac / 0.12 : Math.pow(Math.max(0, 1 - frac), 1.35);
-      const glowA = Math.min(1, lifeEnv * 0.95);
-      if (glowA <= 0.02) continue;
+      // ذرات بخار و دود بسیار ریز اطراف و پشت ذره در حال سوختن و خاموش‌شدن
+      em.wispTimer -= dt;
+      if (allowWisps && em.wispTimer <= 0 && frac > 0.14 && embersWisps.length < 240) {
+        em.wispTimer = 0.055 + Math.random() * 0.075;
+        const burnPeak = frac > 0.52 ? 1.35 : 0.85;
+        embersWisps.push({
+          x: em.x + (Math.random() - 0.5) * 3.8,
+          y: em.y + (Math.random() - 0.5) * 3.8,
+          vx: em.vx * 0.22 + (Math.random() - 0.5) * 11,
+          vy: em.vy * 0.22 - 2.5,
+          r0: 0.7 + Math.random() * 0.55,
+          rGrow: 1.9 + Math.random() * 2.1,
+          alpha: (0.11 + Math.random() * 0.10) * burnPeak,
+          hue: em.vaporHue + (Math.random() - 0.5) * 18,
+          life: 0,
+          maxLife: 0.75 + Math.random() * 0.65,
+        });
+      }
+    }
+  }
 
-      const haloR = em.r * 3.1;
-      const eg = ctx.createRadialGradient(em.x, em.y, 0, em.x, em.y, haloR);
-      eg.addColorStop(0, `rgba(255, 224, 154, ${glowA.toFixed(3)})`);
-      eg.addColorStop(0.35, `rgba(255, 114, 28, ${(glowA * 0.82).toFixed(3)})`);
-      eg.addColorStop(1, "rgba(255, 68, 0, 0)");
-      ctx.fillStyle = eg;
-      ctx.beginPath();
-      ctx.arc(em.x, em.y, haloR, 0, Math.PI * 2);
-      ctx.fill();
+  function resize() {
+    width = window.innerWidth || 1280;
+    height = window.innerHeight || 720;
 
-      ctx.fillStyle = `rgba(255, 244, 210, ${Math.min(1, glowA * 1.15).toFixed(3)})`;
-      ctx.beginPath();
-      ctx.arc(em.x, em.y, em.r * 0.65, 0, Math.PI * 2);
-      ctx.fill();
+    // وضوح بالای شفق برای تیزی واقعی پرتوهای عمودی بدون افت نرخ فریم
+    skyCanvas.width = Math.max(360, Math.min(1280, Math.round(width * 0.85)));
+    skyCanvas.height = Math.max(220, Math.min(720, Math.round(height * 0.85)));
+    if (gl) gl.viewport(0, 0, skyCanvas.width, skyCanvas.height);
+
+    eDpr = Math.min(window.devicePixelRatio || 1, 1.85);
+    emberCanvas.width = Math.round(width * eDpr);
+    emberCanvas.height = Math.round(height * eDpr);
+    if (eCtx) eCtx.setTransform(eDpr, 0, 0, eDpr, 0, 0);
+
+    buildStars();
+    const emberCount = Math.max(58, Math.min(108, Math.round(width / 14)));
+    embers = Array.from({ length: emberCount }, () => spawnEmber(true));
+    embersWisps = [];
+
+    // پیش‌گرم‌سازی سریع (~۱.۱ ثانیه شبیه‌سازی) تا از اولین فریم دنباله‌های منحنی و بخار طبیعی شکل گرفته باشند
+    simTime = 3.2;
+    for (let step = 0; step < 30; step++) {
+      simTime += 0.036;
+      advanceParticles(0.036, simTime, step >= 10);
+    }
+  }
+
+  function renderFrame(ts) {
+    if (isLightMode()) {
+      running = false;
+      return;
+    }
+
+    const dt = lastTs ? Math.min(0.045, (ts - lastTs) * 0.001) : 0.016;
+    lastTs = ts;
+    simTime += dt;
+    const nowSec = simTime;
+
+    advanceParticles(dt, nowSec, true);
+
+    // 1. رندر آسمان شب و شفق قطبی با WebGL
+    if (gl && glProg) {
+      gl.useProgram(glProg);
+      gl.uniform2f(glResLoc, skyCanvas.width, skyCanvas.height);
+      gl.uniform1f(glTimeLoc, nowSec);
+      gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
+    } else if (s2d) {
+      s2d.setTransform(1, 0, 0, 1, 0, 0);
+      s2d.fillStyle = "#020408";
+      s2d.fillRect(0, 0, skyCanvas.width, skyCanvas.height);
+    }
+
+    // 2. ستارگان تیز و چشمک‌زن + ذرات آتشی واقعی در جریان گردابی + بخار/دود خیلی ریز سبز/آبی
+    if (eCtx) {
+      eCtx.clearRect(0, 0, width, height);
+
+      for (let i = 0; i < stars.length; i++) {
+        const st = stars[i];
+        const tw = 0.62 + 0.38 * (0.65 * Math.sin(nowSec * st.spd + st.phase) + 0.35 * Math.sin(nowSec * st.spd2 + st.phase2));
+        const a = st.baseA * tw;
+        if (a <= 0.04) continue;
+        if (st.glint) {
+          const sg = eCtx.createRadialGradient(st.x, st.y, 0, st.x, st.y, st.r * 3.4);
+          sg.addColorStop(0, `hsla(${st.hue}, 42%, 96%, ${(a * 0.48).toFixed(3)})`);
+          sg.addColorStop(1, `hsla(${st.hue}, 42%, 90%, 0)`);
+          eCtx.fillStyle = sg;
+          eCtx.beginPath();
+          eCtx.arc(st.x, st.y, st.r * 3.4, 0, Math.PI * 2);
+          eCtx.fill();
+        }
+        eCtx.fillStyle = `hsla(${st.hue}, 34%, 96%, ${a.toFixed(3)})`;
+        eCtx.beginPath();
+        eCtx.arc(st.x, st.y, st.r, 0, Math.PI * 2);
+        eCtx.fill();
+        if (st.glint && a > 0.72) {
+          eCtx.fillStyle = `rgba(220, 246, 255, ${(a * 0.16).toFixed(3)})`;
+          eCtx.fillRect(st.x - st.r * 1.75, st.y - 0.22, st.r * 3.5, 0.44);
+          eCtx.fillRect(st.x - 0.22, st.y - st.r * 1.75, 0.44, st.r * 3.5);
+        }
+      }
+
+      // پفک‌ها و گرداب‌های بسیار ریز بخار سبز/فیروزه‌ای/آبی هنگام سوختن و محو شدن ذره
+      for (let i = 0; i < embersWisps.length; i++) {
+        const w = embersWisps[i];
+        const wp = w.life / w.maxLife;
+        const alpha = w.alpha * 0.72 * Math.sin(wp * Math.PI) * (1 - wp * 0.45);
+        if (alpha <= 0.004) continue;
+
+        const r = w.r0 + wp * w.rGrow;
+        const angle = Math.atan2(w.vy, w.vx);
+        eCtx.save();
+        eCtx.translate(w.x, w.y);
+        eCtx.rotate(angle);
+        eCtx.scale(1.65, 0.72);
+        const wg = eCtx.createRadialGradient(0, 0, 0, 0, 0, r);
+        wg.addColorStop(0, `hsla(${w.hue}, 94%, 68%, ${alpha.toFixed(4)})`);
+        wg.addColorStop(0.5, `hsla(${w.hue}, 88%, 54%, ${(alpha * 0.46).toFixed(4)})`);
+        wg.addColorStop(1, `hsla(${w.hue}, 80%, 45%, 0)`);
+        eCtx.fillStyle = wg;
+        eCtx.beginPath();
+        eCtx.arc(0, 0, r, 0, Math.PI * 2);
+        eCtx.fill();
+        eCtx.restore();
+      }
+
+      for (let i = 0; i < embers.length; i++) {
+        const em = embers[i];
+        const frac = em.life / em.maxLife;
+        const env = frac < 0.07 ? frac / 0.07 : frac < 0.72 ? 1.0 - frac * 0.24 : Math.pow(Math.max(0, 1 - frac) / 0.28, 1.35);
+        const tumble = 0.56 + 0.44 * Math.abs(Math.sin(nowSec * em.tumbleFreq + em.seed) * Math.cos(nowSec * em.flickFreq + em.seed * 1.7));
+        const glow = Math.min(1, env * tumble * 1.08);
+        if (glow <= 0.04) continue;
+
+        // دنباله بخار/دود بسیار ظریف و مه آلود (سبز/آبی/فیروزه‌ای) پشت مسیر ذره
+        if (em.trail.length >= 4 && frac > 0.10) {
+          const tailStr = Math.min(0.20, (0.07 + Math.sin(frac * Math.PI) * 0.14) * env);
+          const lastPt = em.trail[em.trail.length - 1];
+          const lg = eCtx.createLinearGradient(em.x, em.y, lastPt.x, lastPt.y);
+          lg.addColorStop(0, `hsla(${em.vaporHue}, 94%, 66%, ${tailStr.toFixed(4)})`);
+          lg.addColorStop(0.5, `hsla(${em.vaporHue}, 88%, 56%, ${(tailStr * 0.42).toFixed(4)})`);
+          lg.addColorStop(1, `hsla(${em.vaporHue}, 80%, 46%, 0)`);
+
+          eCtx.save();
+          eCtx.lineCap = "round";
+          eCtx.lineJoin = "round";
+          eCtx.beginPath();
+          eCtx.moveTo(em.x, em.y);
+          for (let k = 1; k < em.trail.length - 1; k++) {
+            const xc = (em.trail[k].x + em.trail[k + 1].x) * 0.5;
+            const yc = (em.trail[k].y + em.trail[k + 1].y) * 0.5;
+            eCtx.quadraticCurveTo(em.trail[k].x, em.trail[k].y, xc, yc);
+          }
+          eCtx.strokeStyle = `hsla(${em.vaporHue}, 90%, 58%, ${(tailStr * 0.26).toFixed(4)})`;
+          eCtx.lineWidth = 2.0 + frac * 0.8;
+          eCtx.stroke();
+          eCtx.strokeStyle = lg;
+          eCtx.lineWidth = 0.65 + frac * 0.30;
+          eCtx.stroke();
+          eCtx.restore();
+        }
+
+        // شکل واقعی جرقه داغ آتشین (هسته زرد-سفید تا اخگر نارنجی و سرخ)
+        const speed = Math.hypot(em.vx, em.vy);
+        const angle = Math.atan2(em.vy, em.vx);
+        const len = Math.min(2.15, Math.max(0.75, speed * 0.030 * em.stretch));
+        const rad = em.radius;
+
+        const redG = Math.round(182 - frac * 116);
+        const coreColor = frac < 0.36 ? `rgba(255, 238, 178, ${glow.toFixed(3)})` : `rgba(255, ${redG}, 34, ${glow.toFixed(3)})`;
+        const haloColor = `rgba(255, ${Math.max(55, Math.round(redG * 0.68))}, 12, ${(glow * 0.48).toFixed(3)})`;
+
+        eCtx.save();
+        eCtx.translate(em.x, em.y);
+        eCtx.rotate(angle);
+
+        eCtx.fillStyle = haloColor;
+        eCtx.beginPath();
+        eCtx.ellipse(0, 0, len * 1.9, rad * 2.55, 0, 0, Math.PI * 2);
+        eCtx.fill();
+
+        eCtx.fillStyle = coreColor;
+        eCtx.beginPath();
+        eCtx.ellipse(0, 0, len, rad * 0.92, 0, 0, Math.PI * 2);
+        eCtx.fill();
+
+        eCtx.restore();
+      }
     }
 
     if (!reduceMotion && running) {
-      rafId = requestAnimationFrame(stepAndDraw);
+      rafId = requestAnimationFrame(renderFrame);
     }
   }
 
@@ -992,11 +1251,11 @@ function initNightSkyCanvas() {
     running = true;
     lastTs = 0;
     if (reduceMotion) {
-      stepAndDraw(performance.now());
+      renderFrame(performance.now());
       running = false;
       return;
     }
-    rafId = requestAnimationFrame(stepAndDraw);
+    rafId = requestAnimationFrame(renderFrame);
   }
 
   function stop() {

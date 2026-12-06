@@ -175,6 +175,10 @@ article[id] {
   display: block;
 }
 
+.valhalla-night-embers {
+  mix-blend-mode: screen;
+}
+
 html[data-theme="light"] .valhalla-night-sky {
   display: none !important;
 }
@@ -269,12 +273,12 @@ html[data-theme="light"] .valhalla-night-sky {
 .section-head .section-sub,
 .section-head .section-desc {
   opacity: 0;
-  filter: blur(4px);
-  transform: translateY(14px);
+  filter: blur(2px);
+  transform: translateY(12px);
   transition:
-    opacity 0.72s ease 170ms,
-    filter 0.72s ease 170ms,
-    transform 0.75s cubic-bezier(0.16, 1, 0.3, 1) 170ms;
+    opacity 0.50s ease 90ms,
+    filter 0.50s ease 90ms,
+    transform 0.56s cubic-bezier(0.16, 1, 0.3, 1) 90ms;
 }
 
 .section-head.is-visible .section-sub,
@@ -6383,6 +6387,7 @@ html[data-theme="light"] .text-gradient {
 html[data-theme="light"] .btn-hud,
 html[data-theme="light"] .hero-cta,
 html[data-theme="light"] .hud-strip-item,
+html[data-theme="light"] .offer-link:not(.offer-link-accent),
 html[data-theme="light"] .artbook-filter,
 html[data-theme="light"] .pdf-reader summary,
 html[data-theme="light"] .platform-tab,
