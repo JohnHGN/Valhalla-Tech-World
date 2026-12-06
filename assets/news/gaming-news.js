@@ -3,7 +3,7 @@ window.__VALHALLA_GAMING_NEWS__ = {
   "titleFa": "آخرین‌های ویدیوگیم",
   "titleEn": "Valhalla Gaming News",
   "subtitleFa": "پوشش زنده و دست‌چین‌شدهٔ اخبار بازی‌های PC، کنسول، تریلرها و تحولات صنعت گیم از ۹ رسانهٔ مرجع",
-  "updatedAt": "2026-12-06T01:32:06.916640+00:00",
+  "updatedAt": "2026-12-06T12:58:27.238589+00:00",
   "maxAgeDays": 7,
   "categories": [
     {
@@ -42,7 +42,7 @@ window.__VALHALLA_GAMING_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://feeds.ign.com/ign/games-all",
       "count": 20,
-      "latencyMs": 529,
+      "latencyMs": 168,
       "noteFa": "اخبار عمومی گیم، نقد و بررسی، تریلر و معرفی بازی"
     },
     {
@@ -52,7 +52,7 @@ window.__VALHALLA_GAMING_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://www.gamespot.com/feeds/game-news/",
       "count": 14,
-      "latencyMs": 130,
+      "latencyMs": 105,
       "noteFa": "اخبار بازی، بررسی، انتشار و آپدیت‌ها"
     },
     {
@@ -62,7 +62,7 @@ window.__VALHALLA_GAMING_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://www.pcgamer.com/feeds.xml",
       "count": 35,
-      "latencyMs": 104,
+      "latencyMs": 155,
       "noteFa": "اخبار بازی‌های کامپیوتر، استیم و سخت‌افزار گیمینگ"
     },
     {
@@ -72,7 +72,7 @@ window.__VALHALLA_GAMING_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://www.eurogamer.net/feed/news",
       "count": 35,
-      "latencyMs": 150,
+      "latencyMs": 203,
       "noteFa": "اخبار تخصصی بازی، نقد و تحلیل صنعت گیم"
     },
     {
@@ -82,7 +82,7 @@ window.__VALHALLA_GAMING_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://www.videogameschronicle.com/feed/",
       "count": 10,
-      "latencyMs": 286,
+      "latencyMs": 187,
       "noteFa": "اخبار فوری صنعت بازی، استودیوها و کنسول‌ها"
     },
     {
@@ -92,7 +92,7 @@ window.__VALHALLA_GAMING_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://www.gematsu.com/feed",
       "count": 20,
-      "latencyMs": 258,
+      "latencyMs": 171,
       "noteFa": "اخبار انتشار بازی‌ها، ژاپن، پلی‌استیشن و نینتندو"
     },
     {
@@ -102,7 +102,7 @@ window.__VALHALLA_GAMING_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://www.polygon.com/rss/index.xml",
       "count": 10,
-      "latencyMs": 699,
+      "latencyMs": 194,
       "noteFa": "اخبار بازی، فرهنگ گیمینگ و عناوین جدید"
     },
     {
@@ -112,7 +112,7 @@ window.__VALHALLA_GAMING_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://www.gamesradar.com/feeds/articletype/news/",
       "count": 35,
-      "latencyMs": 606,
+      "latencyMs": 132,
       "noteFa": "معرفی بازی‌ها، اخبار، تریلرها و راهنماها"
     },
     {
@@ -122,31 +122,369 @@ window.__VALHALLA_GAMING_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://www.rockpapershotgun.com/feed",
       "count": 35,
-      "latencyMs": 126,
+      "latencyMs": 185,
       "noteFa": "اخبار تخصصی PC Gaming، بازی‌های مستقل و استیم"
     }
   ],
   "articles": [
     {
-      "id": "gaming-all-new-map-and-weapon-loot-pool-changes-i-aa97a462",
+      "id": "gaming-resident-evil-code-veronica-remake-officia-88c39daa",
       "channel": "gaming",
-      "category": "pc",
-      "categoryFa": "PC و استیم",
-      "titleFa": "همه تغییرات جدید نقشه و استخر غارت سلاح در فصل 1 Fortnite Infinite",
-      "titleEn": "All new map and weapon loot pool changes in Fortnite Infinite Season 1",
-      "summaryFa": "Fortnite تازه شروع می شود. Epic Games ظاهرا فصل‌هایی را حذف کرده است و ما به تازگی وارد فصل 1 به‌روزرسانی «Infinite» Fortnite شده‌ایم. (آیا به هر حال این فقط فصل 8 است؟) مانند هر به روز رسانی بزرگ، POI های نقشه، سلاح ها و آیتم های جدیدی در اطراف منطقه وجود دارد که می توانید آنها را پیدا کنید. این گزارش در حوزهٔ بازی‌های PC و استیم توسط رسانهٔ معتبر Polygon منتشر شده است.",
+      "category": "releases",
+      "categoryFa": "معرفی و تریلر",
+      "titleFa": "نسخه بازسازی‌شده Resident Evil: Code Veronica به طور رسمی برای نمایش The Game Awards 2026 هفته آینده معرفی شد",
+      "titleEn": "Resident Evil: Code Veronica remake officially teased for next week's The Game Awards 2026 show",
+      "summaryFa": "نمایش The Game Awards 2026 هفته آینده هنوز محرمانه است، اما حداقل یک بازی بسیار پر‌حاشیه وجود دارد که حالا تأیید شده است که در این رویداد حضور خواهد داشت - بازسازی Resident Evil: Code Veronica که این بار به سادگی Resident Evil Veronica نامیده می‌شود. صفحات رسمی شبکه‌های اجتماعی The Game Awards این آخر هفته یک اعلامیه رسمی منتشر کردند - یا بهتر است بگوییم یک تیزر بسیار پررنگ که تقریباً به منزله تأیید است. «پنج‌شنبه، صمیمانه به جزیره راک‌فورت دعوت هستید. دسامبر. این گزارش در حوزهٔ معرفی و تریلر بازی‌ها توسط رسانهٔ معتبر GamesRadar+ منتشر شده است.",
       "highlightsFa": [
-        "دسته‌بندی موضوعی: PC و استیم (بازی‌های PC و استیم)",
+        "دسته‌بندی موضوعی: معرفی و تریلر (معرفی و تریلر بازی‌ها)",
+        "منبع اصلی انتشار: GamesRadar+"
+      ],
+      "image": "https://cdn.mos.cms.futurecdn.net/DwdwkTiXZjcUwNJbn4FA7D-1920-80.jpg",
+      "sourceId": "gamesradar",
+      "sourceName": "GamesRadar+",
+      "sourceHomepage": "https://www.gamesradar.com/",
+      "url": "https://www.gamesradar.com/games/resident-evil/resident-evil-code-veronica-remake-officially-teased-for-the-game-awards-show-ahead-of-the-horror-games-2027-release/",
+      "publishedAt": "2026-12-06T12:27:10+00:00",
+      "alsoReportedBy": [],
+      "featured": true
+    },
+    {
+      "id": "gaming-bethesda-flew-a-terminally-ill-fan-out-to-079eef9a",
+      "channel": "gaming",
+      "category": "console",
+      "categoryFa": "کنسول و انحصاری‌ها",
+      "titleFa": "بتسدا برای اولین بار یک طرفدار بیمار را برای بازی The Elder Scrolls 6: Sentinel به بیرون فرستاد.",
+      "titleEn": "Bethesda flew a terminally ill fan out to play The Elder Scrolls 6: Sentinel for the first time",
+      "summaryFa": "به نظر می‌رسد Bethesda Game Studios با طرفداری که مبتلا به نوع نادری از سرطان است تماس گرفته و با اجازه دادن به او برای بازی زودهنگام The Elder Scrolls 6: Sentinel، «رویای او را به واقعیت تبدیل کرده است». ماه گذشته، کاربر ردیت Kingvince1512 گفت که «می‌ترسد» نتواند آنقدر عمر کند که در نهایت بازی اصلی بعدی Elder Scrolls را بازی کند - بیش از یک دهه پس از انتشار اولین نسخه Skyrim. «من سرطان دارم. سارکوم ایوینگ. این گزارش در حوزهٔ کنسول‌ها و عناوین انحصاری توسط رسانهٔ معتبر GamesRadar+ منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: کنسول و انحصاری‌ها (کنسول‌ها و عناوین انحصاری)",
+        "منبع اصلی انتشار: GamesRadar+"
+      ],
+      "image": "https://cdn.mos.cms.futurecdn.net/HnjzxkWV9n6AANqfi3PUn3-1920-80.jpg",
+      "sourceId": "gamesradar",
+      "sourceName": "GamesRadar+",
+      "sourceHomepage": "https://www.gamesradar.com/",
+      "url": "https://www.gamesradar.com/games/the-elder-scrolls/bethesda-flew-a-terminally-ill-fan-out-to-play-the-elder-scrolls-6-sentinel-unbelievable-people-that-deeply-care-about-the-game-theyre-making/",
+      "publishedAt": "2026-12-06T12:02:08+00:00",
+      "alsoReportedBy": [],
+      "featured": true
+    },
+    {
+      "id": "gaming-forgotten-realms-creator-s-new-d-d-book-is-bcc639ea",
+      "channel": "gaming",
+      "category": "releases",
+      "categoryFa": "معرفی و تریلر",
+      "titleFa": "کتاب جدید D&D خالق Forgotten Realms بازگشتی به سبک قبلی است",
+      "titleEn": "Forgotten Realms Creator’s New D&D Book Is a Return to Form",
+      "summaryFa": "اگر قبلاً Dungeons & Dragons بازی کرده اید، شانس زیادی وجود دارد که حداقل یک بار به قلمرو فراموش شده وارد شده باشید. محیطی که توسط اد گرین‌وود ایجاد شده است، بدون شک محبوب‌ترین مکان در میان بسیاری از جهان‌های دنیای D&D است. در آن، بازیکنان بی‌شماری مکان‌های محبوبی مانند Baldur’s Gate، Waterdeep و Dalelands را کاوش کرده‌اند. این گزارش در حوزهٔ معرفی و تریلر بازی‌ها توسط رسانهٔ معتبر Polygon منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: معرفی و تریلر (معرفی و تریلر بازی‌ها)",
         "منبع اصلی انتشار: Polygon"
       ],
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/hyzpcdhbkaep8qj.jpg",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/bandit-battle_chloe-andriuzzi.png",
       "sourceId": "polygon",
       "sourceName": "Polygon",
       "sourceHomepage": "https://www.polygon.com/",
-      "url": "https://www.polygon.com/fortnite-infinite-season-1-map-weapons-loot-pool-poi/",
-      "publishedAt": "2026-12-06T01:04:57+00:00",
+      "url": "https://www.polygon.com/dnd-forgotten-realms-guide-to-the-dalelands-ed-greenwood-review-interview/",
+      "publishedAt": "2026-12-06T12:00:18+00:00",
       "alsoReportedBy": [],
       "featured": true
+    },
+    {
+      "id": "gaming-delving-through-databases-has-never-been-a-13b029b3",
+      "channel": "gaming",
+      "category": "pc",
+      "categoryFa": "PC و استیم",
+      "titleFa": "جستجو در پایگاه های داده هرگز به اندازه TR-49 جذاب نبوده است.",
+      "titleEn": "Delving through databases has never been as fascinating as in TR-49, Inkle's evocative codebreaking puzzler",
+      "summaryFa": "C ، at' b t r. W -- w شما . B hi oda's o0r a uz - ra e g me a i3 ng t th rooo x ar v s y d uc an n ng i c d s. [کلیک کنید کلیک کنید] A…V…0…6. [کلیک کنید] [vrrrrrrrrrrrrrrr] Cor، بهتر است. چی بود- آه، بله. پشت دری که امروز باز می‌شود، یک بازی روایی-پازلی قرار دارد که در آن باید با حدس زدن و وارد کردن کدها، آرشیوهای متنی ناقص را کنار هم قرار دهید. این TR-49 است! بیشتر بخوانید. این گزارش در حوزهٔ بازی‌های PC و استیم توسط رسانهٔ معتبر Rock Paper Shotgun منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: PC و استیم (بازی‌های PC و استیم)",
+        "منبع اصلی انتشار: Rock Paper Shotgun"
+      ],
+      "image": "https://assetsio.gnwcdn.com/TR-49-Advent-Calendar-2026.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "sourceId": "rock-paper-shotgun",
+      "sourceName": "Rock Paper Shotgun",
+      "sourceHomepage": "https://www.rockpapershotgun.com/",
+      "url": "https://www.rockpapershotgun.com/delving-through-databases-has-never-been-as-fascinating-as-in-tr-49-inkles-evocative-codebreaking-puzzler",
+      "publishedAt": "2026-12-06T12:00:00+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "gaming-widow-s-bay-actor-stephen-root-says-he-rec-f08258fb",
+      "channel": "gaming",
+      "category": "releases",
+      "categoryFa": "معرفی و تریلر",
+      "titleFa": "استفن روت، بازیگر سریال Widow's Bay می‌گوید 15000 خط دیالوگ تصادفی را برای برایان از Grand Theft Auto 6 ضبط کرده است: \"این سناریوهای بسیار زیادی دارد.\"",
+      "titleEn": "Widow's Bay actor Stephen Root says he recorded 15,000 lines of incidental dialogue for Grand Theft Auto 6's Brian: 'It's lots and lots of different scenarios'",
+      "summaryFa": "IGN من به تازگی فصل 1 Grand Theft Auto 6 را به پایان رسانده ام و یکی از چیزهای مورد علاقه من در مورد آن حضور منظم استفان روت، بازیگر برنده جایزه امی بود که در نمایش هایی مانند Barry and Widow's Bay دیده می شود. در بازی GTA 6، روت نقش برایان هدر، رئیس و صاحبخانه جیسون را بازی می‌کند که او را با مواد مخدر و سایر کارهای جزئی در جریان شروع بازی تامین می‌کند. برایان به شدت در خط داستانی اصلی ظاهر می شود، اما بازیکنان همچنین می توانند تعاملات تصادفی زیادی با او در بارها و تلفن ها و همچنین در طول ماموریت ها داشته باشند. برای این که همه اینها ممکن شود، روت می گوید که هزاران خط از. این گزارش در حوزهٔ معرفی و تریلر بازی‌ها توسط رسانهٔ معتبر PC Gamer منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: معرفی و تریلر (معرفی و تریلر بازی‌ها)",
+        "منبع اصلی انتشار: PC Gamer · بازتاب هم‌زمان در GamesRadar+"
+      ],
+      "image": "https://cdn.mos.cms.futurecdn.net/KAVCkMQ6m9p7Ayo6NQ3BdD-1920-80.jpg",
+      "sourceId": "pc-gamer",
+      "sourceName": "PC Gamer",
+      "sourceHomepage": "https://www.pcgamer.com/",
+      "url": "https://www.pcgamer.com/games/grand-theft-auto/widows-bay-actor-stephen-root-says-he-recorded-15-000-lines-of-incidental-dialogue-for-grand-theft-auto-6s-brian-its-lots-and-lots-of-different-scenarios/",
+      "publishedAt": "2026-12-06T11:39:09+00:00",
+      "alsoReportedBy": [
+        "GamesRadar+"
+      ],
+      "featured": false
+    },
+    {
+      "id": "gaming-6-perfect-star-trek-episodes-that-prove-pa-0ea948e9",
+      "channel": "gaming",
+      "category": "releases",
+      "categoryFa": "معرفی و تریلر",
+      "titleFa": "6 قسمت عالی پیشتازان فضا که ثابت می کند پاتریک استوارت برای بازی پیکارد متولد شده است",
+      "titleEn": "6 Perfect Star Trek Episodes That Prove Patrick Stewart Was Born to Play Picard",
+      "summaryFa": "حتی مهم‌تر از تعداد Star Trek که استوارت در آن ظاهر شد، کیفیت آن بود. کرک از بسیاری جهات یک قهرمان کلاسیک اکشن پالپ است. او با درگیری هایی رودررو روبرو می شود، هرگز نمی ترسد مشتی بزند یا با یک بیگانه سکسی معاشقه کند. پیکارد نمایانگر شکل متفاوتی از مردانگی است که بیش از هر چیز برای شفقت، دانش و ارتباطات ارزش قائل است. او برای خدمه‌اش و برای نسل‌های بیننده پیشتازان فضا یک پدر بی‌پایان صبور است که یکی از زیباترین تصورات از آینده را به تصویر می‌کشد. این گزارش در حوزهٔ معرفی و تریلر بازی‌ها توسط رسانهٔ معتبر Polygon منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: معرفی و تریلر (معرفی و تریلر بازی‌ها)",
+        "منبع اصلی انتشار: Polygon"
+      ],
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/star-trek-capatain-picard.jpg",
+      "sourceId": "polygon",
+      "sourceName": "Polygon",
+      "sourceHomepage": "https://www.polygon.com/",
+      "url": "https://www.polygon.com/star-trek-best-patrick-stewart-picard-episodes/",
+      "publishedAt": "2026-12-06T11:06:17+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "gaming-9-best-books-from-the-21st-century-that-ho-0869a70f",
+      "channel": "gaming",
+      "category": "releases",
+      "categoryFa": "معرفی و تریلر",
+      "titleFa": "9 بهترین کتاب از قرن 21 که من را از فصل افتتاحیه جذب کرد",
+      "titleEn": "9 Best Books From the 21st Century That Hooked Me From the Opening Chapter",
+      "summaryFa": "برخی کتاب‌ها مدتی طول می‌کشد تا جای خود را پیدا کنند، و از شما می‌خواهند قبل از اینکه داستان واقعاً پیش برود، در دنیای آن‌ها مستقر شوید. دیگران تقریباً بلافاصله یقه شما را می گیرند و شما را در یک راز قتل، یک مبارزه ناامیدانه برای بقا یا یک محیط عجیب و غریب که باعث می شود خود واقعیت را زیر سوال ببرید، می اندازند. من همیشه به سمت دومی کشیده می شوم. یک رمان چیز خاصی دارد که می تواند شما را تقریباً بلافاصله وارد داستانش کند و باعث شود همه چیزهای دیگر را در چند فصل اول آن فراموش کنید. این گزارش در حوزهٔ معرفی و تریلر بازی‌ها توسط رسانهٔ معتبر Polygon منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: معرفی و تریلر (معرفی و تریلر بازی‌ها)",
+        "منبع اصلی انتشار: Polygon"
+      ],
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/3981462/the-martian-screencap_1920.0.jpg",
+      "sourceId": "polygon",
+      "sourceName": "Polygon",
+      "sourceHomepage": "https://www.polygon.com/",
+      "url": "https://www.polygon.com/best-books-21st-century-hooked-me-opening-chapter/",
+      "publishedAt": "2026-12-06T11:00:17+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "gaming-11-classic-calvin-and-hobbes-christmas-com-f0019987",
+      "channel": "gaming",
+      "category": "releases",
+      "categoryFa": "معرفی و تریلر",
+      "titleFa": "11 کمیک کلاسیک کریسمس کالوین و هابز که هنوز جادوی تعطیلات را به تصویر می کشد",
+      "titleEn": "11 Classic 'Calvin and Hobbes' Christmas Comics That Still Capture the Magic of the Holidays",
+      "summaryFa": "اگر می خواهید آن احساس گرم کریسمس را از یک روزنامه کمیک استریپ دریافت کنید، احتمالاً بادام زمینی بهترین گزینه شما است. حتی جدای از برنامه ویژه تلویزیونی A Charlie Brown Christmas، چارلز شولز از کمیک استریپ روزانه خود استفاده کرد تا به مدت 50 سال متوالی از تعطیلات بهترین استفاده را ببرد. پس از آن، من می گویم گارفیلد راهی است که باید رفت. کریسمس گارفیلد نیز یک برنامه ویژه تلویزیونی نوستالژیک است و جیم دیویس معمولاً کمی بدبینی گارفیلد را برای تعطیلات کنار می گذارد. به علاوه، مجموعه وسیعی از کالاهای گارفیلد شامل تعدادی زیور آلات و دیگر دکورهای کریسمس است. این گزارش در حوزهٔ معرفی و تریلر بازی‌ها توسط رسانهٔ معتبر Polygon منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: معرفی و تریلر (معرفی و تریلر بازی‌ها)",
+        "منبع اصلی انتشار: Polygon"
+      ],
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/screen-shot-2026-12-02-at-1-13-53-pm.jpg",
+      "sourceId": "polygon",
+      "sourceName": "Polygon",
+      "sourceHomepage": "https://www.polygon.com/",
+      "url": "https://www.polygon.com/calvin-and-hobbes-best-christmas-comics/",
+      "publishedAt": "2026-12-06T10:00:17+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "gaming-the-sunday-papers-8b2475bd",
+      "channel": "gaming",
+      "category": "pc",
+      "categoryFa": "PC و استیم",
+      "titleFa": "روزنامه های یکشنبه",
+      "titleEn": "The Sunday Papers",
+      "summaryFa": "یکشنبه ها برای بریدن و دور انداختن مسئولانه کارت اعتباری شرکتی است که برای دو سال در اختیار داشتید اما هرگز استفاده نکردید، زیرا برخی از ما ارواح مستقلی هستیم که می توانیم هزینه صبحانه های قاره ای خود را بپردازیم، بسیار متشکرم. همچنین سیستم هزینه ها بسیار پیچیده و ترسناک است. در حالی که من در گوگل جستجو می کنم تا متوجه سهل انگاری کارت اعتباری بشوم که اصلاً نوعی کلاهبرداری از کارت اعتباری محسوب می شود، چرا خودتان را با برخی مطالب خواندنی مربوط به بازی و غیر بازی در هفته گذشته سرگرم نمی کنید؟ ادامه مطلب. این گزارش در حوزهٔ بازی‌های PC و استیم توسط رسانهٔ معتبر Rock Paper Shotgun منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: PC و استیم (بازی‌های PC و استیم)",
+        "منبع اصلی انتشار: Rock Paper Shotgun"
+      ],
+      "image": "https://assetsio.gnwcdn.com/the-sunday-papers-big.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "sourceId": "rock-paper-shotgun",
+      "sourceName": "Rock Paper Shotgun",
+      "sourceHomepage": "https://www.rockpapershotgun.com/",
+      "url": "https://www.rockpapershotgun.com/the-sunday-papers-839",
+      "publishedAt": "2026-12-06T10:00:00+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "gaming-calvin-and-hobbes-best-babysitter-quote-is-683a6512",
+      "channel": "gaming",
+      "category": "releases",
+      "categoryFa": "معرفی و تریلر",
+      "titleFa": "بهترین نقل قول کالوین و هابز برای بچه نگهدار هنوز هم جزو خنده دارترین ها در تاریخ کمیک استریپ است.",
+      "titleEn": "Calvin and Hobbes' Best Babysitter Quote Is Still Among the Funniest in Comic Strip History",
+      "summaryFa": "بتمن جوکر دارد، سوپرمن لکس لوتور، کاپیتان آمریکا جمجمه سرخ دارد، و دشمن 6 ساله کالوین 6 ساله روزالین است، پرستار بچه شیطانی که او را وادار می کند ساعت 6:30 به رختخواب برود. این گزارش در حوزهٔ معرفی و تریلر بازی‌ها توسط رسانهٔ معتبر Polygon منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: معرفی و تریلر (معرفی و تریلر بازی‌ها)",
+        "منبع اصلی انتشار: Polygon"
+      ],
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/screen-shot-2026-10-27-at-7-04-21-pm.jpg",
+      "sourceId": "polygon",
+      "sourceName": "Polygon",
+      "sourceHomepage": "https://www.polygon.com/",
+      "url": "https://www.polygon.com/calvin-and-hobbes-best-rosalyn-quote-babysitter/",
+      "publishedAt": "2026-12-06T09:00:18+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "gaming-when-will-godzilla-minus-zero-come-to-stre-28f53bec",
+      "channel": "gaming",
+      "category": "releases",
+      "categoryFa": "معرفی و تریلر",
+      "titleFa": "چه زمانی «گودزیلا منهای صفر» به استریم، بلوری و دی‌وی‌دی می‌آید؟",
+      "titleEn": "When Will 'Godzilla Minus Zero' Come to Streaming, Blu-ray, and DVD?",
+      "summaryFa": "تاکاشی یامازاکی فیلم سال 1954 گودزیلا را با شاهکار گودزیلا منهای یک در سال 2023 به روز کرد و این هیولا را به عنوان استعاره ای از بمباران اتمی ژاپن در طول جنگ جهانی دوم توسط آمریکا به ریشه های خود بازگرداند. یامازاکی به داستان عمیقا احساسی خود درباره خلبان کامیکازه رسوایی کوئیچی شیکیشیما (ریونوسوکه کامیکی) و تلاش ژاپن برای بهبودی از جنگ با گودزیلا منهای صفر ادامه می دهد، جایی که گودزیلا برای به چالش کشیدن هیولای اژدها مانند گیدورا باز می گردد. تماشای نمایش در یک صفحه نمایش بزرگ بسیار چشمگیر است، اما اگر تئاتر محلی شما نمایش های بین المللی زیادی را نمایش نمی دهد، ممکن است تعجب کنید که چه زمانی می توانید. این گزارش در حوزهٔ معرفی و تریلر بازی‌ها توسط رسانهٔ معتبر Polygon منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: معرفی و تریلر (معرفی و تریلر بازی‌ها)",
+        "منبع اصلی انتشار: Polygon"
+      ],
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/09/mcdgomi_ec012.jpg",
+      "sourceId": "polygon",
+      "sourceName": "Polygon",
+      "sourceHomepage": "https://www.polygon.com/",
+      "url": "https://www.polygon.com/godzilla-minus-zero-movie-streaming-release-date-vod-netflix/",
+      "publishedAt": "2026-12-06T09:00:18+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "gaming-ed-boon-shuts-down-mortal-kombat-reboot-ru-799f5408",
+      "channel": "gaming",
+      "category": "industry",
+      "categoryFa": "استودیوها و صنعت",
+      "titleFa": "اد بون شایعات راه اندازی مجدد Mortal Kombat را خاموش می کند",
+      "titleEn": "Ed Boon Shuts Down Mortal Kombat Reboot Rumors",
+      "summaryFa": "اد بون، یکی از خالقان Mortal Kombat، شایعاتی مبنی بر اینکه قسمت بعدی از فرنچایز بازی‌های مبارزه‌ای وحشیانه، یک راه‌اندازی مجدد دیگر خواهد بود را متوقف کرد. پس از انتشار شایعاتی مبنی بر اینکه توسعه دهنده استودیو NetherRealm در نظر دارد شروع جدیدی را در اواخر هفته منتشر کند، طرفداران این سری بازی های معروف زنگ خطر را به صدا درآوردند. چیزی که در پی داشت، انبوهی از پست‌ها از سوی بازیکنانی بود که فکر می‌کردند انتظار طولانی برای یک بازی جدید Mortal Kombat ممکن است با یک تنظیم مجدد دیگر به پایان برسد. بسته به دیدگاه شما، مورتال کامبت در چند دهه پس از اولین راه‌اندازی خود شاهد چند راه‌اندازی مجدد بوده است، که جدیدترین آن‌ها مورتال کامبت 1 در سال 2023 است، اما هیچ. این گزارش در حوزهٔ صنعت گیم و استودیوها توسط رسانهٔ معتبر IGN منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: استودیوها و صنعت (صنعت گیم و استودیوها)",
+        "منبع اصلی انتشار: IGN"
+      ],
+      "image": "https://assets-prd.ignimgs.com/2026/12/06/mortal-kombat-reboot-1796536993563.png",
+      "sourceId": "ign",
+      "sourceName": "IGN",
+      "sourceHomepage": "https://www.ign.com/",
+      "url": "https://www.ign.com/articles/ed-boon-shuts-down-mortal-kombat-reboot-rumors",
+      "publishedAt": "2026-12-06T06:06:25+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "gaming-liam-neeson-s-tense-airplane-thriller-is-n-5c85ae5d",
+      "channel": "gaming",
+      "category": "releases",
+      "categoryFa": "معرفی و تریلر",
+      "titleFa": "فیلم هیجان انگیز هواپیمای تنش لیام نیسون اکنون در YouTube رایگان است",
+      "titleEn": "Liam Neeson’s Tense Airplane Thriller Is Now Free to Watch on YouTube",
+      "summaryFa": "بخشی از سنت سالانه کریسمس من این است که فهرستی از فیلم‌ها را نگه دارم که می‌توانم از آنها برای سرگرم کردن یکی از بستگان خاص برای چند ساعت در یک زمان استفاده کنم. در حالت ایده‌آل، اینها فیلم‌های اکشنی هستند که به طور ایده‌آل در جنگ جهانی دوم یا نزدیک به آن اتفاق می‌افتند، با درجه بالایی از بازی و چند تک خط خنده‌دار. اگر قهرمان داستان می‌تواند یک جنتلمن مسن‌تر بداخلاق باشد که جهنم را از بین برخی از افراد جوان‌تر بی‌ادب شکست می‌دهد، ارزش اعتبار بیشتری دارد. این گزارش در حوزهٔ معرفی و تریلر بازی‌ها توسط رسانهٔ معتبر Polygon منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: معرفی و تریلر (معرفی و تریلر بازی‌ها)",
+        "منبع اصلی انتشار: Polygon"
+      ],
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/mcdnost_ec049.jpg",
+      "sourceId": "polygon",
+      "sourceName": "Polygon",
+      "sourceHomepage": "https://www.polygon.com/",
+      "url": "https://www.polygon.com/non-stop-free-youtube/",
+      "publishedAt": "2026-12-06T05:00:18+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "gaming-overwatch-s-daddy-detective-hudson-might-b-b0216471",
+      "channel": "gaming",
+      "category": "releases",
+      "categoryFa": "معرفی و تریلر",
+      "titleFa": "هادسون، کارآگاه بابای Overwatch، ممکن است شیک‌ترین قهرمان آن باشد",
+      "titleEn": "Overwatch's Daddy Detective Hudson Might Be Its Most Stylish Hero Yet",
+      "summaryFa": "هادسون کارآگاه Omnic جدیدترین قهرمان بازی Overwatch است، که قرار است با اولین بازی در فصل 6 در 8 دسامبر، سال عرضه مجدد بازی را به پایان برساند، و به شدت از پدرش کد می گیرد. قسمت آخر، بنابراین به من گفته می شود، کاملاً تصادفی بود. این گزارش در حوزهٔ معرفی و تریلر بازی‌ها توسط رسانهٔ معتبر Polygon منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: معرفی و تریلر (معرفی و تریلر بازی‌ها)",
+        "منبع اصلی انتشار: Polygon"
+      ],
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/overwatch-hudson-1.jpg",
+      "sourceId": "polygon",
+      "sourceName": "Polygon",
+      "sourceHomepage": "https://www.polygon.com/",
+      "url": "https://www.polygon.com/overwatch-hudson-preview/",
+      "publishedAt": "2026-12-06T04:30:17+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "gaming-stardew-valley-players-are-theorizing-next-54df9245",
+      "channel": "gaming",
+      "category": "pc",
+      "categoryFa": "PC و استیم",
+      "titleFa": "بازیکنان Stardew Valley تئوری می‌کنند که به‌روزرسانی 1.7 سال آینده مسیر بی‌روح JojaMart شرکتی را گسترش خواهد داد.",
+      "titleEn": "Stardew Valley players are theorizing next year's 1.7 update will expand the soulless corporate JojaMart route",
+      "summaryFa": "خالق Stardew Valley Eric 'ConcernedApe' Barone اخیراً تصویری از فروشگاه عمومی Pierre را در توییتر منتشر کرده است که تقریباً هیچ موجودی در قفسه‌ها و زباله در سراسر طبقه وجود ندارد. گروهی از بازیکنان حضور دارند که یکی از آنها از انزجار سبز شده است. اوضاع برای پیر خوب به نظر نمی رسد. https://t.co/GcIAsp6Owj 1 دسامبر 2026، بازیکنان پیشنهاد کرده‌اند که این یک نظر در مورد بلک فرایدی نیست، بلکه در واقع اشاره‌ای درباره به‌روزرسانی 1.7 آینده است. این گزارش در حوزهٔ بازی‌های PC و استیم توسط رسانهٔ معتبر PC Gamer منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: PC و استیم (بازی‌های PC و استیم)",
+        "منبع اصلی انتشار: PC Gamer"
+      ],
+      "image": "https://cdn.mos.cms.futurecdn.net/bfKvMQgk5kkiG7Y9AHw7VY-1920-80.jpg",
+      "sourceId": "pc-gamer",
+      "sourceName": "PC Gamer",
+      "sourceHomepage": "https://www.pcgamer.com/",
+      "url": "https://www.pcgamer.com/games/life-sim/stardew-valley-players-are-theorizing-next-years-1-7-update-will-expand-the-soulless-corporate-jojamart-route/",
+      "publishedAt": "2026-12-06T02:39:00+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "gaming-all-new-sprites-in-fortnite-infinite-seaso-c071f10d",
+      "channel": "gaming",
+      "category": "releases",
+      "categoryFa": "معرفی و تریلر",
+      "titleFa": "تمام اسپرایت های جدید در فصل 1 Fortnite Infinite",
+      "titleEn": "All new sprites in Fortnite Infinite Season 1",
+      "summaryFa": "Sprites راه خود را به فصل 1 Fortnite Infinite باز کرده‌اند و به شما این امکان را می‌دهند که علاقه‌مندان منحصربه‌فردی را جمع‌آوری کنید که از مسابقه به مسابقه ادامه می‌دهند، تا زمانی که بتوانید قبل از حذف آنها را استخراج کنید. درست مانند فصل های قبلی، می توانید آنها را از صندوقچه های اطراف جزیره هنگام بازی پیدا کنید. این گزارش در حوزهٔ معرفی و تریلر بازی‌ها توسط رسانهٔ معتبر Polygon منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: معرفی و تریلر (معرفی و تریلر بازی‌ها)",
+        "منبع اصلی انتشار: Polygon"
+      ],
+      "image": "",
+      "sourceId": "polygon",
+      "sourceName": "Polygon",
+      "sourceHomepage": "https://www.polygon.com/",
+      "url": "https://www.polygon.com/fortnite-infinite-season-1-sprites-list-abilities-variants/",
+      "publishedAt": "2026-12-06T02:11:21+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "gaming-85-years-later-ingrid-bergman-s-gothic-thr-5e0aa913",
+      "channel": "gaming",
+      "category": "releases",
+      "categoryFa": "معرفی و تریلر",
+      "titleFa": "85 سال بعد، شاهکار هیجان انگیز گوتیک اینگرید برگمن در انتظار کشف در جریان است",
+      "titleEn": "85 Years Later, Ingrid Bergman’s Gothic Thriller Masterpiece Is Waiting to Be Discovered on Streaming",
+      "summaryFa": "استعاره با هویت دوگانه در طول زمان دستخوش تحولات اساسی شده است. شخصیت‌های دو هویتی که ریشه در تئاتر کلاسیک و فولکلور دارند، به‌عنوان دو نفره، دوقلو یا لباس‌های متقابل ظاهر شدند، مانند شب دوازدهم ویلیام شکسپیر و کمدی خطاها. در طول قرن نوزدهم، خود تقسیم شده به معنای نبرد بین امیال متمدن و سرکوب شده بود، با نویسندگانی مانند ادگار آلن پو و فئودور داستایوفسکی از این استنباط برای کشف گناه و تروما استفاده کردند. نظریه فروید لایه‌هایی به این ایده اضافه کرد و در نهایت ابرقهرمان‌های قرن بیستم را با زندگی‌های دوگانه (بتمن، سوپرمن) و تغییر شخصیت به دنیا آورد. این گزارش در حوزهٔ معرفی و تریلر بازی‌ها توسط رسانهٔ معتبر Polygon منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: معرفی و تریلر (معرفی و تریلر بازی‌ها)",
+        "منبع اصلی انتشار: Polygon"
+      ],
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/127721.jpg",
+      "sourceId": "polygon",
+      "sourceName": "Polygon",
+      "sourceHomepage": "https://www.polygon.com/",
+      "url": "https://www.polygon.com/jekyll-and-hyde-gothic-horror-streaming-hbo-max/",
+      "publishedAt": "2026-12-06T02:00:17+00:00",
+      "alsoReportedBy": [],
+      "featured": false
     },
     {
       "id": "gaming-jensen-huang-said-i-don-t-know-and-i-do-no-0962e5e8",
@@ -166,69 +504,6 @@ window.__VALHALLA_GAMING_NEWS__ = {
       "sourceHomepage": "https://www.pcgamer.com/",
       "url": "https://www.pcgamer.com/software/ai/jensen-huang-said-i-dont-know-and-i-do-not-recall-a-total-of-260-times-during-closed-door-testimony/",
       "publishedAt": "2026-12-06T00:14:51+00:00",
-      "alsoReportedBy": [],
-      "featured": true
-    },
-    {
-      "id": "gaming-fortnite-infinite-officially-launches-and-f9b5827d",
-      "channel": "gaming",
-      "category": "releases",
-      "categoryFa": "معرفی و تریلر",
-      "titleFa": "Fortnite Infinite به طور رسمی قوانین \"Victory Royale\" را راه اندازی و بازنویسی می کند",
-      "titleEn": "Fortnite Infinite Officially Launches and Rewrites the Rules for a 'Victory Royale'",
-      "summaryFa": "Fortnite پس از رویداد Out of Time وارد دوره جدیدی شده است. جنو شکست خورده است و جونزی در جزیره ای کاملاً جدید فرود آمده است. این رویداد زنده، که اجرای حماسی دریک را به نمایش گذاشت، فراتر از انتظارات بود و رکورد تعداد بازیکنان را برای بازی 9 ساله بتل رویال به خود اختصاص داد. اکنون زمان کشف قلمرو جدید و دستیابی به پیروزی فرا رسیده است، زیرا ریسک ها به تازگی بالاتر رفته است. این گزارش در حوزهٔ معرفی و تریلر بازی‌ها توسط رسانهٔ معتبر Polygon منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: معرفی و تریلر (معرفی و تریلر بازی‌ها)",
-        "منبع اصلی انتشار: Polygon"
-      ],
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/fortnite-infinite-protagonists.jpg",
-      "sourceId": "polygon",
-      "sourceName": "Polygon",
-      "sourceHomepage": "https://www.polygon.com/",
-      "url": "https://www.polygon.com/fortnite-infinite-gameplay-changes-victory-royale/",
-      "publishedAt": "2026-12-05T23:06:46+00:00",
-      "alsoReportedBy": [],
-      "featured": true
-    },
-    {
-      "id": "gaming-gta-6-s-soundtrack-falls-short-in-one-majo-1fd53038",
-      "channel": "gaming",
-      "category": "releases",
-      "categoryFa": "معرفی و تریلر",
-      "titleFa": "موسیقی متن GTA 6 در یک راه اصلی کوتاه می شود",
-      "titleEn": "GTA 6’s Soundtrack Falls Short in One Major Way",
-      "summaryFa": "Grand Theft Auto 6 چیزی است که به نظر من بهترین بازی تمام دوران است. این یک دستاورد بزرگ با توجه زیادی به جزئیات است که می‌توانم ماه‌ها از عمرم را صرف کاوش در هر گوشه از لئونیدا کنم - و احتمالاً خواهم گذاشت. من می‌خواهم هر رازی را که در Vice City و مناطق اطراف آن وجود دارد، کشف کنم، درست مانند کاری که با San Andreas در GTA 5 انجام دادم. توانایی گوش دادن به رادیو درون بازی از طریق هدفون فوق العاده است و این نوع کاوش را لذت بخش تر می کند. این گزارش در حوزهٔ معرفی و تریلر بازی‌ها توسط رسانهٔ معتبر Polygon منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: معرفی و تریلر (معرفی و تریلر بازی‌ها)",
-        "منبع اصلی انتشار: Polygon"
-      ],
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta-6-soundtrack-falls-short-header.jpg",
-      "sourceId": "polygon",
-      "sourceName": "Polygon",
-      "sourceHomepage": "https://www.polygon.com/",
-      "url": "https://www.polygon.com/gta-6-soundtrack-falls-short-one-major-way/",
-      "publishedAt": "2026-12-05T23:01:18+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "gaming-the-boys-prequel-vought-rising-officially-f874c2fb",
-      "channel": "gaming",
-      "category": "releases",
-      "categoryFa": "معرفی و تریلر",
-      "titleFa": "تاریخ انتشار رسمی The Boys Prequel Vought Rising در اوایل سال 2027 تعیین شد",
-      "titleEn": "The Boys Prequel Vought Rising Officially Sets Early 2027 Release Date",
-      "summaryFa": "دیگر نیازی نیست که منتظر Vought Rising باشیم، زیرا Prime Video امروز عصر تاریخ انتشار آن را در CCXP برزیل فاش کرد. تریلر جدیدی از این سریال نیز منتشر شد که بهترین نگاه ما را به این پیش‌درآمد The Boys می‌دهد. این گزارش در حوزهٔ معرفی و تریلر بازی‌ها توسط رسانهٔ معتبر Polygon منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: معرفی و تریلر (معرفی و تریلر بازی‌ها)",
-        "منبع اصلی انتشار: Polygon"
-      ],
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/05/vought-rising-1.jpg",
-      "sourceId": "polygon",
-      "sourceName": "Polygon",
-      "sourceHomepage": "https://www.polygon.com/",
-      "url": "https://www.polygon.com/the-boys-spinoff-vought-rising-officially-sets-early-2027-release-date-on-prime-video/",
-      "publishedAt": "2026-12-05T22:42:12+00:00",
       "alsoReportedBy": [],
       "featured": false
     },
@@ -275,27 +550,6 @@ window.__VALHALLA_GAMING_NEWS__ = {
       "featured": false
     },
     {
-      "id": "gaming-fortnite-officially-beats-all-time-player-32c96150",
-      "channel": "gaming",
-      "category": "releases",
-      "categoryFa": "معرفی و تریلر",
-      "titleFa": "Fortnite رسماً با رویداد Drake Live پیک همه زمان‌ها را شکست داد",
-      "titleEn": "Fortnite Officially Beats All-Time Player Peak with Drake Live Event",
-      "summaryFa": "شانس یافتن نشانه دسترسی به فروشگاه دزدان دریایی در Fortnite در آخرین Treasure Hours فصل جاری بازی بیشتر از همیشه بود. بنابراین، تعجبی نداشت که میلیون ها بازیکن به سمت نبرد رویال هجوم بردند تا شانس خود را برای آخرین بار امتحان کنند. در واقع، 18 میلیون بازیکن در روز شنبه 5 دسامبر به Fortnite هجوم آوردند و رکورد قبلی بازی را که 14.3 میلیون بازیکن بود، شکستند. این گزارش در حوزهٔ معرفی و تریلر بازی‌ها توسط رسانهٔ معتبر Polygon منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: معرفی و تریلر (معرفی و تریلر بازی‌ها)",
-        "منبع اصلی انتشار: Polygon"
-      ],
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/fortnite-mega-chest-drake.jpg",
-      "sourceId": "polygon",
-      "sourceName": "Polygon",
-      "sourceHomepage": "https://www.polygon.com/",
-      "url": "https://www.polygon.com/fortnite-all-time-player-peak-chapter-7-finale-drake-event/",
-      "publishedAt": "2026-12-05T21:54:54+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
       "id": "gaming-thief-the-tarnished-mirror-co-director-say-0aa67e34",
       "channel": "gaming",
       "category": "releases",
@@ -317,27 +571,6 @@ window.__VALHALLA_GAMING_NEWS__ = {
       "featured": false
     },
     {
-      "id": "gaming-hunger-games-sunrise-on-the-reaping-releas-17db5333",
-      "channel": "gaming",
-      "category": "releases",
-      "categoryFa": "معرفی و تریلر",
-      "titleFa": "Hunger Games: Sunrise در تاریخ انتشار The Reaping: پخش جریانی، VOD و پیش بینی های بلو-ری",
-      "titleEn": "Hunger Games: Sunrise on The Reaping Release Date: Streaming, VOD and Blu-ray Predictions",
-      "summaryFa": "The Hunger Games: Sunrise on the Reaping آخر هفته قبل از عید شکرگزاری در سینماها اکران شد. در حالی که بسیاری انتظار عملکرد مناسب باکس آفیس را داشتند، فراتر از انتظارات بود. از زمان نگارش این مقاله، این فیلم در گیشه اواخر پاییز تسلط پیدا کرده است و درست خارج از 10 فیلم برتر سال قرار گرفته است. Sunrise on the Reaping پیش درآمدی بر فرانچایز اصلی به رهبری جنیفر لارنس و دنباله‌ای بر The Ballad of Songbirds & Snakes است. این گزارش در حوزهٔ معرفی و تریلر بازی‌ها توسط رسانهٔ معتبر Polygon منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: معرفی و تریلر (معرفی و تریلر بازی‌ها)",
-        "منبع اصلی انتشار: Polygon"
-      ],
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/11/solstice_unit_250903_00331rc.jpg",
-      "sourceId": "polygon",
-      "sourceName": "Polygon",
-      "sourceHomepage": "https://www.polygon.com/",
-      "url": "https://www.polygon.com/hunger-games-sunrise-on-reaping-streaming-release-vod/",
-      "publishedAt": "2026-12-05T21:00:18+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
       "id": "gaming-thief-remastered-made-surgical-qol-changes-6aa6bf45",
       "channel": "gaming",
       "category": "releases",
@@ -355,27 +588,6 @@ window.__VALHALLA_GAMING_NEWS__ = {
       "sourceHomepage": "https://www.pcgamer.com/",
       "url": "https://www.pcgamer.com/games/sim/thief-remastered-made-surgical-qol-changes-to-its-most-controversial-levels-but-the-devs-thought-layout-changes-would-have-crossed-the-line/",
       "publishedAt": "2026-12-05T20:46:28+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "gaming-game-of-thrones-officially-returns-in-2029-6985fd3e",
-      "channel": "gaming",
-      "category": "releases",
-      "categoryFa": "معرفی و تریلر",
-      "titleFa": "بازی تاج و تخت به طور رسمی در سال 2029 با فتح Aegon باز می گردد",
-      "titleEn": "Game of Thrones Officially Returns in 2029 With Aegon's Conquest",
-      "summaryFa": "ده سال پس از پایان سریال فانتزی، سریال Game of Thrones شبکه HBO رسما به سینماها می آید. کمپانی برادران وارنر تایید کرده است که اولین فیلم داستانی مجموعه ساخته جورج آر آر مارتین، بازی تاج و تخت: تسخیر اگون، در بهار 2029 به سینماها خواهد آمد. این گزارش در حوزهٔ معرفی و تریلر بازی‌ها توسط رسانهٔ معتبر Polygon منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: معرفی و تریلر (معرفی و تریلر بازی‌ها)",
-        "منبع اصلی انتشار: Polygon"
-      ],
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/16131305/Game_of_Thrones_S08E01_dragon.jpg",
-      "sourceId": "polygon",
-      "sourceName": "Polygon",
-      "sourceHomepage": "https://www.polygon.com/",
-      "url": "https://www.polygon.com/game-of-thrones-aegons-conquest-movie-release-date-2029/",
-      "publishedAt": "2026-12-05T20:17:18+00:00",
       "alsoReportedBy": [],
       "featured": false
     },
@@ -422,48 +634,6 @@ window.__VALHALLA_GAMING_NEWS__ = {
       "featured": false
     },
     {
-      "id": "gaming-prime-video-s-spider-noir-replacement-will-5355b77d",
-      "channel": "gaming",
-      "category": "console",
-      "categoryFa": "کنسول و انحصاری‌ها",
-      "titleFa": "جایگزین Spider-Noir در Prime Video رسماً یک حماسه جنجالی مرد عنکبوتی را تطبیق خواهد داد.",
-      "titleEn": "Prime Video's Spider-Noir Replacement Will Officially Adapt a Controversial Spider-Man Saga",
-      "summaryFa": "علیرغم بررسی های مثبت، آمازون ام جی ام اوایل سال جاری سریال Spider-Noir Prime Video به رهبری Nic Cage را لغو کرد. با این حال، در آن زمان، Deadline گزارش داد که آمازون و سونی - که حقوق صفحه نمایش شخصیت‌های مرد عنکبوتی را در اختیار دارد - هنوز در حال ایده‌پردازی و توسعه پروژه‌های Spider-verse هستند. حالا، ما می دانیم که کدام یک روی عرشه بعدی است. این گزارش در حوزهٔ کنسول‌ها و عناوین انحصاری توسط رسانهٔ معتبر Polygon منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: کنسول و انحصاری‌ها (کنسول‌ها و عناوین انحصاری)",
-        "منبع اصلی انتشار: Polygon"
-      ],
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/02/nore_still_4.jpg",
-      "sourceId": "polygon",
-      "sourceName": "Polygon",
-      "sourceHomepage": "https://www.polygon.com/",
-      "url": "https://www.polygon.com/spider-man-clone-saga-amazon-prime-video-tv-show/",
-      "publishedAt": "2026-12-05T19:17:19+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "gaming-netflix-s-5-part-crime-thriller-series-is-20e8ba58",
-      "channel": "gaming",
-      "category": "releases",
-      "categoryFa": "معرفی و تریلر",
-      "titleFa": "سریال جنایی تریلر 5 قسمتی نتفلیکس بسیار خوب است، حتی ضعیف ترین قسمت آن یک شاهکار است",
-      "titleEn": "Netflix's 5-Part Crime Thriller Series Is So Good, Even Its Weakest Episode Is a Masterpiece",
-      "summaryFa": "حتی بهترین برنامه های تلویزیونی قسمت ها و داستان های ضعیف خود را دارند. من عاشق سوپرانوها هستم، اما اعتراف می‌کنم که برخی از داستان‌ها می‌توانند کمی بیشتر از بقیه طول بکشند (مثلاً هر چیزی که با کارملا و آن شخصیت واعظ غیرقابل تحمل است). برای The Wire، اگرچه به طور کلی باورنکردنی است، تقریباً تمام فصل 2 یک کشش است. این گزارش در حوزهٔ معرفی و تریلر بازی‌ها توسط رسانهٔ معتبر Polygon منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: معرفی و تریلر (معرفی و تریلر بازی‌ها)",
-        "منبع اصلی انتشار: Polygon"
-      ],
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/tcdbrba_ec043.jpg",
-      "sourceId": "polygon",
-      "sourceName": "Polygon",
-      "sourceHomepage": "https://www.polygon.com/",
-      "url": "https://www.polygon.com/even-the-worst-episode-of-breaking-bad-was-still-a-masterpiece/",
-      "publishedAt": "2026-12-05T19:00:18+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
       "id": "gaming-meet-leonida-man-the-worst-thing-to-happen-23607312",
       "channel": "gaming",
       "category": "releases",
@@ -481,27 +651,6 @@ window.__VALHALLA_GAMING_NEWS__ = {
       "sourceHomepage": "https://www.gamespot.com/",
       "url": "https://www.gamespot.com/articles/meet-leonida-man-the-worst-thing-to-happen-to-gta-6/",
       "publishedAt": "2026-12-05T19:00:00+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "gaming-7-sports-video-games-with-perfect-chill-vi-c1c51342",
-      "channel": "gaming",
-      "category": "console",
-      "categoryFa": "کنسول و انحصاری‌ها",
-      "titleFa": "7 بازی ویدیویی ورزشی با پرفکت Chill Vibes",
-      "titleEn": "7 Sports Video Games With Perfect Chill Vibes",
-      "summaryFa": "بازی‌های ویدیویی دنج تجربه‌های متنوعی را ارائه می‌دهند که همگی با حالات ملایمی همراه هستند که شما را به آرامش تشویق می‌کنند. برای برخی از بازیکنان، بخش بزرگی از جذابیت این است که یک بازی دنج مناسب تقریباً تا آنجایی است که می‌توانید از چیزی پرتنش مانند Grand Theft Auto 6 یا Call of Duty: Modern Warfare 4 به دست آورید. هر بازی به توپ یا تفنگ نیاز ندارد. این گزارش در حوزهٔ کنسول‌ها و عناوین انحصاری توسط رسانهٔ معتبر Polygon منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: کنسول و انحصاری‌ها (کنسول‌ها و عناوین انحصاری)",
-        "منبع اصلی انتشار: Polygon"
-      ],
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/9412515/wall4big.png",
-      "sourceId": "polygon",
-      "sourceName": "Polygon",
-      "sourceHomepage": "https://www.polygon.com/",
-      "url": "https://www.polygon.com/best-cozy-sports-games/",
-      "publishedAt": "2026-12-05T18:50:38+00:00",
       "alsoReportedBy": [],
       "featured": false
     },
@@ -565,153 +714,6 @@ window.__VALHALLA_GAMING_NEWS__ = {
       "sourceHomepage": "https://www.pcgamer.com/",
       "url": "https://www.pcgamer.com/games/sim/deus-ex-invisible-war-devs-had-to-sacrifice-huge-gigantic-levels-just-like-the-first-games-when-they-realised-how-limited-console-tech-was/",
       "publishedAt": "2026-12-05T18:00:00+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "gaming-the-regreening-now-available-ece56af6",
-      "channel": "gaming",
-      "category": "pc",
-      "categoryFa": "PC و استیم",
-      "titleFa": "Regreening اکنون در دسترس است",
-      "titleEn": "The Regreening now available",
-      "summaryFa": "بازی ماجراجویی Restoration Cozy Regreening اکنون دو روز آینده برای رایانه شخصی از طریق Steam در دسترس است. این گزارش در حوزهٔ بازی‌های PC و استیم توسط رسانهٔ معتبر Gematsu منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: PC و استیم (بازی‌های PC و استیم)",
-        "منبع اصلی انتشار: Gematsu"
-      ],
-      "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Regreening-Launch_12-05-26.jpg",
-      "sourceId": "gematsu",
-      "sourceName": "Gematsu",
-      "sourceHomepage": "https://www.gematsu.com/",
-      "url": "https://www.gematsu.com/2026/12/the-regreening-now-available",
-      "publishedAt": "2026-12-05T17:35:01+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "gaming-tiny-glade-inspired-cozy-building-games-ar-1bcf3817",
-      "channel": "gaming",
-      "category": "releases",
-      "categoryFa": "معرفی و تریلر",
-      "titleFa": "بازی‌های ساختمانی دنج با الهام از Tiny Glade در حال افزایش هستند، با قضاوت در مورد میان وعده سالم امسال",
-      "titleEn": "Tiny Glade-inspired cozy building games are on the rise, judging by this year's Wholesome Snack",
-      "summaryFa": "شرکت Wholesome Games یکی دیگر از ویترین‌های اندازه «میان‌وعده» خود را امروز معرفی کرد که شامل 28 بازی دنج با راه‌اندازی‌ها، به‌روزرسانی‌ها و دموهای آتی است. ویترین انتخاب شده راه خوبی برای کاهش سر و صدای فزاینده در گوشه بازی دنج است (من فکر می کنم ما در دوران گرم طلایی هستیم) تا بفهمیم واقعاً چه چیزی ارزش توجه کردن را دارد. شما می‌توانید فهرست خود Wholesome Games را از هر بازی در Wholesome Snack برای خلاصه بررسی کنید، اما من ترجیح می‌دهم کمی درباره آنچه در مورد روندهای بازی‌های راحت می‌گوید، توضیحی بدهم. گیمرهای دنج هنوز هم شبیه سازی را دوست دارند - سیم کارت کار، سیم کارت زندگی، سیم کارت مزرعه، سیم کارت فروشگاهی و غیره - که جای تعجب نیست. این گزارش در حوزهٔ معرفی و تریلر بازی‌ها توسط رسانهٔ معتبر PC Gamer منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: معرفی و تریلر (معرفی و تریلر بازی‌ها)",
-        "منبع اصلی انتشار: PC Gamer"
-      ],
-      "image": "https://cdn.mos.cms.futurecdn.net/rBmEVvxqf6vrroNAQ6daXc-1920-80.jpg",
-      "sourceId": "pc-gamer",
-      "sourceName": "PC Gamer",
-      "sourceHomepage": "https://www.pcgamer.com/",
-      "url": "https://www.pcgamer.com/games/life-sim/tiny-glade-inspired-cozy-building-games-are-on-the-rise-judging-by-this-years-wholesome-snack/",
-      "publishedAt": "2026-12-05T17:35:00+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "gaming-cozy-mermaid-adventure-game-merky-bay-anno-476cbe41",
-      "channel": "gaming",
-      "category": "releases",
-      "categoryFa": "معرفی و تریلر",
-      "titleFa": "بازی ماجراجویی Cozy mermaid Merky Bay برای PC معرفی شد",
-      "titleEn": "Cozy mermaid adventure game Merky Bay announced for PC",
-      "summaryFa": "Alientrap، توسعه دهنده Wytchwood، بازی Merky Bay، یک بازی ماجراجویی دنج پری دریایی را برای رایانه شخصی معرفی کرد. این گزارش در حوزهٔ معرفی و تریلر بازی‌ها توسط رسانهٔ معتبر Gematsu منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: معرفی و تریلر (معرفی و تریلر بازی‌ها)",
-        "منبع اصلی انتشار: Gematsu"
-      ],
-      "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Merky-Bay-Ann_12-05-26.jpg",
-      "sourceId": "gematsu",
-      "sourceName": "Gematsu",
-      "sourceHomepage": "https://www.gematsu.com/",
-      "url": "https://www.gematsu.com/2026/12/cozy-mermaid-adventure-game-merky-bay-announced-for-pc",
-      "publishedAt": "2026-12-05T17:28:35+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "gaming-everbloom-adds-ps5-xbox-series-versions-53f713b4",
-      "channel": "gaming",
-      "category": "console",
-      "categoryFa": "کنسول و انحصاری‌ها",
-      "titleFa": "Everbloom نسخه های PS5، Xbox Series را اضافه می کند",
-      "titleEn": "Everbloom adds PS5, Xbox Series versions",
-      "summaryFa": "بازی شبیه سازی کشاورزی اجتماعی دنج Everbloom برای پلی استیشن 5 و سری ایکس باکس در کنار …. این گزارش در حوزهٔ کنسول‌ها و عناوین انحصاری توسط رسانهٔ معتبر Gematsu منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: کنسول و انحصاری‌ها (کنسول‌ها و عناوین انحصاری)",
-        "منبع اصلی انتشار: Gematsu"
-      ],
-      "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Everbloom_12-05-26.jpg",
-      "sourceId": "gematsu",
-      "sourceName": "Gematsu",
-      "sourceHomepage": "https://www.gematsu.com/",
-      "url": "https://www.gematsu.com/2026/12/everbloom-adds-ps5-xbox-series-versions",
-      "publishedAt": "2026-12-05T17:27:49+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "gaming-kitaria-fables-2-launches-april-22-2027-a0d02dfa",
-      "channel": "gaming",
-      "category": "console",
-      "categoryFa": "کنسول و انحصاری‌ها",
-      "titleFa": "Kitaria Fables 2 در 22 آوریل 2027 عرضه می شود",
-      "titleEn": "Kitaria Fables 2 launches April 22, 2027",
-      "summaryFa": "دنباله بازی اکشن RPG Kitaria Fables 2 برای پلی استیشن 5، سری ایکس باکس، سوییچ 2 و …. این گزارش در حوزهٔ کنسول‌ها و عناوین انحصاری توسط رسانهٔ معتبر Gematsu منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: کنسول و انحصاری‌ها (کنسول‌ها و عناوین انحصاری)",
-        "منبع اصلی انتشار: Gematsu"
-      ],
-      "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Kitaria-2-Date_12-05-26.jpg",
-      "sourceId": "gematsu",
-      "sourceName": "Gematsu",
-      "sourceHomepage": "https://www.gematsu.com/",
-      "url": "https://www.gematsu.com/2026/12/kitaria-fables-2-launches-april-22-2027",
-      "publishedAt": "2026-12-05T17:20:12+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "gaming-incremental-city-builder-forager-kingdoms-bcbaf0e0",
-      "channel": "gaming",
-      "category": "releases",
-      "categoryFa": "معرفی و تریلر",
-      "titleFa": "سازنده شهر افزایشی Forager: Kingdoms برای رایانه شخصی معرفی شد",
-      "titleEn": "Incremental city builder Forager: Kingdoms announced for PC",
-      "summaryFa": "ناشر HopFrog و توسعه‌دهنده Pataleo Games اعلام کرده‌اند که Forager: Kingdoms، مجموعه‌ای از شهرسازان افزایشی…. این گزارش در حوزهٔ معرفی و تریلر بازی‌ها توسط رسانهٔ معتبر Gematsu منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: معرفی و تریلر (معرفی و تریلر بازی‌ها)",
-        "منبع اصلی انتشار: Gematsu"
-      ],
-      "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Forager-Kingdoms-Ann_12-05-26.jpg",
-      "sourceId": "gematsu",
-      "sourceName": "Gematsu",
-      "sourceHomepage": "https://www.gematsu.com/",
-      "url": "https://www.gematsu.com/2026/12/incremental-city-builder-forager-kingdoms-announced-for-pc",
-      "publishedAt": "2026-12-05T17:10:16+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "gaming-yokai-inn-restoration-game-mononoke-inn-an-3475f33b",
-      "channel": "gaming",
-      "category": "releases",
-      "categoryFa": "معرفی و تریلر",
-      "titleFa": "بازی بازسازی Yokai Inn Mononoke Inn برای کامپیوتر معرفی شد",
-      "titleEn": "Yokai inn restoration game Mononoke Inn announced for PC",
-      "summaryFa": "ناشر No More Robots و توسعه‌دهنده آزمایشگاه موشک کوچک Teenage Astronauts اعلام کرده‌اند Mononoke Inn،…. این گزارش در حوزهٔ معرفی و تریلر بازی‌ها توسط رسانهٔ معتبر Gematsu منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: معرفی و تریلر (معرفی و تریلر بازی‌ها)",
-        "منبع اصلی انتشار: Gematsu"
-      ],
-      "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Mononoke-Inn_2026_12-05-26_006.jpg",
-      "sourceId": "gematsu",
-      "sourceName": "Gematsu",
-      "sourceHomepage": "https://www.gematsu.com/",
-      "url": "https://www.gematsu.com/2026/12/yokai-inn-restoration-game-mononoke-inn-announced-for-pc",
-      "publishedAt": "2026-12-05T17:03:57+00:00",
       "alsoReportedBy": [],
       "featured": false
     }
