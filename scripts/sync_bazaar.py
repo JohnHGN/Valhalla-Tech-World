@@ -458,6 +458,141 @@ CATALOG_PRODUCTS: list[dict[str, Any]] = [
           ["دوربین", "200MP + 50MP Ultrawide + Dual Telephoto"],
           ["هوش مصنوعی", "Galaxy AI · ۷ سال آپدیت اندروید"]
         ]
+    },
+    {
+        "id": "rtx-5070-12gb",
+        "titleFa": "کارت گرافیک انویدیا GeForce RTX 5070 12GB",
+        "titleEn": "NVIDIA GeForce RTX 5070 12GB GDDR7",
+        "category": "hardware",
+        "categoryFa": "گرافیک و قطعات PC",
+        "brand": "NVIDIA",
+        "salesScore": 93,
+        "usdPrice": 599,
+        "aedPrice": 2399,
+        "query": "RTX 5070 12GB",
+        "amazonAsinQuery": "RTX+5070+12GB",
+        "mustContainAny": [["5070"]],
+        "excludeWords": ["ti", "لپ تاپ", "laptop", "notebook", "strix", "tuf gaming a"],
+        "summaryFa": "کارت گرافیک خوش‌قیمت نسل Blackwell با ۱۲ گیگابایت حافظه GDDR7 و پشتیبانی کامل از DLSS 4 و Multi Frame Generation برای بازی‌های 1440p.",
+        "specs": [
+          ["حافظه ویدیویی", "12GB GDDR7 · 192-bit"],
+          ["فناوری تصویر", "DLSS 4 · Reflex 2"],
+          ["خروجی تصویر", "3x DisplayPort 2.1b · HDMI 2.1b"],
+          ["پیشنهاد پاور", "650W ATX 3.1"]
+        ]
+    },
+    {
+        "id": "ryzen-9-9950x",
+        "titleFa": "پردازنده پرچمدار ای‌ام‌دی Ryzen 9 9950X AM5",
+        "titleEn": "AMD Ryzen 9 9950X 16-Core Workstation CPU",
+        "category": "hardware",
+        "categoryFa": "گرافیک و قطعات PC",
+        "brand": "AMD",
+        "salesScore": 90,
+        "usdPrice": 649,
+        "aedPrice": 2499,
+        "query": "AMD Ryzen 9 9950X",
+        "amazonAsinQuery": "Ryzen+9+9950X",
+        "mustContainAny": [["9950x"]],
+        "excludeWords": ["9950x3d", "مادربرد", "motherboard", "کیس", "اسمبل", "لپ تاپ"],
+        "summaryFa": "قدرتمندترین پردازنده ۱۶ هسته‌ای دسکتاپ AMD روی معماری Zen 5 با ۳۲ رشته پردازشی و بوست 5.7GHz برای رندرینگ، هوش مصنوعی و کدنویسی سنگین.",
+        "specs": [
+          ["هسته / رشته", "16 Cores / 32 Threads (Zen 5)"],
+          ["حافظه کش", "80MB Total Cache"],
+          ["فرکانس بوست", "Up to 5.7 GHz"],
+          ["سوکت و رم", "AM5 · DDR5 + PCIe 5.0"]
+        ]
+    },
+    {
+        "id": "sony-wh-1000xm5",
+        "titleFa": "هدفون پرچمدار نویزکنسلینگ سونی WH-1000XM5",
+        "titleEn": "Sony WH-1000XM5 Wireless Noise Canceling Headphones",
+        "category": "peripherals",
+        "categoryFa": "مانیتور و تجهیزات",
+        "brand": "Sony",
+        "salesScore": 96,
+        "usdPrice": 299,
+        "aedPrice": 1149,
+        "query": "Sony WH-1000XM5",
+        "amazonAsinQuery": "Sony+WH-1000XM5",
+        "mustContainAny": [["1000xm5"], ["wh-1000xm5"]],
+        "excludeWords": ["پد گوش", "گلس", "کیف خالی", "کابل", "xm4", "xm6", "wf-"],
+        "isAccessory": True,
+        "summaryFa": "بهترین هدفون روگوشی حذف نویز دنیا با ۸ میکروفون هوشمند، صدای Hi-Res LDAC، اتصال هم‌زمان به ۲ دستگاه و ۳۰ ساعت شارژدهی باتری.",
+        "specs": [
+          ["حذف نویز (ANC)", "پردازنده دوگانه V1 + QN1 با ۸ میکروفون"],
+          ["کدک صدا", "LDAC · Hi-Res Audio Wireless · DSEE Extreme"],
+          ["باتری و شارژ", "تا ۳۰ ساعت + شارژ سریع USB-C PD"],
+          ["وزن", "۲۵۰ گرم فوق‌راحت"]
+        ]
+    },
+    {
+        "id": "apple-airpods-pro-2",
+        "titleFa": "ایرفون بی‌سیم اپل AirPods Pro 2 (نسخه USB-C)",
+        "titleEn": "Apple AirPods Pro 2nd Gen MagSafe USB-C",
+        "category": "peripherals",
+        "categoryFa": "مانیتور و تجهیزات",
+        "brand": "Apple",
+        "salesScore": 98,
+        "usdPrice": 249,
+        "aedPrice": 949,
+        "minMult": 0.65,
+        "query": "AirPods Pro 2nd Gen",
+        "amazonAsinQuery": "AirPods+Pro+2+USB-C",
+        "mustContainAny": [["airpods", "pro", "2"], ["ایرپاد پرو 2"], ["ایرپاد پرو ۲"]],
+        "excludeWords": ["طرح", "های کپی", "کپی", "سوپرکپی", "چینی", "کلون", "قاب", "کاور", "airpods 3", "airpods 4", "pro 3"],
+        "isAccessory": True,
+        "summaryFa": "پرفروش‌ترین ایرفون پرچمدار اپل با تراشه H2، نویزکنسلینگ دو برابری، کیس شارژ MagSafe USB-C مقاوم در برابر گردوغبار و رطوبت (IP54).",
+        "specs": [
+          ["تراشه صوتی", "Apple H2 + Adaptive Audio"],
+          ["کیس شارژ", "MagSafe USB-C + بلندگوی Find My"],
+          ["مقاومت", "IP54 ضد آب، عرق و گردوغبار"],
+          ["باتری", "تا ۶ ساعت گوش دادن + ۳۰ ساعت با کیس"]
+        ]
+    },
+    {
+        "id": "asus-rog-ally-x",
+        "titleFa": "کنسول دستی گیمینگ ایسوس ROG Ally X (24GB / 1TB)",
+        "titleEn": "ASUS ROG Ally X 1TB Ryzen Z1 Extreme 24GB",
+        "category": "console",
+        "categoryFa": "کنسول و گیمینگ",
+        "brand": "ASUS",
+        "salesScore": 87,
+        "usdPrice": 799,
+        "aedPrice": 3199,
+        "query": "ASUS ROG Ally X",
+        "amazonAsinQuery": "ASUS+ROG+Ally+X",
+        "mustContainAny": [["rog", "ally", "x"], ["ally", "x", "1tb"], ["ally x"]],
+        "excludeWords": ["گلس", "کیف", "کاور", "استند", "داک"],
+        "summaryFa": "قوی‌ترین کنسول دستی ویندوزی با پردازنده Ryzen Z1 Extreme، ۲۴ گیگابایت رم LPDDR5X-7500، ۱ ترابایت SSD و باتری عظیم ۸۰ وات‌ساعتی.",
+        "specs": [
+          ["پردازنده و گرافیک", "AMD Ryzen Z1 Extreme · RDNA 3"],
+          ["رم و حافظه", "24GB LPDDR5X · 1TB M.2 2280"],
+          ["نمایشگر", "7\" FHD 120Hz VRR FreeSync"],
+          ["باتری و پورت", "80Wh · دو پورت USB4 / Type-C"]
+        ]
+    },
+    {
+        "id": "meta-quest-3",
+        "titleFa": "هدست واقعیت مجازی و ترکیبی Meta Quest 3 512GB",
+        "titleEn": "Meta Quest 3 512GB Mixed Reality Headset",
+        "category": "console",
+        "categoryFa": "کنسول و گیمینگ",
+        "brand": "Meta",
+        "salesScore": 89,
+        "usdPrice": 499,
+        "aedPrice": 1999,
+        "query": "Meta Quest 3 512GB",
+        "amazonAsinQuery": "Meta+Quest+3+512GB",
+        "mustContainAny": [["quest", "3"], ["کوئست", "3"]],
+        "excludeWords": ["3s", "quest 2", "بند", "کیف", "کاور", "کابل", "دسته تکی", "لنز"],
+        "summaryFa": "محبوب‌ترین هدست واقعیت ترکیبی دنیا با لنزهای باریک Pancake، تصویر تمام‌رنگی Passthrough 4K+، پردازنده Snapdragon XR2 Gen 2 و ۵۱۲ گیگابایت حافظه.",
+        "specs": [
+          ["تراشه", "Snapdragon XR2 Gen 2 · 8GB RAM"],
+          ["نمایشگر و لنز", "4K+ Infinite Display (2064x2208/eye) Pancake"],
+          ["فضای ذخیره‌سازی", "512GB داخلی (پشتیبانی PC VR بی‌پایان)"],
+          ["کنترلر", "Touch Plus بدون حلقه + ردیابی دست"]
+        ]
     }
 ]
 
@@ -606,7 +741,7 @@ def _title_matches_prod(title_or_combo: str, prod: dict[str, Any]) -> bool:
     if any(ex and ex in norm for ex in excludes):
         return False
 
-    always_bad = ("استوک", "کارکرده", "used", "open box", "های کپی", "طرح اصلی", "کلون", "بدون کارتن", "با مهلت تست")
+    always_bad = ("استوک", "کارکرده", "used", "open box", "های کپی", "طرح اصلی", "طرح ", "سوپرکپی", "کلون", "بدون کارتن", "با مهلت تست")
     if any(b in norm for b in always_bad):
         return False
     if not prod.get("isAccessory") and any(_normalize_match_text(b) in norm for b in BAD_MATCH_ACCESSORY_WORDS + ("اکسسوری",)):
@@ -684,7 +819,7 @@ def fetch_torob_live_product(
     if not results:
         return None
 
-    min_floor_mult = 0.62 if prod.get("category") in {"console", "laptop", "mobile"} else 0.50
+    min_floor_mult = float(prod.get("minMult") or (0.62 if prod.get("category") in {"console", "laptop", "mobile"} else 0.50))
     min_realistic_toman = int(prod["usdPrice"] * usd_to_toman * min_floor_mult)
     max_realistic_toman = int(prod["usdPrice"] * usd_to_toman * 3.15)
 
@@ -781,7 +916,7 @@ def fetch_torob_live_product(
 def _match_store_candidate(title: str, price_toman: int, prod: dict[str, Any], usd_to_toman: int) -> bool:
     if not _title_matches_prod(title, prod):
         return False
-    min_floor_mult = 0.62 if prod.get("category") in {"console", "laptop", "mobile"} else 0.45
+    min_floor_mult = float(prod.get("minMult") or (0.62 if prod.get("category") in {"console", "laptop", "mobile"} else 0.45))
     min_p = int(prod["usdPrice"] * usd_to_toman * min_floor_mult)
     max_p = int(prod["usdPrice"] * usd_to_toman * 3.15)
     return min_p <= price_toman <= max_p
@@ -800,6 +935,7 @@ def fetch_exo_direct_offer(prod: dict[str, Any], usd_to_toman: int) -> dict[str,
         ml = re.search(r'href="(https://exo\.ir/product/[^"]+)"', blk)
         mt = re.search(r'title="([^"]+)"', blk)
         mp = re.search(r'([0-9۰-۹,،]{6,15})\s*تومان', blk)
+        mi = re.search(r'(?:data-src|src)="(https://exo\.ir/image/[^"]+)"', blk)
         if not (ml and mp):
             continue
         raw_p = mp.group(1).replace(",", "").replace("،", "")
@@ -817,6 +953,7 @@ def fetch_exo_direct_offer(prod: dict[str, Any], usd_to_toman: int) -> dict[str,
             "warranty": title[:62] + " · گارانتی اصالت",
             "inStock": True,
             "url": ml.group(1),
+            "_image_url": mi.group(1) if mi else "",
         })
     if not matches:
         return None
@@ -854,12 +991,15 @@ def fetch_technolife_direct_offer(prod: dict[str, Any], usd_to_toman: int) -> di
                 code = str(it.get("code") or "").replace("TLP-", "").strip()
                 slug = re.sub(r"\s+", "-", title)[:58]
                 url = f"https://www.technolife.ir/product-{code}/{urllib.parse.quote(slug)}" if code else u
+                raw_img = str(it.get("image") or "").strip()
+                img_u = raw_img if raw_img.startswith("http") else (f"https://www.technolife.ir{raw_img}" if raw_img else "")
                 matches.append({
                     "storeName": "تکنولایف",
                     "priceToman": price_val,
                     "warranty": title[:62] + " · گارانتی رسمی",
                     "inStock": True,
                     "url": url,
+                    "_image_url": img_u,
                 })
     if not matches:
         return None
@@ -1206,13 +1346,16 @@ def main() -> None:
                 cached_urls_by_shop[sname] = u
 
         # Live fetch directly from Technolife + ExoGame (real store prices & direct product URLs)
+        fallback_img_url = ""
         tl_offer = fetch_technolife_direct_offer(prod, fx["usdToToman"])
         if tl_offer:
+            fallback_img_url = tl_offer.pop("_image_url", "") or fallback_img_url
             tl_offer["storeName"] = canonical_shop_name(tl_offer["storeName"])
             merged_by_shop[tl_offer["storeName"]] = tl_offer
 
         exo_offer = fetch_exo_direct_offer(prod, fx["usdToToman"])
         if exo_offer:
+            fallback_img_url = exo_offer.pop("_image_url", "") or fallback_img_url
             exo_offer["storeName"] = canonical_shop_name(exo_offer["storeName"])
             merged_by_shop[exo_offer["storeName"]] = exo_offer
 
@@ -1239,8 +1382,9 @@ def main() -> None:
         if stores_out:
             live_hits += 1
 
-        if torob_live and torob_live.get("image_url") and (args.refresh_images or not has_img):
-            img_path = build_transparent_product_png(pid, torob_live["image_url"], force=args.refresh_images)
+        chosen_img_url = (torob_live or {}).get("image_url") or fallback_img_url
+        if chosen_img_url and (args.refresh_images or not has_img):
+            img_path = build_transparent_product_png(pid, chosen_img_url, force=args.refresh_images)
         else:
             img_path = f"assets/bazaar/products/{pid}.png" if has_img else ""
 
@@ -1324,7 +1468,7 @@ def main() -> None:
     CATALOG_JS.write_text(f"window.__VALHALLA_BAZAAR__ = {serialized};\n", encoding="utf-8")
     HISTORY_PATH.write_text(json.dumps(history_db, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     SHOP_DOMAINS_PATH.write_text(json.dumps(shop_domains, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    print(f"[bazaar] synced {len(catalog_items)} products | liveMatches={live_hits}/18 | directSellers={total_offers} | usd={fx['usdToToman']} | usd->aed={fx['usdToAed']}")
+    print(f"[bazaar] synced {len(catalog_items)} products | liveMatches={live_hits}/{len(CATALOG_PRODUCTS)} | directSellers={total_offers} | usd={fx['usdToToman']} | usd->aed={fx['usdToAed']}")
 
 
 if __name__ == "__main__":
