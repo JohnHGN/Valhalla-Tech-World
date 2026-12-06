@@ -222,7 +222,7 @@ let activeSearchIdx = -1;
 const FEATURED_DEFAULT_COUNT = 6;
 
 /* ---------- فیلتر و نمایش مینیمال مقالات (نمایش ۶ عنوان منتخب در حالت پیش‌فرض، بازشدن کامل با کلیک) ---------- */
-function updateAcademyDisplay() {
+function updateAcademyDisplay(animateNow = false) {
   const cards = Array.from(document.querySelectorAll(".academy-grid .academy-card"));
   const moreRow = document.getElementById("academy-more-row");
   const expandBtn = document.getElementById("academy-expand-btn");
@@ -266,6 +266,27 @@ function updateAcademyDisplay() {
       card.classList.remove("is-collapsed-hidden");
     });
     if (moreRow) moreRow.hidden = true;
+  }
+
+  let staggerIdx = 0;
+  cards.forEach((card) => {
+    const shown = !card.hidden && !card.classList.contains("is-collapsed-hidden");
+    if (!shown) {
+      card.classList.remove("is-visible");
+      return;
+    }
+    card.style.setProperty("--stagger", String(Math.min(staggerIdx++, 10)));
+    card.classList.add("motion-row");
+  });
+
+  if (animateNow) {
+    requestAnimationFrame(() => {
+      cards.forEach((card) => {
+        if (!card.hidden && !card.classList.contains("is-collapsed-hidden")) {
+          card.classList.add("is-visible");
+        }
+      });
+    });
   }
 }
 
@@ -650,7 +671,7 @@ function navigateToSearchResult(btn) {
         f.classList.toggle("is-active", isAll);
         f.setAttribute("aria-pressed", String(isAll));
       });
-      updateAcademyDisplay();
+      updateAcademyDisplay(true);
     }
 
     if (el.hidden) el.hidden = false;
@@ -660,6 +681,345 @@ function navigateToSearchResult(btn) {
       el.scrollIntoView({ behavior: "smooth", block: "center" });
     }, 30);
   }, 60);
+}
+
+/* ---------- پس‌زمینه آسمان شب، شفق قطبی و ذرات آتش در تم تیره ---------- */
+function initNightSkyCanvas() {
+  const canvas = document.getElementById("valhalla-night-sky");
+  if (!canvas) return;
+  const ctx = canvas.getContext("2d");
+  if (!ctx) return;
+
+  const auraBuf = document.createElement("canvas");
+  const auraCtx = auraBuf.getContext("2d");
+  const reduceMotion = window.matchMedia?.("(prefers-reduced-motion: reduce)")?.matches;
+
+  let width = 0;
+  let height = 0;
+  let dpr = 1;
+  let rafId = 0;
+  let running = false;
+  let stars = [];
+  let embers = [];
+  let vapors = [];
+  let lastTs = 0;
+
+  const isLightMode = () => document.documentElement.getAttribute("data-theme") === "light";
+
+  function buildStars() {
+    const area = width * height;
+    const count = Math.max(95, Math.min(200, Math.round(area / 9200)));
+    stars = Array.from({ length: count }, () => {
+      const bright = Math.random() < 0.07;
+      return {
+        x: Math.random() * width,
+        y: Math.pow(Math.random(), 1.15) * height * 0.84,
+        r: bright ? 1.1 + Math.random() * 0.45 : 0.42 + Math.random() * 0.82,
+        baseAlpha: bright ? 0.65 + Math.random() * 0.3 : 0.22 + Math.random() * 0.5,
+        phase: Math.random() * Math.PI * 2,
+        speed: 0.45 + Math.random() * 1.45,
+        hue: Math.random() < 0.32 ? 195 : Math.random() < 0.55 ? 168 : 215,
+        sat: Math.random() < 0.4 ? 48 : 12,
+        glint: bright,
+      };
+    });
+  }
+
+  function spawnEmber(prewarm = false) {
+    const vaporHues = [154, 174, 196]; // سبز زمردی، سبز-آبی شفقی، آبی یخی
+    return {
+      x: Math.random() * width,
+      y: prewarm ? height * (0.45 + Math.random() * 0.56) : height * (0.86 + Math.random() * 0.16),
+      r: 0.62 + Math.random() * 1.05,
+      vy: 14 + Math.random() * 24,
+      vx: (Math.random() - 0.5) * 9,
+      seed: Math.random() * 40,
+      swayAmp: 3.5 + Math.random() * 7.5,
+      swayFreq: 0.65 + Math.random() * 0.9,
+      life: prewarm ? Math.random() * 0.85 : 0,
+      maxLife: 4.5 + Math.random() * 5.2,
+      vaporHue: vaporHues[Math.floor(Math.random() * vaporHues.length)],
+      vaporCooldown: Math.random() * 0.08,
+    };
+  }
+
+  function buildEmbers() {
+    const count = Math.max(30, Math.min(62, Math.round(width / 26)));
+    embers = Array.from({ length: count }, () => spawnEmber(true));
+    vapors = [];
+  }
+
+  function resize() {
+    width = window.innerWidth || 1280;
+    height = window.innerHeight || 720;
+    dpr = Math.min(window.devicePixelRatio || 1, 1.75);
+    canvas.width = Math.round(width * dpr);
+    canvas.height = Math.round(height * dpr);
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+    auraBuf.width = Math.max(240, Math.round(width * 0.42));
+    auraBuf.height = Math.max(140, Math.round(height * 0.42));
+
+    buildStars();
+    buildEmbers();
+  }
+
+  function drawAurora(t) {
+    if (!auraCtx) return;
+    const aw = auraBuf.width;
+    const ah = auraBuf.height;
+    auraCtx.clearRect(0, 0, aw, ah);
+    auraCtx.globalCompositeOperation = "lighter";
+
+    // تغییر رنگ بسیار طبیعی و آرام شفق (سبز زمردی <-> سبز-آبی <-> آبی یخی <-> زمزمه بنفش بالایی)
+    const hueMain = 166 + 24 * Math.sin(t * 0.048) + 8 * Math.cos(t * 0.023);
+    const hueSec = 192 + 42 * Math.sin(t * 0.034 + 1.4);
+    const hueRidge = 256 + 22 * Math.sin(t * 0.028 + 2.6);
+
+    const curtains = [
+      {
+        yBase: ah * 0.42,
+        freqA: 5.2,
+        speedA: 0.14,
+        freqB: 10.6,
+        speedB: -0.19,
+        rayFreq: 38,
+        raySpeed: 0.42,
+        amp: ah * 0.13,
+        dropMin: ah * 0.24,
+        dropMax: ah * 0.44,
+        alphaScale: 0.24,
+        hueA: hueMain,
+        hueB: hueRidge,
+      },
+      {
+        yBase: ah * 0.34,
+        freqA: 4.1,
+        speedA: -0.11,
+        freqB: 8.4,
+        speedB: 0.15,
+        rayFreq: 46,
+        raySpeed: -0.34,
+        amp: ah * 0.10,
+        dropMin: ah * 0.18,
+        dropMax: ah * 0.38,
+        alphaScale: 0.20,
+        hueA: hueSec,
+        hueB: hueMain,
+      },
+    ];
+
+    const step = 3;
+    for (const c of curtains) {
+      for (let x = 0; x < aw; x += step) {
+        const nx = x / aw;
+        const edgeFade = Math.sin(nx * Math.PI);
+        if (edgeFade <= 0.02) continue;
+
+        const fold =
+          Math.sin(nx * c.freqA + t * c.speedA) * 0.65 +
+          Math.cos(nx * c.freqB + t * c.speedB) * 0.35;
+        const spineY = c.yBase + fold * c.amp;
+        const rayWave = 0.28 + 0.72 * Math.pow(Math.max(0, Math.sin(nx * c.rayFreq + t * c.raySpeed + Math.sin(nx * 9.0 + t * 0.1))), 1.75);
+        const hRay = c.dropMin + (c.dropMax - c.dropMin) * (0.5 + 0.5 * Math.sin(nx * 7.2 - t * 0.21));
+        const topY = spineY - hRay * 0.85;
+        const botY = spineY + hRay * 0.28;
+        const a = Math.pow(edgeFade, 0.85) * rayWave * c.alphaScale;
+        if (a < 0.004) continue;
+
+        const localHue = c.hueA + Math.sin(nx * 4.5 + t * 0.09) * 14;
+        const g = auraCtx.createLinearGradient(x, topY, x, botY);
+        g.addColorStop(0.0, `hsla(${c.hueB.toFixed(1)}, 82%, 58%, 0)`);
+        g.addColorStop(0.28, `hsla(${c.hueB.toFixed(1)}, 85%, 60%, ${(a * 0.38).toFixed(4)})`);
+        g.addColorStop(0.68, `hsla(${localHue.toFixed(1)}, 92%, 56%, ${a.toFixed(4)})`);
+        g.addColorStop(0.88, `hsla(${localHue.toFixed(1)}, 96%, 64%, ${(a * 1.15).toFixed(4)})`);
+        g.addColorStop(1.0, `hsla(${localHue.toFixed(1)}, 92%, 52%, 0)`);
+
+        auraCtx.fillStyle = g;
+        auraCtx.fillRect(x, topY, step + 1, botY - topY);
+      }
+    }
+
+    ctx.save();
+    ctx.globalCompositeOperation = "screen";
+    ctx.imageSmoothingEnabled = true;
+    ctx.drawImage(auraBuf, 0, 0, width, height * 0.44);
+    ctx.restore();
+  }
+
+  function stepAndDraw(ts) {
+    if (isLightMode()) {
+      running = false;
+      return;
+    }
+
+    const nowSec = ts * 0.001;
+    const dt = lastTs ? Math.min(0.05, (ts - lastTs) * 0.001) : 0.016;
+    lastTs = ts;
+
+    // 1. آسمان عمیق شب
+    const skyGrad = ctx.createLinearGradient(0, 0, 0, height);
+    skyGrad.addColorStop(0, "#02060d");
+    skyGrad.addColorStop(0.42, "#020408");
+    skyGrad.addColorStop(1, "#020203");
+    ctx.fillStyle = skyGrad;
+    ctx.fillRect(0, 0, width, height);
+
+    // 2. ستاره‌های چشمک‌زن (کم و زیاد شدن آرام نور)
+    for (let i = 0; i < stars.length; i++) {
+      const s = stars[i];
+      const pulse = 0.42 + 0.58 * Math.sin(nowSec * s.speed + s.phase);
+      const alpha = s.baseAlpha * pulse;
+      ctx.fillStyle = `hsla(${s.hue}, ${s.sat}%, 94%, ${alpha.toFixed(3)})`;
+      ctx.beginPath();
+      ctx.arc(s.x, s.y, s.r, 0, Math.PI * 2);
+      ctx.fill();
+
+      if (s.glint && alpha > 0.65) {
+        ctx.fillStyle = `rgba(210, 245, 255, ${(alpha * 0.35).toFixed(3)})`;
+        ctx.fillRect(s.x - s.r * 2.2, s.y - 0.3, s.r * 4.4, 0.6);
+        ctx.fillRect(s.x - 0.3, s.y - s.r * 2.2, 0.6, s.r * 4.4);
+      }
+    }
+
+    // 3. شفق قطبی متحرک با تغییر رنگ تدریجی
+    drawAurora(nowSec);
+
+    // 4. بخار و دود خیلی ریز سبز / آبی / سبز-آبی اطراف و پشت ذرات آتشی در حال محو شدن
+    for (let i = vapors.length - 1; i >= 0; i--) {
+      const v = vapors[i];
+      v.life += dt;
+      if (v.life >= v.maxLife) {
+        vapors.splice(i, 1);
+        continue;
+      }
+      const p = v.life / v.maxLife;
+      v.x += v.vx * dt + Math.sin(nowSec * 1.4 + v.seed) * 1.8 * dt;
+      v.y -= v.vy * dt;
+      const rNow = v.r0 + p * v.rGrow;
+      const alphaNow = v.alpha * Math.sin(p * Math.PI) * (1 - p * 0.45);
+      if (alphaNow <= 0.002) continue;
+
+      const vg = ctx.createRadialGradient(v.x, v.y, 0, v.x, v.y, rNow);
+      vg.addColorStop(0, `hsla(${v.hue}, 88%, 62%, ${alphaNow.toFixed(4)})`);
+      vg.addColorStop(0.55, `hsla(${v.hue}, 84%, 52%, ${(alphaNow * 0.42).toFixed(4)})`);
+      vg.addColorStop(1, `hsla(${v.hue}, 80%, 46%, 0)`);
+      ctx.fillStyle = vg;
+      ctx.beginPath();
+      ctx.arc(v.x, v.y, rNow, 0, Math.PI * 2);
+      ctx.fill();
+    }
+
+    // 5. ذرات آتشی بسیار ریز صعودکننده از پایین به بالا
+    for (let i = 0; i < embers.length; i++) {
+      const em = embers[i];
+      em.life += dt;
+      const frac = em.life / em.maxLife;
+
+      if (frac >= 1 || em.y < -12) {
+        // آخرین بخار خیلی ریز سبز/آبی هنگام خاموش‌شدن کامل ذره
+        if (vapors.length < 180) {
+          vapors.push({
+            x: em.x,
+            y: em.y,
+            vx: em.vx * 0.25,
+            vy: em.vy * 0.35,
+            r0: 1.5,
+            rGrow: 4.0,
+            alpha: 0.11,
+            hue: em.vaporHue,
+            life: 0,
+            maxLife: 1.15,
+            seed: em.seed,
+          });
+        }
+        embers[i] = spawnEmber(false);
+        continue;
+      }
+
+      const driftX = Math.sin(nowSec * em.swayFreq + em.seed) * em.swayAmp;
+      em.x += (em.vx + driftX) * dt;
+      em.y -= em.vy * dt;
+
+      // انتشار پیوسته و بسیار ریز دود/بخار سبز یا آبی پشت و اطراف ذره
+      em.vaporCooldown -= dt;
+      if (em.vaporCooldown <= 0 && vapors.length < 180 && frac > 0.15) {
+        em.vaporCooldown = 0.08 + Math.random() * 0.09;
+        const burnBoost = frac > 0.5 ? 1.35 : 0.85;
+        vapors.push({
+          x: em.x + (Math.random() - 0.5) * 2.8,
+          y: em.y + 1.2 + Math.random() * 2.4,
+          vx: (em.vx + driftX) * 0.18 + (Math.random() - 0.5) * 4,
+          vy: em.vy * 0.42,
+          r0: 1.1 + Math.random() * 0.9,
+          rGrow: 2.4 + Math.random() * 2.6,
+          alpha: (0.045 + Math.random() * 0.065) * burnBoost,
+          hue: em.vaporHue + (Math.random() - 0.5) * 12,
+          life: 0,
+          maxLife: 0.75 + Math.random() * 0.75,
+          seed: Math.random() * 20,
+        });
+      }
+
+      // Fade-in سریع و سوختن و محو شدن تدریجی ذره آتش
+      const lifeEnv = frac < 0.12 ? frac / 0.12 : Math.pow(Math.max(0, 1 - frac), 1.35);
+      const glowA = Math.min(1, lifeEnv * 0.95);
+      if (glowA <= 0.02) continue;
+
+      const haloR = em.r * 3.1;
+      const eg = ctx.createRadialGradient(em.x, em.y, 0, em.x, em.y, haloR);
+      eg.addColorStop(0, `rgba(255, 224, 154, ${glowA.toFixed(3)})`);
+      eg.addColorStop(0.35, `rgba(255, 114, 28, ${(glowA * 0.82).toFixed(3)})`);
+      eg.addColorStop(1, "rgba(255, 68, 0, 0)");
+      ctx.fillStyle = eg;
+      ctx.beginPath();
+      ctx.arc(em.x, em.y, haloR, 0, Math.PI * 2);
+      ctx.fill();
+
+      ctx.fillStyle = `rgba(255, 244, 210, ${Math.min(1, glowA * 1.15).toFixed(3)})`;
+      ctx.beginPath();
+      ctx.arc(em.x, em.y, em.r * 0.65, 0, Math.PI * 2);
+      ctx.fill();
+    }
+
+    if (!reduceMotion && running) {
+      rafId = requestAnimationFrame(stepAndDraw);
+    }
+  }
+
+  function start() {
+    if (running || isLightMode() || document.hidden) return;
+    running = true;
+    lastTs = 0;
+    if (reduceMotion) {
+      stepAndDraw(performance.now());
+      running = false;
+      return;
+    }
+    rafId = requestAnimationFrame(stepAndDraw);
+  }
+
+  function stop() {
+    running = false;
+    if (rafId) {
+      cancelAnimationFrame(rafId);
+      rafId = 0;
+    }
+  }
+
+  resize();
+  window.addEventListener("resize", resize, { passive: true });
+  document.addEventListener("visibilitychange", () => {
+    if (document.hidden) stop();
+    else start();
+  });
+
+  new MutationObserver(() => {
+    if (isLightMode()) stop();
+    else start();
+  }).observe(document.documentElement, { attributes: true, attributeFilter: ["data-theme"] });
+
+  if (!isLightMode()) start();
 }
 
 /* ---------- جلوه‌های حرکتی ظریف (Scroll Reveal + Progress Bar + Cursor Spotlight) ---------- */
@@ -675,7 +1035,17 @@ function initMotionEffects() {
     updateScroll();
   }
 
-  const revealTargets = document.querySelectorAll(".reveal, .offer-card, .academy-card");
+  document.querySelectorAll(".offer-card").forEach((el, idx) => {
+    el.style.setProperty("--stagger", String(idx));
+    el.classList.add("motion-row");
+  });
+
+  document.querySelectorAll(".academy-card").forEach((el, idx) => {
+    el.style.setProperty("--stagger", String(Math.min(idx, 8)));
+    el.classList.add("motion-row");
+  });
+
+  const revealTargets = document.querySelectorAll(".reveal, .motion-row");
   if ("IntersectionObserver" in window) {
     const io = new IntersectionObserver(
       (entries) => {
@@ -686,9 +1056,16 @@ function initMotionEffects() {
           }
         });
       },
-      { threshold: 0.08, rootMargin: "0px 0px -30px 0px" }
+      { threshold: 0.06, rootMargin: "0px 0px -24px 0px" }
     );
-    revealTargets.forEach((el) => io.observe(el));
+    revealTargets.forEach((el) => {
+      const rect = el.getBoundingClientRect();
+      if (rect.top < window.innerHeight * 0.92 && rect.bottom > 0) {
+        el.classList.add("is-visible");
+      } else {
+        io.observe(el);
+      }
+    });
   } else {
     revealTargets.forEach((el) => el.classList.add("is-visible"));
   }
@@ -1566,7 +1943,7 @@ document.addEventListener("click", (e) => {
       btn.classList.toggle("is-active", active);
       btn.setAttribute("aria-pressed", String(active));
     });
-    updateAcademyDisplay();
+    updateAcademyDisplay(true);
     return;
   }
 
@@ -1575,7 +1952,7 @@ document.addEventListener("click", (e) => {
   if (expandBtn) {
     e.preventDefault();
     isAcademyExpanded = !isAcademyExpanded;
-    updateAcademyDisplay();
+    updateAcademyDisplay(true);
     return;
   }
 
@@ -2301,6 +2678,7 @@ function initForgeHomeWidget() {
 
 /* ---------- راه‌اندازی اولیه ---------- */
 function initValhallaApp() {
+  initNightSkyCanvas();
   initHeroLoadingBackdrop();
   initForgeHomeWidget();
   syncPodcastPlayerTheme();
