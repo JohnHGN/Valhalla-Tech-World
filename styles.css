@@ -179,8 +179,14 @@ article[id] {
   mix-blend-mode: screen;
 }
 
-html[data-theme="light"] .valhalla-night-sky {
+html[data-theme="light"] #valhalla-night-sky {
   display: none !important;
+}
+
+html[data-theme="light"] #valhalla-night-embers {
+  display: block !important;
+  mix-blend-mode: normal;
+  z-index: 25;
 }
 
 /* لایه محیطی ظریف (بدون شلوغی) */
