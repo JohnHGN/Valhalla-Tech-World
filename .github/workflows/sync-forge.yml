@@ -1,0 +1,34 @@
+name: Sync Valhalla Forge Average Prices
+
+on:
+  schedule:
+    - cron: "0 */4 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync-forge-prices:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Fetch live average prices across Iranian stores
+        run: python3 scripts/sync_forge.py
+
+      - name: Commit updated prices if changed
+        run: |
+          if ! git diff --quiet assets/forge/catalog.json assets/forge/catalog.js; then
+            git config user.name "Valhalla Forge Price Bot"
+            git config user.email "actions@users.noreply.github.com"
+            git add assets/forge/catalog.json assets/forge/catalog.js
+            git commit -m "chore(forge): auto-sync average hardware prices"
+            git push
+          fi
