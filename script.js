@@ -803,33 +803,32 @@ function initNightSkyCanvas() {
         return vec4(intensity, altT, travelWave, rX);
       }
 
-      // ترکیب روان و طبیعی هر سه حالت شفق (۰: زمردی-فیروزه‌ای-آبی، ۱: سبز لیمویی-سرخابی/قرمز-تاج سبز، ۲: بنفش/صورتی چپ و سبز زمردی راست)
-      vec3 evalAuroraPalette(float altT, float uvx, float travelW, float timeVal, float curtainIdx) {
-        float tc = timeVal * 0.042;
+      // ترکیب نامحسوس و طبیعی هر سه حالت شفق با وزن مکانی wLoc
+      vec3 evalAuroraPalette(float altT, float uvx, float travelW, float timeVal, float curtainIdx, vec3 wLoc) {
+        float tc = timeVal * 0.032;
         float sGreenCyan = 0.5 + 0.5 * sin(tc + uvx * 1.3);
         float sCyanBlue  = 0.5 + 0.5 * cos(tc * 0.73 + 1.1 + uvx * 0.8);
         float sViolet    = smoothstep(0.28, 0.90, 0.5 + 0.5 * sin(tc * 0.52 + 2.4));
 
-        // حالت ۰ (مرجع اول): سبز زمردی <-> فیروزه‌ای <-> آبی قطبی <-> زمزمه بنفش
+        // حالت ۰: سبز زمردی <-> فیروزه‌ای <-> آبی قطبی <-> زمزمه بنفش
         vec3 rim0  = mix(vec3(0.10, 0.98, 0.54), vec3(0.06, 0.92, 0.78), sGreenCyan);
         vec3 mid0  = mix(vec3(0.05, 0.80, 0.78), vec3(0.10, 0.70, 0.98), sCyanBlue);
         vec3 high0 = mix(vec3(0.12, 0.42, 0.92), vec3(0.48, 0.22, 0.92), sViolet * 0.86);
         vec3 col0  = mix(rim0, mid0, smoothstep(0.03, 0.48, altT));
         col0 = mix(col0, high0, smoothstep(0.42, 0.98, altT) * (0.45 + 0.50 * sViolet));
 
-        // حالت ۱ (تصویر طوفان خورشیدی): پایه سبز لیمویی-طلایی درخشنده -> ستون‌های پرنور سرخابی/قرمز در میانه -> هاله سبز بالا-چپ
+        // حالت ۱ (طوفان خورشیدی): سبز لیمویی-طلایی در پایین -> سرخابی/قرمز در میانه -> هاله سبز بالا-چپ
         float stormShift = 0.5 + 0.5 * sin(tc * 0.8 + uvx * 2.1);
         vec3 rim1  = mix(vec3(0.62, 1.00, 0.16), vec3(0.32, 0.98, 0.44), smoothstep(0.35, 0.88, uvx));
         vec3 mid1  = mix(vec3(0.92, 0.15, 0.46), vec3(0.98, 0.34, 0.60), travelW * 0.65);
         vec3 high1 = mix(vec3(0.14, 0.90, 0.58), vec3(0.16, 0.72, 0.76), stormShift);
         vec3 col1  = mix(rim1, mid1, smoothstep(0.08, 0.40, altT));
         col1 = mix(col1, high1, smoothstep(0.60, 0.95, altT));
-        // پرده بالایی چپ در طوفان حالت ۱ بیشتر سبز-زمردی نرم است
         if (curtainIdx > 1.5) {
           col1 = mix(col1, vec3(0.22, 0.96, 0.56), smoothstep(0.65, 0.12, uvx) * 0.72);
         }
 
-        // حالت ۲ (تصویر قطبی دوطیف): بال چپ بنفش/صورتی تابان، میانه مرجانی-گلبهی، بال راست سبز نئونی روی سرمه‌ای شب
+        // حالت ۲ (قطبی دوطیف): بال چپ بنفش/صورتی تابان و بال راست سبز زمردی روی سرمه‌ای شب
         float wingMix = smoothstep(0.24, 0.68, uvx + (altT - 0.30) * 0.08);
         vec3 leftFoot = vec3(0.38, 1.00, 0.48);
         vec3 leftMid  = mix(vec3(0.76, 0.20, 0.98), vec3(0.98, 0.36, 0.64), smoothstep(0.16, 0.54, uvx));
@@ -839,62 +838,69 @@ function initNightSkyCanvas() {
         vec3 rightCol = mix(vec3(0.22, 1.00, 0.46), vec3(0.24, 0.90, 0.68), smoothstep(0.15, 0.88, altT));
         vec3 col2 = mix(leftCol, rightCol, wingMix);
 
-        return col0 * uWeights.x + col1 * uWeights.y + col2 * uWeights.z;
+        return col0 * wLoc.x + col1 * wLoc.y + col2 * wLoc.z;
       }
 
       void main() {
         vec2 uv = gl_FragCoord.xy / uRes.xy;
 
-        // آسمان شب بسیار عمیق؛ با تغییر روان تنالیته اتمسفر بالای آسمان بین ۳ حالت شفق
+        // جبهه موج طبیعی: هنگام تغییر تدریجی حالت، بخش‌های مختلف آسمان با اختلاف فاز خیلی نامحسوس رنگ عوض می‌کنند
+        float stormLag = fbm(vec2(uv.x * 1.35 - uTime * 0.007, uv.y * 0.85 + 3.7)) - 0.5;
+        vec3 wBias = uWeights * (1.0 - uWeights) * (stormLag * 2.2);
+        vec3 wRaw = max(vec3(0.0), uWeights + wBias);
+        vec3 wLoc = wRaw / max(0.001, wRaw.x + wRaw.y + wRaw.z);
+
+        // آسمان شب بسیار عمیق با ته‌رنگ بسیار ملایم و پیوسته
         vec3 skyTop0 = vec3(0.004, 0.012, 0.025);
-        vec3 skyTop1 = vec3(0.008, 0.036, 0.032);
-        vec3 skyTop2 = vec3(0.012, 0.026, 0.086);
-        vec3 skyTop  = skyTop0 * uWeights.x + skyTop1 * uWeights.y + skyTop2 * uWeights.z;
+        vec3 skyTop1 = vec3(0.007, 0.026, 0.024);
+        vec3 skyTop2 = vec3(0.010, 0.022, 0.062);
+        vec3 skyTop  = skyTop0 * wLoc.x + skyTop1 * wLoc.y + skyTop2 * wLoc.z;
         vec3 col = mix(vec3(0.001, 0.002, 0.004), skyTop, smoothstep(0.32, 0.98, uv.y));
 
-        // تغییر شکل روان ساختار پرده‌ها و همگرایی مغناطیسی متناسب با هر حالت
-        vec2 zenith = mix(mix(vec2(0.56, 1.42), vec2(0.34, 1.54), uWeights.y), vec2(0.42, 1.48), uWeights.z);
-        float fBoost = uWeights.y * 0.85 + uWeights.z * 0.70;
+        // تغییر بسیار جزئی و نرم در زاویه همگرایی و ارتفاع طبیعی پرده‌ها
+        vec2 zenith = mix(mix(vec2(0.56, 1.42), vec2(0.40, 1.50), wLoc.y), vec2(0.46, 1.46), wLoc.z);
+        float fBoost = wLoc.y * 0.72 + wLoc.z * 0.58;
+        float driftB = sin(uTime * 0.011) * 0.025;
 
         // ۱. پرده اصلی
-        float r1xS  = uWeights.x * 0.03 + uWeights.y * -0.04 + uWeights.z * 0.24;
-        float r1xE  = uWeights.x * 0.97 + uWeights.y * 1.06 + uWeights.z * 1.08;
-        float r1yS  = uWeights.x * 0.67 + uWeights.y * 0.45 + uWeights.z * 0.46;
-        float r1yE  = uWeights.x * 0.84 + uWeights.y * 0.58 + uWeights.z * 0.74;
-        float r1Amp = uWeights.x * 0.145 + uWeights.y * 0.065 + uWeights.z * 0.11;
-        float r1H   = uWeights.x * 1.12 + uWeights.y * 2.05 + uWeights.z * 1.75;
-        vec4 r1 = auroraCurtain(uv, r1xS, r1xE, r1yS, r1yE, r1Amp, 2.35, 0.020, uTime, 2.2 + uWeights.y * 1.8, r1H, zenith, fBoost);
-        vec3 col1 = evalAuroraPalette(r1.y, uv.x, r1.z, uTime, 1.0);
+        float r1xS  = wLoc.x * 0.03 + wLoc.y * -0.02 + wLoc.z * 0.16;
+        float r1xE  = wLoc.x * 0.97 + wLoc.y * 1.04 + wLoc.z * 1.05;
+        float r1yS  = 0.62 + driftB - 0.12 * wLoc.y - 0.10 * wLoc.z;
+        float r1yE  = 0.78 - driftB * 0.6 - 0.14 * wLoc.y - 0.04 * wLoc.z;
+        float r1Amp = 0.13 - 0.045 * wLoc.y - 0.02 * wLoc.z;
+        float r1H   = 1.25 + 0.62 * wLoc.y + 0.42 * wLoc.z;
+        vec4 r1 = auroraCurtain(uv, r1xS, r1xE, r1yS, r1yE, r1Amp, 2.35, 0.016, uTime, 2.2, r1H, zenith, fBoost);
+        vec3 col1 = evalAuroraPalette(r1.y, uv.x, r1.z, uTime, 1.0, wLoc);
 
         // ۲. پرده دوم
-        float r2xS  = uWeights.x * 0.18 + uWeights.y * -0.06 + uWeights.z * 0.18;
-        float r2xE  = uWeights.x * 0.98 + uWeights.y * 0.76 + uWeights.z * 0.82;
-        float r2yS  = uWeights.x * 0.78 + uWeights.y * 0.60 + uWeights.z * 0.50;
-        float r2yE  = uWeights.x * 0.93 + uWeights.y * 0.74 + uWeights.z * 0.69;
-        float r2Amp = uWeights.x * 0.125 + uWeights.y * 0.08 + uWeights.z * 0.085;
-        float r2H   = uWeights.x * 1.02 + uWeights.y * 1.65 + uWeights.z * 1.70;
-        vec4 r2 = auroraCurtain(uv, r2xS, r2xE, r2yS, r2yE, r2Amp, 2.75, -0.017, uTime, 6.4 + uWeights.y * 2.5, r2H, zenith, fBoost + uWeights.y * 0.35);
-        vec3 col2 = evalAuroraPalette(mix(r2.y, 1.0, 0.18), uv.x, r2.z, uTime + 4.0, 2.0);
+        float r2xS  = 0.12 - 0.14 * wLoc.y;
+        float r2xE  = 0.94 - 0.14 * wLoc.y - 0.10 * wLoc.z;
+        float r2yS  = 0.72 - 0.10 * wLoc.y - 0.16 * wLoc.z;
+        float r2yE  = 0.88 - 0.12 * wLoc.y - 0.14 * wLoc.z;
+        float r2Amp = 0.11 - 0.025 * wLoc.y;
+        float r2H   = 1.12 + 0.48 * (wLoc.y + wLoc.z);
+        vec4 r2 = auroraCurtain(uv, r2xS, r2xE, r2yS, r2yE, r2Amp, 2.70, -0.014, uTime, 6.4, r2H, zenith, fBoost + wLoc.y * 0.25);
+        vec3 col2 = evalAuroraPalette(mix(r2.y, 1.0, 0.18), uv.x, r2.z, uTime + 4.0, 2.0, wLoc);
 
-        // ۳. پرده سوم (در حالت ۲ سازنده بال بنفش-صورتیِ سمت چپ، در حالت ۱ درخشش راست)
-        float r3xS  = uWeights.x * 0.02 + uWeights.y * 0.42 + uWeights.z * -0.06;
-        float r3xE  = uWeights.x * 0.58 + uWeights.y * 1.05 + uWeights.z * 0.68;
-        float r3yS  = uWeights.x * 0.73 + uWeights.y * 0.52 + uWeights.z * 0.44;
-        float r3yE  = uWeights.x * 0.83 + uWeights.y * 0.72 + uWeights.z * 0.78;
-        float r3Amp = uWeights.x * 0.095 + uWeights.y * 0.08 + uWeights.z * 0.075;
-        float r3H   = uWeights.x * 0.90 + uWeights.y * 1.45 + uWeights.z * 2.15;
-        vec4 r3 = auroraCurtain(uv, r3xS, r3xE, r3yS, r3yE, r3Amp, 2.15, 0.014, uTime, 9.6 + uWeights.z * 1.9, r3H, zenith, fBoost + uWeights.z * 0.35);
-        vec3 col3 = evalAuroraPalette(mix(r3.y, 0.8, 0.15), uv.x, r3.z, uTime + 8.0, 3.0);
+        // ۳. پرده سوم
+        float r3xS  = 0.02 + 0.30 * wLoc.y - 0.06 * wLoc.z;
+        float r3xE  = 0.62 + 0.38 * wLoc.y + 0.08 * wLoc.z;
+        float r3yS  = 0.68 - 0.14 * wLoc.y - 0.18 * wLoc.z;
+        float r3yE  = 0.80 - 0.08 * wLoc.y - 0.02 * wLoc.z;
+        float r3Amp = 0.095 - 0.015 * wLoc.y;
+        float r3H   = 1.05 + 0.40 * wLoc.y + 0.95 * wLoc.z;
+        vec4 r3 = auroraCurtain(uv, r3xS, r3xE, r3yS, r3yE, r3Amp, 2.15, 0.012, uTime, 9.6, r3H, zenith, fBoost + wLoc.z * 0.25);
+        vec3 col3 = evalAuroraPalette(mix(r3.y, 0.8, 0.15), uv.x, r3.z, uTime + 8.0, 3.0, wLoc);
 
         // پخش نور جوی نرم در بخش فعال آسمان
-        float haloN = fbm(vec2(uv.x * 1.9 + uTime * 0.010, uv.y * 1.9));
+        float haloN = fbm(vec2(uv.x * 1.9 + uTime * 0.008, uv.y * 1.9));
         float haloMask = smoothstep(0.32, 0.76, uv.y) * smoothstep(1.04, 0.62, uv.y) * smoothstep(0.0, 0.22, uv.x) * smoothstep(1.0, 0.70, uv.x);
-        vec3 haloCol = evalAuroraPalette(0.40, uv.x, 0.5, uTime, 1.0);
-        col += haloCol * haloMask * haloN * (0.09 + 0.10 * (uWeights.y + uWeights.z));
+        vec3 haloCol = evalAuroraPalette(0.40, uv.x, 0.5, uTime, 1.0, wLoc);
+        col += haloCol * haloMask * haloN * (0.09 + 0.08 * (wLoc.y + wLoc.z));
 
-        col += col1 * r1.x * (0.74 - 0.06 * uWeights.z);
-        col += col2 * r2.x * (0.58 - 0.12 * (uWeights.y + uWeights.z));
-        col += col3 * r3.x * (0.36 + 0.34 * uWeights.z + 0.14 * uWeights.y);
+        col += col1 * r1.x * (0.74 - 0.06 * wLoc.z);
+        col += col2 * r2.x * (0.58 - 0.12 * (wLoc.y + wLoc.z));
+        col += col3 * r3.x * (0.36 + 0.32 * wLoc.z + 0.12 * wLoc.y);
 
         col = col / (1.0 + col * 0.52);
         gl_FragColor = vec4(col, 1.0);
@@ -992,13 +998,13 @@ function initNightSkyCanvas() {
   let lastTs = 0;
   let simTime = 0;
 
-  // کنترل‌گر تغییر تصادفی و بسیار روان بین ۳ حالت شفق قطبی
+  // کنترل‌گر تغییر نامحسوس، تدریجی و کاملاً طبیعی بین ۳ حالت شفق قطبی (۲۴ تا ۴۰ ثانیه ماندگاری، ۲۴ تا ۳۸ ثانیه گذار نامحسوس)
   const auroraState = {
     curMode: Math.floor(Math.random() * 3),
     nextMode: 0,
     phase: "hold",
     elapsed: 0,
-    duration: 11 + Math.random() * 6,
+    duration: 24 + Math.random() * 16,
     weights: [0, 0, 0],
     manualOverride: null,
   };
@@ -1024,7 +1030,7 @@ function initNightSkyCanvas() {
       if (auroraState.elapsed >= auroraState.duration) {
         auroraState.phase = "fade";
         auroraState.elapsed = 0;
-        auroraState.duration = 6.5 + Math.random() * 3.0;
+        auroraState.duration = 24 + Math.random() * 14;
       }
     } else {
       const blend = quinticSmooth(auroraState.elapsed / Math.max(0.1, auroraState.duration));
@@ -1036,7 +1042,7 @@ function initNightSkyCanvas() {
         auroraState.nextMode = (auroraState.curMode + 1 + Math.floor(Math.random() * 2)) % 3;
         auroraState.phase = "hold";
         auroraState.elapsed = 0;
-        auroraState.duration = 11 + Math.random() * 6;
+        auroraState.duration = 24 + Math.random() * 16;
         auroraState.weights = [0, 0, 0];
         auroraState.weights[auroraState.curMode] = 1;
       }
@@ -1180,60 +1186,56 @@ function initNightSkyCanvas() {
 
   function spawnSnowflake(prewarm = false) {
     const tierRoll = Math.random();
-    const kind = tierRoll < 0.16 ? "crystal" : tierRoll < 0.52 ? "frost" : "flake";
+    const kind = tierRoll < 0.18 ? "crystal" : tierRoll < 0.36 ? "frost" : "flake";
     const radius =
       kind === "crystal"
-        ? 1.15 + Math.random() * 1.15
+        ? 0.65 + Math.random() * 0.55
         : kind === "frost"
-          ? 0.55 + Math.random() * 0.50
-          : 1.05 + Math.random() * 1.05;
+          ? 0.45 + Math.random() * 0.40
+          : 1.15 + Math.random() * 1.45;
     const baseFall =
       kind === "frost"
-        ? 16 + Math.random() * 16
+        ? 10 + Math.random() * 8
         : kind === "crystal"
-          ? 24 + Math.random() * 22
-          : 22 + Math.random() * 24;
+          ? 20 + Math.random() * 12
+          : 15 + Math.random() * 13;
 
     return {
       kind,
       x: Math.random() * width,
-      y: prewarm ? Math.random() * height : -(6 + Math.random() * 18),
-      vx: (Math.random() - 0.5) * 14,
+      y: prewarm ? Math.random() * height : -(8 + Math.random() * 16),
+      vx: 8 + Math.random() * 6,
       vy: baseFall,
       baseFall,
       radius,
-      alpha: kind === "frost" ? 0.34 + Math.random() * 0.32 : kind === "crystal" ? 0.55 + Math.random() * 0.35 : 0.48 + Math.random() * 0.38,
-      flutterAmp: kind === "frost" ? 8 + Math.random() * 14 : 14 + Math.random() * 26,
-      flutterFreq: 0.7 + Math.random() * 1.6,
-      glintFreq: 1.4 + Math.random() * 2.8,
-      rot: Math.random() * Math.PI * 2,
-      rotSpd: (Math.random() - 0.5) * 1.15,
+      alpha: kind === "frost" ? 0.20 + Math.random() * 0.18 : kind === "crystal" ? 0.42 + Math.random() * 0.30 : 0.24 + Math.random() * 0.24,
+      flutterAmp: kind === "frost" ? 3 + Math.random() * 4 : 5 + Math.random() * 7,
+      flutterFreq: 0.24 + Math.random() * 0.34,
+      glintFreq: 0.55 + Math.random() * 0.95,
       seed: Math.random() * 100,
     };
   }
 
   function advanceSnow(dt, tSec) {
-    const windWave = Math.sin(tSec * 0.19) * 14 + Math.sin(tSec * 0.07 + 1.4) * 10;
+    const steadyBreeze = 10 + Math.sin(tSec * 0.08) * 5 + Math.cos(tSec * 0.03) * 3;
     for (let i = 0; i < snowflakes.length; i++) {
       const fl = snowflakes[i];
-      const flow = curlFlow(fl.x, fl.y, tSec * 0.52);
+      const flow = curlFlow(fl.x, fl.y, tSec * 0.24);
       const swayPhase = tSec * fl.flutterFreq + fl.seed;
       const flutter = Math.sin(swayPhase) * fl.flutterAmp;
-      const airDragFactor = 1 - 0.24 * Math.abs(Math.cos(swayPhase));
 
-      const targetVx = windWave * (fl.kind === "frost" ? 0.65 : 1.0) + flow.vx * 0.42 + flutter;
-      const targetVy = Math.max(12, fl.baseFall * airDragFactor + flow.vy * 0.22);
+      const targetVx = steadyBreeze * (fl.kind === "frost" ? 0.65 : 1.0) + flow.vx * 0.16 + flutter;
+      const targetVy = Math.max(8, fl.baseFall + flow.vy * 0.10);
 
-      fl.vx += (targetVx - fl.vx) * dt * 1.85;
-      fl.vy += (targetVy - fl.vy) * dt * 2.1;
+      fl.vx += (targetVx - fl.vx) * dt * 1.1;
+      fl.vy += (targetVy - fl.vy) * dt * 1.2;
       fl.x += fl.vx * dt;
       fl.y += fl.vy * dt;
-      fl.rot += fl.rotSpd * dt;
 
-      if (fl.x < -18) fl.x = width + 18;
-      else if (fl.x > width + 18) fl.x = -18;
+      if (fl.x < -16) fl.x = width + 16;
+      else if (fl.x > width + 16) fl.x = -16;
 
-      if (fl.y > height + 18) {
+      if (fl.y > height + 16) {
         snowflakes[i] = spawnSnowflake(false);
       }
     }
@@ -1258,7 +1260,7 @@ function initNightSkyCanvas() {
     embers = Array.from({ length: emberCount }, () => spawnEmber(true));
     embersWisps = [];
 
-    const snowCount = Math.max(82, Math.min(145, Math.round(width / 10)));
+    const snowCount = Math.max(34, Math.min(54, Math.round(width / 26)));
     snowflakes = Array.from({ length: snowCount }, () => spawnSnowflake(true));
 
     // پیش‌گرم‌سازی سریع (~۱.۱ ثانیه شبیه‌سازی) تا از اولین فریم دنباله‌های منحنی، بخار و ریزش طبیعی برف شکل گرفته باشند
@@ -1276,65 +1278,41 @@ function initNightSkyCanvas() {
 
     for (let i = 0; i < snowflakes.length; i++) {
       const fl = snowflakes[i];
-      const depthFade = fl.y < 24 ? fl.y / 24 : fl.y > height - 34 ? Math.max(0, (height - fl.y) / 34) : 1;
-      const a = Math.min(1, fl.alpha * 1.2 * Math.max(0, depthFade));
-      if (a <= 0.03) continue;
+      const depthFade = fl.y < 36 ? fl.y / 36 : fl.y > height - 48 ? Math.max(0, (height - fl.y) / 48) : 1;
+      const a = fl.alpha * Math.max(0, depthFade);
+      if (a <= 0.02) continue;
 
       if (fl.kind === "crystal") {
-        // کریستال ریز یخی با درخشش لحظه‌ای در برخورد نور روز
-        const glint = 0.46 + 0.54 * Math.pow(0.5 + 0.5 * Math.sin(nowSec * fl.glintFreq + fl.seed), 4);
-        const cg = Math.min(1, a * glint);
-        eCtx.save();
-        eCtx.translate(fl.x, fl.y);
-        eCtx.rotate(fl.rot);
-
-        eCtx.fillStyle = `rgba(92, 158, 186, ${(cg * 0.28).toFixed(3)})`;
+        // درخشش بسیار ریز و ملایم ذره یخ در نور روز (بدون خطوط ضربدری مصنوعی)
+        const glint = 0.30 + 0.70 * Math.pow(0.5 + 0.5 * Math.sin(nowSec * fl.glintFreq + fl.seed), 5);
+        const cg = Math.min(1, a * glint * 1.15);
+        if (cg <= 0.04) continue;
+        const bloom = fl.radius * 3.0;
+        const g = eCtx.createRadialGradient(fl.x, fl.y, 0, fl.x, fl.y, bloom);
+        g.addColorStop(0, `rgba(255, 255, 255, ${Math.min(0.95, cg * 1.35).toFixed(3)})`);
+        g.addColorStop(0.32, `rgba(116, 174, 202, ${(cg * 0.56).toFixed(3)})`);
+        g.addColorStop(1, "rgba(116, 174, 202, 0)");
+        eCtx.fillStyle = g;
         eCtx.beginPath();
-        eCtx.arc(0, 0, fl.radius * 2.0, 0, Math.PI * 2);
+        eCtx.arc(fl.x, fl.y, bloom, 0, Math.PI * 2);
         eCtx.fill();
-
-        eCtx.strokeStyle = `rgba(74, 146, 178, ${(cg * 0.68).toFixed(3)})`;
-        eCtx.lineWidth = 0.78;
-        const arm = fl.radius * 1.55;
-        eCtx.beginPath();
-        eCtx.moveTo(-arm, 0);
-        eCtx.lineTo(arm, 0);
-        eCtx.moveTo(0, -arm);
-        eCtx.lineTo(0, arm);
-        eCtx.moveTo(-arm * 0.68, -arm * 0.68);
-        eCtx.lineTo(arm * 0.68, arm * 0.68);
-        eCtx.moveTo(arm * 0.68, -arm * 0.68);
-        eCtx.lineTo(-arm * 0.68, arm * 0.68);
-        eCtx.stroke();
-
-        eCtx.fillStyle = `rgba(255, 255, 255, ${Math.min(1, cg * 1.2).toFixed(3)})`;
-        eCtx.beginPath();
-        eCtx.arc(0, 0, fl.radius * 0.52, 0, Math.PI * 2);
-        eCtx.fill();
-        eCtx.restore();
       } else if (fl.kind === "frost") {
-        // غبار بسیار ریز یخی دوردست
-        eCtx.fillStyle = `rgba(92, 148, 174, ${(a * 0.68).toFixed(3)})`;
+        // غبار ریز یخی در دوردست
+        eCtx.fillStyle = `rgba(112, 162, 186, ${(a * 0.78).toFixed(3)})`;
         eCtx.beginPath();
         eCtx.arc(fl.x, fl.y, fl.radius, 0, Math.PI * 2);
         eCtx.fill();
       } else {
-        // دانه برف نرم با هسته سفید و هاله یخی بسیار لطیف (قابل تشخیص روی پس‌زمینه روشن)
-        const sg = eCtx.createRadialGradient(fl.x, fl.y, 0, fl.x, fl.y, fl.radius * 1.75);
-        sg.addColorStop(0, `rgba(255, 255, 255, ${Math.min(0.98, a * 1.15).toFixed(3)})`);
-        sg.addColorStop(0.55, `rgba(154, 202, 222, ${(a * 0.78).toFixed(3)})`);
-        sg.addColorStop(0.85, `rgba(88, 148, 176, ${(a * 0.34).toFixed(3)})`);
-        sg.addColorStop(1, "rgba(88, 148, 176, 0)");
+        // دانه برف نرم بدون کادر یا حباب مصنوعی
+        const r = fl.radius * 1.95;
+        const sg = eCtx.createRadialGradient(fl.x, fl.y, 0, fl.x, fl.y, r);
+        sg.addColorStop(0, `rgba(255, 255, 255, ${Math.min(0.92, a * 1.4).toFixed(3)})`);
+        sg.addColorStop(0.45, `rgba(134, 184, 206, ${(a * 0.74).toFixed(3)})`);
+        sg.addColorStop(1, "rgba(134, 184, 206, 0)");
         eCtx.fillStyle = sg;
         eCtx.beginPath();
-        eCtx.arc(fl.x, fl.y, fl.radius * 1.75, 0, Math.PI * 2);
+        eCtx.arc(fl.x, fl.y, r, 0, Math.PI * 2);
         eCtx.fill();
-
-        eCtx.strokeStyle = `rgba(76, 138, 168, ${(a * 0.24).toFixed(3)})`;
-        eCtx.lineWidth = 0.62;
-        eCtx.beginPath();
-        eCtx.arc(fl.x, fl.y, fl.radius * 0.96, 0, Math.PI * 2);
-        eCtx.stroke();
       }
     }
   }
