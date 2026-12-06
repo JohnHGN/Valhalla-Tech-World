@@ -1,14 +1,14 @@
 window.__VALHALLA_BAZAAR__ = {
-  "updatedAt": "2026-12-06T07:23:59.876329+00:00",
+  "updatedAt": "2026-12-06T16:49:49.046313+00:00",
   "disclaimerFa": "مجموعهٔ والهالا هیچ‌گونه مسئولیتی در قبال محصولات، نوسانات قیمت، موجودی و شرایط فروشندگان موجود در بازار ندارد و این بخش تنها برای راحتی، شفافیت نرخ ارز و مقایسهٔ سریع‌تر شما فراهم شده است.",
   "fx": {
-    "usdToToman": 299900,
-    "aedToToman": 81661,
+    "usdToToman": 300314,
+    "aedToToman": 81774,
     "usdToAed": 3.6725,
     "noteFa": "نرخ زنده بازار تتر/دلار + نرخ جهانی درهم"
   },
   "liveRetailMatches": 24,
-  "totalDirectSellers": 114,
+  "totalDirectSellers": 153,
   "categories": [
     {
       "id": "all",
@@ -141,14 +141,21 @@ window.__VALHALLA_BAZAAR__ = {
           "360W · کانکتور 16-Pin"
         ]
       ],
-      "syncedUsdRate": 299900,
-      "minPriceToman": 702000000,
+      "syncedUsdRate": 300314,
+      "minPriceToman": 699720000,
       "maxPriceToman": 799900000,
       "usdPrice": 1199,
       "aedPrice": 4599,
-      "bestBuyUrl": "https://zamanit.ir/product/کارت-گرافیک-زوتک-مدل-zotac-rtx-5080-amp-extreme-infinity/",
-      "bestStoreName": "زمان آی تی",
+      "bestBuyUrl": "https://atrinkala.com/zotac-rtx-5080-gaming-amp-extreme-infinity-16gb",
+      "bestStoreName": "آترین کالا",
       "stores": [
+        {
+          "storeName": "آترین کالا",
+          "priceToman": 699720000,
+          "warranty": "کارت گرافیک RTX 5080 ZOTAC GAMING AMP Extreme INFINITY 16G",
+          "inStock": true,
+          "url": "https://atrinkala.com/zotac-rtx-5080-gaming-amp-extreme-infinity-16gb"
+        },
         {
           "storeName": "زمان آی تی",
           "priceToman": 702000000,
@@ -157,15 +164,8 @@ window.__VALHALLA_BAZAAR__ = {
           "url": "https://zamanit.ir/product/کارت-گرافیک-زوتک-مدل-zotac-rtx-5080-amp-extreme-infinity/"
         },
         {
-          "storeName": "آترین کالا",
-          "priceToman": 706860000,
-          "warranty": "کارت گرافیک RTX 5080 ZOTAC GAMING AMP Extreme INFINITY 16G",
-          "inStock": true,
-          "url": "https://atrinkala.com/zotac-rtx-5080-gaming-amp-extreme-infinity-16gb"
-        },
-        {
           "storeName": "تکنولایف",
-          "priceToman": 739500000,
+          "priceToman": 750000000,
           "warranty": "کارت گرافیک ایسوس مدل ProArt GeForce RTX 5080 16GB GDDR7 OC Ed · گارانتی رسمی",
           "inStock": true,
           "url": "https://www.technolife.ir/product-588908/%DA%A9%D8%A7%D8%B1%D8%AA-%DA%AF%D8%B1%D8%A7%D9%81%DB%8C%DA%A9-%D8%A7%DB%8C%D8%B3%D9%88%D8%B3-%D9%85%D8%AF%D9%84-ProArt-GeForce-RTX-5080-16GB-GDDR7-O"
@@ -1096,7 +1096,7 @@ window.__VALHALLA_BAZAAR__ = {
         },
         {
           "date": "2026-12-06",
-          "toman": 702000000,
+          "toman": 699720000,
           "usd": 1199
         }
       ]
@@ -1129,14 +1129,21 @@ window.__VALHALLA_BAZAAR__ = {
           "750W ATX 3.1"
         ]
       ],
-      "syncedUsdRate": 299900,
-      "minPriceToman": 554000000,
+      "syncedUsdRate": 300314,
+      "minPriceToman": 550000000,
       "maxPriceToman": 727844000,
       "usdPrice": 849,
       "aedPrice": 3299,
-      "bestBuyUrl": "https://mahsootech.com/product/16757/کارت-گرافیک-ایسوس-مدل-asus-prime-rtx-5070-ti-16gb-oc/",
-      "bestStoreName": "ماهسوتک",
+      "bestBuyUrl": "https://vgcenter.net/product/کارت-گرافیک-ایسوس-prime-geforce-rtx-5070-ti-16gb-oc-edition/",
+      "bestStoreName": "وی جی سنتر",
       "stores": [
+        {
+          "storeName": "وی جی سنتر",
+          "priceToman": 550000000,
+          "warranty": "کارت گرافیک ایسوس PRIME GeForce RTX 5070 TI 16GB OC Editio",
+          "inStock": true,
+          "url": "https://vgcenter.net/product/کارت-گرافیک-ایسوس-prime-geforce-rtx-5070-ti-16gb-oc-edition/"
+        },
         {
           "storeName": "ماهسوتک",
           "priceToman": 554000000,
@@ -1166,11 +1173,39 @@ window.__VALHALLA_BAZAAR__ = {
           "url": "https://digitalraya.ir/product/asus-prime-geforce-rtx-5070-ti-oc-edition-16gb-gddr7-256bit-graphic-card"
         },
         {
+          "storeName": "اوج رایانه",
+          "priceToman": 575000000,
+          "warranty": "VGA ASUS GeForce RTX 5070 TI Prime OC 16GB",
+          "inStock": true,
+          "url": "https://ojrayaneh.com/shop/computer-pieces/vga/vga-asus/vga-asus-geforce-rtx-5070-ti-prime-oc-16gb/"
+        },
+        {
           "storeName": "نئون پی سی",
           "priceToman": 580000000,
           "warranty": "کارت گرافیک ایسوس حافظه۱۶ گیگابایت ASUS PRIME GeForce RTX™",
           "inStock": true,
           "url": "https://neon-pc.ir/product/73/کارت-گرافیک-ایسوس-حافظه۱۶-گیگابایت-asus-prime-geforce-rtxtm-5070-ti-16gb-gddr7-oc-edition/"
+        },
+        {
+          "storeName": "رایانو مارکت",
+          "priceToman": 590000000,
+          "warranty": "کارت گرافیک ایسوس مدل PRIME OC GeForce RTX 5070 Ti 16GB GD",
+          "inStock": true,
+          "url": "https://rayanou.com/product/5070ti-prime-oc/"
+        },
+        {
+          "storeName": "رایکا سیستم",
+          "priceToman": 590000000,
+          "warranty": "کارت گرافیک ASUS PRIME GeForce RTX™ 5070 Ti 16 GB GDDR7 OC",
+          "inStock": true,
+          "url": "https://raykasystem.com/product/RKA150183/asus-prime-geforce-rtx-5070-ti-16-gb-gddr7-oc-edition"
+        },
+        {
+          "storeName": "کامپیوتر پارسیان",
+          "priceToman": 599000000,
+          "warranty": "کارت گرافیک ایسوس VGA ASUS RTX 5070TI PRIME OC 16GB GDDR7",
+          "inStock": true,
+          "url": "https://pcccenter.com/product/کارت-گرافیک-ایسوس-vga-asus-rtx-5070ti-prime-oc-16gb-gddr7/"
         },
         {
           "storeName": "اگزوگیم",
@@ -2105,7 +2140,7 @@ window.__VALHALLA_BAZAAR__ = {
         },
         {
           "date": "2026-12-06",
-          "toman": 554000000,
+          "toman": 550000000,
           "usd": 849
         }
       ]
@@ -2138,9 +2173,9 @@ window.__VALHALLA_BAZAAR__ = {
           "AM5 · DDR5"
         ]
       ],
-      "syncedUsdRate": 299900,
+      "syncedUsdRate": 300314,
       "minPriceToman": 104500000,
-      "maxPriceToman": 117300000,
+      "maxPriceToman": 115000000,
       "usdPrice": 479,
       "aedPrice": 1899,
       "bestBuyUrl": "https://rinokala.com/amd-ryzen-7-9800x3d-tray-desktop-processor-without-cooler-100-000001084",
@@ -2182,11 +2217,53 @@ window.__VALHALLA_BAZAAR__ = {
           "url": "https://apanait.com/product/پردازنده-ای-ام-دی-مدل-ryzen-7-9800x3d-tray/"
         },
         {
+          "storeName": "معدن کامپیوتر",
+          "priceToman": 110000000,
+          "warranty": "پردازنده کامپیوتر ای ام دی مدل Ryzen 7 9800X3D Tray",
+          "inStock": true,
+          "url": "https://madancomputer.com/p-49684/پردازنده_کامپیوتر_ای_ام_دی_مدل_Ryzen_7_9800X3D_Tray"
+        },
+        {
+          "storeName": "گلکسی پیکسل",
+          "priceToman": 110500000,
+          "warranty": "پردازنده کامپیوتر ای ام دی مدل Ryzen 7 9800X3D Tray",
+          "inStock": true,
+          "url": "https://galexypixel.com/پردازنده-کامپیوتر-ای-ام-دی-مدل-ryzen-7-9800x3d-tray/"
+        },
+        {
+          "storeName": "حراج کامپیوتر",
+          "priceToman": 112000000,
+          "warranty": "پردازنده AMD Ryzen 7 9800X3D Tray 8-Core 4.7GHz Socket AM5",
+          "inStock": true,
+          "url": "https://computersales.ir/products/AMD-Ryzen-7-9800X3D--Tray"
+        },
+        {
           "storeName": "اگزوگیم",
-          "priceToman": 117300000,
+          "priceToman": 114240000,
           "warranty": "پردازنده AMD Ryzen 7 9800X3D - Tray · گارانتی اصالت",
           "inStock": true,
           "url": "https://exo.ir/product/amd-ryzen-7-9800x3d-tray"
+        },
+        {
+          "storeName": "مهرگان آی تی",
+          "priceToman": 115000000,
+          "warranty": "پردازنده ای ام دی مدل RYZEN 7 9800X3D TRAY",
+          "inStock": true,
+          "url": "https://mehreganit.com/product/amd-ryzen-7-9800x3d-tray-processor/"
+        },
+        {
+          "storeName": "سامان پیسی",
+          "priceToman": 115000000,
+          "warranty": "پردازنده بدون باکس ای ام دی AMD Ryzen 7 9800X3D",
+          "inStock": true,
+          "url": "https://samanpc.com/product/amd-ryzen-7-9800x3d-tray/"
+        },
+        {
+          "storeName": "لودینگ پی سی",
+          "priceToman": 115000000,
+          "warranty": "پردازنده ای ام دی مدل Ryzen 7 9800X3D بدون باکس",
+          "inStock": true,
+          "url": "https://loadingpc.com/product/%d9%be%d8%b1%d8%af%d8%a7%d8%b2%d9%86%d8%af%d9%87-%d8%a7%db%8c-%d8%a7%d9%85-%d8%af%db%8c-%d9%85%d8%af%d9%84-ryzen-7-9800x3d-%d8%a8%d8%a7-%d8%a8%d8%a7%da%a9%d8%b3/"
         }
       ],
       "globalStores": [
@@ -3140,7 +3217,7 @@ window.__VALHALLA_BAZAAR__ = {
           "PC · Laptop · PS5"
         ]
       ],
-      "syncedUsdRate": 299900,
+      "syncedUsdRate": 300314,
       "minPriceToman": 88000000,
       "maxPriceToman": 132610000,
       "usdPrice": 169,
@@ -3182,6 +3259,41 @@ window.__VALHALLA_BAZAAR__ = {
           "warranty": "اس اس دی سامسونگ مدل M2 ™PRO 990 PCIe®4.0 NVMe ظرفیت 2 ترا",
           "inStock": true,
           "url": "https://www.centercomputer.ir/product/اس-اس-دی-سامسونگ-مدل-m2-pro-990-pcie4-0-nvme-ظرفیت-دو-تر/"
+        },
+        {
+          "storeName": "رایان دیجی",
+          "priceToman": 119900000,
+          "warranty": "SSD اینترنال سامسونگ مدل PRO 990 با ظرفیت 2 ترابایت",
+          "inStock": true,
+          "url": "https://rayandigi.com/product/اس-اس-دی-اینترنال-سامسونگ-مدل-pro-990-pcie4-0-nvme-ظر-2/"
+        },
+        {
+          "storeName": "داستل",
+          "priceToman": 119997000,
+          "warranty": "حافظه SSD اینترنال سامسونگ مدل PRO 990 PCIe NVMe Gen4 m.2 ",
+          "inStock": true,
+          "url": "https://www.dostell.com/products/dp-1465/samsung-990pro-2tb-pcie-nvme-m2-gen4-internal-ssd-drive"
+        },
+        {
+          "storeName": "ویکو گیم",
+          "priceToman": 120000000,
+          "warranty": "اس اس دی اینترنال سامسونگ مدل 990 PRO ظرفیت 2 ترابایت ا Sa",
+          "inStock": true,
+          "url": "https://vikogame.com/product/ssd-samsung-990-pro-nvme-m-2-2tb-ssd"
+        },
+        {
+          "storeName": "آی تی اس کالا",
+          "priceToman": 120100000,
+          "warranty": "حافظه SSD M.2 سامسونگ 990PRO NVMe ظرفیت 2 ترابایت",
+          "inStock": true,
+          "url": "https://itskala.com/product/samsung-990pro-m-2-2280-nvme-2tb-gen4-x4-ssd/"
+        },
+        {
+          "storeName": "گلد سرور شاپ",
+          "priceToman": 124530000,
+          "warranty": "اس اس دی اینترنال M.2 NVMe سامسونگ مدل Samsung 990 Pro ظرف",
+          "inStock": true,
+          "url": "https://goldserver.ir/product/اس-اس-دی-اینترنال-m-2-nvme-سامسونگ-مدل-samsung-990-pro-ظرف-2"
         },
         {
           "storeName": "اگزوگیم",
@@ -4142,7 +4254,7 @@ window.__VALHALLA_BAZAAR__ = {
           "3x Thunderbolt 5 · HDMI · MagSafe 3"
         ]
       ],
-      "syncedUsdRate": 299900,
+      "syncedUsdRate": 300314,
       "minPriceToman": 612000000,
       "maxPriceToman": 612000000,
       "usdPrice": 1999,
@@ -5109,7 +5221,7 @@ window.__VALHALLA_BAZAAR__ = {
           "1.24 کیلوگرم · بدون فن"
         ]
       ],
-      "syncedUsdRate": 299900,
+      "syncedUsdRate": 300314,
       "minPriceToman": 281900000,
       "maxPriceToman": 526400000,
       "usdPrice": 999,
@@ -5140,7 +5252,7 @@ window.__VALHALLA_BAZAAR__ = {
         },
         {
           "storeName": "تکنیو",
-          "priceToman": 382200000,
+          "priceToman": 381000000,
           "warranty": "لپ تاپ 13 اینچی اپل مدل MacBook Air M4 MC6T4 LLA - 16/256 ",
           "inStock": true,
           "url": "https://technio.ir/product/لپ-تاپ-13-اینچی-اپل-مدل-macbook-air-m4-mc6t4-16-256-sky-blue-2025/"
@@ -6111,20 +6223,62 @@ window.__VALHALLA_BAZAAR__ = {
           "Tri-Fan + Liquid Metal Conductonaut"
         ]
       ],
-      "syncedUsdRate": 299900,
-      "minPriceToman": 521000000,
-      "maxPriceToman": 924000000,
+      "syncedUsdRate": 300314,
+      "minPriceToman": 466000000,
+      "maxPriceToman": 1533000000,
       "usdPrice": 1699,
       "aedPrice": 6499,
-      "bestBuyUrl": "https://www.technolife.ir/product-174358/%D9%84%D9%BE%E2%80%8C-%D8%AA%D8%A7%D9%BE-%D8%A7%DB%8C%D8%B3%D9%88%D8%B3-16-%D8%A7%DB%8C%D9%86%DA%86%DB%8C-%D9%85%D8%AF%D9%84-ROG-Strix-G16-G615JMR-i7-14650H",
-      "bestStoreName": "تکنولایف",
+      "bestBuyUrl": "https://cebit.ir/product/asus-rog-strix-g16-2025-g615jhr-i7-14650hx-16g-1tssd-8g-rtx-5050-wuxga-gaming-laptop",
+      "bestStoreName": "سبیت",
       "stores": [
         {
-          "storeName": "تکنولایف",
-          "priceToman": 521000000,
-          "warranty": "لپ‌ تاپ ایسوس 16 اینچی مدل ROG Strix G16 G615JMR i7 14650HX 12 · گارانتی رسمی",
+          "storeName": "سبیت",
+          "priceToman": 466000000,
+          "warranty": "لپ تاپ 16 اینچی گیمینگ راگ استریکس ایسوس مدل ROG Strix G16",
           "inStock": true,
-          "url": "https://www.technolife.ir/product-174358/%D9%84%D9%BE%E2%80%8C-%D8%AA%D8%A7%D9%BE-%D8%A7%DB%8C%D8%B3%D9%88%D8%B3-16-%D8%A7%DB%8C%D9%86%DA%86%DB%8C-%D9%85%D8%AF%D9%84-ROG-Strix-G16-G615JMR-i7-14650H"
+          "url": "https://cebit.ir/product/asus-rog-strix-g16-2025-g615jhr-i7-14650hx-16g-1tssd-8g-rtx-5050-wuxga-gaming-laptop"
+        },
+        {
+          "storeName": "افراشاپ",
+          "priceToman": 470000000,
+          "warranty": "لپ تاپ گیمینگ ایسوس ROG Strix G16 G615JHR-C (2025)",
+          "inStock": true,
+          "url": "https://afraa.shop/product/afp-92436-rog-strix-g16-g614fr-x-2025/"
+        },
+        {
+          "storeName": "رینوکالا",
+          "priceToman": 473000000,
+          "warranty": "لپ تاپ گیمینگ 16.0 اینچ ایسوس مدل ROG STRIX G16 G615JHR-RV",
+          "inStock": true,
+          "url": "https://rinokala.com/asus-rog-strix-g16-g615jhr-rv063-i7-16g-1t-8g-nos-90nr0ll1-m005f0"
+        },
+        {
+          "storeName": "لونا آی تی",
+          "priceToman": 473940000,
+          "warranty": "لپ تاپ گیمینگ ایسوس ASUS ROG Strix G16 G615JHR | i7 14650H",
+          "inStock": true,
+          "url": "https://www.lonait.com/product/لپ-تاپ-گیمینگ-ایسوس-asus-rog-strix-g16-g615jhr-i7-14650hx-16gb-ram-1tb-ssd-rtx-5050/"
+        },
+        {
+          "storeName": "شاپ 1401",
+          "priceToman": 474900000,
+          "warranty": "لپ تاپ گیمینگ 16 اینچی ایسوس مدل LAPTOP ASUS ROG STRIX G16",
+          "inStock": true,
+          "url": "https://shop1401.com/List-laptop-asus/6219-laptop-asus-rog-strix-g16-g615jhr-i7-14650hx-16gb-ddr5-1tb-ssd-ssd-8gb-rtx5050.html"
+        },
+        {
+          "storeName": "دیجی لپ",
+          "priceToman": 507180000,
+          "warranty": "لپ تاپ ایسوس 16 اینچی مدل ROG Strix G16 G615JHR i7 14650HX",
+          "inStock": true,
+          "url": "https://digilaap.com/product/لپ-تاپ-ایسوس-16-اینچی-مدل-rog-strix-g16-g615jhr-i7-14650hx-16gb-1tb-rtx5050/"
+        },
+        {
+          "storeName": "تکنولایف",
+          "priceToman": 526000000,
+          "warranty": "لپ‌ تاپ ایسوس 16 اینچی مدل ROG Strix G16 G615JMR i7 14650HX 16 · گارانتی رسمی",
+          "inStock": true,
+          "url": "https://www.technolife.ir/product-174329/%D9%84%D9%BE%E2%80%8C-%D8%AA%D8%A7%D9%BE-%D8%A7%DB%8C%D8%B3%D9%88%D8%B3-16-%D8%A7%DB%8C%D9%86%DA%86%DB%8C-%D9%85%D8%AF%D9%84-ROG-Strix-G16-G615JMR-i7-14650H"
         },
         {
           "storeName": "ایفا تکنو",
@@ -6139,13 +6293,6 @@ window.__VALHALLA_BAZAAR__ = {
           "warranty": "لپ تاپ گیمینگ ایسوس ROG Strix G16 G614FR-X (2025)",
           "inStock": true,
           "url": "https://www.pardisstore.com/product/لپ-تاپ-گیمینگ-ایسوس-rog-strix-g16-g614fr-x-2025/"
-        },
-        {
-          "storeName": "افراشاپ",
-          "priceToman": 720000000,
-          "warranty": "لپ تاپ گیمینگ ایسوس ROG Strix G16 G614FR-X",
-          "inStock": true,
-          "url": "https://afraa.shop/product/afp-92436-rog-strix-g16-g614fr-x-2025/"
         },
         {
           "storeName": "کالا آمد",
@@ -6163,10 +6310,10 @@ window.__VALHALLA_BAZAAR__ = {
         },
         {
           "storeName": "اگزوگیم",
-          "priceToman": 924000000,
-          "warranty": "لپ تاپ ASUS ROG Strix G16 (2025) G614PR - MD · گارانتی اصالت",
+          "priceToman": 1533000000,
+          "warranty": "لپ تاپ ASUS ROG Strix G16 (2025) G615LW - AE · گارانتی اصالت",
           "inStock": true,
-          "url": "https://exo.ir/product/asus-rog-strix-g16-2025-g614pr-md"
+          "url": "https://exo.ir/product/asus-rog-strix-g16-2025-g615lw-ae"
         }
       ],
       "globalStores": [
@@ -7087,7 +7234,7 @@ window.__VALHALLA_BAZAAR__ = {
         },
         {
           "date": "2026-12-06",
-          "toman": 521000000,
+          "toman": 466000000,
           "usd": 1699
         }
       ]
@@ -7120,7 +7267,7 @@ window.__VALHALLA_BAZAAR__ = {
           "TrueStrike 4-Zone RGB"
         ]
       ],
-      "syncedUsdRate": 299900,
+      "syncedUsdRate": 300314,
       "minPriceToman": 423000000,
       "maxPriceToman": 1008000000,
       "usdPrice": 1499,
@@ -7144,7 +7291,7 @@ window.__VALHALLA_BAZAAR__ = {
         },
         {
           "storeName": "نگارسیستم لامرد",
-          "priceToman": 850000000,
+          "priceToman": 838000000,
           "warranty": "LENOVO LEGION Pro 5 16IAX10 - Core Ultra 9 275HX - 32GB (O",
           "inStock": true,
           "url": "https://negar-system.com/lenovo-legion-pro-5-16iax10-core-ultra-9-275hx-rtx5070-8gb-32gb-ddr5-5600mhz-1tb-ssd-oled-165hz-16-inch-laptop/"
@@ -8108,7 +8255,7 @@ window.__VALHALLA_BAZAAR__ = {
           "کنسول + یک دسته DualSense"
         ]
       ],
-      "syncedUsdRate": 299900,
+      "syncedUsdRate": 300314,
       "minPriceToman": 179900000,
       "maxPriceToman": 259900000,
       "usdPrice": 499,
@@ -9082,9 +9229,9 @@ window.__VALHALLA_BAZAAR__ = {
           "کلیه بازی‌های PS5 و PS4"
         ]
       ],
-      "syncedUsdRate": 299900,
+      "syncedUsdRate": 300314,
       "minPriceToman": 381999000,
-      "maxPriceToman": 465000000,
+      "maxPriceToman": 479000000,
       "usdPrice": 699,
       "aedPrice": 2699,
       "bestBuyUrl": "https://sarzamineh-bazi.ir/product/خرید-پلی-استیشن-5-پرو-cfi-7000/",
@@ -9126,11 +9273,25 @@ window.__VALHALLA_BAZAAR__ = {
           "url": "https://sistanalaptop.ir/product/کنسول-پلی-استیشن-5-پرو/"
         },
         {
+          "storeName": "کاورشاپ237",
+          "priceToman": 418000000,
+          "warranty": "پلی استیشن 5 پرو (PS5 Pro) ریجن اروپا در 3 ریژن - 7119",
+          "inStock": true,
+          "url": "https://covershop237.ir/product/689/پلی-استیشن-5-پرو-ps5-pro-ریجن-اروپا-در-3-ریژن/?vid=1841"
+        },
+        {
           "storeName": "تکنولایف",
           "priceToman": 465000000,
           "warranty": "پلی استیشن 5 پرو دیجیتال آمریکا سفید 2 ترابایت · گارانتی رسمی",
           "inStock": true,
           "url": "https://www.technolife.ir/product-479626/%D9%BE%D9%84%DB%8C-%D8%A7%D8%B3%D8%AA%DB%8C%D8%B4%D9%86-5-%D9%BE%D8%B1%D9%88-%D8%AF%DB%8C%D8%AC%DB%8C%D8%AA%D8%A7%D9%84-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7-%D8%B3%D9%81%DB%8C%D8%AF-2-%D8%AA%D8%B1%D8%A7%D8%A8%D8%A7%DB%8C%D8%AA"
+        },
+        {
+          "storeName": "ممداستور",
+          "priceToman": 479000000,
+          "warranty": "پلی‌استیشن 5 پرو - ظرفیت 2TB - سری 7121 اروپا",
+          "inStock": true,
+          "url": "https://mamadstore.ir/product/پلیاستیشن-5-پرو-ظرفیت-2tb-سری-7121-اروپا/"
         }
       ],
       "globalStores": [
@@ -10084,7 +10245,7 @@ window.__VALHALLA_BAZAAR__ = {
           "SteamOS (پشتیبانی کامل ویندوز/پروتون)"
         ]
       ],
-      "syncedUsdRate": 299900,
+      "syncedUsdRate": 300314,
       "minPriceToman": 277000000,
       "maxPriceToman": 325130000,
       "usdPrice": 549,
@@ -11058,7 +11219,7 @@ window.__VALHALLA_BAZAAR__ = {
           "4K 60fps روی تلویزیون"
         ]
       ],
-      "syncedUsdRate": 299900,
+      "syncedUsdRate": 300314,
       "minPriceToman": 155495000,
       "maxPriceToman": 169900000,
       "usdPrice": 449,
@@ -12039,7 +12200,7 @@ window.__VALHALLA_BAZAAR__ = {
           "میکروفون داخلی + جک 3.5mm"
         ]
       ],
-      "syncedUsdRate": 299900,
+      "syncedUsdRate": 300314,
       "minPriceToman": 17000000,
       "maxPriceToman": 18300000,
       "usdPrice": 74,
@@ -12053,6 +12214,34 @@ window.__VALHALLA_BAZAAR__ = {
           "warranty": "دسته PS5 سفید مدل DualSense White - اصل · گارانتی رسمی",
           "inStock": true,
           "url": "https://www.technolife.ir/product-8768/%D8%AF%D8%B3%D8%AA%D9%87-PS5-%D8%B3%D9%81%DB%8C%D8%AF-%D9%85%D8%AF%D9%84-DualSense-White---%D8%A7%D8%B5%D9%84"
+        },
+        {
+          "storeName": "زودسود",
+          "priceToman": 17935000,
+          "warranty": "دسته PS5 سفید مدل DualSense White",
+          "inStock": true,
+          "url": "https://www.zoodsood.com/product/ps5-dual-sense-white-controller/"
+        },
+        {
+          "storeName": "گوشی لایف",
+          "priceToman": 17940000,
+          "warranty": "دسته بازی پلی استیشن 5 سونی مدل PS5 DualSense ا Sony PlayS",
+          "inStock": true,
+          "url": "https://gooshilife.com/sony-playstation-5-dualsense-controller"
+        },
+        {
+          "storeName": "ماکان پی سی",
+          "priceToman": 17940000,
+          "warranty": "دسته بازی سونی سفید orginal PS5 DualSense نو پلمپ سه ما گا",
+          "inStock": true,
+          "url": "https://makanp30.ir/product/213/دسته-بازی-سونی-سفید-orginal-ps5-dualsense-اصلی-نو-پلمپ-سه-ما-گارانتی-تعویض/"
+        },
+        {
+          "storeName": "دیجی سنتر دات سایت",
+          "priceToman": 17990000,
+          "warranty": "دسته بازی پلی استیشن 5 سونی مدل DualSense",
+          "inStock": true,
+          "url": "https://dgcenter.site/product/17235"
         },
         {
           "storeName": "یاشیل دیجیتال",
@@ -12088,6 +12277,13 @@ window.__VALHALLA_BAZAAR__ = {
           "warranty": "DualSense Wireless Controller - White ا خرید دسته PS5 - سف",
           "inStock": true,
           "url": "https://psparsi.ir/product/dualsense-wireless-controller-white/"
+        },
+        {
+          "storeName": "اپل کیوب",
+          "priceToman": 18000000,
+          "warranty": "دسته بازی سونی PS5 DualSense",
+          "inStock": true,
+          "url": "https://applecube.ir/product/1507016"
         },
         {
           "storeName": "اگزوگیم",
@@ -13048,9 +13244,9 @@ window.__VALHALLA_BAZAAR__ = {
           "G-SYNC Compatible · FreeSync Premium"
         ]
       ],
-      "syncedUsdRate": 299900,
+      "syncedUsdRate": 300314,
       "minPriceToman": 190000000,
-      "maxPriceToman": 235000000,
+      "maxPriceToman": 269900000,
       "usdPrice": 749,
       "aedPrice": 2999,
       "bestBuyUrl": "https://exo.ir/product/asus-rog-strix-oled-xg27aqdmgr",
@@ -13071,6 +13267,13 @@ window.__VALHALLA_BAZAAR__ = {
           "url": "https://www.technolife.ir/product-301085/%D9%85%D8%A7%D9%86%DB%8C%D8%AA%D9%88%D8%B1-27-%D8%A7%DB%8C%D9%86%DA%86-%D8%A7%DB%8C%D8%B3%D9%88%D8%B3-%D9%85%D8%AF%D9%84-ROG-Strix-OLED-XG27ACDMS"
         },
         {
+          "storeName": "آینده آی تی",
+          "priceToman": 215990000,
+          "warranty": "مانیتور ایسوس 27 اینچی مدل ASUS ROG Strix OLED XG27ACDNG",
+          "inStock": true,
+          "url": "https://ayandehit.com/products/monitor/monitor-asus-xg27acdng/"
+        },
+        {
           "storeName": "حامورا پی سی",
           "priceToman": 221000000,
           "warranty": "مانیتور گیمینگ 27 اینچ ایسوس مدل ROG Strix OLED XG27ACDNG",
@@ -13085,13 +13288,6 @@ window.__VALHALLA_BAZAAR__ = {
           "url": "https://tehran-digi.com/product-1563"
         },
         {
-          "storeName": "آینده آی تی",
-          "priceToman": 229990000,
-          "warranty": "مانیتور ایسوس 27 اینچی مدل ASUS ROG Strix OLED XG27ACDNG",
-          "inStock": true,
-          "url": "https://ayandehit.com/products/monitor/monitor-asus-xg27acdng/"
-        },
-        {
           "storeName": "مای کامپیوتر خوارزمی",
           "priceToman": 230000000,
           "warranty": "مانیتور 27 اینچ ایسوس مدل ROG Strix OLED XG27ACDNG",
@@ -13104,6 +13300,41 @@ window.__VALHALLA_BAZAAR__ = {
           "warranty": "ASUS ROG Strix XG27ACDNG 27inch 1440P QD-OLED Gaming Monit",
           "inStock": true,
           "url": "https://fopit.ir/ASUS-ROG-Strix-XG27ACDNG-27inch-1440P-QD-OLED-Gaming-Monitor"
+        },
+        {
+          "storeName": "دراگون شاپ",
+          "priceToman": 243000000,
+          "warranty": "مانیتور 27 اینچ ASUS ROG Strix OLED XG27ACDNG",
+          "inStock": true,
+          "url": "https://dragon-shop.ir/product/مانیتور-27-اینچ-asus-rog-strix-oled-xg27acdng/"
+        },
+        {
+          "storeName": "پی سی ماد",
+          "priceToman": 249997000,
+          "warranty": "مانیتور 27 اینچ ایسوس ASUS ROG STRIX OLED XG27ACDNG",
+          "inStock": true,
+          "url": "https://pcmod.ir/product/مانیتور-27-اینچ-ایسوس-asus-rog-strix-oled-xg27acdng/"
+        },
+        {
+          "storeName": "لاجی لند",
+          "priceToman": 250000000,
+          "warranty": "مانیتور گیمینگ ASUS ROG Strix OLED XG27ACDNG",
+          "inStock": true,
+          "url": "https://logiland.ir/product/مانیتور-گیمینگ-asus-rog-strix-oled-xg27acdng/"
+        },
+        {
+          "storeName": "کامپیوتر کوثر",
+          "priceToman": 269000000,
+          "warranty": "مانیتور ایسوس ROG Strix OLED XG27ACDNG",
+          "inStock": true,
+          "url": "https://pckosar.com/asus-rog-strix-oled-xg27acdng/"
+        },
+        {
+          "storeName": "توس آراکس",
+          "priceToman": 269900000,
+          "warranty": "مانیتور ایسوس \"ASUS ROG XG27ACDNG 2K 360Hz QD-OLED 0.03ms ",
+          "inStock": true,
+          "url": "https://toosarax.com/product/rog-xg27acdng-2k-360hz-qd-oled-0-03ms/"
         }
       ],
       "globalStores": [
@@ -14057,9 +14288,9 @@ window.__VALHALLA_BAZAAR__ = {
           "تا ۹۵ ساعت شارژدهی · USB-C"
         ]
       ],
-      "syncedUsdRate": 299900,
+      "syncedUsdRate": 300314,
       "minPriceToman": 41000000,
-      "maxPriceToman": 43700000,
+      "maxPriceToman": 51800000,
       "usdPrice": 159,
       "aedPrice": 589,
       "bestBuyUrl": "https://aressystem.ir/product/logitech-g-pro-x-superlight-2-white/",
@@ -14101,11 +14332,53 @@ window.__VALHALLA_BAZAAR__ = {
           "url": "https://ovogame.ir/product/logitech-g-pro-x-superlight-2-موس-لاجیتک"
         },
         {
+          "storeName": "اورگیم",
+          "priceToman": 43500000,
+          "warranty": "ماوس‌ بی‌سیم گیمینگ لاجیتک مدل G Pro X Superlight 2 Black",
+          "inStock": true,
+          "url": "https://ovgame.ir/product/logitech-wireless-gaming-mouse-g-pro-x-superlight-2-black"
+        },
+        {
           "storeName": "فوپ آی تی",
           "priceToman": 43700000,
           "warranty": "Logitech G PRO X SUPERLIGHT 2 Wireless Gaming Mouse ا ماوس",
           "inStock": true,
           "url": "https://fopit.ir/Logitech-G-PRO-X-SUPERLIGHT-2-Wireless-Gaming-Mouse"
+        },
+        {
+          "storeName": "دیجی استورم",
+          "priceToman": 44600000,
+          "warranty": "موس Logitech G Pro X Superlight 2",
+          "inStock": true,
+          "url": "https://digistorm.ir/product/موس-گیمینگ-logitech-g-pro-x-superlight-2/"
+        },
+        {
+          "storeName": "کلیک اپال",
+          "priceToman": 45500000,
+          "warranty": "موس گیمینگ لاجیتک G Pro X Superlight 2 مشکی",
+          "inStock": true,
+          "url": "https://clickopal.ir/shop/logitech-g-pro-x-superlight-2-black/"
+        },
+        {
+          "storeName": "تک سیرو",
+          "priceToman": 46800000,
+          "warranty": "ماوس بی سیم گیمینگ لاجیتک Logitech G PRO X Superlight 2 Wi",
+          "inStock": true,
+          "url": "https://techsiro.com/products/4396/logitech-g-pro-x-superlight-2-wireless-white-gaming-mouse"
+        },
+        {
+          "storeName": "توس آراکس",
+          "priceToman": 47000000,
+          "warranty": "موس لاجیتک LOGITECH G PRO X SUPERLIGHT 2 WHITE",
+          "inStock": true,
+          "url": "https://toosarax.com/product/logitech-g-pro-x-superlight-2-wireless/"
+        },
+        {
+          "storeName": "دراگون شاپ",
+          "priceToman": 51800000,
+          "warranty": "ماوس Logitech GPRO X SuperLight 2 Pink",
+          "inStock": true,
+          "url": "https://dragon-shop.ir/product/%d9%85%d9%88%d8%b3-logitech-gpro-x-superlight-2c-white/"
         }
       ],
       "globalStores": [
@@ -15059,7 +15332,7 @@ window.__VALHALLA_BAZAAR__ = {
           "استراحتگاه مچ چرمی مغناطیسی · بدنه آلومینیومی 5052"
         ]
       ],
-      "syncedUsdRate": 299900,
+      "syncedUsdRate": 300314,
       "minPriceToman": 38000000,
       "maxPriceToman": 73000000,
       "usdPrice": 169,
@@ -16047,7 +16320,7 @@ window.__VALHALLA_BAZAAR__ = {
           "ZAA / CHA دو سیم‌کارت · تیتانیوم"
         ]
       ],
-      "syncedUsdRate": 299900,
+      "syncedUsdRate": 300314,
       "minPriceToman": 465000000,
       "maxPriceToman": 490000000,
       "usdPrice": 1199,
@@ -17035,7 +17308,7 @@ window.__VALHALLA_BAZAAR__ = {
           "Galaxy AI · ۷ سال آپدیت اندروید"
         ]
       ],
-      "syncedUsdRate": 299900,
+      "syncedUsdRate": 300314,
       "minPriceToman": 259995000,
       "maxPriceToman": 438620000,
       "usdPrice": 1149,
@@ -18044,7 +18317,7 @@ window.__VALHALLA_BAZAAR__ = {
           "650W ATX 3.1"
         ]
       ],
-      "syncedUsdRate": 299900,
+      "syncedUsdRate": 300314,
       "minPriceToman": 300000000,
       "maxPriceToman": 329900000,
       "usdPrice": 599,
@@ -19046,7 +19319,7 @@ window.__VALHALLA_BAZAAR__ = {
           "AM5 · DDR5 + PCIe 5.0"
         ]
       ],
-      "syncedUsdRate": 299900,
+      "syncedUsdRate": 300314,
       "minPriceToman": 123300000,
       "maxPriceToman": 132600000,
       "usdPrice": 649,
@@ -20048,8 +20321,8 @@ window.__VALHALLA_BAZAAR__ = {
           "۲۵۰ گرم فوق‌راحت"
         ]
       ],
-      "syncedUsdRate": 299900,
-      "minPriceToman": 59999000,
+      "syncedUsdRate": 300314,
+      "minPriceToman": 74999000,
       "maxPriceToman": 79799000,
       "usdPrice": 299,
       "aedPrice": 1149,
@@ -20058,7 +20331,7 @@ window.__VALHALLA_BAZAAR__ = {
       "stores": [
         {
           "storeName": "تکنولایف",
-          "priceToman": 59999000,
+          "priceToman": 74999000,
           "warranty": "هدفون بلوتوثی سونی مدل WH-1000XM5 نویز کنسلینگ · گارانتی رسمی",
           "inStock": true,
           "url": "https://www.technolife.ir/product-512869/%D9%87%D8%AF%D9%81%D9%88%D9%86-%D8%A8%D9%84%D9%88%D8%AA%D9%88%D8%AB%DB%8C-%D8%B3%D9%88%D9%86%DB%8C-%D9%85%D8%AF%D9%84-WH-1000XM5-%D9%86%D9%88%DB%8C%D8%B2-%DA%A9%D9%86%D8%B3%D9%84%DB%8C%D9%86%DA%AF"
@@ -21017,7 +21290,7 @@ window.__VALHALLA_BAZAAR__ = {
         },
         {
           "date": "2026-12-06",
-          "toman": 59999000,
+          "toman": 74999000,
           "usd": 299
         }
       ]
@@ -21050,7 +21323,7 @@ window.__VALHALLA_BAZAAR__ = {
           "تا ۶ ساعت گوش دادن + ۳۰ ساعت با کیس"
         ]
       ],
-      "syncedUsdRate": 299900,
+      "syncedUsdRate": 300314,
       "minPriceToman": 50999000,
       "maxPriceToman": 55000000,
       "usdPrice": 249,
@@ -22024,7 +22297,7 @@ window.__VALHALLA_BAZAAR__ = {
           "80Wh · دو پورت USB4 / Type-C"
         ]
       ],
-      "syncedUsdRate": 299900,
+      "syncedUsdRate": 300314,
       "minPriceToman": 256220000,
       "maxPriceToman": 523755000,
       "usdPrice": 799,
@@ -22998,7 +23271,7 @@ window.__VALHALLA_BAZAAR__ = {
           "Touch Plus بدون حلقه + ردیابی دست"
         ]
       ],
-      "syncedUsdRate": 299900,
+      "syncedUsdRate": 300314,
       "minPriceToman": 216240000,
       "maxPriceToman": 230000000,
       "usdPrice": 499,
