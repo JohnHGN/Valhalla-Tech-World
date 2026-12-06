@@ -493,6 +493,14 @@ function buildSearchIndex() {
     inVpnView: false
   });
 
+  searchIndex.push({
+    id: "iraanbaba-amazon",
+    title: "خرید مستقیم از آمازون امارات با کمک ایران بابا",
+    desc: "ارسال لینک کالا از Amazon.ae و eBay، دریافت پیش‌فاکتور نهایی به تومان، پرداخت ایمن و ارسال اکسپرس",
+    haystack: "ایران بابا iraanbaba آمازون امارات amazon ae خرید مستقیم ebay پیش فاکتور تومانی ارسال اکسپرس دبی",
+    inVpnView: false
+  });
+
   if (window.__VALHALLA_BAZAAR__ && Array.isArray(window.__VALHALLA_BAZAAR__.products)) {
     window.__VALHALLA_BAZAAR__.products.forEach((p) => {
       searchIndex.push({
