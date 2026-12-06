@@ -158,6 +158,48 @@ FORGE_PRICE_SPECS: list[dict[str, Any]] = [
     {"id": "dk_razer_mic", "usd": 129, "factor": 1.25, "q": "Razer Seiren V3 Chroma", "must": [["seiren", "v3", "chroma"]], "excl": [], "acc": True},
 ]
 
+FORGE_JS_PATH = ROOT / "forge.js"
+
+
+def load_merged_specs() -> list[dict[str, Any]]:
+    """Combine curated specs with any additional items defined in forge.js."""
+    merged: dict[str, dict[str, Any]] = {s["id"]: dict(s) for s in FORGE_PRICE_SPECS}
+    if not FORGE_JS_PATH.exists():
+        return list(merged.values())
+
+    js_text = FORGE_JS_PATH.read_text(encoding="utf-8")
+    # Match single-line item objects inside HARDWARE_DB and PERIPHERALS_LIST
+    row_re = re.compile(
+        r'\{\s*id:\s*"([^"]+)"[^}]*?\bprice:\s*([0-9]+(?:\.[0-9]+)?)'
+    )
+    q_re = re.compile(r'\bsearchQuery:\s*"([^"]+)"')
+    n_re = re.compile(r'\bname:\s*[\'"]([^\'"]+)[\'"]')
+
+    stop_words = {"with", "for", "and", "the", "edition", "gaming", "pro", "wifi", "rgb", "argb", "ddr5", "ddr4"}
+    for m in row_re.finditer(js_text):
+        line = m.group(0)
+        item_id = m.group(1)
+        base_m = float(m.group(2))
+        if item_id == "none" or base_m <= 0 or item_id in merged:
+            continue
+        qm = q_re.search(line)
+        nm = n_re.search(line)
+        q_str = (qm.group(1) if qm else (nm.group(1) if nm else item_id)).strip()
+        # Derive conservative search tokens (numbers/model codes >=2 chars)
+        raw_toks = [t for t in normalize_text(q_str).split() if len(t) >= 2 and t not in stop_words]
+        must_toks = raw_toks[:2] if len(raw_toks) >= 2 else raw_toks
+        usd_est = max(15, round((base_m * 1_000_000) / (300000 * 1.24)))
+        merged[item_id] = {
+            "id": item_id,
+            "usd": usd_est,
+            "factor": 1.24,
+            "q": q_str,
+            "must": [must_toks] if must_toks else [],
+            "excl": [],
+            "acc": item_id.startswith(("dk_", "ms_", "kb_", "hs_")),
+        }
+    return list(merged.values())
+
 
 def curl_text(url: str, timeout: int = 12) -> str:
     try:
@@ -383,16 +425,17 @@ def main() -> None:
             prev_items = json.loads(OUT_JSON.read_text(encoding="utf-8")).get("items") or {}
         except Exception:
             prev_items = {}
-    print(f"[forge-sync] Live USD rate: {usd_to_toman:,} Toman | Bazaar seed offers: {len(bazaar_offers)} — querying {len(FORGE_PRICE_SPECS)} items...")
+    specs = load_merged_specs()
+    print(f"[forge-sync] Live USD rate: {usd_to_toman:,} Toman | Bazaar seed offers: {len(bazaar_offers)} — querying {len(specs)} items...")
 
     results: dict[str, dict[str, Any]] = {}
-    with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
-        futs = {pool.submit(collect_part_offers, spec, usd_to_toman, bazaar_offers, prev_items): spec["id"] for spec in FORGE_PRICE_SPECS}
+    with concurrent.futures.ThreadPoolExecutor(max_workers=8) as pool:
+        futs = {pool.submit(collect_part_offers, spec, usd_to_toman, bazaar_offers, prev_items): spec["id"] for spec in specs}
         for fut in concurrent.futures.as_completed(futs):
             item = fut.result()
             results[item["id"]] = item
 
-    ordered = {spec["id"]: results[spec["id"]] for spec in FORGE_PRICE_SPECS if spec["id"] in results}
+    ordered = {spec["id"]: results[spec["id"]] for spec in specs if spec["id"] in results}
     live_count = sum(1 for v in ordered.values() if v["sourceMode"] == "live_avg")
 
     payload = {
