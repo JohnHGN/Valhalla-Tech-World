@@ -617,6 +617,203 @@ async function handleAvaMovie() {
   }
 }
 
+/* ==================== همگام‌سازی زنده بازی‌های فارسی‌ساز ==================== */
+const FARSISAZ_FALLBACKS = [
+  "assets/artbooks/01-god-of-war-ragnarok.jpg",
+  "assets/artbooks/02-cyberpunk-2077.jpg",
+  "assets/artbooks/05-the-witcher.jpg",
+  "assets/artbooks/03-elden-ring.jpg",
+  "assets/artbooks/07-ac-valhalla.jpg",
+];
+
+const FARSISAZ_QUOTES = {
+  "grand-theft-auto-vi": {
+    tabLabel: "GTA VI",
+    speaker: "LUCIA · GRAND THEFT AUTO VI",
+    en: '"The only way we get through this is by sticking together."',
+    fa: "«تنها راهی که از این وضعیت بیرون بیاییم این است که پشت هم بایستیم.»",
+  },
+  "zero-parades-for-dead-spies": {
+    tabLabel: "Zero Parades",
+    speaker: "HERSHEL · ZERO PARADES",
+    en: '"The hardest mission is facing the past that never lets you go."',
+    fa: "«سخت‌ترین مأموریت، روبه‌رو شدن با گذشته‌ای است که هنوز رهایت نمی‌کند.»",
+  },
+  "metro-exodus": {
+    tabLabel: "Metro Exodus",
+    speaker: "ARTYOM · METRO EXODUS",
+    en: '"If not us, then who?"',
+    fa: "«اگر ما برای آینده نجنگیم، پس چه کسی می‌جنگد؟»",
+  },
+  "asassins-creed-origins": {
+    tabLabel: "AC Origins",
+    speaker: "BAYEK · ASSASSIN'S CREED ORIGINS",
+    en: '"Sleep? I never sleep. I just wait in the shadows."',
+    fa: "«خواب؟ من هرگز نمی‌خوابم؛ فقط در میان سایه‌ها منتظر می‌مانم.»",
+  },
+  "ace-combat-8-wings-of-theve": {
+    tabLabel: "Ace Combat 8",
+    speaker: "PILOT · ACE COMBAT 8",
+    en: '"When the sky falls, only one wing can reclaim it."',
+    fa: "«وقتی آسمان سقوط می‌کند، فقط یک خلبان می‌تواند دوباره آن را پس بگیرد.»",
+  },
+  "asassins-creed-unity": {
+    tabLabel: "AC Unity",
+    speaker: "ARNO DORIAN · ASSASSIN'S CREED UNITY",
+    en: '"Everything we do, everything we are, begins and ends with us."',
+    fa: "«هر کاری که می‌کنیم و هرچه هستیم، با خود ما آغاز می‌شود و به پایان می‌رسد.»",
+  },
+  "walking-dead-the-telltale-definitive-series": {
+    tabLabel: "The Walking Dead",
+    speaker: "CLEMENTINE · THE WALKING DEAD",
+    en: '"Keep moving forward. That is how we survive."',
+    fa: "«فقط به حرکت ادامه بده؛ این تنها راه زنده ماندن ماست.»",
+  },
+  "dark-souls-2": {
+    tabLabel: "Dark Souls II",
+    speaker: "EMERALD HERALD · DARK SOULS II",
+    en: '"Bearer of the curse, seek souls. Larger, more powerful souls."',
+    fa: "«ای حامل نفرین، در پی ارواح نیرومندتر از دل تاریکی بگذر.»",
+  },
+  "dark-souls-3": {
+    tabLabel: "Dark Souls III",
+    speaker: "FIRE KEEPER · DARK SOULS III",
+    en: '"Ashen One, hearest thou my voice still?"',
+    fa: "«ای خاکستر برگزیده، آیا هنوز صدای مرا می‌شنوی؟»",
+  },
+  "fatal-frame-ii-crimson-butterfly-remake": {
+    tabLabel: "Fatal Frame II",
+    speaker: "MIO AMAKURA · FATAL FRAME II",
+    en: '"Look through the lens, before the shadows claim us."',
+    fa: "«از پشت لنز نگاه کن، پیش از آنکه سایه‌ها ما را در خود ببلعند.»",
+  },
+  "wolf-among-us-remastered": {
+    tabLabel: "Wolf Among Us",
+    speaker: "BIGBY WOLF · THE WOLF AMONG US",
+    en: '"Every fable has a secret hiding in plain sight."',
+    fa: "«پشت هر افسانه، رازی پنهان شده که هیچ‌کس جرات گفتنش را ندارد.»",
+  },
+  "phantom-blade-zero": {
+    tabLabel: "Phantom Blade 0",
+    speaker: "SOUL · PHANTOM BLADE ZERO",
+    en: '"Sixty-six days remain before the blade finds truth."',
+    fa: "«تنها شصت‌و‌شش روز فرصت داری تا حقیقت را با لبهٔ شمشیر پیدا کنی.»",
+  },
+  "sekiro-shadows-die-twice": {
+    tabLabel: "Sekiro",
+    speaker: "WOLF · SEKIRO: SHADOWS DIE TWICE",
+    en: '"Hesitation is defeat."',
+    fa: "«درنگ کردن، به معنای شکست است.»",
+  },
+  "god-of-war-ragnarok": {
+    tabLabel: "God of War",
+    speaker: "KRATOS · GOD OF WAR RAGNARÖK",
+    en: '"Death can have me, when it earns me."',
+    fa: "«مرگ زمانی سراغ من می‌آید که لیاقتش را داشته باشد.»",
+  },
+  "elden-ring": {
+    tabLabel: "Elden Ring",
+    speaker: "MELINA · ELDEN RING",
+    en: '"I offer you an accord, Tarnished."',
+    fa: "«من به تو یک پیمان پیشنهاد می‌دهم، ای تارنیشد.»",
+  },
+};
+
+function slugToTitleEn(slug) {
+  return slug
+    .replace(/^asassins-/, "assassins-")
+    .split("-")
+    .filter(Boolean)
+    .map((w) =>
+      /^(gta|vi|iv|ii|iii|dlc|hd|007)$/i.test(w)
+        ? w.toUpperCase()
+        : w.toLowerCase() === "assassins"
+        ? "Assassin's"
+        : w.charAt(0).toUpperCase() + w.slice(1)
+    )
+    .join(" ");
+}
+
+function firstFaHook(descHtml, titleFa) {
+  const plain = decodeHtmlEntities(String(descHtml || "").replace(/<[^>]+>/g, "\n"));
+  for (const rawLine of plain.split(/\n+/)) {
+    const line = rawLine.replace(/\s+/g, " ").trim();
+    if (/[\u0600-\u06FF]/.test(line) && line.length >= 24) {
+      let first = line.split(/[.؟!]/)[0].trim();
+      if (first.length > 110) first = `${first.slice(0, 107).replace(/\s+\S*$/, "")}…`;
+      return `«${first}»`;
+    }
+  }
+  return `«تجربهٔ کامل داستان ${titleFa} با زیرنویس فارسی روان»`;
+}
+
+async function handleFarsisaz() {
+  try {
+    const res = await fetchWithTimeout(
+      "https://farsisaz.com/wp-json/wc/store/v1/products?per_page=12&orderby=date&order=desc",
+      { headers: { Accept: "application/json" } },
+      9000
+    );
+    if (!res.ok) {
+      return jsonResponse({ error: "خطا در ارتباط با فارسی‌ساز", status: res.status }, 502);
+    }
+    const products = await res.json();
+    if (!Array.isArray(products) || !products.length) {
+      return jsonResponse({ error: "محصولی از فارسی‌ساز دریافت نشد." }, 502);
+    }
+    const stopWords = new Set(["farsisaz", "com", "for", "the", "and", "of", "part", "remastered"]);
+    const games = [];
+    for (let idx = 0; idx < products.length && games.length < 5; idx++) {
+      const p = products[idx];
+      const imgUrl = p?.images?.[0]?.src || "";
+      const slug = String(p?.slug || "").trim();
+      const titleFa = decodeHtmlEntities(String(p?.name || "").trim());
+      if (!imgUrl || !slug || !titleFa) continue;
+      const known = FARSISAZ_QUOTES[slug] || {};
+      const descText = String(p?.description || "").replace(/<[^>]+>/g, " ");
+      const enMatch = [...descText.matchAll(/[A-Za-z][A-Za-z0-9:'’\- ]{3,44}/g)]
+        .map((m) => m[0].trim())
+        .find((s) => !stopWords.has(s.toLowerCase()));
+      const enTitle = enMatch || slugToTitleEn(slug);
+      const tabLabel = known.tabLabel || enTitle.replace(/\s*[:\-–].*$/, "").trim().slice(0, 20);
+      const catsText = (p?.categories || []).map((c) => c.name || "").join(" ");
+      const hasPc = catsText.includes("کامپیوتر");
+      const hasCon = catsText.includes("کنسول");
+      const platform = hasPc && hasCon ? "PC · PS4 / PS5" : hasCon ? "PS4 / PS5" : "PC";
+      games.push({
+        key: slug,
+        tabLabel,
+        titleFa,
+        speaker: known.speaker || `${enTitle.toUpperCase()} · ${titleFa}`,
+        platform,
+        img: imgUrl,
+        fallback: FARSISAZ_FALLBACKS[games.length % FARSISAZ_FALLBACKS.length],
+        link: String(p?.permalink || "https://farsisaz.com/"),
+        en: known.en || `"${enTitle} — Full Persian Story Experience."`,
+        fa: known.fa || firstFaHook(p?.description || "", titleFa),
+      });
+    }
+    if (!games.length) {
+      return jsonResponse({ error: "لیست بازی‌های فارسی‌ساز خالی است." }, 502);
+    }
+    return jsonResponse(
+      {
+        source: "https://farsisaz.com/",
+        updatedAt: new Date().toISOString(),
+        total: games.length,
+        games,
+      },
+      200,
+      1800
+    );
+  } catch (err) {
+    return jsonResponse(
+      { error: err instanceof Error ? err.message : String(err) },
+      502
+    );
+  }
+}
+
 export default {
   async fetch(request, env, ctx) {
     if (request.method === "OPTIONS") {
@@ -632,8 +829,8 @@ export default {
         {
           ok: true,
           service: "valhalla-bazaar-api",
-          version: 4,
-          sources: ["technolife", "basalam", "exogame", "fafait", "call2tech", "loadingpc", "amiranexp", "hamora", "avamovie"],
+          version: 5,
+          sources: ["technolife", "basalam", "exogame", "fafait", "call2tech", "loadingpc", "amiranexp", "hamora", "avamovie", "farsisaz"],
           time: new Date().toISOString(),
         },
         200,
@@ -651,6 +848,8 @@ export default {
       response = await handleSearch(url);
     } else if (url.pathname === "/avamovie") {
       response = await handleAvaMovie();
+    } else if (url.pathname === "/farsisaz") {
+      response = await handleFarsisaz();
     } else {
       response = jsonResponse({ error: "Not Found" }, 404);
     }
