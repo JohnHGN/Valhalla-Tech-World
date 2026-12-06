@@ -16,12 +16,12 @@
     />
     <link rel="icon" href="assets/forge/logo/forge-emblem.png?v=20261206" type="image/png" />
     <link rel="apple-touch-icon" href="assets/forge/logo/forge-emblem-dark.png?v=20261206" />
-    <script src="theme.js?v=20261206-thm-v19"></script>
-    <link rel="stylesheet" href="styles.css?v=20261206-thm-v19" />
-    <link rel="stylesheet" href="forge.css?v=20261206-thm-v19" />
-    <script src="assets/bazaar/catalog.js?v=20261206-thm-v19" defer></script>
-    <script src="assets/forge/catalog.js?v=20261206-thm-v19" defer></script>
-    <script src="forge.js?v=20261206-thm-v19" defer></script>
+    <script src="theme.js?v=20261206-thm-v20"></script>
+    <link rel="stylesheet" href="styles.css?v=20261206-thm-v20" />
+    <link rel="stylesheet" href="forge.css?v=20261206-thm-v20" />
+    <script src="assets/bazaar/catalog.js?v=20261206-thm-v20" defer></script>
+    <script src="assets/forge/catalog.js?v=20261206-thm-v20" defer></script>
+    <script src="forge.js?v=20261206-thm-v20" defer></script>
   </head>
   <body class="news-standalone-page forge-page" data-forge-page>
     <div id="toast-container" class="forge-toast-wrap" aria-live="polite"></div>
@@ -132,9 +132,19 @@
             </div>
 
             <div class="forge-budget-box">
-              <span>سطح بودجه:</span>
-              <input type="range" id="budget-slider" min="0" max="3" step="1" value="2" class="forge-slider" aria-label="تنظیم سطح بودجه" />
-              <span id="budget-slider-label" class="forge-budget-tier">حرفه‌ای</span>
+              <div class="forge-budget-header">
+                <span class="forge-budget-title">🎚️ سطح بودجه پیشنهادی:</span>
+                <span id="budget-slider-label" class="forge-budget-tier">حرفه‌ای</span>
+              </div>
+              <div class="forge-budget-track-wrap">
+                <input type="range" id="budget-slider" min="0" max="3" step="1" value="2" class="forge-slider" aria-label="تنظیم سطح بودجه" />
+                <div class="forge-budget-stops" role="group" aria-label="انتخاب سریع رده بودجه">
+                  <button type="button" class="forge-budget-stop" data-budget-step="0">اقتصادی</button>
+                  <button type="button" class="forge-budget-stop" data-budget-step="1">میان‌رده</button>
+                  <button type="button" class="forge-budget-stop is-active" data-budget-step="2">حرفه‌ای</button>
+                  <button type="button" class="forge-budget-stop" data-budget-step="3">پرچمدار</button>
+                </div>
+              </div>
             </div>
           </div>
         </div>
@@ -239,9 +249,12 @@
                 <div id="periph-cat-tabs" style="display: flex; flex-wrap: wrap; gap: 8px;"></div>
 
                 <div style="padding-top: 10px; border-top: 1px solid var(--border);">
-                  <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 8px;">
-                    <span style="font-size: 0.78rem; font-weight: 800; color: var(--accent-text);">مرحله ۱: انتخاب برند</span>
-                    <button type="button" id="reset-periph-filters" style="border: 0; background: transparent; color: var(--text-muted); font-size: 0.72rem; cursor: pointer; text-decoration: underline;">پاک‌سازی فیلترها</button>
+                  <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 8px;">
+                    <span style="font-size: 0.78rem; font-weight: 800; color: var(--accent-text);">مرحله ۱: انتخاب برند و جست‌وجوی سریع</span>
+                    <div style="display: flex; align-items: center; gap: 8px; flex: 1 1 220px; justify-content: flex-end;">
+                      <input type="search" id="periph-search-input" class="forge-hw-search" style="max-width: 240px;" placeholder="جست‌وجو در این دسته (مدل، ویژگی...)" aria-label="جست‌وجو در تجهیزات جانبی" />
+                      <button type="button" id="reset-periph-filters" style="border: 0; background: transparent; color: var(--text-muted); font-size: 0.72rem; cursor: pointer; text-decoration: underline; white-space: nowrap;">پاک‌سازی فیلترها</button>
+                    </div>
                   </div>
                   <div id="periph-brand-chips" style="display: flex; flex-wrap: wrap; gap: 6px;"></div>
                 </div>

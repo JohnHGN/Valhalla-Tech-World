@@ -663,7 +663,34 @@
       renderLiveSellersPanel();
     }
 
-    async function runLiveSearch(rawQuery) {
+    function buildLiveDirectProduct(queryStr, sortedOffers) {
+      if (!sortedOffers || !sortedOffers.length) return null;
+      const minPrice = Math.min(...sortedOffers.map((o) => o.priceToman));
+      const maxPrice = Math.max(...sortedOffers.map((o) => o.priceToman));
+      const stores = sortedOffers.map((o) => ({
+        storeName: o.storeName,
+        note: o.city ? `${o.title} (${o.city})` : o.title,
+        priceToman: o.priceToman,
+        url: o.url,
+      }));
+      return {
+        id: "live-direct",
+        isLiveResult: true,
+        titleFa: queryStr,
+        titleEn: queryStr,
+        brand: sortedOffers[0].storeName ? "استعلام بازار ایران" : "",
+        categoryFa: "جست‌وجوی مستقیم از فروشگاه‌ها",
+        category: "hardware",
+        image: sortedOffers[0].image || "",
+        minPriceToman: minPrice,
+        maxPriceToman: maxPrice,
+        bestStoreName: sortedOffers[0].storeName,
+        stores,
+        summaryFa: `مقایسهٔ زندهٔ قیمت در ${toFaDigits(stores.length)} فروشگاه مستقیم ایران برای ${queryStr}`,
+      };
+    }
+
+    async function runLiveSearch(rawQuery, opts = {}) {
       const q = String(rawQuery || "").trim();
       if (q.length < 2) {
         clearLiveSearch();
@@ -675,13 +702,35 @@
       liveShowAll = false;
       liveError = "";
 
+      const finishLive = () => {
+        renderLiveSellersPanel();
+        render();
+        if (opts.autoOpenSellers) {
+          const ql = q.toLowerCase();
+          const tokens = ql.split(/\s+/).filter((t) => t.length >= 2);
+          const curatedMatch = (data.products || []).find((p) => {
+            const hay = `${p.titleFa} ${p.titleEn} ${p.brand}`.toLowerCase();
+            return hay.includes(ql) || (tokens.length >= 2 && tokens.every((t) => hay.includes(t)));
+          });
+          let target = liveProducts[0] || curatedMatch;
+          if (liveOffers.length) {
+            const sortedOffers = [...liveOffers].sort((a, b) => a.priceToman - b.priceToman);
+            if (!target || ((target.stores || []).length < sortedOffers.length)) {
+              target = buildLiveDirectProduct(q, sortedOffers);
+            }
+          }
+          if (target) {
+            openProductModal(target, customUsdToman, syncedBaseUsd, currentFx(), opts.viewMode || "sellers");
+          }
+        }
+      };
+
       if (liveCache.has(q)) {
         const cached = liveCache.get(q);
         liveLoading = false;
         liveOffers = cached.offers || [];
         liveProducts = (cached.products || []).map(prepareProductSellers);
-        renderLiveSellersPanel();
-        render();
+        finishLive();
         return;
       }
 
@@ -715,8 +764,7 @@
         liveLoading = false;
         liveError = "خطا در ارتباط لحظه‌ای با فروشگاه‌ها؛ می‌توانید از کلیدهای جست‌وجوی مستقیم فروشگاه‌ها در پایین استفاده کنید.";
       }
-      renderLiveSellersPanel();
-      render();
+      finishLive();
     }
 
     function renderLiveSellersPanel() {
@@ -805,6 +853,7 @@
             <span>استعلام مستقیم و لحظه‌ای از فروشگاه‌های معتبر ایران · برای خرید مستقیماً وارد صفحه محصول در سایت فروشنده شوید</span>
           </div>
           <div class="bazaar-live-actions">
+            <button type="button" class="btn btn-hud btn-hud-accent btn-sm" data-live-open-modal>نمای پنجرهٔ فروشندگان ↗</button>
             <button type="button" class="news-pill${liveSort === "asc" ? " is-active" : ""}" data-live-sort="asc">ارزان‌ترین</button>
             <button type="button" class="news-pill${liveSort === "desc" ? " is-active" : ""}" data-live-sort="desc">گران‌ترین</button>
             <button type="button" class="news-pill" data-live-reset>بازگشت به ویترین</button>
@@ -1039,6 +1088,12 @@
     });
 
     liveSellersBox?.addEventListener("click", (e) => {
+      if (e.target.closest("[data-live-open-modal]")) {
+        const sortedOffers = [...liveOffers].sort((a, b) => a.priceToman - b.priceToman);
+        const target = liveProducts[0] || buildLiveDirectProduct(liveQuery, sortedOffers);
+        if (target) openProductModal(target, customUsdToman, syncedBaseUsd, currentFx(), "sellers");
+        return;
+      }
       const sortBtn = e.target.closest("[data-live-sort]");
       if (sortBtn) {
         liveSort = sortBtn.dataset.liveSort;
@@ -1139,12 +1194,21 @@
 
     render();
 
-    // Check URL deep-link ?product=<id>
+    // Check URL deep-links ?product=<id> or ?q=<query>&open=sellers
     const params = new URLSearchParams(window.location.search);
     const deepProd = params.get("product");
+    const deepQuery = (params.get("q") || "").trim();
+    const openModeParam = params.get("open") || "sellers";
     if (deepProd && isStandalone) {
       const found = (data.products || []).find((p) => p.id === deepProd);
-      if (found) openProductModal(found, customUsdToman, syncedBaseUsd, currentFx());
+      if (found) openProductModal(found, customUsdToman, syncedBaseUsd, currentFx(), openModeParam);
+    } else if (deepQuery && isStandalone) {
+      searchQuery = deepQuery;
+      showcaseMode = "all";
+      if (searchInput) searchInput.value = deepQuery;
+      if (clearBtn) clearBtn.hidden = false;
+      render();
+      runLiveSearch(deepQuery, { autoOpenSellers: true, viewMode: openModeParam });
     }
 
     // Silent background fetch to pick up latest GitHub Actions price sync
