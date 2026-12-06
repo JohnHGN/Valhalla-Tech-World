@@ -19,17 +19,18 @@
     <link rel="icon" href="assets/brand/favicon-dark-512.png?v=20261129" type="image/png" media="(prefers-color-scheme: dark)" />
     <link rel="icon" href="assets/brand/favicon-light-512.png?v=20261129" type="image/png" media="(prefers-color-scheme: light)" />
     <link rel="apple-touch-icon" href="assets/brand/favicon-dark-512.png?v=20261129" />
-    <script src="theme.js?v=20261206-thm-v17"></script>
-    <link rel="stylesheet" href="styles.css?v=20261206-thm-v17" />
-    <link rel="stylesheet" href="news.css?v=20261206-thm-v17" />
-    <link rel="stylesheet" href="bazaar.css?v=20261206-thm-v17" />
-    <script src="assets/avamovie/live-banners.js?v=20261206-thm-v17" defer></script>
-    <script src="assets/news/tech-news.js?v=20261206-thm-v17" defer></script>
-    <script src="assets/news/gaming-news.js?v=20261206-thm-v17" defer></script>
-    <script src="assets/bazaar/catalog.js?v=20261206-thm-v17" defer></script>
-    <script src="script.js?v=20261206-thm-v17" defer></script>
-    <script src="news.js?v=20261206-thm-v17" defer></script>
-    <script src="bazaar.js?v=20261206-thm-v17" defer></script>
+    <script src="theme.js?v=20261206-thm-v18"></script>
+    <link rel="stylesheet" href="styles.css?v=20261206-thm-v18" />
+    <link rel="stylesheet" href="news.css?v=20261206-thm-v18" />
+    <link rel="stylesheet" href="bazaar.css?v=20261206-thm-v18" />
+    <script src="assets/farsisaz/live-games.js?v=20261206-thm-v18" defer></script>
+    <script src="assets/avamovie/live-banners.js?v=20261206-thm-v18" defer></script>
+    <script src="assets/news/tech-news.js?v=20261206-thm-v18" defer></script>
+    <script src="assets/news/gaming-news.js?v=20261206-thm-v18" defer></script>
+    <script src="assets/bazaar/catalog.js?v=20261206-thm-v18" defer></script>
+    <script src="script.js?v=20261206-thm-v18" defer></script>
+    <script src="news.js?v=20261206-thm-v18" defer></script>
+    <script src="bazaar.js?v=20261206-thm-v18" defer></script>
   </head>
   <body>
     <!-- فیلتر انکسار شیشه مایع (Liquid Glass Refraction) -->
@@ -971,21 +972,21 @@
 
               <!-- نمایشگر تعاملی حس واقعی فارسی‌ساز در بازی‌ها -->
               <div class="farsisaz-stage" aria-label="پیش‌نمایش تعاملی زیرنویس فارسی بازی‌ها">
-                <div class="fs-game-tabs" role="tablist" aria-label="نمونه بازی‌ها برای پیش‌نمایش زیرنویس">
-                  <button type="button" class="btn btn-hud btn-sm fs-game-tab is-active" role="tab" aria-selected="true" data-fs-game="gow">
-                    <span>God of War</span>
+                <div class="fs-game-tabs" id="fs-game-tabs" role="tablist" aria-label="نمونه بازی‌ها برای پیش‌نمایش زیرنویس">
+                  <button type="button" class="btn btn-hud btn-sm fs-game-tab is-active" role="tab" aria-selected="true" data-fs-game="grand-theft-auto-vi">
+                    <span>GTA VI</span>
                   </button>
-                  <button type="button" class="btn btn-hud btn-sm fs-game-tab" role="tab" aria-selected="false" data-fs-game="cyberpunk">
-                    <span>Cyberpunk 2077</span>
+                  <button type="button" class="btn btn-hud btn-sm fs-game-tab" role="tab" aria-selected="false" data-fs-game="zero-parades-for-dead-spies">
+                    <span>Zero Parades</span>
                   </button>
-                  <button type="button" class="btn btn-hud btn-sm fs-game-tab" role="tab" aria-selected="false" data-fs-game="witcher">
-                    <span>Witcher 3</span>
+                  <button type="button" class="btn btn-hud btn-sm fs-game-tab" role="tab" aria-selected="false" data-fs-game="metro-exodus">
+                    <span>Metro Exodus</span>
                   </button>
-                  <button type="button" class="btn btn-hud btn-sm fs-game-tab" role="tab" aria-selected="false" data-fs-game="elden">
-                    <span>Elden Ring</span>
+                  <button type="button" class="btn btn-hud btn-sm fs-game-tab" role="tab" aria-selected="false" data-fs-game="asassins-creed-origins">
+                    <span>AC Origins</span>
                   </button>
-                  <button type="button" class="btn btn-hud btn-sm fs-game-tab" role="tab" aria-selected="false" data-fs-game="valhalla">
-                    <span>AC Valhalla</span>
+                  <button type="button" class="btn btn-hud btn-sm fs-game-tab" role="tab" aria-selected="false" data-fs-game="ace-combat-8-wings-of-theve">
+                    <span>Ace Combat 8</span>
                   </button>
                   <a
                     class="btn btn-hud btn-sm fs-more-games-tab"
@@ -1009,19 +1010,21 @@
                 <div class="fs-cinema-screen" id="fs-cinema-screen">
                   <img
                     id="fs-screen-img"
-                    src="assets/artbooks/01-god-of-war-ragnarok.jpg"
+                    src="https://farsisaz.com/wp-content/uploads/2026/11/GTA-Vi-gallery-1.jpg"
                     alt="پیش‌نمایش تجربه زیرنویس فارسی بازی در سایت فارسیساز"
                     loading="lazy"
+                    referrerpolicy="no-referrer"
+                    onerror="if(this.dataset.retried!=='1'){this.dataset.retried='1';this.src='assets/artbooks/01-god-of-war-ragnarok.jpg';}"
                   />
                   <div class="fs-screen-scrim" aria-hidden="true"></div>
 
                   <div class="fs-subtitle-box" id="fs-subtitle-box">
-                    <span class="fs-speaker-tag" id="fs-speaker-tag" dir="ltr">KRATOS · GOD OF WAR RAGNARÖK</span>
+                    <span class="fs-speaker-tag" id="fs-speaker-tag" dir="ltr">LUCIA · GRAND THEFT AUTO VI</span>
                     <p class="fs-quote-en" id="fs-quote-en" dir="ltr" lang="en">
-                      "Death can have me, when it earns me."
+                      "The only way we get through this is by sticking together."
                     </p>
                     <p class="fs-quote-fa" id="fs-quote-fa">
-                      «مرگ زمانی سراغ من می‌آید که لیاقتش را داشته باشد.»
+                      «تنها راهی که از این وضعیت بیرون بیاییم این است که پشت هم بایستیم.»
                     </p>
                   </div>
                 </div>
@@ -1616,108 +1619,124 @@
               </p>
             </div>
 
-            <article class="iranbaba-billboard reveal" aria-label="سرویس خرید مستقیم از آمازون امارات با کمک ایران بابا">
-              <div class="iranbaba-cover" aria-hidden="true">
-                <img
-                  src="assets/iraanbaba/amazon-ae-cover.jpg"
-                  alt="خرید مستقیم قطعات کامپیوتر، لپ‌تاپ و گجت‌ها از آمازون امارات با کمک ایران بابا"
-                  loading="lazy"
-                />
+            <article class="ava-billboard iranbaba-billboard reveal" aria-label="سرویس خرید مستقیم از آمازون امارات با کمک ایران بابا">
+              <div class="ava-slides" aria-hidden="true">
+                <figure class="ava-slide is-active">
+                  <img
+                    src="assets/iraanbaba/amazon-ae-cover.jpg"
+                    alt="خرید مستقیم قطعات کامپیوتر، لپ‌تاپ و گجت‌ها از آمازون امارات با کمک ایران بابا"
+                    loading="lazy"
+                  />
+                </figure>
               </div>
-              <div class="iranbaba-vignette" aria-hidden="true"></div>
+              <div class="ava-billboard-vignette" aria-hidden="true"></div>
 
-              <div class="iranbaba-top">
-                <a
-                  class="iranbaba-top-pill"
-                  href="https://iraanbaba.com/amazon/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  خرید مستقیم از آمازون امارات · تا ۱۰ محصول در هر درخواست ↗
-                </a>
-                <a
-                  class="iranbaba-top-pill iranbaba-top-pill--ae"
-                  href="https://www.amazon.ae/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  dir="ltr"
-                  lang="en"
-                >
-                  Amazon.ae · eBay ↗
-                </a>
-              </div>
-
-              <div class="iranbaba-glass-overlay">
-                <div class="iranbaba-overlay-main">
-                  <span class="iranbaba-kicker">IRANBABA × AMAZON UAE · پل ارتباطی تو با دنیای آمازون</span>
-                  <h3>از جست‌وجو در آمازون امارات تا تحویل اکسپرس با پیش‌فاکتور تومانی</h3>
-                  <p>
-                    لینک کالاهای دلخواهت — از کارت گرافیک و SSD گرفته تا لپ‌تاپ، ساعت هوشمند، کیبورد و هدفون — را در بخش خرید از آمازونِ ایران بابا ثبت کن؛ کارشناسان پیش‌فاکتور نهایی به تومان (شامل قیمت خرید، هزینه حمل و خدمات) را آماده می‌کنند تا با پرداخت ایمن، سفارشت را درب منزل تحویل بگیری.
-                  </p>
-                  <div class="iranbaba-inline-perks" aria-label="مزایای خرید از آمازون امارات با ایران بابا">
-                    <span>✓ پیش‌فاکتور تومانی شفاف</span>
-                    <span>✓ پرداخت ایمن داخلی</span>
-                    <span>✓ ارسال اکسپرس تا درب منزل</span>
-                    <span>✓ تضمین اصالت طبق اعلام فروشگاه</span>
-                  </div>
-                </div>
-
-                <ol class="iranbaba-steps" aria-label="مراحل خرید مستقیم از آمازون امارات با ایران بابا">
-                  <li class="iranbaba-step">
-                    <span class="iranbaba-step-num">۰۱</span>
-                    <div>
-                      <strong>انتخاب کالا در Amazon.ae</strong>
-                      <small>یافتن محصول و کپی لینک</small>
-                    </div>
-                  </li>
-                  <li class="iranbaba-step">
-                    <span class="iranbaba-step-num">۰۲</span>
-                    <div>
-                      <strong>ارسال لینک به ایران بابا</strong>
-                      <small>تا حداکثر ۱۰ کالا در یک فرم</small>
-                    </div>
-                  </li>
-                  <li class="iranbaba-step">
-                    <span class="iranbaba-step-num">۰۳</span>
-                    <div>
-                      <strong>پیش‌فاکتور نهایی به تومان</strong>
-                      <small>شفاف با احتساب حمل و خدمات</small>
-                    </div>
-                  </li>
-                  <li class="iranbaba-step">
-                    <span class="iranbaba-step-num">۰۴</span>
-                    <div>
-                      <strong>پرداخت ایمن و ارسال اکسپرس</strong>
-                      <small>تضمین اصالت طبق اعلام فروشگاه</small>
-                    </div>
-                  </li>
-                </ol>
-
-                <div class="iranbaba-cta-row">
+              <div class="ava-billboard-top">
+                <div class="ava-live-genre">
                   <a
-                    class="iranbaba-liquid-btn iranbaba-liquid-btn--accent"
+                    class="spotlight-badge ava-genre-badge"
                     href="https://iraanbaba.com/amazon/"
                     target="_blank"
                     rel="noopener noreferrer"
                   >
-                    <span>ثبت لینک و خرید از آمازون ↗</span>
+                    <span class="nav-status-dot" aria-hidden="true"></span>
+                    <span>خرید مستقیم از آمازون امارات · تا ۱۰ محصول در هر درخواست</span>
+                    <span aria-hidden="true">↗</span>
                   </a>
+                </div>
+
+                <div class="ava-carousel-controls">
                   <a
-                    class="iranbaba-liquid-btn"
+                    class="spotlight-badge ava-genre-badge"
                     href="https://www.amazon.ae/"
                     target="_blank"
                     rel="noopener noreferrer"
+                    dir="ltr"
+                    lang="en"
                   >
-                    <span>جست‌وجو در Amazon.ae ↗</span>
+                    <span>Amazon.ae · eBay</span>
+                    <span aria-hidden="true">↗</span>
                   </a>
-                  <a
-                    class="iranbaba-liquid-btn"
-                    href="https://iraanbaba.com/"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                  >
-                    <span>فروشگاه ایران بابا ↗</span>
-                  </a>
+                </div>
+              </div>
+
+              <div class="ava-glass-overlay">
+                <div class="ava-overlay-main">
+                  <span class="ava-brand-kicker">IRANBABA × AMAZON UAE · پل ارتباطی تو با دنیای آمازون</span>
+                  <h3>خرید مستقیم از آمازون امارات با کمک ایران بابا</h3>
+                  <p>
+                    لینک کالاهای دلخواهت — از کارت گرافیک و SSD تا لپ‌تاپ، کیبورد و گجت‌ها — را از Amazon.ae یا eBay بفرست تا با پیش‌فاکتور نهایی به تومان، پرداخت ایمن و ارسال اکسپرس درب منزل تحویل بگیری.
+                  </p>
+                  <p class="iranbaba-flow-line">
+                    ۱. انتخاب در Amazon.ae ← ۲. ارسال تا ۱۰ لینک به ایران بابا ← ۳. پیش‌فاکتور تومانی ← ۴. پرداخت ایمن و ارسال اکسپرس
+                  </p>
+                </div>
+
+                <div class="ava-overlay-side">
+                  <div class="ava-device-badges" aria-label="ویژگی‌های سفارش از آمازون امارات با کمک ایران بابا">
+                    <span class="ava-os-icon" title="خرید مستقیم از Amazon.ae و eBay" aria-label="خرید از آمازون امارات و ای‌بی">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3.6 9h16.8M3.6 15h16.8M12 3a14.5 14.5 0 0 1 0 18M12 3a14.5 14.5 0 0 0 0 18"/></svg>
+                    </span>
+                    <span class="ava-os-icon" title="ثبت تا ۱۰ لینک محصول در یک فرم" aria-label="ثبت تا ۱۰ لینک">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
+                    </span>
+                    <span class="ava-os-icon" title="صدور پیش‌فاکتور شفاف به تومان" aria-label="پیش‌فاکتور شفاف به تومان">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 7h8M8 12h8M8 16h5"/></svg>
+                    </span>
+                    <span class="ava-os-icon" title="پرداخت ایمن داخلی و تضمین اصالت طبق اعلام فروشگاه" aria-label="پرداخت ایمن و تضمین اصالت">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 5-3.5 8.8-7 10-3.5-1.2-7-5-7-10V6l7-3Z"/><path d="m9 12 2 2 4-4"/></svg>
+                    </span>
+                    <span class="ava-os-icon" title="ارسال اکسپرس تا درب منزل" aria-label="ارسال اکسپرس تا درب منزل">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7 8.7 5 8.7-5M12 22V12"/></svg>
+                    </span>
+                  </div>
+
+                  <div class="ava-cta-group iranbaba-cta-stack">
+                    <a
+                      class="btn btn-hud btn-hud-accent btn-lg ava-btn-primary iranbaba-cta-full"
+                      href="https://iraanbaba.com/amazon/"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      <span class="hud-btn-frame" aria-hidden="true">
+                        <span class="cta-corner cta-tl"></span>
+                        <span class="cta-corner cta-tr"></span>
+                        <span class="cta-corner cta-bl"></span>
+                        <span class="cta-corner cta-br"></span>
+                      </span>
+                      <span>ثبت لینک و خرید از آمازون امارات</span>
+                      <span aria-hidden="true">↗</span>
+                      <span class="cta-hud-line" aria-hidden="true"></span>
+                    </a>
+
+                    <a
+                      class="btn btn-hud ava-btn-apps"
+                      href="https://www.amazon.ae/"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      <span class="hud-btn-frame" aria-hidden="true">
+                        <span class="cta-corner cta-tl"></span>
+                        <span class="cta-corner cta-br"></span>
+                      </span>
+                      <span>جست‌وجو در Amazon.ae</span>
+                      <span aria-hidden="true">↗</span>
+                    </a>
+
+                    <a
+                      class="btn btn-hud ava-btn-apps"
+                      href="https://iraanbaba.com/"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      <span class="hud-btn-frame" aria-hidden="true">
+                        <span class="cta-corner cta-tl"></span>
+                        <span class="cta-corner cta-br"></span>
+                      </span>
+                      <span>ورود به سایت ایران بابا</span>
+                      <span aria-hidden="true">↗</span>
+                    </a>
+                  </div>
                 </div>
               </div>
             </article>

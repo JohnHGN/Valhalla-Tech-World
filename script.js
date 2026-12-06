@@ -1713,83 +1713,216 @@ function initSideDockSpy() {
   updateActiveDock();
 }
 
-/* ---------- شبیه‌ساز تعاملی پارتنر گیمینگ فارسیساز ---------- */
-const FARSISAZ_GAMES = {
-  gow: {
-    speaker: "KRATOS · GOD OF WAR RAGNARÖK",
+/* ---------- شبیه‌ساز تعاملی و خودکار پارتنر گیمینگ فارسیساز ---------- */
+const FARSISAZ_FALLBACK_GAMES = [
+  {
+    key: "grand-theft-auto-vi",
+    tabLabel: "GTA VI",
+    titleFa: "سرقت بزرگ اتومبیل 6",
+    speaker: "LUCIA · GRAND THEFT AUTO VI",
     platform: "PC · PS4 / PS5",
-    img: "assets/artbooks/01-god-of-war-ragnarok.jpg",
-    en: "\"Death can have me, when it earns me.\"",
-    fa: "«مرگ زمانی سراغ من می‌آید که لیاقتش را داشته باشد.»",
+    img: "https://farsisaz.com/wp-content/uploads/2026/11/GTA-Vi-gallery-1.jpg",
+    fallback: "assets/artbooks/01-god-of-war-ragnarok.jpg",
+    link: "https://farsisaz.com/product/grand-theft-auto-vi/",
+    en: '"The only way we get through this is by sticking together."',
+    fa: "«تنها راهی که از این وضعیت بیرون بیاییم این است که پشت هم بایستیم.»",
   },
-  cyberpunk: {
-    speaker: "JOHNNY SILVERHAND · CYBERPUNK 2077",
-    platform: "PC · PS5",
-    img: "assets/artbooks/02-cyberpunk-2077.jpg",
-    en: "\"Wake the f*** up, Samurai. We have a city to burn.\"",
-    fa: "«بیدار شو سامورایی؛ یک شهر برای سوزاندن داریم.»",
+  {
+    key: "zero-parades-for-dead-spies",
+    tabLabel: "Zero Parades",
+    titleFa: "نمایش های صفر: برای جاسوسان مرده",
+    speaker: "HERSHEL · ZERO PARADES",
+    platform: "PC",
+    img: "https://farsisaz.com/wp-content/uploads/2026/10/zero-parades-cover.jpg",
+    fallback: "assets/artbooks/02-cyberpunk-2077.jpg",
+    link: "https://farsisaz.com/product/zero-parades-for-dead-spies/",
+    en: '"The hardest mission is facing the past that never lets you go."',
+    fa: "«سخت‌ترین مأموریت، روبه‌رو شدن با گذشته‌ای است که هنوز رهایت نمی‌کند.»",
   },
-  witcher: {
-    speaker: "GERALT OF RIVIA · THE WITCHER 3",
-    platform: "PC · PS4 / PS5",
-    img: "assets/artbooks/05-the-witcher.jpg",
-    en: "\"Evil is evil. Lesser, greater, middling… it's all the same.\"",
-    fa: "«شر، شر است؛ کوچک، بزرگ یا میانه… همه‌اش یکی است.»",
+  {
+    key: "metro-exodus",
+    tabLabel: "Metro Exodus",
+    titleFa: "مترو: مهاجرت",
+    speaker: "ARTYOM · METRO EXODUS",
+    platform: "PC",
+    img: "https://farsisaz.com/wp-content/uploads/2026/10/metro-exodus-cover.jpg",
+    fallback: "assets/artbooks/05-the-witcher.jpg",
+    link: "https://farsisaz.com/product/metro-exodus/",
+    en: '"If not us, then who?"',
+    fa: "«اگر ما برای آینده نجنگیم، پس چه کسی می‌جنگد؟»",
   },
-  elden: {
-    speaker: "MELINA · ELDEN RING",
-    platform: "PC · PS4 / PS5",
-    img: "assets/artbooks/03-elden-ring.jpg",
-    en: "\"I offer you an accord, Tarnished.\"",
-    fa: "«من به تو یک پیمان پیشنهاد می‌دهم، ای تارنیشد.»",
+  {
+    key: "asassins-creed-origins",
+    tabLabel: "AC Origins",
+    titleFa: "فرقه قاتلین: ریشه ها",
+    speaker: "BAYEK · ASSASSIN'S CREED ORIGINS",
+    platform: "PC",
+    img: "https://farsisaz.com/wp-content/uploads/2026/09/assassins-creed-origins-cover.jpeg",
+    fallback: "assets/artbooks/03-elden-ring.jpg",
+    link: "https://farsisaz.com/product/asassins-creed-origins/",
+    en: '"Sleep? I never sleep. I just wait in the shadows."',
+    fa: "«خواب؟ من هرگز نمی‌خوابم؛ فقط در میان سایه‌ها منتظر می‌مانم.»",
   },
-  valhalla: {
-    speaker: "EIVOR · ASSASSIN'S CREED VALHALLA",
-    platform: "PC · PS4 / PS5",
-    img: "assets/artbooks/07-ac-valhalla.jpg",
-    en: "\"My destiny is mine to weave, Odin.\"",
-    fa: "«این من هستم که سرنوشت خودم را می‌بافم، اودین.»",
+  {
+    key: "ace-combat-8-wings-of-theve",
+    tabLabel: "Ace Combat 8",
+    titleFa: "نبرد هوایی ۸: بال‌های تِو",
+    speaker: "PILOT · ACE COMBAT 8",
+    platform: "PC",
+    img: "https://farsisaz.com/wp-content/uploads/2026/10/ace-combat-8-cover.jpg",
+    fallback: "assets/artbooks/07-ac-valhalla.jpg",
+    link: "https://farsisaz.com/product/ace-combat-8-wings-of-theve/",
+    en: '"When the sky falls, only one wing can reclaim it."',
+    fa: "«وقتی آسمان سقوط می‌کند، فقط یک خلبان می‌تواند دوباره آن را پس بگیرد.»",
   },
-};
+];
 
-function initFarsisazShowcase() {
+async function initFarsisazShowcase() {
+  const stage = document.querySelector(".farsisaz-stage");
+  const tabsWrap = document.getElementById("fs-game-tabs") || document.querySelector(".fs-game-tabs");
   const screenImg = document.getElementById("fs-screen-img");
   const speakerTag = document.getElementById("fs-speaker-tag");
   const platformTag = document.getElementById("fs-platform-tag");
   const quoteEn = document.getElementById("fs-quote-en");
   const quoteFa = document.getElementById("fs-quote-fa");
   const subBox = document.getElementById("fs-subtitle-box");
-  if (!screenImg || !subBox) return;
+  if (!stage || !tabsWrap || !screenImg || !subBox) return;
 
-  document.addEventListener("click", (e) => {
+  let activeGames =
+    window.__VALHALLA_FARSISAZ__ &&
+    Array.isArray(window.__VALHALLA_FARSISAZ__.games) &&
+    window.__VALHALLA_FARSISAZ__.games.length
+      ? window.__VALHALLA_FARSISAZ__.games
+      : FARSISAZ_FALLBACK_GAMES;
+
+  let currentIdx = 0;
+  let timerId = null;
+
+  function escapeFsAttr(val) {
+    return String(val || "").replace(/"/g, "&quot;");
+  }
+
+  function renderTabs(games) {
+    activeGames = games;
+    const moreLink = tabsWrap.querySelector(".fs-more-games-tab");
+    const moreHtml = moreLink
+      ? moreLink.outerHTML
+      : `<a class="btn btn-hud btn-sm fs-more-games-tab" href="https://farsisaz.com/" target="_blank" rel="noopener noreferrer" title="مشاهده همه بازی‌های فارسی‌سازی‌شده در فارسیساز"><span>+ ده‌ها بازی دیگر… ↗</span></a>`;
+
+    const tabButtonsHtml = games
+      .map((game, idx) => {
+        const active = idx === 0;
+        const safeKey = escapeFsAttr(game.key);
+        const label = String(game.tabLabel || game.titleFa || idx + 1)
+          .replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;");
+        return `<button type="button" class="btn btn-hud btn-sm fs-game-tab${active ? " is-active" : ""}" role="tab" aria-selected="${active}" data-fs-game="${safeKey}" data-fs-idx="${idx}"><span>${label}</span></button>`;
+      })
+      .join("");
+
+    tabsWrap.innerHTML = tabButtonsHtml + moreHtml;
+    showGame(0);
+  }
+
+  function showGame(nextIdx) {
+    if (!activeGames.length) return;
+    currentIdx = (nextIdx + activeGames.length) % activeGames.length;
+    const data = activeGames[currentIdx];
+    const tabBtns = tabsWrap.querySelectorAll("[data-fs-game]");
+    tabBtns.forEach((btn, idx) => {
+      const active = idx === currentIdx;
+      btn.classList.toggle("is-active", active);
+      btn.setAttribute("aria-selected", String(active));
+    });
+
+    const fallbackSrc =
+      data.fallback ||
+      FARSISAZ_FALLBACK_GAMES[currentIdx % FARSISAZ_FALLBACK_GAMES.length].fallback;
+    screenImg.referrerPolicy = "no-referrer";
+    screenImg.dataset.retried = "";
+    screenImg.onerror = function () {
+      if (this.dataset.retried !== "1") {
+        this.dataset.retried = "1";
+        this.src = fallbackSrc;
+      }
+    };
+    screenImg.alt = `${data.titleFa || data.tabLabel || "بازی فارسیساز"} — پیش‌نمایش فارسیساز`;
+    screenImg.src = data.img || fallbackSrc;
+
+    if (speakerTag) speakerTag.textContent = data.speaker || "";
+    if (platformTag) platformTag.textContent = data.platform || "PC · PS4 / PS5";
+    if (quoteEn) quoteEn.textContent = data.en || "";
+    if (quoteFa) quoteFa.textContent = data.fa || "";
+  }
+
+  function startAuto() {
+    clearInterval(timerId);
+    timerId = setInterval(() => showGame(currentIdx + 1), 5000);
+  }
+
+  function stopAuto() {
+    clearInterval(timerId);
+  }
+
+  tabsWrap.addEventListener("click", (e) => {
     const gameTab = e.target.closest("[data-fs-game]");
-    if (gameTab) {
-      const data = FARSISAZ_GAMES[gameTab.dataset.fsGame];
-      if (!data) return;
-      document.querySelectorAll("[data-fs-game]").forEach((btn) => {
-        const active = btn === gameTab;
-        btn.classList.toggle("is-active", active);
-        btn.setAttribute("aria-selected", String(active));
-      });
-      screenImg.src = data.img;
-      if (speakerTag) speakerTag.textContent = data.speaker;
-      if (platformTag) platformTag.textContent = data.platform;
-      if (quoteEn) quoteEn.textContent = data.en;
-      if (quoteFa) quoteFa.textContent = data.fa;
-      return;
-    }
-
-    const modeBtn = e.target.closest("[data-fs-mode]");
-    if (modeBtn) {
-      const isEnOnly = modeBtn.dataset.fsMode === "en";
-      subBox.classList.toggle("is-en-only", isEnOnly);
-      document.querySelectorAll("[data-fs-mode]").forEach((btn) => {
-        const active = btn === modeBtn;
-        btn.classList.toggle("is-active", active);
-        btn.setAttribute("aria-pressed", String(active));
-      });
+    if (!gameTab) return;
+    const idx = Number(gameTab.dataset.fsIdx);
+    if (!Number.isNaN(idx)) {
+      showGame(idx);
+      startAuto();
     }
   });
+
+  stage.addEventListener("click", (e) => {
+    const modeBtn = e.target.closest("[data-fs-mode]");
+    if (!modeBtn) return;
+    const isEnOnly = modeBtn.dataset.fsMode === "en";
+    subBox.classList.toggle("is-en-only", isEnOnly);
+    stage.querySelectorAll("[data-fs-mode]").forEach((btn) => {
+      const active = btn === modeBtn;
+      btn.classList.toggle("is-active", active);
+      btn.setAttribute("aria-pressed", String(active));
+    });
+    startAuto();
+  });
+
+  stage.addEventListener("mouseenter", stopAuto);
+  stage.addEventListener("mouseleave", startAuto);
+  stage.addEventListener("focusin", stopAuto);
+  stage.addEventListener("focusout", (e) => {
+    if (!stage.contains(e.relatedTarget)) startAuto();
+  });
+
+  renderTabs(activeGames);
+  startAuto();
+
+  if (location.protocol !== "file:") {
+    const sources = [
+      "https://valhalla-bazaar-api.knjhgbtbp9.workers.dev/farsisaz",
+      `assets/farsisaz/live-games.json?ts=${Date.now()}`,
+    ];
+    for (const srcUrl of sources) {
+      try {
+        const res = await fetch(srcUrl, { cache: "no-store" });
+        if (!res.ok) continue;
+        const payload = await res.json();
+        if (Array.isArray(payload.games) && payload.games.length) {
+          const sameAll =
+            payload.games.length === activeGames.length &&
+            payload.games[0]?.img === activeGames[0]?.img &&
+            payload.games[0]?.key === activeGames[0]?.key;
+          if (!sameAll) {
+            renderTabs(payload.games.slice(0, 5));
+            startAuto();
+          }
+          break;
+        }
+      } catch {
+        // Fallback cleanly to next Farsisaz source
+      }
+    }
+  }
 }
 
 /* ---------- اسلایدر خودکار بنرهای سینمایی زنده آوا مووی ---------- */

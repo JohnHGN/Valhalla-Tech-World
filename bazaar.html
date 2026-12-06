@@ -18,12 +18,12 @@
     <link rel="icon" href="assets/brand/favicon-dark-512.png?v=20261202" type="image/png" media="(prefers-color-scheme: dark)" />
     <link rel="icon" href="assets/brand/favicon-light-512.png?v=20261202" type="image/png" media="(prefers-color-scheme: light)" />
     <link rel="apple-touch-icon" href="assets/brand/favicon-dark-512.png?v=20261202" />
-    <script src="theme.js?v=20261206-thm-v17"></script>
-    <link rel="stylesheet" href="styles.css?v=20261206-thm-v17" />
-    <link rel="stylesheet" href="news.css?v=20261206-thm-v17" />
-    <link rel="stylesheet" href="bazaar.css?v=20261206-thm-v17" />
-    <script src="assets/bazaar/catalog.js?v=20261206-thm-v17" defer></script>
-    <script src="bazaar.js?v=20261206-thm-v17" defer></script>
+    <script src="theme.js?v=20261206-thm-v18"></script>
+    <link rel="stylesheet" href="styles.css?v=20261206-thm-v18" />
+    <link rel="stylesheet" href="news.css?v=20261206-thm-v18" />
+    <link rel="stylesheet" href="bazaar.css?v=20261206-thm-v18" />
+    <script src="assets/bazaar/catalog.js?v=20261206-thm-v18" defer></script>
+    <script src="bazaar.js?v=20261206-thm-v18" defer></script>
   </head>
   <body class="news-standalone-page" data-bazaar-page>
     <header class="navbar topbar">
@@ -133,60 +133,96 @@
 
           <div class="bazaar-metasearch-box" data-bazaar-metasearch></div>
 
-          <article class="iranbaba-billboard iranbaba-billboard--compact" aria-label="خرید مستقیم از آمازون امارات با کمک ایران بابا">
-            <div class="iranbaba-cover" aria-hidden="true">
-              <img
-                src="assets/iraanbaba/amazon-ae-cover.jpg"
-                alt="خرید مستقیم از آمازون امارات با کمک ایران بابا"
-                loading="lazy"
-              />
+          <article class="ava-billboard iranbaba-billboard iranbaba-billboard--compact" aria-label="خرید مستقیم از آمازون امارات با کمک ایران بابا">
+            <div class="ava-slides" aria-hidden="true">
+              <figure class="ava-slide is-active">
+                <img
+                  src="assets/iraanbaba/amazon-ae-cover.jpg"
+                  alt="خرید مستقیم از آمازون امارات با کمک ایران بابا"
+                  loading="lazy"
+                />
+              </figure>
             </div>
-            <div class="iranbaba-vignette" aria-hidden="true"></div>
-            <div class="iranbaba-top">
-              <a
-                class="iranbaba-top-pill"
-                href="https://iraanbaba.com/amazon/"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                سفارش مستقیم از آمازون امارات · تا ۱۰ محصول ↗
-              </a>
-              <a
-                class="iranbaba-top-pill iranbaba-top-pill--ae"
-                href="https://www.amazon.ae/"
-                target="_blank"
-                rel="noopener noreferrer"
-                dir="ltr"
-                lang="en"
-              >
-                Amazon.ae · eBay ↗
-              </a>
+            <div class="ava-billboard-vignette" aria-hidden="true"></div>
+            <div class="ava-billboard-top">
+              <div class="ava-live-genre">
+                <a
+                  class="spotlight-badge ava-genre-badge"
+                  href="https://iraanbaba.com/amazon/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <span class="nav-status-dot" aria-hidden="true"></span>
+                  <span>سفارش مستقیم از آمازون امارات · تا ۱۰ محصول</span>
+                  <span aria-hidden="true">↗</span>
+                </a>
+              </div>
+              <div class="ava-carousel-controls">
+                <a
+                  class="spotlight-badge ava-genre-badge"
+                  href="https://www.amazon.ae/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  dir="ltr"
+                  lang="en"
+                >
+                  <span>Amazon.ae · eBay</span>
+                  <span aria-hidden="true">↗</span>
+                </a>
+              </div>
             </div>
-            <div class="iranbaba-glass-overlay">
-              <div class="iranbaba-overlay-main">
-                <span class="iranbaba-kicker">IRANBABA × AMAZON UAE · پل ارتباطی تو با دنیای آمازون</span>
+            <div class="ava-glass-overlay">
+              <div class="ava-overlay-main">
+                <span class="ava-brand-kicker">IRANBABA × AMAZON UAE · پل ارتباطی تو با دنیای آمازون</span>
                 <h3>خرید مستقیم از آمازون امارات با کمک ایران بابا</h3>
                 <p>
                   کالای مدنظرت را در Amazon.ae یا eBay انتخاب کن و لینک آن را بفرست تا با پیش‌فاکتور نهایی تومانی و ارسال اکسپرس درب منزل تحویل بگیری.
                 </p>
               </div>
-              <div class="iranbaba-cta-row iranbaba-cta-row--2">
-                <a
-                  class="iranbaba-liquid-btn iranbaba-liquid-btn--accent"
-                  href="https://iraanbaba.com/amazon/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  <span>ثبت لینک در ایران بابا ↗</span>
-                </a>
-                <a
-                  class="iranbaba-liquid-btn"
-                  href="https://www.amazon.ae/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  <span>مشاهده Amazon.ae ↗</span>
-                </a>
+              <div class="ava-overlay-side">
+                <div class="ava-cta-group iranbaba-cta-stack">
+                  <a
+                    class="btn btn-hud btn-hud-accent btn-lg ava-btn-primary iranbaba-cta-full"
+                    href="https://iraanbaba.com/amazon/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <span class="hud-btn-frame" aria-hidden="true">
+                      <span class="cta-corner cta-tl"></span>
+                      <span class="cta-corner cta-tr"></span>
+                      <span class="cta-corner cta-bl"></span>
+                      <span class="cta-corner cta-br"></span>
+                    </span>
+                    <span>ثبت لینک در ایران بابا</span>
+                    <span aria-hidden="true">↗</span>
+                  </a>
+                  <a
+                    class="btn btn-hud ava-btn-apps"
+                    href="https://www.amazon.ae/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <span class="hud-btn-frame" aria-hidden="true">
+                      <span class="cta-corner cta-tl"></span>
+                      <span class="cta-corner cta-br"></span>
+                    </span>
+                    <span>Amazon.ae</span>
+                    <span aria-hidden="true">↗</span>
+                  </a>
+                  <a
+                    class="btn btn-hud ava-btn-apps"
+                    href="https://iraanbaba.com/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <span class="hud-btn-frame" aria-hidden="true">
+                      <span class="cta-corner cta-tl"></span>
+                      <span class="cta-corner cta-br"></span>
+                    </span>
+                    <span>سایت ایران بابا</span>
+                    <span aria-hidden="true">↗</span>
+                  </a>
+                </div>
               </div>
             </div>
           </article>
