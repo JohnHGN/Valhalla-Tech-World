@@ -547,6 +547,76 @@ async function handleSearch(url) {
   });
 }
 
+/* ==================== همگام‌سازی زنده بنرهای آوا مووی ==================== */
+const AVAMOVIE_FALLBACKS = [
+  "assets/avamovie/slide-thriller.jpg",
+  "assets/avamovie/slide-action.jpg",
+  "assets/avamovie/slide-scifi.jpg",
+  "assets/avamovie/slide-epic.jpg",
+  "assets/avamovie/slide-drama.jpg",
+];
+
+async function handleAvaMovie() {
+  try {
+    const res = await fetchWithTimeout(
+      "https://avamovie.shop/",
+      {
+        headers: {
+          "Accept-Language": "fa-IR,fa;q=0.9,en-US;q=0.8",
+        },
+      },
+      9000
+    );
+    if (!res.ok) {
+      return jsonResponse({ error: "خطا در ارتباط با آوا مووی", status: res.status }, 502);
+    }
+    const html = await res.text();
+    const secM = html.match(/<div class="slider-main-new">([\s\S]*?)<div class="section-box/);
+    const chunk = secM ? secM[1] : html;
+    const blocks = chunk.split('<div class="s-item ').slice(1, 11);
+    const slides = [];
+    for (let idx = 0; idx < blocks.length; idx++) {
+      const blk = blocks[idx];
+      const bgM = blk.match(/bg desktop[^>]*url\(['"]?([^)'"]+)['"]?\)/);
+      const titleM = blk.match(/class="title"[^>]*>([^<]+)</);
+      const hrefM = blk.match(/<a href="([^"]+)"[^>]*class="title"/);
+      const yearM = blk.match(/<div class="year">\(([^)]+)\)<\/div>/);
+      const imdbM = blk.match(/f-item imdb[\s\S]*?<strong>([^<]+)<\/strong>/);
+      const genreMatches = [...blk.matchAll(/class="gitem">([^<]+)<\/a>/g)].map((m) => m[1].trim()).filter(Boolean);
+      const imgUrl = bgM ? bgM[1].trim() : "";
+      const title = titleM ? decodeHtmlEntities(titleM[1].trim()) : "";
+      if (!imgUrl || !title) continue;
+      slides.push({
+        title,
+        year: yearM ? yearM[1].trim() : "",
+        imdb: imdbM ? imdbM[1].trim() : "",
+        genres: genreMatches.slice(0, 3),
+        image: imgUrl,
+        fallback: AVAMOVIE_FALLBACKS[idx % AVAMOVIE_FALLBACKS.length],
+        link: hrefM ? hrefM[1].trim() : "https://avamovie.shop/",
+      });
+    }
+    if (!slides.length) {
+      return jsonResponse({ error: "اسلاید فعالی از آوا مووی دریافت نشد." }, 502);
+    }
+    return jsonResponse(
+      {
+        source: "https://avamovie.shop/",
+        updatedAt: new Date().toISOString(),
+        total: slides.length,
+        slides,
+      },
+      200,
+      1800
+    );
+  } catch (err) {
+    return jsonResponse(
+      { error: err instanceof Error ? err.message : String(err) },
+      502
+    );
+  }
+}
+
 export default {
   async fetch(request, env, ctx) {
     if (request.method === "OPTIONS") {
@@ -562,8 +632,8 @@ export default {
         {
           ok: true,
           service: "valhalla-bazaar-api",
-          version: 2,
-          sources: ["technolife", "basalam", "exogame", "fafait", "call2tech", "loadingpc", "amiranexp", "hamora"],
+          version: 4,
+          sources: ["technolife", "basalam", "exogame", "fafait", "call2tech", "loadingpc", "amiranexp", "hamora", "avamovie"],
           time: new Date().toISOString(),
         },
         200,
@@ -579,6 +649,8 @@ export default {
     let response;
     if (url.pathname === "/search") {
       response = await handleSearch(url);
+    } else if (url.pathname === "/avamovie") {
+      response = await handleAvaMovie();
     } else {
       response = jsonResponse({ error: "Not Found" }, 404);
     }
