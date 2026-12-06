@@ -4818,19 +4818,21 @@ a.ava-genre-badge:hover {
 
 .iranbaba-billboard {
   position: relative;
-  min-height: 580px;
-  border-radius: 22px;
+  min-height: 600px;
+  border-radius: 24px;
   overflow: hidden;
-  border: 1px solid rgba(253, 254, 254, 0.16);
-  background: #070a0d;
-  box-shadow: 0 28px 72px rgba(0, 0, 0, 0.54), 0 0 38px rgba(var(--accent-rgb), 0.12);
+  border: 1px solid rgba(180, 255, 244, 0.22);
+  background: #031615;
+  box-shadow:
+    0 28px 76px rgba(0, 0, 0, 0.48),
+    0 0 42px rgba(var(--accent-rgb), 0.14);
   display: flex;
   flex-direction: column;
   justify-content: space-between;
 }
 
 .iranbaba-billboard--compact {
-  min-height: 400px;
+  min-height: 410px;
   margin-top: 28px;
 }
 
@@ -4845,15 +4847,16 @@ a.ava-genre-badge:hover {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: center 34%;
+  object-position: center 36%;
   display: block;
   transition: transform 0.9s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 .iranbaba-billboard:hover .iranbaba-cover img {
-  transform: scale(1.028);
+  transform: scale(1.025);
 }
 
+/* گرادیانت بسیار لطیف تا بافت شیشه‌ای کف تصویر کاملاً دیده شود */
 .iranbaba-vignette {
   position: absolute;
   inset: 0;
@@ -4861,14 +4864,12 @@ a.ava-genre-badge:hover {
   background:
     linear-gradient(
       180deg,
-      rgba(6, 9, 12, 0.36) 0%,
-      rgba(6, 9, 12, 0.06) 24%,
-      rgba(6, 9, 12, 0.16) 46%,
-      rgba(6, 9, 12, 0.72) 70%,
-      rgba(6, 9, 12, 0.96) 100%
-    ),
-    radial-gradient(circle at 18% 22%, rgba(var(--accent-rgb), 0.12), transparent 48%),
-    radial-gradient(circle at 84% 26%, rgba(245, 158, 11, 0.10), transparent 46%);
+      rgba(2, 16, 15, 0.16) 0%,
+      transparent 22%,
+      transparent 54%,
+      rgba(2, 16, 15, 0.24) 76%,
+      rgba(2, 16, 15, 0.46) 100%
+    );
   pointer-events: none;
 }
 
@@ -4883,92 +4884,135 @@ a.ava-genre-badge:hover {
   padding: 20px 24px 0;
 }
 
-.iranbaba-top-links {
-  display: flex;
-  flex-wrap: wrap;
+/* دو نوشته شیشه‌ای کاملاً شفاف بالای کاور */
+.iranbaba-top-pill {
+  position: relative;
+  overflow: hidden;
+  display: inline-flex;
   align-items: center;
-  gap: 8px;
+  gap: 6px;
+  padding: 7px 15px;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.92);
+  text-decoration: none;
+  background: linear-gradient(
+    166deg,
+    rgba(255, 255, 255, 0.20) 0%,
+    rgba(255, 255, 255, 0.03) 50%,
+    rgba(255, 255, 255, 0.12) 100%
+  );
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  -webkit-backdrop-filter: blur(10px) saturate(195%) brightness(1.08);
+  backdrop-filter: blur(10px) saturate(195%) brightness(1.08);
+  box-shadow:
+    inset 0 1px 1px rgba(255, 255, 255, 0.72),
+    inset 0 -1px 2px rgba(153, 246, 228, 0.28),
+    inset 2px 0 4px rgba(255, 255, 255, 0.18),
+    0 8px 22px rgba(0, 0, 0, 0.16);
+  text-shadow: 0 1px 8px rgba(1, 14, 13, 0.55);
+  transition: transform 0.24s ease, border-color 0.24s ease, box-shadow 0.24s ease;
 }
 
-.iranbaba-ae-chip {
-  border-color: rgba(245, 158, 11, 0.34);
-  color: #fde68a;
+.iranbaba-top-pill:hover {
+  transform: translateY(-1px);
+  border-color: rgba(255, 255, 255, 0.55);
+  color: #ffffff;
+  box-shadow:
+    inset 0 1px 1px rgba(255, 255, 255, 0.88),
+    inset 0 -1px 3px rgba(153, 246, 228, 0.44),
+    0 10px 26px rgba(0, 0, 0, 0.24);
 }
 
-.iranbaba-ae-chip:hover {
-  border-color: #f59e0b;
-  color: #fffbeb;
+.iranbaba-top-pill--ae {
+  color: rgba(254, 243, 199, 0.94);
+  border-color: rgba(253, 224, 71, 0.34);
 }
 
-/* لایه متنی شفاف ادغام‌شده مستقیم روی گرادیانت پایین کاور */
+/* متن شیشه‌ای و کاملاً بدون پس‌زمینه روی بخش پایینی کاور */
 .iranbaba-glass-overlay {
   position: relative;
   z-index: 3;
   margin: auto 0 0;
-  padding: 76px 28px 26px;
-  background: linear-gradient(180deg, transparent 0%, rgba(7, 10, 13, 0.50) 34%, rgba(7, 10, 13, 0.92) 100%);
-  display: grid;
-  grid-template-columns: 1.24fr 0.76fr;
-  gap: 24px;
-  align-items: end;
+  padding: 56px 28px 26px;
+  background: transparent;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
 }
 
 .iranbaba-billboard--compact .iranbaba-glass-overlay {
-  padding: 58px 24px 22px;
-  grid-template-columns: 1.2fr 0.8fr;
-  gap: 18px;
+  padding: 40px 24px 22px;
+  gap: 14px;
 }
 
 .iranbaba-overlay-main {
   display: flex;
   flex-direction: column;
-  gap: 10px;
+  gap: 8px;
+  max-width: 78ch;
 }
 
 .iranbaba-kicker {
   font-size: 0.77rem;
   font-weight: 700;
-  color: var(--accent-bright);
-  letter-spacing: 0.04em;
-  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.9);
+  color: rgba(153, 246, 228, 0.90);
+  letter-spacing: 0.05em;
+  text-shadow: 0 2px 12px rgba(1, 16, 15, 0.65);
 }
 
 .iranbaba-overlay-main h3 {
   margin: 0;
-  font-size: clamp(1.18rem, 2.05vw, 1.56rem);
+  font-size: clamp(1.2rem, 2.1vw, 1.62rem);
   line-height: 1.42;
-  color: #fdfefe;
-  text-shadow: 0 2px 16px rgba(0, 0, 0, 0.92);
+  color: rgba(255, 255, 255, 0.90);
+  text-shadow:
+    0 2px 18px rgba(1, 14, 13, 0.68),
+    0 0 22px rgba(167, 243, 232, 0.22);
 }
 
 .iranbaba-overlay-main p {
   margin: 0;
-  font-size: 0.89rem;
-  line-height: 1.78;
-  color: rgba(253, 254, 254, 0.88);
-  text-shadow: 0 1px 10px rgba(0, 0, 0, 0.92);
-  max-width: 72ch;
+  font-size: 0.90rem;
+  line-height: 1.8;
+  color: rgba(244, 254, 252, 0.80);
+  text-shadow: 0 2px 12px rgba(1, 14, 13, 0.68);
 }
 
+.iranbaba-inline-perks {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 18px;
+  margin-top: 2px;
+  font-size: 0.79rem;
+  font-weight: 600;
+  color: rgba(230, 252, 248, 0.86);
+  text-shadow: 0 1px 10px rgba(1, 14, 13, 0.72);
+}
+
+/* نوار مراحل با خطوط شیشه‌ای ظریف و بدون کادر تیره */
 .iranbaba-steps {
-  margin: 4px 0 0;
+  margin: 0;
   padding: 0;
   list-style: none;
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 8px;
+  gap: 10px;
 }
 
 .iranbaba-step {
   display: flex;
   align-items: flex-start;
-  gap: 8px;
-  padding: 9px 10px;
-  border-radius: 12px;
-  background: rgba(253, 254, 254, 0.055);
-  border: 1px solid rgba(253, 254, 254, 0.12);
-  -webkit-backdrop-filter: blur(8px);
-  backdrop-filter: blur(8px);
+  gap: 9px;
+  padding: 10px 12px;
+  border-radius: 14px;
+  background: linear-gradient(164deg, rgba(255, 255, 255, 0.08) 0%, rgba(255, 255, 255, 0.015) 100%);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  -webkit-backdrop-filter: blur(8px) saturate(150%);
+  backdrop-filter: blur(8px) saturate(150%);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.28);
 }
 
 .iranbaba-step-num {
@@ -4979,10 +5023,10 @@ a.ava-genre-badge:hover {
   min-width: 24px;
   height: 24px;
   padding: 0 5px;
-  border-radius: 7px;
-  background: rgba(var(--accent-rgb), 0.20);
-  border: 1px solid rgba(var(--accent-rgb), 0.42);
-  color: var(--accent-bright);
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.10);
+  border: 1px solid rgba(153, 246, 228, 0.42);
+  color: rgba(167, 243, 232, 0.96);
   font-size: 0.72rem;
   font-weight: 800;
 }
@@ -4995,107 +5039,172 @@ a.ava-genre-badge:hover {
 }
 
 .iranbaba-step strong {
-  font-size: 0.76rem;
+  font-size: 0.77rem;
   line-height: 1.35;
-  color: #fdfefe;
+  color: rgba(255, 255, 255, 0.92);
+  text-shadow: 0 1px 8px rgba(1, 14, 13, 0.6);
 }
 
 .iranbaba-step small {
-  font-size: 0.69rem;
+  font-size: 0.70rem;
   line-height: 1.4;
-  color: rgba(253, 254, 254, 0.74);
+  color: rgba(240, 253, 250, 0.74);
+  text-shadow: 0 1px 8px rgba(1, 14, 13, 0.6);
 }
 
-.iranbaba-overlay-side {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-end;
-  gap: 14px;
+/* ردیف منظم و متقارن کلیدهای Apple Liquid Glass */
+.iranbaba-cta-row {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  width: 100%;
+  max-width: 780px;
 }
 
-.iranbaba-trust-chips {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: flex-end;
-  gap: 7px;
+.iranbaba-cta-row--2 {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  max-width: 520px;
 }
 
-.iranbaba-trust-chips span {
+/* کلیدهای Apple Liquid Glass با انکسار نوری و لبه منیسک شبیه لیوان آب */
+.iranbaba-liquid-btn {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
   display: inline-flex;
   align-items: center;
-  padding: 5px 10px;
+  justify-content: center;
+  gap: 8px;
+  height: 48px;
+  padding: 0 18px;
   border-radius: 999px;
-  background: rgba(253, 254, 254, 0.07);
-  border: 1px solid rgba(253, 254, 254, 0.16);
-  -webkit-backdrop-filter: blur(8px);
-  backdrop-filter: blur(8px);
-  font-size: 0.73rem;
-  font-weight: 600;
-  color: rgba(253, 254, 254, 0.92);
+  text-decoration: none;
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: rgba(255, 255, 255, 0.96);
+  text-shadow: 0 1px 10px rgba(0, 18, 16, 0.6);
+  background: linear-gradient(
+    168deg,
+    rgba(255, 255, 255, 0.24) 0%,
+    rgba(255, 255, 255, 0.04) 44%,
+    rgba(255, 255, 255, 0.015) 70%,
+    rgba(255, 255, 255, 0.16) 100%
+  );
+  border: 1px solid rgba(255, 255, 255, 0.34);
+  -webkit-backdrop-filter: blur(8px) saturate(215%) contrast(1.08) brightness(1.12);
+  backdrop-filter: blur(8px) saturate(215%) contrast(1.08) brightness(1.12);
+  box-shadow:
+    inset 0 1.5px 1px rgba(255, 255, 255, 0.88),
+    inset 0 -2px 3px rgba(153, 246, 228, 0.38),
+    inset 3px 0 6px rgba(255, 255, 255, 0.28),
+    inset -3px 0 6px rgba(56, 189, 248, 0.26),
+    inset 0 0 14px rgba(255, 255, 255, 0.08),
+    0 10px 28px rgba(0, 0, 0, 0.24);
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.28s ease, box-shadow 0.28s ease;
 }
 
-.iranbaba-cta-group {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: flex-end;
-  gap: 10px;
-  width: 100%;
+.iranbaba-liquid-btn::before {
+  content: "";
+  position: absolute;
+  top: 2px;
+  left: 10px;
+  right: 10px;
+  height: 44%;
+  border-radius: 999px;
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.50) 0%,
+    rgba(255, 255, 255, 0.10) 56%,
+    transparent 100%
+  );
+  pointer-events: none;
+  z-index: 0;
 }
 
-.iranbaba-btn-primary,
-.iranbaba-btn-secondary,
-.iranbaba-btn-tertiary {
-  min-height: 44px;
-  font-size: 0.83rem;
+.iranbaba-liquid-btn::after {
+  content: "";
+  position: absolute;
+  inset: -40% auto -40% -65%;
+  width: 44%;
+  transform: skewX(-24deg);
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.56),
+    rgba(103, 232, 249, 0.32),
+    transparent
+  );
+  pointer-events: none;
+  z-index: 1;
+  transition: left 0.72s cubic-bezier(0.18, 0.72, 0.25, 1);
 }
 
-.iranbaba-btn-secondary,
-.iranbaba-btn-tertiary {
-  background: rgba(12, 16, 20, 0.46);
-  border: 1px solid rgba(253, 254, 254, 0.22);
-  color: #fdfefe;
-  -webkit-backdrop-filter: blur(10px);
-  backdrop-filter: blur(10px);
+.iranbaba-liquid-btn span {
+  position: relative;
+  z-index: 2;
 }
 
-.iranbaba-btn-secondary:hover,
-.iranbaba-btn-tertiary:hover {
-  border-color: var(--accent);
-  background: rgba(var(--accent-rgb), 0.20);
-  color: var(--accent-bright);
+.iranbaba-liquid-btn:hover {
+  transform: translateY(-2px) scale(1.012);
+  border-color: rgba(255, 255, 255, 0.64);
+  color: #ffffff;
+  box-shadow:
+    inset 0 2px 1px rgba(255, 255, 255, 0.96),
+    inset 0 -3px 5px rgba(153, 246, 228, 0.54),
+    inset 4px 0 8px rgba(255, 255, 255, 0.38),
+    inset -4px 0 8px rgba(56, 189, 248, 0.36),
+    0 14px 32px rgba(0, 0, 0, 0.30);
 }
 
-@media (max-width: 1060px) {
-  .iranbaba-glass-overlay,
-  .iranbaba-billboard--compact .iranbaba-glass-overlay {
-    grid-template-columns: 1fr;
-    gap: 16px;
-    padding: 54px 20px 22px;
-  }
-
-  .iranbaba-overlay-side {
-    align-items: flex-start;
-  }
-
-  .iranbaba-trust-chips,
-  .iranbaba-cta-group {
-    justify-content: flex-start;
-  }
+.iranbaba-liquid-btn:hover::after {
+  left: 132%;
 }
 
-@media (max-width: 780px) {
+.iranbaba-liquid-btn--accent {
+  background: linear-gradient(
+    168deg,
+    rgba(255, 255, 255, 0.28) 0%,
+    rgba(var(--accent-rgb), 0.16) 46%,
+    rgba(var(--accent-rgb), 0.10) 74%,
+    rgba(167, 243, 232, 0.28) 100%
+  );
+  border-color: rgba(167, 243, 232, 0.54);
+  box-shadow:
+    inset 0 1.5px 1px rgba(255, 255, 255, 0.92),
+    inset 0 -2px 4px rgba(var(--accent-rgb), 0.55),
+    inset 3px 0 7px rgba(255, 255, 255, 0.32),
+    inset -3px 0 7px rgba(56, 189, 248, 0.30),
+    0 10px 30px rgba(0, 0, 0, 0.26),
+    0 0 22px rgba(var(--accent-rgb), 0.20);
+}
+
+.iranbaba-liquid-btn--accent:hover {
+  border-color: rgba(204, 251, 241, 0.84);
+  box-shadow:
+    inset 0 2px 1.5px rgba(255, 255, 255, 0.98),
+    inset 0 -3px 6px rgba(var(--accent-rgb), 0.72),
+    0 14px 34px rgba(0, 0, 0, 0.30),
+    0 0 28px rgba(var(--accent-rgb), 0.30);
+}
+
+@media (max-width: 920px) {
   .iranbaba-steps {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .iranbaba-cta-row {
+    grid-template-columns: 1fr;
+    max-width: 100%;
   }
 }
 
 @media (max-width: 600px) {
   .iranbaba-billboard {
-    min-height: 500px;
+    min-height: 540px;
   }
 
   .iranbaba-billboard--compact {
-    min-height: 360px;
+    min-height: 380px;
   }
 
   .iranbaba-top {
@@ -5104,16 +5213,11 @@ a.ava-genre-badge:hover {
 
   .iranbaba-glass-overlay,
   .iranbaba-billboard--compact .iranbaba-glass-overlay {
-    padding: 44px 16px 18px;
+    padding: 36px 16px 18px;
   }
 
   .iranbaba-steps {
     grid-template-columns: 1fr;
-  }
-
-  .iranbaba-cta-group .btn {
-    width: 100%;
-    justify-content: center;
   }
 }
 
@@ -6116,33 +6220,43 @@ html[data-theme="light"] .iranbaba-billboard {
 html[data-theme="light"] .pet-banner-bottom h3,
 html[data-theme="light"] .ava-overlay-main h3,
 html[data-theme="light"] .ava-overlay-main p,
-html[data-theme="light"] .iranbaba-overlay-main h3,
-html[data-theme="light"] .iranbaba-overlay-main p,
-html[data-theme="light"] .iranbaba-step strong,
 html[data-theme="light"] .pet-bottom-copy p {
   color: #FDFEFE;
 }
 
+html[data-theme="light"] .iranbaba-overlay-main h3,
+html[data-theme="light"] .iranbaba-top-pill,
+html[data-theme="light"] .iranbaba-liquid-btn {
+  color: rgba(255, 255, 255, 0.94);
+}
+
+html[data-theme="light"] .iranbaba-top-pill--ae {
+  color: rgba(254, 243, 199, 0.96);
+}
+
+html[data-theme="light"] .iranbaba-overlay-main p {
+  color: rgba(244, 254, 252, 0.82);
+}
+
+html[data-theme="light"] .iranbaba-inline-perks {
+  color: rgba(230, 252, 248, 0.88);
+}
+
+html[data-theme="light"] .iranbaba-step strong {
+  color: rgba(255, 255, 255, 0.92);
+}
+
 html[data-theme="light"] .iranbaba-step small {
-  color: rgba(253, 254, 254, 0.78);
+  color: rgba(240, 253, 250, 0.76);
 }
 
 html[data-theme="light"] .iranbaba-kicker,
 html[data-theme="light"] .iranbaba-step-num {
-  color: #5FF4E1;
-}
-
-html[data-theme="light"] .iranbaba-ae-chip {
-  color: #FDE68A !important;
+  color: rgba(167, 243, 232, 0.94);
 }
 
 html[data-theme="light"] .pet-banner-stage .pet-native-badge,
 html[data-theme="light"] .ava-billboard .ava-genre-badge,
-html[data-theme="light"] .iranbaba-billboard .ava-genre-badge,
-html[data-theme="light"] .iranbaba-billboard .iranbaba-trust-chips span,
-html[data-theme="light"] .iranbaba-billboard .iranbaba-btn-primary,
-html[data-theme="light"] .iranbaba-billboard .iranbaba-btn-secondary,
-html[data-theme="light"] .iranbaba-billboard .iranbaba-btn-tertiary,
 html[data-theme="light"] .ava-billboard .ava-btn-apps,
 html[data-theme="light"] .ava-billboard .ava-btn-primary {
   background: rgba(12, 16, 18, 0.56) !important;
