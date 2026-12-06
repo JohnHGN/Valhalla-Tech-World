@@ -217,7 +217,15 @@
   }
 
   /* ==================== مودال مشاهده مشخصات، لیست فروشندگان مستقیم و نمودار قیمت ==================== */
-  let modalState = { rawProduct: null, baseUsd: 302500, customUsd: 302500, fx: null, range: "30d", sellerSort: "asc" };
+  let modalState = {
+    rawProduct: null,
+    baseUsd: 302500,
+    customUsd: 302500,
+    fx: null,
+    range: "30d",
+    sellerSort: "asc",
+    viewMode: "sellers",
+  };
 
   function buildSellersListHtml(stores, sellerSort) {
     if (!stores || !stores.length) {
@@ -311,6 +319,21 @@
         if (listEl) {
           listEl.innerHTML = buildSellersListHtml(prepared.stores || [], modalState.sellerSort);
         }
+        return;
+      }
+
+      const modeTab = e.target.closest("[data-modal-tab]");
+      if (modeTab && modalState.rawProduct) {
+        modalState.viewMode = modeTab.dataset.modalTab;
+        modal.querySelectorAll("[data-modal-tab]").forEach((btn) => {
+          const active = btn.dataset.modalTab === modalState.viewMode;
+          btn.classList.toggle("is-active", active);
+          btn.setAttribute("aria-pressed", String(active));
+        });
+        const specsPanel = modal.querySelector("[data-modal-panel='specs']");
+        const sellersPanel = modal.querySelector("[data-modal-panel='sellers']");
+        if (specsPanel) specsPanel.hidden = modalState.viewMode !== "specs";
+        if (sellersPanel) sellersPanel.hidden = modalState.viewMode !== "sellers";
       }
     });
 
@@ -409,6 +432,8 @@
         </div>
       </div>`;
 
+    const activeTab = modalState.viewMode === "specs" ? "specs" : "sellers";
+
     body.innerHTML = `
       <div class="bazaar-detail-top">
         <div class="bazaar-detail-thumb">
@@ -418,7 +443,6 @@
           <span class="section-label">${escapeHtml(product.categoryFa || "جست‌وجوی بازار")} · ${escapeHtml(product.brand || "")}</span>
           <h2 id="bazaar-modal-title">${escapeHtml(product.titleFa)}</h2>
           ${product.titleEn ? `<p class="bazaar-detail-en">${escapeHtml(product.titleEn)}</p>` : ""}
-          <p class="bazaar-detail-summary">${escapeHtml(product.summaryFa || "مقایسهٔ زندهٔ قیمت و خرید مستقیم از فروشگاه‌های عرضه‌کننده در بازار ایران")}</p>
           <div class="bazaar-detail-price-cards">
             <div class="bazaar-mini-stat is-best">
               <span>${product.minPriceToman > 0 ? `کمترین قیمت (${escapeHtml(product.bestStoreName)})` : "وضعیت بازار ایران"}</span>
@@ -436,12 +460,34 @@
         </div>
       </div>
 
-      ${middleHistoryOrSpread}
+      <div class="bazaar-modal-tabs" role="tablist" aria-label="نمای جزئیات محصول">
+        <button type="button" class="bazaar-modal-tab-btn${activeTab === "specs" ? " is-active" : ""}" data-modal-tab="specs" aria-pressed="${activeTab === "specs"}">
+          مشخصات و توضیحات محصول
+        </button>
+        <button type="button" class="bazaar-modal-tab-btn${activeTab === "sellers" ? " is-active" : ""}" data-modal-tab="sellers" aria-pressed="${activeTab === "sellers"}">
+          خرید، لیست فروشندگان (${toFaDigits((product.stores || []).length)}) و نمودار قیمت
+        </button>
+      </div>
 
-      <div class="bazaar-detail-grid">
-        <div class="bazaar-panel-box">
+      <div class="bazaar-modal-panel" data-modal-panel="specs"${activeTab === "specs" ? "" : " hidden"}>
+        <div class="bazaar-specs-feature-card">
+          <h3>معرفی و توضیحات کامل محصول</h3>
+          <p class="bazaar-specs-desc">${escapeHtml(product.summaryFa || "مقایسهٔ زندهٔ قیمت و بررسی تخصصی کالا برای همراهان والهالا.")}</p>
+          <h3>جدول مشخصات فنی</h3>
+          <div class="bazaar-specs-table">${specsHtml}</div>
+          <div class="bazaar-specs-jump-row">
+            <button type="button" class="btn btn-hud btn-hud-accent" data-modal-tab="sellers">
+              <span>مشاهده لیست فروشندگان، قیمت‌ها و نمودار تغییرات</span>
+              <span aria-hidden="true">←</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="bazaar-modal-panel" data-modal-panel="sellers"${activeTab === "sellers" ? "" : " hidden"}>
+        <div class="bazaar-panel-box" style="margin-bottom: 16px;">
           <div class="bazaar-sellers-head">
-            <h3>فروشگاه‌های عرضه‌کننده (${(product.stores || []).length} فروشگاه مستقیم)</h3>
+            <h3>فروشگاه‌های عرضه‌کننده (${toFaDigits((product.stores || []).length)} فروشگاه مستقیم)</h3>
             <div class="bazaar-seller-sort-tabs" role="group" aria-label="مرتب‌سازی قیمت فروشندگان">
               <button type="button" class="news-pill${modalState.sellerSort === "asc" ? " is-active" : ""}" data-seller-sort="asc" aria-pressed="${modalState.sellerSort === "asc"}">ارزان‌ترین</button>
               <button type="button" class="news-pill${modalState.sellerSort === "desc" ? " is-active" : ""}" data-seller-sort="desc" aria-pressed="${modalState.sellerSort === "desc"}">گران‌ترین</button>
@@ -452,10 +498,8 @@
           </div>
           <div class="bazaar-global-row">${globalHtml}</div>
         </div>
-        <div class="bazaar-panel-box">
-          <h3>خلاصه مشخصات و اطلاعات محصول</h3>
-          <div class="bazaar-specs-table">${specsHtml}</div>
-        </div>
+
+        ${middleHistoryOrSpread}
       </div>
     `;
 
@@ -469,7 +513,7 @@
     }
   }
 
-  function openProductModal(rawProduct, customUsd, baseUsd, fx) {
+  function openProductModal(rawProduct, customUsd, baseUsd, fx, viewMode = "sellers") {
     if (!rawProduct) return;
     modalState = {
       rawProduct,
@@ -478,6 +522,7 @@
       fx,
       range: "30d",
       sellerSort: "asc",
+      viewMode: viewMode === "specs" ? "specs" : "sellers",
     };
     const modal = ensureDetailModal();
     renderModalContent();
@@ -518,9 +563,80 @@
     const aedBadge = mountEl.querySelector("[data-bazaar-aed-rate]");
     const catsWrap = mountEl.querySelector("[data-bazaar-cats]");
     const sortWrap = mountEl.querySelector("[data-bazaar-sort-row]");
+    const showcaseBar = mountEl.querySelector("[data-bazaar-showcase-bar]");
     const liveSellersBox = mountEl.querySelector("[data-bazaar-live-sellers]");
     const metaBox = mountEl.querySelector("[data-bazaar-metasearch]");
     const gridEl = mountEl.querySelector("[data-bazaar-grid]");
+
+    const ROTATION_MS = 2 * 60 * 60 * 1000;
+    let showcaseMode = "rotating";
+    let lastRotationSlot = Math.floor(Date.now() / ROTATION_MS);
+
+    function formatCountdownFa(msLeft) {
+      const totalSec = Math.max(0, Math.floor(msLeft / 1000));
+      const h = String(Math.floor(totalSec / 3600)).padStart(2, "0");
+      const m = String(Math.floor((totalSec % 3600) / 60)).padStart(2, "0");
+      const s = String(totalSec % 60).padStart(2, "0");
+      return toFaDigits(`${h}:${m}:${s}`);
+    }
+
+    function selectTwoHourPicks(products, count) {
+      const byCat = new Map();
+      for (const p of products) {
+        const c = p.category || "other";
+        if (!byCat.has(c)) byCat.set(c, []);
+        byCat.get(c).push(p);
+      }
+      // Interleave tech categories round-robin so every 2-hour window is diverse
+      const interleaved = [];
+      let added = true;
+      let idx = 0;
+      while (added) {
+        added = false;
+        for (const arr of byCat.values()) {
+          if (idx < arr.length) {
+            interleaved.push(arr[idx]);
+            added = true;
+          }
+        }
+        idx++;
+      }
+      if (interleaved.length <= count) return interleaved;
+      const slot = Math.floor(Date.now() / ROTATION_MS);
+      const start = (slot * count) % interleaved.length;
+      const picked = [];
+      for (let i = 0; i < count; i++) {
+        picked.push(interleaved[(start + i) % interleaved.length]);
+      }
+      return picked;
+    }
+
+    function renderShowcaseBar(totalCount) {
+      if (!showcaseBar) return;
+      if (liveQuery || searchQuery.trim()) {
+        showcaseBar.hidden = true;
+        return;
+      }
+      showcaseBar.hidden = false;
+      const slot = Math.floor(Date.now() / ROTATION_MS);
+      const msLeft = (slot + 1) * ROTATION_MS - Date.now();
+      const showRotating = showcaseMode === "rotating" && activeCat === "all" && activeSort === "bestselling";
+
+      showcaseBar.innerHTML = `
+        <div class="bazaar-showcase-meta">
+          <span class="bazaar-showcase-badge">
+            <span class="bazaar-showcase-dot" aria-hidden="true"></span>
+            <span>ویترین دست‌چین تکنولوژی والهالا</span>
+          </span>
+          <span class="bazaar-showcase-sub">به‌روزرسانی خودکار هر ۲ ساعت با محصولات جدید</span>
+          <span class="bazaar-showcase-countdown">تعویض بعدی تا <strong data-bazaar-showcase-countdown dir="ltr">${formatCountdownFa(msLeft)}</strong></span>
+        </div>
+        <div class="bazaar-showcase-tabs" role="group" aria-label="حالت نمایش ویترین دست‌چین">
+          <button type="button" class="news-pill${showRotating ? " is-active" : ""}" data-showcase-mode="rotating" aria-pressed="${showRotating}">منتخب این ۲ ساعت (۶ محصول)</button>
+          <button type="button" class="news-pill${!showRotating ? " is-active" : ""}" data-showcase-mode="all" aria-pressed="${!showRotating}">همهٔ ${toFaDigits(totalCount)} محصول تکنولوژی</button>
+        </div>
+      `;
+    }
 
     if (usdInput) usdInput.value = String(customUsdToman);
 
@@ -800,10 +916,12 @@
         list.sort((a, b) => b.salesScore - a.salesScore);
       }
 
-      if (!isStandalone && !q && !liveQuery && activeCat === "all") {
-        list = list.slice(0, 6);
+      const curatedTotal = (data.products || []).length;
+      if (!q && !liveQuery && activeCat === "all" && activeSort === "bestselling" && showcaseMode === "rotating") {
+        list = selectTwoHourPicks(list, 6);
       }
 
+      renderShowcaseBar(curatedTotal);
       renderMetaSearch(searchQuery);
 
       if (gridEl) {
@@ -853,19 +971,12 @@
                       </div>
                     </div>
                     <div class="bazaar-card-actions">
-                      <button type="button" class="btn btn-hud" data-open-bazaar="${escapeHtml(prod.id)}">
-                        <span>${isLive ? "فروشندگان و قیمت" : "مشاهده محصول"}</span>
+                      <button type="button" class="btn btn-hud" data-open-bazaar="${escapeHtml(prod.id)}" data-open-mode="specs">
+                        <span>مشاهده محصول</span>
                       </button>
-                      ${
-                        prod.bestBuyUrl
-                          ? `<a class="btn btn-hud btn-hud-accent" href="${escapeHtml(prod.bestBuyUrl)}" target="_blank" rel="noopener noreferrer" title="خرید مستقیم از ${escapeHtml(prod.bestStoreName)}">
-                        <span>خرید</span>
-                        <span aria-hidden="true">↗</span>
-                      </a>`
-                          : `<button type="button" class="btn btn-hud btn-hud-accent" data-open-bazaar="${escapeHtml(prod.id)}">
-                        <span>بررسی بازار</span>
-                      </button>`
-                      }
+                      <button type="button" class="btn btn-hud btn-hud-accent" data-open-bazaar="${escapeHtml(prod.id)}" data-open-mode="sellers">
+                        <span>خرید و لیست فروشندگان</span>
+                      </button>
                     </div>
                   </div>
                 </article>`;
@@ -971,6 +1082,7 @@
       const btn = e.target.closest("[data-bazaar-cat]");
       if (!btn) return;
       activeCat = btn.dataset.bazaarCat;
+      if (activeCat !== "all") showcaseMode = "all";
       render();
     });
 
@@ -978,14 +1090,27 @@
       const btn = e.target.closest("[data-bazaar-sort]");
       if (!btn) return;
       activeSort = btn.dataset.bazaarSort;
+      if (activeSort !== "bestselling") showcaseMode = "all";
+      render();
+    });
+
+    showcaseBar?.addEventListener("click", (e) => {
+      const btn = e.target.closest("[data-showcase-mode]");
+      if (!btn) return;
+      showcaseMode = btn.dataset.showcaseMode;
+      if (showcaseMode === "rotating") {
+        activeCat = "all";
+        activeSort = "bestselling";
+      }
       render();
     });
 
     mountEl.addEventListener("click", (e) => {
       const trigger = e.target.closest("[data-open-bazaar]");
       if (!trigger) return;
+      const mode = trigger.dataset.openMode || "sellers";
       const rawProd = getActiveProductPool().find((p) => p.id === trigger.dataset.openBazaar);
-      if (rawProd) openProductModal(rawProd, customUsdToman, syncedBaseUsd, currentFx());
+      if (rawProd) openProductModal(rawProd, customUsdToman, syncedBaseUsd, currentFx(), mode);
     });
 
     mountEl.addEventListener("keydown", (e) => {
@@ -994,10 +1119,23 @@
         if (trigger) {
           e.preventDefault();
           const rawProd = getActiveProductPool().find((p) => p.id === trigger.dataset.openBazaar);
-          if (rawProd) openProductModal(rawProd, customUsdToman, syncedBaseUsd, currentFx());
+          if (rawProd) openProductModal(rawProd, customUsdToman, syncedBaseUsd, currentFx(), "specs");
         }
       }
     });
+
+    setInterval(() => {
+      const nowSlot = Math.floor(Date.now() / ROTATION_MS);
+      if (nowSlot !== lastRotationSlot) {
+        lastRotationSlot = nowSlot;
+        render();
+        return;
+      }
+      const cdEl = showcaseBar?.querySelector("[data-bazaar-showcase-countdown]");
+      if (cdEl) {
+        cdEl.textContent = formatCountdownFa((nowSlot + 1) * ROTATION_MS - Date.now());
+      }
+    }, 1000);
 
     render();
 

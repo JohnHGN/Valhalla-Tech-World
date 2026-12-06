@@ -1055,6 +1055,141 @@
   gap: 10px;
 }
 
+/* ==================== نوار ویترین چرخشی هر ۲ ساعت ==================== */
+.bazaar-showcase-bar {
+  margin-bottom: 18px;
+  padding: 12px 16px;
+  border-radius: 16px;
+  border: 1px solid rgba(var(--accent-rgb), 0.28);
+  background: var(--surface);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.bazaar-showcase-bar[hidden] {
+  display: none;
+}
+
+.bazaar-showcase-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
+.bazaar-showcase-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 5px 11px;
+  border-radius: 999px;
+  background: rgba(var(--accent-rgb), 0.14);
+  border: 1px solid rgba(var(--accent-rgb), 0.38);
+  color: var(--accent-text);
+  font-size: 0.78rem;
+  font-weight: 800;
+}
+
+.bazaar-showcase-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--accent);
+  box-shadow: 0 0 8px var(--accent);
+}
+
+.bazaar-showcase-sub {
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+}
+
+.bazaar-showcase-countdown {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.bazaar-showcase-countdown strong {
+  color: var(--accent-text);
+  margin-inline-start: 4px;
+}
+
+.bazaar-showcase-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+/* ==================== تب‌های داخل مودال (مشخصات / فروشندگان و نمودار) ==================== */
+.bazaar-modal-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 6px;
+  border-radius: 14px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  margin: 14px 0;
+}
+
+.bazaar-modal-tab-btn {
+  flex: 1 1 220px;
+  appearance: none;
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--text-secondary);
+  border-radius: 10px;
+  padding: 10px 14px;
+  font-family: inherit;
+  font-size: 0.86rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+.bazaar-modal-tab-btn.is-active {
+  background: rgba(var(--accent-rgb), 0.16);
+  border-color: rgba(var(--accent-rgb), 0.48);
+  color: var(--accent-text);
+}
+
+.bazaar-modal-panel[hidden] {
+  display: none;
+}
+
+.bazaar-specs-feature-card {
+  padding: 18px 20px;
+  border-radius: 16px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.bazaar-specs-feature-card h3 {
+  margin: 0;
+  font-size: 0.96rem;
+  font-weight: 800;
+}
+
+.bazaar-specs-desc {
+  margin: 0;
+  font-size: 0.88rem;
+  line-height: 1.85;
+  color: var(--text-secondary);
+}
+
+.bazaar-specs-jump-row {
+  display: flex;
+  justify-content: flex-end;
+  padding-top: 6px;
+}
+
 /* ==================== تم روشن (Light Mode Overrides) ==================== */
 html[data-theme="light"] .bazaar-card {
   background: #FFFFFF;
