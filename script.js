@@ -1894,20 +1894,29 @@ async function initAvaMovieBillboard() {
   startAuto();
 
   if (location.protocol !== "file:") {
-    try {
-      const res = await fetch(`assets/avamovie/live-banners.json?ts=${Date.now()}`, { cache: "no-store" });
-      if (res.ok) {
+    const sources = [
+      "https://valhalla-bazaar-api.knjhgbtbp9.workers.dev/avamovie",
+      `assets/avamovie/live-banners.json?ts=${Date.now()}`,
+    ];
+    for (const srcUrl of sources) {
+      try {
+        const res = await fetch(srcUrl, { cache: "no-store" });
+        if (!res.ok) continue;
         const payload = await res.json();
         if (Array.isArray(payload.slides) && payload.slides.length) {
-          const sameFirst = payload.slides[0]?.image === activeSlidesData[0]?.image && payload.slides.length === activeSlidesData.length;
-          if (!sameFirst) {
+          const sameAll =
+            payload.slides.length === activeSlidesData.length &&
+            payload.slides[0]?.image === activeSlidesData[0]?.image &&
+            payload.slides[0]?.title === activeSlidesData[0]?.title;
+          if (!sameAll) {
             renderSlides(payload.slides);
             startAuto();
           }
+          break;
         }
+      } catch {
+        // Fallback cleanly to next banner source
       }
-    } catch {
-      // Keep preloaded slides cleanly
     }
   }
 }
