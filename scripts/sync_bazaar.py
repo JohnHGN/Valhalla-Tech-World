@@ -42,6 +42,7 @@ CATALOG_JSON = BAZAAR_DIR / "catalog.json"
 CATALOG_JS = BAZAAR_DIR / "catalog.js"
 
 TOROB_REDIR_BLOCKED = False
+TOROB_SEARCH_BLOCKED = False
 
 USER_AGENT = (
     "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) "
@@ -60,7 +61,7 @@ BAD_MATCH_ACCESSORY_WORDS = (
     "درایو نوری", "درایو دیسک", "disc drive", "پد گوش",
 )
 
-MAX_SANE_PRICE_TOMAN = 1_200_000_000
+MAX_SANE_PRICE_TOMAN = 8_000_000_000
 
 WOO_DIRECT_STORES: tuple[tuple[str, str, str], ...] = (
     ("https://call2tech.com", "کال تو تک", "فروشگاه کال تو تک"),
@@ -93,6 +94,12 @@ WOO_DIRECT_STORES: tuple[tuple[str, str, str], ...] = (
     ("https://mrapplew.ir", "مستر اپل دات آی آر", "تخصصی محصولات اپل"),
     ("https://teknophone.ir", "تکنو فون", "فروشگاه موبایل تکنوفون"),
     ("https://goshiland.com", "گوشی لند", "فروشگاه تخصصی موبایل گوشی‌لند"),
+    ("https://bartardigital.com", "برتر دیجیتال", "تهران · موبایل و لپ‌تاپ"),
+    ("https://darsoo.com", "دارسو", "فروشگاه موبایل و تبلت دارسو"),
+    ("https://sibkala.com", "سیب کالا دیجیتال", "تخصصی محصولات اپل"),
+    ("https://sarzamineh-bazi.ir", "سرزمین بازی استور", "تخصصی کنسول و گیمینگ"),
+    ("https://persiansystemalborz.ir", "پرشین سیستم البرز", "تهران و کرج · سخت‌افزار و لپ‌تاپ"),
+    ("https://shahrecomputer.com", "شهر کامپیوتر", "قطعات و سیستم گیمینگ"),
 )
 
 CATALOG_PRODUCTS: list[dict[str, Any]] = [
@@ -906,6 +913,108 @@ CATALOG_PRODUCTS: list[dict[str, Any]] = [
           ["نمایشگر", "15.6\" / 16\" FHD+ IPS 144Hz"],
           ["استاندارد بدنه", "MIL-STD-810H · رم DDR5 + NVMe"]
         ]
+    },
+    {
+        "id": "rtx-5090-32gb",
+        "titleFa": "کارت گرافیک پرچمدار انویدیا GeForce RTX 5090 32GB",
+        "titleEn": "NVIDIA GeForce RTX 5090 32GB GDDR7",
+        "category": "hardware",
+        "categoryFa": "گرافیک و قطعات PC",
+        "brand": "NVIDIA",
+        "salesScore": 99,
+        "usdPrice": 1999,
+        "aedPrice": 7999,
+        "minMult": 1.2,
+        "maxMult": 11.0,
+        "query": "RTX 5090",
+        "wooQuery": "5090",
+        "amazonAsinQuery": "RTX+5090+32GB",
+        "mustContainAny": [["rtx", "5090"], ["5090", "32g"], ["5090", "oc"], ["5090", "vanguard"], ["5090", "astral"], ["5090", "tuf"]],
+        "excludeWords": ["لپ تاپ", "لپتاپ", "laptop", "notebook", "scar", "legion", "vector", "raid", "blade", "aorus master 18", "کد 5090"],
+        "summaryFa": "قوی‌ترین کارت گرافیک مصرفی دنیا با ۳۲ گیگابایت حافظه GDDR7 و باس ۵۱۲ بیتی، مناسب پردازش‌های سنگین هوش مصنوعی و گیمینگ 4K/8K.",
+        "specs": [
+          ["حافظه ویدیویی", "32GB GDDR7 · 512-bit"],
+          ["معماری و هسته", "NVIDIA Blackwell · 21,760 CUDA Cores"],
+          ["فناوری تصویر", "DLSS 4 Multi Frame Generation"],
+          ["پیشنهاد پاور", "1000W+ ATX 3.1 PCIe 5.1"]
+        ]
+    },
+    {
+        "id": "iphone-18-pro-max-256",
+        "titleFa": "گوشی اپل آیفون ۱۸ پرو مکس 256GB (نات‌اکتیو ZAA)",
+        "titleEn": "Apple iPhone 18 Pro Max 256GB",
+        "category": "mobile",
+        "categoryFa": "موبایل پرچمدار",
+        "brand": "Apple",
+        "salesScore": 100,
+        "usdPrice": 1299,
+        "aedPrice": 4999,
+        "minMult": 0.75,
+        "maxMult": 3.8,
+        "query": "آیفون 18 پرو مکس",
+        "wooQuery": "آیفون 18",
+        "basalamQuery": "آیفون 18 پرو مکس",
+        "amazonAsinQuery": "iPhone+18+Pro+Max",
+        "mustContainAny": [["18", "پرو", "مکس"], ["18", "pro", "max"], ["18", "پرومکس"]],
+        "excludeWords": ["17", "16", "15", "14", "13", "شیائومی", "xiaomi", "قاب", "گلس", "کاور", "شارژر", "طرح", "کپی", "فول کپی", "x-inova", "آلبالویی"],
+        "summaryFa": "جدیدترین پرچمدار سری ۱۸ اپل در نسخه Pro Max با بدنه پیشرفته و پردازنده نسل جدید برای عکاسی، فیلم‌برداری حرفه‌ای و Apple Intelligence.",
+        "specs": [
+          ["نمایشگر", "6.9\" ProMotion OLED 120Hz"],
+          ["ظرفیت", "256GB · پارت نامبر ZAA / CHA"],
+          ["دوربین", "سیستم سه‌گانه Pro با زوم اپتیکال پیشرفته"],
+          ["وضعیت", "آکبند پلمپ نات‌اکتیو"]
+        ]
+    },
+    {
+        "id": "iphone-17-pro-max-256",
+        "titleFa": "گوشی اپل آیفون ۱۷ پرو مکس 256GB (نات‌اکتیو ZAA)",
+        "titleEn": "Apple iPhone 17 Pro Max 256GB",
+        "category": "mobile",
+        "categoryFa": "موبایل پرچمدار",
+        "brand": "Apple",
+        "salesScore": 98,
+        "usdPrice": 1199,
+        "aedPrice": 4699,
+        "minMult": 0.65,
+        "maxMult": 3.5,
+        "query": "آیفون 17 پرو مکس",
+        "wooQuery": "آیفون 17",
+        "basalamQuery": "آیفون 17 پرو مکس",
+        "amazonAsinQuery": "iPhone+17+Pro+Max",
+        "mustContainAny": [["17", "پرو", "مکس"], ["17", "pro", "max"], ["17", "پرومکس"]],
+        "excludeWords": ["18", "16", "15", "14", "13", "قاب", "گلس", "کاور", "شارژر", "طرح", "کپی", "512", "1tb", "۱ ترابایت"],
+        "summaryFa": "آیفون ۱۷ پرو مکس ظرفیت ۲۵۶ گیگابایت با دوربین تله‌فوتو ارتقایافته، نمایشگر 120Hz و تراشه بهینه نسل جدید اپل.",
+        "specs": [
+          ["تراشه", "Apple A19 Pro"],
+          ["نمایشگر", "6.9\" Super Retina XDR 120Hz"],
+          ["ظرفیت", "256GB · پارت ZAA / CHA"],
+          ["اتصالات", "Wi-Fi 7 · USB-C · MagSafe"]
+        ]
+    },
+    {
+        "id": "rtx-4060-8gb",
+        "titleFa": "کارت گرافیک انویدیا GeForce RTX 4060 8GB",
+        "titleEn": "NVIDIA GeForce RTX 4060 8GB GDDR6",
+        "category": "hardware",
+        "categoryFa": "گرافیک و قطعات PC",
+        "brand": "NVIDIA",
+        "salesScore": 97,
+        "usdPrice": 299,
+        "aedPrice": 1199,
+        "minMult": 0.65,
+        "maxMult": 4.2,
+        "query": "RTX 4060",
+        "wooQuery": "4060",
+        "amazonAsinQuery": "RTX+4060+8GB",
+        "mustContainAny": [["rtx", "4060"], ["کارت گرافیک", "4060"]],
+        "excludeWords": ["ti", "لپ تاپ", "لپتاپ", "laptop", "notebook", "loq", "tuf", "victus", "nitro", "katana", "cyborg", "ideapad", "proart", "اسمبل"],
+        "summaryFa": "محبوب‌ترین کارت گرافیک اقتصادی‌ـ‌میان‌رده انویدیا با ۸ گیگابایت حافظه GDDR6 و پشتیبانی از DLSS 3 Frame Generation برای گیمینگ 1080p.",
+        "specs": [
+          ["حافظه ویدیویی", "8GB GDDR6 · 128-bit"],
+          ["فناوری تصویر", "DLSS 3 · Frame Generation"],
+          ["مصرف توان (TDP)", "115W · بسیار کم‌مصرف"],
+          ["پیشنهاد پاور", "550W 80+ Bronze"]
+        ]
     }
 ]
 
@@ -1039,8 +1148,10 @@ def _normalize_match_text(text: str) -> str:
     if not text:
         return ""
     trans = str.maketrans("ييكك۰۱۲۳۴۵۶۷۸۹", "ییکک0123456789")
-    s = html.unescape(text).translate(trans).lower()
+    s = re.sub(r"[\u064B-\u065F\u0670]", "", html.unescape(text)).translate(trans).lower()
     s = re.sub(r"[\u200c\u200f]+", " ", s)
+    s = re.sub(r"[.\u2026]+", " ", s)
+    s = s.replace("پرومکس", "پرو مکس")
     s = re.sub(r"\s+", " ", s).strip()
     return s
 
@@ -1058,16 +1169,17 @@ def _title_matches_prod(title_or_combo: str, prod: dict[str, Any]) -> bool:
     always_bad = (
         "استوک", "کارکرده", "used", "open box", "اوپن باکس", "اپن باکس", "اپنباکس", "اوپنباکس",
         "های کپی", "سوپرکپی", "سوپر کپی", "super copy", "supercopy", "طرح اصلی", "طرح اصل",
-        "کلون", "بدون کارتن", "با مهلت تست", "فول صفحه", "کینک کپی",
+        "کلون", "بدون کارتن", "با مهلت تست", "فول صفحه", "کینک کپی", "x-inova", "درجه یک", "آلبالویی",
     )
     if any(b in norm for b in always_bad):
         return False
-    if re.search(r"(^|[\s()[\]/،,.*_-])(طرح|کپی)(?=[\s()[\]/،,.*_-]|$)", norm):
+    if re.search(r"(^|[\s()[\]/،,.*_-])(طرح|کپی|فیک|copy|clone|fake|inova)(?=[\s()[\]/،,.*_-]|$)", norm):
         return False
     if prod.get("brand") == "Apple" and prod.get("category") == "mobile":
         if "اندروید" in norm or "ویتنام" in norm:
             return False
-    if not prod.get("isAccessory") and any(_normalize_match_text(b) in norm for b in BAD_MATCH_ACCESSORY_WORDS + ("اکسسوری",)):
+    prefix_title = norm[:34]
+    if not prod.get("isAccessory") and any(_normalize_match_text(b) in prefix_title for b in BAD_MATCH_ACCESSORY_WORDS + ("اکسسوری",)):
         return False
 
     def _tok_present(tok: str) -> bool:
@@ -1174,8 +1286,8 @@ def fetch_woo_stores_offers(prod: dict[str, Any], usd_to_toman: int) -> list[dic
 
     def _one_store(spec: tuple[str, str, str]) -> list[dict[str, Any]]:
         origin, store_name, city_lbl = spec
-        u = f"{origin.rstrip('/')}/wp-json/wc/store/v1/products?search={q_enc}&per_page=18"
-        data = curl_json(u, timeout=5)
+        u = f"{origin.rstrip('/')}/wp-json/wc/store/v1/products?search={q_enc}&per_page=24"
+        data = curl_json(u, timeout=8)
         if not isinstance(data, list):
             return []
         hits: list[dict[str, Any]] = []
@@ -1279,15 +1391,27 @@ def fetch_torob_live_product(
     shop_domains: dict[str, str] | None = None,
     max_new_redirects: int = 10,
 ) -> dict[str, Any] | None:
+    global TOROB_SEARCH_BLOCKED
+    if TOROB_SEARCH_BLOCKED:
+        return None
     q = urllib.parse.quote(prod["query"])
-    search_data = curl_json(f"https://api.torob.com/v4/base-product/search/?q={q}&page=0", timeout=10)
+    code, body = _curl_status_text(f"https://api.torob.com/v4/base-product/search/?q={q}&page=0", timeout=8)
+    if code in (403, 429, 490):
+        TOROB_SEARCH_BLOCKED = True
+        print(f"[bazaar] Torob search API returned HTTP {code}; continuing with direct store APIs only")
+        return None
+    try:
+        search_data = json.loads(body) if body else None
+    except Exception:
+        search_data = None
     results = (search_data or {}).get("results") or []
     if not results:
         return None
 
     min_floor_mult = float(prod.get("minMult") or (0.62 if prod.get("category") in {"console", "laptop", "mobile"} else 0.50))
+    max_ceil_mult = float(prod.get("maxMult") or 3.35)
     min_realistic_toman = int(prod["usdPrice"] * usd_to_toman * min_floor_mult)
-    max_realistic_toman = int(prod["usdPrice"] * usd_to_toman * 3.15)
+    max_realistic_toman = int(prod["usdPrice"] * usd_to_toman * max_ceil_mult)
 
     chosen_list: list[dict[str, Any]] = []
     for cand in results[:14]:
@@ -1437,7 +1561,8 @@ def fetch_exo_direct_offer(prod: dict[str, Any], usd_to_toman: int) -> dict[str,
 
 
 def fetch_technolife_direct_offer(prod: dict[str, Any], usd_to_toman: int) -> dict[str, Any] | None:
-    short_q = urllib.parse.quote(" ".join((prod.get("query") or prod["titleEn"]).split()[:5]))
+    kw_raw = prod.get("technolifeQuery") or prod.get("query") or prod["titleEn"]
+    short_q = urllib.parse.quote(" ".join(str(kw_raw).split()[:5]))
     u = f"https://www.technolife.ir/product/list/search?keywords={short_q}"
     body = curl_text(u, timeout=10)
     if not body:
