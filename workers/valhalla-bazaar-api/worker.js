@@ -366,6 +366,7 @@ async function searchTechnolife(query) {
         }
       }
     }
+    if (torobMeta) out._torobMeta = torobMeta;
     return out;
   } catch {
     return [];
@@ -507,6 +508,21 @@ async function searchTorob(query, page = 0, workerOrigin = "") {
     );
 
     const out = [];
+    const torobCands = details.filter((p) => p?.detail).map((p) => p.cand);
+    const primaryTorob = torobCands[0] || results.find((c) => c && !c.is_adv);
+    const torobMeta = primaryTorob
+      ? {
+          url: primaryTorob.web_url
+            ? primaryTorob.web_url.startsWith("http")
+              ? primaryTorob.web_url
+              : `https://torob.com${primaryTorob.web_url}`
+            : `https://torob.com/search/?query=${encodeURIComponent(query)}`,
+          minPriceToman: Math.round(Number(primaryTorob.price || 0)),
+          maxPriceToman: Math.round(Number(primaryTorob.price_max || primaryTorob.price || 0)),
+          sellerCount: Number(primaryTorob.shop_num || 0),
+        }
+      : null;
+
     for (const pack of details) {
       if (!pack?.detail) continue;
       const baseTitle = pack.titleCombo || pack.detail.name1 || query;
@@ -547,6 +563,7 @@ async function searchTorob(query, page = 0, workerOrigin = "") {
         });
       }
     }
+    if (torobMeta) out._torobMeta = torobMeta;
     return out;
   } catch {
     return [];
@@ -1021,6 +1038,16 @@ async function handleSearch(url) {
     .slice(0, 500);
 
   const products = clusterProducts(cleaned);
+  const metaFromTorob = torob && torob._torobMeta ? torob._torobMeta : null;
+  const offerPrices = offers.map((o) => o.priceToman).filter((n) => n > 0);
+  const fallbackMin = offerPrices.length ? Math.min(...offerPrices) : 0;
+  const fallbackMax = offerPrices.length ? Math.max(...offerPrices) : 0;
+  const torobSummary = {
+    url: metaFromTorob?.url || `https://torob.com/search/?query=${encodeURIComponent(normalizeStoreQuery(q) || q)}`,
+    minPriceToman: metaFromTorob?.minPriceToman || fallbackMin,
+    maxPriceToman: metaFromTorob?.maxPriceToman || fallbackMax,
+    sellerCount: metaFromTorob?.sellerCount || offers.length,
+  };
 
   console.log(
     JSON.stringify({
@@ -1041,6 +1068,7 @@ async function handleSearch(url) {
     totalProducts: products.length,
     offers,
     products,
+    torob: torobSummary,
   });
 }
 
