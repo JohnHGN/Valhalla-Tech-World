@@ -49,14 +49,50 @@ USER_AGENT = (
 )
 
 EXCLUDED_INTERMEDIARY_KEYWORDS = (
-    "ترب", "torob", "دیجی پی", "دیجی‌پی", "digipay", "اسنپ پی", "اسنپ‌پی",
+    "ترب‌پی", "ترب پی", "torobpay", "دیجی پی", "دیجی‌پی", "digipay", "اسنپ پی", "اسنپ‌پی",
     "snapppay", "ازکی", "تارا", "قسط", "اقساط", "اعتباری", "بای چک", "وندار",
     "ایسام", "esam", "دیوار", "شیپور",
 )
 
 BAD_MATCH_ACCESSORY_WORDS = (
-    "استند", "پایه شارژ", "کاور", "کیف", "کابل", "تبدیل", "هولدر",
+    "استند", "پایه شارژ", "براکت", "کاور", "کیف", "کابل", "تبدیل", "هولدر",
     "برچسب", "محافظ", "فن خنک", "کول پد", "باطری", "شارژر", "اسکین", "قاب", "گلس",
+    "درایو نوری", "درایو دیسک", "disc drive", "پد گوش",
+)
+
+MAX_SANE_PRICE_TOMAN = 1_200_000_000
+
+WOO_DIRECT_STORES: tuple[tuple[str, str, str], ...] = (
+    ("https://call2tech.com", "کال تو تک", "فروشگاه کال تو تک"),
+    ("https://loadingpc.com", "لودینگ پی‌سی", "تهران · تخصصی سخت‌افزار"),
+    ("https://amiranexp.com", "امیران اکسپرس", "تهران · موبایل و تبلت"),
+    ("https://hamora-pc.shop", "حامورا پی‌سی", "قطعات سخت‌افزار PC"),
+    ("https://ifatechno.com", "ایفا تکنو", "فروشگاه آنلاین ایفا تکنو"),
+    ("https://console.pixo6.com", "پیکسو شیش کنسول", "تخصصی کنسول و گیمینگ"),
+    ("https://gameshopir.com", "گیم شاپ آی آر", "تهران · گیمینگ و کنسول"),
+    ("https://aressystem.ir", "آرس سیستم", "سخت‌افزار و سیستم گیمینگ"),
+    ("https://pckosar.com", "کامپیوتر کوثر", "فروشگاه کامپیوتر کوثر"),
+    ("https://www.centercomputer.ir", "سنتر کامپیوتر", "تهران · قطعات کامپیوتر"),
+    ("https://www.pardisstore.com", "پردیس استور", "فروشگاه دیجیتال پردیس استور"),
+    ("https://yashildigital.com", "یاشیل دیجیتال", "موبایل و کالای دیجیتال"),
+    ("https://sistanalaptop.ir", "لپ تاپ سیستانا", "لپ‌تاپ و سخت‌افزار"),
+    ("https://novatekkala.com", "نواتک کالا", "سخت‌افزار و تجهیزات IT"),
+    ("https://zamanit.ir", "زمان آی تی", "فروشگاه تخصصی زمان آی‌تی"),
+    ("https://www.zonetel.co", "زون تل شاپ", "موبایل و گجت زون‌تل"),
+    ("https://sele.shop", "سله شاپ", "فروشگاه آنلاین سله‌شاپ"),
+    ("https://janebilaptop.com", "جانبی لپ تاپ", "قطعات و تجهیزات لپ‌تاپ"),
+    ("https://irluxory.ir", "لوکسری", "فروشگاه کالای دیجیتال لوکسری"),
+    ("https://afraa.shop", "افراشاپ", "فروشگاه آنلاین افراشاپ"),
+    ("https://atlasdigi.ir", "اطلس دیجی", "فروشگاه تخصصی اطلس دیجی"),
+    ("https://samanpc.com", "سامان پیسی", "تخصصی سخت‌افزار سامان پی‌سی"),
+    ("https://mehreganit.com", "مهرگان آی تی", "فروشگاه سخت‌افزار مهرگان آی‌تی"),
+    ("https://igamer.ir", "آی گیمر", "فروشگاه تخصصی کنسول آی‌گیمر"),
+    ("https://pakhshshop.com", "پخش کالای مرکزی", "تامین کالا و موبایل"),
+    ("https://negar-system.com", "نگارسیستم لامرد", "فروشگاه تخصصی کامپیوتر"),
+    ("https://kgkala.ir", "کی جی کالا", "فروشگاه آنلاین کی‌جی‌کالا"),
+    ("https://mrapplew.ir", "مستر اپل دات آی آر", "تخصصی محصولات اپل"),
+    ("https://teknophone.ir", "تکنو فون", "فروشگاه موبایل تکنوفون"),
+    ("https://goshiland.com", "گوشی لند", "فروشگاه تخصصی موبایل گوشی‌لند"),
 )
 
 CATALOG_PRODUCTS: list[dict[str, Any]] = [
@@ -593,6 +629,283 @@ CATALOG_PRODUCTS: list[dict[str, Any]] = [
           ["فضای ذخیره‌سازی", "512GB داخلی (پشتیبانی PC VR بی‌پایان)"],
           ["کنترلر", "Touch Plus بدون حلقه + ردیابی دست"]
         ]
+    },
+    {
+        "id": "rtx-3060-12gb",
+        "titleFa": "کارت گرافیک انویدیا GeForce RTX 3060 OC 8GB / 12GB",
+        "titleEn": "NVIDIA GeForce RTX 3060 Gaming OC Graphics Card",
+        "category": "hardware",
+        "categoryFa": "گرافیک و قطعات PC",
+        "brand": "NVIDIA",
+        "salesScore": 96,
+        "usdPrice": 299,
+        "aedPrice": 1199,
+        "minMult": 0.65,
+        "maxMult": 4.2,
+        "query": "کارت گرافیک RTX 3060",
+        "wooQuery": "3060",
+        "amazonAsinQuery": "RTX+3060+12GB",
+        "mustContainAny": [["rtx", "3060"], ["کارت گرافیک", "3060"]],
+        "excludeWords": ["ti", "لپ تاپ", "laptop", "notebook", "nitro", "tuf", "victus", "legion", "cyborg", "loq", "چتر"],
+        "summaryFa": "پرفروش‌ترین کارت گرافیک میان‌رده و اقتصادی بازار با ۱۲ گیگابایت / ۸ گیگابایت حافظه GDDR6 و پشتیبانی از Ray Tracing و DLSS.",
+        "specs": [
+          ["حافظه ویدیویی", "8GB / 12GB GDDR6 · 192-bit"],
+          ["معماری و فناوری", "NVIDIA Ampere · DLSS · Ray Tracing"],
+          ["رابط", "PCIe 4.0 x16 · 3x DP + HDMI 2.1"],
+          ["پیشنهاد پاور", "550W 80+ Bronze"]
+        ]
+    },
+    {
+        "id": "rtx-4070-super-12gb",
+        "titleFa": "کارت گرافیک انویدیا GeForce RTX 4070 Super 12GB",
+        "titleEn": "NVIDIA GeForce RTX 4070 Super 12GB GDDR6X",
+        "category": "hardware",
+        "categoryFa": "گرافیک و قطعات PC",
+        "brand": "NVIDIA",
+        "salesScore": 94,
+        "usdPrice": 599,
+        "aedPrice": 2399,
+        "query": "کارت گرافیک RTX 4070 Super",
+        "amazonAsinQuery": "RTX+4070+Super+12GB",
+        "mustContainAny": [["4070", "super"]],
+        "excludeWords": ["ti super", "لپ تاپ", "laptop", "notebook", "اسمبل"],
+        "summaryFa": "کارت گرافیک محبوب رده‌بالا با ۱۲ گیگابایت حافظه GDDR6X و عملکرد عالی در رزولوشن 1440p و هوش مصنوعی.",
+        "specs": [
+          ["حافظه ویدیویی", "12GB GDDR6X · 192-bit"],
+          ["هسته‌های CUDA", "7168 CUDA Cores"],
+          ["فناوری تصویر", "DLSS 3.5 · Ray Reconstruction"],
+          ["پیشنهاد پاور", "650W - 750W ATX 3.0"]
+        ]
+    },
+    {
+        "id": "intel-core-i7-14700k",
+        "titleFa": "پردازنده اینتل Core i7-14700K LGA1700",
+        "titleEn": "Intel Core i7-14700K 20-Core Desktop Processor",
+        "category": "hardware",
+        "categoryFa": "گرافیک و قطعات PC",
+        "brand": "Intel",
+        "salesScore": 93,
+        "usdPrice": 349,
+        "aedPrice": 1399,
+        "query": "Intel Core i7 14700K",
+        "amazonAsinQuery": "Intel+Core+i7-14700K",
+        "mustContainAny": [["14700k"]],
+        "excludeWords": ["14700kf", "14700f", "لپ تاپ", "laptop", "hx", "مادربرد", "کیس", "اسمبل"],
+        "summaryFa": "پردازنده ۲۰ هسته‌ای (۸P + ۱۲E) و ۲۸ رشته‌ای اینتل روی سوکت LGA1700 با بوست تا ۵٫۶ گیگاهرتز برای رندرینگ و گیمینگ سنگین.",
+        "specs": [
+          ["هسته / رشته", "20 Cores (8P + 12E) / 28 Threads"],
+          ["فرکانس بوست", "Up to 5.6 GHz"],
+          ["سوکت و حافظه", "LGA1700 · DDR5 / DDR4"],
+          ["گرافیک مجتمع", "Intel UHD Graphics 770"]
+        ]
+    },
+    {
+        "id": "corsair-vengeance-32gb-ddr5",
+        "titleFa": "کیت رم کورسیر Vengeance DDR5 32GB (2x16GB)",
+        "titleEn": "Corsair Vengeance DDR5 32GB (2x16GB) Desktop Memory",
+        "category": "hardware",
+        "categoryFa": "گرافیک و قطعات PC",
+        "brand": "Corsair",
+        "salesScore": 92,
+        "usdPrice": 149,
+        "aedPrice": 549,
+        "minMult": 1.0,
+        "maxMult": 6.5,
+        "query": "Corsair Vengeance DDR5 32GB",
+        "wooQuery": "vengeance",
+        "amazonAsinQuery": "Corsair+Vengeance+DDR5+32GB",
+        "mustContainAny": [["vengeance", "32", "ddr5"], ["کورسیر", "32", "ddr5"]],
+        "excludeWords": ["64gb", "128gb", "16gb", "ddr4", "لپ تاپ", "sodimm", "ادکلن", "بازی", "shinobi"],
+        "summaryFa": "کیت رم دوکاناله ۳۲ گیگابایتی DDR5 با فرکانس ۶۰۰۰/۶۴۰۰ مگاهرتز و پشتیبانی از پروفایل‌های اورکلاک Intel XMP 3.0 و AMD EXPO.",
+        "specs": [
+          ["ظرفیت و ماژول", "32GB (2x16GB) Dual Channel"],
+          ["نوع و فرکانس", "DDR5 · 5600 - 6400 MT/s"],
+          ["پروفایل اورکلاک", "Intel XMP 3.0 & AMD EXPO"],
+          ["خنک‌کننده", "هیت‌سینک آلومینیومی Vengeance / RGB"]
+        ]
+    },
+    {
+        "id": "iphone-16-128",
+        "titleFa": "گوشی اپل آیفون ۱۶ 128GB (پارت CH/A · نات‌اکتیو)",
+        "titleEn": "Apple iPhone 16 128GB",
+        "category": "mobile",
+        "categoryFa": "موبایل پرچمدار",
+        "brand": "Apple",
+        "salesScore": 98,
+        "usdPrice": 799,
+        "aedPrice": 3199,
+        "query": "آیفون 16 128 CH",
+        "amazonAsinQuery": "iPhone+16+128GB",
+        "mustContainAny": [["16", "128"]],
+        "excludeWords": ["pro", "پرو", "max", "مکس", "plus", "پلاس", "16e", "256", "512", "15", "14", "17", "طرح", "کلون", "کپی", "ویتنام", "کارکرده"],
+        "summaryFa": "آیفون ۱۶ استاندارد اپل با تراشه A18، دکمه Camera Control، پشتیبانی از Apple Intelligence و دوربین دوگانه ۴۸ مگاپیکسلی.",
+        "specs": [
+          ["تراشه", "Apple A18 (3nm)"],
+          ["نمایشگر", "6.1\" Super Retina XDR OLED"],
+          ["دوربین", "48MP Fusion + 12MP Ultrawide"],
+          ["حافظه و درگاه", "128GB · USB-C + MagSafe"]
+        ]
+    },
+    {
+        "id": "galaxy-s24-fe-256",
+        "titleFa": "گوشی سامسونگ Galaxy S24 FE 256GB 5G",
+        "titleEn": "Samsung Galaxy S24 FE 256GB 8GB RAM 5G",
+        "category": "mobile",
+        "categoryFa": "موبایل پرچمدار",
+        "brand": "Samsung",
+        "salesScore": 95,
+        "usdPrice": 649,
+        "aedPrice": 2199,
+        "query": "Galaxy S24 FE 256",
+        "amazonAsinQuery": "Samsung+Galaxy+S24+FE+256GB",
+        "mustContainAny": [["s24", "fe"]],
+        "excludeWords": ["128", "s23", "s25", "قاب", "گلس", "کاور", "کارکرده", "طرح"],
+        "summaryFa": "پرفروش‌ترین پرچمدار اقتصادی سامسونگ با نمایشگر ۶٫۷ اینچ Dynamic AMOLED 2X، امکانات کامل Galaxy AI و ۷ سال آپدیت رسمی.",
+        "specs": [
+          ["پردازنده", "Exynos 2400e (4nm)"],
+          ["نمایشگر", "6.7\" Dynamic AMOLED 2X · 120Hz"],
+          ["دوربین", "50MP OIS + 8MP Tele 3x + 12MP UW"],
+          ["حافظه و باتری", "256GB / 8GB RAM · 4700mAh"]
+        ]
+    },
+    {
+        "id": "xiaomi-14t-pro-512",
+        "titleFa": "گوشی شیائومی 14T Pro 512GB 12GB 5G",
+        "titleEn": "Xiaomi 14T Pro 5G 512GB 12GB RAM",
+        "category": "mobile",
+        "categoryFa": "موبایل پرچمدار",
+        "brand": "Xiaomi",
+        "salesScore": 93,
+        "usdPrice": 699,
+        "aedPrice": 2499,
+        "query": "Xiaomi 14T Pro 512",
+        "amazonAsinQuery": "Xiaomi+14T+Pro+512GB",
+        "mustContainAny": [["14t", "pro"]],
+        "excludeWords": ["13t", "256", "قاب", "گلس", "کاور", "کارکرده"],
+        "summaryFa": "قاتل پرچمدار شیائومی با دوربین لایکا Summilux، تراشه قدرتمند Dimensity 9300+، نمایشگر 144Hz AMOLED و شارژ فوق‌سریع 120W.",
+        "specs": [
+          ["پردازنده", "MediaTek Dimensity 9300+ (4nm)"],
+          ["نمایشگر", "6.67\" 1.5K AMOLED · 144Hz · 4000 nits"],
+          ["دوربین", "50MP Leica Summilux + 50MP Tele"],
+          ["شارژ و باتری", "5000mAh · 120W HyperCharge + 50W Wireless"]
+        ]
+    },
+    {
+        "id": "lenovo-loq-15-rtx4060",
+        "titleFa": "لپ‌تاپ گیمینگ لنوو LOQ 15 (i7 / RTX 4060 8GB)",
+        "titleEn": "Lenovo LOQ 15 Gaming Laptop RTX 4060",
+        "category": "laptop",
+        "categoryFa": "لپ‌تاپ و مک‌بوک",
+        "brand": "Lenovo",
+        "salesScore": 95,
+        "usdPrice": 1099,
+        "aedPrice": 4299,
+        "query": "لپ تاپ لنوو LOQ RTX 4060",
+        "amazonAsinQuery": "Lenovo+LOQ+15+RTX+4060",
+        "mustContainAny": [["loq", "4060"]],
+        "excludeWords": ["4050", "3050", "2050", "5050", "5060", "کارکرده"],
+        "summaryFa": "پرفروش‌ترین لپ‌تاپ گیمینگ خوش‌قیمت بازار ایران با گرافیک ۸ گیگابایتی RTX 4060 و نمایشگر ۱۴۴ هرتز با ۱۰۰٪ sRGB.",
+        "specs": [
+          ["گرافیک", "NVIDIA GeForce RTX 4060 8GB (Up to 105W)"],
+          ["پردازنده", "Intel Core i7 13650HX / 14700HX"],
+          ["رم و SSD", "16GB-24GB DDR5 · 512GB/1TB NVMe"],
+          ["نمایشگر", "15.6\" FHD IPS 144Hz G-SYNC"]
+        ]
+    },
+    {
+        "id": "ps5-slim-digital",
+        "titleFa": "کنسول بازی سونی PlayStation 5 Slim (دیجیتال · ۱ ترابایت)",
+        "titleEn": "Sony PlayStation 5 Slim Digital Edition 1TB",
+        "category": "console",
+        "categoryFa": "کنسول و گیمینگ",
+        "brand": "Sony",
+        "salesScore": 96,
+        "usdPrice": 449,
+        "aedPrice": 1649,
+        "query": "پلی استیشن 5 اسلیم دیجیتال",
+        "amazonAsinQuery": "PlayStation+5+Slim+Digital",
+        "mustContainAny": [["ps5", "slim", "دیجیتال"], ["ps5", "slim", "digital"], ["پلی استیشن 5", "اسلیم", "دیجیتال"]],
+        "excludeWords": ["ps4", "pro", "پرو", "استاندارد", "دیسک خور", "standard", "دسته", "درایو"],
+        "summaryFa": "نسخه اقتصادی‌تر و بدون درایو کنسول PS5 Slim با همان قدرت پردازشی و ۱ ترابایت حافظه NVMe پرسرعت.",
+        "specs": [
+          ["مدل و نسخه", "CFI-2000 Digital Edition (All-Digital)"],
+          ["حافظه داخلی", "1TB Ultra-High Speed SSD"],
+          ["خروجی تصویر", "4K @ 120Hz · HDR10"],
+          ["اقلام جعبه", "کنسول + یک دسته DualSense"]
+        ]
+    },
+    {
+        "id": "nintendo-switch-oled",
+        "titleFa": "کنسول نینتندو Nintendo Switch OLED 64GB",
+        "titleEn": "Nintendo Switch OLED Model 64GB",
+        "category": "console",
+        "categoryFa": "کنسول و گیمینگ",
+        "brand": "Nintendo",
+        "salesScore": 93,
+        "usdPrice": 349,
+        "aedPrice": 1199,
+        "query": "Nintendo Switch OLED 64GB",
+        "amazonAsinQuery": "Nintendo+Switch+OLED",
+        "mustContainAny": [["switch", "oled"], ["سوییچ", "oled"], ["سوئیچ", "اولد"]],
+        "excludeWords": ["switch 2", "lite", "لایت", "کپی خور", "کارکرده", "کیف", "گلس", "کاور", "دسته"],
+        "summaryFa": "محبوب‌ترین کنسول دستی نینتندو با نمایشگر ۷ اینچی OLED خیره‌کننده، ۶۴ گیگابایت حافظه داخلی و پایه قابل تنظیم.",
+        "specs": [
+          ["نمایشگر", "7.0\" OLED Vibrant Touchscreen"],
+          ["حافظه داخلی", "64GB (قابل ارتقا با microSD)"],
+          ["حالت بازی", "TV Mode · Tabletop · Handheld"],
+          ["پورت داک", "LAN سیمی + HDMI"]
+        ]
+    },
+    {
+        "id": "logitech-mx-master",
+        "titleFa": "ماوس حرفه‌ای بی‌سیم لاجیتک MX Master 4 / 3S",
+        "titleEn": "Logitech MX Master 4 / 3S Wireless Mouse",
+        "category": "peripherals",
+        "categoryFa": "مانیتور و تجهیزات",
+        "brand": "Logitech",
+        "salesScore": 95,
+        "usdPrice": 119,
+        "aedPrice": 459,
+        "minMult": 0.65,
+        "maxMult": 3.5,
+        "query": "Logitech MX Master",
+        "wooQuery": "MX Master",
+        "amazonAsinQuery": "Logitech+MX+Master+3S",
+        "mustContainAny": [["mx", "master"]],
+        "excludeWords": ["کیف", "کاور", "اسکیت", "دانگل", "تکی", "نوار"],
+        "isAccessory": True,
+        "summaryFa": "ماوس ارگونومیک مرجع برای برنامه‌نویسان، طراحان و مهندسان با کلیک‌های بی‌صدا، اسکرول الکترومغناطیسی MagSpeed و اتصال هم‌زمان به چند سیستم.",
+        "specs": [
+          ["سنسور", "8000 DPI Darkfield (کارکرد روی شیشه)"],
+          ["اسکرول و صدا", "MagSpeed 1000 lines/s · کلیک فوق‌کم‌صدا"],
+          ["اتصال چندگانه", "Bluetooth / Logi Bolt تا ۳ دستگاه هم‌زمان"],
+          ["شارژدهی", "تا ۷۰ روز با شارژ USB-C"]
+        ]
+    },
+    {
+        "id": "asus-tuf-gaming-rtx",
+        "titleFa": "لپ‌تاپ گیمینگ ایسوس TUF Gaming (RTX 5060 / 5050 / 4060)",
+        "titleEn": "ASUS TUF Gaming F16 / A15 RTX Gaming Laptop",
+        "category": "laptop",
+        "categoryFa": "لپ‌تاپ و مک‌بوک",
+        "brand": "ASUS",
+        "salesScore": 94,
+        "usdPrice": 1149,
+        "aedPrice": 4499,
+        "minMult": 0.65,
+        "maxMult": 3.2,
+        "query": "لپ تاپ ایسوس TUF Gaming RTX",
+        "wooQuery": "TUF",
+        "amazonAsinQuery": "ASUS+TUF+Gaming+Laptop+RTX",
+        "mustContainAny": [["لپ تاپ", "tuf", "rtx"], ["asus tuf", "5060"], ["asus tuf", "5050"], ["asus tuf", "4060"]],
+        "excludeWords": ["مادربرد", "گرافیک تکی", "کارت گرافیک", "مانیتور", "کیبورد", "ماوس", "کیف", "پد"],
+        "summaryFa": "پرفروش‌ترین سری لپ‌تاپ مقاوم نظامی ایسوس با کارت‌های گرافیک RTX سری ۵۰ و ۴۰، نمایشگر سریع 144Hz/165Hz و خنک‌کننده Arc Flow.",
+        "specs": [
+          ["گرافیک", "NVIDIA GeForce RTX 5060 / 5050 / 4060 8GB"],
+          ["پردازنده", "Intel Core i5/i7 HX یا AMD Ryzen 7"],
+          ["نمایشگر", "15.6\" / 16\" FHD+ IPS 144Hz"],
+          ["استاندارد بدنه", "MIL-STD-810H · رم DDR5 + NVMe"]
+        ]
     }
 ]
 
@@ -736,23 +1049,42 @@ def _title_matches_prod(title_or_combo: str, prod: dict[str, Any]) -> bool:
     norm = _normalize_match_text(title_or_combo)
     if not norm:
         return False
+    norm_compact = norm.replace(" ", "")
 
     excludes = [_normalize_match_text(w) for w in prod.get("excludeWords", [])]
-    if any(ex and ex in norm for ex in excludes):
+    if any(ex and (ex in norm or (len(ex) >= 4 and " " not in ex and ex in norm_compact)) for ex in excludes):
         return False
 
-    always_bad = ("استوک", "کارکرده", "used", "open box", "های کپی", "طرح اصلی", "طرح ", "سوپرکپی", "کلون", "بدون کارتن", "با مهلت تست")
+    always_bad = (
+        "استوک", "کارکرده", "used", "open box", "اوپن باکس", "اپن باکس", "اپنباکس", "اوپنباکس",
+        "های کپی", "سوپرکپی", "سوپر کپی", "super copy", "supercopy", "طرح اصلی", "طرح اصل",
+        "کلون", "بدون کارتن", "با مهلت تست", "فول صفحه", "کینک کپی",
+    )
     if any(b in norm for b in always_bad):
         return False
+    if re.search(r"(^|[\s()[\]/،,.*_-])(طرح|کپی)(?=[\s()[\]/،,.*_-]|$)", norm):
+        return False
+    if prod.get("brand") == "Apple" and prod.get("category") == "mobile":
+        if "اندروید" in norm or "ویتنام" in norm:
+            return False
     if not prod.get("isAccessory") and any(_normalize_match_text(b) in norm for b in BAD_MATCH_ACCESSORY_WORDS + ("اکسسوری",)):
         return False
 
+    def _tok_present(tok: str) -> bool:
+        nt = _normalize_match_text(tok)
+        if not nt:
+            return True
+        if any(c.isdigit() for c in nt) and re.fullmatch(r"[a-z0-9-]+", nt):
+            esc = re.escape(nt)
+            return bool(re.search(rf"(?<!\d){esc}(?!\d)", norm) or re.search(rf"(?<!\d){esc}(?!\d)", norm_compact))
+        return nt in norm or (len(nt) >= 4 and nt in norm_compact)
+
     groups = prod.get("mustContainAny")
     if groups:
-        return any(all(_normalize_match_text(tok) in norm for tok in grp) for grp in groups)
+        return any(all(_tok_present(tok) for tok in grp) for grp in groups)
 
     must_tokens = [_normalize_match_text(t) for t in prod.get("mustContain", [])]
-    return all(tok in norm for tok in must_tokens) if must_tokens else True
+    return all(_tok_present(tok) for tok in must_tokens) if must_tokens else True
 
 
 def is_clean_direct_offer(off: dict[str, Any]) -> bool:
@@ -763,7 +1095,7 @@ def is_clean_direct_offer(off: dict[str, Any]) -> bool:
     if off.get("installment"):
         return False
     price = int(off.get("price") or 0)
-    if price < 100000:
+    if price < 100000 or price > MAX_SANE_PRICE_TOMAN:
         return False
     shop_name = _normalize_match_text(off.get("shop_name") or "")
     offer_title = _normalize_match_text(off.get("name1") or "")
@@ -771,7 +1103,19 @@ def is_clean_direct_offer(off: dict[str, Any]) -> bool:
         nb = _normalize_match_text(bad)
         if nb in shop_name or nb in offer_title:
             return False
+    if shop_name in {"ترب", "torob"}:
+        return False
     return True
+
+
+def _find_shop_domain(domains_map: dict[str, str], sname: str) -> str:
+    if sname in domains_map:
+        return domains_map[sname]
+    norm_s = _normalize_match_text(sname).replace(" ", "")
+    for k, v in domains_map.items():
+        if _normalize_match_text(k).replace(" ", "") == norm_s:
+            return v
+    return ""
 
 
 def resolve_wp_shop_product_url(origin: str, prod: dict[str, Any]) -> str:
@@ -806,12 +1150,134 @@ def resolve_wp_shop_product_url(origin: str, prod: dict[str, Any]) -> str:
     return ""
 
 
+def _build_woo_needle(prod: dict[str, Any]) -> str:
+    if prod.get("wooQuery"):
+        return str(prod["wooQuery"])
+    raw_toks = _normalize_match_text(prod.get("query") or prod.get("titleEn") or "").split()
+    for tok in raw_toks:
+        if (
+            len(tok) >= 3
+            and any(c.isdigit() for c in tok)
+            and re.fullmatch(r"[a-z0-9-]+", tok)
+            and not re.fullmatch(r"\d+(?:gb|tb|mhz|ghz|hz|w)", tok)
+        ):
+            return tok
+    return " ".join((prod.get("query") or prod.get("titleEn") or "").split()[:3])
+
+
+def fetch_woo_stores_offers(prod: dict[str, Any], usd_to_toman: int) -> list[dict[str, Any]]:
+    needle = _build_woo_needle(prod)
+    if not needle:
+        return []
+    q_enc = urllib.parse.quote(needle)
+    results: list[dict[str, Any]] = []
+
+    def _one_store(spec: tuple[str, str, str]) -> list[dict[str, Any]]:
+        origin, store_name, city_lbl = spec
+        u = f"{origin.rstrip('/')}/wp-json/wc/store/v1/products?search={q_enc}&per_page=18"
+        data = curl_json(u, timeout=5)
+        if not isinstance(data, list):
+            return []
+        hits: list[dict[str, Any]] = []
+        for p in data:
+            if not isinstance(p, dict) or not p.get("is_in_stock"):
+                continue
+            prices = p.get("prices") or {}
+            try:
+                raw_val = float(prices.get("price") or 0)
+            except (TypeError, ValueError):
+                continue
+            if raw_val <= 0:
+                continue
+            minor = int(prices.get("currency_minor_unit") or 0)
+            price_val = raw_val / (10 ** minor) if minor > 0 else raw_val
+            if str(prices.get("currency_code") or "").upper() == "IRR":
+                price_val /= 10.0
+            price_int = int(round(price_val))
+            if price_int > MAX_SANE_PRICE_TOMAN:
+                continue
+            title = html.unescape(str(p.get("name") or "").strip())
+            link = str(p.get("permalink") or "").strip()
+            if not (title and link):
+                continue
+            if not _match_store_candidate(title, price_int, prod, usd_to_toman):
+                continue
+            imgs = p.get("images") or []
+            img_u = str((imgs[0] or {}).get("src") or "") if imgs else ""
+            hits.append({
+                "storeName": canonical_shop_name(store_name),
+                "priceToman": price_int,
+                "warranty": f"{title[:58]} · {city_lbl}",
+                "inStock": True,
+                "url": strip_tracking(link),
+                "_image_url": img_u,
+            })
+        return hits
+
+    with concurrent.futures.ThreadPoolExecutor(max_workers=15) as ex:
+        for batch in ex.map(_one_store, WOO_DIRECT_STORES):
+            results.extend(batch)
+    return results
+
+
+def fetch_basalam_offers(prod: dict[str, Any], usd_to_toman: int) -> list[dict[str, Any]]:
+    raw_q = prod.get("basalamQuery") or prod.get("query") or prod.get("titleEn") or ""
+    short_q = " ".join(str(raw_q).split()[:5])
+    if not short_q:
+        return []
+    out: list[dict[str, Any]] = []
+    for page in (0, 1, 2):
+        u = (
+            "https://search.basalam.com/ai-engine/api/v2.0/product/search"
+            f"?q={urllib.parse.quote(short_q)}&from={page * 48}&size=48"
+        )
+        data = curl_json(u, timeout=7)
+        products = (data or {}).get("products") if isinstance(data, dict) else None
+        if not isinstance(products, list) or not products:
+            break
+        for it in products:
+            if not isinstance(it, dict):
+                continue
+            if it.get("IsAvailable") is False or it.get("IsSaleable") is False:
+                continue
+            price_val = int(round(float(it.get("price") or 0) / 10.0))
+            if price_val < 100000 or price_val > MAX_SANE_PRICE_TOMAN:
+                continue
+            vendor = it.get("vendor") or {}
+            sname = canonical_shop_name(str(vendor.get("name") or "").strip())
+            if not sname:
+                continue
+            norm_s = _normalize_match_text(sname)
+            if any(_normalize_match_text(bad) in norm_s for bad in EXCLUDED_INTERMEDIARY_KEYWORDS):
+                continue
+            title = html.unescape(str(it.get("name") or "").strip())
+            if not title or not _match_store_candidate(title, price_val, prod, usd_to_toman):
+                continue
+            slug = str(vendor.get("identifier") or "").strip()
+            pid = str(it.get("id") or "").strip()
+            if not pid:
+                continue
+            city = str((vendor.get("owner") or {}).get("city") or "").strip()
+            url = f"https://basalam.com/{slug}/product/{pid}" if slug else f"https://basalam.com/p/{pid}"
+            photo = it.get("photo") or {}
+            img_u = str(photo.get("MEDIUM") or photo.get("SMALL") or "")
+            out.append({
+                "storeName": sname,
+                "priceToman": price_val,
+                "warranty": f"{title[:54]} · ارسال مستقیم از {city or 'فروشنده'}",
+                "inStock": True,
+                "url": url,
+                "_image_url": img_u,
+            })
+    return out
+
+
 def fetch_torob_live_product(
     prod: dict[str, Any],
     usd_to_toman: int,
     cached_urls_by_shop: dict[str, str] | None = None,
     shop_domains: dict[str, str] | None = None,
-    max_new_redirects: int = 5,
+    max_new_redirects: int = 10,
 ) -> dict[str, Any] | None:
     q = urllib.parse.quote(prod["query"])
     search_data = curl_json(f"https://api.torob.com/v4/base-product/search/?q={q}&page=0", timeout=10)
@@ -823,8 +1289,8 @@ def fetch_torob_live_product(
     min_realistic_toman = int(prod["usdPrice"] * usd_to_toman * min_floor_mult)
     max_realistic_toman = int(prod["usdPrice"] * usd_to_toman * 3.15)
 
-    chosen = None
-    for cand in results[:12]:
+    chosen_list: list[dict[str, Any]] = []
+    for cand in results[:14]:
         if cand.get("is_adv"):
             continue
         title_combo = f"{cand.get('name1', '')} {cand.get('name2', '')}"
@@ -833,36 +1299,39 @@ def fetch_torob_live_product(
             continue
         if not _title_matches_prod(title_combo, prod):
             continue
-        chosen = cand
-        break
+        chosen_list.append(cand)
+        if len(chosen_list) >= 3:
+            break
 
-    if not chosen:
+    if not chosen_list:
         return None
 
-    detail = curl_json(chosen["more_info_url"], timeout=10)
-    if not detail:
-        return None
-
-    raw_offers = (detail.get("products_info") or {}).get("result") or []
-    clean_offers = [o for o in raw_offers if is_clean_direct_offer(o)]
-    if not clean_offers:
-        return None
-
-    # Deduplicate by shop_name (keep cheapest matching offer per store across all offers)
     per_shop: dict[str, dict[str, Any]] = {}
-    for off in sorted(clean_offers, key=lambda x: int(x["price"])):
-        p_toman = int(off["price"])
-        if p_toman < min_realistic_toman or p_toman > max_realistic_toman:
-            continue
-        off_title = off.get("name1") or ""
-        if off_title and not _title_matches_prod(off_title, prod):
-            continue
-        sname = (off.get("shop_name") or "").strip()
-        if not sname or sname in per_shop:
-            continue
-        per_shop[sname] = off
+    chosen_primary = chosen_list[0]
+    primary_detail = None
 
-    selected_offers = list(per_shop.values())
+    for chosen in chosen_list:
+        detail = curl_json(chosen["more_info_url"], timeout=10)
+        if not detail:
+            continue
+        if primary_detail is None:
+            primary_detail = detail
+        raw_offers = (detail.get("products_info") or {}).get("result") or []
+        clean_offers = [o for o in raw_offers if is_clean_direct_offer(o)]
+        for off in clean_offers:
+            p_toman = int(off["price"])
+            if p_toman < min_realistic_toman or p_toman > max_realistic_toman:
+                continue
+            off_title = off.get("name1") or ""
+            if off_title and not _title_matches_prod(off_title, prod):
+                continue
+            sname = canonical_shop_name((off.get("shop_name") or "").strip())
+            if not sname:
+                continue
+            if sname not in per_shop or p_toman < int(per_shop[sname]["price"]):
+                per_shop[sname] = off
+
+    selected_offers = sorted(per_shop.values(), key=lambda x: int(x["price"]))[:160]
     if not selected_offers:
         return None
 
@@ -873,26 +1342,31 @@ def fetch_torob_live_product(
     stores_out: list[dict[str, Any]] = []
 
     for off in selected_offers:
-        if len(stores_out) >= 10:
-            break
         sname = canonical_shop_name(off["shop_name"].strip())
+        redir_url = (off.get("page_url") or "").strip()
         direct_url = cached_map.get(sname, "")
         if not direct_url and not TOROB_REDIR_BLOCKED and new_redirects < max_new_redirects:
             if new_redirects > 0:
-                time.sleep(0.65)
-            direct_url = resolve_direct_shop_url(off.get("page_url") or "")
+                time.sleep(0.35)
+            direct_url = resolve_direct_shop_url(redir_url)
             new_redirects += 1
             if direct_url:
                 try:
                     sp = urllib.parse.urlsplit(direct_url)
-                    if sp.scheme and sp.netloc:
+                    if sp.scheme and sp.netloc and "torob" not in sp.netloc.lower():
                         domains_map[sname] = f"{sp.scheme}://{sp.netloc}"
                 except Exception:
                     pass
-        if not direct_url and sname in domains_map and wp_probes < 5:
-            direct_url = resolve_wp_shop_product_url(domains_map[sname], prod)
+        known_origin = _find_shop_domain(domains_map, sname)
+        if not direct_url and known_origin and wp_probes < 6:
+            direct_url = resolve_wp_shop_product_url(known_origin, prod)
             wp_probes += 1
-        if not direct_url:
+        final_url = direct_url or (
+            f"{known_origin.rstrip('/')}/?s={urllib.parse.quote(_build_woo_needle(prod))}"
+            if known_origin
+            else redir_url
+        )
+        if not final_url:
             continue
         guar = (off.get("guarantee_info") or {}).get("name") or (off.get("name1") or "").strip()[:58]
         city = (off.get("shop_city") or "").strip()
@@ -902,13 +1376,13 @@ def fetch_torob_live_product(
             "priceToman": int(off["price"]),
             "warranty": warranty_label or "تضمین اصالت و گارانتی فروشنده",
             "inStock": True,
-            "url": direct_url,
+            "url": final_url,
         })
 
     stores_out.sort(key=lambda s: s["priceToman"])
     return {
-        "image_url": detail.get("image_url") or chosen.get("image_url") or "",
-        "matched_title": f"{chosen.get('name1', '')} {chosen.get('name2', '')}".strip(),
+        "image_url": (primary_detail or {}).get("image_url") or chosen_primary.get("image_url") or "",
+        "matched_title": f"{chosen_primary.get('name1', '')} {chosen_primary.get('name2', '')}".strip(),
         "stores": stores_out,
     }
 
@@ -917,8 +1391,9 @@ def _match_store_candidate(title: str, price_toman: int, prod: dict[str, Any], u
     if not _title_matches_prod(title, prod):
         return False
     min_floor_mult = float(prod.get("minMult") or (0.62 if prod.get("category") in {"console", "laptop", "mobile"} else 0.45))
+    max_ceil_mult = float(prod.get("maxMult") or 3.35)
     min_p = int(prod["usdPrice"] * usd_to_toman * min_floor_mult)
-    max_p = int(prod["usdPrice"] * usd_to_toman * 3.15)
+    max_p = int(prod["usdPrice"] * usd_to_toman * max_ceil_mult)
     return min_p <= price_toman <= max_p
 
 
@@ -1318,9 +1793,10 @@ def main() -> None:
         merged_by_shop: dict[str, dict[str, Any]] = {}
         cached_urls_by_shop: dict[str, str] = {}
         excludes = [_normalize_match_text(w) for w in prod.get("excludeWords", [])]
-        min_floor_mult = 0.62 if prod.get("category") in {"console", "laptop", "mobile"} else 0.45
+        min_floor_mult = float(prod.get("minMult") or (0.62 if prod.get("category") in {"console", "laptop", "mobile"} else 0.45))
+        max_ceil_mult = float(prod.get("maxMult") or 3.35)
         min_p = int(prod["usdPrice"] * fx["usdToToman"] * min_floor_mult)
-        max_p = int(prod["usdPrice"] * fx["usdToToman"] * 3.15)
+        max_p = int(prod["usdPrice"] * fx["usdToToman"] * max_ceil_mult)
 
         # Retain previously verified direct product links only if clean & free of excluded words
         for pst in (prev_item or {}).get("stores") or []:
@@ -1331,7 +1807,7 @@ def main() -> None:
             if not (sname and u):
                 continue
             low_u = u.lower()
-            if any(b in low_u for b in ("search", "productlist", "google.com", "torob", "digipay", "snapppay")):
+            if any(b in low_u for b in ("google.com", "torob.com/p/", "torobpay", "digipay", "snapppay", "productlist")):
                 continue
             if any(_normalize_match_text(b) in _normalize_match_text(sname) for b in EXCLUDED_INTERMEDIARY_KEYWORDS):
                 continue
@@ -1343,39 +1819,54 @@ def main() -> None:
                 clean_entry = dict(pst)
                 clean_entry["storeName"] = sname
                 merged_by_shop[sname] = clean_entry
-                cached_urls_by_shop[sname] = u
+                if "?s=" not in low_u and "/search" not in low_u and "torob" not in low_u:
+                    cached_urls_by_shop[sname] = u
 
-        # Live fetch directly from Technolife + ExoGame (real store prices & direct product URLs)
+        # Live fetch directly from Technolife + ExoGame + 19 WooCommerce Stores + Basalam
         fallback_img_url = ""
-        tl_offer = fetch_technolife_direct_offer(prod, fx["usdToToman"])
+        with concurrent.futures.ThreadPoolExecutor(max_workers=4) as dir_exec:
+            f_tl = dir_exec.submit(fetch_technolife_direct_offer, prod, fx["usdToToman"])
+            f_exo = dir_exec.submit(fetch_exo_direct_offer, prod, fx["usdToToman"])
+            f_woo = dir_exec.submit(fetch_woo_stores_offers, prod, fx["usdToToman"])
+            f_bs = dir_exec.submit(fetch_basalam_offers, prod, fx["usdToToman"])
+            tl_offer = f_tl.result()
+            exo_offer = f_exo.result()
+            woo_offers = f_woo.result()
+            bs_offers = f_bs.result()
+
+        def _merge_offer(item: dict[str, Any]) -> None:
+            nonlocal fallback_img_url
+            img_candidate = item.pop("_image_url", "")
+            if img_candidate and not fallback_img_url:
+                fallback_img_url = img_candidate
+            sname = canonical_shop_name(item["storeName"])
+            item["storeName"] = sname
+            if sname not in merged_by_shop or item["priceToman"] < merged_by_shop[sname]["priceToman"]:
+                merged_by_shop[sname] = item
+
         if tl_offer:
-            fallback_img_url = tl_offer.pop("_image_url", "") or fallback_img_url
-            tl_offer["storeName"] = canonical_shop_name(tl_offer["storeName"])
-            merged_by_shop[tl_offer["storeName"]] = tl_offer
-
-        exo_offer = fetch_exo_direct_offer(prod, fx["usdToToman"])
+            _merge_offer(tl_offer)
         if exo_offer:
-            fallback_img_url = exo_offer.pop("_image_url", "") or fallback_img_url
-            exo_offer["storeName"] = canonical_shop_name(exo_offer["storeName"])
-            merged_by_shop[exo_offer["storeName"]] = exo_offer
+            _merge_offer(exo_offer)
+        for wo in woo_offers:
+            _merge_offer(wo)
+        for bo in bs_offers:
+            _merge_offer(bo)
 
-        # Live multi-seller aggregation via Torob API (exact direct seller prices + direct links)
+        # Live multi-seller aggregation via Torob API (ALL clean matching sellers per item)
         torob_live = None
-        if not args.skip_torob and not (args.only_gaps and len(merged_by_shop) >= 4):
-            time.sleep(0.35)
+        if not args.skip_torob and not (args.only_gaps and len(merged_by_shop) >= 35):
+            time.sleep(0.25)
             torob_live = fetch_torob_live_product(
                 prod,
                 fx["usdToToman"],
                 cached_urls_by_shop=cached_urls_by_shop,
                 shop_domains=shop_domains,
-                max_new_redirects=5,
+                max_new_redirects=10,
             )
             if torob_live and torob_live["stores"]:
                 for tst in torob_live["stores"]:
-                    sname = canonical_shop_name(tst["storeName"])
-                    tst["storeName"] = sname
-                    if sname not in merged_by_shop or tst["priceToman"] < merged_by_shop[sname]["priceToman"]:
-                        merged_by_shop[sname] = tst
+                    _merge_offer(tst)
 
         stores_out = list(merged_by_shop.values())
         stores_out.sort(key=lambda s: s["priceToman"])
