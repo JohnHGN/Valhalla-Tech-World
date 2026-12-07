@@ -739,11 +739,33 @@
   font-size: 0.72rem;
 }
 
+.bazaar-seller-filter-wrap {
+  margin-bottom: 10px;
+}
+
+.bazaar-seller-filter-input {
+  width: 100%;
+  padding: 9px 13px;
+  border-radius: 10px;
+  border: 1px solid rgba(var(--accent-rgb), 0.28);
+  background: var(--surface);
+  color: var(--text-primary);
+  font-family: inherit;
+  font-size: 0.84rem;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.bazaar-seller-filter-input:focus {
+  border-color: rgba(var(--accent-rgb), 0.72);
+  box-shadow: 0 0 0 3px rgba(var(--accent-rgb), 0.14);
+}
+
 .bazaar-sellers-list {
   display: flex;
   flex-direction: column;
   gap: 9px;
-  max-height: 340px;
+  max-height: 440px;
   overflow-y: auto;
   padding-left: 4px;
 }
@@ -914,9 +936,17 @@
   display: flex;
   flex-direction: column;
   gap: 8px;
-  max-height: 460px;
+  max-height: 620px;
   overflow-y: auto;
   padding-inline-end: 4px;
+}
+
+.bazaar-live-more-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 12px;
+  justify-content: center;
 }
 
 .bazaar-live-offer-row {
