@@ -74,9 +74,11 @@
 
   function normalizeBazaarText(str) {
     return toAsciiDigitsOnly(str)
+      .replace(/[\u064B-\u065F\u0670]/g, "")
       .replace(/[يی]/g, "ی")
       .replace(/[كک]/g, "ک")
       .replace(/[\u200c\u200f]+/g, " ")
+      .replace(/[.\u2026]+/g, " ")
       .toLowerCase()
       .replace(/پلی\s*استیشن\s*5|پی\s*اس\s*5|playstation\s*5/g, "ps5")
       .replace(/ایکس\s*باکس/g, "xbox")
@@ -88,9 +90,11 @@
       .replace(/لنوو/g, "lenovo")
       .replace(/مک\s*بوک/g, "macbook")
       .replace(/لپ\s*تاپ/g, "لپتاپ laptop")
+      .replace(/پرو\s*مکس|پرومکس/g, " pro max ")
       .replace(/اسلیم/g, "slim")
       .replace(/پرو/g, "pro")
       .replace(/اولترا|الترا/g, "ultra")
+      .replace(/مکس/g, "max")
       .replace(/ایرپاد/g, "airpods")
       .replace(/سوپرلایت/g, "superlight")
       .replace(/\s+/g, " ")
