@@ -1503,10 +1503,24 @@ def fetch_torob_live_product(
             "url": final_url,
         })
 
+    raw_web = str(chosen_primary.get("web_url") or "").strip()
+    torob_web_url = (
+        raw_web
+        if raw_web.startswith("http")
+        else (f"https://torob.com{raw_web}" if raw_web.startswith("/") else f"https://torob.com/search/?query={q}")
+    )
+    torob_shop_num = int(chosen_primary.get("shop_num") or len(stores_out) or 0)
+    torob_min_p = int(chosen_primary.get("price") or (stores_out[0]["priceToman"] if stores_out else 0))
+    torob_max_p = int(chosen_primary.get("price_max") or (stores_out[-1]["priceToman"] if stores_out else 0))
+
     stores_out.sort(key=lambda s: s["priceToman"])
     return {
         "image_url": (primary_detail or {}).get("image_url") or chosen_primary.get("image_url") or "",
         "matched_title": f"{chosen_primary.get('name1', '')} {chosen_primary.get('name2', '')}".strip(),
+        "torob_url": torob_web_url,
+        "torob_seller_count": torob_shop_num,
+        "torob_min_toman": torob_min_p,
+        "torob_max_toman": torob_max_p,
         "stores": stores_out,
     }
 
@@ -2009,6 +2023,11 @@ def main() -> None:
         max_toman = stores_out[-1]["priceToman"] if stores_out else 0
         best_url = stores_out[0]["url"] if stores_out else ""
         best_store = stores_out[0]["storeName"] if stores_out else ""
+        torob_q = urllib.parse.quote(prod.get("query") or prod.get("titleEn") or prod["titleFa"])
+        torob_url = (torob_live or {}).get("torob_url") or f"https://torob.com/search/?query={torob_q}"
+        torob_min = (torob_live or {}).get("torob_min_toman") or min_toman
+        torob_max = (torob_live or {}).get("torob_max_toman") or max_toman
+        torob_cnt = (torob_live or {}).get("torob_seller_count") or len(stores_out)
 
         hist = history_db.get(pid)
         if min_toman > 0:
@@ -2042,6 +2061,10 @@ def main() -> None:
             "aedPrice": prod["aedPrice"],
             "bestBuyUrl": best_url,
             "bestStoreName": best_store,
+            "torobUrl": torob_url,
+            "torobMinPriceToman": torob_min,
+            "torobMaxPriceToman": torob_max,
+            "torobSellerCount": torob_cnt,
             "stores": stores_out,
             "globalStores": [
                 {

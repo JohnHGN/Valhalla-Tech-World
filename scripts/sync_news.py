@@ -27,7 +27,9 @@ import json
 import pathlib
 import re
 import subprocess
+import threading
 import time
+import urllib.error
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
@@ -62,24 +64,28 @@ TECH_CATEGORY_RULES: dict[str, list[str]] = {
         "anthropic", "gemini", "llm", "machine learning", "neural", "copilot",
         "deepseek", "mistral", "perplexity", "midjourney", "robot", "robotics",
         "model", "inference", "agentic", "grok", "xai", "sora",
+        "هوش مصنوعی", "چت‌جی‌پی‌تی", "چت جی پی تی", "جمینای", "اوپن‌ای‌آی", "مدل زبانی", "ربات",
     ],
     "hardware": [
         "cpu", "gpu", "nvidia", "geforce", "rtx", "amd", "radeon", "ryzen",
         "intel", "core ultra", "processor", "chip", "chipset", "tsmc", "ram",
         "ddr5", "ssd", "nvme", "motherboard", "pc build", "benchmark", "overclock",
         "quantum", "silicon", "snapdragon", "m4", "m5", "arm", "oled monitor",
+        "کارت گرافیک", "پردازنده", "تراشه", "سخت‌افزار", "مادربرد", "انویدیا", "اینتل", "کوانتومی",
     ],
     "gadgets": [
         "iphone", "ipad", "macbook", "pixel", "galaxy", "samsung", "laptop",
         "smartphone", "phone", "tablet", "watch", "earbuds", "headphones",
         "camera", "tv", "foldable", "wearable", "vision pro", "drone", "usb-c",
         "speaker", "smart home", "display", "router",
+        "گوشی", "موبایل", "آیفون", "گلکسی", "شیائومی", "لپ‌تاپ", "لپ تاپ", "ساعت هوشمند", "تبلت", "نمایشگر", "گجت",
     ],
     "software": [
         "windows", "macos", "ios", "android", "linux", "browser", "chrome",
         "safari", "firefox", "security", "vulnerability", "zero-day", "malware",
         "ransomware", "breach", "hack", "privacy", "encryption", "vpn", "cloud",
         "aws", "azure", "open source", "github", "app", "update", "patch",
+        "ویندوز", "اندروید", "امنیت", "هک", "آسیب‌پذیری", "باج‌افزار", "لینوکس", "اینترنت", "اپلیکیشن",
     ],
 }
 
@@ -88,23 +94,28 @@ GAMING_CATEGORY_RULES: dict[str, list[str]] = {
         "steam", "pc gamer", "pc", "valve", "epic games", "gog", "steam deck",
         "handheld", "mod", "mods", "indie", "early access", "geforce", "dlss",
         "fsr", "proton", "windows", "mouse", "keyboard", "frame rate", "fps",
+        "استیم", "پی‌سی", "کامپیوتر", "ماد", "مستقل", "فریم",
     ],
     "console": [
         "playstation", "ps5", "ps4", "psvr", "sony", "xbox", "game pass",
         "nintendo", "switch", "switch 2", "mario", "zelda", "metroid",
         "dualsense", "controller", "exclusive", "console",
+        "پلی‌استیشن", "پلی استیشن", "سونی", "ایکس‌باکس", "ایکس باکس", "گیم‌پس", "نینتندو", "سوییچ", "کنسول",
     ],
     "releases": [
         "trailer", "reveal", "announced", "announce", "release date", "launch",
         "launches", "gameplay", "showcase", "demo", "beta", "dlc", "expansion",
         "sequel", "remake", "remaster", "gta", "elden ring", "monster hunter",
         "death stranding", "doom", "witcher", "assassin", "cyberpunk", "resident evil",
+        "تریلر", "رونمایی", "تاریخ انتشار", "گیم‌پلی", "ريمیک", "ریمیک", "معرفی", "به‌روزرسانی",
     ],
     "industry": [
         "studio", "layoff", "layoffs", "acquisition", "acquired", "publisher",
         "ceo", "developer", "sales", "earnings", "union", "strike", "cancel",
         "delayed", "delay", "esports", "award", "bafta", "tga", "gdc", "sony",
         "microsoft", "ubisoft", "ea", "take-two", "capcom", "sega", "square enix",
+        "rockstar", "blizzard", "cd projekt", "fromsoftware", "activision",
+        "استودیو", "راک‌استار", "راک استار", "یوبی‌سافت", "یوبی سافت", "بلیزارد", "فروش", "تأخیر", "صنعت",
     ],
 }
 
@@ -136,27 +147,40 @@ def clean_text(raw: str | None) -> str:
     return txt
 
 
-def fetch_url(url: str, timeout: int = 16, accept: str = "*/*") -> tuple[str, str]:
-    """Return (body_text, error_msg). Uses urllib with curl fallback."""
+def has_persian_script(text: str | None) -> bool:
+    return len(re.findall(r"[\u0600-\u06FF]", text or "")) >= 4
+
+
+def fetch_url(url: str, timeout: int = 12, accept: str = "*/*") -> tuple[str, str]:
+    """Return (body_text, error_msg). Uses urllib with bounded curl fallback."""
     headers = {
         "User-Agent": USER_AGENT,
         "Accept": accept,
-        "Accept-Language": "en-US,en;q=0.9",
+        "Accept-Language": "fa-IR,fa;q=0.9,en-US;q=0.9,en;q=0.8",
     }
     try:
         req = urllib.request.Request(url, headers=headers)
         with urllib.request.urlopen(req, timeout=timeout) as resp:
-            raw = resp.read()
+            raw = resp.read(1_500_000)
+            if resp.headers.get("Content-Encoding", "").lower() == "gzip":
+                import gzip
+                raw = gzip.decompress(raw)
             charset = resp.headers.get_content_charset() or "utf-8"
             return raw.decode(charset, errors="replace"), ""
+    except urllib.error.HTTPError as exc:
+        if exc.code in (400, 401, 404, 406, 410, 451):
+            return "", f"HTTP {exc.code}"
+        err_primary = str(exc)
     except Exception as exc:
         err_primary = str(exc)
 
-    # Fallback via curl (handles macOS cert bundles cleanly if needed)
+    # Fallback via curl (handles macOS cert bundles & gzip cleanly if needed)
     try:
         proc = subprocess.run(
             [
-                "curl", "-fsSL", "--max-time", str(timeout),
+                "curl", "-fsSL", "--compressed",
+                "--connect-timeout", "5",
+                "--max-time", str(timeout),
                 "-A", USER_AGENT,
                 "-H", f"Accept: {accept}",
                 url,
@@ -165,6 +189,7 @@ def fetch_url(url: str, timeout: int = 16, accept: str = "*/*") -> tuple[str, st
             text=True,
             encoding="utf-8",
             errors="replace",
+            timeout=timeout + 3,
             check=True,
         )
         return proc.stdout, ""
@@ -287,7 +312,9 @@ def extract_item_image(item: ET.Element, raw_html_blocks: list[str]) -> str:
 
 
 def fetch_og_image(article_url: str) -> str:
-    body, err = fetch_url(article_url, timeout=9, accept="text/html,application/xhtml+xml")
+    if not article_url or "news.google.com" in article_url:
+        return ""
+    body, err = fetch_url(article_url, timeout=6, accept="text/html,application/xhtml+xml")
     if err or not body:
         return ""
     head_chunk = body[:45000]
@@ -367,14 +394,29 @@ def parse_feed_xml(xml_text: str, source: dict[str, Any], max_age_days: int, now
         if pub_dt > now_utc + timedelta(minutes=15):
             pub_dt = now_utc
 
+        if src_clean_suffix := source.get("cleanGoogleSuffix"):
+            title = re.sub(r"\s+-\s+[^-]{2,45}$", "", title).strip()
+
         desc_clean = clean_text(summary_html)
         cont_clean = clean_text(content_html)
         raw_excerpt = cont_clean if len(cont_clean) > len(desc_clean) + 40 else (desc_clean or cont_clean)
+        if src_clean_suffix and ("http" in raw_excerpt or raw_excerpt.count("  ") > 1 or len(raw_excerpt) < 40):
+            # خوراک Google News فهرست لینک HTML دارد، خلاصهٔ تمیز تحریریه جایگزین می‌شود
+            raw_excerpt = ""
         # Keep excerpt rich (3-5 lines / up to ~620 chars / ~4 sentences) while still a concise summary
         if len(raw_excerpt) > 640:
             sentences = re.split(r"(?<=[.!?])\s+", raw_excerpt)
             clipped = " ".join(sentences[:4]).strip()
             raw_excerpt = clipped[:620].rsplit(" ", 1)[0] + "..." if len(clipped) > 620 else clipped
+
+        # Source keyword include / exclude rules (keep automotive or cinema-only stories out)
+        hay_filter = f"{title} {raw_excerpt}".lower()
+        ex_words = [str(w).lower() for w in source.get("excludeKeywords", [])]
+        req_words = [str(w).lower() for w in source.get("requireAnyKeywords", [])]
+        if ex_words and any(w in hay_filter for w in ex_words):
+            continue
+        if req_words and not any(w in hay_filter for w in req_words):
+            continue
 
         img_url = extract_item_image(entry, [content_html, summary_html])
         canon_url = canonicalize_url(link)
@@ -382,6 +424,7 @@ def parse_feed_xml(xml_text: str, source: dict[str, Any], max_age_days: int, now
         items.append({
             "sourceId": source["id"],
             "sourceName": source["name"],
+            "sourceLanguage": source.get("language") or ("fa" if has_persian_script(title) else "en"),
             "sourceHomepage": source["homepage"],
             "sourcePriority": int(source.get("priority", 5)),
             "defaultCategory": source.get("defaultCategory", ""),
@@ -399,9 +442,10 @@ def parse_feed_xml(xml_text: str, source: dict[str, Any], max_age_days: int, now
 
 
 def normalize_title_tokens(title: str) -> tuple[str, set[str], set[str]]:
-    low = re.sub(r"[^a-z0-9\s]", " ", title.lower())
-    words = [w for w in low.split() if len(w) >= 2 and w not in STOPWORDS]
-    entities = {w for w in words if any(ch.isdigit() for ch in w) or len(w) >= 6}
+    clean_tit = re.sub(r"[^\w\u0600-\u06FF\s]", " ", title.lower())
+    clean_tit = clean_tit.replace("ي", "ی").replace("ك", "ک").replace("\u200c", " ")
+    words = [w for w in clean_tit.split() if len(w) >= 2 and w not in STOPWORDS]
+    entities = {w for w in words if any(ch.isdigit() for ch in w) or len(w) >= 5}
     return " ".join(words), set(words), entities
 
 
@@ -437,8 +481,9 @@ def deduplicate_articles(
     candidates: list[dict[str, Any]],
     window_hours: int,
     max_articles: int,
+    max_per_source: int = 5,
 ) -> tuple[list[dict[str, Any]], int]:
-    """Keep highest-quality story per cluster; drop duplicates while recording co-coverage."""
+    """Keep highest-quality story per cluster; enforce per-source cap so all outlets & studios appear."""
     for item in candidates:
         item["_norm"] = normalize_title_tokens(item["titleEn"])
 
@@ -446,7 +491,7 @@ def deduplicate_articles(
     ordered = sorted(
         candidates,
         key=lambda x: (
-            int(x["publishedTs"] // 1800),  # 30-min buckets so priority/image wins inside breaking bursts
+            int(x["publishedTs"] // 1800),
             1 if x["image"] else 0,
             x["sourcePriority"],
             x["publishedTs"],
@@ -483,12 +528,39 @@ def deduplicate_articles(
         item.setdefault("alsoReportedBy", [])
         kept.append(item)
 
-    # Sort strictly by publishedAt descending for final display
+    # First pass: round-robin by source (newest first per source) so official studios and Iranian outlets always appear alongside high-frequency blogs
+    by_source: dict[str, list[dict[str, Any]]] = {}
     kept.sort(key=lambda x: x["publishedTs"], reverse=True)
     for item in kept:
+        by_source.setdefault(item["sourceId"], []).append(item)
+
+    # Order sources by their freshest article timestamp
+    source_order = sorted(by_source.keys(), key=lambda sid: by_source[sid][0]["publishedTs"], reverse=True)
+    diverse_picked: list[dict[str, Any]] = []
+    overflow: list[dict[str, Any]] = []
+
+    for round_idx in range(max_per_source):
+        for sid in source_order:
+            lst = by_source[sid]
+            if round_idx < len(lst):
+                if len(diverse_picked) < max_articles:
+                    diverse_picked.append(lst[round_idx])
+                else:
+                    overflow.append(lst[round_idx])
+
+    for sid in source_order:
+        if len(by_source[sid]) > max_per_source:
+            overflow.extend(by_source[sid][max_per_source:])
+
+    if len(diverse_picked) < max_articles and overflow:
+        overflow.sort(key=lambda x: x["publishedTs"], reverse=True)
+        diverse_picked.extend(overflow[: max_articles - len(diverse_picked)])
+
+    diverse_picked.sort(key=lambda x: x["publishedTs"], reverse=True)
+    for item in diverse_picked:
         item.pop("_norm", None)
 
-    return kept[:max_articles], dup_count
+    return diverse_picked[:max_articles], dup_count
 
 
 def classify_category(channel_id: str, item: dict[str, Any]) -> str:
@@ -497,14 +569,16 @@ def classify_category(channel_id: str, item: dict[str, Any]) -> str:
         item["titleEn"],
         item["excerptEn"],
         " ".join(item.get("feedCategories", [])),
-    ]).lower()
+    ]).lower().replace("ي", "ی").replace("ك", "ک")
 
     best_cat = item.get("defaultCategory") or next(iter(rules))
     best_score = 0
     for cat_id, keywords in rules.items():
         score = 0
         for kw in keywords:
-            if re.search(r"\b" + re.escape(kw) + r"\b", haystack):
+            is_fa_kw = has_persian_script(kw) or any("\u0600" <= ch <= "\u06FF" for ch in kw)
+            matched = (kw in haystack) if is_fa_kw else bool(re.search(r"\b" + re.escape(kw) + r"\b", haystack))
+            if matched:
                 score += 2 if kw in item["titleEn"].lower() else 1
         if score > best_score:
             best_score = score
@@ -522,37 +596,44 @@ def load_json_file(path: pathlib.Path, default: Any) -> Any:
         return default
 
 
+_TRANSLATE_CACHE_LOCK = threading.Lock()
+
+
 def translate_text_to_fa(text: str, cache: dict[str, str]) -> str:
     clean = (text or "").strip()
     if not clean:
         return ""
     key = hashlib.md5(clean.encode("utf-8")).hexdigest()
-    if key in cache and cache[key]:
-        return cache[key]
+    with _TRANSLATE_CACHE_LOCK:
+        cached = cache.get(key, "")
+    if cached:
+        return cached
 
     # Try Google Translate public endpoint first
     q = urllib.parse.quote(clean[:1200])
     url = f"https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=fa&dt=t&q={q}"
-    body, err = fetch_url(url, timeout=10, accept="application/json")
+    body, err = fetch_url(url, timeout=6, accept="application/json")
     if not err and body:
         try:
             data = json.loads(body)
             translated = "".join(part[0] for part in data[0] if part and part[0]).strip()
             if translated:
-                cache[key] = translated
+                with _TRANSLATE_CACHE_LOCK:
+                    cache[key] = translated
                 return translated
         except Exception:
             pass
 
     # Fallback: MyMemory API
     mm_url = f"https://api.mymemory.translated.net/get?q={urllib.parse.quote(clean[:480])}&langpair=en|fa"
-    body2, err2 = fetch_url(mm_url, timeout=10, accept="application/json")
+    body2, err2 = fetch_url(mm_url, timeout=6, accept="application/json")
     if not err2 and body2:
         try:
             data2 = json.loads(body2)
             translated2 = (data2.get("responseData", {}) or {}).get("translatedText", "").strip()
             if translated2 and "MYMEMORY WARNING" not in translated2.upper():
-                cache[key] = translated2
+                with _TRANSLATE_CACHE_LOCK:
+                    cache[key] = translated2
                 return translated2
         except Exception:
             pass
@@ -567,19 +648,21 @@ def build_persian_localization(
     cat_label_fa: str,
     cache: dict[str, str],
 ) -> tuple[str, str, list[str]]:
-    title_en = item["titleEn"]
-    excerpt_en = item["excerptEn"]
+    raw_title = item["titleEn"]
+    raw_excerpt = item["excerptEn"]
+    is_fa = item.get("sourceLanguage") == "fa" or has_persian_script(raw_title)
 
-    title_fa = translate_text_to_fa(title_en, cache)
-    if not title_fa:
-        title_fa = title_en
+    if is_fa:
+        title_fa = raw_title
+        excerpt_fa = raw_excerpt
+    else:
+        title_fa = translate_text_to_fa(raw_title, cache) or raw_title
+        excerpt_fa = translate_text_to_fa(raw_excerpt, cache) if raw_excerpt else ""
 
-    excerpt_fa = translate_text_to_fa(excerpt_en, cache) if excerpt_en else ""
     source_name = item["sourceName"]
     topic_phrase = BRAND_HINTS_FA.get(category_id, cat_label_fa)
 
     if excerpt_fa:
-        # Ensure clean sentence ending and fuller 3-5 line Persian editorial context
         excerpt_fa = excerpt_fa.rstrip(" .،؛") + "."
         if len(excerpt_fa) < 220:
             summary_fa = (
@@ -623,9 +706,10 @@ def sync_channel(
     skip_og_scrape: bool = False,
 ) -> dict[str, Any]:
     channel_id = channel_cfg["id"]
-    max_age_days = int(channel_cfg.get("maxAgeDays", 7))
+    max_age_days = int(channel_cfg.get("maxAgeDays", 10))
     window_hours = int(channel_cfg.get("dedupeWindowHours", 48))
-    max_articles = int(channel_cfg.get("maxArticles", 28))
+    max_articles = int(channel_cfg.get("maxArticles", 60))
+    max_per_source = int(channel_cfg.get("maxPerSource", 5))
     cat_map = {c["id"]: c["labelFa"] for c in channel_cfg.get("categories", [])}
 
     enabled_sources = [s for s in channel_cfg.get("sources", []) if s.get("enabled", True)]
@@ -674,7 +758,7 @@ def sync_channel(
     raw_items: list[dict[str, Any]] = []
     source_reports: list[dict[str, Any]] = []
 
-    with concurrent.futures.ThreadPoolExecutor(max_workers=6) as pool:
+    with concurrent.futures.ThreadPoolExecutor(max_workers=12) as pool:
         for report, items in pool.map(fetch_one_source, enabled_sources):
             source_reports.append(report)
             raw_items.extend(items)
@@ -691,27 +775,36 @@ def sync_channel(
             existing["syncWarning"] = "همگام‌سازی زنده موقتاً با خطای شبکه مواجه شد؛ آرشیو معتبر اخیر حفظ شده است."
             return existing
 
-    deduped, removed_dups = deduplicate_articles(raw_items, window_hours, max_articles)
+    deduped, removed_dups = deduplicate_articles(raw_items, window_hours, max_articles, max_per_source=max_per_source)
 
-    # Fetch og:image concurrently for top items missing RSS thumbnails
-    missing_img_items = [it for it in deduped if not it["image"]][:14]
+    # Fetch og:image concurrently for top direct items missing RSS thumbnails
+    missing_img_items = [
+        it for it in deduped
+        if not it["image"] and "news.google.com" not in it.get("url", "")
+    ][:20]
     if missing_img_items and not skip_og_scrape:
-        with concurrent.futures.ThreadPoolExecutor(max_workers=6) as pool:
+        with concurrent.futures.ThreadPoolExecutor(max_workers=8) as pool:
             og_urls = list(pool.map(lambda it: fetch_og_image(it["url"]), missing_img_items))
         for it, og in zip(missing_img_items, og_urls):
             if og:
                 it["image"] = og
 
-    # Update persistent seen-index (tracks historical articles cleanly)
+    # Update persistent seen-index and localize concurrently
     channel_seen = seen_index.setdefault(channel_id, {})
     final_articles: list[dict[str, Any]] = []
 
-    for idx, it in enumerate(deduped):
+    def _localize_one(it: dict[str, Any]) -> tuple[str, str, str, list[str]]:
         cat_id = classify_category(channel_id, it)
         cat_label_fa = cat_map.get(cat_id, cat_id)
         title_fa, summary_fa, highlights_fa = build_persian_localization(
             channel_id, it, cat_id, cat_label_fa, cache
         )
+        return cat_id, cat_label_fa, title_fa, summary_fa, highlights_fa
+
+    with concurrent.futures.ThreadPoolExecutor(max_workers=10) as loc_pool:
+        localized_rows = list(loc_pool.map(_localize_one, deduped))
+
+    for idx, (it, (cat_id, cat_label_fa, title_fa, summary_fa, highlights_fa)) in enumerate(zip(deduped, localized_rows)):
         article_id = make_article_id(channel_id, it["canonicalUrl"], it["titleEn"])
 
         # Maintain firstSeenAt so an already-seen item keeps its original publication anchor
@@ -729,7 +822,8 @@ def sync_channel(
             "category": cat_id,
             "categoryFa": cat_label_fa,
             "titleFa": title_fa,
-            "titleEn": it["titleEn"],
+            "titleEn": "" if it.get("sourceLanguage") == "fa" else it["titleEn"],
+            "isPersianSource": it.get("sourceLanguage") == "fa",
             "summaryFa": summary_fa,
             "highlightsFa": highlights_fa,
             "image": it["image"],
@@ -741,6 +835,13 @@ def sync_channel(
             "alsoReportedBy": it.get("alsoReportedBy", []),
             "featured": idx < 3,
         })
+
+    # Track published counts per source alongside raw fetched counts
+    pub_counts: dict[str, int] = {}
+    for a in final_articles:
+        pub_counts[a["sourceId"]] = pub_counts.get(a["sourceId"], 0) + 1
+    for rep in source_reports:
+        rep["publishedCount"] = pub_counts.get(rep["id"], 0)
 
     # Prune seen index entries older than 30 days
     cutoff_30 = (now_utc - timedelta(days=30)).isoformat()
