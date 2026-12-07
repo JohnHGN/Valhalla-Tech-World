@@ -279,23 +279,99 @@
     viewMode: "sellers",
   };
 
-  function buildSellersListHtml(stores, sellerSort, sellerFilter = "") {
+  function buildTorobSearchUrl(queryText) {
+    const qClean = String(queryText || "").trim();
+    return qClean ? `https://torob.com/search/?query=${encodeURIComponent(qClean)}` : "https://torob.com/";
+  }
+
+  function formatPriceRangeFa(minToman, maxToman) {
+    const mn = Math.round(Number(minToman) || 0);
+    const mx = Math.round(Number(maxToman) || 0);
+    if (mn > 0 && mx > mn) {
+      return `از ${formatToman(mn)} تا ${formatToman(mx)} تومان`;
+    }
+    if (mn > 0) {
+      return `حدود ${formatToman(mn)} تومان`;
+    }
+    return "مشاهدهٔ بازهٔ قیمت و همهٔ فروشندگان";
+  }
+
+  function buildTorobSellerRowHtml(opts) {
+    const {
+      queryText = "",
+      torobUrl = "",
+      minPriceToman = 0,
+      maxPriceToman = 0,
+      sellerCount = 0,
+      liveLayout = false,
+    } = opts || {};
+    const destUrl = torobUrl || buildTorobSearchUrl(queryText);
+    const rangeText = formatPriceRangeFa(minPriceToman, maxPriceToman);
+    const subNote =
+      sellerCount > 1
+        ? `مقایسه قیمت کل فروشندگان ایران (${toFaDigits(sellerCount)}+ پیشنهاد) و مشاهده صفحهٔ کامل در سایت ترب`
+        : "دسترسی مستقیم به لیست کامل همهٔ فروشندگان این کالا و مقایسهٔ قیمت در سایت ترب";
+
+    if (liveLayout) {
+      return `
+        <div class="bazaar-live-offer-row is-torob">
+          <div class="bazaar-live-offer-thumb bazaar-torob-badge-box" aria-hidden="true">ترب</div>
+          <div class="bazaar-live-offer-meta">
+            <div class="bazaar-live-offer-store">
+              <span>ترب · فهرست کامل فروشندگان</span>
+              <span class="bazaar-live-offer-city">بازارگردی کل ایران</span>
+            </div>
+            <div class="bazaar-live-offer-title">${escapeHtml(subNote)}</div>
+          </div>
+          <div class="bazaar-live-offer-buy">
+            <span class="bazaar-live-offer-price">${rangeText}</span>
+            <a class="btn btn-hud btn-sm btn-hud-torob" href="${escapeHtml(destUrl)}" target="_blank" rel="noopener noreferrer">
+              <span>خرید از ترب</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </div>`;
+    }
+
+    return `
+      <div class="bazaar-seller-row is-torob">
+        <div class="bazaar-seller-info">
+          <strong>ترب (کل فروشندگان این کالا) <span class="bazaar-torob-tag">مرجع مقایسه</span></strong>
+          <small>${escapeHtml(subNote)}</small>
+        </div>
+        <div class="bazaar-seller-buy">
+          <span class="bazaar-seller-price">${rangeText}</span>
+          <a class="btn btn-hud btn-sm btn-hud-torob" href="${escapeHtml(destUrl)}" target="_blank" rel="noopener noreferrer">
+            <span>خرید / مشاهده در ترب</span>
+            <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </div>`;
+  }
+
+  function buildSellersListHtml(stores, sellerSort, sellerFilter = "", torobMeta = null) {
+    const qNorm = normalizeBazaarText(sellerFilter);
+    const includeTorob = !qNorm || "ترب".includes(qNorm) || "torob".includes(qNorm) || qNorm.includes("ترب");
+    const torobHtml = includeTorob && torobMeta ? buildTorobSellerRowHtml(torobMeta) : "";
+
     if (!stores || !stores.length) {
-      return `<div class="news-empty-state">در حال حاضر فروشندهٔ مستقیمی برای این مدل ثبت نشده است؛ از دکمه‌های جست‌وجوی فروشگاه‌ها در بالای صفحه استفاده کنید.</div>`;
+      return (
+        torobHtml +
+        `<div class="news-empty-state">فروشندهٔ مستقیم اضافه‌تری ثبت نشده است؛ از ردیف ترب یا کلیدهای فروشگاه‌ها در پایین صفحه استفاده کنید.</div>`
+      );
     }
     const minPrice = Math.min(...stores.map((s) => s.priceToman));
-    const qNorm = normalizeBazaarText(sellerFilter);
     const filtered = qNorm
       ? stores.filter((s) => normalizeBazaarText(`${s.storeName} ${s.warranty || ""} ${s.productTitle || ""}`).includes(qNorm))
       : stores;
-    if (!filtered.length) {
+    if (!filtered.length && !torobHtml) {
       return `<div class="news-empty-state">فروشگاه یا شهری با عبارت «${escapeHtml(sellerFilter)}» در میان فروشندگان این کالا پیدا نشد.</div>`;
     }
     const sorted = [...filtered].sort((a, b) =>
       sellerSort === "desc" ? b.priceToman - a.priceToman : a.priceToman - b.priceToman
     );
 
-    return sorted
+    const directHtml = sorted
       .map((s) => {
         const isCheapest = s.priceToman === minPrice;
         return `
@@ -314,6 +390,19 @@
         </div>`;
       })
       .join("");
+
+    return torobHtml + directHtml;
+  }
+
+  function getModalTorobMeta(product) {
+    if (!product) return null;
+    return {
+      queryText: product.titleEn || product.titleFa || "",
+      torobUrl: product.torobUrl || buildTorobSearchUrl(product.titleEn || product.titleFa || ""),
+      minPriceToman: product.torobMinPriceToman || product.minPriceToman || 0,
+      maxPriceToman: product.torobMaxPriceToman || product.maxPriceToman || product.minPriceToman || 0,
+      sellerCount: product.torobSellerCount || (product.stores || []).length,
+    };
   }
 
   function ensureDetailModal() {
@@ -376,7 +465,12 @@
         const prepared = prepareProductSellers(modalState.rawProduct);
         const listEl = modal.querySelector("#bazaar-sellers-list");
         if (listEl) {
-          listEl.innerHTML = buildSellersListHtml(prepared.stores || [], modalState.sellerSort, modalState.sellerFilter);
+          listEl.innerHTML = buildSellersListHtml(
+            prepared.stores || [],
+            modalState.sellerSort,
+            modalState.sellerFilter,
+            getModalTorobMeta(prepared)
+          );
         }
         return;
       }
@@ -403,7 +497,12 @@
         const prepared = prepareProductSellers(modalState.rawProduct);
         const listEl = modal.querySelector("#bazaar-sellers-list");
         if (listEl) {
-          listEl.innerHTML = buildSellersListHtml(prepared.stores || [], modalState.sellerSort, modalState.sellerFilter);
+          listEl.innerHTML = buildSellersListHtml(
+            prepared.stores || [],
+            modalState.sellerSort,
+            modalState.sellerFilter,
+            getModalTorobMeta(prepared)
+          );
         }
       }
     });
@@ -558,7 +657,7 @@
       <div class="bazaar-modal-panel" data-modal-panel="sellers"${activeTab === "sellers" ? "" : " hidden"}>
         <div class="bazaar-panel-box" style="margin-bottom: 16px;">
           <div class="bazaar-sellers-head">
-            <h3>فروشگاه‌های عرضه‌کننده (${toFaDigits((product.stores || []).length)} فروشگاه معتبر)</h3>
+            <h3>فروشگاه‌های عرضه‌کننده (${toFaDigits((product.stores || []).length + 1)} مرجع و فروشگاه)</h3>
             <div class="bazaar-seller-sort-tabs" role="group" aria-label="مرتب‌سازی قیمت فروشندگان">
               <button type="button" class="news-pill${modalState.sellerSort === "asc" ? " is-active" : ""}" data-seller-sort="asc" aria-pressed="${modalState.sellerSort === "asc"}">ارزان‌ترین</button>
               <button type="button" class="news-pill${modalState.sellerSort === "desc" ? " is-active" : ""}" data-seller-sort="desc" aria-pressed="${modalState.sellerSort === "desc"}">گران‌ترین</button>
@@ -569,7 +668,7 @@
               <input type="search" class="bazaar-seller-filter-input" data-seller-filter value="${escapeHtml(modalState.sellerFilter || "")}" placeholder="فیلتر بر اساس نام فروشگاه، شهر یا گارانتی در میان ${toFaDigits((product.stores || []).length)} فروشنده..." aria-label="فیلتر فروشگاه‌ها" />
             </div>` : ""}
           <div class="bazaar-sellers-list" id="bazaar-sellers-list">
-            ${buildSellersListHtml(product.stores || [], modalState.sellerSort, modalState.sellerFilter)}
+            ${buildSellersListHtml(product.stores || [], modalState.sellerSort, modalState.sellerFilter, getModalTorobMeta(product))}
           </div>
           <div class="bazaar-global-row">${globalHtml}</div>
         </div>
@@ -625,6 +724,7 @@
     let liveError = "";
     let liveOffers = [];
     let liveProducts = [];
+    let liveTorobMeta = null;
     let livePage = 0;
     let liveHasMorePages = true;
     let liveFilterText = "";
@@ -813,6 +913,7 @@
         liveLoading = false;
         liveOffers = cached.offers || [];
         liveProducts = (cached.products || []).map(prepareProductSellers);
+        liveTorobMeta = cached.torob || null;
         finishLive();
         return;
       }
@@ -823,6 +924,7 @@
       liveLoading = true;
       liveOffers = [];
       liveProducts = [];
+      liveTorobMeta = null;
       renderLiveSellersPanel();
       render();
 
@@ -837,9 +939,10 @@
         const cleanOffers = (payload.offers || []).filter((o) => o && o.storeName && o.priceToman > 0 && o.url);
         const cleanProds = (payload.products || []).map(prepareProductSellers);
 
-        liveCache.set(q, { offers: cleanOffers, products: cleanProds });
+        liveCache.set(q, { offers: cleanOffers, products: cleanProds, torob: payload.torob || null });
         liveOffers = cleanOffers;
         liveProducts = cleanProds;
+        liveTorobMeta = payload.torob || null;
         liveLoading = false;
       } catch (err) {
         if (err && err.name === "AbortError") return;
@@ -875,16 +978,25 @@
       }
 
       if (!liveOffers.length) {
+        const fallbackTorobHtml = buildTorobSellerRowHtml({
+          queryText: liveQuery,
+          torobUrl: liveTorobMeta?.url || buildTorobSearchUrl(liveQuery),
+          minPriceToman: liveTorobMeta?.minPriceToman || 0,
+          maxPriceToman: liveTorobMeta?.maxPriceToman || 0,
+          sellerCount: liveTorobMeta?.sellerCount || 0,
+          liveLayout: true,
+        });
         liveSellersBox.innerHTML = `
           <div class="bazaar-live-head">
             <div class="bazaar-live-title-group">
-              <h3>فروشندگان مستقیم برای «${escapeHtml(liveQuery)}»</h3>
-              <span>پیشنهاد مستقیمی با این عبارت یافت نشد؛ املای انگلیسی یا مدل دقیق‌تر را امتحان کنید یا از لینک‌های فروشگاه‌ها در پایین استفاده نمایید.</span>
+              <h3>فروشندگان و مقایسهٔ قیمت «${escapeHtml(liveQuery)}»</h3>
+              <span>برای مشاهدهٔ کل فروشندگان این محصول می‌توانید مستقیماً وارد صفحهٔ ترب شوید یا عبارت دقیق‌تری را جست‌وجو کنید.</span>
             </div>
             <div class="bazaar-live-actions">
               <button type="button" class="news-pill" data-live-reset>بازگشت به ویترین برگزیده</button>
             </div>
-          </div>`;
+          </div>
+          <div class="bazaar-live-offers-grid">${fallbackTorobHtml}</div>`;
         return;
       }
 
@@ -896,6 +1008,18 @@
       const avgPrice = Math.round(sortedOffers.reduce((acc, o) => acc + o.priceToman, 0) / sortedOffers.length);
 
       const lfNorm = normalizeBazaarText(liveFilterText);
+      const includeLiveTorob = !lfNorm || "ترب".includes(lfNorm) || "torob".includes(lfNorm) || lfNorm.includes("ترب");
+      const torobLiveRowHtml = includeLiveTorob
+        ? buildTorobSellerRowHtml({
+            queryText: liveQuery,
+            torobUrl: liveTorobMeta?.url || buildTorobSearchUrl(liveQuery),
+            minPriceToman: liveTorobMeta?.minPriceToman || minPrice,
+            maxPriceToman: liveTorobMeta?.maxPriceToman || maxPrice,
+            sellerCount: liveTorobMeta?.sellerCount || sortedOffers.length,
+            liveLayout: true,
+          })
+        : "";
+
       const filteredOffers = lfNorm
         ? sortedOffers.filter((o) => normalizeBazaarText(`${o.storeName} ${o.city || ""} ${o.title}`).includes(lfNorm))
         : sortedOffers;
@@ -903,33 +1027,32 @@
       const visibleLimit = liveShowAll ? filteredOffers.length : 60;
       const visibleRows = filteredOffers.slice(0, visibleLimit);
 
-      const rowsHtml = visibleRows.length
-        ? visibleRows
-            .map((o) => {
-              const isCheapest = o.priceToman === minPrice;
-              return `
-                <div class="bazaar-live-offer-row${isCheapest ? " is-cheapest" : ""}">
-                  <div class="bazaar-live-offer-thumb">
-                    <img src="${escapeHtml(o.image || makeFallbackProductArt("hardware", o.storeName))}" alt="${escapeHtml(o.title)}" loading="lazy" decoding="async" />
-                  </div>
-                  <div class="bazaar-live-offer-meta">
-                    <div class="bazaar-live-offer-store">
-                      <span>${escapeHtml(o.storeName)}${isCheapest ? " · کمترین قیمت" : ""}</span>
-                      ${o.city ? `<span class="bazaar-live-offer-city">${escapeHtml(o.city)}</span>` : ""}
-                    </div>
-                    <div class="bazaar-live-offer-title" title="${escapeHtml(o.title)}">${escapeHtml(o.title)}</div>
-                  </div>
-                  <div class="bazaar-live-offer-buy">
-                    <span class="bazaar-live-offer-price">${formatToman(o.priceToman)} تومان</span>
-                    <a class="btn btn-hud btn-sm${isCheapest ? " btn-hud-accent" : ""}" href="${escapeHtml(o.url)}" target="_blank" rel="noopener noreferrer">
-                      <span>خرید</span>
-                      <span aria-hidden="true">↗</span>
-                    </a>
-                  </div>
-                </div>`;
-            })
-            .join("")
-        : `<div class="news-empty-state">موردی با فیلتر «${escapeHtml(liveFilterText)}» یافت نشد.</div>`;
+      const directRowsHtml = visibleRows
+        .map((o) => {
+          const isCheapest = o.priceToman === minPrice;
+          return `
+            <div class="bazaar-live-offer-row${isCheapest ? " is-cheapest" : ""}">
+              <div class="bazaar-live-offer-thumb">
+                <img src="${escapeHtml(o.image || makeFallbackProductArt("hardware", o.storeName))}" alt="${escapeHtml(o.title)}" loading="lazy" decoding="async" />
+              </div>
+              <div class="bazaar-live-offer-meta">
+                <div class="bazaar-live-offer-store">
+                  <span>${escapeHtml(o.storeName)}${isCheapest ? " · کمترین قیمت" : ""}</span>
+                  ${o.city ? `<span class="bazaar-live-offer-city">${escapeHtml(o.city)}</span>` : ""}
+                </div>
+                <div class="bazaar-live-offer-title" title="${escapeHtml(o.title)}">${escapeHtml(o.title)}</div>
+              </div>
+              <div class="bazaar-live-offer-buy">
+                <span class="bazaar-live-offer-price">${formatToman(o.priceToman)} تومان</span>
+                <a class="btn btn-hud btn-sm${isCheapest ? " btn-hud-accent" : ""}" href="${escapeHtml(o.url)}" target="_blank" rel="noopener noreferrer">
+                  <span>خرید</span>
+                  <span aria-hidden="true">↗</span>
+                </a>
+              </div>
+            </div>`;
+        })
+        .join("");
+      const rowsHtml = torobLiveRowHtml + directRowsHtml || `<div class="news-empty-state">موردی با فیلتر «${escapeHtml(liveFilterText)}» یافت نشد.</div>`;
 
       const moreBtnHtml = [
         filteredOffers.length > visibleLimit

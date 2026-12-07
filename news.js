@@ -99,7 +99,7 @@
           />
           <div class="news-cover-top">
             <span class="news-cat-badge">${escapeHtml(article.categoryFa)}</span>
-            <span class="news-source-badge" dir="ltr">${escapeHtml(article.sourceName)}</span>
+            <span class="news-source-badge" dir="auto">${escapeHtml(article.sourceName)}</span>
           </div>
           <div class="news-cover-title-overlay">
             <div class="news-cover-title-glass">
@@ -167,20 +167,24 @@
             <div class="news-detail-hero-glass">
               <div class="news-detail-badges">
                 <span class="news-cat-badge">${escapeHtml(article.categoryFa)}</span>
-                <span class="news-source-badge" dir="ltr">${escapeHtml(article.sourceName)}</span>
+                <span class="news-source-badge" dir="auto">${escapeHtml(article.sourceName)}</span>
               </div>
               ${inModal ? `<h2 id="news-reader-title">${escapeHtml(article.titleFa)}</h2>` : `<h1>${escapeHtml(article.titleFa)}</h1>`}
-              <p class="news-detail-en-title">${escapeHtml(article.titleEn)}</p>
+              ${
+                article.titleEn && !article.isPersianSource && article.titleEn !== article.titleFa
+                  ? `<p class="news-detail-en-title">${escapeHtml(article.titleEn)}</p>`
+                  : ""
+              }
             </div>
           </div>
         </div>
 
         <div class="news-detail-body">
           <div class="news-detail-meta-bar">
-            <span>منتشرشده در <strong dir="ltr">${escapeHtml(article.sourceName)}</strong> · ${escapeHtml(relTime)} (${escapeHtml(exactTime)})</span>
+            <span>منتشرشده در <strong dir="auto">${escapeHtml(article.sourceName)}</strong> · ${escapeHtml(relTime)} (${escapeHtml(exactTime)})</span>
             ${
               alsoList.length
-                ? `<span class="news-co-sources">پوشش هم‌زمان: <bdi dir="ltr">${escapeHtml(alsoList.join(" · "))}</bdi></span>`
+                ? `<span class="news-co-sources">پوشش هم‌زمان: <bdi dir="auto">${escapeHtml(alsoList.join(" · "))}</bdi></span>`
                 : ""
             }
           </div>
@@ -197,7 +201,11 @@
           }
 
           <div class="news-detail-disclaimer">
-            این صفحه به‌صورت خودکار توسط سامانهٔ خبری والهالا ترجمه و خلاصه‌سازی شده است تا بدون تکرار و کپی‌برداری کامل مقاله، تصویر و چکیدهٔ دقیق خبر را همراه با ارجاع مستقیم به رسانهٔ مرجع در اختیار شما قرار دهد.
+            ${
+              article.isPersianSource
+                ? "این خلاصه به‌صورت خودکار از فید رسمی رسانهٔ فارسی‌زبان مرجع گردآوری شده است تا تصویر و چکیدهٔ خبر را همراه با ارجاع مستقیم به صفحهٔ اصلی آن در اختیار شما قرار دهد."
+                : "این صفحه به‌صورت خودکار توسط سامانهٔ خبری والهالا ترجمه و خلاصه‌سازی شده است تا بدون تکرار و کپی‌برداری کامل مقاله، تصویر و چکیدهٔ دقیق خبر را همراه با ارجاع مستقیم به رسانهٔ مرجع در اختیار شما قرار دهد."
+            }
           </div>
 
           <div class="news-detail-actions">
@@ -206,7 +214,7 @@
                 <span class="cta-corner cta-tl"></span>
                 <span class="cta-corner cta-br"></span>
               </span>
-              <span>مطالعه مقاله کامل در <bdi dir="ltr">${escapeHtml(article.sourceName)}</bdi></span>
+              <span>مطالعه مقاله کامل در <bdi dir="auto">${escapeHtml(article.sourceName)}</bdi></span>
               <span aria-hidden="true">↗</span>
             </a>
             ${
@@ -216,7 +224,7 @@
                     <span aria-hidden="true">↗</span>
                   </a>`
                 : `<a class="btn btn-hud" href="${escapeHtml(article.sourceHomepage || article.url)}" target="_blank" rel="noopener noreferrer">
-                    <span>وب‌سایت مرجع (<bdi dir="ltr">${escapeHtml(article.sourceName)}</bdi>)</span>
+                    <span>وب‌سایت مرجع (<bdi dir="auto">${escapeHtml(article.sourceName)}</bdi>)</span>
                     <span aria-hidden="true">↗</span>
                   </a>`
             }
@@ -293,11 +301,15 @@
 
   function renderSourceStrip(container, reports) {
     if (!container || !Array.isArray(reports)) return;
-    container.innerHTML = reports
+    const countOf = (r) => Number(r.publishedCount ?? r.count ?? 0);
+    const ordered = [...reports]
+      .filter((r) => countOf(r) > 0 || r.status === "ok")
+      .sort((a, b) => countOf(b) - countOf(a));
+    container.innerHTML = ordered
       .map(
         (r) => `
-        <span class="news-source-dot-tag" title="${escapeHtml(r.noteFa || r.name)}">
-          <bdi dir="ltr">${escapeHtml(r.name)}</bdi>
+        <span class="news-source-dot-tag${r.ok === false || r.status === "error" ? " is-error" : ""}" title="${escapeHtml(r.noteFa || r.name)}">
+          <bdi dir="auto">${escapeHtml(r.name)}</bdi>${countOf(r) > 0 ? `<small> (${new Intl.NumberFormat("fa-IR").format(countOf(r))})</small>` : ""}
         </span>`
       )
       .join("");
@@ -508,12 +520,22 @@
           <button type="button" class="news-pill${activeSource === "all" ? " is-active" : ""}" data-source="all" aria-pressed="${activeSource === "all"}">
             <span>همهٔ رسانه‌ها</span>
           </button>`;
-        const srcBtns = data.sourceReports
+        const countOf = (r) => Number(r.publishedCount ?? r.count ?? 0);
+        const orderedSources = [...data.sourceReports]
+          .filter((rep) => countOf(rep) > 0 || rep.id === activeSource)
+          .sort((a, b) => countOf(b) - countOf(a));
+        const srcBtns = orderedSources
           .map((rep) => {
             const active = activeSource === rep.id;
+            const n = countOf(rep);
+            const countBadge =
+              n > 0
+                ? `<small class="news-pill-count">(${new Intl.NumberFormat("fa-IR").format(n)})</small>`
+                : "";
             return `
               <button type="button" class="news-pill${active ? " is-active" : ""}" data-source="${escapeHtml(rep.id)}" aria-pressed="${active}" title="${escapeHtml(rep.noteFa || rep.name)}">
-                <bdi dir="ltr">${escapeHtml(rep.name)}</bdi>
+                <bdi dir="auto">${escapeHtml(rep.name)}</bdi>
+                ${countBadge}
               </button>`;
           })
           .join("");

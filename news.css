@@ -844,3 +844,11 @@ html[data-theme="light"] .news-reader-backdrop {
     grid-template-columns: 1fr;
   }
 }
+
+.news-pill-count,
+.news-source-dot-tag small {
+  opacity: 0.78;
+  font-size: 0.72em;
+  font-weight: 600;
+  margin-inline-start: 3px;
+}
