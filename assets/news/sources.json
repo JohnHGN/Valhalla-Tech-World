@@ -1,14 +1,15 @@
 {
-  "version": 1,
+  "version": 2,
   "channels": {
     "tech": {
       "id": "tech",
       "titleFa": "تازه‌های تکنولوژی",
       "titleEn": "Valhalla Tech News",
-      "subtitleFa": "پوشش زنده و گلچین‌شدهٔ اخبار هوش مصنوعی، سخت‌افزار، گجت‌ها و امنیت سایبری از ۹ رسانهٔ مرجع جهان",
-      "maxAgeDays": 7,
+      "subtitleFa": "پوشش زنده و گلچین‌شدهٔ اخبار هوش مصنوعی، سخت‌افزار، موبایل و امنیت سایبری از معتبرترین رسانه‌های ایرانی و جهانی",
+      "maxAgeDays": 10,
       "dedupeWindowHours": 48,
-      "maxArticles": 28,
+      "maxArticles": 75,
+      "maxPerSource": 4,
       "categories": [
         { "id": "all", "labelFa": "همه اخبار" },
         { "id": "ai", "labelFa": "هوش مصنوعی" },
@@ -17,6 +18,64 @@
         { "id": "software", "labelFa": "نرم‌افزار و امنیت" }
       ],
       "sources": [
+        {
+          "id": "zoomit",
+          "name": "زومیت",
+          "language": "fa",
+          "homepage": "https://www.zoomit.ir/",
+          "feeds": ["https://www.zoomit.ir/feed/"],
+          "enabled": true,
+          "priority": 10,
+          "defaultCategory": "gadgets",
+          "excludeKeywords": ["خودرو", "قیمت ماشین", "کوییک", "شاهین", "پژو", "تیگو", "فیدلیتی", "وام ", "طلا و سکه"],
+          "noteFa": "مرجع فارسی اخبار فناوری، موبایل، سخت‌افزار و هوش مصنوعی"
+        },
+        {
+          "id": "digiato",
+          "name": "دیجیاتو",
+          "language": "fa",
+          "homepage": "https://digiato.com/",
+          "feeds": ["https://digiato.com/feed"],
+          "enabled": true,
+          "priority": 10,
+          "defaultCategory": "ai",
+          "excludeKeywords": ["قیمت خودرو", "سایپا", "ایران‌خودرو", "کوییک", "سدان", "شاسی‌بلند"],
+          "noteFa": "رسانهٔ فارسی علم، فناوری، هوش مصنوعی و اکوسیستم دیجیتال"
+        },
+        {
+          "id": "sakhtafzarmag",
+          "name": "سخت‌افزار مگ",
+          "language": "fa",
+          "homepage": "https://www.sakhtafzarmag.com/",
+          "feeds": ["https://www.sakhtafzarmag.com/feed/"],
+          "enabled": true,
+          "priority": 9,
+          "defaultCategory": "hardware",
+          "noteFa": "رسانهٔ تخصصی فارسی سخت‌افزار، پردازنده، کارت گرافیک و PC"
+        },
+        {
+          "id": "gadgetnews",
+          "name": "گجت‌نیوز",
+          "language": "fa",
+          "homepage": "https://gadgetnews.net/",
+          "feeds": ["https://gadgetnews.net/category/technology/feed/"],
+          "enabled": true,
+          "priority": 8,
+          "defaultCategory": "gadgets",
+          "excludeKeywords": ["خودرو", "جک ", "ایران‌خودرو", "سایپا"],
+          "noteFa": "پوشش فارسی اخبار گجت‌ها، موبایل و فناوری‌های روز"
+        },
+        {
+          "id": "peivast",
+          "name": "پیوست",
+          "language": "fa",
+          "homepage": "https://peivast.com/",
+          "feeds": ["https://peivast.com/feed/"],
+          "enabled": true,
+          "priority": 8,
+          "defaultCategory": "software",
+          "noteFa": "رسانهٔ تحلیلی حوزهٔ فناوری اطلاعات، اینترنت و امنیت شبکه"
+        },
         {
           "id": "the-verge",
           "name": "The Verge",
@@ -38,14 +97,34 @@
           "noteFa": "استارتاپ‌ها، هوش مصنوعی و شرکت‌های فناوری"
         },
         {
-          "id": "wired",
-          "name": "Wired",
-          "homepage": "https://www.wired.com/",
-          "feeds": ["https://www.wired.com/feed/rss"],
+          "id": "videocardz",
+          "name": "VideoCardz",
+          "homepage": "https://videocardz.com/",
+          "feeds": ["https://videocardz.com/rss-feed"],
+          "enabled": true,
+          "priority": 10,
+          "defaultCategory": "hardware",
+          "noteFa": "اخبار تخصصی کارت گرافیک انویدیا، AMD، اینتل و قطعات PC"
+        },
+        {
+          "id": "wccftech",
+          "name": "Wccftech",
+          "homepage": "https://wccftech.com/",
+          "feeds": ["https://wccftech.com/feed/"],
           "enabled": true,
           "priority": 9,
-          "defaultCategory": "software",
-          "noteFa": "فناوری‌های نوظهور، امنیت و علم"
+          "defaultCategory": "hardware",
+          "noteFa": "تحلیل و اخبار سریع سخت‌افزار، نیمه‌هادی‌ها و پردازنده‌ها"
+        },
+        {
+          "id": "toms-hardware",
+          "name": "Tom's Hardware",
+          "homepage": "https://www.tomshardware.com/",
+          "feeds": ["https://www.tomshardware.com/feeds/all"],
+          "enabled": true,
+          "priority": 9,
+          "defaultCategory": "hardware",
+          "noteFa": "سخت‌افزار، پردازنده، کارت گرافیک و قطعات PC"
         },
         {
           "id": "ars-technica",
@@ -58,6 +137,56 @@
           "noteFa": "تحلیل تخصصی سخت‌افزار و نرم‌افزار"
         },
         {
+          "id": "9to5mac",
+          "name": "9to5Mac",
+          "homepage": "https://9to5mac.com/",
+          "feeds": ["https://9to5mac.com/feed/"],
+          "enabled": true,
+          "priority": 9,
+          "defaultCategory": "gadgets",
+          "noteFa": "اخبار فوری محصولات اپل، آیفون، مک‌بوک و iOS"
+        },
+        {
+          "id": "9to5google",
+          "name": "9to5Google",
+          "homepage": "https://9to5google.com/",
+          "feeds": ["https://9to5google.com/feed/"],
+          "enabled": true,
+          "priority": 9,
+          "defaultCategory": "gadgets",
+          "noteFa": "اخبار گوگل، اندروید، پیکسل و هوش مصنوعی جمینای"
+        },
+        {
+          "id": "macrumors",
+          "name": "MacRumors",
+          "homepage": "https://www.macrumors.com/",
+          "feeds": ["https://feeds.macrumors.com/MacRumors-All"],
+          "enabled": true,
+          "priority": 8,
+          "defaultCategory": "gadgets",
+          "noteFa": "شایعات و اخبار رسمی سخت‌افزار و سیستم‌عامل‌های اپل"
+        },
+        {
+          "id": "bleepingcomputer",
+          "name": "BleepingComputer",
+          "homepage": "https://www.bleepingcomputer.com/",
+          "feeds": ["https://www.bleepingcomputer.com/feed/"],
+          "enabled": true,
+          "priority": 9,
+          "defaultCategory": "software",
+          "noteFa": "مرجع امنیت سایبری، باج‌افزارها و آپدیت‌های امنیتی"
+        },
+        {
+          "id": "wired",
+          "name": "Wired",
+          "homepage": "https://www.wired.com/",
+          "feeds": ["https://www.wired.com/feed/rss"],
+          "enabled": true,
+          "priority": 9,
+          "defaultCategory": "software",
+          "noteFa": "فناوری‌های نوظهور، امنیت و علم"
+        },
+        {
           "id": "engadget",
           "name": "Engadget",
           "homepage": "https://www.engadget.com/",
@@ -66,16 +195,6 @@
           "priority": 8,
           "defaultCategory": "gadgets",
           "noteFa": "گجت‌ها، لپ‌تاپ، موبایل و تکنولوژی مصرفی"
-        },
-        {
-          "id": "toms-hardware",
-          "name": "Tom's Hardware",
-          "homepage": "https://www.tomshardware.com/",
-          "feeds": ["https://www.tomshardware.com/feeds/all"],
-          "enabled": true,
-          "priority": 9,
-          "defaultCategory": "hardware",
-          "noteFa": "سخت‌افزار، پردازنده، کارت گرافیک و قطعات PC"
         },
         {
           "id": "cnet",
@@ -106,6 +225,16 @@
           "priority": 10,
           "defaultCategory": "ai",
           "noteFa": "هوش مصنوعی، فناوری‌های آینده و تحقیقات علمی"
+        },
+        {
+          "id": "phoronix",
+          "name": "Phoronix",
+          "homepage": "https://www.phoronix.com/",
+          "feeds": ["https://www.phoronix.com/rss.php"],
+          "enabled": true,
+          "priority": 8,
+          "defaultCategory": "software",
+          "noteFa": "لینوکس، کرنل، درایورهای گرافیکی و بنچمارک‌های متن‌باز"
         }
       ]
     },
@@ -113,10 +242,11 @@
       "id": "gaming",
       "titleFa": "آخرین‌های ویدیوگیم",
       "titleEn": "Valhalla Gaming News",
-      "subtitleFa": "پوشش زنده و دست‌چین‌شدهٔ اخبار بازی‌های PC، کنسول، تریلرها و تحولات صنعت گیم از ۹ رسانهٔ مرجع",
-      "maxAgeDays": 7,
+      "subtitleFa": "پوشش زنده و گلچین‌شدهٔ اخبار بازی‌های PC، کنسول و استودیوهای بزرگ بازی‌سازی از رسانه‌های ایرانی، جهانی و مراجع رسمی",
+      "maxAgeDays": 14,
       "dedupeWindowHours": 48,
-      "maxArticles": 28,
+      "maxArticles": 96,
+      "maxPerSource": 4,
       "categories": [
         { "id": "all", "labelFa": "همه اخبار" },
         { "id": "pc", "labelFa": "PC و استیم" },
@@ -125,6 +255,175 @@
         { "id": "industry", "labelFa": "استودیوها و صنعت" }
       ],
       "sources": [
+        {
+          "id": "zoomg",
+          "name": "زومجی",
+          "language": "fa",
+          "homepage": "https://www.zoomg.ir/",
+          "feeds": ["https://www.zoomg.ir/feed/"],
+          "enabled": true,
+          "priority": 10,
+          "defaultCategory": "releases",
+          "excludeKeywords": ["باکس آفیس", "فروش فیلم", "گیشه", "فیلم سینمایی", "سریال تلویزیونی"],
+          "noteFa": "رسانهٔ فارسی اخبار بازی‌های ویدیویی، تریلرها و نقد و بررسی"
+        },
+        {
+          "id": "vigiato",
+          "name": "ویجیاتو",
+          "language": "fa",
+          "homepage": "https://vigiato.net/",
+          "feeds": ["https://vigiato.net/feed"],
+          "enabled": true,
+          "priority": 10,
+          "defaultCategory": "releases",
+          "requireAnyKeywords": ["بازی", "گیم", "پلی‌استیشن", "پلی استیشن", "ایکس‌باکس", "نینتندو", "استیم", "راک‌استار", "یوبی‌سافت", "گرافیک", "تریلر", "game", "ps5", "xbox", "steam", "gta", "witcher", "pc"],
+          "excludeKeywords": ["باکس آفیس", "پیش‌فروش", "انیمه", "کمیک", "سریال"],
+          "noteFa": "پوشش فارسی دنیای گیمینگ، فرهنگ بازی و تحلیل‌های استودیویی"
+        },
+        {
+          "id": "gamefa",
+          "name": "گیمفا",
+          "language": "fa",
+          "homepage": "https://gamefa.com/",
+          "feeds": ["https://gamefa.com/feed/"],
+          "enabled": true,
+          "priority": 9,
+          "defaultCategory": "industry",
+          "requireAnyKeywords": ["بازی", "گیم", "پلی‌استیشن", "ایکس‌باکس", "نینتندو", "استیم", "تریلر", "سونی", "مایکروسافت", "یوبی‌سافت", "راک‌استار", "game", "ps5", "xbox", "gta", "pc"],
+          "noteFa": "پایگاه خبری فارسی بازی‌های ویدیویی و اخبار استودیوهای بزرگ"
+        },
+        {
+          "id": "bazicenter",
+          "name": "بازی‌سنتر",
+          "language": "fa",
+          "homepage": "https://www.bazicenter.com/",
+          "feeds": ["https://www.bazicenter.com/feed/"],
+          "enabled": true,
+          "priority": 9,
+          "defaultCategory": "pc",
+          "noteFa": "رسانهٔ تخصصی فارسی اخبار گیم، کنسول و PC Gaming"
+        },
+        {
+          "id": "rockstar-games",
+          "name": "Rockstar Games",
+          "homepage": "https://www.rockstargames.com/newswire",
+          "feeds": [
+            "https://news.google.com/rss/search?q=%22Rockstar%20Games%22%20OR%20%22GTA%20VI%22%20OR%20%22GTA%206%22%20when:14d&hl=en-US&gl=US&ceid=US:en"
+          ],
+          "enabled": true,
+          "priority": 10,
+          "defaultCategory": "industry",
+          "cleanGoogleSuffix": true,
+          "noteFa": "اخبار و گزارش‌های راک‌استار گیمز (GTA VI، Red Dead و به‌روزرسانی‌های رسمی)"
+        },
+        {
+          "id": "ubisoft",
+          "name": "Ubisoft",
+          "homepage": "https://news.ubisoft.com/",
+          "feeds": [
+            "https://news.google.com/rss/search?q=Ubisoft%20when:14d&hl=en-US&gl=US&ceid=US:en"
+          ],
+          "enabled": true,
+          "priority": 10,
+          "defaultCategory": "industry",
+          "cleanGoogleSuffix": true,
+          "noteFa": "اخبار رسمی و استودیویی یوبی‌سافت (Assassin's Creed، Far Cry، Rainbow Six و پروژه‌های جدید)"
+        },
+        {
+          "id": "playstation-blog",
+          "name": "PlayStation Blog",
+          "homepage": "https://blog.playstation.com/",
+          "feeds": ["https://blog.playstation.com/feed/"],
+          "enabled": true,
+          "priority": 10,
+          "defaultCategory": "console",
+          "noteFa": "وبلاگ رسمی سونی پلی‌استیشن؛ رونمایی‌های PS5، انحصاری‌ها و PS Plus"
+        },
+        {
+          "id": "xbox-wire",
+          "name": "Xbox Wire",
+          "homepage": "https://news.xbox.com/",
+          "feeds": ["https://news.xbox.com/en-us/feed/"],
+          "enabled": true,
+          "priority": 10,
+          "defaultCategory": "console",
+          "noteFa": "اتاق خبر رسمی مایکروسافت ایکس‌باکس و Game Pass"
+        },
+        {
+          "id": "steam-news",
+          "name": "Valve / Steam",
+          "homepage": "https://store.steampowered.com/news/",
+          "feeds": ["https://store.steampowered.com/feeds/news.xml"],
+          "enabled": true,
+          "priority": 9,
+          "defaultCategory": "pc",
+          "noteFa": "اعلانیه‌های رسمی استیم، ولو، رویدادها و به‌روزرسانی کلاینت PC"
+        },
+        {
+          "id": "cd-projekt-red",
+          "name": "CD PROJEKT RED",
+          "homepage": "https://www.cdprojektred.com/en/news",
+          "feeds": [
+            "https://news.google.com/rss/search?q=%22CD%20Projekt%22%20OR%20%22Witcher%204%22%20OR%20%22Cyberpunk%22%20when:14d&hl=en-US&gl=US&ceid=US:en"
+          ],
+          "enabled": true,
+          "priority": 10,
+          "defaultCategory": "industry",
+          "cleanGoogleSuffix": true,
+          "noteFa": "اخبار استودیو CD PROJEKT RED پیرامون The Witcher و Cyberpunk"
+        },
+        {
+          "id": "blizzard",
+          "name": "Blizzard Entertainment",
+          "homepage": "https://news.blizzard.com/",
+          "feeds": [
+            "https://news.google.com/rss/search?q=Blizzard%20(Warcraft%20OR%20Diablo%20OR%20Overwatch)%20when:14d&hl=en-US&gl=US&ceid=US:en"
+          ],
+          "enabled": true,
+          "priority": 9,
+          "defaultCategory": "industry",
+          "cleanGoogleSuffix": true,
+          "noteFa": "اخبار رسمی بلیزارد (Diablo، World of Warcraft، Overwatch)"
+        },
+        {
+          "id": "electronic-arts",
+          "name": "Electronic Arts (EA)",
+          "homepage": "https://www.ea.com/news",
+          "feeds": [
+            "https://news.google.com/rss/search?q=(%22Electronic%20Arts%22%20OR%20BioWare%20OR%20%22EA%20Sports%22%20OR%20%22Apex%20Legends%22)%20when:14d&hl=en-US&gl=US&ceid=US:en"
+          ],
+          "enabled": true,
+          "priority": 9,
+          "defaultCategory": "industry",
+          "cleanGoogleSuffix": true,
+          "noteFa": "اخبار شرکت EA، استودیو BioWare، EA Sports و ریسپاون"
+        },
+        {
+          "id": "capcom",
+          "name": "Capcom",
+          "homepage": "https://www.capcom-games.com/",
+          "feeds": [
+            "https://news.google.com/rss/search?q=Capcom%20(%22Resident%20Evil%22%20OR%20%22Monster%20Hunter%22%20OR%20%22Pragmata%22)%20when:14d&hl=en-US&gl=US&ceid=US:en"
+          ],
+          "enabled": true,
+          "priority": 9,
+          "defaultCategory": "releases",
+          "cleanGoogleSuffix": true,
+          "noteFa": "اخبار کمپانی کپکام (Resident Evil، Monster Hunter، Pragmata)"
+        },
+        {
+          "id": "bandai-sega-sqex",
+          "name": "Sega / Square Enix / Bandai",
+          "homepage": "https://www.gematsu.com/",
+          "feeds": [
+            "https://news.google.com/rss/search?q=(%22Bandai%20Namco%22%20OR%20%22Square%20Enix%22%20OR%20Sega%20OR%20FromSoftware)%20game%20when:14d&hl=en-US&gl=US&ceid=US:en"
+          ],
+          "enabled": true,
+          "priority": 9,
+          "defaultCategory": "industry",
+          "cleanGoogleSuffix": true,
+          "noteFa": "اخبار ناشران و استودیوهای بزرگ ژاپنی (سگا، اسکوئر انیکس، باندای نامکو، فرام‌سافتور)"
+        },
         {
           "id": "ign",
           "name": "IGN",
@@ -185,6 +484,36 @@
           "noteFa": "اخبار فوری صنعت بازی، استودیوها و کنسول‌ها"
         },
         {
+          "id": "insider-gaming",
+          "name": "Insider Gaming",
+          "homepage": "https://insider-gaming.com/",
+          "feeds": ["https://insider-gaming.com/feed/"],
+          "enabled": true,
+          "priority": 10,
+          "defaultCategory": "industry",
+          "noteFa": "گزارش‌های فوری و پشت‌پردهٔ استودیوها و پروژه‌های معرفی‌نشده"
+        },
+        {
+          "id": "dsogaming",
+          "name": "DSOGaming",
+          "homepage": "https://www.dsogaming.com/",
+          "feeds": ["https://www.dsogaming.com/feed/"],
+          "enabled": true,
+          "priority": 9,
+          "defaultCategory": "pc",
+          "noteFa": "اخبار تخصصی PC Gaming، بنچمارک‌ها، مادها و موتورهای گرافیکی"
+        },
+        {
+          "id": "vg247",
+          "name": "VG247",
+          "homepage": "https://www.vg247.com/",
+          "feeds": ["https://www.vg247.com/feed"],
+          "enabled": true,
+          "priority": 9,
+          "defaultCategory": "releases",
+          "noteFa": "اخبار، راهنماها و معرفی جدیدترین بازی‌های روز"
+        },
+        {
           "id": "gematsu",
           "name": "Gematsu",
           "homepage": "https://www.gematsu.com/",
@@ -193,6 +522,36 @@
           "priority": 9,
           "defaultCategory": "console",
           "noteFa": "اخبار انتشار بازی‌ها، ژاپن، پلی‌استیشن و نینتندو"
+        },
+        {
+          "id": "nintendolife",
+          "name": "Nintendo Life",
+          "homepage": "https://www.nintendolife.com/",
+          "feeds": ["https://www.nintendolife.com/feeds/latest"],
+          "enabled": true,
+          "priority": 9,
+          "defaultCategory": "console",
+          "noteFa": "اخبار تخصصی نینتندو، Switch 2 و عناوین فرست‌پارتی"
+        },
+        {
+          "id": "pushsquare",
+          "name": "Push Square",
+          "homepage": "https://www.pushsquare.com/",
+          "feeds": ["https://www.pushsquare.com/feeds/latest"],
+          "enabled": true,
+          "priority": 9,
+          "defaultCategory": "console",
+          "noteFa": "مرجع تخصصی اخبار PS5، پلی‌استیشن پلاس و استودیوهای سونی"
+        },
+        {
+          "id": "purexbox",
+          "name": "Pure Xbox",
+          "homepage": "https://www.purexbox.com/",
+          "feeds": ["https://www.purexbox.com/feeds/latest"],
+          "enabled": true,
+          "priority": 9,
+          "defaultCategory": "console",
+          "noteFa": "اخبار اختصاصی Xbox Series X|S و گیم‌پس"
         },
         {
           "id": "polygon",
@@ -216,6 +575,16 @@
           "priority": 8,
           "defaultCategory": "releases",
           "noteFa": "معرفی بازی‌ها، اخبار، تریلرها و راهنماها"
+        },
+        {
+          "id": "kotaku",
+          "name": "Kotaku",
+          "homepage": "https://kotaku.com/",
+          "feeds": ["https://kotaku.com/rss"],
+          "enabled": true,
+          "priority": 8,
+          "defaultCategory": "industry",
+          "noteFa": "گزارش‌ها و تحلیل‌های فرهنگی و صنعتی دنیای ویدیوگیم"
         },
         {
           "id": "rock-paper-shotgun",
