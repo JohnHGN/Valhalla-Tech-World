@@ -3132,8 +3132,8 @@ function initValhallaPetShowcase() {
   renderPetFeatures("desktop-ui");
 }
 
-/* ---------- مدیریت تصویر تمام‌صفحه اودین هنگام لود و بازگشت خودکار پس از لود ویدیو ---------- */
-function initHeroLoadingBackdrop() {
+/* ---------- نمایش تدریجی ویدیوی هیرو پس از آماده شدن ---------- */
+function initHeroVideoReveal() {
   const heroVideo = document.getElementById("hero-video");
   if (!heroVideo) {
     document.body.classList.add("is-hero-loaded");
@@ -3183,7 +3183,7 @@ function initForgeHomeWidget() {
 /* ---------- راه‌اندازی اولیه ---------- */
 function initValhallaApp() {
   initNightSkyCanvas();
-  initHeroLoadingBackdrop();
+  initHeroVideoReveal();
   initForgeHomeWidget();
   syncPodcastPlayerTheme();
   initArtbooksGallery();

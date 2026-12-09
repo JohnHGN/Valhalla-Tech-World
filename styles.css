@@ -1072,39 +1072,10 @@ html[data-theme="light"] #valhalla-night-embers {
 /* =========================================================
    بخش ۱: هیرو (Apple Editorial + ROG Precision HUD + Motion Video)
    ========================================================= */
-/* پس‌زمینه تمام‌صفحه اودین هنگام لود سایت (بدون برش و قابل مشاهده در اسکرول تا پایان لود) */
-.hero-loading-backdrop {
-  position: fixed;
-  inset: 0;
-  z-index: 0;
-  pointer-events: none;
-  background:
-    radial-gradient(circle at 50% 48%, rgba(var(--accent-rgb), 0.10), transparent 64%),
-    #07090a url("assets/valhalla-hero-bg.jpeg") center center / min(84vh, 92vw) no-repeat;
-  opacity: 0.44;
-  filter: saturate(0.92) contrast(1.06);
-  transition: opacity 0.85s ease, visibility 0.85s ease;
-}
-
-body.is-hero-loaded .hero-loading-backdrop {
-  opacity: 0;
-  visibility: hidden;
-}
-
 main,
 .footer {
   position: relative;
   z-index: 1;
-}
-
-body:not(.is-hero-loaded) .hero {
-  background-color: transparent;
-}
-
-body:not(.is-hero-loaded) .section-alt {
-  background-color: rgba(17, 19, 20, 0.76);
-  -webkit-backdrop-filter: blur(4px);
-  backdrop-filter: blur(4px);
 }
 
 .hero {
@@ -6350,18 +6321,6 @@ html[data-theme="light"] .valhalla-side-dock {
 html[data-theme="light"] .side-dock-item.is-active,
 html[data-theme="light"] .side-dock-item:hover {
   background: var(--accent-surface);
-}
-
-html[data-theme="light"] .hero-loading-backdrop {
-  background:
-    radial-gradient(circle at 50% 48%, rgba(var(--accent-rgb), 0.12), transparent 64%),
-    #EDF3F5 url("assets/valhalla-hero-bg.jpeg") center center / min(84vh, 92vw) no-repeat;
-  opacity: 0.16;
-  mix-blend-mode: multiply;
-}
-
-html[data-theme="light"] body:not(.is-hero-loaded) .section-alt {
-  background-color: rgba(234, 240, 242, 0.78);
 }
 
 html[data-theme="light"] .hero {
