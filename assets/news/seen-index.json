@@ -2384,6 +2384,366 @@
       "id": "tech-linus-torvalds-introduces-new-linux-helper-bb5ce31a",
       "firstSeenAt": "2026-12-09T10:16:53.441221+00:00",
       "publishedAt": "2026-12-08T23:25:20+00:00"
+    },
+    "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei": {
+      "id": "tech-nothing-plans-to-be-more-than-a-challenger-0ecba7bc",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-10T02:00:00+00:00"
+    },
+    "https://phoronix.com/news/Linux-Disable-Driver-Override": {
+      "id": "tech-linux-7-5-plans-to-disable-driver-overridi-cb56fa17",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-10T01:36:41+00:00"
+    },
+    "https://techradar.com/pro/security/december-patch-tuesday-fixes-1-300-flaws-as-uk-gov-asks-businesses-to-take-immediate-action-on-a-critical-vulnerability": {
+      "id": "tech-december-patch-tuesday-fixes-1-300-flaws-a-87f63420",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-10T01:00:00+00:00"
+    },
+    "https://9to5mac.com/2026/12/09/best-messages-features-iphone": {
+      "id": "tech-here-are-five-messages-features-i-ve-been-7c9f8560",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-10T00:55:59+00:00"
+    },
+    "https://theverge.com/games/1053497/untitled-goose-game-house-house-xbox-store-pulled-boycott": {
+      "id": "tech-house-house-confirms-it-pulled-untitled-go-0e9c0e4d",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-10T00:46:16+00:00"
+    },
+    "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business": {
+      "id": "tech-nvidia-just-issued-a-slew-of-new-warnings-31333bd8",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-10T00:38:14+00:00"
+    },
+    "https://9to5google.com/2026/12/09/gemini-lab-best-buy": {
+      "id": "tech-the-gemini-lab-is-coming-to-best-buy-with-9c0d642c",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-10T00:35:26+00:00"
+    },
+    "https://9to5mac.com/2026/12/09/apple-maps-expands-look-around-and-flyover-to-more-locations-worldwide": {
+      "id": "tech-apple-maps-expands-look-around-and-flyover-462f4811",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-10T00:32:53+00:00"
+    },
+    "https://macrumors.com/2026/12/09/ios-27-3-whats-new": {
+      "id": "tech-ios-27-3-launches-next-week-here-s-what-s-067e3b3f",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-10T00:21:41+00:00"
+    },
+    "https://techradar.com/pro/starlink-is-pulling-1-000-satellites-back-to-earth-to-comply-with-new-safety-requirements": {
+      "id": "tech-starlink-is-pulling-1-000-satellites-back-156242de",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-10T00:20:00+00:00"
+    },
+    "https://wccftech.com/nvidia-cuts-jensen-huang-salary-to-1-dollar-forfeits-189m-equity": {
+      "id": "tech-jensen-huang-to-take-laughable-1-salary-fo-c0027bfb",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-10T00:19:00+00:00"
+    },
+    "https://9to5google.com/2026/12/09/pixel-camera-11-3": {
+      "id": "tech-pixel-camera-11-3-rolling-out-quick-access-09b27404",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-10T00:10:00+00:00"
+    },
+    "https://macrumors.com/2026/12/09/apple-camera-sensor-lab": {
+      "id": "tech-apple-gives-inside-look-at-french-iphone-c-6d58e262",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-10T00:08:19+00:00"
+    },
+    "https://techradar.com/gaming/nyt-connections-today-answers-hints-10-december-2026": {
+      "id": "tech-nyt-connections-hints-and-answers-for-thur-5c4b6005",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-10T00:00:00+00:00"
+    },
+    "https://techradar.com/pro/we-had-our-biggest-launch-ever-and-we-thought-we-totally-crushed-it-this-is-why-canva-rolled-back-ai-2-0-and-why-cora-is-better-than-ever": {
+      "id": "tech-we-had-our-biggest-launch-ever-and-we-thou-9e35ba5c",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-10T00:00:00+00:00"
+    },
+    "https://9to5mac.com/2026/12/09/openai-is-testing-a-chatgpt-feature-for-people-who-avoid-phone-calls": {
+      "id": "tech-openai-is-testing-a-chatgpt-feature-for-pe-0d09877b",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-09T23:52:58+00:00"
+    },
+    "https://9to5google.com/2026/12/09/gemini-4-notebook": {
+      "id": "tech-gemini-notebook-getting-gemini-4-upgrade-t-c7718d8f",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-09T23:39:11+00:00"
+    },
+    "https://engadget.com/2341643/missouri-senator-proposes-a-one-year-moratorium-on-ai-data-center-construction": {
+      "id": "tech-missouri-senator-proposes-a-one-year-morat-f89e996c",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-09T23:21:50+00:00"
+    },
+    "https://theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations": {
+      "id": "tech-openai-says-chatgpt-has-new-interventions-c5b37639",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-09T23:19:04+00:00"
+    },
+    "https://zoomit.ir/gadget/472735-neewer-rr01-roll-light-announced": {
+      "id": "tech-tech-72bc7820",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-09T23:15:00+00:00"
+    },
+    "https://9to5mac.com/2026/12/09/judge-orders-ex-apple-executive-to-revisit-his-handling-of-600-files-in-openai-lawsuit": {
+      "id": "tech-judge-orders-ex-apple-executive-to-revisit-e6624399",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-09T23:13:30+00:00"
+    },
+    "https://bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services": {
+      "id": "tech-hashicorp-confirms-terraform-cloud-breach-a8629318",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-09T23:05:10+00:00"
+    },
+    "https://arstechnica.com/space/2026/12/nasas-mars-odyssey-orbiter-ends-record-setting-mission": {
+      "id": "tech-nasa-s-mars-odyssey-orbiter-runs-out-of-fu-ec2452d7",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-09T23:04:03+00:00"
+    },
+    "https://9to5google.com/2026/12/09/google-ai-ultra-gemini-agents": {
+      "id": "tech-google-letting-ai-ultra-subscribers-use-ge-ea4b789e",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-09T22:56:19+00:00"
+    },
+    "https://wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal": {
+      "id": "tech-nvidia-warns-investors-of-potential-financ-13c0fb3d",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-09T22:45:59+00:00"
+    },
+    "https://engadget.com/2341609/apple-takes-its-2-billion-eu-fine-to-court": {
+      "id": "tech-apple-takes-its-2-billion-eu-fine-to-court-5aa2d74b",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-09T22:30:07+00:00"
+    },
+    "https://tomshardware.com/pc-components/ssds/global-retail-ssd-shipments-fell-19-percent-in-2025-amid-sky-high-nand-prices-seven-of-the-top-10-brands-are-now-chinese-as-smaller-firms-get-pushed-out": {
+      "id": "tech-global-retail-ssd-shipments-fell-19-in-202-76f71d17",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-09T22:30:00+00:00"
+    },
+    "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil": {
+      "id": "tech-former-product-chief-at-x-launches-trust-i-ce6623ac",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-09T22:26:39+00:00"
+    },
+    "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z": {
+      "id": "tech-ai-drug-discovery-startup-valkai-hits-1-5b-38624968",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-09T22:19:32+00:00"
+    },
+    "https://arstechnica.com/gadgets/2026/12/microsoft-finally-addresses-years-of-complaints-about-windows-search": {
+      "id": "tech-microsoft-finally-addresses-years-of-compl-21d39f33",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-09T22:18:23+00:00"
+    },
+    "https://macrumors.com/review/kiwibit-bird-feeder-2-pro": {
+      "id": "tech-kiwibit-bird-feeder-2-pro-offers-4k-record-70d1a009",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-09T22:16:48+00:00"
+    },
+    "https://wired.com/story/dune-part-three-offers-plenty-of-vibes-and-not-much-else": {
+      "id": "tech-dune-part-three-review-this-movie-offers-p-0059bf61",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-09T22:00:00+00:00"
+    },
+    "https://tomshardware.com/tech-industry/policy/asml-warns-of-unintended-consequences-if-us-passes-tighter-export-controls-proposed-rules-threaten-16-percent-of-companys-revenue-from-china": {
+      "id": "tech-asml-warns-of-unintended-consequences-if-u-f9241812",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-09T22:00:00+00:00"
+    },
+    "https://wired.com/story/howard-lutnick-is-about-to-sit-in-the-hot-seat": {
+      "id": "tech-howard-lutnick-is-about-to-sit-in-the-hot-e55af294",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-09T22:00:00+00:00"
+    },
+    "https://arstechnica.com/health/2026/12/pediatricians-say-more-babies-should-get-extra-measles-shot-as-outbreaks-rage": {
+      "id": "tech-us-babies-may-need-extra-measles-shot-as-v-cb1cf1fa",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-09T21:49:28+00:00"
+    },
+    "https://theverge.com/entertainment/1052942/dune-part-three-review": {
+      "id": "tech-dune-part-three-ends-the-trilogy-in-breath-51e17a97",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-09T21:43:23+00:00"
+    },
+    "https://tomshardware.com/tech-industry/policy/nvidia-admits-company-didnt-follow-policy-reporting-relationships-as-ajay-puri-marriage-to-supermicro-executive-scrutinized-company-has-delayed-its-quarterly-filing-over-material-weaknesses-in-its-internal-control-over-financial-reporting": {
+      "id": "tech-nvidia-admits-company-didn-t-follow-policy-a2d2ece9",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-09T21:30:00+00:00"
+    },
+    "https://arstechnica.com/culture/2026/12/spaceballs-the-new-one-teaser-sends-up-star-wars-dune-avatar": {
+      "id": "tech-spaceballs-the-new-one-teaser-sends-up-sta-4320f48f",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-09T21:29:30+00:00"
+    },
+    "https://cnet.com/tech/services-and-software/youtube-help-remove-deepfakes": {
+      "id": "tech-how-youtube-helps-you-track-and-delete-ai-0f43faff",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-09T21:27:38+00:00"
+    },
+    "https://cnet.com/tech/rivian-robotaxi-driverless-suv-uber-2028": {
+      "id": "tech-r2-d2-rivian-robotaxi-revealed-driverless-d193e950",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-09T21:12:28+00:00"
+    },
+    "https://engadget.com/2341499/meta-faces-uk-antitrust-investigation-over-blocking-third-party-ai-agents-from-whatsapp": {
+      "id": "tech-meta-faces-uk-antitrust-investigation-over-05288ac0",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-09T21:08:46+00:00"
+    },
+    "https://wccftech.com/microsoft-wants-your-existing-gaming-pc-to-run-games-faster-in-2027-promising-less-stuttering-faster-load-times-more": {
+      "id": "tech-microsoft-wants-your-existing-gaming-pc-to-9389e16e",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-09T21:02:01+00:00"
+    },
+    "https://bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks": {
+      "id": "tech-bare-metal-host-latitude-sh-breach-led-to-cfd313c4",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-09T20:57:15+00:00"
+    },
+    "https://theverge.com/report/1053267/trump-grift-huang-market-manipulation-nvidia": {
+      "id": "tech-just-how-shady-is-trump-s-nvidia-stock-78850028",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-09T20:54:12+00:00"
+    },
+    "https://engadget.com/2341471/chatgpt-promised-tumbler-ridge-shooter-notoriety-for-mass-killing-in-a-disturbing-novella": {
+      "id": "tech-chatgpt-promised-tumbler-ridge-shooter-not-f999b102",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-09T20:51:33+00:00"
+    },
+    "https://cnet.com/tech/mobile/better-holiday-vacation-movies-with-phone-top-tips": {
+      "id": "tech-capture-amazing-movies-during-the-holidays-2a9615e3",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-09T20:50:29+00:00"
+    },
+    "https://wccftech.com/cd-projekt-red-ai-tools-development-created-by-people-for-people": {
+      "id": "tech-cd-projekt-red-will-build-ai-tools-to-spee-ad24714f",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-09T20:30:00+00:00"
+    },
+    "https://zoomit.ir/space/472791-esa-seeking-own-human-spaceflight-program": {
+      "id": "tech-tech-5b829f3d",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-09T20:29:00+00:00"
+    },
+    "https://bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data": {
+      "id": "tech-clickfix-attacks-install-opencode-ai-agent-c160f028",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-09T20:11:08+00:00"
+    },
+    "https://zoomit.ir/mobile/472731-samsung-cuts-2027-phone-production": {
+      "id": "tech-a-06175a0b",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-09T19:55:00+00:00"
+    },
+    "https://digiato.com/interdisciplinary/china-portable-ai-laser-weapon-counter-drones": {
+      "id": "tech-tech-b3010e87",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-09T19:30:00+00:00"
+    },
+    "https://videocardz.com/newz/pc-builder-stacks-14-thermal-pads-on-an-m-2-ssd-reports-a-36c-drop-for-science": {
+      "id": "tech-pc-builder-stacks-14-thermal-pads-on-an-m-3ac7f065",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-09T19:18:51+00:00"
+    },
+    "https://phoronix.com/news/Zed-Splits-Out-GPUI": {
+      "id": "tech-zed-editor-splits-out-its-gpui-rust-ui-fra-34c02d1d",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-09T19:04:00+00:00"
+    },
+    "https://zoomit.ir/biology/472554-snow-flies-cold-survival-genome": {
+      "id": "tech-tech-331e062e",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-09T19:00:00+00:00"
+    },
+    "https://videocardz.com/newz/asrock-launches-34-inch-400hz-dual-mode-ultrawide-and-two-240hz-qhd-gaming-monitors": {
+      "id": "tech-asrock-launches-34-inch-400hz-dual-mode-ul-5a9c49cc",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-09T18:47:30+00:00"
+    },
+    "https://phoronix.com/news/AMD-More-GFX13-Mesa-27.0": {
+      "id": "tech-amd-enables-more-gfx13-support-in-mesa-lin-5f513753",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-09T18:43:12+00:00"
+    },
+    "https://digiato.com/astronomy/nasa-imap-mysterious-solar-system-vortex": {
+      "id": "tech-tech-c51b5514",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-09T18:30:00+00:00"
+    },
+    "https://macrumors.com/2026/12/09/most-downloaded-iphone-apps-2026": {
+      "id": "tech-the-most-downloaded-iphone-apps-and-games-461e9984",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-09T18:20:40+00:00"
+    },
+    "https://peivast.com/p/271938": {
+      "id": "tech-tech-634b81c8",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-09T18:13:24+00:00"
+    },
+    "https://wccftech.com/directx-12-neural-rendering-delivers-up-to-9-6x-faster-ai-inference-across-nvidia-amd-intel-gpus-in-new-evolve-benchmarks": {
+      "id": "tech-directx-12-neural-rendering-delivers-up-to-f98e3671",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-09T18:00:00+00:00"
+    },
+    "https://videocardz.com/newz/microsoft-promises-better-windows-gaming-performance-on-existing-hardware-in-2027": {
+      "id": "tech-microsoft-promises-better-windows-gaming-p-1546271d",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-09T17:57:18+00:00"
+    },
+    "https://phoronix.com/news/Redox-OS-November-2026": {
+      "id": "tech-redox-os-lands-wayland-support-for-orbital-38c0257e",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-09T16:51:55+00:00"
+    },
+    "https://sakhtafzarmag.com/gta-vi-game-banned-in-iraq": {
+      "id": "tech-gta-vi-9abd6479",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-09T16:51:00+00:00"
+    },
+    "https://digiato.com/car-news/could-150000-used-car-imports-stabilize-irans-automotive-market": {
+      "id": "tech-tech-de11281b",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-09T16:30:00+00:00"
+    },
+    "https://bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce": {
+      "id": "tech-windows-iis2bleed-flaw-lets-hackers-steal-56c63adc",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-09T15:52:58+00:00"
+    },
+    "https://technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track": {
+      "id": "tech-a-landmark-report-forecast-ai-doom-by-2030-541f8454",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-09T14:54:05+00:00"
+    },
+    "https://technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth": {
+      "id": "tech-fraud-prevention-as-a-catalyst-for-growth-e515b2b4",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-09T14:22:13+00:00"
+    },
+    "https://gadgetnews.net/1240875/samsung-galaxy-s26-defence-edition": {
+      "id": "tech-s26-b7308736",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-09T14:12:15+00:00"
+    },
+    "https://technologyreview.com/2026/12/09/1151930/the-download-pokemon-go-ai-map-reverse-game-theory": {
+      "id": "tech-the-download-ai-maps-the-world-and-reverse-1bba624f",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-09T13:10:00+00:00"
+    },
+    "https://sakhtafzarmag.com/saipa-valuation-twelve-billion-dollars": {
+      "id": "tech-tech-f8547ce8",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-09T13:00:00+00:00"
+    },
+    "https://peivast.com/p/271923": {
+      "id": "tech-tech-1df50860",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-09T12:17:09+00:00"
+    },
+    "https://sakhtafzarmag.com/windows-11-faster-sleep-wake-up-battery-life": {
+      "id": "tech-sleep-11-f34150f5",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-09T11:30:00+00:00"
     }
   },
   "gaming": {
@@ -4901,6 +5261,461 @@
       "id": "gaming-survive-fest-returns-d6eda38a",
       "firstSeenAt": "2026-12-09T10:16:53.441221+00:00",
       "publishedAt": "2026-12-08T18:38:24+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMifkFVX3lxTE1zXzdQSFQzU1FJckxZMTQ0Q2pJbGZlTW1vQ1BEdnZ6SjRrSW1NVG9qUmtsbTdLb2lvSlFvNjR3TVJnTTl1cTRYUDZFdW9kdW1Fbnhwd040eXB0VndjRFQ0LUpxdXlYTmpjWU1CWHBOa2tJTWN5aHhwMm54LTlMdw?oc=5": {
+      "id": "gaming-hotfixes-december-9-2026-world-of-warcraft-03ca4661",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-10T02:33:29+00:00"
+    },
+    "https://nintendolife.com/news/2026/12/nintendo-switch-2-system-update-23-6-0-is-now-live-here-are-the-full-patch-notes": {
+      "id": "gaming-nintendo-switch-2-system-update-23-6-0-is-7d19707e",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-10T02:05:00+00:00"
+    },
+    "https://pcgamer.com/gaming-industry/events-conferences/what-time-is-the-game-awards-2026": {
+      "id": "gaming-the-game-awards-premieres-live-on-thursday-a343f56e",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-10T02:00:00+00:00"
+    },
+    "https://nintendolife.com/news/2026/12/the-duskbloods-switch-2-release-has-been-rated-in-brazil": {
+      "id": "gaming-the-duskbloods-switch-2-release-has-been-r-91a3ebe3",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-10T01:30:00+00:00"
+    },
+    "https://gamesradar.com/games/survival/palworld-communications-lead-reacts-to-pocketpair-not-receiving-any-award-nominations-in-2026-id-have-loved-to-see-the-team-recognised": {
+      "id": "gaming-palworld-communications-lead-reacts-to-poc-763a0ebc",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-10T01:10:55+00:00"
+    },
+    "https://polygon.com/mtg-best-green-cards-magic-the-gathering": {
+      "id": "gaming-10-most-iconic-green-cards-in-magic-the-ga-28189f3c",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-10T01:00:17+00:00"
+    },
+    "https://pushsquare.com/news/2026/12/ps5-stock-shortages-kneecap-its-sales-on-black-friday": {
+      "id": "gaming-ps5-stock-shortages-kneecap-its-sales-on-b-fd2cb6d0",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-10T01:00:00+00:00"
+    },
+    "https://gematsu.com/2026/12/pixel-art-survival-horror-game-zero-hope-announced-for-pc": {
+      "id": "gaming-pixel-art-survival-horror-game-zero-hope-a-c18082f6",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-10T00:55:51+00:00"
+    },
+    "https://gematsu.com/2026/12/cozy-magic-decorating-game-design-conjure-launches-april-23-2027-for-ps5-xbox-series-switch-and-pc": {
+      "id": "gaming-cozy-magic-decorating-game-design-conjure-afb57850",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-10T00:53:19+00:00"
+    },
+    "https://gematsu.com/2026/12/rizz-dungeon-skeleton-key-to-my-heart-launches-february-9-2027": {
+      "id": "gaming-rizz-dungeon-skeleton-key-to-my-heart-laun-16327fc1",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-10T00:52:11+00:00"
+    },
+    "https://pcgamer.com/games/grand-theft-auto/gta-6-perfect-cartel-heist": {
+      "id": "gaming-how-to-pull-off-the-perfect-cartel-heist-i-d8db9890",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-10T00:41:20+00:00"
+    },
+    "https://gematsu.com/2026/12/playful-colony-builder-alien-architects-announced-for-pc": {
+      "id": "gaming-playful-colony-builder-alien-architects-an-4907b6d9",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-10T00:34:47+00:00"
+    },
+    "https://pushsquare.com/news/2026/12/gta-6s-online-multiplayer-mode-may-not-be-ready-for-a-while": {
+      "id": "gaming-gta-6-s-online-multiplayer-mode-may-not-be-354fa141",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-10T00:30:00+00:00"
+    },
+    "https://nintendolife.com/news/2026/12/mortal-kombat-devs-next-fighting-game-seemingly-revealed": {
+      "id": "gaming-mortal-kombat-dev-s-next-fighting-game-see-78e1567d",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-10T00:30:00+00:00"
+    },
+    "https://polygon.com/video/the-moment-mandy-went-viral-gta-6": {
+      "id": "gaming-the-moment-mandy-went-viral-gta-6-c6acb927",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-10T00:22:55+00:00"
+    },
+    "https://pushsquare.com/news/2026/12/chinese-mega-company-tencent-invests-another-massive-chunk-of-money-in-ubisoft": {
+      "id": "gaming-chinese-mega-company-tencent-invests-anoth-e8a65020",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-10T00:00:00+00:00"
+    },
+    "https://kotaku.com/one-of-the-best-cowboy-games-ever-made-is-free-on-steam-right-now-go-get-it-2001006787": {
+      "id": "gaming-one-of-the-best-cowboy-games-ever-made-is-ea7d0403",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-09T23:34:26+00:00"
+    },
+    "https://ign.com/articles/the-elder-scrolls-3-morrowind-joins-several-other-original-xbox-games-in-getting-achievements": {
+      "id": "gaming-the-elder-scrolls-3-morrowind-joins-severa-b16a63a2",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-09T23:25:06+00:00"
+    },
+    "https://polygon.com/inscryption-sequel-pony-island-2-release-date-2027": {
+      "id": "gaming-inscryption-creator-reveals-spiritual-sequ-61f2e922",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-09T23:20:41+00:00"
+    },
+    "https://ign.com/articles/travis-scott-spotted-filming-music-video-with-gta-6-lucia-actress-manni-l-perez-in-miami": {
+      "id": "gaming-travis-scott-spotted-filming-music-video-w-1501d520",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-09T23:19:38+00:00"
+    },
+    "https://gamefa.com/1642405/tencent-448-million-euro-ubisoft-investment": {
+      "id": "gaming-gaming-e7497dc2",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-09T23:18:44+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWmlJVmI4SGx2TVhMVnhnR2h6bFlNVDA0VTh0X29heHBPS1czdlMwTnFWTHFya2NoQ0pRYkVWXzh6M2x0c210S1kyQkhHbnhaX0FxM2oyTEFQaUwzcHEya0t4aUJPNjRnSFJuanlTWTJ1cHFHZVA1SjMzTHNlMEIwOFZoLUtoQXQ3S0RSbDhWYldJRGIy?oc=5": {
+      "id": "gaming-forever-raids-now-live-78a17485",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-09T23:00:00+00:00"
+    },
+    "https://purexbox.com/news/2026/12/gta-6-online-sources-share-their-estimated-timeframes-for-the-games-launch": {
+      "id": "gaming-gta-6-online-sources-share-their-estimated-2ecf6478",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-09T22:50:00+00:00"
+    },
+    "https://gamesradar.com/games/rpg/cd-projekt-red-embraces-ai-for-efficiency-but-the-witcher-4-and-cyberpunk-2-are-made-by-people-for-everything-the-player-sees-and-experiences": {
+      "id": "gaming-the-witcher-4-and-cyberpunk-2-are-made-by-88909eb1",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-09T22:34:42+00:00"
+    },
+    "https://kotaku.com/gta-6-has-taken-over-this-french-retirement-home-2001006754": {
+      "id": "gaming-gta-6-has-taken-over-this-retirement-home-6788f4b6",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-09T22:30:45+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMie0FVX3lxTE5ydlEtczduaTlBYmJ6cjJjTnNCS0pjYWdLX2lCZGxLbGg0UUZTd3FXTmJXc1N1VnR0MUlFMkR1MGN2c290WUVvUW9QSDZxSEk0b1B0TWsxRmpVazNtSjUtcjJCWi1Id3hKRDJvOEp3MlhrQkF6RjZPREhIMA?oc=5": {
+      "id": "gaming-ubisoft-signs-448-mn-tencent-investment-de-7bb07244",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-09T22:21:17+00:00"
+    },
+    "https://store.steampowered.com/news/298269": {
+      "id": "gaming-team-fortress-2-update-released-c05624bc",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-09T22:17:00+00:00"
+    },
+    "https://polygon.com/pokemon-pokopia-outfits-cosmetics-hair-unlock-locations": {
+      "id": "gaming-all-outfits-and-how-to-unlock-them-in-pok-8a316e64",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-09T22:01:19+00:00"
+    },
+    "https://kotaku.com/sonic-hedgehog-4-trailer-references-metal-amy-shadow-2001006759": {
+      "id": "gaming-11-details-we-spotted-in-the-sonic-the-hed-52e36377",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-09T22:00:00+00:00"
+    },
+    "https://pcgamer.com/games/lucasfilm-games-veteran-hal-barwood-has-died": {
+      "id": "gaming-lucasfilm-games-veteran-hal-barwood-has-di-bfa9d67c",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-09T21:52:13+00:00"
+    },
+    "https://dsogaming.com/news/call-of-juarez-gunslinger-is-free-to-keep-on-steam-for-a-limited-time": {
+      "id": "gaming-call-of-juarez-gunslinger-is-free-to-keep-3214745e",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-09T21:45:29+00:00"
+    },
+    "https://insider-gaming.com/shroom-and-gloom-deeper-underground-update": {
+      "id": "gaming-shroom-and-gloom-deeper-underground-update-2f582296",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-09T21:33:40+00:00"
+    },
+    "https://gamefa.com/1642355/microsoft-to-improve-pc-gaming-with-window": {
+      "id": "gaming-gaming-29b6eaee",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-09T21:31:33+00:00"
+    },
+    "https://kotaku.com/grand-theft-auto-6-is-game-about-dealing-with-terrible-landlords-2001006722": {
+      "id": "gaming-grand-theft-auto-6-is-actually-a-game-abou-588b78a9",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-09T21:30:47+00:00"
+    },
+    "https://gamefa.com/1642366/%d8%a7%d8%b1%d8%aa%d9%82%d8%a7-%d8%aa%d8%a7%d9%88%d9%86-%d9%87%d8%a7%d9%84-19-%da%a9%d9%84%d8%b4-%d8%a7%d9%81-%da%a9%d9%84%d9%86%d8%b2": {
+      "id": "gaming-19-9444a925",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-09T21:27:00+00:00"
+    },
+    "https://gamefa.com/1642348/public-screening-end-of-season-sale": {
+      "id": "gaming-gaming-10fbefd2",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-09T21:21:26+00:00"
+    },
+    "https://gamesradar.com/entertainment/sci-fi-movies/first-trailer-for-spaceballs-sequel-goes-beyond-star-wars-parody-with-a-dune-3-jab-and-delightfully-gross-avatar-joke": {
+      "id": "gaming-first-spaceballs-sequel-trailer-goes-beyon-dbc18ef4",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-09T21:16:22+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdmlHaml4b25kSlBkbFUwWTRtSmgwbTlVajJmckhoLVUzUDFvMmwxajdLVTJycVRYYjdEd3AtSUI5WWd0RmVvODhpLTlLTnNlZzF0ZmczbFFUSU9ObV84WUd1OThMcUg5Y2dsdFgyZlV2SmtaZEVBTzljdzB0MGZJS2Z0NmoxZHFGT2ZtNmVzODJ1ZXpE?oc=5": {
+      "id": "gaming-tencent-to-invest-nearly-500m-more-in-ubis-dc450d0d",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-09T21:07:41+00:00"
+    },
+    "https://gamesradar.com/games/fps/marathon-gains-45-000-steam-players-overnight-as-its-new-pve-mode-draws-elden-ring-nightreign-comparisons": {
+      "id": "gaming-marathon-gains-45-000-steam-players-overni-23cf175c",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-09T21:05:37+00:00"
+    },
+    "https://rockpapershotgun.com/substrata-is-a-multiplayer-shooter-set-in-an-asphyxiating-blend-of-concrete-and-metal-one-nonillion-years-in-the-future": {
+      "id": "gaming-substrata-is-a-multiplayer-shooter-set-in-789cabd4",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-09T21:00:00+00:00"
+    },
+    "https://zoomg.ir/game-news/421124-banned-refurbished-ps5-pro": {
+      "id": "gaming-gaming-70e69533",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-09T20:50:00+00:00"
+    },
+    "https://gamespot.com/articles/black-friday-2026-console-sales-which-platform-did-the-best": {
+      "id": "gaming-black-friday-2026-console-sales-which-plat-90a4eb34",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-09T20:47:43+00:00"
+    },
+    "https://bazicenter.com/news/game-news/persona-6-just-got-a-steam-update-right-before-the-game-awards": {
+      "id": "gaming-persona-6-the-game-awards-d5f6e858",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-09T20:39:18+00:00"
+    },
+    "https://ign.com/articles/gta-6-online-release-date-summer-2027-rumor": {
+      "id": "gaming-gta-6-online-reportedly-won-t-be-released-89790187",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-09T20:29:52+00:00"
+    },
+    "https://insider-gaming.com/gta-6-lucia-nude-report-pornhub-searches-gta": {
+      "id": "gaming-gta-6-lucia-nude-searches-drove-gta-up-8-6-f6e20388",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-09T20:29:21+00:00"
+    },
+    "https://pcgamer.com/games/puzzle/heck-yeah-another-word-nerd-game-about-deduction-and-translation-has-me-hooked": {
+      "id": "gaming-heck-yeah-another-word-nerd-game-about-ded-f5659622",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-09T20:25:38+00:00"
+    },
+    "https://zoomg.ir/game-news/421122-machinarium-2-announced-pc-2027": {
+      "id": "gaming-machinarium-2-cedd4dd3",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-09T20:15:00+00:00"
+    },
+    "https://insider-gaming.com/twin-peaks-video-game-coming-to-ps5-xbox-switch-2-and-pc": {
+      "id": "gaming-twin-peaks-video-game-coming-to-ps5-xbox-s-8545d22c",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-09T20:08:10+00:00"
+    },
+    "https://dsogaming.com/videotrailer-news/pokemon-inspired-dokev-resurfaces-after-five-whole-years": {
+      "id": "gaming-pokemon-inspired-dokev-resurfaces-after-fi-62e46242",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-09T20:04:23+00:00"
+    },
+    "https://blog.playstation.com/2026/12/09/salt-and-sacrilege-announced-coming-to-ps5-next-year": {
+      "id": "gaming-salt-and-sacrilege-announced-coming-to-ps5-ad1b64d0",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-09T20:00:32+00:00"
+    },
+    "https://news.xbox.com/en-us/2026/12/09/the-most-requested-online-co-op-feature-comes-to-lost-twins-2": {
+      "id": "gaming-the-most-requested-online-co-op-feature-co-bb57ecf8",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-09T20:00:00+00:00"
+    },
+    "https://nintendolife.com/news/2026/12/ea-co-founder-thinks-shigeru-miyamoto-was-initially-underappreciated": {
+      "id": "gaming-ea-co-founder-thinks-shigeru-miyamoto-was-91858479",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-09T20:00:00+00:00"
+    },
+    "https://gamespot.com/articles/cyberpunk-2077-wont-get-another-expansion-dev-says-but-the-studio-also-said-that-about-witcher-3": {
+      "id": "gaming-cyberpunk-2077-won-t-get-another-expansion-5069c8e8",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-09T19:55:21+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMihgFBVV95cUxNdktoTWljTzhGSUh5OFl4M0ZCR0gwRVE3S3V1bGJWR05aN2xURDdlWl9IcGFVTnVuTXVIck9nTkpwb2RtcUVKWVFSeDZkRGpBOGJjcnMtOUpuSWZkRDhPMVBfRHIwZEUwNkFBdHBmOTRHLWxIRFowaEZFUVBmS2Q4MjkxUWppZw?oc=5": {
+      "id": "gaming-ea-sports-ufc-6-official-pride-fc-expansio-3888132b",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-09T19:48:53+00:00"
+    },
+    "https://zoomg.ir/game-news/421121-iraq-bans-gta-6": {
+      "id": "gaming-gta-6-fa22ac70",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-09T19:40:00+00:00"
+    },
+    "https://ign.com/articles/path-of-exile-2-gets-massive-class-nerfs-ahead-of-launch-and-the-community-is-celebrating": {
+      "id": "gaming-path-of-exile-2-gets-massive-class-nerfs-a-c1035991",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-09T19:35:12+00:00"
+    },
+    "https://eurogamer.net/marvel-rivals-dracula-doom-game-awards": {
+      "id": "gaming-marvel-rivals-fans-are-convinced-the-game-111d14b2",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-09T19:13:00+00:00"
+    },
+    "https://eurogamer.net/twin-peaks-the-game-announced": {
+      "id": "gaming-twin-peaks-is-getting-a-video-game-adaptat-71ba9ac2",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-09T19:12:10+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMihAFBVV95cUxQX2NNMzRaZHRxV1NIbkItRXJ3WFpHOFZ5THJ4VTVucXZWN2hueVlfLWFyMEVOX2cycThSVjJhbE5pQzBnOUk1TFpuM3dYc1dxRE1kWW9XNXAwZDJfS3NUcGxWNTNLVlJjV0dHTTRpWVpQMG12MUR5M3NsQ054aEpQTlEyaS0?oc=5": {
+      "id": "gaming-cyberpunk-2077-s-latest-update-finally-giv-21ea9740",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-09T19:06:35+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcEZUZU1aUUowMWRMWDhzMnhha2VDbURMMHpFX1RKMENyMGdYb0trb2N1SF9XSFlMUlNkUDY4clVndzYwQ1F6aDNFbGFiSW9zcmQ0Rk8zeFlybC14aG1JZjJoVGxzdFZWS2lucVRxSEYxaUVKbkV0MzVvaXlvT3R2Qll5RnpVYW1tYWV1eUlLOXZLVE45LXVXY3BQOWNSdGhOdnJzMlFQVDRUbjFPTlE?oc=5": {
+      "id": "gaming-report-saudi-private-investment-fund-seeks-0e7bc2e6",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-09T19:00:03+00:00"
+    },
+    "https://rockpapershotgun.com/the-makers-of-monument-valley-announce-hoot-an-owl-taxi-service-game-set-in-magnificent-french-countryside-also-feat-rat-burning": {
+      "id": "gaming-the-makers-of-monument-valley-announce-hoo-4c184647",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-09T19:00:00+00:00"
+    },
+    "https://pushsquare.com/news/2026/12/crimson-desert-devs-pokemon-rival-dokev-to-get-new-gameplay-next-week": {
+      "id": "gaming-crimson-desert-dev-s-pok-mon-rival-dokev-t-f278d9ea",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-09T19:00:00+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMibkFVX3lxTE5xUHE1aVFaSjRSUFJqZFJlc0k2blRJWURoeWxvcUNYUDhyTGpnNkFLd3NtWHRXMjdZd2tFVzBENjA1Z25qdV9FYlMxcWVYUlBHbkd1WlFvRjF2RTZ2QkZ1aWtWWEt3WnNjdDZaRG5R?oc=5": {
+      "id": "gaming-ea-sports-week-returns-to-xbox-294a166f",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-09T18:33:32+00:00"
+    },
+    "https://dsogaming.com/videotrailer-news/free-to-play-open-world-rpg-ananta-gets-8-minute-gameplay-trailer": {
+      "id": "gaming-free-to-play-open-world-rpg-ananta-gets-8-8bbf4fb1",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-09T18:00:50+00:00"
+    },
+    "https://videogameschronicle.com/news/heres-everything-announced-at-day-of-the-devs-the-game-awards-2026-edition": {
+      "id": "gaming-here-s-everything-announced-at-day-of-the-dc362b6d",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-09T17:58:09+00:00"
+    },
+    "https://purexbox.com/news/2026/12/four-new-console-features-begin-rolling-out-today-for-xbox-insiders-december-9": {
+      "id": "gaming-four-new-console-features-begin-rolling-ou-79d493c1",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-09T17:51:00+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMikwFBVV95cUxPTXEyS0xmZmdhLXBBLVdFaElTdzlIZkgyZWlXRWxYZl9ycXhuMHZqYlZja3BxbGo3RDBITHBzaEdXbHlNR00yclR6bkJ1Uzh4Tl9LRDZ0Z1J0MmdXSTdhWWgtZzhuOW1NOEprOUwySlpiV3RseWgzUFkwRUl5N2lYVVlWRS1BMm5HZzVJWHA3b2dBdjQ?oc=5": {
+      "id": "gaming-tencent-to-invest-448-million-in-ubisoft-6ac6b58d",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-09T17:51:00+00:00"
+    },
+    "https://eurogamer.net/playstation-plus-december-2026-games": {
+      "id": "gaming-here-are-our-ps-plus-premium-and-extra-gam-0e6f0cf9",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-09T17:45:40+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSFozMjNVY3BpTDFPeFVqMDV5ZWc3dDRlSmJjTlIxRkdHOVRPZC1ZRHpaR1hqaF9KbWN4OC13a2V3TXotMmhrYko3eFpHSkdienVhYm9mWjVFeEtxdjU2blVRUUxHckk4SnFIZFQ2cTR0eGcyeGZTWm03Wjd4Z05KUTRSY0w1MTljMHdmSTVRQQ?oc=5": {
+      "id": "gaming-why-we-chose-to-invest-in-betadwarf-and-ba-dd429e61",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-09T17:43:33+00:00"
+    },
+    "https://videogameschronicle.com/guide/gta-6-the-end-of-the-road-walkthrough": {
+      "id": "gaming-gta-6-the-end-of-the-road-walkthrough-2069a331",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-09T17:32:07+00:00"
+    },
+    "https://news.xbox.com/en-us/2026/12/09/xbox-insiders-february-2027-console-features-2": {
+      "id": "gaming-available-for-xbox-insiders-close-out-the-3d05aec0",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-09T17:30:02+00:00"
+    },
+    "https://vigiato.net/r/%d8%a8%d8%b1%d8%b1%d8%b3%db%8c-%d8%a8%d8%a7%d8%b2%db%8c-%d9%85%d9%88%d8%a8%d8%a7%db%8c%d9%84%db%8c-unforeseen-incidents-%d8%af%d8%a7%d8%b3%d8%aa%d8%a7%d9%86-%db%8c%da%a9-%d9%81%d8%a7%d8%ac%d8%b9": {
+      "id": "gaming-unforeseen-incidents-2ad868ce",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-09T17:30:00+00:00"
+    },
+    "https://rockpapershotgun.com/bethesda-sanctioned-fallout-game-about-finding-cats-launches-on-steam-unforgivably-isnt-called-fallout-mew-vegas-1": {
+      "id": "gaming-bethesda-sanctioned-fallout-game-about-fin-581f3c35",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-09T17:30:00+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdjdtMHZSeFpndG44cVNwMEZpeEhYYmp3QTFxbVlhSElETlIwSjZOQkpLb0xhWEhCcUxvbjNiTmJLY0tTakpjbXJqOFlJZDQ2VDhFdHR2bVpfMzFCSXE1dkVQNWQ1dXc3QnQ2LWdZQzdCWkNLV0YyazRfOU5nYmN5Sm5ObDctdDFLaFdMMUxrZno4N2cwRWhqLUc4SE9CT0RxTjFpdVA3aENDcVEzSlp0YQ?oc=5": {
+      "id": "gaming-the-new-teaser-for-apple-s-neuromancer-sho-9299162c",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-09T17:21:43+00:00"
+    },
+    "https://gamespot.com/articles/a-longtime-mass-effect-fan-is-now-writing-amazons-tv-adaptation": {
+      "id": "gaming-a-longtime-mass-effect-fan-is-now-writing-df44bc67",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-09T17:16:07+00:00"
+    },
+    "https://purexbox.com/news/2026/12/three-original-xbox-games-get-achievements-plus-new-additions-to-pc-backwards-compatibility": {
+      "id": "gaming-three-original-xbox-games-get-achievements-cb4e069f",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-09T17:05:00+00:00"
+    },
+    "https://vigiato.net/r/sony-could-turn-iconic-streamer-moments-into-playable-game-experiences": {
+      "id": "gaming-gaming-1a262c92",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-09T17:00:00+00:00"
+    },
+    "https://news.xbox.com/en-us/2026/12/09/dont-fret-childrens-story-to-horror": {
+      "id": "gaming-from-children-s-book-to-horror-game-the-st-a8626cde",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-09T17:00:00+00:00"
+    },
+    "https://vigiato.net/r/those-people-sent-me-death-threats-jesse-eisenberg-refuses-to-talk-about-playing-lex-luthor": {
+      "id": "gaming-gaming-84081b95",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-09T16:45:00+00:00"
+    },
+    "https://videogameschronicle.com/guide/gta-6-catch-me-if-you-can-trophy-achievement-guide": {
+      "id": "gaming-gta-6-catch-me-if-you-can-trophy-and-achie-b1a1c413",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-09T16:39:44+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMiygFBVV95cUxPbUtMcjdjMVpia0ZWUVBadldrRmcxRE1DX2haQmZDa3VkeTBYUGZJYUZkenNSYmRhUFlhYW1PVHZFZEt0SWhWNjROWlh1dHhSRVRnTmpMU0RyUkpNUzREbXhFQ2lSbGhvdGZwU1F6OE9vMFJleVNISDZBYWxhc0trR3BPYjl2dGtzV2VKdWVFeHBXeTF1b2NNcEM0Yy10LVJWNW1YckQ5QkVISnhkX1VzSHVwWTBycjhpRWZ0NnZqRy1EZ0pUZkg1WmhR?oc=5": {
+      "id": "gaming-cd-projekt-red-is-making-its-own-ai-tools-5c373f70",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-09T16:02:55+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBlMWxmQktkblZIa0p3VUR5eTV1Z3JlVUtRRlIwVGdEdk5oVk91LXFwV3VaRzZJRXhkQWtfWGJHV09YRVluTHNQbHNwd0JyT2g4eDVrUEJfVzFZZFBK?oc=5": {
+      "id": "gaming-gta-vi-was-made-for-couples-d4616529",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-09T16:01:00+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMiekFVX3lxTE9VY2JhMUpyUXJRd3NtbTR6YXF6YS1FS2ZGQVl0SkpqSFQ3MmRZVUZjcEV1VS1Yc3d1WUdzN293d3JFY3A3ZnFmX2tZOU53THQtUExPalBUZzRFbmdhT3diZG5Va3FDdGg0T2FZLTczSno2ODFFOWZncy1R?oc=5": {
+      "id": "gaming-the-holographic-video-game-that-wasn-t-2bfe2f8d",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-09T15:00:00+00:00"
+    },
+    "https://blog.playstation.com/2026/12/09/gran-turismo-7-spec-iv-part-2-launches-today-the-playerbase-winner-announced": {
+      "id": "gaming-gran-turismo-7-spec-iv-part-2-launches-tod-01b3bc87",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-09T14:11:36+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMikAFBVV95cUxOV2VJeFh3ZVlCaXVEODJTV0M1MmRJR2xDU1k4SEVNZmMyNTlhRlJBUC1fWjd2cGc3YnpZYWlpUVVlR2JEOVpvZTk0TlV3Vzl3a2RqVlM3YndkUXZCVHBoLXJSLVB3dXVpa25semlEQnhUUXZ1TWpHT09XaUpvUlBnNkN6aXZJLVRNV0ppTFhKVEU?oc=5": {
+      "id": "gaming-i-went-to-a-parents-should-know-before-you-8acdc6c5",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-09T13:00:22+00:00"
+    },
+    "https://bazicenter.com/news/game-news/playstation-begins-rolling-out-its-spotify-wrapped-style-roundup-for-2026": {
+      "id": "gaming-playstation-wrap-up-2026-f3e704f1",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-09T12:23:56+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMie0FVX3lxTE1hcXFPaVB6UUd6TlRrUXg5WTU5SlhsUFczU2lsYU1famhBM1NLUzVSNFd5Q20xU01Tcmd3OEVLVmlBRlM1cnpSdVEwQXV1N3ppSlpMT0hxdU54VXA5cnhIcWlPVkNvUUpNdFBIbEhjNF9KVFZUdkpoS0g2TQ?oc=5": {
+      "id": "gaming-i-always-felt-there-was-a-lot-of-gameplay-ec5ed403",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-09T12:02:10+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMipAFBVV95cUxOa3pHcU4yNTdsUTJoY3U5NGpMLWJOS1BjRkVmanBxRzNMSndFaWpIdThQZHJjSnZLYnJNd2Z2SEtfOFgxV3FjcVZ3VlEtUlA4WEh1SjVsbTRSdVY0U0RoRnA1b1loNEFfQXVzY3FvcElZazlLVjVTQW1ZcHNxYjV4Z1hzcUFJQjVMdGZzcF9weXU5bzh4UWZmVUNRUkMzZW5PSUFRTdIBqgFBVV95cUxPY2FWQUwtS0NSam42TEoxZ0ZBNTEtLTA3NG5kcUh4UkpvSXFVS3dwUnlMelVMWTFrRlZZN0lqQXhZZ3FPOWdQLXJiQTQzZVEyRXRzM3kyR3ZaekdLdWJvc055dHpBOHZ3WHB1eUVJY3VkSkpUZ3lQLVppVWx4QXJ2VGtyc0FfMGVRcURrYWo5QU5JYjJfdl95bjJxYW0wbTExT3RkdWMzc1ZFUQ?oc=5": {
+      "id": "gaming-the-game-awards-2026-announcements-from-sq-4b0f4eb2",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-09T11:50:48+00:00"
+    },
+    "https://bazicenter.com/news/game-news/you-hopefully-dont-need-to-worry-about-iron-mans-ai-disclosure": {
+      "id": "gaming-iron-man-8d2c0110",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-09T10:19:42+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQmYzM3NIU1dxSXJYYUlWc1ljMmlSS0tlcW5zc0tQbXBVdkpIVzBuRWZuNTRXY0hrOHBLMmxIVWNXdzNVNlpIRm02QncySEVTTDVaUlJTaTNEUzJfejhoNUZCTlFNb1pwZldMZzhaaUlhNm1HTkVoMm9Ub1pVMERjSkp4ZHFxWk52WGo5OEZ6aDVROGI2VUE?oc=5": {
+      "id": "gaming-ex-blizzard-cco-s-diablo-style-pvp-game-cl-f6fd2203",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-09T06:57:44+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMUN3N0RBelNSeUhqNS11YlAzUTF3QjFGRXRhMzFqVjA2MWRpNlA2bXE3aGNmQ3FuU1o0a1I1RWdfNzhRa0xtVlZUZ29OYVQ3Y0dKbjZSX0JUS2c3UW1mMndwalktUElINERTWlRJeFhCSXRISmFlZTVRZUZIdFNza2oyVDFyLUQ0MFYzaUM3bGc?oc=5": {
+      "id": "gaming-get-the-world-of-warcraft-celebration-bund-5b6b2540",
+      "firstSeenAt": "2026-12-10T02:36:56.654916+00:00",
+      "publishedAt": "2026-12-08T19:11:00+00:00"
     }
   }
 }
