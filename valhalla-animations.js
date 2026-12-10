@@ -108,22 +108,66 @@ function measureObjectBoxInSpace(rootNode, targetSpaceNode, excludeSet = null) {
 }
 
 /**
+ * Computes the bounding box of `node` expressed in `parentNode`'s local coordinate space.
+ * Handles both child-of-parent and sibling/world-aligned nodes cleanly.
+ */
+function computeLocalBoxInParent(node, parentNode) {
+  node.updateMatrixWorld(true);
+  if (parentNode) parentNode.updateMatrixWorld(true);
+
+  const box = new THREE.Box3();
+  const toParent = new THREE.Matrix4();
+  if (parentNode) {
+    toParent.copy(parentNode.matrixWorld).invert();
+  }
+  const rel = new THREE.Matrix4();
+  const tmpBox = new THREE.Box3();
+
+  node.traverse((obj) => {
+    if (!obj.isMesh || !obj.geometry) return;
+    if (!obj.geometry.boundingBox) obj.geometry.computeBoundingBox();
+    if (!obj.geometry.boundingBox || obj.geometry.boundingBox.isEmpty()) return;
+    obj.updateMatrixWorld(true);
+    if (parentNode) {
+      rel.copy(toParent).multiply(obj.matrixWorld);
+    } else {
+      rel.copy(obj.matrixWorld);
+    }
+    tmpBox.copy(obj.geometry.boundingBox).applyMatrix4(rel);
+    box.union(tmpBox);
+  });
+
+  return box;
+}
+
+/**
  * Fits a 3D model cleanly inside its viewport frame and centers its bounding box.
- * Also applies a fallback scale when bounding data is unavailable.
+ * Also applies a fallback scale when bounding data is unavailable, and supports
+ * fitting either the model inside its parent container (`modelGroup`) or framing
+ * a `PerspectiveCamera` / `OrbitControls`.
  */
 export function fitModelToFrame(model, camera = null, options = {}) {
   if (!model) return null;
   const {
     targetSize = 1.65,
-    minScale = 0.05,
-    maxScale = 25.0,
+    fillRatio = 0.78,
+    minScale = 0.02,
+    maxScale = 50.0,
     fallbackScale = 0.72,
     centerYOffset = 0,
     controls = null,
+    container = null,
   } = options;
 
+  const parent = container || model.parent || null;
   model.updateMatrixWorld(true);
-  const box = new THREE.Box3().setFromObject(model);
+  if (parent) parent.updateMatrixWorld(true);
+
+  let box = computeLocalBoxInParent(model, parent);
+  if (box.isEmpty()) {
+    box = new THREE.Box3().setFromObject(model);
+  }
+
   if (box.isEmpty()) {
     model.scale.setScalar(fallbackScale);
     model.updateMatrixWorld(true);
@@ -132,44 +176,59 @@ export function fitModelToFrame(model, camera = null, options = {}) {
 
   const size = box.getSize(new THREE.Vector3());
   const maxDim = Math.max(size.x, size.y, size.z);
-  const scaleFactor = maxDim > 1e-5 ? clamp(targetSize / maxDim, minScale, maxScale) : fallbackScale;
+  const desiredDim = targetSize * fillRatio;
+  const scaleFactor = maxDim > 1e-6 ? clamp(desiredDim / maxDim, minScale, maxScale) : fallbackScale;
 
   model.scale.multiplyScalar(scaleFactor);
   model.updateMatrixWorld(true);
 
-  const fittedBox = new THREE.Box3().setFromObject(model);
+  let fittedBox = computeLocalBoxInParent(model, parent);
+  if (fittedBox.isEmpty()) fittedBox = new THREE.Box3().setFromObject(model);
+
   const center = fittedBox.getCenter(new THREE.Vector3());
   model.position.x -= center.x;
   model.position.y -= center.y - centerYOffset;
   model.position.z -= center.z;
   model.updateMatrixWorld(true);
 
-  const finalBox = new THREE.Box3().setFromObject(model);
+  let finalBox = computeLocalBoxInParent(model, parent);
+  if (finalBox.isEmpty()) finalBox = new THREE.Box3().setFromObject(model);
   const finalSize = finalBox.getSize(new THREE.Vector3());
   const finalCenter = finalBox.getCenter(new THREE.Vector3());
 
   if (camera && camera.isPerspectiveCamera) {
-    const sphere = finalBox.getBoundingSphere(new THREE.Sphere());
-    const fovRad = THREE.MathUtils.degToRad(camera.fov || 45);
-    const fitHeightDist = sphere.radius / Math.sin(fovRad / 2);
-    const fitWidthDist = fitHeightDist / Math.max(camera.aspect || 1, 0.35);
-    const distance = Math.max(fitHeightDist, fitWidthDist) * 1.18;
+    const worldBox = new THREE.Box3().setFromObject(model);
+    if (!worldBox.isEmpty()) {
+      const worldCenter = worldBox.getCenter(new THREE.Vector3());
+      const worldSize = worldBox.getSize(new THREE.Vector3());
+      const fovRad = THREE.MathUtils.degToRad(camera.fov || 45);
+      const tanHalfFov = Math.tan(fovRad / 2);
+      const aspect = Math.max(camera.aspect || 1, 0.35);
 
-    const viewDir = new THREE.Vector3();
-    camera.getWorldDirection(viewDir);
-    if (viewDir.lengthSq() < 1e-6) viewDir.set(0, 0, 1);
-    else viewDir.negate().normalize();
+      const halfH = worldSize.y * 0.5;
+      const halfW = worldSize.x * 0.5;
+      const halfD = worldSize.z * 0.5;
 
-    camera.position.copy(finalCenter).addScaledVector(viewDir, distance);
-    camera.near = Math.max(0.01, distance / 100);
-    camera.far = Math.max(100, distance * 25);
-    camera.updateProjectionMatrix();
+      const distV = halfH / (tanHalfFov * fillRatio) + halfD;
+      const distH = halfW / (tanHalfFov * aspect * fillRatio) + halfD;
+      const distance = Math.max(distV, distH, 0.25);
 
-    if (controls && controls.target) {
-      controls.target.copy(finalCenter);
-      controls.update();
-    } else {
-      camera.lookAt(finalCenter);
+      const viewDir = new THREE.Vector3();
+      camera.getWorldDirection(viewDir);
+      if (viewDir.lengthSq() < 1e-6) viewDir.set(0, 0, 1);
+      else viewDir.negate().normalize();
+
+      camera.position.copy(worldCenter).addScaledVector(viewDir, distance);
+      camera.near = Math.max(0.01, distance / 100);
+      camera.far = Math.max(100, distance * 25);
+      camera.updateProjectionMatrix();
+
+      if (controls && controls.target) {
+        controls.target.copy(worldCenter);
+        controls.update();
+      } else {
+        camera.lookAt(worldCenter);
+      }
     }
   }
 
@@ -2814,6 +2873,7 @@ export class ValhallaAnimationController {
     if (this.options.fitOnInit) {
       fitModelToFrame(model, context.camera || null, {
         controls: context.controls || null,
+        container: context.modelGroup || null,
         ...this.options.fitOptions,
       });
     }
