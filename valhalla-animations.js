@@ -108,6 +108,75 @@ function measureObjectBoxInSpace(rootNode, targetSpaceNode, excludeSet = null) {
 }
 
 /**
+ * Fits a 3D model cleanly inside its viewport frame and centers its bounding box.
+ * Also applies a fallback scale when bounding data is unavailable.
+ */
+export function fitModelToFrame(model, camera = null, options = {}) {
+  if (!model) return null;
+  const {
+    targetSize = 1.65,
+    minScale = 0.05,
+    maxScale = 25.0,
+    fallbackScale = 0.72,
+    centerYOffset = 0,
+    controls = null,
+  } = options;
+
+  model.updateMatrixWorld(true);
+  const box = new THREE.Box3().setFromObject(model);
+  if (box.isEmpty()) {
+    model.scale.setScalar(fallbackScale);
+    model.updateMatrixWorld(true);
+    return null;
+  }
+
+  const size = box.getSize(new THREE.Vector3());
+  const maxDim = Math.max(size.x, size.y, size.z);
+  const scaleFactor = maxDim > 1e-5 ? clamp(targetSize / maxDim, minScale, maxScale) : fallbackScale;
+
+  model.scale.multiplyScalar(scaleFactor);
+  model.updateMatrixWorld(true);
+
+  const fittedBox = new THREE.Box3().setFromObject(model);
+  const center = fittedBox.getCenter(new THREE.Vector3());
+  model.position.x -= center.x;
+  model.position.y -= center.y - centerYOffset;
+  model.position.z -= center.z;
+  model.updateMatrixWorld(true);
+
+  const finalBox = new THREE.Box3().setFromObject(model);
+  const finalSize = finalBox.getSize(new THREE.Vector3());
+  const finalCenter = finalBox.getCenter(new THREE.Vector3());
+
+  if (camera && camera.isPerspectiveCamera) {
+    const sphere = finalBox.getBoundingSphere(new THREE.Sphere());
+    const fovRad = THREE.MathUtils.degToRad(camera.fov || 45);
+    const fitHeightDist = sphere.radius / Math.sin(fovRad / 2);
+    const fitWidthDist = fitHeightDist / Math.max(camera.aspect || 1, 0.35);
+    const distance = Math.max(fitHeightDist, fitWidthDist) * 1.18;
+
+    const viewDir = new THREE.Vector3();
+    camera.getWorldDirection(viewDir);
+    if (viewDir.lengthSq() < 1e-6) viewDir.set(0, 0, 1);
+    else viewDir.negate().normalize();
+
+    camera.position.copy(finalCenter).addScaledVector(viewDir, distance);
+    camera.near = Math.max(0.01, distance / 100);
+    camera.far = Math.max(100, distance * 25);
+    camera.updateProjectionMatrix();
+
+    if (controls && controls.target) {
+      controls.target.copy(finalCenter);
+      controls.update();
+    } else {
+      camera.lookAt(finalCenter);
+    }
+  }
+
+  return { box: finalBox, size: finalSize, center: finalCenter, scaleFactor };
+}
+
+/**
  * Inspects the loaded GLB scene graph, groups, bones, morph targets, and meshes.
  */
 export function inspectValhallaRig(model, gltf = null, explicitRefs = {}) {
@@ -2684,6 +2753,8 @@ export class ValhallaAnimationController {
       maxIntervalMs: 90000,
       isSoftwareGl: Boolean(options.isSoftwareGl),
       enableAutoRandom: options.enableAutoRandom !== false,
+      fitOnInit: options.fitOnInit !== false,
+      fitOptions: options.fitOptions || {},
       ...options,
     };
 
@@ -2691,6 +2762,9 @@ export class ValhallaAnimationController {
     this.faceDisplay = null;
     this.modelGroup = null;
     this.requestRender = null;
+    this.gltfAnimations = [];
+    this.mixer = null;
+    this.gltfActions = [];
 
     this.animations = new Map();
     this.registerAnimation(createSpearSpinAnimation());
@@ -2736,11 +2810,32 @@ export class ValhallaAnimationController {
   init(model, gltf, context = {}) {
     this.modelGroup = context.modelGroup || null;
     this.requestRender = context.requestRender || null;
+
+    if (this.options.fitOnInit) {
+      fitModelToFrame(model, context.camera || null, {
+        controls: context.controls || null,
+        ...this.options.fitOptions,
+      });
+    }
+
     this.rig = inspectValhallaRig(model, gltf, {
       headGroup: context.headGroup,
       neckGroup: context.neckGroup,
     });
     this.faceDisplay = new HolographicFaceDisplay(this.rig);
+
+    this.gltfAnimations = gltf?.animations || [];
+    if (this.gltfAnimations.length > 0) {
+      this.mixer = new THREE.AnimationMixer(model);
+      this.gltfActions = this.gltfAnimations.map((clip) => {
+        const action = this.mixer.clipAction(clip);
+        action.play();
+        return action;
+      });
+    } else {
+      this.mixer = null;
+      this.gltfActions = [];
+    }
   }
 
   _rollNextDelay() {
@@ -2781,7 +2876,7 @@ export class ValhallaAnimationController {
   }
 
   needsContinuousRender() {
-    return this.state !== 'IDLE';
+    return this.state !== 'IDLE' || this.gltfActions.length > 0;
   }
 
   getHeadTrackingWeight() {
@@ -2863,6 +2958,10 @@ export class ValhallaAnimationController {
   update(dt) {
     if (!this.rig) return;
 
+    if (this.mixer) {
+      this.mixer.update(dt);
+    }
+
     if (this.state === 'IDLE') {
       if (!this.isSchedulingBlocked()) {
         this.nextTriggerMs -= dt * 1000;
@@ -2911,6 +3010,11 @@ export class ValhallaAnimationController {
 
   destroy() {
     this.stopImmediate();
+    if (this.mixer) {
+      this.mixer.stopAllAction();
+      this.mixer = null;
+    }
+    this.gltfActions = [];
     this.faceDisplay?.dispose();
     if (typeof document !== 'undefined') {
       document.removeEventListener('visibilitychange', this._onVisibilityChange);
