@@ -50,7 +50,7 @@
     <link rel="icon" href="assets/brand/favicon-light-512.png?v=20261129" type="image/png" media="(prefers-color-scheme: light)" />
     <link rel="apple-touch-icon" href="assets/brand/favicon-dark-512.png?v=20261129" />
     <script src="theme.js?v=20261209-thm-v27"></script>
-    <link rel="stylesheet" href="styles.css?v=20261211-site-refresh-v1" />
+    <link rel="stylesheet" href="styles.css?v=20261211-fit-v2" />
     <link rel="stylesheet" href="news.css?v=20261209-thm-v27" />
     <link rel="stylesheet" href="bazaar.css?v=20261209-thm-v27" />
     <script src="assets/farsisaz/live-games.js?v=20261209-thm-v27" defer></script>
@@ -2601,8 +2601,8 @@
           const vertical = THREE.MathUtils.degToRad(camera.fov);
           const horizontal = 2 * Math.atan(Math.tan(vertical / 2) * camera.aspect);
           const fitAngle = Math.min(vertical, horizontal);
-          const distance = Math.max(0.85, radius / Math.sin(fitAngle / 2) * 1.24);
-          camera.position.set(0, radius * 0.08, distance);
+          const distance = Math.max(0.85, radius / Math.sin(fitAngle / 2) * 1.5);
+          camera.position.set(0, 0, distance);
           controls.target.set(0, 0, 0);
           controls.minDistance = distance * 0.72;
           controls.maxDistance = distance * 2.5;
