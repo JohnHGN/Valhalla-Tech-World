@@ -50,7 +50,7 @@
     <link rel="icon" href="assets/brand/favicon-light-512.png?v=20261129" type="image/png" media="(prefers-color-scheme: light)" />
     <link rel="apple-touch-icon" href="assets/brand/favicon-dark-512.png?v=20261129" />
     <script src="theme.js?v=20261209-thm-v27"></script>
-    <link rel="stylesheet" href="styles.css?v=20261212-forge-glass-v1" />
+    <link rel="stylesheet" href="styles.css?v=20261212-forge-glass-v2" />
     <link rel="stylesheet" href="news.css?v=20261209-thm-v27" />
     <link rel="stylesheet" href="bazaar.css?v=20261209-thm-v27" />
     <script src="assets/farsisaz/live-games.js?v=20261209-thm-v27" defer></script>
@@ -1802,20 +1802,21 @@
         <section class="section forge-home-section" id="valhalla-forge" aria-labelledby="forge-home-title">
           <div class="container">
             <article class="forge-portal-card reveal">
+              <div class="forge-portal-brand-row">
+                <img
+                  class="forge-portal-brand-logo"
+                  src="assets/forge/logo/forge-logo-wide.png"
+                  alt="لوگوی Valhalla Forge"
+                  width="260"
+                  height="90"
+                  loading="lazy"
+                />
+              </div>
               <div class="forge-portal-content">
                 <div class="forge-portal-head">
-                  <img
-                    class="forge-portal-brand-logo"
-                    src="assets/forge/logo/forge-logo-wide.png"
-                    alt="لوگوی Valhalla Forge"
-                    width="260"
-                    height="90"
-                    loading="lazy"
-                  />
                   <div class="forge-portal-title-group">
-                    <span class="forge-portal-kicker" dir="ltr" lang="en">SMART PC ARCHITECT</span>
                     <span class="forge-portal-badge" id="forge-home-live-pill">میانگین لحظه‌ای بازار ایران · قیمت تقریبی</span>
-                    <h2 class="forge-portal-title" id="forge-home-title">کانفیگ‌نویس هوشمند والهالا</h2>
+                    <h2 class="forge-portal-title" id="forge-home-title">طراحی هوشمند سیستم‌های کامپیوتری والهالا</h2>
                   </div>
                 </div>
 
@@ -1849,6 +1850,14 @@
                   <span class="forge-portal-chip">🎧 جانبی و ستاپ کامل</span>
                 </div>
 
+                <div class="forge-portal-build-parts" aria-label="قطعات منتخب سیستم نمایشی">
+                  <span>ROG Crosshair X870E</span>
+                  <span>ROG Astral RTX 5090</span>
+                  <span>ROG Ryuo IV SLC 360</span>
+                  <span>ROG Thor 1600T3</span>
+                  <span>ROG Hyperion GR701</span>
+                </div>
+
                 <div class="forge-portal-presets" aria-label="شروع سریع اسمبل بر اساس کاربری">
                   <a class="forge-portal-preset-link" href="forge.html?preset=gaming4k">🎮 گیمینگ 4K</a>
                   <a class="forge-portal-preset-link" href="forge.html?preset=ai">🧠 هوش مصنوعی &amp; LLM</a>
@@ -1857,16 +1866,16 @@
                   <a class="forge-portal-preset-link" href="forge.html?preset=balanced">⚡ اقتصادی هوشمند</a>
                 </div>
 
-                <div class="forge-portal-cta-row">
-                  <a class="forge-cta-molten" href="forge.html">
-                    <span>ورود به محیط کامل Valhalla Forge</span>
-                    <span aria-hidden="true">↗</span>
-                  </a>
-                </div>
-
                 <p class="forge-portal-note">
                   قیمت‌ها برآوردی و بر پایهٔ میانگین بازار ایران هستند؛ فروش مستقیم قطعات از این بخش انجام نمی‌شود.
                 </p>
+              </div>
+
+              <div class="forge-portal-cta-row">
+                <a class="forge-cta-molten" href="forge.html">
+                  <span>ورود به محیط کامل Valhalla Forge</span>
+                  <span aria-hidden="true">↗</span>
+                </a>
               </div>
 
               <figure class="forge-portal-visual">
@@ -1876,24 +1885,19 @@
                   <span class="forge-visual-orbit forge-visual-orbit-two" aria-hidden="true"></span>
                   <img
                     class="forge-hyperion-image"
-                    src="https://dlcdnwebimgs.asus.com/gain/5167731A-F3EA-4238-9C7D-F950D0EF838C/w1000/h732"
-                    alt="کیس ASUS ROG Hyperion GR701 با نمای سه‌رخ و نورپردازی داخلی"
-                    width="1000"
-                    height="732"
+                    src="assets/forge/build-gallery/rog-build-interior-purple.jpeg"
+                    alt="نمای داخلی یک سیستم اسمبل‌شده در کیس ASUS ROG Hyperion با نورپردازی RGB"
+                    width="554"
+                    height="553"
                     loading="lazy"
                     decoding="async"
-                    referrerpolicy="no-referrer"
                   />
-                  <div class="forge-visual-spec forge-visual-spec-top" aria-hidden="true">
-                    <span>ROG HYPERION</span><b>GR701</b>
-                  </div>
-                  <div class="forge-visual-spec forge-visual-spec-bottom" aria-hidden="true">
-                    <span>PC BUILD SIMULATION</span><b>۴K · ARGB · AIRFLOW</b>
+                  <div class="forge-build-detail-strip" aria-label="جزئیات تصویری سیستم">
+                    <img src="assets/forge/build-gallery/hyperion-assembled-rgb.jpeg" alt="نمای کامل‌تر سیستم اسمبل‌شدهٔ ROG" width="495" height="619" loading="lazy" decoding="async" />
+                    <img src="assets/forge/build-gallery/rog-cooling-detail.jpg" alt="نمای نزدیک خنک‌کنندهٔ مایع و نورپردازی فیروزه‌ای" width="570" height="760" loading="lazy" decoding="async" />
+                    <img src="assets/forge/build-gallery/rog-desktop-setup.jpeg" alt="سیستم اسمبل‌شده در کنار تجهیزات دسکتاپ" width="619" height="495" loading="lazy" decoding="async" />
                   </div>
                 </div>
-                <figcaption>
-                  تصویر رسمی کیس <a href="https://rog.asus.com/cases/rog-hyperion-gr701-model/gallery/" target="_blank" rel="noopener noreferrer">ASUS ROG Hyperion GR701 ↗</a>
-                </figcaption>
               </figure>
             </article>
           </div>
