@@ -6659,27 +6659,40 @@ html[data-theme="light"] .forge-portal-preset-link {
 }
 /* Compact local time and optional, permission-based local weather. */
 .site-local-info {
-  display: grid;
-  grid-template-columns: auto auto;
+  position: absolute;
+  top: 16px;
+  left: 50%;
+  z-index: 3;
+  transform: translateX(-50%);
+  display: flex;
+  flex-wrap: wrap;
   align-items: center;
-  column-gap: 9px;
-  row-gap: 1px;
-  margin-inline-end: 8px;
+  justify-content: center;
+  gap: 3px 12px;
+  max-width: min(90vw, 380px);
+  padding: 6px 14px;
+  border: 1px solid rgba(var(--accent-rgb), .16);
+  border-radius: 14px;
+  background: rgba(10, 15, 17, .30);
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
+  font-family: var(--font-fa);
   color: var(--text-secondary);
   font-size: 10px;
   line-height: 1.35;
   white-space: nowrap;
 }
-.site-local-info time { color: var(--accent); font: 700 13px/1.2 var(--font-en-heading); }
-.site-local-info > span { grid-column: 2; }
+.site-local-info time { color: var(--accent); font: 700 13px/1.2 var(--font-fa); }
+.site-local-info > span { color: var(--text-secondary); }
 .site-local-info button {
-  grid-column: 1 / -1;
-  justify-self: start;
+  flex: 0 0 100%;
+  justify-self: center;
+  text-align: center;
   padding: 0;
   border: 0;
   background: none;
   color: var(--text-secondary);
-  font: inherit;
+  font: 500 10px/1.35 var(--font-fa);
   cursor: pointer;
 }
 .site-local-info button:hover { color: var(--accent); }
@@ -6729,22 +6742,36 @@ html[data-theme="light"] .forge-portal-preset-link {
 .valhalla-3d-toolbar { gap: 6px; }
 .valhalla-3d-toolbar button { min-width: 32px; min-height: 32px; }
 .valhalla-3d-toolbar #valhalla-hide { padding-inline: 12px; }
-.footer-bottom { flex-wrap: wrap; row-gap: 8px; }
-.footer-credit { flex: 0 0 100%; width: 100%; color: var(--text-secondary); font-size: .76rem; text-align: center; }
+.footer-bottom {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  align-items: center;
+  gap: 8px;
+}
+.footer-bottom > :first-child { justify-self: start; }
+.footer-bottom .footer-credit { justify-self: center; }
+.footer-bottom .footer-handles { justify-self: end; }
+.footer-credit { flex: 0 1 auto; width: auto; color: var(--text-secondary); font-size: .76rem; text-align: center; }
 .footer-credit strong { color: var(--accent); font-weight: 700; }
+.forge-attribution .footer-bottom { grid-template-columns: 1fr; justify-items: center; }
 #valhalla-3d-modal .v3d-modal-card { width: min(960px, 94vw); height: min(760px, 92dvh); }
 
 @media (max-width: 760px) {
-  .site-local-info { margin-inline-end: 2px; font-size: 9px; column-gap: 6px; }
+  .site-local-info { top: 12px; gap: 2px 8px; padding: 5px 11px; font-size: 9px; }
   .site-local-info time { font-size: 11px; }
-  .site-local-info > span { display: none; }
+  .site-local-info button { font-size: 9px; }
+  .hero { padding-top: 104px; }
   .valhalla-widget-container { left: 10px; right: auto; bottom: 10px; }
   .valhalla-3d-wrapper { width: clamp(130px, 37vw, 165px); height: clamp(178px, 49vw, 210px); }
   .valhalla-mini-hint { max-width: 90vw; }
   .valhalla-3d-toolbar { margin-top: 0; }
 }
 @media (max-width: 420px) {
-  .site-local-info > span { display: none; }
-  .site-local-info { grid-template-columns: auto; }
-  .site-local-info button { grid-column: 1; }
+  .site-local-info { max-width: 94vw; }
+}
+@media (max-width: 640px) {
+  .footer-bottom { display: flex; justify-content: center; text-align: center; }
+  .footer-bottom > :first-child,
+  .footer-bottom .footer-credit,
+  .footer-bottom .footer-handles { width: 100%; justify-self: auto; }
 }

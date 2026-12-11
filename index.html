@@ -50,7 +50,7 @@
     <link rel="icon" href="assets/brand/favicon-light-512.png?v=20261129" type="image/png" media="(prefers-color-scheme: light)" />
     <link rel="apple-touch-icon" href="assets/brand/favicon-dark-512.png?v=20261129" />
     <script src="theme.js?v=20261209-thm-v27"></script>
-    <link rel="stylesheet" href="styles.css?v=20261211-fit-v2" />
+    <link rel="stylesheet" href="styles.css?v=20261211-site-refresh-v3" />
     <link rel="stylesheet" href="news.css?v=20261209-thm-v27" />
     <link rel="stylesheet" href="bazaar.css?v=20261209-thm-v27" />
     <script src="assets/farsisaz/live-games.js?v=20261209-thm-v27" defer></script>
@@ -83,11 +83,6 @@
     <header class="navbar topbar" id="navbar">
       <div class="nav-inner">
         <div class="nav-actions nav-actions-right">
-          <div class="site-local-info" aria-label="ساعت، تاریخ و آب‌وهوای محلی">
-            <time id="site-clock" aria-label="ساعت محلی">--:--</time>
-            <span id="site-date">در حال دریافت تاریخ</span>
-            <button id="site-weather" type="button" aria-label="نمایش آب‌وهوای محلی">آب‌وهوا · مکان‌یابی</button>
-          </div>
           <a class="btn btn-hud btn-hud-accent vpn-tab" href="#vpn-guide" data-vpn-tab aria-current="false">
             <span class="hud-btn-frame" aria-hidden="true">
               <span class="cta-corner cta-tl"></span>
@@ -390,6 +385,12 @@
             <span class="hud-corner hud-tr"></span>
             <span class="hud-corner hud-bl"></span>
             <span class="hud-corner hud-br"></span>
+          </div>
+
+          <div class="site-local-info" aria-label="ساعت، تاریخ و آب‌وهوای محلی">
+            <time id="site-clock" aria-label="ساعت محلی">--:--</time>
+            <span id="site-date">در حال دریافت تاریخ</span>
+            <button id="site-weather" type="button" aria-label="نمایش آب‌وهوای محلی">آب‌وهوا · مکان‌یابی</button>
           </div>
 
           <div class="container hero-inner">
@@ -2212,8 +2213,8 @@
 
         <div class="footer-bottom">
           <span>© 2026 Valhalla. تمامی حقوق محفوظ است.</span>
-          <span class="footer-handles" dir="ltr">@Valhalla_HQ · @Valhalla_Guard</span>
           <span class="footer-credit">طراحی و توسعه توسط <strong dir="ltr">AstroMHGN</strong></span>
+          <span class="footer-handles" dir="ltr">@Valhalla_HQ · @Valhalla_Guard</span>
         </div>
       </div>
     </footer>
@@ -2602,8 +2603,9 @@
           const horizontal = 2 * Math.atan(Math.tan(vertical / 2) * camera.aspect);
           const fitAngle = Math.min(vertical, horizontal);
           const distance = Math.max(0.85, radius / Math.sin(fitAngle / 2) * 1.5);
-          camera.position.set(0, 0, distance);
-          controls.target.set(0, 0, 0);
+          const targetY = radius * 0.48;
+          camera.position.set(0, targetY, distance);
+          controls.target.set(0, targetY, 0);
           controls.minDistance = distance * 0.72;
           controls.maxDistance = distance * 2.5;
           controls.update();
