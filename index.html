@@ -50,7 +50,7 @@
     <link rel="icon" href="assets/brand/favicon-light-512.png?v=20261129" type="image/png" media="(prefers-color-scheme: light)" />
     <link rel="apple-touch-icon" href="assets/brand/favicon-dark-512.png?v=20261129" />
     <script src="theme.js?v=20261209-thm-v27"></script>
-    <link rel="stylesheet" href="styles.css?v=20261211-bot-spacing-v4" />
+    <link rel="stylesheet" href="styles.css?v=20261212-forge-glass-v1" />
     <link rel="stylesheet" href="news.css?v=20261209-thm-v27" />
     <link rel="stylesheet" href="bazaar.css?v=20261209-thm-v27" />
     <script src="assets/farsisaz/live-games.js?v=20261209-thm-v27" defer></script>
@@ -1799,43 +1799,54 @@
         </section>
 
         <!-- بخش ۳-ج: اسمبل هوشمند والهالا (Valhalla Forge) -->
-        <section class="section" id="valhalla-forge" aria-labelledby="forge-home-title">
+        <section class="section forge-home-section" id="valhalla-forge" aria-labelledby="forge-home-title">
           <div class="container">
-            <div class="section-head reveal">
-              <span class="section-label" dir="ltr" lang="en">VALHALLA FORGE · SMART PC ARCHITECT</span>
-              <h2 id="forge-home-title" class="section-title">اسمبل هوشمند کامپیوتر والهالا</h2>
-              <p class="section-desc">
-                کانفیگ پیشنهادی متناسب با کاربری و بودجهٔ تو همراه با نمای زندهٔ دوبعدی کیس، بررسی سازگاری و گلوگاه، اکوسیستم برند و برآورد قیمت تقریبی بر پایه میانگین لحظه‌ای بازار ایران.
-              </p>
-            </div>
-
             <article class="forge-portal-card reveal">
-              <div>
+              <div class="forge-portal-content">
                 <div class="forge-portal-head">
-                  <div class="forge-portal-emblem-box">
-                    <img
-                      src="assets/forge/logo/forge-emblem.png"
-                      alt="نشان اختصاصی Valhalla Forge"
-                      width="44"
-                      height="44"
-                      loading="lazy"
-                    />
-                  </div>
-                  <div>
+                  <img
+                    class="forge-portal-brand-logo"
+                    src="assets/forge/logo/forge-logo-wide.png"
+                    alt="لوگوی Valhalla Forge"
+                    width="260"
+                    height="90"
+                    loading="lazy"
+                  />
+                  <div class="forge-portal-title-group">
+                    <span class="forge-portal-kicker" dir="ltr" lang="en">SMART PC ARCHITECT</span>
                     <span class="forge-portal-badge" id="forge-home-live-pill">میانگین لحظه‌ای بازار ایران · قیمت تقریبی</span>
-                    <h3 class="forge-portal-title">اسمبلر تخصصی و تحلیلگر سخت‌افزار Valhalla Forge</h3>
+                    <h2 class="forge-portal-title" id="forge-home-title">کانفیگ‌نویس هوشمند والهالا</h2>
                   </div>
                 </div>
 
                 <p class="forge-portal-desc">
-                  نیاز و ردهٔ بودجه را انتخاب کن یا مستقیم قطعات را تغییر بده؛ نقشهٔ دوبعدی کیس به‌صورت زنده ابعاد کارت گرافیک، کولر و جریان هوا را می‌سنجد و در نهایت خروجی مقایسه A/B، کارت استوری و پیش‌فاکتور PDF تحویل می‌دهد.
+                  بر پایهٔ بودجه و نوع استفاده، یک سیستم متوازن انتخاب کن. Forge سازگاری قطعات، گلوگاه و جریان هوا را بررسی می‌کند و نمای زندهٔ کیس، مقایسهٔ کانفیگ A/B و خروجی PNG و PDF را در اختیارت می‌گذارد.
                 </p>
 
+                <div class="forge-portal-stats" aria-label="اطلاعات و قابلیت‌های Valhalla Forge">
+                  <div class="forge-portal-stat">
+                    <span>پایگاه داده سخت‌افزار</span>
+                    <strong id="forge-home-count-stat">۱۹۷ قطعه اصلی و جانبی</strong>
+                  </div>
+                  <div class="forge-portal-stat">
+                    <span>مرجع قیمت‌گذاری</span>
+                    <strong id="forge-home-rate-stat">میانگین فروشگاه‌های ایران</strong>
+                  </div>
+                  <div class="forge-portal-stat">
+                    <span>تحلیل تخصصی</span>
+                    <strong>سازگاری، گلوگاه و رادار ۵ محوره</strong>
+                  </div>
+                  <div class="forge-portal-stat">
+                    <span>خروجی‌های کاربردی</span>
+                    <strong>اشتراک‌گذاری، استوری PNG و PDF</strong>
+                  </div>
+                </div>
+
                 <div class="forge-portal-features">
-                  <span class="forge-portal-chip">🖥️ نمای زنده دوبعدی کیس + ARGB</span>
-                  <span class="forge-portal-chip">⚡ تحلیل گلوگاه 1080p / 1440p / 4K</span>
-                  <span class="forge-portal-chip">⚖️ مقایسه دو کانفیگ A و B</span>
-                  <span class="forge-portal-chip">🎧 جانبی، میز و ستاپ کامل</span>
+                  <span class="forge-portal-chip">🖥️ نمای زندهٔ کیس + ARGB</span>
+                  <span class="forge-portal-chip">⚡ تحلیل 1080p / 1440p / 4K</span>
+                  <span class="forge-portal-chip">⚖️ مقایسهٔ کانفیگ A و B</span>
+                  <span class="forge-portal-chip">🎧 جانبی و ستاپ کامل</span>
                 </div>
 
                 <div class="forge-portal-presets" aria-label="شروع سریع اسمبل بر اساس کاربری">
@@ -1852,40 +1863,38 @@
                     <span aria-hidden="true">↗</span>
                   </a>
                 </div>
-              </div>
-
-              <div class="forge-portal-preview">
-                <div class="forge-portal-logo-wrap">
-                  <img
-                    src="assets/forge/logo/forge-logo-wide.png"
-                    alt="لوگوی عریض Valhalla Forge"
-                    loading="lazy"
-                  />
-                </div>
-
-                <div class="forge-portal-stats">
-                  <div class="forge-portal-stat">
-                    <span>پایگاه داده سخت‌افزار</span>
-                    <strong id="forge-home-count-stat">۱۹۷ قطعه اصلی و جانبی</strong>
-                  </div>
-                  <div class="forge-portal-stat">
-                    <span>مرجع قیمت‌گذاری لحظه‌ای</span>
-                    <strong id="forge-home-rate-stat">میانگین فروشگاه‌های ایران</strong>
-                  </div>
-                  <div class="forge-portal-stat">
-                    <span>بررسی فنی و مهندسی</span>
-                    <strong>سازگاری + گلوگاه + رادار ۵ محوره</strong>
-                  </div>
-                  <div class="forge-portal-stat">
-                    <span>خروجی‌های اختصاصی</span>
-                    <strong>لینک اشتراک‌گذاری + استوری PNG + PDF</strong>
-                  </div>
-                </div>
 
                 <p class="forge-portal-note">
-                  نکته شفافیت: به‌دلیل فعال‌نبودن فروشگاه مستقیم والهالا، قیمت قطعات از میانگین معتبر بازار ایران استخراج شده و جمع کل سیستم به‌عنوان <strong>«قیمت تقریبی»</strong> نمایش داده می‌شود.
+                  قیمت‌ها برآوردی و بر پایهٔ میانگین بازار ایران هستند؛ فروش مستقیم قطعات از این بخش انجام نمی‌شود.
                 </p>
               </div>
+
+              <figure class="forge-portal-visual">
+                <div class="forge-visual-stage">
+                  <span class="forge-visual-grid" aria-hidden="true"></span>
+                  <span class="forge-visual-orbit forge-visual-orbit-one" aria-hidden="true"></span>
+                  <span class="forge-visual-orbit forge-visual-orbit-two" aria-hidden="true"></span>
+                  <img
+                    class="forge-hyperion-image"
+                    src="https://dlcdnwebimgs.asus.com/gain/5167731A-F3EA-4238-9C7D-F950D0EF838C/w1000/h732"
+                    alt="کیس ASUS ROG Hyperion GR701 با نمای سه‌رخ و نورپردازی داخلی"
+                    width="1000"
+                    height="732"
+                    loading="lazy"
+                    decoding="async"
+                    referrerpolicy="no-referrer"
+                  />
+                  <div class="forge-visual-spec forge-visual-spec-top" aria-hidden="true">
+                    <span>ROG HYPERION</span><b>GR701</b>
+                  </div>
+                  <div class="forge-visual-spec forge-visual-spec-bottom" aria-hidden="true">
+                    <span>PC BUILD SIMULATION</span><b>۴K · ARGB · AIRFLOW</b>
+                  </div>
+                </div>
+                <figcaption>
+                  تصویر رسمی کیس <a href="https://rog.asus.com/cases/rog-hyperion-gr701-model/gallery/" target="_blank" rel="noopener noreferrer">ASUS ROG Hyperion GR701 ↗</a>
+                </figcaption>
+              </figure>
             </article>
           </div>
         </section>
