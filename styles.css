@@ -3226,6 +3226,7 @@ body.is-hero-loaded .hero-video {
 }
 
 .msg {
+  white-space: pre-wrap;
   max-width: 86%;
   padding: 10px 14px;
   border-radius: 14px;
@@ -6655,4 +6656,77 @@ html[data-theme="light"] .forge-portal-preset-link {
     font-size: 0.78rem;
     letter-spacing: 0.1em;
   }
+}
+/* Compact local time and optional, permission-based local weather. */
+.site-local-info {
+  display: grid;
+  grid-template-columns: auto auto;
+  align-items: center;
+  column-gap: 9px;
+  row-gap: 1px;
+  margin-inline-end: 8px;
+  color: var(--text-secondary);
+  font-size: 10px;
+  line-height: 1.35;
+  white-space: nowrap;
+}
+.site-local-info time { color: var(--accent); font: 700 13px/1.2 var(--font-en-heading); }
+.site-local-info > span { grid-column: 2; }
+.site-local-info button {
+  grid-column: 1 / -1;
+  justify-self: start;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--text-secondary);
+  font: inherit;
+  cursor: pointer;
+}
+.site-local-info button:hover { color: var(--accent); }
+.site-local-info button:disabled { opacity: .72; cursor: wait; }
+
+.valhalla-widget-container.is-hidden .valhalla-chat-box,
+.valhalla-widget-container.is-hidden .valhalla-3d-wrapper { display: none; }
+.valhalla-show-button {
+  display: none;
+  pointer-events: auto;
+  position: fixed;
+  z-index: 10000;
+  left: 16px;
+  bottom: 16px;
+  min-height: 38px;
+  padding: 0 13px;
+  border: 1px solid var(--accent-border);
+  border-radius: 999px;
+  background: var(--bg-deep);
+  color: var(--text);
+  font: 600 12px/1 var(--font-fa);
+  box-shadow: 0 6px 22px rgba(0,0,0,.22);
+  cursor: pointer;
+}
+.valhalla-widget-container.is-hidden .valhalla-show-button { display: inline-flex; align-items: center; }
+.valhalla-3d-wrapper { width: clamp(150px, 17vw, 205px); height: clamp(200px, 28vw, 270px); }
+#valhalla-canvas-box { width: 100%; height: calc(100% - 34px); }
+#valhalla-canvas-box canvas, #valhalla-modal-canvas canvas { display: block; width: 100%; height: 100%; }
+.valhalla-3d-toolbar { gap: 6px; }
+.valhalla-3d-toolbar button { min-width: 32px; min-height: 32px; }
+.valhalla-3d-toolbar #valhalla-hide { padding-inline: 12px; }
+.footer-bottom { flex-wrap: wrap; row-gap: 8px; }
+.footer-credit { color: var(--text-secondary); font-size: .76rem; }
+.footer-credit strong { color: var(--accent); font-weight: 700; }
+#valhalla-3d-modal .v3d-modal-card { width: min(960px, 94vw); height: min(760px, 92dvh); }
+
+@media (max-width: 760px) {
+  .site-local-info { margin-inline-end: 2px; font-size: 9px; column-gap: 6px; }
+  .site-local-info time { font-size: 11px; }
+  .site-local-info > span { display: none; }
+  .valhalla-widget-container { left: 10px; right: auto; bottom: 10px; }
+  .valhalla-3d-wrapper { width: clamp(130px, 37vw, 165px); height: clamp(178px, 49vw, 210px); }
+  .valhalla-mini-hint { max-width: 90vw; }
+  .valhalla-3d-toolbar { margin-top: 0; }
+}
+@media (max-width: 420px) {
+  .site-local-info > span { display: none; }
+  .site-local-info { grid-template-columns: auto; }
+  .site-local-info button { grid-column: 1; }
 }

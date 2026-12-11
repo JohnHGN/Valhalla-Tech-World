@@ -8,6 +8,36 @@
       name="description"
       content="Valhalla — قلمرو فناوری، دانش و نوآوری. سخت‌افزار، آموزش، ابزارهای دیجیتال و راهکارهای هوشمند."
     />
+    <meta name="robots" content="index,follow,max-image-preview:large" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="fa_IR" />
+    <meta property="og:site_name" content="Valhalla" />
+    <meta property="og:title" content="Valhalla | قلمرو فناوری، دانش و نوآوری" />
+    <meta property="og:description" content="سخت‌افزار، آموزش، ابزارهای دیجیتال و راهکارهای هوشمند در دنیای فناوری والهالا." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Organization",
+            "name": "Valhalla",
+            "description": "قلمرو فناوری، دانش و نوآوری",
+            "sameAs": [
+              "https://t.me/Valhalla_HQ",
+              "https://www.instagram.com/Valhalla_HQ/",
+              "https://www.youtube.com/@valhalla_tw"
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "name": "Valhalla",
+            "inLanguage": "fa-IR",
+            "publisher": { "@type": "Organization", "name": "Valhalla" }
+          }
+        ]
+      }
+    </script>
     <title>Valhalla | قلمرو فناوری، دانش و نوآوری</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -20,7 +50,7 @@
     <link rel="icon" href="assets/brand/favicon-light-512.png?v=20261129" type="image/png" media="(prefers-color-scheme: light)" />
     <link rel="apple-touch-icon" href="assets/brand/favicon-dark-512.png?v=20261129" />
     <script src="theme.js?v=20261209-thm-v27"></script>
-    <link rel="stylesheet" href="styles.css?v=20261209-thm-v27" />
+    <link rel="stylesheet" href="styles.css?v=20261211-site-refresh-v1" />
     <link rel="stylesheet" href="news.css?v=20261209-thm-v27" />
     <link rel="stylesheet" href="bazaar.css?v=20261209-thm-v27" />
     <script src="assets/farsisaz/live-games.js?v=20261209-thm-v27" defer></script>
@@ -34,6 +64,7 @@
     <script src="bazaar.js?v=20261209-thm-v27" defer></script>
   </head>
   <body>
+
     <!-- فیلتر انکسار شیشه مایع (Liquid Glass Refraction) -->
     <svg aria-hidden="true" width="0" height="0" style="position:absolute;overflow:hidden" focusable="false">
       <filter id="valhalla-liquid-refraction" x="-20%" y="-30%" width="140%" height="160%">
@@ -52,6 +83,11 @@
     <header class="navbar topbar" id="navbar">
       <div class="nav-inner">
         <div class="nav-actions nav-actions-right">
+          <div class="site-local-info" aria-label="ساعت، تاریخ و آب‌وهوای محلی">
+            <time id="site-clock" aria-label="ساعت محلی">--:--</time>
+            <span id="site-date">در حال دریافت تاریخ</span>
+            <button id="site-weather" type="button" aria-label="نمایش آب‌وهوای محلی">آب‌وهوا · مکان‌یابی</button>
+          </div>
           <a class="btn btn-hud btn-hud-accent vpn-tab" href="#vpn-guide" data-vpn-tab aria-current="false">
             <span class="hud-btn-frame" aria-hidden="true">
               <span class="cta-corner cta-tl"></span>
@@ -2177,6 +2213,7 @@
         <div class="footer-bottom">
           <span>© 2026 Valhalla. تمامی حقوق محفوظ است.</span>
           <span class="footer-handles" dir="ltr">@Valhalla_HQ · @Valhalla_Guard</span>
+          <span class="footer-credit">طراحی و توسعه توسط <strong dir="ltr">AstroMHGN</strong></span>
         </div>
       </div>
     </footer>
@@ -2284,14 +2321,12 @@
       <div class="valhalla-3d-wrapper" id="valhalla-avatar-btn">
         <button class="valhalla-mini-hint" id="mini-hint" type="button">چت با والهالا · درگ برای چرخش 💬</button>
         <div id="valhalla-canvas-box" title="درگ برای چرخش، اسکرول برای زوم، کلیک برای چت"></div>
-        <div class="valhalla-3d-toolbar" role="toolbar" aria-label="کنترل‌های مدل سه‌بعدی">
-          <button type="button" id="v3d-zoom-in" title="بزرگ‌نمایی" aria-label="بزرگ‌نمایی">+</button>
-          <button type="button" id="v3d-zoom-out" title="کوچک‌نمایی" aria-label="کوچک‌نمایی">−</button>
-          <button type="button" id="v3d-reset" title="بازنشانی زاویه" aria-label="بازنشانی زاویه">↺</button>
-          <button type="button" id="v3d-track-toggle" class="is-active" title="رهگیری موس با سر" aria-pressed="true">رهگیری</button>
-          <button type="button" id="v3d-expand" title="بررسی تمام‌صفحه جزئیات سه‌بعدی" aria-label="بزرگ‌نمایی تمام‌صفحه">⤢</button>
+        <div class="valhalla-3d-toolbar" role="toolbar" aria-label="نمایش دستیار">
+          <button type="button" id="v3d-expand" title="نمایش تمام‌صفحه" aria-label="نمایش تمام‌صفحه">⤢</button>
+          <button type="button" id="valhalla-hide" title="پنهان کردن دستیار" aria-label="پنهان کردن دستیار" aria-controls="valhalla-avatar-btn" aria-expanded="true">پنهان</button>
         </div>
       </div>
+      <button class="valhalla-show-button" id="valhalla-show" type="button" aria-label="نمایش دستیار والهالا" aria-controls="valhalla-avatar-btn" aria-expanded="false">نمایش دستیار</button>
     </div>
 
     <!-- مودال بررسی تمام‌صفحه مدل سه‌بعدی -->
@@ -2300,7 +2335,6 @@
         <div class="v3d-modal-head">
           <h3 id="v3d-modal-title">بررسی سه‌بعدی نگهبان والهالا (چرخش ۳۶۰° و زوم جزئیات)</h3>
           <div class="v3d-modal-actions">
-            <button type="button" id="v3d-modal-reset">بازنشانی دید</button>
             <button type="button" id="v3d-modal-close" aria-label="بستن">&times;</button>
           </div>
         </div>
@@ -2338,6 +2372,11 @@
             chatBox.classList.toggle('active');
           }
           const isOpen = chatBox.classList.contains('active');
+          if (isOpen) {
+            document.querySelector('.valhalla-widget-container')?.classList.remove('is-hidden');
+            document.getElementById('valhalla-hide')?.setAttribute('aria-expanded', 'true');
+            document.getElementById('valhalla-show')?.setAttribute('aria-expanded', 'false');
+          }
           chatBox.setAttribute('aria-hidden', String(!isOpen));
           if (miniHint) miniHint.style.opacity = isOpen ? '0' : '1';
           window.__valhallaState.chatOpen = isOpen;
@@ -2389,7 +2428,7 @@
         function appendMessage(text, sender) {
           const msgDiv = document.createElement('div');
           msgDiv.className = `msg ${sender}`;
-          msgDiv.innerHTML = text;
+          msgDiv.textContent = text;
           chatMessages.appendChild(msgDiv);
           chatMessages.scrollTop = chatMessages.scrollHeight;
           return msgDiv;
@@ -2422,7 +2461,7 @@
                 const data = await response.json();
                 if (response.ok && data.candidates?.[0]?.content?.parts?.[0]?.text) {
                   const aiReply = data.candidates[0].content.parts[0].text;
-                  loadingMsg.innerHTML = aiReply.replace(/\n/g, '<br>');
+                  loadingMsg.textContent = aiReply;
                   return;
                 } else {
                   lastError = data.error?.message || data.error || `کد خطا: ${response.status}`;
@@ -2432,7 +2471,7 @@
               }
             }
 
-            loadingMsg.innerHTML = `خطا در پاسخگویی API:<br><small style="color:#ff8a8a;direction:ltr;display:block;margin-top:4px;">${lastError}</small>`;
+            loadingMsg.textContent = `خطا در پاسخگویی API: ${lastError}`;
           } finally {
             window.__valhallaState.thinking = false;
             window.__valhallaNotifyState?.('thinking', false);
@@ -2452,557 +2491,207 @@
       })();
     </script>
 
-    <!-- موتور رندر Three.js نگهبان سه‌بعدی والهالا (نسخه اصلی با رهگیری سر و مودال) -->
+    <script>
+      (() => {
+        const clock = document.getElementById('site-clock');
+        const date = document.getElementById('site-date');
+        const weather = document.getElementById('site-weather');
+        const renderTime = () => {
+          const now = new Date();
+          clock.dateTime = now.toISOString();
+          clock.textContent = new Intl.DateTimeFormat('fa-IR', { hour:'2-digit', minute:'2-digit' }).format(now);
+          date.textContent = new Intl.DateTimeFormat('fa-IR', { weekday:'long', day:'numeric', month:'long' }).format(now);
+        };
+        renderTime();
+        setInterval(renderTime, 30000);
+        const labels = {0:'صاف',1:'عمدتاً صاف',2:'نیمه‌ابری',3:'ابری',45:'مه‌آلود',48:'مه یخ‌زده',51:'نم‌نم باران',61:'بارانی',63:'باران متوسط',65:'باران شدید',71:'برف',80:'رگبار',95:'رعدوبرق'};
+        weather?.addEventListener('click', () => {
+          if (!navigator.geolocation) { weather.textContent = 'مکان‌یابی در دسترس نیست'; return; }
+          weather.disabled = true;
+          weather.textContent = 'در حال دریافت…';
+          navigator.geolocation.getCurrentPosition(async ({coords}) => {
+            try {
+              const url = `https://api.open-meteo.com/v1/forecast?latitude=${coords.latitude}&longitude=${coords.longitude}&current=temperature_2m,weather_code&timezone=auto`;
+              const response = await fetch(url);
+              if (!response.ok) throw new Error('Weather request failed');
+              const {current} = await response.json();
+              const temp = new Intl.NumberFormat('fa-IR', {maximumFractionDigits:0}).format(current.temperature_2m);
+              weather.textContent = `${labels[current.weather_code] || 'آب‌وهوا'} · ${temp}°`;
+              weather.title = 'آب‌وهوای محلی بر پایه مکان دستگاه';
+            } catch { weather.textContent = 'آب‌وهوا در دسترس نیست'; }
+            finally { weather.disabled = false; }
+          }, () => { weather.textContent = 'اجازهٔ مکان‌یابی لازم است'; weather.disabled = false; }, {timeout:10000, maximumAge:600000});
+        });
+      })();
+    </script>
+
+    <!-- نمایشگر سه‌بعدی دستیار؛ کلیپ‌های انیمیشن داخل GLB به‌صورت خودکار پخش می‌شوند -->
     <script type="module">
       import * as THREE from 'https://esm.sh/three@0.160.0';
       import { GLTFLoader } from 'https://esm.sh/three@0.160.0/examples/jsm/loaders/GLTFLoader.js';
       import { OrbitControls } from 'https://esm.sh/three@0.160.0/examples/jsm/controls/OrbitControls.js';
       import { RoomEnvironment } from 'https://esm.sh/three@0.160.0/examples/jsm/environments/RoomEnvironment.js';
 
-      let ValhallaAnimationController = null;
-      try {
-        const animMod = await import('./valhalla-animations.js');
-        ValhallaAnimationController = animMod.ValhallaAnimationController;
-      } catch (err) {
-        console.warn('valhalla-animations.js load failed, running basic 3D mode:', err);
-      }
-
+      const widget = document.querySelector('.valhalla-widget-container');
       const canvasBox = document.getElementById('valhalla-canvas-box');
       const miniHint = document.getElementById('mini-hint');
-      const zoomInBtn = document.getElementById('v3d-zoom-in');
-      const zoomOutBtn = document.getElementById('v3d-zoom-out');
-      const resetBtn = document.getElementById('v3d-reset');
-      const trackToggleBtn = document.getElementById('v3d-track-toggle');
-      const expandBtn = document.getElementById('v3d-expand');
-
       const modal = document.getElementById('valhalla-3d-modal');
-      const modalCanvasBox = document.getElementById('valhalla-modal-canvas');
-      const modalCloseBtn = document.getElementById('v3d-modal-close');
-      const modalResetBtn = document.getElementById('v3d-modal-reset');
-
-      function detectSoftwareGl() {
-        try {
-          const probe = document.createElement('canvas');
-          const gl = probe.getContext('webgl2') || probe.getContext('webgl');
-          if (!gl) return true;
-          const ext = gl.getExtension('WEBGL_debug_renderer_info');
-          const gpu = String(gl.getParameter(ext ? ext.UNMASKED_RENDERER_WEBGL : gl.RENDERER) || '');
-          gl.getExtension('WEBGL_lose_context')?.loseContext();
-          return /SwiftShader|llvmpipe|softpipe|Software|Basic Render/i.test(gpu);
-        } catch {
-          return true;
-        }
-      }
-
-      function computeBakedHeadYawCorrection(headNode) {
-        if (!headNode) return 0;
-        headNode.updateMatrixWorld(true);
-        const pairs = [
-          ['TempleArmorPlateLeft', 'TempleArmorPlateRight'],
-          ['BrowWingPlateLeft', 'BrowWingPlateRight'],
-          ['HoodRimLeft', 'HoodRimRight'],
-          ['CrimsonEyeRight', 'CrimsonEyeLeft'],
-        ];
-        const box = new THREE.Box3();
-        const cA = new THREE.Vector3();
-        const cB = new THREE.Vector3();
-        let sumAngle = 0;
-        let count = 0;
-        for (const [nameA, nameB] of pairs) {
-          const a = headNode.getObjectByName(nameA);
-          const b = headNode.getObjectByName(nameB);
-          if (!a || !b) continue;
-          box.setFromObject(a).getCenter(cA);
-          box.setFromObject(b).getCenter(cB);
-          const left = cA.x <= cB.x ? cA : cB;
-          const right = cA.x <= cB.x ? cB : cA;
-          const dx = right.x - left.x;
-          const dz = right.z - left.z;
-          if (dx > 0.05) {
-            sumAngle += Math.atan2(dz, dx);
-            count++;
-          }
-        }
-        return count > 0 ? sumAngle / count : 0;
-      }
-
-      const isSoftwareGl = detectSoftwareGl();
-      let headTrackingEnabled = true;
-
-      function createFallbackAnimController() {
-        return {
-          rig: null,
-          init() {},
-          setPriorityState() {},
-          isControllingRoot: () => false,
-          needsContinuousRender: () => false,
-          getHeadTrackingWeight: () => 1,
-          update() {},
-          destroy() {},
-        };
-      }
-
-      function createValhallaViewer(container, options = { minDist: 0.9, maxDist: 6.0, fov: 36 }) {
-        const w = Math.max(container.clientWidth, 160);
-        const h = Math.max(container.clientHeight, 180);
-
-        const scene = new THREE.Scene();
-        const camera = new THREE.PerspectiveCamera(options.fov, w / h, 0.08, 100);
-        camera.position.set(0.05, 0.24, 3.45);
-
-        const renderer = new THREE.WebGLRenderer({ alpha: true, antialias: !isSoftwareGl });
-        renderer.setSize(w, h);
-        renderer.setPixelRatio(isSoftwareGl ? 1 : Math.min(window.devicePixelRatio, 2));
-        renderer.outputColorSpace = THREE.SRGBColorSpace;
-        renderer.toneMapping = THREE.ACESFilmicToneMapping;
-        renderer.toneMappingExposure = 1.25;
-        container.appendChild(renderer.domElement);
-
-        try {
-          const pmremGenerator = new THREE.PMREMGenerator(renderer);
-          const roomEnvironment = new RoomEnvironment();
-          scene.environment = pmremGenerator.fromScene(roomEnvironment, 0.04).texture;
-          roomEnvironment.dispose();
-          pmremGenerator.dispose();
-        } catch (envErr) {
-          console.warn('Environment map fallback:', envErr);
-        }
-
-        scene.add(new THREE.HemisphereLight(0xfdfefe, 0x161a1b, 1.25));
-        const keyLight = new THREE.DirectionalLight(0xfdfefe, 2.4);
-        keyLight.position.set(2.5, 4.2, 4.5);
-        scene.add(keyLight);
-
-        const cyanLight = new THREE.DirectionalLight(0x16d0ba, 1.5);
-        cyanLight.position.set(-3.5, 1.5, 3.0);
-        scene.add(cyanLight);
-
-        const rimLight = new THREE.DirectionalLight(0x16d0ba, 1.85);
-        rimLight.position.set(-2, 3, -4);
-        scene.add(rimLight);
-
-        const controls = new OrbitControls(camera, renderer.domElement);
-        controls.enableRotate = true;
-        controls.enableZoom = true;
-        controls.enablePan = Boolean(options.enablePan);
-        controls.enableDamping = !isSoftwareGl;
-        controls.dampingFactor = 0.07;
-        controls.minDistance = options.minDist;
-        controls.maxDistance = options.maxDist;
-        controls.minPolarAngle = 0.15;
-        controls.maxPolarAngle = Math.PI * 0.65;
-        controls.target.set(0.05, 0.05, 0);
-        controls.update();
-
-        const modelGroup = new THREE.Group();
-        scene.add(modelGroup);
-
-        const animController = ValhallaAnimationController
-          ? new ValhallaAnimationController({
-              minIntervalMs: 12000,
-              maxIntervalMs: 25000,
-              isSoftwareGl,
-              enableAutoRandom: options.enableAutoRandom !== false,
-            })
-          : createFallbackAnimController();
-
-        controls.addEventListener('start', () => animController.setPriorityState('orbiting', true));
-        controls.addEventListener('end', () => animController.setPriorityState('orbiting', false));
-
-        let neckGroup = null;
-        let headGroup = null;
-        const neckRestEuler = new THREE.Euler(0, 0, 0, 'YXZ');
-        const headRestEuler = new THREE.Euler(0, 0, 0, 'YXZ');
-        let targetYaw = 0;
-        let targetPitch = 0;
-        let curYaw = 0;
-        let curPitch = 0;
-
-        const POINTER_IDLE_MS = 7000;
-        let lastPointerX = null;
-        let lastPointerY = null;
-        let lastPointerMoveAt = performance.now();
-        let isPointerIdle = true;
-        let pointerIdleTimer = 0;
-
-        const loader = new GLTFLoader();
-        loader.load(
-          './valhalla-bot.glb',
-          (gltf) => {
-            const model = gltf.scene;
-            const box = new THREE.Box3().setFromObject(model);
-            const size = box.getSize(new THREE.Vector3());
-            const center = box.getCenter(new THREE.Vector3());
-            const maxDim = Math.max(size.x, size.y, size.z);
-            if (maxDim > 0) {
-              const scale = 1.94 / maxDim;
-              model.scale.setScalar(scale);
-              model.position.sub(center.multiplyScalar(scale));
-            }
-            model.traverse((obj) => {
-              if (!obj.isMesh || !obj.material) return;
-              const mats = Array.isArray(obj.material) ? obj.material : [obj.material];
-              mats.forEach((m) => {
-                if (m.isMeshStandardMaterial || m.isMeshPhysicalMaterial) {
-                  m.envMapIntensity = 1.25;
-                  m.needsUpdate = true;
-                }
-              });
-            });
-
-            modelGroup.add(model);
-            model.updateMatrixWorld(true);
-
-            neckGroup = model.getObjectByName('NeckGroup') || null;
-            headGroup = model.getObjectByName('HeadGroup') || null;
-
-            const bakedYawCorr = computeBakedHeadYawCorrection(headGroup);
-            if (Math.abs(bakedYawCorr) > 0.01) {
-              const neckRatio = neckGroup ? 0.26 : 0;
-              if (neckGroup) {
-                neckGroup.rotation.order = 'YXZ';
-                neckGroup.rotation.y += bakedYawCorr * neckRatio;
-              }
-              if (headGroup) {
-                headGroup.rotation.order = 'YXZ';
-                headGroup.rotation.y += bakedYawCorr * (1 - neckRatio);
-              }
-              model.updateMatrixWorld(true);
-            }
-
-            if (neckGroup) neckRestEuler.setFromQuaternion(neckGroup.quaternion, 'YXZ');
-            if (headGroup) headRestEuler.setFromQuaternion(headGroup.quaternion, 'YXZ');
-
-            try {
-              animController.init(model, gltf, {
-                camera,
-                modelGroup,
-                neckGroup,
-                headGroup,
-                requestRender,
-              });
-              options.onRigReady?.(animController);
-            } catch (rigErr) {
-              console.error('Animation rig init failed:', rigErr);
-            }
-            requestRender();
-          },
-          undefined,
-          (error) => {
-            console.error('GLB Load Error:', error);
-            if (miniHint) miniHint.textContent = 'چت با والهالا 💬';
-          }
-        );
-
-        const _headWorld = new THREE.Vector3();
-        let lastTime = performance.now();
-        let active = true;
-        let renderBusy = false;
-        let renderDirty = false;
-        let frameId = 0;
-
-        function stepFrame() {
-          const now = performance.now();
-          const dt = Math.min((now - lastTime) / 1000, 0.06);
-          lastTime = now;
-
-          controls.update();
-
-          const isThinking = Boolean(window.__valhallaState?.thinking);
-          if (isThinking) {
-            modelGroup.rotation.y += dt * 3.5;
-          } else if (!animController.isControllingRoot()) {
-            const shortestY = Math.atan2(
-              Math.sin(modelGroup.rotation.y),
-              Math.cos(modelGroup.rotation.y)
-            );
-            modelGroup.rotation.y += (0 - shortestY) * Math.min(1, dt * 6);
-            if (Math.abs(shortestY) < 0.002) modelGroup.rotation.y = 0;
-          }
-
-          if (headGroup) {
-            if (!isPointerIdle && now - lastPointerMoveAt >= POINTER_IDLE_MS) {
-              isPointerIdle = true;
-              targetYaw = 0;
-              targetPitch = 0;
-            }
-            const trackW = animController.getHeadTrackingWeight();
-            const desiredY = headTrackingEnabled && !isPointerIdle ? targetYaw * trackW : 0;
-            const desiredX = headTrackingEnabled && !isPointerIdle ? targetPitch * trackW : 0;
-            const factor = 1 - Math.exp(-(isPointerIdle ? 6 : 16) * dt);
-            curYaw += (desiredY - curYaw) * factor;
-            curPitch += (desiredX - curPitch) * factor;
-
-            const neckRatio = neckGroup ? 0.26 : 0;
-            if (neckGroup) {
-              neckGroup.rotation.order = 'YXZ';
-              neckGroup.rotation.x = neckRestEuler.x + curPitch * neckRatio;
-              neckGroup.rotation.y = neckRestEuler.y + curYaw * neckRatio;
-              neckGroup.rotation.z = neckRestEuler.z;
-            }
-            headGroup.rotation.order = 'YXZ';
-            headGroup.rotation.x = headRestEuler.x + curPitch * (1 - neckRatio);
-            headGroup.rotation.y = headRestEuler.y + curYaw * (1 - neckRatio);
-            headGroup.rotation.z = headRestEuler.z;
-          }
-
-          animController.update(dt);
-        }
-
-        function requestRender() {
-          if (!active) return;
-          if (!isSoftwareGl) return;
-          if (renderBusy) {
-            renderDirty = true;
-            return;
-          }
-          renderBusy = true;
-          frameId = requestAnimationFrame(() => {
-            if (!active) return;
-            renderDirty = false;
-            stepFrame();
-            renderer.render(scene, camera);
-            const trackW = animController.getHeadTrackingWeight();
-            const desiredY = headTrackingEnabled && !isPointerIdle ? targetYaw * trackW : 0;
-            const desiredX = headTrackingEnabled && !isPointerIdle ? targetPitch * trackW : 0;
-            const headStillEasing =
-              Math.abs(desiredY - curYaw) > 0.002 || Math.abs(desiredX - curPitch) > 0.002;
-            setTimeout(() => {
-              renderBusy = false;
-              if (renderDirty || animController.needsContinuousRender() || headStillEasing) requestRender();
-            }, 40);
-          });
-        }
-
-        if (!isSoftwareGl) {
-          const loop = () => {
-            if (!active) return;
-            stepFrame();
-            renderer.render(scene, camera);
-            frameId = requestAnimationFrame(loop);
-          };
-          frameId = requestAnimationFrame(loop);
-        } else {
-          controls.addEventListener('change', requestRender);
-          requestRender();
-        }
-
-        function updatePointer(clientX, clientY) {
-          if (!headTrackingEnabled) return;
-          if (
-            lastPointerX !== null &&
-            lastPointerY !== null &&
-            Math.hypot(clientX - lastPointerX, clientY - lastPointerY) < 1
-          ) {
-            return;
-          }
-          lastPointerX = clientX;
-          lastPointerY = clientY;
-          lastPointerMoveAt = performance.now();
-          isPointerIdle = false;
-          clearTimeout(pointerIdleTimer);
-          pointerIdleTimer = setTimeout(() => {
-            isPointerIdle = true;
-            targetYaw = 0;
-            targetPitch = 0;
-            requestRender();
-          }, POINTER_IDLE_MS);
-
-          const rect = renderer.domElement.getBoundingClientRect();
-          if (rect.width <= 0 || rect.height <= 0) return;
-
-          if (headGroup) {
-            headGroup.getWorldPosition(_headWorld);
-            _headWorld.project(camera);
-          } else {
-            _headWorld.set(0, 0.35, 0);
-          }
-
-          const anchorX = rect.left + ((_headWorld.x + 1) * 0.5) * rect.width;
-          const anchorY = rect.top + ((-_headWorld.y + 1) * 0.5) * rect.height;
-
-          const halfW = Math.max(120, window.innerWidth * 0.26);
-          const halfH = Math.max(120, window.innerHeight * 0.26);
-          const nx = Math.max(-1, Math.min(1, (clientX - anchorX) / halfW));
-          const ny = Math.max(-1, Math.min(1, (clientY - anchorY) / halfH));
-
-          targetYaw = nx * 0.90;
-          targetPitch = ny * 0.58;
-          requestRender();
-        }
-
-        function resetPointer() {
-          clearTimeout(pointerIdleTimer);
-          lastPointerX = null;
-          lastPointerY = null;
-          isPointerIdle = true;
-          targetYaw = 0;
-          targetPitch = 0;
-          requestRender();
-        }
-
-        function zoomBy(factor) {
-          const dir = camera.position.clone().sub(controls.target);
-          const nextDist = Math.max(
-            controls.minDistance,
-            Math.min(controls.maxDistance, dir.length() * factor)
-          );
-          dir.normalize().multiplyScalar(nextDist);
-          camera.position.copy(controls.target).add(dir);
-          controls.update();
-          requestRender();
-        }
-
-        function resetView() {
-          camera.position.set(0.05, 0.24, 3.45);
-          controls.target.set(0.05, 0.05, 0);
-          controls.update();
-          requestRender();
-        }
-
-        function resize() {
-          const nw = Math.max(container.clientWidth, 160);
-          const nh = Math.max(container.clientHeight, 180);
-          camera.aspect = nw / nh;
-          camera.updateProjectionMatrix();
-          renderer.setSize(nw, nh);
-          requestRender();
-        }
-
-        function destroy() {
-          active = false;
-          clearTimeout(pointerIdleTimer);
-          cancelAnimationFrame(frameId);
-          animController.destroy();
-          controls.dispose();
-          renderer.dispose();
-          renderer.domElement.remove();
-        }
-
-        return { animController, updatePointer, resetPointer, zoomBy, resetView, resize, destroy, requestRender };
-      }
-
+      const modalCanvas = document.getElementById('valhalla-modal-canvas');
+      const closeModal = document.getElementById('v3d-modal-close');
       let widgetViewer = null;
       let modalViewer = null;
 
-      try {
-        widgetViewer = createValhallaViewer(canvasBox, {
-          minDist: 1.05,
-          maxDist: 5.5,
-          fov: 36,
-          enablePan: false,
-          enableAutoRandom: true,
-          onRigReady(ctrl) {
-            window.__VALHALLA_RIG__ = ctrl.rig;
-            window.__VALHALLA_ANIM__ = ctrl;
-          },
+      function createViewer(container, fov = 36) {
+        const scene = new THREE.Scene();
+        const camera = new THREE.PerspectiveCamera(fov, 1, 0.01, 100);
+        const renderer = new THREE.WebGLRenderer({ alpha: true, antialias: true, powerPreference: 'low-power' });
+        renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 1.5));
+        renderer.outputColorSpace = THREE.SRGBColorSpace;
+        renderer.toneMapping = THREE.ACESFilmicToneMapping;
+        renderer.toneMappingExposure = 1.2;
+        container.appendChild(renderer.domElement);
+        const hemi = new THREE.HemisphereLight(0xfdfefe, 0x161a1b, 1.25);
+        const key = new THREE.DirectionalLight(0xfdfefe, 2.4);
+        key.position.set(2.5, 4.2, 4.5);
+        scene.add(hemi, key);
+        const cyan = new THREE.DirectionalLight(0x16d0ba, 1.4);
+        cyan.position.set(-3.5, 1.5, 3);
+        scene.add(cyan);
+        try {
+          const pmrem = new THREE.PMREMGenerator(renderer);
+          const env = new RoomEnvironment();
+          scene.environment = pmrem.fromScene(env, 0.04).texture;
+          env.dispose();
+          pmrem.dispose();
+        } catch (error) { console.warn('Environment map unavailable:', error); }
+
+        const controls = new OrbitControls(camera, renderer.domElement);
+        controls.enableDamping = true;
+        controls.dampingFactor = 0.075;
+        controls.enablePan = false;
+        controls.minPolarAngle = 0.12;
+        controls.maxPolarAngle = Math.PI * 0.88;
+        controls.target.set(0, 0, 0);
+        let mixer = null;
+        let animationFrame = 0;
+        let active = true;
+        let hasMotion = false;
+        const render = () => {
+          if (!active || animationFrame) return;
+          animationFrame = requestAnimationFrame((time) => {
+            animationFrame = 0;
+            controls.update();
+            if (mixer && hasMotion) mixer.update(Math.min(0.05, render.lastTime ? (time-render.lastTime)/1000 : 0));
+            render.lastTime = time;
+            renderer.render(scene, camera);
+            if (hasMotion && active) render();
+          });
+        };
+        controls.addEventListener('change', render);
+        const resize = () => {
+          const width = Math.max(container.clientWidth, 1);
+          const height = Math.max(container.clientHeight, 1);
+          camera.aspect = width / height;
+          camera.updateProjectionMatrix();
+          renderer.setSize(width, height, false);
+          if (camera.userData.modelRadius) fitModel(camera.userData.modelRadius);
+          render();
+        };
+        const fitModel = (radius) => {
+          const vertical = THREE.MathUtils.degToRad(camera.fov);
+          const horizontal = 2 * Math.atan(Math.tan(vertical / 2) * camera.aspect);
+          const fitAngle = Math.min(vertical, horizontal);
+          const distance = Math.max(0.85, radius / Math.sin(fitAngle / 2) * 1.24);
+          camera.position.set(0, radius * 0.08, distance);
+          controls.target.set(0, 0, 0);
+          controls.minDistance = distance * 0.72;
+          controls.maxDistance = distance * 2.5;
+          controls.update();
+          camera.userData.modelRadius = radius;
+        };
+        setTimeout(() => {
+        new GLTFLoader().load('./valhalla-bot.glb', (gltf) => {
+          if (!active) return;
+          const model = gltf.scene;
+          const bounds = new THREE.Box3().setFromObject(model);
+          const size = bounds.getSize(new THREE.Vector3());
+          const center = bounds.getCenter(new THREE.Vector3());
+          const maxDim = Math.max(size.x, size.y, size.z) || 1;
+          const scale = 1 / maxDim;
+          model.scale.setScalar(scale);
+          model.position.sub(center.multiplyScalar(scale));
+          model.traverse((node) => {
+            if (!node.isMesh || !node.material) return;
+            for (const material of (Array.isArray(node.material) ? node.material : [node.material])) {
+              if (material.isMeshStandardMaterial || material.isMeshPhysicalMaterial) {
+                material.envMapIntensity = 1.2;
+              }
+            }
+          });
+          scene.add(model);
+          const fittedBounds = new THREE.Box3().setFromObject(model);
+          fitModel(fittedBounds.getBoundingSphere(new THREE.Sphere()).radius);
+          if (gltf.animations?.length) {
+            mixer = new THREE.AnimationMixer(model);
+            gltf.animations.forEach((clip) => mixer.clipAction(clip).play());
+            hasMotion = true;
+          }
+          render();
+        }, undefined, (error) => {
+          console.error('Valhalla model load failed:', error);
+          if (miniHint) miniHint.textContent = 'چت با والهالا 💬';
         });
-      } catch (viewerErr) {
-        console.error('3D Viewer init error:', viewerErr);
-        if (miniHint) miniHint.textContent = 'چت با والهالا 💬';
+        }, 900);
+        resize();
+        return {
+          resize,
+          destroy() {
+            active = false;
+            cancelAnimationFrame(animationFrame);
+            mixer?.stopAllAction();
+            controls.dispose();
+            renderer.dispose();
+            renderer.domElement.remove();
+          }
+        };
       }
 
-      window.__valhallaNotifyState = (flag, val) => {
-        widgetViewer?.animController?.setPriorityState(flag, val);
-        modalViewer?.animController?.setPriorityState(flag, val);
-      };
-
-      window.addEventListener(
-        'pointermove',
-        (e) => {
-          widgetViewer?.updatePointer(e.clientX, e.clientY);
-          modalViewer?.updatePointer(e.clientX, e.clientY);
-        },
-        { passive: true }
-      );
-
-      document.addEventListener('mouseleave', () => {
-        widgetViewer?.resetPointer();
-        modalViewer?.resetPointer();
-      });
-
-      window.addEventListener('blur', () => {
-        widgetViewer?.resetPointer();
-        modalViewer?.resetPointer();
-      });
-
-      window.addEventListener('resize', () => {
-        widgetViewer?.resize();
-        modalViewer?.resize();
-      });
-
-      let downPos = null;
-      canvasBox?.addEventListener('pointerdown', (e) => {
-        downPos = { x: e.clientX, y: e.clientY };
-      });
-      canvasBox?.addEventListener('pointerup', (e) => {
-        if (!downPos) return;
-        const dist = Math.hypot(e.clientX - downPos.x, e.clientY - downPos.y);
-        downPos = null;
-        if (dist <= 6) window.__valhallaToggleChat?.();
-      });
-
-      zoomInBtn?.addEventListener('click', (e) => {
-        e.stopPropagation();
-        widgetViewer?.zoomBy(0.8);
-      });
-      zoomOutBtn?.addEventListener('click', (e) => {
-        e.stopPropagation();
-        widgetViewer?.zoomBy(1.25);
-      });
-      resetBtn?.addEventListener('click', (e) => {
-        e.stopPropagation();
-        widgetViewer?.resetView();
-      });
-      trackToggleBtn?.addEventListener('click', (e) => {
-        e.stopPropagation();
-        headTrackingEnabled = !headTrackingEnabled;
-        trackToggleBtn.classList.toggle('is-active', headTrackingEnabled);
-        trackToggleBtn.setAttribute('aria-pressed', String(headTrackingEnabled));
-        widgetViewer?.requestRender();
-        modalViewer?.requestRender();
-      });
-
-      expandBtn?.addEventListener('click', (e) => {
-        e.stopPropagation();
-        widgetViewer?.animController?.setPriorityState('modalOpen', true);
+      try { widgetViewer = createViewer(canvasBox); }
+      catch (error) { console.error('3D viewer unavailable:', error); }
+      document.getElementById('v3d-expand')?.addEventListener('click', () => {
         modal.hidden = false;
         requestAnimationFrame(() => {
-          if (!modalViewer) {
-            modalViewer = createValhallaViewer(modalCanvasBox, {
-              minDist: 0.75,
-              maxDist: 7.0,
-              fov: 35,
-              enablePan: true,
-              enableAutoRandom: true,
-              onRigReady(ctrl) {
-                window.__VALHALLA_RIG__ = ctrl.rig;
-                window.__VALHALLA_ANIM__ = ctrl;
-              },
-            });
-          } else {
-            modalViewer.resize();
-          }
+          if (!modalViewer) modalViewer = createViewer(modalCanvas, 35);
+          else modalViewer.resize();
         });
       });
-
-      modalCloseBtn?.addEventListener('click', () => {
+      const hideModal = () => {
         modal.hidden = true;
-        if (modalViewer) {
-          modalViewer.destroy();
-          modalViewer = null;
-        }
-        window.__VALHALLA_RIG__ = widgetViewer?.animController?.rig || null;
-        window.__VALHALLA_ANIM__ = widgetViewer?.animController || null;
-        widgetViewer?.animController?.setPriorityState('modalOpen', false);
+        modalViewer?.destroy();
+        modalViewer = null;
+      };
+      closeModal?.addEventListener('click', hideModal);
+      modal?.addEventListener('click', (event) => { if (event.target === modal) hideModal(); });
+      document.getElementById('valhalla-hide')?.addEventListener('click', () => {
+        widget.classList.add('is-hidden');
+        document.getElementById('valhalla-hide')?.setAttribute('aria-expanded', 'false');
+        document.getElementById('valhalla-show')?.setAttribute('aria-expanded', 'true');
+        document.getElementById('valhalla-show')?.focus();
       });
-
-      modalResetBtn?.addEventListener('click', () => {
-        modalViewer?.resetView();
+      document.getElementById('valhalla-show')?.addEventListener('click', () => {
+        widget.classList.remove('is-hidden');
+        document.getElementById('valhalla-hide')?.setAttribute('aria-expanded', 'true');
+        document.getElementById('valhalla-show')?.setAttribute('aria-expanded', 'false');
+        document.getElementById('mini-hint')?.focus();
       });
-
-      modal?.addEventListener('click', (e) => {
-        if (e.target === modal) modalCloseBtn?.click();
+      window.addEventListener('resize', () => { widgetViewer?.resize(); modalViewer?.resize(); }, { passive: true });
+      let pointerStart = null;
+      canvasBox?.addEventListener('pointerdown', (event) => { pointerStart = { x:event.clientX, y:event.clientY }; });
+      canvasBox?.addEventListener('pointerup', (event) => {
+        if (!pointerStart) return;
+        const moved = Math.hypot(event.clientX-pointerStart.x, event.clientY-pointerStart.y);
+        pointerStart = null;
+        if (moved < 6) window.__valhallaToggleChat?.();
       });
     </script>
   </body>
