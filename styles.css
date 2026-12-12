@@ -6847,6 +6847,115 @@ html[data-theme="light"] .podcast-shell .podcast-player-frame { background: tran
   .podcast-bar-meta { font-size: .68rem; }
 }
 
+/* Daily Motivation — quiet liquid glass, readable in both color themes. */
+.daily-motivation-section { position: relative; overflow: hidden; }
+.daily-motivation-card {
+  --daily-edge: rgba(93, 232, 215, .28);
+  --daily-surface: rgba(15, 25, 31, .60);
+  position: relative;
+  isolation: isolate;
+  width: min(100%, 980px);
+  min-height: 370px;
+  margin-inline: auto;
+  padding: clamp(22px, 4vw, 42px);
+  overflow: hidden;
+  border: 1px solid var(--daily-edge);
+  border-radius: 28px;
+  background:
+    radial-gradient(ellipse at 12% 0%, rgba(22, 208, 186, .12), transparent 43%),
+    radial-gradient(ellipse at 88% 100%, rgba(72, 117, 255, .10), transparent 38%),
+    linear-gradient(145deg, rgba(255,255,255,.075), var(--daily-surface) 52%, rgba(12,20,25,.50));
+  box-shadow: 0 25px 70px rgba(0,0,0,.24), inset 0 1px 0 rgba(255,255,255,.16), 0 0 38px rgba(22,208,186,.06);
+  -webkit-backdrop-filter: blur(28px) saturate(150%);
+  backdrop-filter: blur(28px) saturate(150%);
+}
+.daily-motivation-card::before {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  content: "";
+  opacity: .55;
+  background: linear-gradient(118deg, rgba(255,255,255,.10), transparent 24%, transparent 78%, rgba(22,208,186,.08));
+  pointer-events: none;
+}
+.daily-motivation-title-en { display: block; margin-top: 3px; color: var(--accent); font: 600 .52em/1.35 var(--font-en-heading); letter-spacing: .075em; }
+.daily-motivation-orbit {
+  position: absolute;
+  z-index: -1;
+  width: 360px;
+  aspect-ratio: 1;
+  top: -225px;
+  left: 50%;
+  border: 1px solid rgba(22,208,186,.12);
+  border-radius: 50%;
+  box-shadow: 0 0 0 30px rgba(22,208,186,.025), 0 0 0 70px rgba(22,208,186,.018), 0 0 80px rgba(22,208,186,.09);
+  transform: translateX(-50%);
+  pointer-events: none;
+}
+.daily-motivation-topline,
+.daily-motivation-actions,
+.daily-motivation-navigation,
+.daily-motivation-tools,
+.daily-motivation-kicker,
+.daily-motivation-sources { display: flex; align-items: center; }
+.daily-motivation-topline { justify-content: space-between; gap: 16px; }
+.daily-motivation-kicker { gap: 10px; color: var(--accent); font: 600 .70rem/1.4 var(--font-en-heading); letter-spacing: .14em; }
+.daily-motivation-spark { display: grid; width: 30px; height: 30px; place-items: center; border: 1px solid rgba(22,208,186,.38); border-radius: 10px; background: rgba(22,208,186,.09); box-shadow: 0 0 18px rgba(22,208,186,.14); font-size: 1rem; }
+.daily-motivation-date { color: var(--text-muted); font-size: .78rem; }
+.daily-motivation-reading { display: grid; justify-items: center; max-width: 760px; min-height: 190px; margin: 25px auto 22px; text-align: center; transition: opacity .16s ease, transform .16s ease; }
+.daily-motivation-reading.is-changing { opacity: .25; transform: translateY(5px); }
+.daily-motivation-index { padding: 4px 10px; border: 1px solid rgba(22,208,186,.22); border-radius: 999px; background: rgba(22,208,186,.075); color: var(--accent-bright); font: 600 .66rem/1.5 var(--font-en-heading); letter-spacing: .12em; }
+.daily-motivation-quote { align-self: center; max-width: 740px; margin: 17px 0 13px; color: var(--text); font: 500 clamp(1.18rem, 2.5vw, 2rem)/1.65 var(--font-en); letter-spacing: -.035em; text-wrap: balance; }
+.daily-motivation-quote.is-persian { font-family: var(--font-fa); font-size: clamp(1.12rem, 2.2vw, 1.75rem); letter-spacing: 0; }
+.daily-motivation-byline { color: var(--text-muted); font-size: .78rem; }
+.daily-motivation-actions { justify-content: space-between; gap: 18px; padding-top: 19px; border-top: 1px solid rgba(255,255,255,.10); }
+.daily-motivation-navigation { gap: 11px; }
+.daily-motivation-icon-btn,
+.daily-motivation-tool { display: inline-flex; align-items: center; justify-content: center; gap: 9px; min-height: 42px; border: 1px solid rgba(135,235,223,.23); color: var(--text-secondary); background: linear-gradient(145deg, rgba(255,255,255,.075), rgba(22,208,186,.045)); box-shadow: inset 0 1px 0 rgba(255,255,255,.08); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); cursor: pointer; transition: transform var(--transition), border-color var(--transition), color var(--transition), background var(--transition), box-shadow var(--transition); }
+.daily-motivation-icon-btn { width: 42px; border-radius: 13px; font: 400 1.6rem/1 var(--font-en); }
+.daily-motivation-tools { gap: 9px; }
+.daily-motivation-tool { min-height: 42px; padding: 0 13px; border-radius: 13px; font-size: .78rem; }
+.daily-motivation-tool svg { width: 18px; height: 18px; color: var(--accent); }
+.daily-motivation-tool b { font-weight: 600; }
+.daily-motivation-speak { border-color: rgba(22,208,186,.35); }
+.daily-motivation-speak[aria-pressed="true"] { color: var(--on-accent); border-color: transparent; background: linear-gradient(120deg, var(--accent), #7bf4dc); box-shadow: 0 0 24px rgba(22,208,186,.3); }
+.daily-motivation-speak[aria-pressed="true"] svg { color: currentColor; }
+.daily-motivation-icon-btn:hover,
+.daily-motivation-tool:hover { transform: translateY(-2px); border-color: rgba(22,208,186,.66); color: var(--accent-bright); box-shadow: 0 8px 22px rgba(0,0,0,.16), 0 0 20px rgba(22,208,186,.10); }
+.daily-motivation-progress { display: flex; align-items: center; gap: 7px; padding: 0 4px; }
+.daily-motivation-dot { width: 8px; height: 8px; padding: 0; border: 0; border-radius: 50%; background: rgba(255,255,255,.28); cursor: pointer; transition: width var(--transition), background var(--transition), box-shadow var(--transition); }
+.daily-motivation-dot.is-active { width: 24px; border-radius: 99px; background: var(--accent); box-shadow: 0 0 13px rgba(22,208,186,.6); }
+.daily-motivation-sources { justify-content: center; gap: 8px; flex-wrap: wrap; margin-top: 20px; color: var(--text-muted); font-size: .69rem; }
+.daily-motivation-sources a { color: var(--text-secondary); transition: color var(--transition); }
+.daily-motivation-sources a:hover { color: var(--accent); }
+.daily-motivation-sources i { color: var(--accent); font-style: normal; }
+html[data-theme="light"] .daily-motivation-card {
+  --daily-edge: rgba(10, 151, 137, .24);
+  --daily-surface: rgba(239, 249, 249, .70);
+  background:
+    radial-gradient(ellipse at 12% 0%, rgba(22,208,186,.16), transparent 43%),
+    radial-gradient(ellipse at 88% 100%, rgba(72,117,255,.08), transparent 38%),
+    linear-gradient(145deg, rgba(255,255,255,.86), var(--daily-surface) 52%, rgba(228,242,241,.64));
+  box-shadow: 0 22px 60px rgba(20,65,69,.11), inset 0 1px 0 rgba(255,255,255,.92), 0 0 34px rgba(22,208,186,.08);
+}
+html[data-theme="light"] .daily-motivation-actions { border-top-color: rgba(17,48,50,.12); }
+html[data-theme="light"] .daily-motivation-icon-btn,
+html[data-theme="light"] .daily-motivation-tool { color: #315052; border-color: rgba(10,151,137,.22); background: linear-gradient(145deg, rgba(255,255,255,.76), rgba(22,208,186,.08)); box-shadow: inset 0 1px 0 rgba(255,255,255,.9), 0 5px 17px rgba(24,75,78,.06); }
+html[data-theme="light"] .daily-motivation-speak[aria-pressed="true"] { color: #062a27; background: linear-gradient(120deg, #14c8b1, #6debd6); }
+html[data-theme="light"] .daily-motivation-dot { background: rgba(20,60,62,.22); }
+html[data-theme="light"] .daily-motivation-dot.is-active { background: #089987; }
+@media (max-width: 640px) {
+  .daily-motivation-card { min-height: 0; padding: 20px 16px; border-radius: 21px; }
+  .daily-motivation-topline { align-items: flex-start; }
+  .daily-motivation-kicker { font-size: .58rem; letter-spacing: .09em; }
+  .daily-motivation-reading { min-height: 200px; margin-block: 22px 18px; }
+  .daily-motivation-actions { align-items: stretch; flex-direction: column-reverse; }
+  .daily-motivation-navigation { justify-content: center; }
+  .daily-motivation-tools { justify-content: center; flex-wrap: wrap; }
+  .daily-motivation-tool { padding-inline: 10px; font-size: .72rem; }
+  .daily-motivation-sources { gap: 6px; font-size: .64rem; }
+}
+
 /* Home Forge showcase: translucent product glass with a Hyperion case visual. */
 .forge-home-section { position: relative; }
 .forge-portal-card {
