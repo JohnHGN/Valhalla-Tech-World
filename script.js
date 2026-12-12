@@ -3180,11 +3180,94 @@ function initForgeHomeWidget() {
   }
 }
 
+/* ---------- گالری خودکار تصاویر اسمبل Valhalla Forge ---------- */
+function initForgeBuildGallery() {
+  const stage = document.querySelector(".forge-visual-stage");
+  const mainImage = stage?.querySelector("[data-forge-gallery-image]");
+  const thumbnails = Array.from(stage?.querySelectorAll("[data-forge-slide-src]") || []);
+  if (!stage || !mainImage || !thumbnails.length) return;
+
+  const slides = [
+    { src: mainImage.getAttribute("src"), alt: mainImage.alt },
+    ...thumbnails.map((button) => ({ src: button.dataset.forgeSlideSrc, alt: button.dataset.forgeSlideAlt || "" })),
+  ];
+  let activeIndex = 0;
+  let timer = null;
+  let isVisible = false;
+  let isHovered = false;
+  let hasFocus = false;
+  const reduceMotion = window.matchMedia?.("(prefers-reduced-motion: reduce)")?.matches || false;
+
+  const stop = () => {
+    if (timer) window.clearTimeout(timer);
+    timer = null;
+  };
+
+  const show = (index) => {
+    activeIndex = (index + slides.length) % slides.length;
+    const slide = slides[activeIndex];
+    mainImage.classList.add("is-fading");
+    const preload = new Image();
+    preload.onload = () => {
+      mainImage.src = slide.src;
+      mainImage.alt = slide.alt;
+      requestAnimationFrame(() => mainImage.classList.remove("is-fading"));
+    };
+    preload.onerror = () => mainImage.classList.remove("is-fading");
+    preload.src = slide.src;
+
+    thumbnails.forEach((button, buttonIndex) => {
+      button.setAttribute("aria-pressed", String(activeIndex === buttonIndex + 1));
+    });
+  };
+
+  const schedule = () => {
+    stop();
+    if (reduceMotion || !isVisible || isHovered || hasFocus || document.hidden) return;
+    timer = window.setTimeout(() => {
+      show(activeIndex + 1);
+      schedule();
+    }, 4800);
+  };
+
+  thumbnails.forEach((button, index) => {
+    const preload = new Image();
+    preload.src = slides[index + 1].src;
+    button.addEventListener("click", () => {
+      show(index + 1);
+      schedule();
+    });
+  });
+
+  stage.addEventListener("mouseenter", () => { isHovered = true; stop(); });
+  stage.addEventListener("mouseleave", () => { isHovered = false; schedule(); });
+  stage.addEventListener("focusin", () => { hasFocus = true; stop(); });
+  stage.addEventListener("focusout", (event) => {
+    if (!stage.contains(event.relatedTarget)) {
+      hasFocus = false;
+      schedule();
+    }
+  });
+  document.addEventListener("visibilitychange", schedule);
+
+  if ("IntersectionObserver" in window) {
+    const observer = new IntersectionObserver(([entry]) => {
+      isVisible = entry.isIntersecting;
+      schedule();
+    }, { threshold: 0.15 });
+    observer.observe(stage);
+  } else {
+    isVisible = true;
+    schedule();
+  }
+}
+
 /* ---------- راه‌اندازی اولیه ---------- */
 function initValhallaApp() {
   initNightSkyCanvas();
   initHeroVideoReveal();
   initForgeHomeWidget();
+  initForgeBuildGallery();
   syncPodcastPlayerTheme();
   initArtbooksGallery();
   initValhallaPetShowcase();

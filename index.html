@@ -50,7 +50,7 @@
     <link rel="icon" href="assets/brand/favicon-light-512.png?v=20261129" type="image/png" media="(prefers-color-scheme: light)" />
     <link rel="apple-touch-icon" href="assets/brand/favicon-dark-512.png?v=20261129" />
     <script src="theme.js?v=20261209-thm-v27"></script>
-    <link rel="stylesheet" href="styles.css?v=20261212-forge-glass-v2" />
+    <link rel="stylesheet" href="styles.css?v=20261212-forge-glass-v3" />
     <link rel="stylesheet" href="news.css?v=20261209-thm-v27" />
     <link rel="stylesheet" href="bazaar.css?v=20261209-thm-v27" />
     <script src="assets/farsisaz/live-games.js?v=20261209-thm-v27" defer></script>
@@ -59,7 +59,7 @@
     <script src="assets/news/gaming-news.js?v=20261209-thm-v27" defer></script>
     <script src="assets/bazaar/catalog.js?v=20261209-thm-v27" defer></script>
     <script src="assets/forge/catalog.js?v=20261209-thm-v27" defer></script>
-    <script src="script.js?v=20261209-thm-v27" defer></script>
+    <script src="script.js?v=20261212-forge-motion-v1" defer></script>
     <script src="news.js?v=20261209-thm-v27" defer></script>
     <script src="bazaar.js?v=20261209-thm-v27" defer></script>
   </head>
@@ -1891,11 +1891,18 @@
                     height="553"
                     loading="lazy"
                     decoding="async"
+                    data-forge-gallery-image
                   />
-                  <div class="forge-build-detail-strip" aria-label="جزئیات تصویری سیستم">
-                    <img src="assets/forge/build-gallery/hyperion-assembled-rgb.jpeg" alt="نمای کامل‌تر سیستم اسمبل‌شدهٔ ROG" width="495" height="619" loading="lazy" decoding="async" />
-                    <img src="assets/forge/build-gallery/rog-cooling-detail.jpg" alt="نمای نزدیک خنک‌کنندهٔ مایع و نورپردازی فیروزه‌ای" width="570" height="760" loading="lazy" decoding="async" />
-                    <img src="assets/forge/build-gallery/rog-desktop-setup.jpeg" alt="سیستم اسمبل‌شده در کنار تجهیزات دسکتاپ" width="619" height="495" loading="lazy" decoding="async" />
+                  <div class="forge-build-detail-strip" role="group" aria-label="انتخاب نمای سیستم">
+                    <button class="forge-build-thumb" type="button" data-forge-slide-src="assets/forge/build-gallery/hyperion-assembled-rgb.jpeg" data-forge-slide-alt="نمای کامل‌تر سیستم اسمبل‌شدهٔ ROG" aria-label="نمای کامل کیس اسمبل‌شده" aria-pressed="false">
+                      <img src="assets/forge/build-gallery/hyperion-assembled-rgb.jpeg" alt="" width="495" height="619" loading="lazy" decoding="async" />
+                    </button>
+                    <button class="forge-build-thumb" type="button" data-forge-slide-src="assets/forge/build-gallery/rog-cooling-detail.jpg" data-forge-slide-alt="نمای نزدیک خنک‌کنندهٔ مایع و نورپردازی فیروزه‌ای" aria-label="نمای نزدیک خنک‌کننده و نورپردازی" aria-pressed="false">
+                      <img src="assets/forge/build-gallery/rog-cooling-detail.jpg" alt="" width="570" height="760" loading="lazy" decoding="async" />
+                    </button>
+                    <button class="forge-build-thumb" type="button" data-forge-slide-src="assets/forge/build-gallery/rog-desktop-setup.jpeg" data-forge-slide-alt="سیستم اسمبل‌شده در کنار تجهیزات دسکتاپ" aria-label="نمای سیستم و ستاپ دسکتاپ" aria-pressed="false">
+                      <img src="assets/forge/build-gallery/rog-desktop-setup.jpeg" alt="" width="619" height="495" loading="lazy" decoding="async" />
+                    </button>
                   </div>
                 </div>
               </figure>
