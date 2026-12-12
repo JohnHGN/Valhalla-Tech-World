@@ -42,7 +42,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Orbitron:wght@500;600;700;800&family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Inter:wght@400;500;600;700&family=Orbitron:wght@500;600;700;800&family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap"
       rel="stylesheet"
     />
     <link rel="icon" href="assets/brand/valhalla-icon-dark.svg?v=20261129" type="image/svg+xml" />
@@ -50,7 +50,7 @@
     <link rel="icon" href="assets/brand/favicon-light-512.png?v=20261129" type="image/png" media="(prefers-color-scheme: light)" />
     <link rel="apple-touch-icon" href="assets/brand/favicon-dark-512.png?v=20261129" />
     <script src="theme.js?v=20261209-thm-v27"></script>
-    <link rel="stylesheet" href="styles.css?v=20261212-daily-glass-v1" />
+    <link rel="stylesheet" href="styles.css?v=20261212-daily-glass-v2" />
     <link rel="stylesheet" href="news.css?v=20261209-thm-v27" />
     <link rel="stylesheet" href="bazaar.css?v=20261209-thm-v27" />
     <script src="assets/farsisaz/live-games.js?v=20261209-thm-v27" defer></script>
@@ -60,7 +60,7 @@
     <script src="assets/bazaar/catalog.js?v=20261209-thm-v27" defer></script>
     <script src="assets/forge/catalog.js?v=20261209-thm-v27" defer></script>
     <script src="script.js?v=20261212-podcast-glass-v1" defer></script>
-    <script src="daily-motivation.js?v=20261212-daily-v1" defer></script>
+    <script src="daily-motivation.js?v=20261212-daily-v2" defer></script>
     <script src="news.js?v=20261209-thm-v27" defer></script>
     <script src="bazaar.js?v=20261209-thm-v27" defer></script>
   </head>
@@ -1955,7 +1955,7 @@
           </div>
         </section>
 
-        <!-- بخش انگیزه روزانه: سه یادداشت دوزبانه با خوانش صوتی -->
+        <!-- بخش انگیزه روزانه: متن انگلیسی با معادل فارسی -->
         <section class="section daily-motivation-section" id="daily-motivation" aria-labelledby="daily-motivation-title">
           <div class="container">
             <div class="section-head reveal">
@@ -1977,23 +1977,15 @@
               <div class="daily-motivation-reading" id="daily-motivation-reading">
                 <span class="daily-motivation-index" id="daily-motivation-index" lang="en">01 / 03</span>
                 <blockquote class="daily-motivation-quote" id="daily-motivation-quote" lang="en" dir="ltr"></blockquote>
-                <p class="daily-motivation-byline" id="daily-motivation-byline">یادداشت روز والهالا</p>
+                <p class="daily-motivation-translation" id="daily-motivation-translation" lang="fa" dir="rtl"></p>
               </div>
 
               <div class="daily-motivation-actions">
                 <div class="daily-motivation-navigation" role="group" aria-label="جابه‌جایی بین متن‌های امروز">
                   <button class="daily-motivation-icon-btn" id="daily-motivation-prev" type="button" aria-label="متن قبلی">‹</button>
-                  <div class="daily-motivation-progress" id="daily-motivation-progress" aria-label="انتخاب متن روزانه"></div>
                   <button class="daily-motivation-icon-btn" id="daily-motivation-next" type="button" aria-label="متن بعدی">›</button>
                 </div>
                 <div class="daily-motivation-tools">
-                  <button class="daily-motivation-tool" id="daily-motivation-language" type="button" aria-label="تغییر زبان متن به فارسی">
-                    <span aria-hidden="true">文</span><b>فارسی</b>
-                  </button>
-                  <button class="daily-motivation-tool daily-motivation-speak" id="daily-motivation-speak" type="button" aria-pressed="false">
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4V5Z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/></svg>
-                    <b id="daily-motivation-speak-label">خوانش حماسی</b>
-                  </button>
                   <button class="daily-motivation-tool" id="daily-motivation-copy" type="button" aria-label="کپی متن انگیزشی">
                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M16 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h3"/></svg>
                     <b id="daily-motivation-copy-label">کپی متن</b>
