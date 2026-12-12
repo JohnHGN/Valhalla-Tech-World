@@ -50,7 +50,7 @@
     <link rel="icon" href="assets/brand/favicon-light-512.png?v=20261129" type="image/png" media="(prefers-color-scheme: light)" />
     <link rel="apple-touch-icon" href="assets/brand/favicon-dark-512.png?v=20261129" />
     <script src="theme.js?v=20261209-thm-v27"></script>
-    <link rel="stylesheet" href="styles.css?v=20261212-forge-glass-v3" />
+    <link rel="stylesheet" href="styles.css?v=20261212-forge-glass-v4" />
     <link rel="stylesheet" href="news.css?v=20261209-thm-v27" />
     <link rel="stylesheet" href="bazaar.css?v=20261209-thm-v27" />
     <script src="assets/farsisaz/live-games.js?v=20261209-thm-v27" defer></script>
@@ -1803,14 +1803,16 @@
           <div class="container">
             <article class="forge-portal-card reveal">
               <div class="forge-portal-brand-row">
-                <img
-                  class="forge-portal-brand-logo"
-                  src="assets/forge/logo/forge-logo-wide.png"
-                  alt="لوگوی Valhalla Forge"
-                  width="260"
-                  height="90"
-                  loading="lazy"
-                />
+                <div class="forge-brand-mark">
+                  <img
+                    class="forge-portal-brand-logo"
+                    src="assets/forge/logo/forge-logo-wide.png"
+                    alt="لوگوی Valhalla Forge"
+                    width="260"
+                    height="90"
+                    loading="lazy"
+                  />
+                </div>
               </div>
               <div class="forge-portal-content">
                 <div class="forge-portal-head">
@@ -1844,10 +1846,22 @@
                 </div>
 
                 <div class="forge-portal-features">
-                  <span class="forge-portal-chip">🖥️ نمای زندهٔ کیس + ARGB</span>
-                  <span class="forge-portal-chip">⚡ تحلیل 1080p / 1440p / 4K</span>
-                  <span class="forge-portal-chip">⚖️ مقایسهٔ کانفیگ A و B</span>
-                  <span class="forge-portal-chip">🎧 جانبی و ستاپ کامل</span>
+                  <span class="forge-portal-chip">
+                    <svg class="forge-tag-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 4.5h14v15H5zM8 7.5h8v8H8zM8 18h8M3 8v8M21 8v8"/><path d="M10 10h4v3h-4z"/></svg>
+                    <span>نمای زندهٔ کیس + ARGB</span>
+                  </span>
+                  <span class="forge-portal-chip">
+                    <svg class="forge-tag-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 18.5h16M6 15V9m4 6V5.5m4 9.5v-4m4 4V7"/><path d="m5 7 4-3 4 4 6-5"/><circle cx="5" cy="7" r="1"/><circle cx="19" cy="3" r="1"/></svg>
+                    <span>تحلیل 1080p / 1440p / 4K</span>
+                  </span>
+                  <span class="forge-portal-chip">
+                    <svg class="forge-tag-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 4v16M12 6 5 9m7-3 7 3M5 9l-3 7h6L5 9Zm14 0-3 7h6l-3-7ZM8 20h8"/><circle cx="12" cy="4" r="1.5"/></svg>
+                    <span>مقایسهٔ کانفیگ A و B</span>
+                  </span>
+                  <span class="forge-portal-chip">
+                    <svg class="forge-tag-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 13v-2a8 8 0 0 1 16 0v2M4 13h3v6H5a2 2 0 0 1-2-2v-2a2 2 0 0 1 1-2Zm16 0h-3v6h2a2 2 0 0 0 2-2v-2a2 2 0 0 0-1-2ZM17 19a5 5 0 0 1-5 3h-2"/></svg>
+                    <span>جانبی و ستاپ کامل</span>
+                  </span>
                 </div>
 
                 <div class="forge-portal-build-parts" aria-label="قطعات منتخب سیستم نمایشی">
@@ -1859,11 +1873,11 @@
                 </div>
 
                 <div class="forge-portal-presets" aria-label="شروع سریع اسمبل بر اساس کاربری">
-                  <a class="forge-portal-preset-link" href="forge.html?preset=gaming4k">🎮 گیمینگ 4K</a>
-                  <a class="forge-portal-preset-link" href="forge.html?preset=ai">🧠 هوش مصنوعی &amp; LLM</a>
-                  <a class="forge-portal-preset-link" href="forge.html?preset=render">🎬 رندر و تدوین</a>
-                  <a class="forge-portal-preset-link" href="forge.html?preset=engineering">📐 مهندسی و CAD</a>
-                  <a class="forge-portal-preset-link" href="forge.html?preset=balanced">⚡ اقتصادی هوشمند</a>
+                  <a class="forge-portal-preset-link" href="forge.html?preset=gaming4k"><svg class="forge-tag-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 8h10a4 4 0 0 1 3.8 2.8l1 3.3a2.5 2.5 0 0 1-4 2.7l-2.3-1.8h-7l-2.3 1.8a2.5 2.5 0 0 1-4-2.7l1-3.3A4 4 0 0 1 7 8Z"/><path d="M7.5 10.5v4m-2-2h4m7-1h.01m2 2h.01"/></svg><span>گیمینگ 4K</span></a>
+                  <a class="forge-portal-preset-link" href="forge.html?preset=ai"><svg class="forge-tag-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 4.5a4 4 0 0 0-7.1 2.6 3.7 3.7 0 0 0-.5 6.4A4 4 0 0 0 8 20h4V4.5Zm0 0a4 4 0 0 1 7.1 2.6 3.7 3.7 0 0 1 .5 6.4A4 4 0 0 1 16 20h-4V4.5Z"/><path d="M8 8v1m-2 4h2m8-6v2m3 3h-2m-7 4h2m4 1v-2"/><circle cx="8" cy="8" r=".8"/><circle cx="17" cy="8" r=".8"/></svg><span>هوش مصنوعی &amp; LLM</span></a>
+                  <a class="forge-portal-preset-link" href="forge.html?preset=render"><svg class="forge-tag-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 5h16v14H4zM4 9h16M8 5l-3 4m8-4-3 4m8-4-3 4"/><path d="m10 12 5 2.5-5 2.5v-5Z"/></svg><span>رندر و تدوین</span></a>
+                  <a class="forge-portal-preset-link" href="forge.html?preset=engineering"><svg class="forge-tag-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 19 18 5l2 2L6 21H4v-2Z"/><path d="m14 7 3 3m-6 0 2 2m-6 0 3 3m-6 0 2 2M5 4v5m-2.5-2.5h5"/></svg><span>مهندسی و CAD</span></a>
+                  <a class="forge-portal-preset-link" href="forge.html?preset=balanced"><svg class="forge-tag-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m13.5 2-8 11h5l-.5 9 8-12h-5l.5-8Z"/><path d="M3 5h3m12 14h3"/></svg><span>اقتصادی هوشمند</span></a>
                 </div>
 
                 <p class="forge-portal-note">
