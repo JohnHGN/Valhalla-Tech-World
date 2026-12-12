@@ -49,10 +49,7 @@
     const dateEl = document.getElementById("daily-motivation-date");
     const indexEl = document.getElementById("daily-motivation-index");
     const reading = document.getElementById("daily-motivation-reading");
-    const progress = document.getElementById("daily-motivation-progress");
-    const languageButton = document.getElementById("daily-motivation-language");
-    const speakButton = document.getElementById("daily-motivation-speak");
-    const speakLabel = document.getElementById("daily-motivation-speak-label");
+    const translation = document.getElementById("daily-motivation-translation");
     const copyButton = document.getElementById("daily-motivation-copy");
     const copyLabel = document.getElementById("daily-motivation-copy-label");
     const status = document.getElementById("daily-motivation-status");
@@ -60,9 +57,6 @@
     const firstIndex = ((day % 10) * 3 + NOTES.length) % NOTES.length;
     const todayNotes = [0, 1, 2].map((offset) => NOTES[(firstIndex + offset) % NOTES.length]);
     let activeIndex = 0;
-    let language = "en";
-    let isSpeaking = false;
-    let voices = [];
 
     try {
       dateEl.textContent = new Intl.DateTimeFormat("fa-IR", {
@@ -72,49 +66,17 @@
       dateEl.textContent = new Date().toLocaleDateString();
     }
 
-    const stopSpeech = () => {
-      if ("speechSynthesis" in window) window.speechSynthesis.cancel();
-      isSpeaking = false;
-      speakButton?.setAttribute("aria-pressed", "false");
-      if (speakLabel) speakLabel.textContent = "خوانش حماسی";
-    };
-
     const render = () => {
-      stopSpeech();
       const item = todayNotes[activeIndex];
-      const text = item[language];
       reading?.classList.add("is-changing");
       window.setTimeout(() => {
-        quote.textContent = text;
-        quote.lang = language === "fa" ? "fa" : "en";
-        quote.dir = language === "fa" ? "rtl" : "ltr";
+        quote.textContent = item.en;
+        translation.textContent = item.fa;
         reading?.classList.remove("is-changing");
       }, 110);
       indexEl.textContent = `${String(activeIndex + 1).padStart(2, "0")} / 03`;
-      languageButton.querySelector("b").textContent = language === "en" ? "فارسی" : "English";
-      languageButton.setAttribute("aria-label", language === "en" ? "تغییر زبان متن به فارسی" : "Switch text language to English");
-      if (language === "fa") {
-        quote.classList.add("is-persian");
-        if (speakLabel) speakLabel.textContent = "خوانش فارسی";
-      } else {
-        quote.classList.remove("is-persian");
-        if (speakLabel) speakLabel.textContent = "خوانش حماسی";
-      }
-      [...progress.children].forEach((dot, index) => {
-        dot.classList.toggle("is-active", index === activeIndex);
-        dot.setAttribute("aria-current", index === activeIndex ? "true" : "false");
-      });
       if (copyLabel) copyLabel.textContent = "کپی متن";
     };
-
-    [0, 1, 2].forEach((index) => {
-      const dot = document.createElement("button");
-      dot.type = "button";
-      dot.className = "daily-motivation-dot";
-      dot.setAttribute("aria-label", `نمایش متن ${index + 1}`);
-      dot.addEventListener("click", () => { activeIndex = index; render(); });
-      progress.append(dot);
-    });
 
     document.getElementById("daily-motivation-prev")?.addEventListener("click", () => {
       activeIndex = (activeIndex + todayNotes.length - 1) % todayNotes.length;
@@ -124,40 +86,9 @@
       activeIndex = (activeIndex + 1) % todayNotes.length;
       render();
     });
-    languageButton?.addEventListener("click", () => {
-      language = language === "en" ? "fa" : "en";
-      render();
-    });
-
-    speakButton?.addEventListener("click", () => {
-      if (!("speechSynthesis" in window) || !("SpeechSynthesisUtterance" in window)) {
-        status.textContent = "خوانش صوتی در این مرورگر در دسترس نیست.";
-        return;
-      }
-      if (isSpeaking) { stopSpeech(); return; }
-      window.speechSynthesis.cancel();
-      voices = window.speechSynthesis.getVoices();
-      const utterance = new SpeechSynthesisUtterance(todayNotes[activeIndex][language]);
-      utterance.lang = language === "fa" ? "fa-IR" : "en-US";
-      utterance.rate = language === "fa" ? 0.92 : 0.84;
-      utterance.pitch = language === "fa" ? 1 : 0.72;
-      utterance.volume = 1;
-      const preferredVoice = voices.find((voice) => voice.lang.toLowerCase().startsWith(language === "fa" ? "fa" : "en"));
-      if (preferredVoice) utterance.voice = preferredVoice;
-      utterance.onend = utterance.onerror = () => {
-        isSpeaking = false;
-        speakButton.setAttribute("aria-pressed", "false");
-        if (speakLabel) speakLabel.textContent = language === "fa" ? "خوانش فارسی" : "خوانش حماسی";
-      };
-      isSpeaking = true;
-      speakButton.setAttribute("aria-pressed", "true");
-      if (speakLabel) speakLabel.textContent = "توقف خوانش";
-      window.speechSynthesis.speak(utterance);
-    });
-    window.speechSynthesis?.addEventListener?.("voiceschanged", () => { voices = window.speechSynthesis.getVoices(); });
-
     copyButton?.addEventListener("click", async () => {
-      const text = todayNotes[activeIndex][language];
+      const item = todayNotes[activeIndex];
+      const text = `${item.en}\n${item.fa}`;
       try {
         await navigator.clipboard.writeText(text);
       } catch (_) {
@@ -171,7 +102,7 @@
         helper.remove();
       }
       if (copyLabel) copyLabel.textContent = "کپی شد ✓";
-      status.textContent = language === "fa" ? "متن کپی شد." : "Text copied.";
+      status.textContent = "متن انگلیسی و معادل فارسی کپی شد.";
       window.setTimeout(() => { if (copyLabel) copyLabel.textContent = "کپی متن"; }, 1700);
     });
 
