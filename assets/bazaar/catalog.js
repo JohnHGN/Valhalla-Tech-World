@@ -1,14 +1,14 @@
 window.__VALHALLA_BAZAAR__ = {
-  "updatedAt": "2026-12-12T01:10:26.289335+00:00",
+  "updatedAt": "2026-12-12T16:31:52.641081+00:00",
   "disclaimerFa": "مجموعهٔ والهالا هیچ‌گونه مسئولیتی در قبال محصولات، نوسانات قیمت، موجودی و شرایط فروشندگان موجود در بازار ندارد و این بخش تنها برای راحتی، شفافیت نرخ ارز و مقایسهٔ سریع‌تر شما فراهم شده است.",
   "fx": {
-    "usdToToman": 295644,
-    "aedToToman": 80502,
+    "usdToToman": 292201,
+    "aedToToman": 79565,
     "usdToAed": 3.6725,
     "noteFa": "نرخ زنده بازار تتر/دلار + نرخ جهانی درهم"
   },
   "liveRetailMatches": 40,
-  "totalDirectSellers": 451,
+  "totalDirectSellers": 449,
   "categories": [
     {
       "id": "all",
@@ -141,7 +141,7 @@ window.__VALHALLA_BAZAAR__ = {
           "360W · کانکتور 16-Pin"
         ]
       ],
-      "syncedUsdRate": 295644,
+      "syncedUsdRate": 292201,
       "minPriceToman": 629000000,
       "maxPriceToman": 1139000000,
       "usdPrice": 1199,
@@ -149,7 +149,7 @@ window.__VALHALLA_BAZAAR__ = {
       "bestBuyUrl": "https://zamanit.ir/product/%da%a9%d8%a7%d8%b1%d8%aa-%da%af%d8%b1%d8%a7%d9%81%db%8c%da%a9-%d8%b2%d9%88%d8%aa%da%a9-%d9%85%d8%af%d9%84-zotac-rtx-5080-solid-core-oc/",
       "bestStoreName": "زمان آی تی",
       "torobUrl": "https://torob.com/search/?query=RTX%205080%2016GB",
-      "torobMinPriceToman": 680800000,
+      "torobMinPriceToman": 669300000,
       "torobMaxPriceToman": 1139000000,
       "torobSellerCount": 5,
       "stores": [
@@ -169,7 +169,7 @@ window.__VALHALLA_BAZAAR__ = {
         },
         {
           "storeName": "آترین کالا",
-          "priceToman": 676200000,
+          "priceToman": 669300000,
           "warranty": "کارت گرافیک RTX 5080 ZOTAC GAMING AMP Extreme INFINITY 16G",
           "inStock": true,
           "url": "https://atrinkala.com/zotac-rtx-5080-gaming-amp-extreme-infinity-16gb"
@@ -1189,21 +1189,21 @@ window.__VALHALLA_BAZAAR__ = {
           "750W ATX 3.1"
         ]
       ],
-      "syncedUsdRate": 295644,
-      "minPriceToman": 340000000,
+      "syncedUsdRate": 292201,
+      "minPriceToman": 327000000,
       "maxPriceToman": 727844000,
       "usdPrice": 849,
       "aedPrice": 3299,
       "bestBuyUrl": "https://loadingpc.com/product/%da%a9%d8%a7%d8%b1%d8%aa-%da%af%d8%b1%d8%a7%d9%81%db%8c%da%a9-%d8%a7%db%8c%d8%b3%d9%88%d8%b3-%d9%85%d8%af%d9%84-geforce-dual-rtx-5070-12gb-gddr7-oc-edition/",
       "bestStoreName": "لودینگ پی‌سی",
       "torobUrl": "https://torob.com/search/?query=RTX%205070%20Ti%2016GB",
-      "torobMinPriceToman": 718500000,
-      "torobMaxPriceToman": 769900000,
-      "torobSellerCount": 3,
+      "torobMinPriceToman": 327000000,
+      "torobMaxPriceToman": 727844000,
+      "torobSellerCount": 23,
       "stores": [
         {
           "storeName": "لودینگ پی‌سی",
-          "priceToman": 340000000,
+          "priceToman": 327000000,
           "warranty": "کارت گرافیک ایسوس مدل GeForce Dual RTX 5070 12GB GDDR7 OC  · تهران · تخصصی سخت‌افزار",
           "inStock": true,
           "url": "https://loadingpc.com/product/%da%a9%d8%a7%d8%b1%d8%aa-%da%af%d8%b1%d8%a7%d9%81%db%8c%da%a9-%d8%a7%db%8c%d8%b3%d9%88%d8%b3-%d9%85%d8%af%d9%84-geforce-dual-rtx-5070-12gb-gddr7-oc-edition/"
@@ -1214,6 +1214,13 @@ window.__VALHALLA_BAZAAR__ = {
           "warranty": "کارت گرافیک ایسوس مدل Prime GeForce RTX 5070 OC Edition 12 · تخصصی سخت‌افزار سامان پی‌سی",
           "inStock": true,
           "url": "https://samanpc.com/product/asus-prime-geforce-rtx-5070-oc-edition-12gb-gddr7/"
+        },
+        {
+          "storeName": "فروشگاه زیبیلو",
+          "priceToman": 499500000,
+          "warranty": "کارت گرافیک ASUS Dual GeForce RTX 5070 OC Edition 12GB · ارسال مستقیم از بومهن",
+          "inStock": true,
+          "url": "https://basalam.com/amoojanebi-com/product/68359544"
         },
         {
           "storeName": "آترین کالا",
@@ -2274,7 +2281,7 @@ window.__VALHALLA_BAZAAR__ = {
         },
         {
           "date": "2026-12-12",
-          "toman": 340000000,
+          "toman": 327000000,
           "usd": 849
         }
       ]
@@ -2307,7 +2314,7 @@ window.__VALHALLA_BAZAAR__ = {
           "AM5 · DDR5"
         ]
       ],
-      "syncedUsdRate": 295644,
+      "syncedUsdRate": 292201,
       "minPriceToman": 104500000,
       "maxPriceToman": 245432000,
       "usdPrice": 479,
@@ -2315,9 +2322,9 @@ window.__VALHALLA_BAZAAR__ = {
       "bestBuyUrl": "https://rinokala.com/amd-ryzen-7-9800x3d-tray-desktop-processor-without-cooler-100-000001084",
       "bestStoreName": "رینوکالا",
       "torobUrl": "https://torob.com/search/?query=Ryzen%207%209800X3D",
-      "torobMinPriceToman": 105000000,
-      "torobMaxPriceToman": 116200000,
-      "torobSellerCount": 2,
+      "torobMinPriceToman": 104500000,
+      "torobMaxPriceToman": 245432000,
+      "torobSellerCount": 43,
       "stores": [
         {
           "storeName": "رینوکالا",
@@ -2383,6 +2390,13 @@ window.__VALHALLA_BAZAAR__ = {
           "url": "https://computersales.ir/products/AMD-Ryzen-7-9800X3D--Tray"
         },
         {
+          "storeName": "اگزوگیم",
+          "priceToman": 113630000,
+          "warranty": "پردازنده AMD Ryzen 7 9800X3D - Tray · گارانتی اصالت",
+          "inStock": true,
+          "url": "https://exo.ir/product/amd-ryzen-7-9800x3d-tray"
+        },
+        {
           "storeName": "کامپیوتر کوثر",
           "priceToman": 113800000,
           "warranty": "پردازنده ای ام دی Ryzen 7 9800X3D فاقد باکس · فروشگاه کامپیوتر کوثر",
@@ -2430,13 +2444,6 @@ window.__VALHALLA_BAZAAR__ = {
           "warranty": "پردازنده ای ام دی مدل Ryzen 7 9800X3D Tray ا AMD Ryzen 7 9",
           "inStock": true,
           "url": "https://vikogame.com/product/cpu-amd-ryzen-7-9800x3d-tray"
-        },
-        {
-          "storeName": "اگزوگیم",
-          "priceToman": 114240000,
-          "warranty": "پردازنده AMD Ryzen 7 9800X3D - Tray · گارانتی اصالت",
-          "inStock": true,
-          "url": "https://exo.ir/product/amd-ryzen-7-9800x3d-tray"
         },
         {
           "storeName": "مهرگان آی تی",
@@ -3572,7 +3579,7 @@ window.__VALHALLA_BAZAAR__ = {
           "PC · Laptop · PS5"
         ]
       ],
-      "syncedUsdRate": 295644,
+      "syncedUsdRate": 292201,
       "minPriceToman": 73900000,
       "maxPriceToman": 165000000,
       "usdPrice": 169,
@@ -3580,9 +3587,9 @@ window.__VALHALLA_BAZAAR__ = {
       "bestBuyUrl": "https://zamanit.ir/product/%d8%a7%d8%b3-%d8%a7%d8%b3-%d8%af%db%8c-%d8%a7%db%8c%d9%86%d8%aa%d8%b1%d9%86%d8%a7%d9%84-m-2-nvme-%d8%a8%d8%b1%d9%86%d8%af-%d8%b3%d8%a7%d9%85%d8%b3%d9%88%d9%86%da%af-%d9%85%d8%af%d9%84-samsung-990-pro/",
       "bestStoreName": "زمان آی تی",
       "torobUrl": "https://torob.com/search/?query=Samsung%20990%20PRO%202TB",
-      "torobMinPriceToman": 79000000,
-      "torobMaxPriceToman": 166900000,
-      "torobSellerCount": 38,
+      "torobMinPriceToman": 73900000,
+      "torobMaxPriceToman": 165000000,
+      "torobSellerCount": 47,
       "stores": [
         {
           "storeName": "زمان آی تی",
@@ -4865,7 +4872,7 @@ window.__VALHALLA_BAZAAR__ = {
           "3x Thunderbolt 5 · HDMI · MagSafe 3"
         ]
       ],
-      "syncedUsdRate": 295644,
+      "syncedUsdRate": 292201,
       "minPriceToman": 612000000,
       "maxPriceToman": 612000000,
       "usdPrice": 1999,
@@ -5836,38 +5843,24 @@ window.__VALHALLA_BAZAAR__ = {
           "1.24 کیلوگرم · بدون فن"
         ]
       ],
-      "syncedUsdRate": 295644,
-      "minPriceToman": 281900000,
-      "maxPriceToman": 483340000,
+      "syncedUsdRate": 292201,
+      "minPriceToman": 310000000,
+      "maxPriceToman": 365000000,
       "usdPrice": 999,
       "aedPrice": 3899,
-      "bestBuyUrl": "https://digiplusbushehr.com/product/2449443",
-      "bestStoreName": "دیجی پلاس بوشهر",
+      "bestBuyUrl": "https://texirstore.com/مک-بوک-ایر-13-اینچ-mw0w3-m4-16-256-2025-silver83/",
+      "bestStoreName": "تکسیر",
       "torobUrl": "https://torob.com/search/?query=MacBook%20Air%2013%20M4",
-      "torobMinPriceToman": 335000000,
-      "torobMaxPriceToman": 483340000,
-      "torobSellerCount": 5,
+      "torobMinPriceToman": 310000000,
+      "torobMaxPriceToman": 365000000,
+      "torobSellerCount": 3,
       "stores": [
-        {
-          "storeName": "دیجی پلاس بوشهر",
-          "priceToman": 281900000,
-          "warranty": "لپ تاپ 13.6 اینچی اپل مدل MacBook Air MW0Y3 2025 LLA-M4-16",
-          "inStock": true,
-          "url": "https://digiplusbushehr.com/product/2449443"
-        },
         {
           "storeName": "تکسیر",
           "priceToman": 310000000,
           "warranty": "مک‌بوک ایر ۱۳ اینچی مدل MW0W3 (M4/16/256) ۲۰۲۵ - نقره‌ای",
           "inStock": true,
           "url": "https://texirstore.com/مک-بوک-ایر-13-اینچ-mw0w3-m4-16-256-2025-silver83/"
-        },
-        {
-          "storeName": "دنیای اپل",
-          "priceToman": 320000000,
-          "warranty": "مک بوک ایر M4 مدل 2025 رم 16 حافظه 256 سایز 13.6 اینچ رنگ ",
-          "inStock": true,
-          "url": "https://appleworldstore.com/product/مک-بوک-ایر-m4-مدل-2025-رم-16-حافظه-256-سایز-13-6-اینچ-رن/"
         },
         {
           "storeName": "پرشین سیستم البرز",
@@ -5882,13 +5875,6 @@ window.__VALHALLA_BAZAAR__ = {
           "warranty": "مک‌بوک ایر ۱۳ اینچی اپل مدل MacBook Air M4 MW123 - رنگ مید",
           "inStock": true,
           "url": "https://iphonechi.com/macbook-air/13781-apple-13-macbook-air-m4-midnight-MW123.html"
-        },
-        {
-          "storeName": "ورتکس گیم",
-          "priceToman": 483340000,
-          "warranty": "لپ تاپ 13.6 اینچی اپل مدل MacBook Air MC6T4 2025 LLA-M4-16",
-          "inStock": true,
-          "url": "https://vortex.ir/product-dkp-19142062-لپ-تاپ-136-اینچی-اپل-مدل-macbook-air-mc6t4-2025-lla-m4-16gb-ram-256gb-ssd?search=+&page=38"
         }
       ],
       "globalStores": [
@@ -6809,7 +6795,7 @@ window.__VALHALLA_BAZAAR__ = {
         },
         {
           "date": "2026-12-12",
-          "toman": 281900000,
+          "toman": 310000000,
           "usd": 999
         }
       ]
@@ -6842,7 +6828,7 @@ window.__VALHALLA_BAZAAR__ = {
           "Tri-Fan + Liquid Metal Conductonaut"
         ]
       ],
-      "syncedUsdRate": 295644,
+      "syncedUsdRate": 292201,
       "minPriceToman": 465930000,
       "maxPriceToman": 1533000000,
       "usdPrice": 1699,
@@ -6850,9 +6836,9 @@ window.__VALHALLA_BAZAAR__ = {
       "bestBuyUrl": "https://cebit.ir/product/asus-rog-strix-g16-2025-g615jhr-i7-14650hx-16g-1tssd-8g-rtx-5050-wuxga-gaming-laptop",
       "bestStoreName": "سبیت",
       "torobUrl": "https://torob.com/search/?query=ASUS%20ROG%20Strix%20G16",
-      "torobMinPriceToman": 720000000,
-      "torobMaxPriceToman": 767000000,
-      "torobSellerCount": 3,
+      "torobMinPriceToman": 465930000,
+      "torobMaxPriceToman": 1533000000,
+      "torobSellerCount": 19,
       "stores": [
         {
           "storeName": "سبیت",
@@ -7939,7 +7925,7 @@ window.__VALHALLA_BAZAAR__ = {
           "TrueStrike 4-Zone RGB"
         ]
       ],
-      "syncedUsdRate": 295644,
+      "syncedUsdRate": 292201,
       "minPriceToman": 294000000,
       "maxPriceToman": 1076700000,
       "usdPrice": 1499,
@@ -7947,9 +7933,9 @@ window.__VALHALLA_BAZAAR__ = {
       "bestBuyUrl": "https://basalam.com/moghankala/product/47100412",
       "bestStoreName": "مغانکالا",
       "torobUrl": "https://torob.com/search/?query=Lenovo%20Legion%20Pro%205%20RTX",
-      "torobMinPriceToman": 630000000,
+      "torobMinPriceToman": 294000000,
       "torobMaxPriceToman": 1076700000,
-      "torobSellerCount": 13,
+      "torobSellerCount": 19,
       "stores": [
         {
           "storeName": "مغانکالا",
@@ -9036,38 +9022,31 @@ window.__VALHALLA_BAZAAR__ = {
           "کنسول + یک دسته DualSense"
         ]
       ],
-      "syncedUsdRate": 295644,
-      "minPriceToman": 175642000,
+      "syncedUsdRate": 292201,
+      "minPriceToman": 227000000,
       "maxPriceToman": 464000000,
       "usdPrice": 499,
       "aedPrice": 1849,
-      "bestBuyUrl": "https://call2tech.com/product/%d9%be%d9%84%db%8c-%d8%a7%d8%b3%d8%aa%db%8c%d8%b4%d9%86-%db%b5-%d8%a7%d8%b3%d9%84%db%8c%d9%85-%d8%a7%d8%b3%d8%aa%d8%a7%d9%86%d8%af%d8%a7%d8%b1%d8%af-%db%b1tb-%d8%b1%db%8c%d8%ac%d9%86-%db%b2-%d8%a2/",
-      "bestStoreName": "کال تو تک",
+      "bestBuyUrl": "https://gameztuff.ir/ps5-slim-sony",
+      "bestStoreName": "گیم استاف",
       "torobUrl": "https://torob.com/search/?query=%D9%BE%D9%84%DB%8C%20%D8%A7%D8%B3%D8%AA%DB%8C%D8%B4%D9%86%205%20%D8%A7%D8%B3%D9%84%DB%8C%D9%85%20%D8%A7%D8%B3%D8%AA%D8%A7%D9%86%D8%AF%D8%A7%D8%B1%D8%AF",
-      "torobMinPriceToman": 175642000,
+      "torobMinPriceToman": 227000000,
       "torobMaxPriceToman": 464000000,
-      "torobSellerCount": 46,
+      "torobSellerCount": 45,
       "stores": [
-        {
-          "storeName": "کال تو تک",
-          "priceToman": 175642000,
-          "warranty": "پلی استیشن ۵ اسلیم استاندارد ۱TB ریجن ۲ آسیا CFI-2000 · فروشگاه کال تو تک",
-          "inStock": true,
-          "url": "https://call2tech.com/product/%d9%be%d9%84%db%8c-%d8%a7%d8%b3%d8%aa%db%8c%d8%b4%d9%86-%db%b5-%d8%a7%d8%b3%d9%84%db%8c%d9%85-%d8%a7%d8%b3%d8%aa%d8%a7%d9%86%d8%af%d8%a7%d8%b1%d8%af-%db%b1tb-%d8%b1%db%8c%d8%ac%d9%86-%db%b2-%d8%a2/"
-        },
-        {
-          "storeName": "پیکسو شیش کنسول",
-          "priceToman": 225000000,
-          "warranty": "پلی استیشن 5 اسلیم دیسک خور 1 ترابایت (ps5-standard) پلمپ  · تخصصی کنسول و گیمینگ",
-          "inStock": true,
-          "url": "https://console.pixo6.com/product/%d9%be%d9%84%db%8c-%d8%a7%d8%b3%d8%aa%db%8c%d8%b4%d9%86-5-%d8%a7%d8%b3%d9%84%db%8c%d9%85-%d8%af%db%8c%d8%b3%da%a9-%d8%ae%d9%88%d8%b1-ps5-standard/"
-        },
         {
           "storeName": "گیم استاف",
           "priceToman": 227000000,
           "warranty": "8k/HDRپلی استیشن 5 اسلیم استاندارد 1ترابایت(پلمپ اصلی) گار",
           "inStock": true,
           "url": "https://gameztuff.ir/ps5-slim-sony"
+        },
+        {
+          "storeName": "پیکسو شیش کنسول",
+          "priceToman": 230000000,
+          "warranty": "پلی استیشن 5 اسلیم دیسک خور 1 ترابایت (ps5-standard) پلمپ  · تخصصی کنسول و گیمینگ",
+          "inStock": true,
+          "url": "https://console.pixo6.com/product/%d9%be%d9%84%db%8c-%d8%a7%d8%b3%d8%aa%db%8c%d8%b4%d9%86-5-%d8%a7%d8%b3%d9%84%db%8c%d9%85-%d8%af%db%8c%d8%b3%da%a9-%d8%ae%d9%88%d8%b1-ps5-standard/"
         },
         {
           "storeName": "سرزمین بازی استور",
@@ -10289,7 +10268,7 @@ window.__VALHALLA_BAZAAR__ = {
         },
         {
           "date": "2026-12-12",
-          "toman": 175642000,
+          "toman": 227000000,
           "usd": 499
         }
       ]
@@ -10322,7 +10301,7 @@ window.__VALHALLA_BAZAAR__ = {
           "کلیه بازی‌های PS5 و PS4"
         ]
       ],
-      "syncedUsdRate": 295644,
+      "syncedUsdRate": 292201,
       "minPriceToman": 380000000,
       "maxPriceToman": 509446000,
       "usdPrice": 699,
@@ -11370,7 +11349,7 @@ window.__VALHALLA_BAZAAR__ = {
           "SteamOS (پشتیبانی کامل ویندوز/پروتون)"
         ]
       ],
-      "syncedUsdRate": 295644,
+      "syncedUsdRate": 292201,
       "minPriceToman": 265000000,
       "maxPriceToman": 325130000,
       "usdPrice": 549,
@@ -12355,7 +12334,7 @@ window.__VALHALLA_BAZAAR__ = {
           "4K 60fps روی تلویزیون"
         ]
       ],
-      "syncedUsdRate": 295644,
+      "syncedUsdRate": 292201,
       "minPriceToman": 150995000,
       "maxPriceToman": 180000000,
       "usdPrice": 449,
@@ -13354,7 +13333,7 @@ window.__VALHALLA_BAZAAR__ = {
           "میکروفون داخلی + جک 3.5mm"
         ]
       ],
-      "syncedUsdRate": 295644,
+      "syncedUsdRate": 292201,
       "minPriceToman": 14379000,
       "maxPriceToman": 39268544,
       "usdPrice": 74,
@@ -13364,7 +13343,7 @@ window.__VALHALLA_BAZAAR__ = {
       "torobUrl": "https://torob.com/search/?query=%D8%AF%D8%B3%D8%AA%D9%87%20%D8%A8%D8%A7%D8%B2%DB%8C%20%D8%B3%D9%88%D9%86%DB%8C%20DualSense%20PS5",
       "torobMinPriceToman": 14379000,
       "torobMaxPriceToman": 39268544,
-      "torobSellerCount": 45,
+      "torobSellerCount": 46,
       "stores": [
         {
           "storeName": "کال تو تک",
@@ -13383,9 +13362,9 @@ window.__VALHALLA_BAZAAR__ = {
         {
           "storeName": "پیکسو شیش کنسول",
           "priceToman": 16200000,
-          "warranty": "دسته PS5 آبی مدل DualSense Starlight Blue · تخصصی کنسول و گیمینگ",
+          "warranty": "دسته PS5 قرمز مدل DualSense Cosmic Red · تخصصی کنسول و گیمینگ",
           "inStock": true,
-          "url": "https://console.pixo6.com/product/%d8%af%d8%b3%d8%aa%d9%87-ps5-%d8%a2%d8%a8%db%8c-%d9%85%d8%af%d9%84-dualsense-starlight-blue/"
+          "url": "https://console.pixo6.com/product/%d8%af%d8%b3%d8%aa%d9%87-ps5-%d9%82%d8%b1%d9%85%d8%b2-%d9%85%d8%af%d9%84-dualsense-cosmic-red/"
         },
         {
           "storeName": "شاینی شاپ (✨ غرفه برتر ✨)",
@@ -13648,6 +13627,13 @@ window.__VALHALLA_BAZAAR__ = {
         },
         {
           "storeName": "کرایه اشتباه شده پیام دهید کرایه اصلاح میشه",
+          "priceToman": 27131100,
+          "warranty": "دسته بازی پلی استیشن 5 سونی مدل DUALSENSE GREY CAMOUFL · ارسال مستقیم از تهران",
+          "inStock": true,
+          "url": "https://basalam.com/abzarbamaa/product/63787481"
+        },
+        {
+          "storeName": "کالااوکی غرفه دوم موجودی بپرسید",
           "priceToman": 27131100,
           "warranty": "دسته بازی پلی استیشن 5 سونی مدل DUALSENSE GREY CAMOUFL · ارسال مستقیم از تهران",
           "inStock": true,
@@ -14633,7 +14619,7 @@ window.__VALHALLA_BAZAAR__ = {
           "G-SYNC Compatible · FreeSync Premium"
         ]
       ],
-      "syncedUsdRate": 295644,
+      "syncedUsdRate": 292201,
       "minPriceToman": 190000000,
       "maxPriceToman": 455707186,
       "usdPrice": 749,
@@ -14717,7 +14703,7 @@ window.__VALHALLA_BAZAAR__ = {
         },
         {
           "storeName": "اوی مال",
-          "priceToman": 259884000,
+          "priceToman": 255589000,
           "warranty": "مانیتور 27 اینچ ایسوس مدل ROG Strix OLED XG27ACDMS · ارسال مستقیم از اصفهان",
           "inStock": true,
           "url": "https://basalam.com/evimal/product/46398460"
@@ -15695,7 +15681,7 @@ window.__VALHALLA_BAZAAR__ = {
           "تا ۹۵ ساعت شارژدهی · USB-C"
         ]
       ],
-      "syncedUsdRate": 295644,
+      "syncedUsdRate": 292201,
       "minPriceToman": 41000000,
       "maxPriceToman": 51800000,
       "usdPrice": 159,
@@ -16757,7 +16743,7 @@ window.__VALHALLA_BAZAAR__ = {
           "استراحتگاه مچ چرمی مغناطیسی · بدنه آلومینیومی 5052"
         ]
       ],
-      "syncedUsdRate": 295644,
+      "syncedUsdRate": 292201,
       "minPriceToman": 38000000,
       "maxPriceToman": 94400000,
       "usdPrice": 169,
@@ -17770,16 +17756,16 @@ window.__VALHALLA_BAZAAR__ = {
           "ZAA / CHA دو سیم‌کارت · تیتانیوم"
         ]
       ],
-      "syncedUsdRate": 295644,
+      "syncedUsdRate": 292201,
       "minPriceToman": 310000000,
-      "maxPriceToman": 546917700,
+      "maxPriceToman": 541628000,
       "usdPrice": 1199,
       "aedPrice": 4699,
       "bestBuyUrl": "https://basalam.com/dragon-tatto-shop/product/68161684",
       "bestStoreName": "تتو شاپ دراگون",
       "torobUrl": "https://torob.com/search/?query=%D8%A2%DB%8C%D9%81%D9%88%D9%86%2016%20%D9%BE%D8%B1%D9%88%D9%85%DA%A9%D8%B3%20256%20ZAA",
       "torobMinPriceToman": 310000000,
-      "torobMaxPriceToman": 546917700,
+      "torobMaxPriceToman": 541628000,
       "torobSellerCount": 6,
       "stores": [
         {
@@ -17819,7 +17805,7 @@ window.__VALHALLA_BAZAAR__ = {
         },
         {
           "storeName": "زون تل شاپ",
-          "priceToman": 546917700,
+          "priceToman": 541628000,
           "warranty": "گوشی موبایل مدل IPHONE 16ProMax ZA/A 256G-Not Active-ریجست · موبایل و گجت زون‌تل",
           "inStock": true,
           "url": "https://www.zonetel.co/product/%da%af%d9%88%d8%b4%db%8c-%d9%85%d9%88%d8%a8%d8%a7%db%8c%d9%84-%d9%85%d8%af%d9%84-iphone-16promax-za-a-256g-not-active-%d8%b1%db%8c%d8%ac%d8%b3%d8%aa%d8%b1%db%8c-%d8%b4%d8%b1%da%a9%d8%aa%db%8c-18/"
@@ -18776,7 +18762,7 @@ window.__VALHALLA_BAZAAR__ = {
           "Galaxy AI · ۷ سال آپدیت اندروید"
         ]
       ],
-      "syncedUsdRate": 295644,
+      "syncedUsdRate": 292201,
       "minPriceToman": 245000000,
       "maxPriceToman": 438620000,
       "usdPrice": 1149,
@@ -18804,14 +18790,14 @@ window.__VALHALLA_BAZAAR__ = {
         },
         {
           "storeName": "سیب کالا دیجیتال",
-          "priceToman": 351650000,
+          "priceToman": 349600000,
           "warranty": "گوشی سامسونگ S25 Ultra 5G | حافظه 256 رم 12 گیگابایت (رجیس · تخصصی محصولات اپل",
           "inStock": true,
           "url": "https://sibkala.com/product/s25-ultra-5g/"
         },
         {
           "storeName": "زون تل شاپ",
-          "priceToman": 355239600,
+          "priceToman": 350777500,
           "warranty": "گوشی موبایل مدل SAMSUNG Galaxy S25 Ultra 256G RAM 12-کد فع · موبایل و گجت زون‌تل",
           "inStock": true,
           "url": "https://www.zonetel.co/product/%da%af%d9%88%d8%b4%db%8c-%d9%85%d9%88%d8%a8%d8%a7%db%8c%d9%84-%d9%85%d8%af%d9%84-samsung-galaxy-s25-ultra-256g-ram-12/"
@@ -19796,7 +19782,7 @@ window.__VALHALLA_BAZAAR__ = {
           "650W ATX 3.1"
         ]
       ],
-      "syncedUsdRate": 295644,
+      "syncedUsdRate": 292201,
       "minPriceToman": 290000000,
       "maxPriceToman": 505000000,
       "usdPrice": 599,
@@ -19859,7 +19845,7 @@ window.__VALHALLA_BAZAAR__ = {
         },
         {
           "storeName": "اگزوگیم",
-          "priceToman": 329900000,
+          "priceToman": 314900000,
           "warranty": "کارت گرافیک MSI RTX 5070 12G Ventus 2X OC · گارانتی اصالت",
           "inStock": true,
           "url": "https://exo.ir/product/msi-rtx-5070-12g-ventus-2x-oc"
@@ -20837,7 +20823,7 @@ window.__VALHALLA_BAZAAR__ = {
           "AM5 · DDR5 + PCIe 5.0"
         ]
       ],
-      "syncedUsdRate": 295644,
+      "syncedUsdRate": 292201,
       "minPriceToman": 123300000,
       "maxPriceToman": 148250000,
       "usdPrice": 649,
@@ -21871,7 +21857,7 @@ window.__VALHALLA_BAZAAR__ = {
           "۲۵۰ گرم فوق‌راحت"
         ]
       ],
-      "syncedUsdRate": 295644,
+      "syncedUsdRate": 292201,
       "minPriceToman": 64999000,
       "maxPriceToman": 91936693,
       "usdPrice": 299,
@@ -22905,7 +22891,7 @@ window.__VALHALLA_BAZAAR__ = {
           "تا ۶ ساعت گوش دادن + ۳۰ ساعت با کیس"
         ]
       ],
-      "syncedUsdRate": 295644,
+      "syncedUsdRate": 292201,
       "minPriceToman": 50600000,
       "maxPriceToman": 55000000,
       "usdPrice": 249,
@@ -23883,7 +23869,7 @@ window.__VALHALLA_BAZAAR__ = {
           "80Wh · دو پورت USB4 / Type-C"
         ]
       ],
-      "syncedUsdRate": 295644,
+      "syncedUsdRate": 292201,
       "minPriceToman": 256220000,
       "maxPriceToman": 421863702,
       "usdPrice": 799,
@@ -24875,7 +24861,7 @@ window.__VALHALLA_BAZAAR__ = {
           "Touch Plus بدون حلقه + ردیابی دست"
         ]
       ],
-      "syncedUsdRate": 295644,
+      "syncedUsdRate": 292201,
       "minPriceToman": 192500000,
       "maxPriceToman": 241255300,
       "usdPrice": 499,
@@ -24895,18 +24881,18 @@ window.__VALHALLA_BAZAAR__ = {
           "url": "https://exo.ir/product/meta-quest-3-512gb"
         },
         {
+          "storeName": "هایدرا گیم استور",
+          "priceToman": 211808820,
+          "warranty": "کنسول Meta Quest 3 ظرفیت 512 گیگابایت · ارسال مستقیم از تهران",
+          "inStock": true,
+          "url": "https://basalam.com/hydra-cloth/product/68094222"
+        },
+        {
           "storeName": "مدرن نیوتک",
           "priceToman": 211904001,
           "warranty": "عینک واقعیت مجازی مدل Meta Quest 3 512GB · ارسال مستقیم از مشهد",
           "inStock": true,
           "url": "https://basalam.com/modern_newtech/product/61721103"
-        },
-        {
-          "storeName": "هایدرا گیم استور",
-          "priceToman": 211926820,
-          "warranty": "کنسول Meta Quest 3 ظرفیت 512 گیگابایت · ارسال مستقیم از تهران",
-          "inStock": true,
-          "url": "https://basalam.com/hydra-cloth/product/68094222"
         },
         {
           "storeName": "دیموتک",
@@ -25881,17 +25867,17 @@ window.__VALHALLA_BAZAAR__ = {
           "550W 80+ Bronze"
         ]
       ],
-      "syncedUsdRate": 295644,
+      "syncedUsdRate": 292201,
       "minPriceToman": 94000000,
-      "maxPriceToman": 147900000,
+      "maxPriceToman": 186300000,
       "usdPrice": 299,
       "aedPrice": 1199,
       "bestBuyUrl": "https://zamanit.ir/product/%da%a9%d8%a7%d8%b1%d8%aa-%da%af%d8%b1%d8%a7%d9%81%db%8c%da%a9-%d9%be%d9%84%db%8c%d8%aa-%d9%85%d8%af%d9%84-palit-rtx-3060-dual-oc-12gb/",
       "bestStoreName": "زمان آی تی",
       "torobUrl": "https://torob.com/search/?query=%DA%A9%D8%A7%D8%B1%D8%AA%20%DA%AF%D8%B1%D8%A7%D9%81%DB%8C%DA%A9%20RTX%203060",
       "torobMinPriceToman": 94000000,
-      "torobMaxPriceToman": 147900000,
-      "torobSellerCount": 6,
+      "torobMaxPriceToman": 186300000,
+      "torobSellerCount": 7,
       "stores": [
         {
           "storeName": "زمان آی تی",
@@ -25934,6 +25920,13 @@ window.__VALHALLA_BAZAAR__ = {
           "warranty": "کارت گرافیک ASUS DUAL RTX 3060 O12G · گارانتی اصالت",
           "inStock": true,
           "url": "https://exo.ir/product/کارت-گرافیک-asus-dual-rtx-3060-o12g"
+        },
+        {
+          "storeName": "فروشگاه زیبیلو",
+          "priceToman": 186300000,
+          "warranty": "کارت گرافیک ASUS Dual GeForce RTX3060 OC 12GB GDDR6 19 · ارسال مستقیم از بومهن",
+          "inStock": true,
+          "url": "https://basalam.com/amoojanebi-com/product/67885242"
         }
       ],
       "globalStores": [
@@ -26887,7 +26880,7 @@ window.__VALHALLA_BAZAAR__ = {
           "650W - 750W ATX 3.0"
         ]
       ],
-      "syncedUsdRate": 295644,
+      "syncedUsdRate": 292201,
       "minPriceToman": 230000000,
       "maxPriceToman": 356500000,
       "usdPrice": 599,
@@ -27865,7 +27858,7 @@ window.__VALHALLA_BAZAAR__ = {
           "Intel UHD Graphics 770"
         ]
       ],
-      "syncedUsdRate": 295644,
+      "syncedUsdRate": 292201,
       "minPriceToman": 108000000,
       "maxPriceToman": 117000000,
       "usdPrice": 349,
@@ -28864,16 +28857,16 @@ window.__VALHALLA_BAZAAR__ = {
           "هیت‌سینک آلومینیومی Vengeance / RGB"
         ]
       ],
-      "syncedUsdRate": 295644,
+      "syncedUsdRate": 292201,
       "minPriceToman": 132000000,
-      "maxPriceToman": 179348000,
+      "maxPriceToman": 174000000,
       "usdPrice": 149,
       "aedPrice": 549,
       "bestBuyUrl": "https://loadingpc.com/product/%d8%b1%d9%85-%d8%aa%da%a9-%da%a9%d8%a7%d9%86%d8%a7%d9%84%d9%87-%da%a9%d9%88%d8%b1%d8%b3%db%8c%d8%b1-%d9%85%d8%af%d9%84-vengeance-%d8%b8%d8%b1%d9%81%db%8c%d8%aa-32-%da%af%db%8c%da%af%d8%a7%d8%a8%d8%a7/",
       "bestStoreName": "لودینگ پی‌سی",
       "torobUrl": "https://torob.com/search/?query=Corsair%20Vengeance%20DDR5%2032GB",
       "torobMinPriceToman": 132000000,
-      "torobMaxPriceToman": 179348000,
+      "torobMaxPriceToman": 174000000,
       "torobSellerCount": 7,
       "stores": [
         {
@@ -28905,6 +28898,13 @@ window.__VALHALLA_BAZAAR__ = {
           "url": "https://sele.shop/product/%d8%b1%d9%85-%d8%af%d8%b3%da%a9%d8%aa%d8%a7%d9%be-ddr5-%da%a9%d9%88%d8%b1%d8%b3%db%8c%d8%b1-%d8%af%d9%88-%da%a9%d8%a7%d9%86%d8%a7%d9%84%d9%87-6400-%d9%85%da%af%d8%a7%d9%87%d8%b1%d8%aa%d8%b2-%d9%85-4/"
         },
         {
+          "storeName": "سنتر کامپیوتر",
+          "priceToman": 162866000,
+          "warranty": "رم دسکتاپ DDR5 دوکاناله 4800 مگاهرتز CL40 کورسیر مدل VENGE · تهران · قطعات کامپیوتر",
+          "inStock": true,
+          "url": "https://www.centercomputer.ir/product/%d8%b1%d9%85-%d8%af%d8%b3%da%a9%d8%aa%d8%a7%d9%be-ddr5-%d8%af%d9%88%da%a9%d8%a7%d9%86%d8%a7%d9%84%d9%87-4800-%d9%85%da%af%d8%a7%d9%87%d8%b1%d8%aa%d8%b2-cl40-%da%a9%d9%88%d8%b1%d8%b3%db%8c%d8%b1-%d9%85/"
+        },
+        {
           "storeName": "تکنولایف",
           "priceToman": 163210000,
           "warranty": "رم کامپیوتر DDR5 دو کاناله 5200 مگاهرتز CL40 کورسیر مدل VENGEA · گارانتی رسمی",
@@ -28917,13 +28917,6 @@ window.__VALHALLA_BAZAAR__ = {
           "warranty": "رم کورسیر 32 گیگابایت (2×16) دو کانال DDR5 6400 مدل Vengea · فروشگاه کامپیوتر کوثر",
           "inStock": true,
           "url": "https://pckosar.com/corsair-vengeance-rgb-32g-6400-amd-expo-cl36/"
-        },
-        {
-          "storeName": "سنتر کامپیوتر",
-          "priceToman": 179348000,
-          "warranty": "رم دسکتاپ DDR5 دو کاناله 6000 مگاهرتز CL36 کورسیر مدل VENG · تهران · قطعات کامپیوتر",
-          "inStock": true,
-          "url": "https://www.centercomputer.ir/product/%d8%b1%d9%85-%d8%af%d8%b3%da%a9%d8%aa%d8%a7%d9%be-ddr5-%d8%af%d9%88-%da%a9%d8%a7%d9%86%d8%a7%d9%84%d9%87-6000-%d9%85%da%af%d8%a7%d9%87%d8%b1%d8%aa%d8%b2-cl36-%da%a9%d9%88%d8%b1%d8%b3%db%8c%d8%b1-3/"
         }
       ],
       "globalStores": [
@@ -29877,16 +29870,16 @@ window.__VALHALLA_BAZAAR__ = {
           "128GB · USB-C + MagSafe"
         ]
       ],
-      "syncedUsdRate": 295644,
+      "syncedUsdRate": 292201,
       "minPriceToman": 216999000,
-      "maxPriceToman": 375896400,
+      "maxPriceToman": 370341900,
       "usdPrice": 799,
       "aedPrice": 3199,
       "bestBuyUrl": "https://mrapplew.ir/product/%da%af%d9%88%d8%b4%db%8c-%d9%85%d9%88%d8%a8%d8%a7%db%8c%d9%84-%d8%a7%d9%be%d9%84-%d9%85%d8%af%d9%84-iphone-16-ch-%d8%af%d9%88-%d8%b3%db%8c%d9%85-%da%a9%d8%a7%d8%b1%d8%aa-%d8%b8%d8%b1%d9%81%db%8c%d8%aa/",
       "bestStoreName": "مستر اپل دات آی آر",
       "torobUrl": "https://torob.com/search/?query=%D8%A2%DB%8C%D9%81%D9%88%D9%86%2016%20128%20CH",
       "torobMinPriceToman": 216999000,
-      "torobMaxPriceToman": 375896400,
+      "torobMaxPriceToman": 370341900,
       "torobSellerCount": 5,
       "stores": [
         {
@@ -29919,7 +29912,7 @@ window.__VALHALLA_BAZAAR__ = {
         },
         {
           "storeName": "زون تل شاپ",
-          "priceToman": 375896400,
+          "priceToman": 370341900,
           "warranty": "گوشی موبایل مدل Iphone 16 Normal 128G CH/A-ریجستری شرکتی · موبایل و گجت زون‌تل",
           "inStock": true,
           "url": "https://www.zonetel.co/product/%da%af%d9%88%d8%b4%db%8c-%d9%85%d9%88%d8%a8%d8%a7%db%8c%d9%84-%d9%85%d8%af%d9%84-iphone-16-normal-128g-ch-a-active-%d8%b1%db%8c%d8%ac%d8%b3%d8%aa%d8%b1%db%8c-%d8%b4%d8%b1%da%a9%d8%aa%db%8c/"
@@ -30876,7 +30869,7 @@ window.__VALHALLA_BAZAAR__ = {
           "256GB / 8GB RAM · 4700mAh"
         ]
       ],
-      "syncedUsdRate": 295644,
+      "syncedUsdRate": 292201,
       "minPriceToman": 179997000,
       "maxPriceToman": 260000000,
       "usdPrice": 649,
@@ -31868,21 +31861,21 @@ window.__VALHALLA_BAZAAR__ = {
           "5000mAh · 120W HyperCharge + 50W Wireless"
         ]
       ],
-      "syncedUsdRate": 295644,
-      "minPriceToman": 277781100,
-      "maxPriceToman": 277781100,
+      "syncedUsdRate": 292201,
+      "minPriceToman": 275094400,
+      "maxPriceToman": 275094400,
       "usdPrice": 699,
       "aedPrice": 2499,
       "bestBuyUrl": "https://www.zonetel.co/product/%da%af%d9%88%d8%b4%db%8c-%d9%85%d9%88%d8%a8%d8%a7%db%8c%d9%84-%d9%85%d8%af%d9%84-xiaomi-mi-14t-pro-512g-ram12-active/",
       "bestStoreName": "زون تل شاپ",
       "torobUrl": "https://torob.com/search/?query=Xiaomi%2014T%20Pro%20512",
-      "torobMinPriceToman": 277781100,
-      "torobMaxPriceToman": 277781100,
+      "torobMinPriceToman": 275094400,
+      "torobMaxPriceToman": 275094400,
       "torobSellerCount": 1,
       "stores": [
         {
           "storeName": "زون تل شاپ",
-          "priceToman": 277781100,
+          "priceToman": 275094400,
           "warranty": "گوشی موبایل مدل XIAOMI Mi 14T Pro 512G RAM12-active · موبایل و گجت زون‌تل",
           "inStock": true,
           "url": "https://www.zonetel.co/product/%da%af%d9%88%d8%b4%db%8c-%d9%85%d9%88%d8%a8%d8%a7%db%8c%d9%84-%d9%85%d8%af%d9%84-xiaomi-mi-14t-pro-512g-ram12-active/"
@@ -32806,7 +32799,7 @@ window.__VALHALLA_BAZAAR__ = {
         },
         {
           "date": "2026-12-12",
-          "toman": 277781100,
+          "toman": 275094400,
           "usd": 699
         }
       ]
@@ -32839,7 +32832,7 @@ window.__VALHALLA_BAZAAR__ = {
           "15.6\" FHD IPS 144Hz G-SYNC"
         ]
       ],
-      "syncedUsdRate": 295644,
+      "syncedUsdRate": 292201,
       "minPriceToman": 408000000,
       "maxPriceToman": 408000000,
       "usdPrice": 1099,
@@ -33810,17 +33803,17 @@ window.__VALHALLA_BAZAAR__ = {
           "کنسول + یک دسته DualSense"
         ]
       ],
-      "syncedUsdRate": 295644,
+      "syncedUsdRate": 292201,
       "minPriceToman": 214000000,
-      "maxPriceToman": 349170000,
+      "maxPriceToman": 255000000,
       "usdPrice": 449,
       "aedPrice": 1649,
       "bestBuyUrl": "https://console.pixo6.com/product/ps5slimdigital/",
       "bestStoreName": "پیکسو شیش کنسول",
       "torobUrl": "https://torob.com/search/?query=%D9%BE%D9%84%DB%8C%20%D8%A7%D8%B3%D8%AA%DB%8C%D8%B4%D9%86%205%20%D8%A7%D8%B3%D9%84%DB%8C%D9%85%20%D8%AF%DB%8C%D8%AC%DB%8C%D8%AA%D8%A7%D9%84",
       "torobMinPriceToman": 214000000,
-      "torobMaxPriceToman": 349170000,
-      "torobSellerCount": 8,
+      "torobMaxPriceToman": 255000000,
+      "torobSellerCount": 7,
       "stores": [
         {
           "storeName": "پیکسو شیش کنسول",
@@ -33870,13 +33863,6 @@ window.__VALHALLA_BAZAAR__ = {
           "warranty": "پلی استیشن 5 اسلیم ( PS5 Slim ) دیجیتال ریجن اروپا CFI · ارسال مستقیم از پاوه",
           "inStock": true,
           "url": "https://basalam.com/eboshin_paveh/product/40374630"
-        },
-        {
-          "storeName": "پخش کالای مرکزی",
-          "priceToman": 349170000,
-          "warranty": "کنسول بازی پلی استیشن 5 اسلیم (PS5 Slim Digital Edition) M · تامین کالا و موبایل",
-          "inStock": true,
-          "url": "https://pakhshshop.com/product/pap-919247/%da%a9%d9%86%d8%b3%d9%88%d9%84-%d8%a8%d8%a7%d8%b2%db%8c-%d9%be%d9%84%db%8c-%d8%a7%d8%b3%d8%aa%db%8c%d8%b4%d9%86-5-%d8%a7%d8%b3%d9%84%db%8c%d9%85-ps5-slim-digital-edition-marvels-wolverine-b/"
         }
       ],
       "globalStores": [
@@ -34830,7 +34816,7 @@ window.__VALHALLA_BAZAAR__ = {
           "LAN سیمی + HDMI"
         ]
       ],
-      "syncedUsdRate": 295644,
+      "syncedUsdRate": 292201,
       "minPriceToman": 83997000,
       "maxPriceToman": 126051500,
       "usdPrice": 349,
@@ -35843,7 +35829,7 @@ window.__VALHALLA_BAZAAR__ = {
           "تا ۷۰ روز با شارژ USB-C"
         ]
       ],
-      "syncedUsdRate": 295644,
+      "syncedUsdRate": 292201,
       "minPriceToman": 25200000,
       "maxPriceToman": 41000000,
       "usdPrice": 119,
@@ -36849,7 +36835,7 @@ window.__VALHALLA_BAZAAR__ = {
           "MIL-STD-810H · رم DDR5 + NVMe"
         ]
       ],
-      "syncedUsdRate": 295644,
+      "syncedUsdRate": 292201,
       "minPriceToman": 277000000,
       "maxPriceToman": 365000000,
       "usdPrice": 1149,
@@ -37869,7 +37855,7 @@ window.__VALHALLA_BAZAAR__ = {
           "1000W+ ATX 3.1 PCIe 5.1"
         ]
       ],
-      "syncedUsdRate": 295644,
+      "syncedUsdRate": 292201,
       "minPriceToman": 2700000000,
       "maxPriceToman": 3000000000,
       "usdPrice": 1999,
@@ -38875,7 +38861,7 @@ window.__VALHALLA_BAZAAR__ = {
           "آکبند پلمپ نات‌اکتیو"
         ]
       ],
-      "syncedUsdRate": 295644,
+      "syncedUsdRate": 292201,
       "minPriceToman": 390150000,
       "maxPriceToman": 505620142,
       "usdPrice": 1299,
@@ -38896,7 +38882,7 @@ window.__VALHALLA_BAZAAR__ = {
         },
         {
           "storeName": "تکنو فون",
-          "priceToman": 427900000,
+          "priceToman": 424700000,
           "warranty": "گوشی آیفون 18 پرو مکس ZAA حافظه 256 گیگابایت نات اکتیو-(بد · فروشگاه موبایل تکنوفون",
           "inStock": true,
           "url": "https://teknophone.ir/product/%da%af%d9%88%d8%b4%db%8c-%d8%a2%db%8c%d9%81%d9%88%d9%86-18-%d9%be%d8%b1%d9%88-%d9%85%da%a9%d8%b3-zaa-%d8%ad%d8%a7%d9%81%d8%b8%d9%87-256-%da%af%db%8c%da%af%d8%a7%d8%a8%d8%a7%db%8c%d8%aa-%d9%86%d8%a7/"
@@ -39881,7 +39867,7 @@ window.__VALHALLA_BAZAAR__ = {
           "Wi-Fi 7 · USB-C · MagSafe"
         ]
       ],
-      "syncedUsdRate": 295644,
+      "syncedUsdRate": 292201,
       "minPriceToman": 340000000,
       "maxPriceToman": 579000000,
       "usdPrice": 1199,
@@ -40887,7 +40873,7 @@ window.__VALHALLA_BAZAAR__ = {
           "550W 80+ Bronze"
         ]
       ],
-      "syncedUsdRate": 295644,
+      "syncedUsdRate": 292201,
       "minPriceToman": 166000000,
       "maxPriceToman": 166000000,
       "usdPrice": 299,
