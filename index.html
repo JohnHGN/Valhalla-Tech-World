@@ -50,7 +50,7 @@
     <link rel="icon" href="assets/brand/favicon-light-512.png?v=20261129" type="image/png" media="(prefers-color-scheme: light)" />
     <link rel="apple-touch-icon" href="assets/brand/favicon-dark-512.png?v=20261129" />
     <script src="theme.js?v=20261209-thm-v27"></script>
-    <link rel="stylesheet" href="styles.css?v=20261212-forge-glass-v5" />
+    <link rel="stylesheet" href="styles.css?v=20261212-daily-glass-v1" />
     <link rel="stylesheet" href="news.css?v=20261209-thm-v27" />
     <link rel="stylesheet" href="bazaar.css?v=20261209-thm-v27" />
     <script src="assets/farsisaz/live-games.js?v=20261209-thm-v27" defer></script>
@@ -60,6 +60,7 @@
     <script src="assets/bazaar/catalog.js?v=20261209-thm-v27" defer></script>
     <script src="assets/forge/catalog.js?v=20261209-thm-v27" defer></script>
     <script src="script.js?v=20261212-podcast-glass-v1" defer></script>
+    <script src="daily-motivation.js?v=20261212-daily-v1" defer></script>
     <script src="news.js?v=20261209-thm-v27" defer></script>
     <script src="bazaar.js?v=20261209-thm-v27" defer></script>
   </head>
@@ -209,6 +210,7 @@
           <a href="#bazaar" class="mobile-link">بازارگردی والهالا (مقایسه قیمت بازار)</a>
           <a href="#valhalla-forge" class="mobile-link">اسمبل هوشمند والهالا (Valhalla Forge ↗)</a>
           <a href="#podcasts" class="mobile-link">پادکست‌های والهالا</a>
+          <a href="#daily-motivation" class="mobile-link">انگیزه روزانه · Daily Motivation</a>
           <a href="https://t.me/Valhalla_HQ" target="_blank" rel="noopener noreferrer" class="mobile-link">کانال تلگرام @Valhalla_HQ ↗</a>
           <a href="#contact" class="mobile-link">ارتباط با ما</a>
           <div class="mobile-menu-actions">
@@ -336,6 +338,15 @@
             </svg>
           </span>
           <span class="side-dock-label">پادکست</span>
+        </a>
+
+        <a href="#daily-motivation" class="side-dock-item" data-dock-target="daily-motivation" title="انگیزه روزانه">
+          <span class="side-dock-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 2.7 14.4 9.6 21.3 12l-6.9 2.4L12 21.3l-2.4-6.9L2.7 12l6.9-2.4L12 2.7Z"/><path d="m19 2 .8 2.2L22 5l-2.2.8L19 8l-.8-2.2L16 5l2.2-.8L19 2Z"/>
+            </svg>
+          </span>
+          <span class="side-dock-label">انگیزه روزانه</span>
         </a>
 
         <a href="https://t.me/Valhalla_HQ" target="_blank" rel="noopener noreferrer" class="side-dock-item" title="کانال تلگرام">
@@ -1944,6 +1955,63 @@
           </div>
         </section>
 
+        <!-- بخش انگیزه روزانه: سه یادداشت دوزبانه با خوانش صوتی -->
+        <section class="section daily-motivation-section" id="daily-motivation" aria-labelledby="daily-motivation-title">
+          <div class="container">
+            <div class="section-head reveal">
+              <span class="section-label" lang="en">DAILY TRANSMISSION</span>
+              <h2 id="daily-motivation-title" class="section-title">انگیزه‌ی روزانه <bdi class="daily-motivation-title-en" lang="en">Daily Motivation</bdi></h2>
+              <p class="section-sub">سه یادآوری کوتاه برای حرکت بعدی؛ هر روز تازه، با ریتم خودت.</p>
+            </div>
+
+            <article class="daily-motivation-card reveal" aria-live="polite">
+              <div class="daily-motivation-orbit" aria-hidden="true"></div>
+              <header class="daily-motivation-topline">
+                <div class="daily-motivation-kicker">
+                  <span class="daily-motivation-spark" aria-hidden="true">✳</span>
+                  <span lang="en">VALHALLA / DAILY SPARK</span>
+                </div>
+                <time class="daily-motivation-date" id="daily-motivation-date"></time>
+              </header>
+
+              <div class="daily-motivation-reading" id="daily-motivation-reading">
+                <span class="daily-motivation-index" id="daily-motivation-index" lang="en">01 / 03</span>
+                <blockquote class="daily-motivation-quote" id="daily-motivation-quote" lang="en" dir="ltr"></blockquote>
+                <p class="daily-motivation-byline" id="daily-motivation-byline">یادداشت روز والهالا</p>
+              </div>
+
+              <div class="daily-motivation-actions">
+                <div class="daily-motivation-navigation" role="group" aria-label="جابه‌جایی بین متن‌های امروز">
+                  <button class="daily-motivation-icon-btn" id="daily-motivation-prev" type="button" aria-label="متن قبلی">‹</button>
+                  <div class="daily-motivation-progress" id="daily-motivation-progress" aria-label="انتخاب متن روزانه"></div>
+                  <button class="daily-motivation-icon-btn" id="daily-motivation-next" type="button" aria-label="متن بعدی">›</button>
+                </div>
+                <div class="daily-motivation-tools">
+                  <button class="daily-motivation-tool" id="daily-motivation-language" type="button" aria-label="تغییر زبان متن به فارسی">
+                    <span aria-hidden="true">文</span><b>فارسی</b>
+                  </button>
+                  <button class="daily-motivation-tool daily-motivation-speak" id="daily-motivation-speak" type="button" aria-pressed="false">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4V5Z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/></svg>
+                    <b id="daily-motivation-speak-label">خوانش حماسی</b>
+                  </button>
+                  <button class="daily-motivation-tool" id="daily-motivation-copy" type="button" aria-label="کپی متن انگیزشی">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M16 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h3"/></svg>
+                    <b id="daily-motivation-copy-label">کپی متن</b>
+                  </button>
+                </div>
+              </div>
+
+              <footer class="daily-motivation-sources">
+                <span>الهام‌گرفته از</span>
+                <a href="https://www.insightoftheday.com" target="_blank" rel="noopener noreferrer" lang="en">Insight of the Day ↗</a>
+                <i aria-hidden="true">·</i>
+                <a href="https://nicolewayland.com/blog/thirtydaysofmotivation" target="_blank" rel="noopener noreferrer" lang="en">Thirty Days of Motivation ↗</a>
+              </footer>
+              <span class="visually-hidden" id="daily-motivation-status" role="status" aria-live="polite"></span>
+            </article>
+          </div>
+        </section>
+
         <!-- بخش ۵: ارتباط با ما -->
         <section class="section contact-section" id="contact" aria-labelledby="contact-title">
           <div class="container">
@@ -2218,6 +2286,7 @@
               <li><a href="#bazaar">بازارگردی والهالا</a> · <a href="bazaar.html" target="_blank" rel="noopener noreferrer">صفحه کامل ↗</a></li>
               <li><a href="#valhalla-forge">اسمبل هوشمند والهالا</a> · <a href="forge.html">ورود به Valhalla Forge ↗</a></li>
               <li><a href="#podcasts">پادکست‌های والهالا</a></li>
+              <li><a href="#daily-motivation">انگیزه‌ی روزانه</a></li>
             </ul>
           </div>
 
