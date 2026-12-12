@@ -6905,9 +6905,8 @@ html[data-theme="light"] .podcast-shell .podcast-player-frame { background: tran
 .daily-motivation-reading { display: grid; justify-items: center; max-width: 760px; min-height: 190px; margin: 25px auto 22px; text-align: center; transition: opacity .16s ease, transform .16s ease; }
 .daily-motivation-reading.is-changing { opacity: .25; transform: translateY(5px); }
 .daily-motivation-index { padding: 4px 10px; border: 1px solid rgba(22,208,186,.22); border-radius: 999px; background: rgba(22,208,186,.075); color: var(--accent-bright); font: 600 .66rem/1.5 var(--font-en-heading); letter-spacing: .12em; }
-.daily-motivation-quote { align-self: center; max-width: 740px; margin: 17px 0 13px; color: var(--text); font: 500 clamp(1.18rem, 2.5vw, 2rem)/1.65 var(--font-en); letter-spacing: -.035em; text-wrap: balance; }
-.daily-motivation-quote.is-persian { font-family: var(--font-fa); font-size: clamp(1.12rem, 2.2vw, 1.75rem); letter-spacing: 0; }
-.daily-motivation-byline { color: var(--text-muted); font-size: .78rem; }
+.daily-motivation-quote { align-self: center; max-width: 740px; margin: 17px 0 7px; color: var(--text); font: 600 clamp(1.35rem, 2.75vw, 2.25rem)/1.55 "Cinzel", Georgia, serif; letter-spacing: .012em; text-wrap: balance; text-shadow: 0 0 22px rgba(22,208,186,.14); }
+.daily-motivation-translation { max-width: 720px; margin: 13px 0 0; color: var(--text-secondary); font: 400 clamp(.98rem, 1.65vw, 1.18rem)/1.95 var(--font-fa); text-wrap: pretty; }
 .daily-motivation-actions { justify-content: space-between; gap: 18px; padding-top: 19px; border-top: 1px solid rgba(255,255,255,.10); }
 .daily-motivation-navigation { gap: 11px; }
 .daily-motivation-icon-btn,
@@ -6917,14 +6916,8 @@ html[data-theme="light"] .podcast-shell .podcast-player-frame { background: tran
 .daily-motivation-tool { min-height: 42px; padding: 0 13px; border-radius: 13px; font-size: .78rem; }
 .daily-motivation-tool svg { width: 18px; height: 18px; color: var(--accent); }
 .daily-motivation-tool b { font-weight: 600; }
-.daily-motivation-speak { border-color: rgba(22,208,186,.35); }
-.daily-motivation-speak[aria-pressed="true"] { color: var(--on-accent); border-color: transparent; background: linear-gradient(120deg, var(--accent), #7bf4dc); box-shadow: 0 0 24px rgba(22,208,186,.3); }
-.daily-motivation-speak[aria-pressed="true"] svg { color: currentColor; }
 .daily-motivation-icon-btn:hover,
 .daily-motivation-tool:hover { transform: translateY(-2px); border-color: rgba(22,208,186,.66); color: var(--accent-bright); box-shadow: 0 8px 22px rgba(0,0,0,.16), 0 0 20px rgba(22,208,186,.10); }
-.daily-motivation-progress { display: flex; align-items: center; gap: 7px; padding: 0 4px; }
-.daily-motivation-dot { width: 8px; height: 8px; padding: 0; border: 0; border-radius: 50%; background: rgba(255,255,255,.28); cursor: pointer; transition: width var(--transition), background var(--transition), box-shadow var(--transition); }
-.daily-motivation-dot.is-active { width: 24px; border-radius: 99px; background: var(--accent); box-shadow: 0 0 13px rgba(22,208,186,.6); }
 .daily-motivation-sources { justify-content: center; gap: 8px; flex-wrap: wrap; margin-top: 20px; color: var(--text-muted); font-size: .69rem; }
 .daily-motivation-sources a { color: var(--text-secondary); transition: color var(--transition); }
 .daily-motivation-sources a:hover { color: var(--accent); }
@@ -6941,14 +6934,13 @@ html[data-theme="light"] .daily-motivation-card {
 html[data-theme="light"] .daily-motivation-actions { border-top-color: rgba(17,48,50,.12); }
 html[data-theme="light"] .daily-motivation-icon-btn,
 html[data-theme="light"] .daily-motivation-tool { color: #315052; border-color: rgba(10,151,137,.22); background: linear-gradient(145deg, rgba(255,255,255,.76), rgba(22,208,186,.08)); box-shadow: inset 0 1px 0 rgba(255,255,255,.9), 0 5px 17px rgba(24,75,78,.06); }
-html[data-theme="light"] .daily-motivation-speak[aria-pressed="true"] { color: #062a27; background: linear-gradient(120deg, #14c8b1, #6debd6); }
-html[data-theme="light"] .daily-motivation-dot { background: rgba(20,60,62,.22); }
-html[data-theme="light"] .daily-motivation-dot.is-active { background: #089987; }
 @media (max-width: 640px) {
   .daily-motivation-card { min-height: 0; padding: 20px 16px; border-radius: 21px; }
   .daily-motivation-topline { align-items: flex-start; }
   .daily-motivation-kicker { font-size: .58rem; letter-spacing: .09em; }
   .daily-motivation-reading { min-height: 200px; margin-block: 22px 18px; }
+  .daily-motivation-quote { font-size: clamp(1.25rem, 6vw, 1.7rem); }
+  .daily-motivation-translation { margin-top: 10px; }
   .daily-motivation-actions { align-items: stretch; flex-direction: column-reverse; }
   .daily-motivation-navigation { justify-content: center; }
   .daily-motivation-tools { justify-content: center; flex-wrap: wrap; }
