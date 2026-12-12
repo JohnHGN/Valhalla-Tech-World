@@ -138,18 +138,9 @@ const VPN_GUIDES = {
 
 /* ---------- استایل همگام‌سازی پلیر پادکست درون audio-player/ با فرم و فونت والهالا ---------- */
 const PODCAST_IFRAME_CSS = `
-  html, body {
+  html, body, .vp-container {
     font-family: "Vazirmatn", system-ui, -apple-system, sans-serif !important;
-  }
-
-  .vp-pill, .vp-btn, .vp-list-play, .vp-status {
-    border-radius: 3px !important;
-    clip-path: polygon(6px 0, calc(100% - 6px) 0, 100% 6px, 100% calc(100% - 6px), calc(100% - 6px) 100%, 6px 100%, 0 calc(100% - 6px), 0 6px) !important;
-  }
-
-  .vp-play-btn {
-    border-radius: 4px !important;
-    clip-path: polygon(12px 0, calc(100% - 12px) 0, 100% 12px, 100% calc(100% - 12px), calc(100% - 12px) 100%, 12px 100%, 0 calc(100% - 12px), 0 12px) !important;
+    background: transparent !important;
   }
 `;
 
@@ -179,6 +170,33 @@ function syncPodcastPlayerTheme() {
   const iframe = frameWrap.querySelector("iframe");
   if (!iframe) return;
 
+  const syncEmbeddedPodcastTheme = () => {
+    try {
+      const doc = iframe.contentDocument || iframe.contentWindow?.document;
+      const docRoot = doc?.documentElement;
+      if (!docRoot) return;
+
+      const siteRoot = document.documentElement;
+      const siteStyles = window.getComputedStyle(siteRoot);
+      docRoot.dataset.theme = siteRoot.dataset.theme || "dark";
+      docRoot.style.colorScheme = docRoot.dataset.theme;
+      [
+        ["--accent", "--vp-accent"],
+        ["--accent-hover", "--vp-accent-hover"],
+        ["--accent-bright", "--vp-accent-bright"],
+        ["--accent-text", "--vp-accent-text"],
+        ["--on-accent", "--vp-on-accent"],
+        ["--accent-surface", "--vp-accent-surface"],
+        ["--accent-border", "--vp-accent-border"],
+      ].forEach(([siteToken, playerToken]) => {
+        const value = siteStyles.getPropertyValue(siteToken).trim();
+        if (value) docRoot.style.setProperty(playerToken, value);
+      });
+    } catch {
+      // Keep the player usable if the frame is ever served cross-origin.
+    }
+  };
+
   const injectStyles = () => {
     try {
       const doc = iframe.contentDocument || iframe.contentWindow?.document;
@@ -191,6 +209,7 @@ function syncPodcastPlayerTheme() {
         doc.head.appendChild(styleTag);
       }
       styleTag.textContent = PODCAST_IFRAME_CSS;
+      syncEmbeddedPodcastTheme();
 
       const adjustHeight = () => {
         const contentH = doc.documentElement?.scrollHeight || doc.body?.scrollHeight || 0;
@@ -209,6 +228,8 @@ function syncPodcastPlayerTheme() {
   if (iframe.contentDocument?.readyState === "complete") {
     injectStyles();
   }
+  const themeObserver = new MutationObserver(syncEmbeddedPodcastTheme);
+  themeObserver.observe(document.documentElement, { attributes: true, attributeFilter: ["data-theme", "style"] });
 }
 
 /* ---------- وضعیت سراسری اپلیکیشن ---------- */

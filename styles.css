@@ -6788,6 +6788,65 @@ html[data-theme="light"] .forge-portal-preset-link {
   .footer-bottom .footer-handles { width: 100%; justify-self: auto; }
 }
 
+/* Liquid-glass Valhalla Audio shell around the embedded player. */
+.podcast-shell {
+  position: relative;
+  isolation: isolate;
+  max-width: 1100px;
+  border: 1px solid rgba(137,239,225,.30);
+  border-radius: 26px;
+  background:
+    radial-gradient(ellipse at 10% 0%, rgba(22,208,186,.13), transparent 44%),
+    radial-gradient(ellipse at 100% 100%, rgba(112,108,255,.09), transparent 43%),
+    linear-gradient(145deg, rgba(255,255,255,.095), rgba(17,27,34,.30) 55%, rgba(22,208,186,.055));
+  box-shadow: 0 24px 70px rgba(0,0,0,.26), inset 0 1px 0 rgba(255,255,255,.20), 0 0 38px rgba(22,208,186,.08);
+  -webkit-backdrop-filter: blur(28px) saturate(155%);
+  backdrop-filter: blur(28px) saturate(155%);
+}
+.podcast-shell::before {
+  position: absolute;
+  z-index: 0;
+  inset: 0;
+  content: "";
+  border-radius: inherit;
+  background: linear-gradient(115deg, rgba(255,255,255,.10), transparent 22%, transparent 78%, rgba(22,208,186,.045));
+  pointer-events: none;
+}
+.podcast-shell > * { position: relative; z-index: 1; }
+.podcast-bar {
+  min-height: 60px;
+  border-bottom-color: rgba(255,255,255,.10);
+  background: linear-gradient(90deg, rgba(255,255,255,.035), rgba(22,208,186,.07));
+  -webkit-backdrop-filter: blur(20px);
+  backdrop-filter: blur(20px);
+}
+.podcast-bar-right { letter-spacing: .01em; }
+.podcast-eq i { box-shadow: 0 0 10px rgba(22,208,186,.72); animation: podcast-eq-glow 1.3s ease-in-out infinite alternate; }
+.podcast-eq i:nth-child(2) { animation-delay: -.45s; }
+.podcast-eq i:nth-child(3) { animation-delay: -.9s; }
+.podcast-player-frame,
+.podcast-shell .podcast-player-frame,
+.podcast-shell .podcast-player-frame iframe {
+  background: transparent !important;
+}
+.podcast-shell .podcast-player-frame { min-height: 480px; }
+html[data-theme="light"] .podcast-shell {
+  border-color: rgba(10,151,137,.25);
+  background:
+    radial-gradient(ellipse at 10% 0%, rgba(22,208,186,.15), transparent 44%),
+    radial-gradient(ellipse at 100% 100%, rgba(113,139,255,.08), transparent 43%),
+    linear-gradient(145deg, rgba(255,255,255,.78), rgba(232,243,244,.56) 55%, rgba(22,208,186,.075));
+  box-shadow: 0 22px 55px rgba(23,56,61,.12), inset 0 1px 0 rgba(255,255,255,.8), 0 0 32px rgba(22,208,186,.07);
+}
+html[data-theme="light"] .podcast-bar { border-bottom-color: rgba(17,48,50,.10); background: linear-gradient(90deg, rgba(255,255,255,.40), rgba(22,208,186,.07)); }
+html[data-theme="light"] .podcast-shell .podcast-player-frame { background: transparent !important; box-shadow: none; }
+@keyframes podcast-eq-glow { from { opacity:.55; transform:scaleY(.78); } to { opacity:1; transform:scaleY(1.08); } }
+@media (max-width: 600px) {
+  .podcast-shell { border-radius: 20px; }
+  .podcast-bar { padding: 12px 14px; }
+  .podcast-bar-meta { font-size: .68rem; }
+}
+
 /* Home Forge showcase: translucent product glass with a Hyperion case visual. */
 .forge-home-section { position: relative; }
 .forge-portal-card {
