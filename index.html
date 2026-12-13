@@ -21,7 +21,10 @@
         "@graph": [
           {
             "@type": "Organization",
+            "@id": "https://valhallahq.ir/#organization",
             "name": "Valhalla",
+            "url": "https://valhallahq.ir/",
+            "logo": "https://valhallahq.ir/assets/brand/valhalla-logo-dark-transparent-2048.png",
             "description": "قلمرو فناوری، دانش و نوآوری",
             "sameAs": [
               "https://t.me/Valhalla_HQ",
@@ -31,9 +34,11 @@
           },
           {
             "@type": "WebSite",
+            "@id": "https://valhallahq.ir/#website",
+            "url": "https://valhallahq.ir/",
             "name": "Valhalla",
             "inLanguage": "fa-IR",
-            "publisher": { "@type": "Organization", "name": "Valhalla" }
+            "publisher": { "@id": "https://valhallahq.ir/#organization" }
           }
         ]
       }
@@ -63,7 +68,9 @@
     <script src="daily-motivation.js?v=20261212-daily-v2" defer></script>
     <script src="news.js?v=20261209-thm-v27" defer></script>
     <script src="bazaar.js?v=20261209-thm-v27" defer></script>
-  </head>
+    <link rel="canonical" href="https://valhallahq.ir/" />
+  <meta property="og:url" content="https://valhallahq.ir/" />
+</head>
   <body>
 
     <!-- فیلتر انکسار شیشه مایع (Liquid Glass Refraction) -->
