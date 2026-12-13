@@ -2,7 +2,20 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://valhallahq.ir/</loc>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://valhallahq.ir/gallery.html</loc>
+  </url>
+  <url>
+    <loc>https://valhallahq.ir/forge.html</loc>
+  </url>
+  <url>
+    <loc>https://valhallahq.ir/bazaar.html</loc>
+  </url>
+  <url>
+    <loc>https://valhallahq.ir/tech-news.html</loc>
+  </url>
+  <url>
+    <loc>https://valhallahq.ir/gaming-news.html</loc>
   </url>
 </urlset>
