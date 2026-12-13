@@ -38,6 +38,10 @@ const CATEGORY_META = {
     fa: "شهر، معماری مدرن و فرهنگ شهری",
     en: "URBAN SKYLINE, ARCHITECTURE & STREET",
   },
+  gaming: { fa: "بازی‌ها و شخصیت‌های سینمایی", en: "GAMES, HEROES & CINEMATIC WORLDS" },
+  cars: { fa: "خودروهای اسپرت و سوپراسپرت", en: "SPORTS CARS & AUTOMOTIVE WALLPAPERS" },
+  wildlife: { fa: "حیات‌وحش و حیوانات", en: "WILDLIFE & ANIMAL PORTRAITS" },
+  other: { fa: "تصاویر متنوع و موضوعی", en: "CURATED WALLPAPERS & OTHER THEMES" },
 };
 
 const FOLDER_ALIASES = {
@@ -61,6 +65,7 @@ const FOLDER_ALIASES = {
   city: "city",
   urban: "city",
   architecture: "city",
+  gaming: "gaming", games: "gaming", cars: "cars", automotive: "cars", wildlife: "wildlife", animals: "wildlife", other: "other",
 };
 
 let allWallpapers = [];
@@ -118,7 +123,21 @@ function normalizeCategoryFromPath(relPath) {
   for (const [key, cat] of Object.entries(FOLDER_ALIASES)) {
     if (low.includes(key)) return cat;
   }
-  return "mac-minimal";
+  return inferWallpaperCategory(clean);
+}
+
+function inferWallpaperCategory(value = "") {
+  const text = String(value).toLowerCase();
+  const matches = (pattern) => pattern.test(text);
+  if (matches(/call[-_ ]of[-_ ]duty|battlefield|delta[-_ ]force|mortal[-_ ]shell|black[-_ ]myth|sun[-_ ]wukong|gears[-_ ]of[-_ ]war|red[-_ ]dead|cyberpunk|grand[-_ ]theft[-_ ]auto|gta[-_ ]|spider[-_ ]?man|spiderman|marvel|devil[-_ ]may[-_ ]cry|witcher|warhammer|pubg|jinx|kratos|thor|wonder[-_ ]woman|hulk|joker|harley[-_ ]quinn/)) return "gaming";
+  if (matches(/porsche|\\bbmw\\b|ford[-_ ]mustang|ferrari|lamborghini|bugatti|automotive/)) return "cars";
+  if (matches(/deer|duck|retriever|rabbit|wildlife|animals?/)) return "wildlife";
+  if (matches(/nasa|cosmic|cosmos|galaxy|space|planet|abstract|neon[-_ ]laser|geometric/)) return "space-abstract";
+  if (matches(/\\bcity\\b|urban|architecture|skyline|new[-_ ]york|eiffel|paris|tokyo|street|apple[-_ ]store|church|canal|riverboat/)) return "city";
+  if (matches(/nature|landscape|forest|mountains?|waterfall|falls|sunrise|sunset|ocean|sea|island|lake|desert|flowers?|trees?|valley|cliff|coast|dolomites|faroe|iceland|skye|queensland/)) return "nature";
+  if (matches(/noir|midnight|dark[-_ ]|amoled/)) return "dark-amoled";
+  if (matches(/minimal|macbook|desktop[-_ ]setup|computer[-_ ]setup|apple[-_ ]store/)) return "mac-minimal";
+  return "other";
 }
 
 function formatAutoTitle(filename) {
