@@ -133,7 +133,7 @@ function inferWallpaperCategory(value = "") {
   if (matches(/porsche|\\bbmw\\b|ford[-_ ]mustang|ferrari|lamborghini|bugatti|automotive/)) return "cars";
   if (matches(/deer|duck|retriever|rabbit|wildlife|animals?/)) return "wildlife";
   if (matches(/nasa|cosmic|cosmos|galaxy|space|planet|abstract|neon[-_ ]laser|geometric/)) return "space-abstract";
-  if (matches(/\\bcity\\b|urban|architecture|skyline|new[-_ ]york|eiffel|paris|tokyo|street|apple[-_ ]store|church|canal|riverboat/)) return "city";
+  if (matches(/city|urban|architecture|skyline|new[-_ ]york|eiffel|paris|tokyo|street|apple[-_ ]store|church|canal|riverboat/)) return "city";
   if (matches(/nature|landscape|forest|mountains?|waterfall|falls|sunrise|sunset|ocean|sea|island|lake|desert|flowers?|trees?|valley|cliff|coast|dolomites|faroe|iceland|skye|queensland/)) return "nature";
   if (matches(/noir|midnight|dark[-_ ]|amoled/)) return "dark-amoled";
   if (matches(/minimal|macbook|desktop[-_ ]setup|computer[-_ ]setup|apple[-_ ]store/)) return "mac-minimal";
