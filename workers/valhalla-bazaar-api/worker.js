@@ -1447,7 +1447,7 @@ function canonicalUrl(url) {
 
 async function translateText(text, targetLang = "fa") {
   if (!text || !text.trim()) return "";
-  const cleanText = text.trim().slice(0, 1200);
+  const cleanText = decodeHtmlEntities(text.trim()).slice(0, 1200);
   try {
     const q = encodeURIComponent(cleanText);
     const url = `https://translate.googleapis.com/translate_a/single?client=gtx&sl=auto&tl=${targetLang}&dt=t&q=${q}`;
@@ -1455,7 +1455,7 @@ async function translateText(text, targetLang = "fa") {
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     const data = await res.json();
     const translated = data[0]?.map(p => p[0]).join("") || "";
-    if (translated && translated.trim()) return translated.trim();
+    if (translated && translated.trim()) return decodeHtmlEntities(translated.trim());
   } catch (e) {
     console.warn("Google Translate failed:", e.message);
   }
@@ -1465,9 +1465,37 @@ async function translateText(text, targetLang = "fa") {
     if (!res2.ok) throw new Error(`HTTP ${res2.status}`);
     const data2 = await res2.json();
     const translated = data2?.responseData?.translatedText || "";
-    if (translated && translated.trim() && !translated.includes("MYMEMORY WARNING")) return translated.trim();
+    if (translated && translated.trim() && !translated.includes("MYMEMORY WARNING")) return decodeHtmlEntities(translated.trim());
   } catch (e) {
     console.warn("MyMemory Translate failed:", e.message);
+  }
+  return "";
+}
+
+async function fetchArticleImage(articleUrl) {
+  if (!articleUrl || articleUrl.includes("news.google.com")) return "";
+  try {
+    const res = await fetchWithTimeout(articleUrl, { headers: { Accept: "text/html,application/xhtml+xml" } }, 2500);
+    if (!res.ok) return "";
+    const html = await res.text();
+    const headEnd = html.indexOf("</head>");
+    const headHtml = headEnd > 0 ? html.slice(0, headEnd) : html.slice(0, 50000);
+    const patterns = [
+      /<meta[^>]+property=["']og:image["'][^>]+content=["']([^"']+)["']/i,
+      /<meta[^>]+content=["']([^"']+)["'][^>]+property=["']og:image["']/i,
+      /<meta[^>]+name=["']twitter:image(?::src)?["'][^>]+content=["']([^"']+)["']/i,
+      /<meta[^>]+content=["']([^"']+)["'][^>]+name=["']twitter:image(?::src)?["']/i,
+    ];
+    for (const pat of patterns) {
+      const m = headHtml.match(pat);
+      if (m && m[1]) {
+        let url = m[1].trim();
+        if (url.startsWith("//")) url = "https:" + url;
+        if (url.startsWith("http")) return url;
+      }
+    }
+  } catch {
+    return "";
   }
   return "";
 }
@@ -1643,6 +1671,7 @@ async function handleLiveNews(url) {
     return jsonResponse({ error: "Invalid channel. Use ?channel=tech or ?channel=gaming" }, 400);
   }
 
+  const forceRefresh = url.searchParams.get("force") === "1";
   const sources = channel === "tech" ? NEWS_SOURCES_TECH : NEWS_SOURCES_GAMING;
   const catMap = channel === "tech" ? TECH_CATS : GAMING_CATS;
   const maxAge = channel === "tech" ? 10 : 14;
@@ -1662,6 +1691,18 @@ async function handleLiveNews(url) {
   unique.sort((a, b) => b.publishedTs - a.publishedTs);
 
   const topItems = unique.slice(0, channel === "tech" ? 40 : 60);
+
+  // Fetch missing images for top 8 articles without images (parallel, 2.5s timeout each)
+  const itemsNeedingImages = topItems.filter(item => !item.image).slice(0, 8);
+  if (itemsNeedingImages.length > 0) {
+    const imagePromises = itemsNeedingImages.map(item => fetchArticleImage(item.url));
+    const imageResults = await Promise.allSettled(imagePromises);
+    imageResults.forEach((result, idx) => {
+      if (result.status === "fulfilled" && result.value) {
+        itemsNeedingImages[idx].image = result.value;
+      }
+    });
+  }
 
   const englishItems = topItems.filter(item => item.sourceLanguage !== "fa" && !hasPersian(item.titleEn));
   const persianItems = topItems.filter(item => item.sourceLanguage === "fa" || hasPersian(item.titleEn));
@@ -1794,8 +1835,11 @@ export default {
 
     const cache = caches.default;
     const cacheKey = new Request(url.toString(), { method: "GET" });
-    const cached = await cache.match(cacheKey);
-    if (cached) return cached;
+    const forceRefresh = url.searchParams.get("force") === "1";
+    if (!forceRefresh) {
+      const cached = await cache.match(cacheKey);
+      if (cached) return cached;
+    }
 
     let response;
     if (url.pathname === "/search") {
@@ -1810,7 +1854,7 @@ export default {
       response = jsonResponse({ error: "Not Found" }, 404);
     }
 
-    if (response.status === 200) {
+    if (response.status === 200 && !forceRefresh) {
       ctx.waitUntil(cache.put(cacheKey, response.clone()));
     }
     return response;

@@ -2725,10 +2725,6 @@ async function initFarsisazShowcase() {
 
   function renderTabs(games) {
     activeGames = games;
-    const moreLink = tabsWrap.querySelector(".fs-more-games-tab");
-    const moreHtml = moreLink
-      ? moreLink.outerHTML
-      : `<a class="btn btn-hud btn-sm fs-more-games-tab" href="https://farsisaz.com/" target="_blank" rel="noopener noreferrer" title="مشاهده همه بازی‌های فارسی‌سازی‌شده در فارسیساز"><span>+ ده‌ها بازی دیگر… ↗</span></a>`;
 
     const tabButtonsHtml = games
       .map((game, idx) => {
@@ -2741,7 +2737,7 @@ async function initFarsisazShowcase() {
       })
       .join("");
 
-    tabsWrap.innerHTML = tabButtonsHtml + moreHtml;
+    tabsWrap.innerHTML = tabButtonsHtml;
     showGame(0);
   }
 
