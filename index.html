@@ -47,10 +47,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="preconnect" href="https://esm.sh" crossorigin />
-    <link rel="dns-prefetch" href="https://esm.sh" />
     <link rel="preconnect" href="https://valhalla-gemini-proxy.knjhgbtbp9.workers.dev" crossorigin />
-    <link rel="dns-prefetch" href="https://valhalla-gemini-proxy.knjhgbtbp9.workers.dev" />
-    <link rel="preconnect" href="https://api.open-meteo.com" crossorigin />
     <link rel="dns-prefetch" href="https://api.open-meteo.com" />
     <link
       href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Inter:wght@400;500;600;700&family=Orbitron:wght@500;600;700;800&family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap"
@@ -397,11 +394,13 @@
             muted
             loop
             playsinline
-            preload="auto"
+            preload="metadata"
+            poster="assets/valhalla-hero-bg.jpeg"
+            fetchpriority="high"
             aria-hidden="true"
             tabindex="-1"
           >
-            <source src="assets/valhalla-home-hero.mp4" type="video/mp4" fetchpriority="high" />
+            <source src="assets/valhalla-home-hero.mp4" type="video/mp4" />
           </video>
           <div class="hero-video-scrim" aria-hidden="true"></div>
           <div class="hero-hud-corners" aria-hidden="true">
@@ -2818,11 +2817,21 @@
         });
       }
 
-      if ('requestIdleCallback' in window) {
-        requestIdleCallback(init3DViewer, { timeout: 2000 });
-      } else {
-        setTimeout(init3DViewer, 2000);
-      }
+      (() => {
+        let started = false;
+        const start = () => {
+          if (started) return;
+          started = true;
+          init3DViewer();
+          cleanup();
+        };
+        const cleanup = () => {
+          ['mousemove', 'scroll', 'touchstart', 'keydown'].forEach(e => window.removeEventListener(e, start, { passive: true }));
+          clearTimeout(timer);
+        };
+        ['mousemove', 'scroll', 'touchstart', 'keydown'].forEach(e => window.addEventListener(e, start, { passive: true }));
+        const timer = setTimeout(start, 3500);
+      })();
     </script>
   </body>
 </html>
