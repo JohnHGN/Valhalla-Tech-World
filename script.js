@@ -3725,7 +3725,8 @@ async function handleForgotEmail(e) {
     });
     // Show OTP form
     form.hidden = true;
-    document.getElementById("account-otp-form")?.hidden = false;
+    const otpForm = document.getElementById("account-otp-form");
+    if (otpForm) otpForm.hidden = false;
     showToast("کد تأیید به ایمیل شما ارسال شد", "success");
   } catch (err) {
     if (err.status === 404) setFieldError(form, "email", "حسابی با این ایمیل یافت نشد");
@@ -3802,12 +3803,18 @@ async function loadDashboardData() {
   if (!currentSession?.user) return;
 
   const u = currentSession.user;
-  document.getElementById("dashboard-display-name")?.textContent = u.displayName || "—";
-  document.getElementById("dashboard-email")?.textContent = u.email || "—";
-  document.getElementById("dashboard-name")?.value = u.displayName || "";
-  document.getElementById("dashboard-telegram")?.value = u.telegramId || "";
-  document.getElementById("dashboard-joined")?.textContent = u.createdAt ? new Date(u.createdAt).toLocaleDateString("fa-IR") : "—";
-  document.getElementById("dashboard-last-login")?.textContent = u.lastLogin ? new Date(u.lastLogin).toLocaleDateString("fa-IR") : "—";
+  const displayNameEl = document.getElementById("dashboard-display-name");
+  const emailEl = document.getElementById("dashboard-email");
+  const nameEl = document.getElementById("dashboard-name");
+  const telegramEl = document.getElementById("dashboard-telegram");
+  const joinedEl = document.getElementById("dashboard-joined");
+  const lastLoginEl = document.getElementById("dashboard-last-login");
+  if (displayNameEl) displayNameEl.textContent = u.displayName || "—";
+  if (emailEl) emailEl.textContent = u.email || "—";
+  if (nameEl) nameEl.value = u.displayName || "";
+  if (telegramEl) telegramEl.value = u.telegramId || "";
+  if (joinedEl) joinedEl.textContent = u.createdAt ? new Date(u.createdAt).toLocaleDateString("fa-IR") : "—";
+  if (lastLoginEl) lastLoginEl.textContent = u.lastLogin ? new Date(u.lastLogin).toLocaleDateString("fa-IR") : "—";
 
   // Load orders, bookmarks would be fetched here
   try {
