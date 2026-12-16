@@ -46,6 +46,12 @@
     <title>Valhalla | قلمرو فناوری، دانش و نوآوری</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preconnect" href="https://esm.sh" crossorigin />
+    <link rel="dns-prefetch" href="https://esm.sh" />
+    <link rel="preconnect" href="https://valhalla-gemini-proxy.knjhgbtbp9.workers.dev" crossorigin />
+    <link rel="dns-prefetch" href="https://valhalla-gemini-proxy.knjhgbtbp9.workers.dev" />
+    <link rel="preconnect" href="https://api.open-meteo.com" crossorigin />
+    <link rel="dns-prefetch" href="https://api.open-meteo.com" />
     <link
       href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Inter:wght@400;500;600;700&family=Orbitron:wght@500;600;700;800&family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap"
       rel="stylesheet"
@@ -395,7 +401,7 @@
             aria-hidden="true"
             tabindex="-1"
           >
-            <source src="assets/valhalla-home-hero.mp4" type="video/mp4" />
+            <source src="assets/valhalla-home-hero.mp4" type="video/mp4" fetchpriority="high" />
           </video>
           <div class="hero-video-scrim" aria-hidden="true"></div>
           <div class="hero-hud-corners" aria-hidden="true">
@@ -693,6 +699,8 @@
                     src="assets/cellfie-sim.svg"
                     alt="تصویر سیم‌کارت فیزیکی Cellfie گرجستان"
                     loading="lazy"
+                    width="200"
+                    height="200"
                   />
                   <div class="sim-product-copy">
                     <h4>Cellfie | گرجستان <bdi dir="ltr">+995</bdi></h4>
@@ -733,6 +741,8 @@
                     src="assets/eety-sim.svg"
                     alt="تصویر سیم‌کارت فیزیکی Eety اتریش"
                     loading="lazy"
+                    width="200"
+                    height="200"
                   />
                   <div class="sim-product-copy">
                     <h4>Eety | اتریش <bdi dir="ltr">+43</bdi></h4>
@@ -772,6 +782,8 @@
                     src="assets/vodafone-sim.svg"
                     alt="تصویر سیم‌کارت فیزیکی Vodafone انگلستان"
                     loading="lazy"
+                    width="200"
+                    height="200"
                   />
                   <div class="sim-product-copy">
                     <h4>Vodafone | انگلستان <bdi dir="ltr">+44</bdi></h4>
@@ -844,6 +856,8 @@
                   alt="بنر معرفی دستیار هوشمند دسکتاپ والهالا با هر دو اسکین سه‌بعدی در محیط ویندوز و مک"
                   class="pet-banner-img"
                   loading="lazy"
+                  width="1200"
+                  height="600"
                 />
                 <video
                   id="valhalla-pet-video"
@@ -1087,6 +1101,8 @@
                     alt="پیش‌نمایش تجربه زیرنویس فارسی بازی در سایت فارسیساز"
                     loading="lazy"
                     referrerpolicy="no-referrer"
+                    width="1200"
+                    height="675"
                     onerror="if(this.dataset.retried!=='1'){this.dataset.retried='1';this.src='assets/artbooks/01-god-of-war-ragnarok.jpg';}"
                   />
                   <div class="fs-screen-scrim" aria-hidden="true"></div>
@@ -1191,10 +1207,10 @@
                   شبیه‌ساز دسکتاپ مک و ویندوز ۱۱، امکان لایک کردن (قلب) و دانلود مستقیم کیفیت اصلی در پنجره مجزا.
                 </p>
                 <div class="gallery-portal-thumbs" aria-hidden="true">
-                  <img src="assets/wallpapers/thumbs/sam-roy-HUsmIfNr92g-unsplash-VALHALLA.webp" alt="" loading="lazy" />
-                  <img src="assets/wallpapers/thumbs/michal-kubalczyk-WecngmAT-KY-unsplash-VALHALLA.webp" alt="" loading="lazy" />
-                  <img src="assets/wallpapers/thumbs/alex-shuper-YWnLVmW7F4U-unsplash-VALHALLA.webp" alt="" loading="lazy" />
-                  <img src="assets/wallpapers/thumbs/greg-rakozy-oMpAz-DN-9I-unsplash-VALHALLA.webp" alt="" loading="lazy" />
+                  <img src="assets/wallpapers/thumbs/sam-roy-HUsmIfNr92g-unsplash-VALHALLA.webp" alt="" loading="lazy" width="200" height="112" />
+                  <img src="assets/wallpapers/thumbs/michal-kubalczyk-WecngmAT-KY-unsplash-VALHALLA.webp" alt="" loading="lazy" width="200" height="112" />
+                  <img src="assets/wallpapers/thumbs/alex-shuper-YWnLVmW7F4U-unsplash-VALHALLA.webp" alt="" loading="lazy" width="200" height="112" />
+                  <img src="assets/wallpapers/thumbs/greg-rakozy-oMpAz-DN-9I-unsplash-VALHALLA.webp" alt="" loading="lazy" width="200" height="112" />
                 </div>
               </div>
               <a
@@ -1230,19 +1246,19 @@
               <!-- اسلایدر تمام‌عرض بنرهای سینمایی با سوییچ خودکار -->
               <div class="ava-slides" id="ava-slides">
                 <figure class="ava-slide is-active" data-ava-slide="0">
-                  <img src="assets/avamovie/slide-action.jpg" alt="ژانر اکشن و بلاک‌باسترهای سینمایی در آوا مووی" loading="lazy" />
+                  <img src="assets/avamovie/slide-action.jpg" alt="ژانر اکشن و بلاک‌باسترهای سینمایی در آوا مووی" loading="lazy" width="1200" height="600" />
                 </figure>
                 <figure class="ava-slide" data-ava-slide="1">
-                  <img src="assets/avamovie/slide-thriller.jpg" alt="سریال‌های جنایی، معمایی و نئو-نوار در آوا مووی" loading="lazy" />
+                  <img src="assets/avamovie/slide-thriller.jpg" alt="سریال‌های جنایی، معمایی و نئو-نوار در آوا مووی" loading="lazy" width="1200" height="600" />
                 </figure>
                 <figure class="ava-slide" data-ava-slide="2">
-                  <img src="assets/avamovie/slide-scifi.jpg" alt="آثار علمی‌تخیلی و فضایی با کیفیت بالا در آوا مووی" loading="lazy" />
+                  <img src="assets/avamovie/slide-scifi.jpg" alt="آثار علمی‌تخیلی و فضایی با کیفیت بالا در آوا مووی" loading="lazy" width="1200" height="600" />
                 </figure>
                 <figure class="ava-slide" data-ava-slide="3">
-                  <img src="assets/avamovie/slide-epic.jpg" alt="فیلم‌ها و سریال‌های درام و تاریخی در آوا مووی" loading="lazy" />
+                  <img src="assets/avamovie/slide-epic.jpg" alt="فیلم‌ها و سریال‌های درام و تاریخی در آوا مووی" loading="lazy" width="1200" height="600" />
                 </figure>
                 <figure class="ava-slide" data-ava-slide="4">
-                  <img src="assets/avamovie/slide-drama.jpg" alt="پیشنهادهای سینمایی آخر هفته در آوا مووی" loading="lazy" />
+                  <img src="assets/avamovie/slide-drama.jpg" alt="پیشنهادهای سینمایی آخر هفته در آوا مووی" loading="lazy" width="1200" height="600" />
                 </figure>
               </div>
 
@@ -1699,6 +1715,8 @@
                     src="assets/iraanbaba/amazon-ae-cover.jpg"
                     alt="خرید مستقیم قطعات کامپیوتر، لپ‌تاپ و گجت‌ها از آمازون امارات با کمک ایران بابا"
                     loading="lazy"
+                    width="1200"
+                    height="600"
                   />
                 </figure>
               </div>
@@ -2630,173 +2648,181 @@
 
     <!-- نمایشگر سه‌بعدی دستیار؛ کلیپ‌های انیمیشن داخل GLB به‌صورت خودکار پخش می‌شوند -->
     <script type="module">
-      import * as THREE from 'https://esm.sh/three@0.160.0';
-      import { GLTFLoader } from 'https://esm.sh/three@0.160.0/examples/jsm/loaders/GLTFLoader.js';
-      import { OrbitControls } from 'https://esm.sh/three@0.160.0/examples/jsm/controls/OrbitControls.js';
-      import { RoomEnvironment } from 'https://esm.sh/three@0.160.0/examples/jsm/environments/RoomEnvironment.js';
+      function init3DViewer() {
+        import * as THREE from 'https://esm.sh/three@0.160.0';
+        import { GLTFLoader } from 'https://esm.sh/three@0.160.0/examples/jsm/loaders/GLTFLoader.js';
+        import { OrbitControls } from 'https://esm.sh/three@0.160.0/examples/jsm/controls/OrbitControls.js';
+        import { RoomEnvironment } from 'https://esm.sh/three@0.160.0/examples/jsm/environments/RoomEnvironment.js';
 
-      const widget = document.querySelector('.valhalla-widget-container');
-      const canvasBox = document.getElementById('valhalla-canvas-box');
-      const miniHint = document.getElementById('mini-hint');
-      const modal = document.getElementById('valhalla-3d-modal');
-      const modalCanvas = document.getElementById('valhalla-modal-canvas');
-      const closeModal = document.getElementById('v3d-modal-close');
-      let widgetViewer = null;
-      let modalViewer = null;
+        const widget = document.querySelector('.valhalla-widget-container');
+        const canvasBox = document.getElementById('valhalla-canvas-box');
+        const miniHint = document.getElementById('mini-hint');
+        const modal = document.getElementById('valhalla-3d-modal');
+        const modalCanvas = document.getElementById('valhalla-modal-canvas');
+        const closeModal = document.getElementById('v3d-modal-close');
+        let widgetViewer = null;
+        let modalViewer = null;
 
-      function createViewer(container, fov = 36) {
-        const scene = new THREE.Scene();
-        const camera = new THREE.PerspectiveCamera(fov, 1, 0.01, 100);
-        const renderer = new THREE.WebGLRenderer({ alpha: true, antialias: true, powerPreference: 'low-power' });
-        renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 1.5));
-        renderer.outputColorSpace = THREE.SRGBColorSpace;
-        renderer.toneMapping = THREE.ACESFilmicToneMapping;
-        renderer.toneMappingExposure = 1.2;
-        container.appendChild(renderer.domElement);
-        const hemi = new THREE.HemisphereLight(0xfdfefe, 0x161a1b, 1.25);
-        const key = new THREE.DirectionalLight(0xfdfefe, 2.4);
-        key.position.set(2.5, 4.2, 4.5);
-        scene.add(hemi, key);
-        const cyan = new THREE.DirectionalLight(0x16d0ba, 1.4);
-        cyan.position.set(-3.5, 1.5, 3);
-        scene.add(cyan);
-        try {
-          const pmrem = new THREE.PMREMGenerator(renderer);
-          const env = new RoomEnvironment();
-          scene.environment = pmrem.fromScene(env, 0.04).texture;
-          env.dispose();
-          pmrem.dispose();
-        } catch (error) { console.warn('Environment map unavailable:', error); }
+        function createViewer(container, fov = 36) {
+          const scene = new THREE.Scene();
+          const camera = new THREE.PerspectiveCamera(fov, 1, 0.01, 100);
+          const renderer = new THREE.WebGLRenderer({ alpha: true, antialias: true, powerPreference: 'low-power' });
+          renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 1.5));
+          renderer.outputColorSpace = THREE.SRGBColorSpace;
+          renderer.toneMapping = THREE.ACESFilmicToneMapping;
+          renderer.toneMappingExposure = 1.2;
+          container.appendChild(renderer.domElement);
+          const hemi = new THREE.HemisphereLight(0xfdfefe, 0x161a1b, 1.25);
+          const key = new THREE.DirectionalLight(0xfdfefe, 2.4);
+          key.position.set(2.5, 4.2, 4.5);
+          scene.add(hemi, key);
+          const cyan = new THREE.DirectionalLight(0x16d0ba, 1.4);
+          cyan.position.set(-3.5, 1.5, 3);
+          scene.add(cyan);
+          try {
+            const pmrem = new THREE.PMREMGenerator(renderer);
+            const env = new RoomEnvironment();
+            scene.environment = pmrem.fromScene(env, 0.04).texture;
+            env.dispose();
+            pmrem.dispose();
+          } catch (error) { console.warn('Environment map unavailable:', error); }
 
-        const controls = new OrbitControls(camera, renderer.domElement);
-        controls.enableDamping = true;
-        controls.dampingFactor = 0.075;
-        controls.enablePan = false;
-        controls.minPolarAngle = 0.12;
-        controls.maxPolarAngle = Math.PI * 0.88;
-        controls.target.set(0, 0, 0);
-        let mixer = null;
-        let animationFrame = 0;
-        let active = true;
-        let hasMotion = false;
-        const render = () => {
-          if (!active || animationFrame) return;
-          animationFrame = requestAnimationFrame((time) => {
-            animationFrame = 0;
+          const controls = new OrbitControls(camera, renderer.domElement);
+          controls.enableDamping = true;
+          controls.dampingFactor = 0.075;
+          controls.enablePan = false;
+          controls.minPolarAngle = 0.12;
+          controls.maxPolarAngle = Math.PI * 0.88;
+          controls.target.set(0, 0, 0);
+          let mixer = null;
+          let animationFrame = 0;
+          let active = true;
+          let hasMotion = false;
+          const render = () => {
+            if (!active || animationFrame) return;
+            animationFrame = requestAnimationFrame((time) => {
+              animationFrame = 0;
+              controls.update();
+              if (mixer && hasMotion) mixer.update(Math.min(0.05, render.lastTime ? (time-render.lastTime)/1000 : 0));
+              render.lastTime = time;
+              renderer.render(scene, camera);
+              if (hasMotion && active) render();
+            });
+          };
+          controls.addEventListener('change', render);
+          const resize = () => {
+            const width = Math.max(container.clientWidth, 1);
+            const height = Math.max(container.clientHeight, 1);
+            camera.aspect = width / height;
+            camera.updateProjectionMatrix();
+            renderer.setSize(width, height, false);
+            if (camera.userData.modelRadius) fitModel(camera.userData.modelRadius);
+            render();
+          };
+          const fitModel = (radius) => {
+            const vertical = THREE.MathUtils.degToRad(camera.fov);
+            const horizontal = 2 * Math.atan(Math.tan(vertical / 2) * camera.aspect);
+            const fitAngle = Math.min(vertical, horizontal);
+            const distance = Math.max(0.85, radius / Math.sin(fitAngle / 2) * 1.5);
+            const targetY = radius * 1.0;
+            camera.position.set(0, targetY, distance);
+            controls.target.set(0, targetY, 0);
+            controls.minDistance = distance * 0.72;
+            controls.maxDistance = distance * 2.5;
             controls.update();
-            if (mixer && hasMotion) mixer.update(Math.min(0.05, render.lastTime ? (time-render.lastTime)/1000 : 0));
-            render.lastTime = time;
-            renderer.render(scene, camera);
-            if (hasMotion && active) render();
-          });
-        };
-        controls.addEventListener('change', render);
-        const resize = () => {
-          const width = Math.max(container.clientWidth, 1);
-          const height = Math.max(container.clientHeight, 1);
-          camera.aspect = width / height;
-          camera.updateProjectionMatrix();
-          renderer.setSize(width, height, false);
-          if (camera.userData.modelRadius) fitModel(camera.userData.modelRadius);
-          render();
-        };
-        const fitModel = (radius) => {
-          const vertical = THREE.MathUtils.degToRad(camera.fov);
-          const horizontal = 2 * Math.atan(Math.tan(vertical / 2) * camera.aspect);
-          const fitAngle = Math.min(vertical, horizontal);
-          const distance = Math.max(0.85, radius / Math.sin(fitAngle / 2) * 1.5);
-          const targetY = radius * 1.0;
-          camera.position.set(0, targetY, distance);
-          controls.target.set(0, targetY, 0);
-          controls.minDistance = distance * 0.72;
-          controls.maxDistance = distance * 2.5;
-          controls.update();
-          camera.userData.modelRadius = radius;
-        };
-        setTimeout(() => {
-        new GLTFLoader().load('./valhalla-bot.glb', (gltf) => {
-          if (!active) return;
-          const model = gltf.scene;
-          const bounds = new THREE.Box3().setFromObject(model);
-          const size = bounds.getSize(new THREE.Vector3());
-          const center = bounds.getCenter(new THREE.Vector3());
-          const maxDim = Math.max(size.x, size.y, size.z) || 1;
-          const scale = 1 / maxDim;
-          model.scale.setScalar(scale);
-          model.position.sub(center.multiplyScalar(scale));
-          model.traverse((node) => {
-            if (!node.isMesh || !node.material) return;
-            for (const material of (Array.isArray(node.material) ? node.material : [node.material])) {
-              if (material.isMeshStandardMaterial || material.isMeshPhysicalMaterial) {
-                material.envMapIntensity = 1.2;
+            camera.userData.modelRadius = radius;
+          };
+          setTimeout(() => {
+          new GLTFLoader().load('./valhalla-bot.glb', (gltf) => {
+            if (!active) return;
+            const model = gltf.scene;
+            const bounds = new THREE.Box3().setFromObject(model);
+            const size = bounds.getSize(new THREE.Vector3());
+            const center = bounds.getCenter(new THREE.Vector3());
+            const maxDim = Math.max(size.x, size.y, size.z) || 1;
+            const scale = 1 / maxDim;
+            model.scale.setScalar(scale);
+            model.position.sub(center.multiplyScalar(scale));
+            model.traverse((node) => {
+              if (!node.isMesh || !node.material) return;
+              for (const material of (Array.isArray(node.material) ? node.material : [node.material])) {
+                if (material.isMeshStandardMaterial || material.isMeshPhysicalMaterial) {
+                  material.envMapIntensity = 1.2;
+                }
               }
+            });
+            scene.add(model);
+            const fittedBounds = new THREE.Box3().setFromObject(model);
+            fitModel(fittedBounds.getBoundingSphere(new THREE.Sphere()).radius);
+            if (gltf.animations?.length) {
+              mixer = new THREE.AnimationMixer(model);
+              gltf.animations.forEach((clip) => mixer.clipAction(clip).play());
+              hasMotion = true;
             }
+            render();
+          }, undefined, (error) => {
+            console.error('Valhalla model load failed:', error);
+            if (miniHint) miniHint.textContent = 'چت با والهالا 💬';
           });
-          scene.add(model);
-          const fittedBounds = new THREE.Box3().setFromObject(model);
-          fitModel(fittedBounds.getBoundingSphere(new THREE.Sphere()).radius);
-          if (gltf.animations?.length) {
-            mixer = new THREE.AnimationMixer(model);
-            gltf.animations.forEach((clip) => mixer.clipAction(clip).play());
-            hasMotion = true;
-          }
-          render();
-        }, undefined, (error) => {
-          console.error('Valhalla model load failed:', error);
-          if (miniHint) miniHint.textContent = 'چت با والهالا 💬';
+          }, 900);
+          resize();
+          return {
+            resize,
+            destroy() {
+              active = false;
+              cancelAnimationFrame(animationFrame);
+              mixer?.stopAllAction();
+              controls.dispose();
+              renderer.dispose();
+              renderer.domElement.remove();
+            }
+          };
+        }
+
+        try { widgetViewer = createViewer(canvasBox); }
+        catch (error) { console.error('3D viewer unavailable:', error); }
+        document.getElementById('v3d-expand')?.addEventListener('click', () => {
+          modal.hidden = false;
+          requestAnimationFrame(() => {
+            if (!modalViewer) modalViewer = createViewer(modalCanvas, 35);
+            else modalViewer.resize();
+          });
         });
-        }, 900);
-        resize();
-        return {
-          resize,
-          destroy() {
-            active = false;
-            cancelAnimationFrame(animationFrame);
-            mixer?.stopAllAction();
-            controls.dispose();
-            renderer.dispose();
-            renderer.domElement.remove();
-          }
+        const hideModal = () => {
+          modal.hidden = true;
+          modalViewer?.destroy();
+          modalViewer = null;
         };
+        closeModal?.addEventListener('click', hideModal);
+        modal?.addEventListener('click', (event) => { if (event.target === modal) hideModal(); });
+        document.getElementById('valhalla-hide')?.addEventListener('click', () => {
+          widget.classList.add('is-hidden');
+          document.getElementById('valhalla-hide')?.setAttribute('aria-expanded', 'false');
+          document.getElementById('valhalla-show')?.setAttribute('aria-expanded', 'true');
+          document.getElementById('valhalla-show')?.focus();
+        });
+        document.getElementById('valhalla-show')?.addEventListener('click', () => {
+          widget.classList.remove('is-hidden');
+          document.getElementById('valhalla-hide')?.setAttribute('aria-expanded', 'true');
+          document.getElementById('valhalla-show')?.setAttribute('aria-expanded', 'false');
+          document.getElementById('mini-hint')?.focus();
+        });
+        window.addEventListener('resize', () => { widgetViewer?.resize(); modalViewer?.resize(); }, { passive: true });
+        let pointerStart = null;
+        canvasBox?.addEventListener('pointerdown', (event) => { pointerStart = { x:event.clientX, y:event.clientY }; });
+        canvasBox?.addEventListener('pointerup', (event) => {
+          if (!pointerStart) return;
+          const moved = Math.hypot(event.clientX-pointerStart.x, event.clientY-pointerStart.y);
+          pointerStart = null;
+          if (moved < 6) window.__valhallaToggleChat?.();
+        });
       }
 
-      try { widgetViewer = createViewer(canvasBox); }
-      catch (error) { console.error('3D viewer unavailable:', error); }
-      document.getElementById('v3d-expand')?.addEventListener('click', () => {
-        modal.hidden = false;
-        requestAnimationFrame(() => {
-          if (!modalViewer) modalViewer = createViewer(modalCanvas, 35);
-          else modalViewer.resize();
-        });
-      });
-      const hideModal = () => {
-        modal.hidden = true;
-        modalViewer?.destroy();
-        modalViewer = null;
-      };
-      closeModal?.addEventListener('click', hideModal);
-      modal?.addEventListener('click', (event) => { if (event.target === modal) hideModal(); });
-      document.getElementById('valhalla-hide')?.addEventListener('click', () => {
-        widget.classList.add('is-hidden');
-        document.getElementById('valhalla-hide')?.setAttribute('aria-expanded', 'false');
-        document.getElementById('valhalla-show')?.setAttribute('aria-expanded', 'true');
-        document.getElementById('valhalla-show')?.focus();
-      });
-      document.getElementById('valhalla-show')?.addEventListener('click', () => {
-        widget.classList.remove('is-hidden');
-        document.getElementById('valhalla-hide')?.setAttribute('aria-expanded', 'true');
-        document.getElementById('valhalla-show')?.setAttribute('aria-expanded', 'false');
-        document.getElementById('mini-hint')?.focus();
-      });
-      window.addEventListener('resize', () => { widgetViewer?.resize(); modalViewer?.resize(); }, { passive: true });
-      let pointerStart = null;
-      canvasBox?.addEventListener('pointerdown', (event) => { pointerStart = { x:event.clientX, y:event.clientY }; });
-      canvasBox?.addEventListener('pointerup', (event) => {
-        if (!pointerStart) return;
-        const moved = Math.hypot(event.clientX-pointerStart.x, event.clientY-pointerStart.y);
-        pointerStart = null;
-        if (moved < 6) window.__valhallaToggleChat?.();
-      });
+      if ('requestIdleCallback' in window) {
+        requestIdleCallback(init3DViewer, { timeout: 2000 });
+      } else {
+        setTimeout(init3DViewer, 2000);
+      }
     </script>
   </body>
 </html>
