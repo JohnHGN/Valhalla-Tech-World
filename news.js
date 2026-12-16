@@ -72,6 +72,18 @@
   }
 
   async function fetchFreshChannelData(channel) {
+    const workerUrl = `https://valhalla-bazaar-api.knjhgbtbp9.workers.dev/news-live?channel=${channel}`;
+    try {
+      const res = await fetch(workerUrl, { cache: "no-store" });
+      if (res.ok) {
+        const data = await res.json();
+        if (data && Array.isArray(data.articles) && data.articles.length) {
+          return data;
+        }
+      }
+    } catch {
+      // Fall through to local JSON
+    }
     const url = `assets/news/${channel}-news.json?t=${Date.now()}`;
     const res = await fetch(url, { cache: "no-store" });
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
