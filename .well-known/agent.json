@@ -1,0 +1,74 @@
+{
+  "version": "1.0",
+  "name": "Valhalla",
+  "description": "قلمرو فناوری، دانش و نوآوری — سخت‌افزار، آموزش، ابزارهای دیجیتال و راهکارهای هوشمند",
+  "url": "https://valhallahq.ir/",
+  "icon": "https://valhallahq.ir/assets/brand/valhalla-icon-dark.svg",
+  "theme_color": "#16D0BA",
+  "background_color": "#161A1B",
+  "lang": "fa-IR",
+  "dir": "rtl",
+  "contact": {
+    "email": "ValhallaTech.HQ@gmail.com",
+    "telegram": "https://t.me/Valhalla_HQ",
+    "support": "https://t.me/Valhalla_Guard"
+  },
+  "capabilities": [
+    "browse",
+    "search",
+    "chat",
+    "price_comparison",
+    "hardware_assembly",
+    "news_aggregation",
+    "vpn_guide",
+    "ai_assistant"
+  ],
+  "endpoints": {
+    "search": "https://valhalla-bazaar-api.knjhgbtbp9.workers.dev/search",
+    "ai_chat": "https://valhalla-ai-proxy.knjhgbtbp9.workers.dev/",
+    "redirect": "https://valhalla-bazaar-api.knjhgbtbp9.workers.dev/go"
+  },
+  "pages": {
+    "home": "https://valhallahq.ir/",
+    "gallery": "https://valhallahq.ir/gallery.html",
+    "forge": "https://valhallahq.ir/forge.html",
+    "bazaar": "https://valhallahq.ir/bazaar.html",
+    "tech_news": "https://valhallahq.ir/tech-news.html",
+    "gaming_news": "https://valhallahq.ir/gaming-news.html",
+    "audio_player": "https://valhallahq.ir/audio-player/",
+    "vpn_guide": "https://valhallahq.ir/#vpn-guide",
+    "valhalla_pet": "https://valhallahq.ir/#valhalla-pet",
+    "physical_sim": "https://valhallahq.ir/#physical-sim",
+    "daily_motivation": "https://valhallahq.ir/#daily-motivation",
+    "podcasts": "https://valhallahq.ir/#podcasts",
+    "contact": "https://valhallahq.ir/#contact"
+  },
+  "services": {
+    "valhalla_guard": "https://t.me/Valhalla_Guard",
+    "virtual_numbers": "https://t.me/ValhallaGuard_bot",
+    "digital_accounts": "https://t.me/Valhalla_HQ/54",
+    "international_sim": "https://valhallahq.ir/#physical-sim",
+    "valhalla_pet": "https://valhallahq.ir/#valhalla-pet",
+    "valhalla_forge": "https://valhallahq.ir/forge.html",
+    "valhalla_bazaar": "https://valhallahq.ir/bazaar.html",
+    "valhalla_audio": "https://valhallahq.ir/audio-player/",
+    "farsisaz": "https://farsisaz.com/",
+    "avamovie": "https://avamovie.shop/",
+    "iranbaba_amazon": "https://iraanbaba.com/amazon/"
+  },
+  "sitemaps": {
+    "xml": "https://valhallahq.ir/sitemap.xml",
+    "llms_txt": "https://valhallahq.ir/llms.txt"
+  },
+  "crawl_policy": {
+    "allow_all": true,
+    "disallow": [],
+    "rate_limit": "respectful"
+  },
+  "security": {
+    "https_only": true,
+    "hsts": true,
+    "csp": true,
+    "no_index": ["https://valhallahq.ir/audio-player/"]
+  }
+}

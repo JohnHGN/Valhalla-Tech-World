@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://valhallahq.ir/sitemap.xml
+Sitemap: https://valhallahq.ir/llms.txt

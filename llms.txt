@@ -1,0 +1,120 @@
+# Valhalla
+
+> **Valhalla** — قلمرو فناوری، دانش و نوآوری. سخت‌افزار، آموزش، ابزارهای دیجیتال و راهکارهای هوشمند.
+> وب‌سایت رسمی: https://valhallahq.ir/ | کانال تلگرام: @Valhalla_HQ | پشتیبانی: @Valhalla_Guard
+
+---
+
+## 📄 صفحات اصلی
+
+### [صفحه اصلی (Home)](https://valhallahq.ir/)
+صفحه فرود مرکزیالهالا با هیرو ویدیویی، خدمات دیجیتال (Valhalla Guard، سخت‌افزار، شماره مجازی، اکانت‌های دیجیتال، سیم‌کارت فیزیکی)، دستیار هوشمند دسکتاپ (Valhalla Pet)، آرت‌بوک‌های کلکسیونی، پارتنرهای گیمینگ (فارسیساز) و سینما (آوا مووی)، بازارگردی، فورج، پادکست، انگیزه روزانه و راهنمای اتصال VPN.
+
+### [گالری تصاویر دسکتاپ (Gallery)](https://valhallahq.ir/gallery.html)
+مجموعه اختصاصی والپیپرهای 4K تا 8K با دسته‌بندی موضوعی، شبیه‌ساز دسکتاپ مک و ویندوز ۱۱، امکان لایک کردن (قلب) و دانلود مستقیم کیفیت اصلی در پنجره مجزا.
+
+### [Valhalla Forge — اسمبل هوشمند](https://valhallahq.ir/forge.html)
+طراحی هوشمند سیستم‌های کامپیوتری بر پایه بودجه و نوع استفاده. قابلیت‌ها: پایگاه داده ۱۹۷ قطعه، میانگین لحظه‌ای قیمت بازار ایران، تحلیل سازگاری/گلوگاه/رادار ۵ محوره، نمای زنده کیس با نورپردازی ARGB، مقایسه کانفیگ A/B، خروجی PNG/PDF/استوری.
+
+### [بازارگردی و مقایسه قیمت (Bazaar)](https://valhallahq.ir/bazaar.html)
+جست‌وجو و مقایسه قیمت قطعات کامپیوتر، لپ‌تاپ، کنسول، لوازم گیمینگ در فروشگاه‌های ایران. نرخ دلاری/درهمی زنده، نمودار تغییرات قیمت، لیست فروشندگان، مرتب‌سازی پرفروش/ارزان/گران، متا‌جست‌وجو.
+
+### [تازه‌های تکنولوژی (Tech News)](https://valhallahq.ir/tech-news.html)
+خبرهای لحظه‌ای هوش مصنوعی، سخت‌افزار، گجت‌ها و امنیت سایبری از ۲۱ رسانه ایرانی/جهانی با ترجمه و خلاصه اختصاصی فارسی. فیلتر دسته‌بندی، بروزرسانی زنده، حذف خبر تکراری.
+
+### [اخبار ویدیوگیم (Gaming News)](https://valhallahq.ir/gaming-news.html)
+آخرین اخبار بازی‌های PC، کنسول‌ها، تریلرها و تحولات صنعت گیمینگ از رسانه‌های تخصصی با ترجمه فارسی. فیلتر دسته‌بندی، بروزرسانی زنده، حذف تکرار.
+
+---
+
+## 🛠 ابزارها و سرویس‌ها
+
+### [Valhalla Guard — اتصال هوشمند و پایدار](https://t.me/Valhalla_Guard)
+پلن‌های WireGuard Turbo/Gaming و V2Ray Eco با موقعیت‌های متعدد، پایداری بالا، پشتیبانی همه دستگاه‌ها (Android، iOS، Windows، Mac). مشاوره و استعلام: @Valhalla_Guard
+
+### [شماره مجازی (Virtual Numbers)](https://t.me/ValhallaGuard_bot)
+شماره‌های مجازی دائمی از ۱۶۰+ کشور، فعال‌سازی فوری، شارژ مجدد. مناسب تلگرام، واتساپ، اینستاگرام، جیمیل، اپل، ChatGPT. بات: @ValhallaGuard_bot
+
+### [اکانت‌های دیجیتال و اپل‌آیدی](https://t.me/Valhalla_HQ/54)
+اپل‌آیدی آماده و سفارشی با راهنمای تنظیمات امنیتی و پشتیبانی کامل.
+
+### [سیم‌کارت فیزیکی بین‌المللی](https://valhallahq.ir/#physical-sim)
+سه سیم‌کارت: Cellfie (گرجستان، +995)، Eety (اتریش، +43)، Vodafone (انگلستان، +44). تعرفه‌ها، بسته‌های اینترنت، شرایط نگهداری خط.
+
+### [Valhalla Pet — دستیار هوشمند دسکتاپ](https://valhallahq.ir/#valhalla-pet)
+برنامه بومی macOS و Windows (Tauri + Rust + WebGL) با دو اسکین ۳D زنده، رابط Liquid Glass، کنترل کامل سیستم‌عامل، تحلیل صفحه (Vision + OCR)، صدا (WAV Voice)، گوی‌های Drag & Drop، انیمیشن‌های تکمیلی. لایسنس اختصاصی.
+
+### [پادکست‌های والهالا (Valhalla Audio)](https://valhallahq.ir/#podcasts)
+پخش‌کننده صوتی با پلی‌لست، یکولایزر بصری، کنترل سرعت، دانلود، اشتراک‌گذاری. دسترسی از منوی سایت یا مستقیم: https://valhallahq.ir/audio-player/
+
+### [انگیزه روزانه (Daily Motivation)](https://valhallahq.ir/#daily-motivation)
+سه یادآوری روزانه (انگلیسی + ترجمه فارسی) با ناوبری، کپی، تاریخچه. الهام از Insight of the Day و Thirty Days of Motivation.
+
+### [راهنمای اتصال VPN](https://valhallahq.ir/#vpn-guide)
+راهنمای گام‌به‌گام ۳ مرحله‌ای: انتخاب سرویس (V2Ray/WireGuard) → انتخاب دستگاه (Android/iOS/Windows/Mac) → اجرا با دانلود برنامه و کانفیگ.
+
+### [فروش مستقیم از آمازون امارات (IranBaba)](https://iraanbaba.com/amazon/)
+خرید مستقیم از Amazon.ae/eBay با کمک ایران‌بابا: ارسال تا ۱۰ لینک → پیش‌فاکتور تومانی → پرداخت ایمن و ارسال اکسپرس درب منزل.
+
+---
+
+## 🤖 API و Workerها (برای توسعه‌دهندگان)
+
+### [Valhalla Bazaar API](https://valhalla-bazaar-api.knjhgbtbp9.workers.dev/)
+Worker جست‌وجوی چندفروشندگی زنده: Torob، Technolife، Basalam، ExoGame، FafaIT، ۳۰+ فروشگاه WooCommerce. endpoints:
+- `GET /search?q=<query>&page=<n>` — جست‌وجو محصولات
+- `GET /go?u=<torob_redirect_url>&store=<name>&q=<title>` — ریدایرکت امن به فروشنده
+
+### [Valhalla AI Proxy](https://valhalla-ai-proxy.knjhgbtbp9.workers.dev/)
+Proxy سازگار OpenAI به NVIDIA Build (Qwen 32B/235B) برای چت‌بات فرانت‌اند. فرمت درخواست/پاسخ Gemini-compatible. متغیر محیطی: `NVIDIA_API_KEY`.
+
+### [فارساساز — زیرنویس فارسی بازی‌ها](https://farsisaz.com/)
+زیرنویس و منوی فارسی بازی‌های PC/PS4/PS5، بلاگ تحلیل داستان، آموزش نصب. API زنده در Worker بازارگردی.
+
+### [آوا مووی — سینما و سریال](https://avamovie.shop/)
+پخش آنلاین/دانلود فیلم و سریال با دوبله/زیرنویس فارسی، سازگار همه دستگاه‌ها.
+
+---
+
+## 📱 کانال‌ها و شبکه‌های اجتماعی
+
+- **تلگرام (رسمی)**: https://t.me/Valhalla_HQ — مقالات، آموزش، اطلاعیه‌ها، فایل‌ها
+- **تلگرام (پشتیبانی/سفارش)**: https://t.me/Valhalla_Guard — Valhalla Guard، مشاوره، سفارش
+- **بات تلگرام**: https://t.me/ValhallaGuard_bot — خدمات، خرید، استعلام
+- **اینستاگرام**: https://www.instagram.com/Valhalla_HQ/
+- **یوتیوب**: https://www.youtube.com/@valhalla_tw
+- **ایمیل**: ValhallaTech.HQ@gmail.com
+
+---
+
+## 📂 فایل‌های استاتیک و manifiest
+
+- **Sitemap**: https://valhallahq.ir/sitemap.xml
+- **Robots**: https://valhallahq.ir/robots.txt
+- **LLMs.txt**: https://valhallahq.ir/llms.txt
+- **Agent Config**: https://valhallahq.ir/.well-known/agent.json
+- **Theme JS**: https://valhallahq.ir/theme.js
+- **Styles**: https://valhallahq.ir/styles.css
+- **News CSS**: https://valhallahq.ir/news.css
+- **Bazaar CSS**: https://valhallahq.ir/bazaar.css
+- **Forge CSS**: https://valhallahq.ir/forge.css
+- **Gallery CSS**: https://valhallahq.ir/gallery.css
+- **Script JS**: https://valhallahq.ir/script.js
+- **News JS**: https://valhallahq.ir/news.js
+- **Bazaar JS**: https://valhallahq.ir/bazaar.js
+- **Forge JS**: https://valhallahq.ir/forge.js
+- **Daily Motivation JS**: https://valhallahq.ir/daily-motivation.js
+- **Catalogs**: /assets/bazaar/catalog.js, /assets/forge/catalog.js, /assets/news/tech-news.js, /assets/news/gaming-news.js
+- **Wallpapers Manifest**: https://valhallahq.ir/assets/wallpapers/manifest.js
+
+---
+
+## 🏷 برند و هویت بصری
+
+- **رنگ اصلی (Aurora Teal)**: `#16D0BA`
+- **پس‌زمینه (Charcoal)**: `#161A1B`
+- **سفید پراکنده (Crisp White)**: `#FDFEFE`
+- **فونت‌های فارسی**: Vazirmatn (300-900)
+- **فونت‌های انگلیسی**: Inter, Orbitron, Cinzel, JetBrains Mono
+- **لوگو**: /assets/brand/valhalla-icon-dark.svg
+- **فاوآیکون**: /assets/brand/favicon-dark-512.png (dark) / favicon-light-512.png (light)
