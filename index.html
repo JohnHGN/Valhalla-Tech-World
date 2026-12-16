@@ -2646,9 +2646,24 @@
     </script>
 
     <script>
-      window.addEventListener('load', () => {
-        document.getElementById('hero-video')?.play().catch(() => {});
-      });
+      (() => {
+        const heroVideo = document.getElementById('hero-video');
+        if (!heroVideo) return;
+        let played = false;
+        const maybePlay = () => {
+          if (played) return;
+          if (window.innerWidth >= 768) {
+            heroVideo.load();
+            heroVideo.play().catch(() => {});
+            played = true;
+            cleanup();
+          }
+        };
+        const cleanup = () => {
+          ['mousemove', 'scroll', 'keydown'].forEach(e => window.removeEventListener(e, maybePlay, { passive: true }));
+        };
+        ['mousemove', 'scroll', 'keydown'].forEach(e => window.addEventListener(e, maybePlay, { passive: true }));
+      })();
     </script>
 
     <!-- نمایشگر سه‌بعدی دستیار؛ کلیپ‌های انیمیشن داخل GLB به‌صورت خودکار پخش می‌شوند -->
@@ -2766,7 +2781,7 @@
           render();
         }, undefined, (error) => {
           console.error('Valhalla model load failed:', error);
-          if (miniHint) miniHint.textContent = 'چت با الهالا 💬';
+          if (miniHint) miniHint.textContent = 'چت با والهالا 💬';
         });
         }, 900);
         resize();
@@ -2798,10 +2813,12 @@
         };
         const cleanup = () => {
           ['mousemove', 'scroll', 'touchstart', 'keydown'].forEach(e => window.removeEventListener(e, start, { passive: true }));
-          clearTimeout(timer);
+          document.getElementById('v3d-expand')?.removeEventListener('click', start);
+          document.getElementById('v3d-toggle')?.removeEventListener('click', start);
         };
         ['mousemove', 'scroll', 'touchstart', 'keydown'].forEach(e => window.addEventListener(e, start, { passive: true }));
-        const timer = setTimeout(start, 4000);
+        document.getElementById('v3d-expand')?.addEventListener('click', start, { once: true });
+        document.getElementById('v3d-toggle')?.addEventListener('click', start, { once: true });
       })();
       document.getElementById('v3d-expand')?.addEventListener('click', () => {
         modal.hidden = false;
