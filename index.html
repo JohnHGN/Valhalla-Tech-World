@@ -58,7 +58,7 @@
     <link rel="icon" href="assets/brand/favicon-light-512.png?v=20261129" type="image/png" media="(prefers-color-scheme: light)" />
     <link rel="apple-touch-icon" href="assets/brand/favicon-dark-512.png?v=20261129" />
     <script src="theme.js?v=20261209-thm-v27"></script>
-    <link rel="stylesheet" href="styles.css?v=20261212-daily-glass-v2" />
+    <link rel="stylesheet" href="styles.css?v=20261217-account-modal-v1" />
     <link rel="stylesheet" href="news.css?v=20261209-thm-v27" />
     <link rel="stylesheet" href="bazaar.css?v=20261209-thm-v27" />
     <script src="assets/farsisaz/live-games.js?v=20261209-thm-v27" defer></script>
@@ -67,7 +67,7 @@
     <script src="assets/news/gaming-news.js?v=20261209-thm-v27" defer></script>
     <script src="assets/bazaar/catalog.js?v=20261209-thm-v27" defer></script>
     <script src="assets/forge/catalog.js?v=20261209-thm-v27" defer></script>
-    <script src="script.js?v=20261212-podcast-glass-v1" defer></script>
+    <script src="script.js?v=20261217-account-modal-v1" defer></script>
     <script src="daily-motivation.js?v=20261212-daily-v2" defer></script>
     <script src="news.js?v=20261209-thm-v27" defer></script>
     <script src="bazaar.js?v=20261209-thm-v27" defer></script>
@@ -95,6 +95,19 @@
     <header class="navbar topbar" id="navbar">
       <div class="nav-inner">
         <div class="nav-actions nav-actions-right">
+          <button class="btn btn-hud account-btn account-btn--icon" id="account-btn" type="button" aria-haspopup="dialog" aria-expanded="false" aria-label="حساب کاربری" title="حساب کاربری">
+            <span class="hud-btn-frame" aria-hidden="true">
+              <span class="cta-corner cta-tl"></span>
+              <span class="cta-corner cta-tr"></span>
+              <span class="cta-corner cta-bl"></span>
+              <span class="cta-corner cta-br"></span>
+            </span>
+            <span class="account-icon" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+            </span>
+            <span class="account-status-dot" aria-hidden="true"></span>
+          </button>
+
           <a class="btn btn-hud btn-hud-accent vpn-tab" href="#vpn-guide" data-vpn-tab aria-current="false">
             <span class="hud-btn-frame" aria-hidden="true">
               <span class="cta-corner cta-tl"></span>
@@ -106,18 +119,6 @@
             <span>راهنمای <bdi lang="en">VPN</bdi></span>
             <span class="cta-hud-line" aria-hidden="true"></span>
           </a>
-
-          <button class="btn btn-hud account-btn" id="account-btn" type="button" aria-haspopup="dialog" aria-expanded="false" aria-label="حساب کاربری">
-            <span class="hud-btn-frame" aria-hidden="true">
-              <span class="cta-corner cta-tl"></span>
-              <span class="cta-corner cta-br"></span>
-            </span>
-            <span class="account-icon" aria-hidden="true">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
-            </span>
-            <span class="account-label">حساب کاربری</span>
-            <span class="account-status-dot" aria-hidden="true"></span>
-          </button>
 
           <button class="btn btn-hud" id="nav-ai-btn" type="button">
             <span class="hud-btn-frame" aria-hidden="true">
