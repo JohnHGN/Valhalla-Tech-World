@@ -2647,181 +2647,174 @@
 
     <!-- نمایشگر سه‌بعدی دستیار؛ کلیپ‌های انیمیشن داخل GLB به‌صورت خودکار پخش می‌شوند -->
     <script type="module">
-      function init3DViewer() {
-        import * as THREE from 'https://esm.sh/three@0.160.0';
-        import { GLTFLoader } from 'https://esm.sh/three@0.160.0/examples/jsm/loaders/GLTFLoader.js';
-        import { OrbitControls } from 'https://esm.sh/three@0.160.0/examples/jsm/controls/OrbitControls.js';
-        import { RoomEnvironment } from 'https://esm.sh/three@0.160.0/examples/jsm/environments/RoomEnvironment.js';
+      import * as THREE from 'https://esm.sh/three@0.160.0';
+      import { GLTFLoader } from 'https://esm.sh/three@0.160.0/examples/jsm/loaders/GLTFLoader.js';
+      import { OrbitControls } from 'https://esm.sh/three@0.160.0/examples/jsm/controls/OrbitControls.js';
+      import { RoomEnvironment } from 'https://esm.sh/three@0.160.0/examples/jsm/environments/RoomEnvironment.js';
 
-        const widget = document.querySelector('.valhalla-widget-container');
-        const canvasBox = document.getElementById('valhalla-canvas-box');
-        const miniHint = document.getElementById('mini-hint');
-        const modal = document.getElementById('valhalla-3d-modal');
-        const modalCanvas = document.getElementById('valhalla-modal-canvas');
-        const closeModal = document.getElementById('v3d-modal-close');
-        let widgetViewer = null;
-        let modalViewer = null;
+      const widget = document.querySelector('.valhalla-widget-container');
+      const canvasBox = document.getElementById('valhalla-canvas-box');
+      const miniHint = document.getElementById('mini-hint');
+      const modal = document.getElementById('valhalla-3d-modal');
+      const modalCanvas = document.getElementById('valhalla-modal-canvas');
+      const closeModal = document.getElementById('v3d-modal-close');
+      let widgetViewer = null;
+      let modalViewer = null;
 
-        function createViewer(container, fov = 36) {
-          const scene = new THREE.Scene();
-          const camera = new THREE.PerspectiveCamera(fov, 1, 0.01, 100);
-          const renderer = new THREE.WebGLRenderer({ alpha: true, antialias: true, powerPreference: 'low-power' });
-          renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 1.5));
-          renderer.outputColorSpace = THREE.SRGBColorSpace;
-          renderer.toneMapping = THREE.ACESFilmicToneMapping;
-          renderer.toneMappingExposure = 1.2;
-          container.appendChild(renderer.domElement);
-          const hemi = new THREE.HemisphereLight(0xfdfefe, 0x161a1b, 1.25);
-          const key = new THREE.DirectionalLight(0xfdfefe, 2.4);
-          key.position.set(2.5, 4.2, 4.5);
-          scene.add(hemi, key);
-          const cyan = new THREE.DirectionalLight(0x16d0ba, 1.4);
-          cyan.position.set(-3.5, 1.5, 3);
-          scene.add(cyan);
-          try {
-            const pmrem = new THREE.PMREMGenerator(renderer);
-            const env = new RoomEnvironment();
-            scene.environment = pmrem.fromScene(env, 0.04).texture;
-            env.dispose();
-            pmrem.dispose();
-          } catch (error) { console.warn('Environment map unavailable:', error); }
+      function createViewer(container, fov = 36) {
+        const scene = new THREE.Scene();
+        const camera = new THREE.PerspectiveCamera(fov, 1, 0.01, 100);
+        const renderer = new THREE.WebGLRenderer({ alpha: true, antialias: true, powerPreference: 'low-power' });
+        renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 1.5));
+        renderer.outputColorSpace = THREE.SRGBColorSpace;
+        renderer.toneMapping = THREE.ACESFilmicToneMapping;
+        renderer.toneMappingExposure = 1.2;
+        container.appendChild(renderer.domElement);
+        const hemi = new THREE.HemisphereLight(0xfdfefe, 0x161a1b, 1.25);
+        const key = new THREE.DirectionalLight(0xfdfefe, 2.4);
+        key.position.set(2.5, 4.2, 4.5);
+        scene.add(hemi, key);
+        const cyan = new THREE.DirectionalLight(0x16d0ba, 1.4);
+        cyan.position.set(-3.5, 1.5, 3);
+        scene.add(cyan);
+        try {
+          const pmrem = new THREE.PMREMGenerator(renderer);
+          const env = new RoomEnvironment();
+          scene.environment = pmrem.fromScene(env, 0.04).texture;
+          env.dispose();
+          pmrem.dispose();
+        } catch (error) { console.warn('Environment map unavailable:', error); }
 
-          const controls = new OrbitControls(camera, renderer.domElement);
-          controls.enableDamping = true;
-          controls.dampingFactor = 0.075;
-          controls.enablePan = false;
-          controls.minPolarAngle = 0.12;
-          controls.maxPolarAngle = Math.PI * 0.88;
-          controls.target.set(0, 0, 0);
-          let mixer = null;
-          let animationFrame = 0;
-          let active = true;
-          let hasMotion = false;
-          const render = () => {
-            if (!active || animationFrame) return;
-            animationFrame = requestAnimationFrame((time) => {
-              animationFrame = 0;
-              controls.update();
-              if (mixer && hasMotion) mixer.update(Math.min(0.05, render.lastTime ? (time-render.lastTime)/1000 : 0));
-              render.lastTime = time;
-              renderer.render(scene, camera);
-              if (hasMotion && active) render();
-            });
-          };
-          controls.addEventListener('change', render);
-          const resize = () => {
-            const width = Math.max(container.clientWidth, 1);
-            const height = Math.max(container.clientHeight, 1);
-            camera.aspect = width / height;
-            camera.updateProjectionMatrix();
-            renderer.setSize(width, height, false);
-            if (camera.userData.modelRadius) fitModel(camera.userData.modelRadius);
-            render();
-          };
-          const fitModel = (radius) => {
-            const vertical = THREE.MathUtils.degToRad(camera.fov);
-            const horizontal = 2 * Math.atan(Math.tan(vertical / 2) * camera.aspect);
-            const fitAngle = Math.min(vertical, horizontal);
-            const distance = Math.max(0.85, radius / Math.sin(fitAngle / 2) * 1.5);
-            const targetY = radius * 1.0;
-            camera.position.set(0, targetY, distance);
-            controls.target.set(0, targetY, 0);
-            controls.minDistance = distance * 0.72;
-            controls.maxDistance = distance * 2.5;
+        const controls = new OrbitControls(camera, renderer.domElement);
+        controls.enableDamping = true;
+        controls.dampingFactor = 0.075;
+        controls.enablePan = false;
+        controls.minPolarAngle = 0.12;
+        controls.maxPolarAngle = Math.PI * 0.88;
+        controls.target.set(0, 0, 0);
+        let mixer = null;
+        let animationFrame = 0;
+        let active = true;
+        let hasMotion = false;
+        const render = () => {
+          if (!active || animationFrame) return;
+          animationFrame = requestAnimationFrame((time) => {
+            animationFrame = 0;
             controls.update();
-            camera.userData.modelRadius = radius;
-          };
-          setTimeout(() => {
-          new GLTFLoader().load('./valhalla-bot.glb', (gltf) => {
-            if (!active) return;
-            const model = gltf.scene;
-            const bounds = new THREE.Box3().setFromObject(model);
-            const size = bounds.getSize(new THREE.Vector3());
-            const center = bounds.getCenter(new THREE.Vector3());
-            const maxDim = Math.max(size.x, size.y, size.z) || 1;
-            const scale = 1 / maxDim;
-            model.scale.setScalar(scale);
-            model.position.sub(center.multiplyScalar(scale));
-            model.traverse((node) => {
-              if (!node.isMesh || !node.material) return;
-              for (const material of (Array.isArray(node.material) ? node.material : [node.material])) {
-                if (material.isMeshStandardMaterial || material.isMeshPhysicalMaterial) {
-                  material.envMapIntensity = 1.2;
-                }
-              }
-            });
-            scene.add(model);
-            const fittedBounds = new THREE.Box3().setFromObject(model);
-            fitModel(fittedBounds.getBoundingSphere(new THREE.Sphere()).radius);
-            if (gltf.animations?.length) {
-              mixer = new THREE.AnimationMixer(model);
-              gltf.animations.forEach((clip) => mixer.clipAction(clip).play());
-              hasMotion = true;
-            }
-            render();
-          }, undefined, (error) => {
-            console.error('Valhalla model load failed:', error);
-            if (miniHint) miniHint.textContent = 'چت با والهالا 💬';
+            if (mixer && hasMotion) mixer.update(Math.min(0.05, render.lastTime ? (time-render.lastTime)/1000 : 0));
+            render.lastTime = time;
+            renderer.render(scene, camera);
+            if (hasMotion && active) render();
           });
-          }, 900);
-          resize();
-          return {
-            resize,
-            destroy() {
-              active = false;
-              cancelAnimationFrame(animationFrame);
-              mixer?.stopAllAction();
-              controls.dispose();
-              renderer.dispose();
-              renderer.domElement.remove();
-            }
-          };
-        }
-
-        try { widgetViewer = createViewer(canvasBox); }
-        catch (error) { console.error('3D viewer unavailable:', error); }
-        document.getElementById('v3d-expand')?.addEventListener('click', () => {
-          modal.hidden = false;
-          requestAnimationFrame(() => {
-            if (!modalViewer) modalViewer = createViewer(modalCanvas, 35);
-            else modalViewer.resize();
-          });
-        });
-        const hideModal = () => {
-          modal.hidden = true;
-          modalViewer?.destroy();
-          modalViewer = null;
         };
-        closeModal?.addEventListener('click', hideModal);
-        modal?.addEventListener('click', (event) => { if (event.target === modal) hideModal(); });
-        document.getElementById('valhalla-hide')?.addEventListener('click', () => {
-          widget.classList.add('is-hidden');
-          document.getElementById('valhalla-hide')?.setAttribute('aria-expanded', 'false');
-          document.getElementById('valhalla-show')?.setAttribute('aria-expanded', 'true');
-          document.getElementById('valhalla-show')?.focus();
+        controls.addEventListener('change', render);
+        const resize = () => {
+          const width = Math.max(container.clientWidth, 1);
+          const height = Math.max(container.clientHeight, 1);
+          camera.aspect = width / height;
+          camera.updateProjectionMatrix();
+          renderer.setSize(width, height, false);
+          if (camera.userData.modelRadius) fitModel(camera.userData.modelRadius);
+          render();
+        };
+        const fitModel = (radius) => {
+          const vertical = THREE.MathUtils.degToRad(camera.fov);
+          const horizontal = 2 * Math.atan(Math.tan(vertical / 2) * camera.aspect);
+          const fitAngle = Math.min(vertical, horizontal);
+          const distance = Math.max(0.85, radius / Math.sin(fitAngle / 2) * 1.5);
+          const targetY = radius * 1.0;
+          camera.position.set(0, targetY, distance);
+          controls.target.set(0, targetY, 0);
+          controls.minDistance = distance * 0.72;
+          controls.maxDistance = distance * 2.5;
+          controls.update();
+          camera.userData.modelRadius = radius;
+        };
+        setTimeout(() => {
+        new GLTFLoader().load('./valhalla-bot.glb', (gltf) => {
+          if (!active) return;
+          const model = gltf.scene;
+          const bounds = new THREE.Box3().setFromObject(model);
+          const size = bounds.getSize(new THREE.Vector3());
+          const center = bounds.getCenter(new THREE.Vector3());
+          const maxDim = Math.max(size.x, size.y, size.z) || 1;
+          const scale = 1 / maxDim;
+          model.scale.setScalar(scale);
+          model.position.sub(center.multiplyScalar(scale));
+          model.traverse((node) => {
+            if (!node.isMesh || !node.material) return;
+            for (const material of (Array.isArray(node.material) ? node.material : [node.material])) {
+              if (material.isMeshStandardMaterial || material.isMeshPhysicalMaterial) {
+                material.envMapIntensity = 1.2;
+              }
+            }
+          });
+          scene.add(model);
+          const fittedBounds = new THREE.Box3().setFromObject(model);
+          fitModel(fittedBounds.getBoundingSphere(new THREE.Sphere()).radius);
+          if (gltf.animations?.length) {
+            mixer = new THREE.AnimationMixer(model);
+            gltf.animations.forEach((clip) => mixer.clipAction(clip).play());
+            hasMotion = true;
+          }
+          render();
+        }, undefined, (error) => {
+          console.error('Valhalla model load failed:', error);
+          if (miniHint) miniHint.textContent = 'چت با والهالا 💬';
         });
-        document.getElementById('valhalla-show')?.addEventListener('click', () => {
-          widget.classList.remove('is-hidden');
-          document.getElementById('valhalla-hide')?.setAttribute('aria-expanded', 'true');
-          document.getElementById('valhalla-show')?.setAttribute('aria-expanded', 'false');
-          document.getElementById('mini-hint')?.focus();
-        });
-        window.addEventListener('resize', () => { widgetViewer?.resize(); modalViewer?.resize(); }, { passive: true });
-        let pointerStart = null;
-        canvasBox?.addEventListener('pointerdown', (event) => { pointerStart = { x:event.clientX, y:event.clientY }; });
-        canvasBox?.addEventListener('pointerup', (event) => {
-          if (!pointerStart) return;
-          const moved = Math.hypot(event.clientX-pointerStart.x, event.clientY-pointerStart.y);
-          pointerStart = null;
-          if (moved < 6) window.__valhallaToggleChat?.();
-        });
+        }, 900);
+        resize();
+        return {
+          resize,
+          destroy() {
+            active = false;
+            cancelAnimationFrame(animationFrame);
+            mixer?.stopAllAction();
+            controls.dispose();
+            renderer.dispose();
+            renderer.domElement.remove();
+          }
+        };
       }
 
-      if ('requestIdleCallback' in window) {
-        requestIdleCallback(init3DViewer, { timeout: 2000 });
-      } else {
-        setTimeout(init3DViewer, 2000);
-      }
+      try { widgetViewer = createViewer(canvasBox); }
+      catch (error) { console.error('3D viewer unavailable:', error); }
+      document.getElementById('v3d-expand')?.addEventListener('click', () => {
+        modal.hidden = false;
+        requestAnimationFrame(() => {
+          if (!modalViewer) modalViewer = createViewer(modalCanvas, 35);
+          else modalViewer.resize();
+        });
+      });
+      const hideModal = () => {
+        modal.hidden = true;
+        modalViewer?.destroy();
+        modalViewer = null;
+      };
+      closeModal?.addEventListener('click', hideModal);
+      modal?.addEventListener('click', (event) => { if (event.target === modal) hideModal(); });
+      document.getElementById('valhalla-hide')?.addEventListener('click', () => {
+        widget.classList.add('is-hidden');
+        document.getElementById('valhalla-hide')?.setAttribute('aria-expanded', 'false');
+        document.getElementById('valhalla-show')?.setAttribute('aria-expanded', 'true');
+        document.getElementById('valhalla-show')?.focus();
+      });
+      document.getElementById('valhalla-show')?.addEventListener('click', () => {
+        widget.classList.remove('is-hidden');
+        document.getElementById('valhalla-hide')?.setAttribute('aria-expanded', 'true');
+        document.getElementById('valhalla-show')?.setAttribute('aria-expanded', 'false');
+        document.getElementById('mini-hint')?.focus();
+      });
+      window.addEventListener('resize', () => { widgetViewer?.resize(); modalViewer?.resize(); }, { passive: true });
+      let pointerStart = null;
+      canvasBox?.addEventListener('pointerdown', (event) => { pointerStart = { x:event.clientX, y:event.clientY }; });
+      canvasBox?.addEventListener('pointerup', (event) => {
+        if (!pointerStart) return;
+        const moved = Math.hypot(event.clientX-pointerStart.x, event.clientY-pointerStart.y);
+        pointerStart = null;
+        if (moved < 6) window.__valhallaToggleChat?.();
+      });
+
     </script>
   </body>
 </html>
