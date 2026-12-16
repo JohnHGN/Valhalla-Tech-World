@@ -394,7 +394,7 @@
             muted
             loop
             playsinline
-            preload="metadata"
+            preload="none"
             poster="assets/valhalla-hero-bg.webp"
             fetchpriority="high"
             aria-hidden="true"
@@ -2645,6 +2645,12 @@
       })();
     </script>
 
+    <script>
+      window.addEventListener('load', () => {
+        document.getElementById('hero-video')?.play().catch(() => {});
+      });
+    </script>
+
     <!-- نمایشگر سه‌بعدی دستیار؛ کلیپ‌های انیمیشن داخل GLB به‌صورت خودکار پخش می‌شوند -->
     <script type="module">
       import * as THREE from 'https://esm.sh/three@0.160.0';
@@ -2760,7 +2766,7 @@
           render();
         }, undefined, (error) => {
           console.error('Valhalla model load failed:', error);
-          if (miniHint) miniHint.textContent = 'چت با والهالا 💬';
+          if (miniHint) miniHint.textContent = 'چت با الهالا 💬';
         });
         }, 900);
         resize();
@@ -2777,8 +2783,26 @@
         };
       }
 
-      try { widgetViewer = createViewer(canvasBox); }
-      catch (error) { console.error('3D viewer unavailable:', error); }
+      function bootValhallaBot() {
+        try { widgetViewer = createViewer(canvasBox); }
+        catch (error) { console.error('3D viewer unavailable:', error); }
+      }
+
+      (() => {
+        let started = false;
+        const start = () => {
+          if (started) return;
+          started = true;
+          bootValhallaBot();
+          cleanup();
+        };
+        const cleanup = () => {
+          ['mousemove', 'scroll', 'touchstart', 'keydown'].forEach(e => window.removeEventListener(e, start, { passive: true }));
+          clearTimeout(timer);
+        };
+        ['mousemove', 'scroll', 'touchstart', 'keydown'].forEach(e => window.addEventListener(e, start, { passive: true }));
+        const timer = setTimeout(start, 4000);
+      })();
       document.getElementById('v3d-expand')?.addEventListener('click', () => {
         modal.hidden = false;
         requestAnimationFrame(() => {
