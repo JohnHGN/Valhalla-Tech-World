@@ -277,11 +277,31 @@ function decodeHtmlEntities(s) {
     .replace(/&amp;/g, "&")
     .replace(/&quot;/g, '"')
     .replace(/&#39;/g, "'")
-    .replace(/&#8211;/g, "-")
+    .replace(/&apos;/g, "'")
+    .replace(/&nbsp;/g, " ")
+    .replace(/&#8211;/g, "–")
+    .replace(/&#8212;/g, "—")
+    .replace(/&#8216;/g, "'")
     .replace(/&#8217;/g, "'")
+    .replace(/&#8220;/g, '"')
+    .replace(/&#8221;/g, '"')
+    .replace(/&#8230;/g, "…")
+    .replace(/&#8226;/g, "•")
+    .replace(/&#160;/g, " ")
+    .replace(/&#173;/g, "")
     .replace(/&lt;/g, "<")
     .replace(/&gt;/g, ">")
-    .replace(/&#(\d+);/g, (_, d) => String.fromCharCode(Number(d)));
+    .replace(/&copy;/g, "©")
+    .replace(/&reg;/g, "®")
+    .replace(/&trade;/g, "™")
+    .replace(/&#(\d+);/g, (_, d) => {
+      const n = Number(d);
+      return n >= 0x10000 || n < 0 ? "" : String.fromCharCode(n);
+    })
+    .replace(/&#x([0-9a-fA-F]+);/g, (_, h) => {
+      const n = parseInt(h, 16);
+      return n >= 0x10000 || n < 0 ? "" : String.fromCharCode(n);
+    });
 }
 
 function canonicalShopName(name) {
@@ -1426,25 +1446,40 @@ function canonicalUrl(url) {
 }
 
 async function translateText(text, targetLang = "fa") {
-  if (!text) return "";
+  if (!text || !text.trim()) return "";
+  const cleanText = text.trim().slice(0, 1200);
   try {
-    const q = encodeURIComponent(text.slice(0, 1200));
+    const q = encodeURIComponent(cleanText);
     const url = `https://translate.googleapis.com/translate_a/single?client=gtx&sl=auto&tl=${targetLang}&dt=t&q=${q}`;
-    const res = await fetchWithTimeout(url, { headers: { Accept: "application/json" } }, 6000);
-    if (!res.ok) return "";
+    const res = await fetchWithTimeout(url, { headers: { Accept: "application/json" } }, 8000);
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
     const data = await res.json();
-    return data[0]?.map(p => p[0]).join("") || "";
-  } catch {
-    try {
-      const mmUrl = `https://api.mymemory.translated.net/get?q=${encodeURIComponent(text.slice(0, 480))}&langpair=en|fa`;
-      const res2 = await fetchWithTimeout(mmUrl, { headers: { Accept: "application/json" } }, 6000);
-      if (!res2.ok) return "";
-      const data2 = await res2.json();
-      return data2?.responseData?.translatedText || "";
-    } catch {
-      return "";
-    }
+    const translated = data[0]?.map(p => p[0]).join("") || "";
+    if (translated && translated.trim()) return translated.trim();
+  } catch (e) {
+    console.warn("Google Translate failed:", e.message);
   }
+  try {
+    const mmUrl = `https://api.mymemory.translated.net/get?q=${encodeURIComponent(cleanText.slice(0, 480))}&langpair=en|${targetLang}`;
+    const res2 = await fetchWithTimeout(mmUrl, { headers: { Accept: "application/json" } }, 8000);
+    if (!res2.ok) throw new Error(`HTTP ${res2.status}`);
+    const data2 = await res2.json();
+    const translated = data2?.responseData?.translatedText || "";
+    if (translated && translated.trim() && !translated.includes("MYMEMORY WARNING")) return translated.trim();
+  } catch (e) {
+    console.warn("MyMemory Translate failed:", e.message);
+  }
+  return "";
+}
+
+async function translateBatch(texts, targetLang = "fa") {
+  const results = [];
+  for (const text of texts) {
+    const translated = await translateText(text, targetLang);
+    results.push(translated || text);
+    await new Promise(r => setTimeout(r, 50));
+  }
+  return results;
 }
 
 async function fetchFeedItems(source, maxAgeDays = 10, now = new Date()) {
@@ -1470,7 +1505,8 @@ async function fetchFeedItems(source, maxAgeDays = 10, now = new Date()) {
         const title = titleMatch ? decodeHtmlEntities(titleMatch[1]).trim() : "";
         const link = linkMatch ? (linkMatch[1] || linkMatch[2] || "").trim() : "";
         const pubDate = dateMatch ? parseDate(dateMatch[2].trim()) : new Date();
-        const description = descMatch ? cleanHtml(descMatch[2]) : "";
+        const rawDesc = descMatch ? descMatch[2] : "";
+        const description = rawDesc ? decodeHtmlEntities(cleanHtml(rawDesc)) : "";
 
         if (!title || !link) continue;
         if (pubDate < cutoff) continue;
@@ -1482,13 +1518,41 @@ async function fetchFeedItems(source, maxAgeDays = 10, now = new Date()) {
         const req = (source.require || []).map(r => r.toLowerCase());
         if (req.length && !req.some(r => hay.includes(r))) continue;
 
-        // Extract image from entry XML
+        // Extract image from entry XML - comprehensive extraction
         let imgUrl = "";
-        const mediaMatch = entryXml.match(/<(media:content|media:thumbnail|enclosure)[^>]+url=["']([^"']+)["']/i);
-        if (mediaMatch) imgUrl = mediaMatch[2];
+        // 1. media:content with url attribute
+        const mediaContentMatch = entryXml.match(/<media:content[^>]+url=["']([^"']+)["']/i);
+        if (mediaContentMatch && mediaContentMatch[1]) {
+          imgUrl = mediaContentMatch[1];
+        }
+        // 2. media:thumbnail with url attribute
         else {
-          const imgMatch = entryXml.match(/<img[^>]+src=["']([^"']+)["']/i);
-          if (imgMatch) imgUrl = imgMatch[1];
+          const mediaThumbMatch = entryXml.match(/<media:thumbnail[^>]+url=["']([^"']+)["']/i);
+          if (mediaThumbMatch && mediaThumbMatch[1]) {
+            imgUrl = mediaThumbMatch[1];
+          }
+          // 3. enclosure with url and image type
+          else {
+            const enclosureMatch = entryXml.match(/<enclosure[^>]+url=["']([^"']+)["'][^>]*type=["']image\/[^"']*["']/i);
+            if (enclosureMatch && enclosureMatch[1]) {
+              imgUrl = enclosureMatch[1];
+            }
+            // 4. First img src in description/content:encoded (skip tracking pixels)
+            else {
+              const descHtml = rawDesc || "";
+              const imgMatches = descHtml.matchAll(/<img[^>]+src=["']([^"']+)["']/gi);
+              for (const m of imgMatches) {
+                const src = m[1];
+                if (!src) continue;
+                const low = src.toLowerCase();
+                if (low.includes("pixel") || low.includes("tracker") || low.includes("1x1") || low.includes("blank.gif") || low.includes("spacer") || low.includes("beacon")) {
+                  continue;
+                }
+                imgUrl = src;
+                break;
+              }
+            }
+          }
         }
 
         const canonUrl = canonicalUrl(link);
@@ -1599,7 +1663,20 @@ async function handleLiveNews(url) {
 
   const topItems = unique.slice(0, channel === "tech" ? 40 : 60);
 
+  const englishItems = topItems.filter(item => item.sourceLanguage !== "fa" && !hasPersian(item.titleEn));
+  const persianItems = topItems.filter(item => item.sourceLanguage === "fa" || hasPersian(item.titleEn));
+
+  const titlesToTranslate = englishItems.map(item => item.titleEn);
+  const excerptsToTranslate = englishItems.map(item => item.excerptEn);
+
+  const [translatedTitles, translatedExcerpts] = await Promise.all([
+    translateBatch(titlesToTranslate),
+    translateBatch(excerptsToTranslate),
+  ]);
+
   const finalArticles = [];
+  let engIdx = 0;
+
   for (let i = 0; i < topItems.length; i++) {
     const item = topItems[i];
     const isFa = item.sourceLanguage === "fa" || hasPersian(item.titleEn);
@@ -1608,8 +1685,12 @@ async function handleLiveNews(url) {
     let summaryFa = item.excerptEn;
 
     if (!isFa) {
-      titleFa = await translateText(item.titleEn) || item.titleEn;
-      summaryFa = await translateText(item.excerptEn) || item.excerptEn;
+      titleFa = translatedTitles[engIdx] || item.titleEn;
+      summaryFa = translatedExcerpts[engIdx] || item.excerptEn;
+      engIdx++;
+    } else {
+      titleFa = decodeHtmlEntities(titleFa);
+      summaryFa = decodeHtmlEntities(summaryFa);
     }
 
     const catId = classifyCategory(channel, item, catMap);
