@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json.schemastore.org/wrangler.jsonc",
+  "name": "valhalla-auth-api",
+  "main": "worker.js",
+  "compatibility_date": "2024-12-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "vars": {
+    "ENVIRONMENT": "production"
+  },
+  "kv_namespaces": [
+    {
+      "binding": "VALHALLA_USERS_KV",
+      "id": "your-kv-namespace-id-here",
+      "preview_id": "your-preview-kv-namespace-id-here"
+    }
+  ],
+  "secret_keys": [
+    "AUTH_JWT_SECRET",
+    "RESEND_API_KEY"
+  ],
+  "routes": [
+    { "pattern": "valhallahq.ir/api/auth/*", "zone_name": "valhallahq.ir" },
+    { "pattern": "www.valhallahq.ir/api/auth/*", "zone_name": "valhallahq.ir" }
+  ],
+  "observability": {
+    "enabled": true,
+    "head_sampling_rate": 0.1
+  },
+  "limits": {
+    "cpu_ms": 50,
+    "script_size": 1000000
+  }
+}

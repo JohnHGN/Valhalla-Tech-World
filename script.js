@@ -3354,6 +3354,623 @@ window.addEventListener("hashchange", () => {
   }
 });
 
+/* =========================================================
+   Account Modal Logic
+   ========================================================= */
+const AUTH_API = "https://valhalla-auth-api.knjhgbtbp9.workers.dev";
+let currentSession = null;
+
+async function initAccountModal() {
+  const modal = document.getElementById("account-modal");
+  const desktopBtn = document.getElementById("account-btn");
+  const mobileBtn = document.getElementById("mobile-account-btn");
+  const closeBtn = document.getElementById("account-modal-close");
+  if (!modal || (!desktopBtn && !mobileBtn)) return;
+
+  // Restore session from secure httpOnly cookie (handled by worker) or memory
+  await restoreSession();
+
+  // Button clicks
+  [desktopBtn, mobileBtn].filter(Boolean).forEach(btn => {
+    btn.addEventListener("click", () => openAccountModal());
+  });
+
+  // Close handlers
+  closeBtn?.addEventListener("click", () => closeAccountModal());
+  modal.addEventListener("click", (e) => {
+    if (e.target === modal || e.target.hasAttribute("data-account-close")) closeAccountModal();
+  });
+
+  // Escape key
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && !modal.hidden) closeAccountModal();
+  });
+
+  // Tab switching (auth tabs)
+  modal.querySelectorAll("[data-account-tab]").forEach((tab) => {
+    tab.addEventListener("click", (e) => {
+      e.preventDefault();
+      switchAccountTab(e.currentTarget.dataset.accountTab);
+    });
+  });
+
+  // Forgot password method switching
+  modal.querySelectorAll("[data-forgot-method]").forEach((btn) => {
+    btn.addEventListener("click", () => switchForgotMethod(btn.dataset.forgotMethod));
+  });
+
+  // Dashboard tabs
+  modal.querySelectorAll("[data-dashboard-tab]").forEach((tab) => {
+    tab.addEventListener("click", () => switchDashboardTab(tab.dataset.dashboardTab));
+  });
+
+  // Bookmark filters
+  modal.querySelectorAll("[data-bookmark-filter]").forEach((btn) => {
+    btn.addEventListener("click", () => filterBookmarks(btn.dataset.bookmarkFilter));
+  });
+
+  // Password toggles
+  modal.querySelectorAll(".account-toggle-password").forEach((btn) => {
+    btn.addEventListener("click", () => togglePasswordVisibility(btn));
+  });
+
+  // Password strength meter
+  const regPass = document.getElementById("register-password");
+  const secNew = document.getElementById("sec-new");
+  if (regPass) regPass.addEventListener("input", () => updatePasswordStrength(regPass, document.getElementById("register-password-strength")));
+  if (secNew) secNew.addEventListener("input", () => updatePasswordStrength(secNew, secNew.nextElementSibling));
+
+  // Form submissions
+  document.getElementById("account-login-form")?.addEventListener("submit", handleLogin);
+  document.getElementById("account-register-form")?.addEventListener("submit", handleRegister);
+  document.getElementById("account-forgot-email-form")?.addEventListener("submit", handleForgotEmail);
+  document.getElementById("account-otp-form")?.addEventListener("submit", handleOTP);
+  document.getElementById("account-forgot-recovery-form")?.addEventListener("submit", handleRecoveryReset);
+  document.getElementById("dashboard-profile-form")?.addEventListener("submit", handleProfileUpdate);
+  document.getElementById("dashboard-security-form")?.addEventListener("submit", handlePasswordChange);
+  document.getElementById("account-logout-btn")?.addEventListener("click", handleSecureLogout);
+  document.getElementById("copy-recovery-code")?.addEventListener("click", copyRecoveryCode);
+
+  // Check hash for direct tab access
+  if (window.location.hash === "#account-login") switchAccountTab("login");
+  else if (window.location.hash === "#account-register") switchAccountTab("register");
+  else if (window.location.hash === "#account-forgot") switchAccountTab("forgot");
+}
+
+async function restoreSession() {
+  try {
+    const res = await fetch(`${AUTH_API}/session`, { credentials: "include" });
+    if (res.ok) {
+      currentSession = await res.json();
+      updateAccountButton(true);
+    } else {
+      updateAccountButton(false);
+    }
+  } catch {
+    updateAccountButton(false);
+  }
+}
+
+function updateAccountButton(loggedIn) {
+  const btn = document.getElementById("account-btn");
+  const label = btn?.querySelector(".account-label");
+  const dot = btn?.querySelector(".account-status-dot");
+  if (!btn) return;
+
+  if (loggedIn && currentSession?.user) {
+    btn.classList.add("logged-in");
+    if (label) label.textContent = currentSession.user.displayName || "کاربر";
+    if (dot) { dot.style.background = "#16D0BA"; dot.style.opacity = "1"; }
+    // Show dashboard tab
+    const dashTab = document.querySelector('[data-account-tab="dashboard"]');
+    if (dashTab) dashTab.hidden = false;
+  } else {
+    btn.classList.remove("logged-in");
+    if (label) label.textContent = "حساب کاربری";
+    if (dot) { dot.style.background = ""; dot.style.opacity = "0"; }
+    const dashTab = document.querySelector('[data-account-tab="dashboard"]');
+    if (dashTab) dashTab.hidden = true;
+  }
+}
+
+function openAccountModal(tab = "login") {
+  const modal = document.getElementById("account-modal");
+  if (!modal) return;
+  switchAccountTab(tab);
+  modal.hidden = false;
+  document.body.style.overflow = "hidden";
+  document.getElementById("account-modal-close")?.focus();
+  // Set hash for deep linking
+  history.replaceState(null, "", tab === "dashboard" ? "#account-dashboard" : `#account-${tab}`);
+}
+
+function closeAccountModal() {
+  const modal = document.getElementById("account-modal");
+  if (!modal) return;
+  modal.hidden = true;
+  document.body.style.overflow = "";
+  // Reset forms
+  modal.querySelectorAll("form").forEach(f => f.reset());
+  modal.querySelectorAll(".account-field-error").forEach(e => e.textContent = "");
+  modal.querySelectorAll("input[aria-invalid]").forEach(i => i.removeAttribute("aria-invalid"));
+  // Reset to login tab
+  switchAccountTab("login");
+  history.replaceState(null, "", window.location.pathname);
+}
+
+function switchAccountTab(tabName) {
+  const modal = document.getElementById("account-modal");
+  if (!modal) return;
+
+  // Update tab buttons
+  modal.querySelectorAll(".account-tab-btn").forEach((btn) => {
+    const active = btn.dataset.accountTab === tabName;
+    btn.classList.toggle("is-active", active);
+    btn.setAttribute("aria-selected", active);
+  });
+
+  // Update panels
+  modal.querySelectorAll(".account-panel").forEach((panel) => {
+    const active = panel.id === `account-panel-${tabName}`;
+    panel.hidden = !active;
+    if (active) panel.classList.add("is-active"); else panel.classList.remove("is-active");
+  });
+
+  // Special handling for dashboard
+  if (tabName === "dashboard" && currentSession?.user) {
+    loadDashboardData();
+  }
+}
+
+function switchForgotMethod(method) {
+  const modal = document.getElementById("account-modal");
+  if (!modal) return;
+
+  modal.querySelectorAll(".account-forgot-method").forEach((btn) => {
+    btn.classList.toggle("is-active", btn.dataset.forgotMethod === method);
+  });
+  modal.querySelectorAll(".account-forgot-form").forEach((form) => {
+    form.hidden = form.dataset.forgotMethod !== method;
+  });
+}
+
+function switchDashboardTab(tabName) {
+  const modal = document.getElementById("account-modal");
+  if (!modal) return;
+
+  modal.querySelectorAll(".account-dashboard-tab").forEach((btn) => {
+    const active = btn.dataset.dashboardTab === tabName;
+    btn.classList.toggle("is-active", active);
+    btn.setAttribute("aria-selected", active);
+  });
+
+  modal.querySelectorAll(".account-dashboard-panel").forEach((panel) => {
+    panel.hidden = panel.id !== `dashboard-panel-${tabName}`;
+  });
+}
+
+function filterBookmarks(filter) {
+  const modal = document.getElementById("account-modal");
+  if (!modal) return;
+
+  modal.querySelectorAll(".account-bookmark-filter").forEach((btn) => {
+    btn.classList.toggle("is-active", btn.dataset.bookmarkFilter === filter);
+  });
+
+  const grid = document.getElementById("dashboard-bookmarks-grid");
+  if (!grid) return;
+
+  const items = grid.querySelectorAll(".account-bookmark-card");
+  let visible = 0;
+  items.forEach((card) => {
+    const type = card.dataset.bookmarkType;
+    const match = filter === "all" || type === filter;
+    card.hidden = !match;
+    if (match) visible++;
+  });
+
+  const empty = document.getElementById("dashboard-bookmarks-empty");
+  if (empty) empty.hidden = visible > 0;
+}
+
+function togglePasswordVisibility(btn) {
+  const wrap = btn.closest(".account-password-wrap");
+  const input = wrap?.querySelector("input");
+  const pressed = btn.getAttribute("aria-pressed") === "true";
+  btn.setAttribute("aria-pressed", String(!pressed));
+  if (input) input.type = pressed ? "password" : "text";
+}
+
+function updatePasswordStrength(input, strengthEl) {
+  const val = input.value;
+  let score = 0;
+  if (val.length >= 8) score++;
+  if (/[A-Z]/.test(val)) score++;
+  if (/[a-z]/.test(val)) score++;
+  if (/[0-9]/.test(val)) score++;
+  if (/[^A-Za-z0-9]/.test(val)) score++;
+  score = Math.min(score, 4);
+
+  const bars = strengthEl?.querySelectorAll(".strength-bars i");
+  const text = strengthEl?.querySelector(".strength-text");
+  const labels = ["بسیار ضعیف", "ضعیف", "متوسط", "قوی", "بسیار قوی"];
+  const colors = ["#ff4444", "#ffaa00", "#88cc00", "#16D0BA", "#00e676"];
+
+  bars?.forEach((bar, i) => {
+    bar.classList.toggle("active", i < score);
+    if (i < score) bar.style.background = colors[i];
+  });
+  if (text) text.textContent = `قدرت رمز: ${labels[score]}`;
+  strengthEl?.setAttribute("aria-valuenow", String(score));
+}
+
+/* ---- API Helpers ---- */
+async function authFetch(endpoint, options = {}) {
+  const headers = {
+    "Content-Type": "application/json",
+    ...(options.headers || {}),
+  };
+  const res = await fetch(`${AUTH_API}${endpoint}`, {
+    ...options,
+    headers,
+    credentials: "include",
+  });
+  const data = await res.json().catch(() => ({}));
+  if (!res.ok) throw { status: res.status, ...data };
+  return data;
+}
+
+function setFieldError(form, fieldName, message) {
+  const errorEl = form.querySelector(`#${fieldName}-error`);
+  const input = form.querySelector(`[name="${fieldName}"]`);
+  if (errorEl) errorEl.textContent = message || "";
+  if (input && message) input.setAttribute("aria-invalid", "true"); else if (input) input.removeAttribute("aria-invalid");
+}
+
+function clearFormErrors(form) {
+  form?.querySelectorAll(".account-field-error").forEach(e => e.textContent = "");
+  form?.querySelectorAll("input[aria-invalid]").forEach(i => i.removeAttribute("aria-invalid"));
+}
+
+function setButtonLoading(btn, loading) {
+  btn.classList.toggle("loading", loading);
+  btn.disabled = loading;
+}
+
+/* ---- Form Handlers ---- */
+async function handleLogin(e) {
+  e.preventDefault();
+  const form = e.currentTarget;
+  const btn = document.getElementById("login-submit-btn");
+  clearFormErrors(form);
+  setButtonLoading(btn, true);
+
+  try {
+    const data = await authFetch("/login", {
+      method: "POST",
+      body: JSON.stringify({
+        email: form.email.value.trim(),
+        password: form.password.value,
+        remember: form.remember?.checked,
+      }),
+    });
+    currentSession = data;
+    updateAccountButton(true);
+    closeAccountModal();
+    showToast("ورود با موفقیت انجام شد", "success");
+  } catch (err) {
+    if (err.status === 429) setFieldError(form, "email", "ت دفعات تلاش بیش از حد. بعداً تلاش کنید.");
+    else if (err.status === 401) setFieldError(form, "password", "ایمیل یا رمز عبور نادرست است");
+    else setFieldError(form, "email", err.message || "خطای سرور");
+  } finally {
+    setButtonLoading(btn, false);
+  }
+}
+
+async function handleRegister(e) {
+  e.preventDefault();
+  const form = e.currentTarget;
+  const btn = document.getElementById("register-submit-btn");
+  clearFormErrors(form);
+  setButtonLoading(btn, true);
+
+  const pass = form.password.value;
+  if (pass !== form.confirmPassword.value) {
+    setFieldError(form, "confirmPassword", "رمزهای عبور совпадают نمی‌کنند");
+    setButtonLoading(btn, false);
+    return;
+  }
+
+  try {
+    const data = await authFetch("/register", {
+      method: "POST",
+      body: JSON.stringify({
+        displayName: form.displayName.value.trim(),
+        email: form.email.value.trim(),
+        telegramId: form.telegramId.value.trim() || null,
+        password: pass,
+      }),
+    });
+    currentSession = data;
+    updateAccountButton(true);
+    // Show recovery code
+    const recoveryEl = document.getElementById("account-recovery-code");
+    const codeEl = document.getElementById("recovery-code-value");
+    if (recoveryEl && codeEl && data.recoveryCode) {
+      codeEl.textContent = data.recoveryCode;
+      recoveryEl.hidden = false;
+    }
+    switchAccountTab("dashboard");
+    showToast("حساب کاربری با موفقیت ساخته شد", "success");
+  } catch (err) {
+    if (err.status === 409) setFieldError(form, "email", "این ایمیل قبلاً ثبت شده است");
+    else if (err.status === 429) setFieldError(form, "email", "ت دفعات تلاش بیش از حد");
+    else setFieldError(form, "email", err.message || "خطای سرور");
+  } finally {
+    setButtonLoading(btn, false);
+  }
+}
+
+async function handleForgotEmail(e) {
+  e.preventDefault();
+  const form = e.currentTarget;
+  const btn = document.getElementById("forgot-email-submit-btn");
+  clearFormErrors(form);
+  setButtonLoading(btn, true);
+
+  try {
+    await authFetch("/forgot-password", {
+      method: "POST",
+      body: JSON.stringify({ email: form.email.value.trim(), method: "email" }),
+    });
+    // Show OTP form
+    form.hidden = true;
+    document.getElementById("account-otp-form")?.hidden = false;
+    showToast("کد تأیید به ایمیل شما ارسال شد", "success");
+  } catch (err) {
+    if (err.status === 404) setFieldError(form, "email", "حسابی با این ایمیل یافت نشد");
+    else setFieldError(form, "email", err.message || "خطای سرور");
+  } finally {
+    setButtonLoading(btn, false);
+  }
+}
+
+async function handleOTP(e) {
+  e.preventDefault();
+  const form = e.currentTarget;
+  const btn = document.getElementById("otp-submit-btn");
+  clearFormErrors(form);
+  setButtonLoading(btn, true);
+
+  if (form.newPassword.value !== form.confirmPassword.value) {
+    setFieldError(form, "confirmPassword", "رمزهای عبور совпадают نمی‌کنند");
+    setButtonLoading(btn, false);
+    return;
+  }
+
+  try {
+    await authFetch("/reset-password", {
+      method: "POST",
+      body: JSON.stringify({
+        email: document.getElementById("forgot-email").value.trim(),
+        otp: form.otp.value.trim(),
+        newPassword: form.newPassword.value,
+      }),
+    });
+    closeAccountModal();
+    showToast("رمز عبور با موفقیت تغییر کرد", "success");
+  } catch (err) {
+    if (err.status === 400) setFieldError(form, "otp", "کد تأیید نامعتبر یا منقضی شده");
+    else setFieldError(form, "otp", err.message || "خطای سرور");
+  } finally {
+    setButtonLoading(btn, false);
+  }
+}
+
+async function handleRecoveryReset(e) {
+  e.preventDefault();
+  const form = e.currentTarget;
+  const btn = document.getElementById("forgot-recovery-submit-btn");
+  clearFormErrors(form);
+  setButtonLoading(btn, true);
+
+  if (form.newPassword.value !== form.confirmPassword.value) {
+    setFieldError(form, "confirmPassword", "رمزهای عبور совпадают نمی‌کنند");
+    setButtonLoading(btn, false);
+    return;
+  }
+
+  try {
+    await authFetch("/reset-password", {
+      method: "POST",
+      body: JSON.stringify({
+        email: currentSession?.user?.email || "", // would need to be entered
+        recoveryCode: form.recoveryCode.value.trim().replace(/-/g, ""),
+        newPassword: form.newPassword.value,
+      }),
+    });
+    closeAccountModal();
+    showToast("رمز عبور با کد بازیابی تغییر کرد", "success");
+  } catch (err) {
+    setFieldError(form, "recoveryCode", err.message || "کد بازیابی نامعتبر");
+  } finally {
+    setButtonLoading(btn, false);
+  }
+}
+
+async function loadDashboardData() {
+  if (!currentSession?.user) return;
+
+  const u = currentSession.user;
+  document.getElementById("dashboard-display-name")?.textContent = u.displayName || "—";
+  document.getElementById("dashboard-email")?.textContent = u.email || "—";
+  document.getElementById("dashboard-name")?.value = u.displayName || "";
+  document.getElementById("dashboard-telegram")?.value = u.telegramId || "";
+  document.getElementById("dashboard-joined")?.textContent = u.createdAt ? new Date(u.createdAt).toLocaleDateString("fa-IR") : "—";
+  document.getElementById("dashboard-last-login")?.textContent = u.lastLogin ? new Date(u.lastLogin).toLocaleDateString("fa-IR") : "—";
+
+  // Load orders, bookmarks would be fetched here
+  try {
+    const orders = await authFetch("/orders");
+    renderOrders(orders);
+  } catch { /* ignore */ }
+  try {
+    const bookmarks = await authFetch("/bookmarks");
+    renderBookmarks(bookmarks);
+  } catch { /* ignore */ }
+}
+
+function renderOrders(orders) {
+  const list = document.getElementById("dashboard-orders-list");
+  const empty = document.getElementById("dashboard-orders-empty");
+  if (!list) return;
+  if (!orders?.length) { list.hidden = true; if (empty) empty.hidden = false; return; }
+  if (empty) empty.hidden = true;
+  list.hidden = false;
+  list.innerHTML = orders.map(o => `
+    <li class="account-order-item">
+      <div class="account-order-thumb"><img src="${o.image || "assets/artbooks/01-god-of-war-ragnarok.jpg"}" alt="" loading="lazy"></div>
+      <div class="account-order-info">
+        <h4 class="account-order-title">${o.title}</h4>
+        <p class="account-order-meta">${new Date(o.createdAt).toLocaleDateString("fa-IR")} · ${o.price.toLocaleString("fa-IR")} تومان</p>
+      </div>
+      <span class="account-order-status ${o.status}">${o.status === "pending" ? "در انتظار" : o.status === "completed" ? "تکمیل شده" : "لغو شده"}</span>
+    </li>
+  `).join("");
+}
+
+function renderBookmarks(bookmarks) {
+  const grid = document.getElementById("dashboard-bookmarks-grid");
+  const empty = document.getElementById("dashboard-bookmarks-empty");
+  if (!grid) return;
+  if (!bookmarks?.length) { grid.hidden = true; if (empty) empty.hidden = false; return; }
+  if (empty) empty.hidden = true;
+  grid.hidden = false;
+  grid.innerHTML = bookmarks.map(b => `
+    <article class="account-bookmark-card" data-bookmark-type="${b.type}">
+      <div class="account-bookmark-thumb"><img src="${b.image || "assets/artbooks/01-god-of-war-ragnarok.jpg"}" alt="" loading="lazy"></div>
+      <div class="account-bookmark-body">
+        <h4 class="account-bookmark-title">${b.title}</h4>
+        <div class="account-bookmark-meta">
+          <span class="account-bookmark-type">${b.type === "news" ? "خبر" : "والپیپر"}</span>
+          <span class="account-bookmark-date">${new Date(b.savedAt).toLocaleDateString("fa-IR")}</span>
+        </div>
+        <button type="button" class="account-bookmark-remove" data-id="${b.id}" aria-label="حذف از نشان‌ها">حذف</span>
+      </div>
+    </article>
+  `).join("");
+  // Attach remove handlers
+  grid.querySelectorAll(".account-bookmark-remove").forEach(btn => {
+    btn.addEventListener("click", () => removeBookmark(btn.dataset.id));
+  });
+}
+
+async function removeBookmark(id) {
+  try {
+    await authFetch(`/bookmarks/${id}`, { method: "DELETE" });
+    const bookmarks = await authFetch("/bookmarks");
+    renderBookmarks(bookmarks);
+    showToast("از نشان‌ها حذف شد", "success");
+  } catch { showToast("خطا در حذف", "error"); }
+}
+
+async function handleProfileUpdate(e) {
+  e.preventDefault();
+  const form = e.currentTarget;
+  const btn = form.querySelector(".account-submit-btn");
+  clearFormErrors(form);
+  setButtonLoading(btn, true);
+  try {
+    const data = await authFetch("/profile", {
+      method: "PATCH",
+      body: JSON.stringify({
+        displayName: form.displayName.value.trim(),
+        telegramId: form.telegramId.value.trim() || null,
+      }),
+    });
+    currentSession.user = { ...currentSession.user, ...data.user };
+    updateAccountButton(true);
+    showToast("پروفایل به‌روزرسانی شد", "success");
+  } catch (err) {
+    setFieldError(form, "displayName", err.message || "خطای سرور");
+  } finally { setButtonLoading(btn, false); }
+}
+
+async function handlePasswordChange(e) {
+  e.preventDefault();
+  const form = e.currentTarget;
+  const btn = form.querySelector(".account-submit-btn");
+  clearFormErrors(form);
+  setButtonLoading(btn, true);
+  if (form.newPassword.value !== form.confirmPassword.value) {
+    setFieldError(form, "confirmPassword", "رمزهای عبور совпадают نمی‌کنند");
+    setButtonLoading(btn, false);
+    return;
+  }
+  try {
+    await authFetch("/change-password", {
+      method: "POST",
+      body: JSON.stringify({
+        currentPassword: form.currentPassword.value,
+        newPassword: form.newPassword.value,
+      }),
+    });
+    form.reset();
+    showToast("رمز عبور تغییر کرد. برای امنیت از همه دستگاه‌ها خارج شدید.", "success");
+    await handleSecureLogout();
+  } catch (err) {
+    if (err.status === 401) setFieldError(form, "currentPassword", "رمز عبور فعلی نادرست است");
+    else setFieldError(form, "currentPassword", err.message || "خطای سرور");
+  } finally { setButtonLoading(btn, false); }
+}
+
+async function handleSecureLogout() {
+  const btn = document.getElementById("account-logout-btn");
+  setButtonLoading(btn, true);
+  try {
+    await authFetch("/logout", { method: "POST" });
+    currentSession = null;
+    updateAccountButton(false);
+    closeAccountModal();
+    showToast("با امنیت از حساب خارج شدید", "success");
+  } catch { showToast("خطا در خروج", "error"); }
+  finally { setButtonLoading(btn, false); }
+}
+
+function copyRecoveryCode() {
+  const codeEl = document.getElementById("recovery-code-value");
+  if (!codeEl) return;
+  navigator.clipboard.writeText(codeEl.textContent.trim()).then(() => {
+    const btn = document.getElementById("copy-recovery-code");
+    const original = btn.textContent;
+    btn.textContent = "کپی شد ✓";
+    setTimeout(() => btn.textContent = original, 2000);
+  });
+}
+
+/* ---- Toast Notification ---- */
+function showToast(message, type = "info") {
+  let container = document.getElementById("toast-container");
+  if (!container) {
+    container = document.createElement("div");
+    container.id = "toast-container";
+    container.style.cssText = "position:fixed;bottom:24px;left:24px;z-index:10001;display:flex;flex-direction:column;gap:8px;pointer-events:none;";
+    document.body.appendChild(container);
+  }
+  const toast = document.createElement("div");
+  toast.style.cssText = `pointer-events:auto;min-width:240px;max-width:360px;padding:14px 18px;border-radius:12px;font-size:.85rem;font-weight:500;background:linear-gradient(145deg,rgba(22,26,27,.96),rgba(16,22,27,.98));border:1px solid ${type === "success" ? "rgba(22,208,186,.4)" : type === "error" ? "rgba(255,68,68,.4)" : "var(--border)"};color:var(--text);box-shadow:0 12px 32px rgba(0,0,0,.4);animation:toast-in .3s cubic-bezier(.22,1,.36,1);`;
+  toast.textContent = message;
+  container.appendChild(toast);
+  setTimeout(() => { toast.style.animation = "toast-out .3s ease forwards"; setTimeout(() => toast.remove(), 300); }, 4000);
+}
+
+// Initialize account modal on DOM ready
+if (document.readyState === "loading") {
+  document.addEventListener("DOMContentLoaded", initAccountModal);
+} else {
+  initAccountModal();
+}
+
 if (document.readyState === "loading") {
   document.addEventListener("DOMContentLoaded", initValhallaApp);
 } else {

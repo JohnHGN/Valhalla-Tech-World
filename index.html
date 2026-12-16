@@ -107,6 +107,18 @@
             <span class="cta-hud-line" aria-hidden="true"></span>
           </a>
 
+          <button class="btn btn-hud account-btn" id="account-btn" type="button" aria-haspopup="dialog" aria-expanded="false" aria-label="حساب کاربری">
+            <span class="hud-btn-frame" aria-hidden="true">
+              <span class="cta-corner cta-tl"></span>
+              <span class="cta-corner cta-br"></span>
+            </span>
+            <span class="account-icon" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+            </span>
+            <span class="account-label">حساب کاربری</span>
+            <span class="account-status-dot" aria-hidden="true"></span>
+          </button>
+
           <button class="btn btn-hud" id="nav-ai-btn" type="button">
             <span class="hud-btn-frame" aria-hidden="true">
               <span class="cta-corner cta-tl"></span>
@@ -230,6 +242,17 @@
               باز کردن دستیار هوشمند
             </button>
             <a href="#vpn-guide" data-vpn-tab class="btn btn-hud btn-hud-accent">راهنمای اتصال به VPN</a>
+            <button type="button" class="btn btn-hud account-btn" id="mobile-account-btn" aria-haspopup="dialog" aria-expanded="false" aria-label="حساب کاربری">
+              <span class="hud-btn-frame" aria-hidden="true">
+                <span class="cta-corner cta-tl"></span>
+                <span class="cta-corner cta-br"></span>
+              </span>
+              <span class="account-icon" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+              </span>
+              <span class="account-label">حساب کاربری</span>
+              <span class="account-status-dot" aria-hidden="true"></span>
+            </button>
           </div>
         </div>
       </div>
@@ -2848,5 +2871,313 @@
       });
 
     </script>
+
+    <!-- Account Modal (Liquid Glass) -->
+    <div class="account-modal" id="account-modal" role="dialog" aria-modal="true" aria-labelledby="account-modal-title" hidden>
+      <div class="account-modal-backdrop" data-account-close></div>
+      <div class="account-modal-dialog" role="document">
+        <button type="button" class="account-modal-close" id="account-modal-close" aria-label="بستن حساب کاربری">&times;</button>
+
+        <!-- Tab Navigation -->
+        <div class="account-tabs" role="tablist" aria-label="بخش‌های حساب کاربری">
+          <button type="button" class="account-tab-btn is-active" role="tab" aria-selected="true" aria-controls="account-panel-login" data-account-tab="login">ورود</button>
+          <button type="button" class="account-tab-btn" role="tab" aria-selected="false" aria-controls="account-panel-register" data-account-tab="register">ثبت‌نام</button>
+          <button type="button" class="account-tab-btn" role="tab" aria-selected="false" aria-controls="account-panel-forgot" data-account-tab="forgot">بازیابی رمز</button>
+          <button type="button" class="account-tab-btn" role="tab" aria-selected="false" aria-controls="account-panel-dashboard" data-account-tab="dashboard" hidden>داشبورد</button>
+        </div>
+
+        <!-- Login Panel -->
+        <div class="account-panel is-active" id="account-panel-login" role="tabpanel" aria-labelledby="account-tab-login">
+          <h2 id="account-tab-login" class="account-panel-title">ورود به حساب کاربری</h2>
+          <form class="account-form" id="account-login-form" novalidate>
+            <div class="account-field">
+              <label for="login-email">پست الکترونیک</label>
+              <input type="email" id="login-email" name="email" autocomplete="email" required aria-describedby="login-email-error" placeholder="you@example.com">
+              <span class="account-field-error" id="login-email-error" aria-live="polite"></span>
+            </div>
+            <div class="account-field">
+              <label for="login-password">رمز عبور</label>
+              <div class="account-password-wrap">
+                <input type="password" id="login-password" name="password" autocomplete="current-password" required aria-describedby="login-password-error" placeholder="••••••••">
+                <button type="button" class="account-toggle-password" aria-label="نمایش/مخفی کردن رمز عبور" aria-pressed="false"><span class="toggle-icon" aria-hidden="true"></span></button>
+              </div>
+              <span class="account-field-error" id="login-password-error" aria-live="polite"></span>
+            </div>
+            <div class="account-form-options">
+              <label class="account-checkbox">
+                <input type="checkbox" name="remember" value="1">
+                <span class="checkbox-custom" aria-hidden="true"></span>
+                <span>مرا به خاطر بسپار</span>
+              </label>
+              <a href="#" class="account-forgot-link" data-account-tab="forgot">رمز عبور را فراموش کرده‌ام؟</a>
+            </div>
+            <button type="submit" class="btn btn-hud btn-hud-accent account-submit-btn" id="login-submit-btn">
+              <span class="hud-btn-frame" aria-hidden="true"><span class="cta-corner cta-tl"></span><span class="cta-corner cta-tr"></span><span class="cta-corner cta-bl"></span><span class="cta-corner cta-br"></span></span>
+              <span class="btn-text">ورود</span>
+              <span class="btn-loading" hidden aria-hidden="true"><span class="spinner" aria-hidden="true"></span></span>
+            </button>
+          </form>
+          <p class="account-switch-link">حساب ندارید؟ <a href="#" data-account-tab="register">ساخت حساب جدید</a></p>
+        </div>
+
+        <!-- Register Panel -->
+        <div class="account-panel" id="account-panel-register" role="tabpanel" aria-labelledby="account-tab-register" hidden>
+          <h2 id="account-tab-register" class="account-panel-title">ساخت حساب کاربری جدید</h2>
+          <form class="account-form" id="account-register-form" novalidate>
+            <div class="account-field">
+              <label for="register-name">نام نمایشی</label>
+              <input type="text" id="register-name" name="displayName" autocomplete="name" required minlength="2" maxlength="40" aria-describedby="register-name-error" placeholder="مثال: علی رضایی">
+              <span class="account-field-error" id="register-name-error" aria-live="polite"></span>
+            </div>
+            <div class="account-field">
+              <label for="register-email">پست الکترونیک</label>
+              <input type="email" id="register-email" name="email" autocomplete="email" required aria-describedby="register-email-error" placeholder="you@example.com">
+              <span class="account-field-error" id="register-email-error" aria-live="polite"></span>
+            </div>
+            <div class="account-field">
+              <label for="register-telegram">شناسه تلگرام (اختیاری)</label>
+              <div class="account-input-prefix">
+                <span class="prefix" aria-hidden="true">@</span>
+                <input type="text" id="register-telegram" name="telegramId" autocomplete="off" maxlength="32" aria-describedby="register-telegram-error" placeholder="username">
+              </div>
+              <span class="account-field-error" id="register-telegram-error" aria-live="polite"></span>
+              <p class="account-field-hint">برای اطلاع‌رسانی‌های سریع و پشتیبانی مستقیم (مثلاً: @Valhalla_HQ)</p>
+            </div>
+            <div class="account-field">
+              <label for="register-password">رمز عبور</label>
+              <div class="account-password-wrap">
+                <input type="password" id="register-password" name="password" autocomplete="new-password" required minlength="10" aria-describedby="register-password-error register-password-hint" placeholder="حداقل ۱۰ کاراکتر">
+                <button type="button" class="account-toggle-password" aria-label="نمایش/مخفی کردن رمز عبور" aria-pressed="false"><span class="toggle-icon" aria-hidden="true"></span></button>
+              </div>
+              <div class="account-password-strength" id="register-password-strength" aria-live="polite" role="progressbar" aria-valuemin="0" aria-valuemax="4" aria-valuenow="0" aria-label="قدرت رمز عبور">
+                <span class="strength-bars"><i></i><i></i><i></i><i></i></span>
+                <span class="strength-text">قدرت رمز: —</span>
+              </div>
+              <span class="account-field-error" id="register-password-error" aria-live="polite"></span>
+              <p class="account-field-hint" id="register-password-hint">ترکیب حروف بزرگ، کوچک، عدد و نماد استفاده کنید</p>
+            </div>
+            <div class="account-field">
+              <label for="register-confirm">تأیید رمز عبور</label>
+              <input type="password" id="register-confirm" name="confirmPassword" autocomplete="new-password" required aria-describedby="register-confirm-error" placeholder="تکرار رمز عبور">
+              <span class="account-field-error" id="register-confirm-error" aria-live="polite"></span>
+            </div>
+            <button type="submit" class="btn btn-hud btn-hud-accent account-submit-btn" id="register-submit-btn">
+              <span class="hud-btn-frame" aria-hidden="true"><span class="cta-corner cta-tl"></span><span class="cta-corner cta-tr"></span><span class="cta-corner cta-bl"></span><span class="cta-corner cta-br"></span></span>
+              <span class="btn-text">ساخت حساب</span>
+              <span class="btn-loading" hidden aria-hidden="true"><span class="spinner" aria-hidden="true"></span></span>
+            </button>
+          </form>
+          <div class="account-recovery-code" id="account-recovery-code" hidden>
+            <strong>کد بازیابی یک‌بار مصرف (مهم):</strong>
+            <code id="recovery-code-value"></code>
+            <p>این کد تنها یک‌بار نمایش داده می‌شود. آن را در مکان امنی ذخیره کنید. برای بازیابی حساب در صورت فراموشی رمز عبور لازم است.</p>
+            <button type="button" class="btn btn-hud btn-sm" id="copy-recovery-code" aria-label="کپی کد بازیابی"><span class="hud-btn-frame" aria-hidden="true"><span class="cta-corner cta-tl"></span><span class="cta-corner cta-br"></span></span><span>کپی کد</span></button>
+          </div>
+          <p class="account-switch-link">حساب دارید؟ <a href="#" data-account-tab="login">ورود به حساب</a></p>
+        </div>
+
+        <!-- Forgot Password Panel -->
+        <div class="account-panel" id="account-panel-forgot" role="tabpanel" aria-labelledby="account-tab-forgot" hidden>
+          <h2 id="account-tab-forgot" class="account-panel-title">بازیابی / تغییر رمز عبور</h2>
+          <div class="account-forgot-methods" role="group" aria-label="روش بازیابی رمز عبور">
+            <button type="button" class="account-forgot-method is-active" data-forgot-method="email">کد یک‌بار مصرف (ایمیل)</button>
+            <button type="button" class="account-forgot-method" data-forgot-method="recovery">کد بازیابی پشتیبان</button>
+          </div>
+
+          <!-- Email OTP Form -->
+          <form class="account-form account-forgot-form is-active" id="account-forgot-email-form" novalidate data-forgot-method="email">
+            <div class="account-field">
+              <label for="forgot-email">پست الکترونیک ثبت‌شده</label>
+              <input type="email" id="forgot-email" name="email" autocomplete="email" required aria-describedby="forgot-email-error" placeholder="you@example.com">
+              <span class="account-field-error" id="forgot-email-error" aria-live="polite"></span>
+            </div>
+            <button type="submit" class="btn btn-hud btn-hud-accent account-submit-btn" id="forgot-email-submit-btn">
+              <span class="hud-btn-frame" aria-hidden="true"><span class="cta-corner cta-tl"></span><span class="cta-corner cta-tr"></span><span class="cta-corner cta-bl"></span><span class="cta-corner cta-br"></span></span>
+              <span class="btn-text">ارسال کد تأیید</span>
+              <span class="btn-loading" hidden aria-hidden="true"><span class="spinner" aria-hidden="true"></span></span>
+            </button>
+          </form>
+
+          <!-- Recovery Code Form -->
+          <form class="account-form account-forgot-form" id="account-forgot-recovery-form" novalidate data-forgot-method="recovery" hidden>
+            <div class="account-field">
+              <label for="forgot-recovery">کد بازیابی یک‌بار مصرف</label>
+              <input type="text" id="forgot-recovery" name="recoveryCode" autocomplete="off" required minlength="16" maxlength="16" aria-describedby="forgot-recovery-error" placeholder="XXXX-XXXX-XXXX-XXXX">
+              <span class="account-field-error" id="forgot-recovery-error" aria-live="polite"></span>
+            </div>
+            <div class="account-field">
+              <label for="forgot-new-password">رمز عبور جدید</label>
+              <div class="account-password-wrap">
+                <input type="password" id="forgot-new-password" name="newPassword" autocomplete="new-password" required minlength="10" aria-describedby="forgot-new-password-error" placeholder="حداقل ۱۰ کاراکتر">
+                <button type="button" class="account-toggle-password" aria-label="نمایش/مخفی کردن رمز عبور" aria-pressed="false"><span class="toggle-icon" aria-hidden="true"></span></button>
+              </div>
+              <span class="account-field-error" id="forgot-new-password-error" aria-live="polite"></span>
+            </div>
+            <div class="account-field">
+              <label for="forgot-confirm">تأیید رمز عبور جدید</label>
+              <input type="password" id="forgot-confirm" name="confirmPassword" autocomplete="new-password" required aria-describedby="forgot-confirm-error" placeholder="تکرار رمز عبور">
+              <span class="account-field-error" id="forgot-confirm-error" aria-live="polite"></span>
+            </div>
+            <button type="submit" class="btn btn-hud btn-hud-accent account-submit-btn" id="forgot-recovery-submit-btn">
+              <span class="hud-btn-frame" aria-hidden="true"><span class="cta-corner cta-tl"></span><span class="cta-corner cta-tr"></span><span class="cta-corner cta-bl"></span><span class="cta-corner cta-br"></span></span>
+              <span class="btn-text">بازنشانی رمز</span>
+              <span class="btn-loading" hidden aria-hidden="true"><span class="spinner" aria-hidden="true"></span></span>
+            </button>
+          </form>
+
+          <!-- OTP Verification Form (shown after email sent) -->
+          <form class="account-form account-forgot-form" id="account-otp-form" novalidate hidden>
+            <div class="account-field">
+              <label for="otp-code">کد ۶ رقم ارسال‌شده به ایمیل</label>
+              <input type="text" id="otp-code" name="otp" inputmode="numeric" pattern="[0-9]*" autocomplete="one-time-code" required minlength="6" maxlength="6" aria-describedby="otp-error" placeholder="۱۲۳۴۵۶">
+              <span class="account-field-error" id="otp-error" aria-live="polite"></span>
+            </div>
+            <div class="account-field">
+              <label for="otp-new-password">رمز عبور جدید</label>
+              <div class="account-password-wrap">
+                <input type="password" id="otp-new-password" name="newPassword" autocomplete="new-password" required minlength="10" aria-describedby="otp-new-password-error" placeholder="حداقل ۱۰ کاراکتر">
+                <button type="button" class="account-toggle-password" aria-label="نمایش/مخفی کردن رمز عبور" aria-pressed="false"><span class="toggle-icon" aria-hidden="true"></span></button>
+              </div>
+              <span class="account-field-error" id="otp-new-password-error" aria-live="polite"></span>
+            </div>
+            <div class="account-field">
+              <label for="otp-confirm">تأیید رمز عبور جدید</label>
+              <input type="password" id="otp-confirm" name="confirmPassword" autocomplete="new-password" required aria-describedby="otp-confirm-error" placeholder="تکرار رمز عبور">
+              <span class="account-field-error" id="otp-confirm-error" aria-live="polite"></span>
+            </div>
+            <button type="submit" class="btn btn-hud btn-hud-accent account-submit-btn" id="otp-submit-btn">
+              <span class="hud-btn-frame" aria-hidden="true"><span class="cta-corner cta-tl"></span><span class="cta-corner cta-tr"></span><span class="cta-corner cta-bl"></span><span class="cta-corner cta-br"></span></span>
+              <span class="btn-text">تأیید و تغییر رمز</span>
+              <span class="btn-loading" hidden aria-hidden="true"><span class="spinner" aria-hidden="true"></span></span>
+            </button>
+          </form>
+
+          <p class="account-switch-link"><a href="#" data-account-tab="login">بازگشت به ورود</a></p>
+        </div>
+
+        <!-- Dashboard Panel (Logged In) -->
+        <div class="account-panel" id="account-panel-dashboard" role="tabpanel" aria-labelledby="account-tab-dashboard" hidden>
+          <div class="account-dashboard-header">
+            <div class="account-user-avatar" aria-hidden="true">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+            </div>
+            <div class="account-user-info">
+              <h2 id="account-tab-dashboard" class="account-panel-title">داشبورد کاربری</h2>
+              <p class="account-user-meta"><span id="dashboard-display-name">—</span> · <span id="dashboard-email">—</span></p>
+            </div>
+          </div>
+
+          <div class="account-dashboard-tabs" role="tablist" aria-label="بخش‌های داشبورد">
+            <button type="button" class="account-dashboard-tab is-active" role="tab" aria-selected="true" data-dashboard-tab="profile">پروفایل</button>
+            <button type="button" class="account-dashboard-tab" role="tab" aria-selected="false" data-dashboard-tab="orders">سفارش‌ها</button>
+            <button type="button" class="account-dashboard-tab" role="tab" aria-selected="false" data-dashboard-tab="bookmarks">نشان‌ها</button>
+            <button type="button" class="account-dashboard-tab" role="tab" aria-selected="false" data-dashboard-tab="security">امنیت</button>
+          </div>
+
+          <!-- Profile Tab -->
+          <div class="account-dashboard-panel is-active" id="dashboard-panel-profile" role="tabpanel" aria-labelledby="dash-tab-profile">
+            <form class="account-form" id="dashboard-profile-form" novalidate>
+              <div class="account-field">
+                <label for="dashboard-name">نام نمایشی</label>
+                <input type="text" id="dashboard-name" name="displayName" autocomplete="name" required minlength="2" maxlength="40">
+                <span class="account-field-error" aria-live="polite"></span>
+              </div>
+              <div class="account-field">
+                <label for="dashboard-telegram">شناسه تلگرام</label>
+                <div class="account-input-prefix">
+                  <span class="prefix" aria-hidden="true">@</span>
+                  <input type="text" id="dashboard-telegram" name="telegramId" autocomplete="off" maxlength="32">
+                </div>
+                <span class="account-field-error" aria-live="polite"></span>
+              </div>
+              <div class="account-field account-readonly-field">
+                <label>تاریخ عضویت</label>
+                <div class="readonly-value" id="dashboard-joined">—</div>
+              </div>
+              <div class="account-field account-readonly-field">
+                <label>آخرین ورود</label>
+                <div class="readonly-value" id="dashboard-last-login">—</div>
+              </div>
+              <button type="submit" class="btn btn-hud btn-hud-accent account-submit-btn">
+                <span class="hud-btn-frame" aria-hidden="true"><span class="cta-corner cta-tl"></span><span class="cta-corner cta-tr"></span><span class="cta-corner cta-bl"></span><span class="cta-corner cta-br"></span></span>
+                <span>ذخیره تغییرات</span>
+              </button>
+            </form>
+          </div>
+
+          <!-- Orders Tab -->
+          <div class="account-dashboard-panel" id="dashboard-panel-orders" role="tabpanel" aria-labelledby="dash-tab-orders" hidden>
+            <div class="account-empty-state" id="dashboard-orders-empty">
+              <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+              <h3>سفارشی ثبت نشده</h3>
+              <p>سفارش‌های آرت‌بوک، Forge و سبد خرید اینجا نمایش داده می‌شوند.</p>
+            </div>
+            <ul class="account-orders-list" id="dashboard-orders-list" hidden></ul>
+          </div>
+
+          <!-- Bookmarks Tab -->
+          <div class="account-dashboard-panel" id="dashboard-panel-bookmarks" role="tabpanel" aria-labelledby="dash-tab-bookmarks" hidden>
+            <div class="account-bookmark-filters" role="group" aria-label="فیلتر نشان‌ها">
+              <button type="button" class="account-bookmark-filter is-active" data-bookmark-filter="all">همه</button>
+              <button type="button" class="account-bookmark-filter" data-bookmark-filter="news">اخبار</button>
+              <button type="button" class="account-bookmark-filter" data-bookmark-filter="wallpapers">والپیپرها</button>
+            </div>
+            <div class="account-empty-state" id="dashboard-bookmarks-empty">
+              <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M19 21 12 16 5 21V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+              <h3>موردی نشان‌گذاری نشده</h3>
+              <p>اخبار و والپیپرهای ذخیره‌شده اینجا ظاهر می‌شوند.</p>
+            </div>
+            <div class="account-bookmarks-grid" id="dashboard-bookmarks-grid" hidden></div>
+          </div>
+
+          <!-- Security Tab -->
+          <div class="account-dashboard-panel" id="dashboard-panel-security" role="tabpanel" aria-labelledby="dash-tab-security" hidden>
+            <div class="account-security-section">
+              <h3>تغییر رمز عبور</h3>
+              <form class="account-form" id="dashboard-security-form" novalidate>
+                <div class="account-field">
+                  <label for="sec-current">رمز عبور فعلی</label>
+                  <div class="account-password-wrap">
+                    <input type="password" id="sec-current" name="currentPassword" autocomplete="current-password" required>
+                    <button type="button" class="account-toggle-password" aria-label="نمایش/مخفی کردن" aria-pressed="false"><span class="toggle-icon" aria-hidden="true"></span></button>
+                  </div>
+                  <span class="account-field-error" aria-live="polite"></span>
+                </div>
+                <div class="account-field">
+                  <label for="sec-new">رمز عبور جدید</label>
+                  <div class="account-password-wrap">
+                    <input type="password" id="sec-new" name="newPassword" autocomplete="new-password" required minlength="10">
+                    <button type="button" class="account-toggle-password" aria-label="نمایش/مخفی کردن" aria-pressed="false"><span class="toggle-icon" aria-hidden="true"></span></button>
+                  </div>
+                  <div class="account-password-strength" aria-live="polite" role="progressbar" aria-valuemin="0" aria-valuemax="4" aria-valuenow="0">
+                    <span class="strength-bars"><i></i><i></i><i></i><i></i></span>
+                    <span class="strength-text">قدرت رمز: —</span>
+                  </div>
+                  <span class="account-field-error" aria-live="polite"></span>
+                </div>
+                <div class="account-field">
+                  <label for="sec-confirm">تأیید رمز جدید</label>
+                  <input type="password" id="sec-confirm" name="confirmPassword" autocomplete="new-password" required>
+                  <span class="account-field-error" aria-live="polite"></span>
+                </div>
+                <button type="submit" class="btn btn-hud btn-hud-accent account-submit-btn">
+                  <span class="hud-btn-frame" aria-hidden="true"><span class="cta-corner cta-tl"></span><span class="cta-corner cta-tr"></span><span class="cta-corner cta-bl"></span><span class="cta-corner cta-br"></span></span>
+                  <span>به‌روزرسانی رمز عبور</span>
+                </button>
+              </form>
+            </div>
+            <div class="account-security-section account-danger-zone">
+              <h3>منطقه خطرناک</h3>
+              <button type="button" class="btn btn-hud btn-danger" id="account-logout-btn">
+                <span class="hud-btn-frame" aria-hidden="true"><span class="cta-corner cta-tl"></span><span class="cta-corner cta-tr"></span><span class="cta-corner cta-bl"></span><span class="cta-corner cta-br"></span></span>
+                <span>خروج از حساب (Secure Logout)</span>
+              </button>
+              <p class="danger-hint">این کار نشست شما را در همه دستگاه‌ها باطل می‌کند.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
   </body>
 </html>
