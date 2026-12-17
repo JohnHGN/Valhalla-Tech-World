@@ -71,8 +71,8 @@
     return null;
   }
 
-  async function fetchFreshChannelData(channel) {
-    const workerUrl = `https://valhalla-bazaar-api.valhalla-hq.workers.dev/news-live?channel=${channel}&force=1`;
+  async function fetchFreshChannelData(channel, force = false) {
+    const workerUrl = `https://valhalla-bazaar-api.valhalla-hq.workers.dev/news-live?channel=${channel}${force ? "&force=1" : ""}`;
     try {
       const res = await fetch(workerUrl, { cache: "no-store" });
       if (res.ok) {
@@ -412,7 +412,7 @@
       syncBtn.addEventListener("click", async () => {
         syncBtn.classList.add("is-syncing");
         try {
-          const fresh = await fetchFreshChannelData(channel);
+          const fresh = await fetchFreshChannelData(channel, true);
           if (fresh && Array.isArray(fresh.articles)) {
             render(fresh);
           }
@@ -428,7 +428,7 @@
     if (initial) render(initial);
 
     // Silent background check so live static site always picks up newer GitHub Actions syncs
-    fetchFreshChannelData(channel)
+    fetchFreshChannelData(channel, false)
       .then((fresh) => {
         if (fresh && Array.isArray(fresh.articles) && fresh.articles.length) {
           render(fresh);
@@ -635,7 +635,7 @@
     syncBtn?.addEventListener("click", async () => {
       syncBtn.classList.add("is-syncing");
       try {
-        const fresh = await fetchFreshChannelData(channel);
+        const fresh = await fetchFreshChannelData(channel, true);
         if (fresh && Array.isArray(fresh.articles)) render(fresh);
       } catch {
         // Fallback preserves local bundle
@@ -647,7 +647,7 @@
     const initial = getInitialChannelData(channel);
     if (initial) render(initial);
 
-    fetchFreshChannelData(channel)
+    fetchFreshChannelData(channel, false)
       .then((fresh) => {
         if (fresh && Array.isArray(fresh.articles) && fresh.articles.length) {
           render(fresh);

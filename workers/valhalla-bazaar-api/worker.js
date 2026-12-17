@@ -1524,11 +1524,14 @@ async function translateWithNVIDIA(texts, targetLang = "fa", env) {
   }
 }
 
+function isValidNvidiaKey(apiKey) {
+  return apiKey && !apiKey.includes("YOUR_") && !apiKey.includes("PLACEHOLDER") && apiKey.length >= 20;
+}
+
 async function translateBatchNVIDIA(texts, targetLang, env, batchSize = 8) {
   const apiKey = env.NVIDIA_API_KEY;
-  if (!apiKey || !texts?.length) return null;
-  if (apiKey.includes("YOUR_") || apiKey.includes("PLACEHOLDER") || apiKey.length < 20) {
-    console.warn("NVIDIA API key appears to be a placeholder, skipping batch");
+  if (!isValidNvidiaKey(apiKey) || !texts?.length) {
+    if (!isValidNvidiaKey(apiKey)) console.warn("NVIDIA_API_KEY invalid or placeholder, skipping batch translation");
     return null;
   }
 
@@ -1539,6 +1542,7 @@ async function translateBatchNVIDIA(texts, targetLang, env, batchSize = 8) {
     if (batchResult) {
       allResults.push(...batchResult);
     } else {
+      console.warn(`NVIDIA batch translation failed at index ${i}, aborting`);
       return null;
     }
     if (i + batchSize < texts.length) {
@@ -1548,70 +1552,16 @@ async function translateBatchNVIDIA(texts, targetLang, env, batchSize = 8) {
   return allResults.length === texts.length ? allResults : null;
 }
 
-async function translateText(text, targetLang = "fa", env) {
-  if (!text || !text.trim()) return "";
-  const cleanText = decodeHtmlEntities(text.trim()).slice(0, 1200);
-
-  const apiKey = env?.NVIDIA_API_KEY;
-  const hasValidNvidiaKey = apiKey && !apiKey.includes("YOUR_") && !apiKey.includes("PLACEHOLDER") && apiKey.length >= 20;
-  
-  if (hasValidNvidiaKey) {
-    const batchResult = await translateWithNVIDIA([cleanText], targetLang, env);
-    if (batchResult?.[0]) return batchResult[0];
-  }
-
-  try {
-    const q = encodeURIComponent(cleanText);
-    const url = `https://translate.googleapis.com/translate_a/single?client=gtx&sl=auto&tl=${targetLang}&dt=t&q=${q}`;
-    const res = await fetchWithTimeout(url, { headers: { Accept: "application/json" } }, 10000);
-    if (res.ok) {
-      const data = await res.json();
-      const translated = data[0]?.map(p => p[0]).join("") || "";
-      if (translated && translated.trim()) {
-        console.log("Google Translate success for:", cleanText.slice(0, 40));
-        return decodeHtmlEntities(translated.trim());
-      }
-    } else {
-      console.warn("Google Translate HTTP error:", res.status);
-    }
-  } catch (e) {
-    console.warn("Google Translate failed:", e.message);
-  }
-  try {
-    const mmUrl = `https://api.mymemory.translated.net/get?q=${encodeURIComponent(cleanText.slice(0, 480))}&langpair=en|${targetLang}`;
-    const res2 = await fetchWithTimeout(mmUrl, { headers: { Accept: "application/json" } }, 10000);
-    if (res2.ok) {
-      const data2 = await res2.json();
-      const translated = data2?.responseData?.translatedText || "";
-      if (translated && translated.trim() && !translated.includes("MYMEMORY WARNING")) {
-        console.log("MyMemory Translate success for:", cleanText.slice(0, 40));
-        return decodeHtmlEntities(translated.trim());
-      }
-    } else {
-      console.warn("MyMemory Translate HTTP error:", res2.status);
-    }
-  } catch (e) {
-    console.warn("MyMemory Translate failed:", e.message);
-  }
-  console.warn("All translation services failed for:", cleanText.slice(0, 40));
-  return "";
-}
-
 async function translateBatch(texts, targetLang = "fa", env) {
   if (!texts?.length) return [];
 
-  if (env?.NVIDIA_API_KEY) {
+  if (isValidNvidiaKey(env?.NVIDIA_API_KEY)) {
     const batchResult = await translateBatchNVIDIA(texts, targetLang, env, 8);
     if (batchResult) return batchResult;
   }
 
-  const results = [];
-  for (const text of texts) {
-    const translated = await translateText(text, targetLang, env);
-    results.push(translated || null);
-    await new Promise(r => setTimeout(r, 50));
-  }
-  return results;
+  console.warn("NVIDIA translation unavailable, returning null for all items");
+  return texts.map(() => null);
 }
 
 async function fetchArticleImage(articleUrl) {
