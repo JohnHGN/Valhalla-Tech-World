@@ -71,21 +71,22 @@
     return null;
   }
 
-  async function fetchFreshChannelData(channel, force = false) {
+  async function fetchFreshChannelData(channel, force = false, signal) {
     const workerUrl = `https://valhalla-bazaar-api.valhalla-hq.workers.dev/news-live?channel=${channel}${force ? "&force=1" : ""}`;
     try {
-      const res = await fetch(workerUrl, { cache: "no-store" });
+      const res = await fetch(workerUrl, { cache: "no-store", signal });
       if (res.ok) {
         const data = await res.json();
         if (data && Array.isArray(data.articles) && data.articles.length) {
           return data;
         }
       }
-    } catch {
+    } catch (err) {
+      if (err.name === "AbortError") throw err;
       // Fall through to local JSON
     }
     const url = `assets/news/${channel}-news.json?t=${Date.now()}`;
-    const res = await fetch(url, { cache: "no-store" });
+    const res = await fetch(url, { cache: "no-store", signal });
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     return await res.json();
   }
@@ -339,6 +340,10 @@
     const syncBtn = rootEl.querySelector("[data-news-sync]");
     const stripEl = rootEl.querySelector("[data-news-sources]");
 
+    // Race condition prevention
+    let currentAbortController = null;
+    let currentRequestId = 0;
+
     function render(data) {
       if (!data) return;
       channelStore[channel] = data;
@@ -384,6 +389,26 @@
       renderSourceStrip(stripEl, data.sourceReports);
     }
 
+    async function loadAndRender(force = false, requestId) {
+      // Abort previous in-flight request
+      if (currentAbortController) {
+        currentAbortController.abort();
+      }
+      currentAbortController = new AbortController();
+
+      try {
+        const fresh = await fetchFreshChannelData(channel, force, currentAbortController.signal);
+        // Ignore stale response
+        if (requestId !== currentRequestId) return;
+        if (fresh && Array.isArray(fresh.articles) && fresh.articles.length) {
+          render(fresh);
+        }
+      } catch (err) {
+        if (err.name === "AbortError" || requestId !== currentRequestId) return;
+        // Keep current data on error
+      }
+    }
+
     rootEl.addEventListener("click", (e) => {
       const catBtn = e.target.closest("[data-cat]");
       if (catBtn && catsContainer?.contains(catBtn)) {
@@ -411,15 +436,14 @@
     if (syncBtn) {
       syncBtn.addEventListener("click", async () => {
         syncBtn.classList.add("is-syncing");
+        currentRequestId++;
+        const reqId = currentRequestId;
         try {
-          const fresh = await fetchFreshChannelData(channel, true);
-          if (fresh && Array.isArray(fresh.articles)) {
-            render(fresh);
-          }
-        } catch {
-          // Keeps currently loaded feed when opened offline via file://
+          await loadAndRender(true, reqId);
         } finally {
-          setTimeout(() => syncBtn.classList.remove("is-syncing"), 450);
+          if (reqId === currentRequestId) {
+            setTimeout(() => syncBtn.classList.remove("is-syncing"), 450);
+          }
         }
       });
     }
@@ -428,13 +452,9 @@
     if (initial) render(initial);
 
     // Silent background check so live static site always picks up newer GitHub Actions syncs
-    fetchFreshChannelData(channel, false)
-      .then((fresh) => {
-        if (fresh && Array.isArray(fresh.articles) && fresh.articles.length) {
-          render(fresh);
-        }
-      })
-      .catch(() => {});
+    currentRequestId++;
+    const initialReqId = currentRequestId;
+    loadAndRender(false, initialReqId);
   }
 
   /* ==================== مقداردهی صفحات اختصاصی اخبار (Tech / Gaming Pages) ==================== */
@@ -446,6 +466,10 @@
     let activeSource = "all";
     let searchTerm = "";
     let visibleLimit = 11;
+
+    // Race condition prevention
+    let currentAbortController = null;
+    let currentRequestId = 0;
 
     const searchInput = document.getElementById("news-search-input");
     const catsWrap = document.getElementById("news-page-cats");
@@ -579,6 +603,26 @@
       }
     }
 
+    async function loadAndRender(force = false, requestId) {
+      // Abort previous in-flight request
+      if (currentAbortController) {
+        currentAbortController.abort();
+      }
+      currentAbortController = new AbortController();
+
+      try {
+        const fresh = await fetchFreshChannelData(channel, force, currentAbortController.signal);
+        // Ignore stale response
+        if (requestId !== currentRequestId) return;
+        if (fresh && Array.isArray(fresh.articles) && fresh.articles.length) {
+          render(fresh);
+        }
+      } catch (err) {
+        if (err.name === "AbortError" || requestId !== currentRequestId) return;
+        // Keep current data on error
+      }
+    }
+
     catsWrap?.addEventListener("click", (e) => {
       const btn = e.target.closest("[data-cat]");
       if (!btn) return;
@@ -634,26 +678,24 @@
 
     syncBtn?.addEventListener("click", async () => {
       syncBtn.classList.add("is-syncing");
+      currentRequestId++;
+      const reqId = currentRequestId;
       try {
-        const fresh = await fetchFreshChannelData(channel, true);
-        if (fresh && Array.isArray(fresh.articles)) render(fresh);
-      } catch {
-        // Fallback preserves local bundle
+        await loadAndRender(true, reqId);
       } finally {
-        setTimeout(() => syncBtn.classList.remove("is-syncing"), 450);
+        if (reqId === currentRequestId) {
+          setTimeout(() => syncBtn.classList.remove("is-syncing"), 450);
+        }
       }
     });
 
     const initial = getInitialChannelData(channel);
     if (initial) render(initial);
 
-    fetchFreshChannelData(channel, false)
-      .then((fresh) => {
-        if (fresh && Array.isArray(fresh.articles) && fresh.articles.length) {
-          render(fresh);
-        }
-      })
-      .catch(() => {});
+    // Silent background check so live static site always picks up newer GitHub Actions syncs
+    currentRequestId++;
+    const initialReqId = currentRequestId;
+    loadAndRender(false, initialReqId);
   }
 
   document.addEventListener("DOMContentLoaded", () => {
