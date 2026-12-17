@@ -1,6 +1,6 @@
 window.__VALHALLA_AVAMOVIE__ = {
   "source": "https://avamovie.shop/",
-  "updatedAt": "2026-12-16T20:17:06.307832+00:00",
+  "updatedAt": "2026-12-17T01:13:55.529377+00:00",
   "total": 8,
   "slides": [
     {
