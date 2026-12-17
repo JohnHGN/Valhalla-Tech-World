@@ -2480,6 +2480,9 @@
       <div class="valhalla-3d-wrapper" id="valhalla-avatar-btn">
         <button class="valhalla-mini-hint" id="mini-hint" type="button">چت با والهالا · درگ برای چرخش 💬</button>
         <div id="valhalla-canvas-box" title="درگ برای چرخش، اسکرول برای زوم، کلیک برای چت"></div>
+        <button class="valhalla-mobile-ai-btn" id="valhalla-mobile-ai-btn" type="button" aria-label="باز کردن دستیار هوشمند والهالا" hidden>
+          <span class="valhalla-mobile-ai-icon" aria-hidden="true"></span>
+        </button>
         <div class="valhalla-3d-toolbar" role="toolbar" aria-label="نمایش دستیار">
           <button type="button" id="v3d-expand" title="نمایش تمام‌صفحه" aria-label="نمایش تمام‌صفحه">⤢</button>
           <button type="button" id="valhalla-hide" title="پنهان کردن دستیار" aria-label="پنهان کردن دستیار" aria-controls="valhalla-avatar-btn" aria-expanded="true">پنهان</button>
@@ -2705,7 +2708,7 @@
       })();
     </script>
 
-    <!-- نمایشگر سه‌بعدی دستیار؛ کلیپ‌های انیمیشن داخل GLB به‌صورت خودکار پخش می‌شوند -->
+    <!-- نمایشگر سه‌بعدی دستیار؛ کلیپ‌های انیمیشن داخل GLB به‌صورت خودکار پخش می‌شوند (فقط دسکتاپ) -->
     <script type="module">
       import * as THREE from 'https://esm.sh/three@0.160.0';
       import { GLTFLoader } from 'https://esm.sh/three@0.160.0/examples/jsm/loaders/GLTFLoader.js';
@@ -2715,11 +2718,14 @@
       const widget = document.querySelector('.valhalla-widget-container');
       const canvasBox = document.getElementById('valhalla-canvas-box');
       const miniHint = document.getElementById('mini-hint');
+      const mobileAiBtn = document.getElementById('valhalla-mobile-ai-btn');
       const modal = document.getElementById('valhalla-3d-modal');
       const modalCanvas = document.getElementById('valhalla-modal-canvas');
       const closeModal = document.getElementById('v3d-modal-close');
       let widgetViewer = null;
       let modalViewer = null;
+
+      const isMobile = window.matchMedia('(max-width: 767px)').matches || 'ontouchstart' in window;
 
       function createViewer(container, fov = 36) {
         const scene = new THREE.Scene();
@@ -2842,30 +2848,39 @@
         catch (error) { console.error('3D viewer unavailable:', error); }
       }
 
-      (() => {
-        let started = false;
-        const start = () => {
-          if (started) return;
-          started = true;
-          bootValhallaBot();
-          cleanup();
-        };
-        const cleanup = () => {
-          ['mousemove', 'scroll', 'touchstart', 'keydown'].forEach(e => window.removeEventListener(e, start, { passive: true }));
-          document.getElementById('v3d-expand')?.removeEventListener('click', start);
-          document.getElementById('v3d-toggle')?.removeEventListener('click', start);
-        };
-        ['mousemove', 'scroll', 'touchstart', 'keydown'].forEach(e => window.addEventListener(e, start, { passive: true }));
-        document.getElementById('v3d-expand')?.addEventListener('click', start, { once: true });
-        document.getElementById('v3d-toggle')?.addEventListener('click', start, { once: true });
-      })();
-      document.getElementById('v3d-expand')?.addEventListener('click', () => {
-        modal.hidden = false;
-        requestAnimationFrame(() => {
-          if (!modalViewer) modalViewer = createViewer(modalCanvas, 35);
-          else modalViewer.resize();
+      if (!isMobile) {
+        (() => {
+          let started = false;
+          const start = () => {
+            if (started) return;
+            started = true;
+            bootValhallaBot();
+            cleanup();
+          };
+          const cleanup = () => {
+            ['mousemove', 'scroll', 'touchstart', 'keydown'].forEach(e => window.removeEventListener(e, start, { passive: true }));
+            document.getElementById('v3d-expand')?.removeEventListener('click', start);
+            document.getElementById('v3d-toggle')?.removeEventListener('click', start);
+          };
+          ['mousemove', 'scroll', 'touchstart', 'keydown'].forEach(e => window.addEventListener(e, start, { passive: true }));
+          document.getElementById('v3d-expand')?.addEventListener('click', start, { once: true });
+          document.getElementById('v3d-toggle')?.addEventListener('click', start, { once: true });
+        })();
+        document.getElementById('v3d-expand')?.addEventListener('click', () => {
+          modal.hidden = false;
+          requestAnimationFrame(() => {
+            if (!modalViewer) modalViewer = createViewer(modalCanvas, 35);
+            else modalViewer.resize();
+          });
         });
-      });
+      } else {
+        canvasBox.style.display = 'none';
+        miniHint.style.display = 'none';
+        document.querySelector('.valhalla-3d-toolbar')?.style.display = 'none';
+        mobileAiBtn.hidden = false;
+        mobileAiBtn.addEventListener('click', () => window.__valhallaToggleChat?.(true));
+      }
+
       const hideModal = () => {
         modal.hidden = true;
         modalViewer?.destroy();

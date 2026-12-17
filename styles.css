@@ -3127,6 +3127,50 @@ body.is-hero-loaded .hero-video {
   transform: translateX(-50%) translateY(-2px);
 }
 
+.valhalla-mobile-ai-btn {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  border: 3px solid var(--accent);
+  background: transparent;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  box-shadow: 0 8px 24px rgba(22, 208, 186, 0.25), inset 0 1px 0 rgba(253, 254, 254, 0.15);
+  transition: transform 0.2s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.2s ease, border-color 0.2s ease;
+  z-index: 10;
+}
+.valhalla-mobile-ai-btn:hover {
+  transform: translate(-50%, -50%) scale(1.08);
+  box-shadow: 0 12px 32px rgba(22, 208, 186, 0.35), inset 0 1px 0 rgba(253, 254, 254, 0.2);
+}
+.valhalla-mobile-ai-btn:active {
+  transform: translate(-50%, -50%) scale(0.95);
+}
+.valhalla-mobile-ai-btn:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+.valhalla-mobile-ai-icon {
+  display: block;
+  width: 36px;
+  height: 36px;
+  background: url('assets/brand/valhalla-icon-dark-transparent.svg') center/contain no-repeat;
+  filter: invert(1);
+}
+html[data-theme="light"] .valhalla-mobile-ai-icon {
+  filter: invert(0);
+}
+html[data-theme="dark"] .valhalla-mobile-ai-icon {
+  filter: invert(1);
+}
+
 .valhalla-3d-toolbar {
   display: flex;
   align-items: center;
@@ -6011,6 +6055,15 @@ a.ava-genre-badge:hover {
     font-size: 9.5px;
     padding: 4px 10px;
     top: -20px;
+  }
+
+  .valhalla-mobile-ai-btn {
+    width: 64px;
+    height: 64px;
+  }
+  .valhalla-mobile-ai-icon {
+    width: 32px;
+    height: 32px;
   }
 
   .valhalla-3d-toolbar {
