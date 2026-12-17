@@ -52,7 +52,14 @@
     <link
       href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Inter:wght@400;500;600;700&family=Orbitron:wght@500;600;700;800&family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap"
       rel="stylesheet"
-    />
+      media="print"
+      onload="this.media='all'; this.onload=null    />
+    <noscript>
+      <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Inter:wght@400;500;600;700&family=Orbitron:wght@500;600;700;800&family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet"
+      />
+    </noscript>
     <link rel="icon" href="assets/brand/valhalla-icon-dark.svg?v=20261129" type="image/svg+xml" />
     <link rel="icon" href="assets/brand/favicon-dark-512.png?v=20261129" type="image/png" media="(prefers-color-scheme: dark)" />
     <link rel="icon" href="assets/brand/favicon-light-512.png?v=20261129" type="image/png" media="(prefers-color-scheme: light)" />
@@ -419,9 +426,10 @@
             muted
             loop
             playsinline
-            preload="none"
+            preload="metadata"
             poster="assets/valhalla-hero-bg.webp"
             fetchpriority="high"
+            decoding="sync"
             aria-hidden="true"
             tabindex="-1"
           >
@@ -723,6 +731,7 @@
                     src="assets/cellfie-sim.svg"
                     alt="تصویر سیم‌کارت فیزیکی Cellfie گرجستان"
                     loading="lazy"
+                    decoding="async"
                     width="200"
                     height="200"
                   />
@@ -765,6 +774,7 @@
                     src="assets/eety-sim.svg"
                     alt="تصویر سیم‌کارت فیزیکی Eety اتریش"
                     loading="lazy"
+                    decoding="async"
                     width="200"
                     height="200"
                   />
@@ -806,6 +816,7 @@
                     src="assets/vodafone-sim.svg"
                     alt="تصویر سیم‌کارت فیزیکی Vodafone انگلستان"
                     loading="lazy"
+                    decoding="async"
                     width="200"
                     height="200"
                   />
@@ -879,7 +890,9 @@
                     src="assets/valhalla-pet-banner.webp"
                     alt="بنر معرفی دستیار هوشمند دسکتاپ الهالا با هر دو اسکین سه‌بعدی در محیط ویندوز و مک"
                     class="pet-banner-img"
-                    loading="lazy"
+                    loading="eager"
+                    fetchpriority="high"
+                    decoding="sync"
                     width="1200"
                     height="600"
                   />
@@ -889,7 +902,8 @@
                   controls
                   playsinline
                   preload="metadata"
-                  poster="assets/valhalla-pet-banner.jpg"
+                  poster="assets/valhalla-pet-banner.webp"
+                  decoding="sync"
                 >
                   <source src="assets/valhalla-pet-showcase.mp4" type="video/mp4" />
                 </video>
@@ -1231,10 +1245,10 @@
                   شبیه‌ساز دسکتاپ مک و ویندوز ۱۱، امکان لایک کردن (قلب) و دانلود مستقیم کیفیت اصلی در پنجره مجزا.
                 </p>
                 <div class="gallery-portal-thumbs" aria-hidden="true">
-                  <img src="assets/wallpapers/thumbs/sam-roy-HUsmIfNr92g-unsplash-VALHALLA.webp" alt="" loading="lazy" width="200" height="112" />
-                  <img src="assets/wallpapers/thumbs/michal-kubalczyk-WecngmAT-KY-unsplash-VALHALLA.webp" alt="" loading="lazy" width="200" height="112" />
-                  <img src="assets/wallpapers/thumbs/alex-shuper-YWnLVmW7F4U-unsplash-VALHALLA.webp" alt="" loading="lazy" width="200" height="112" />
-                  <img src="assets/wallpapers/thumbs/greg-rakozy-oMpAz-DN-9I-unsplash-VALHALLA.webp" alt="" loading="lazy" width="200" height="112" />
+                  <img src="assets/wallpapers/thumbs/sam-roy-HUsmIfNr92g-unsplash-VALHALLA.webp" alt="" loading="lazy" decoding="async" width="200" height="112" />
+                  <img src="assets/wallpapers/thumbs/michal-kubalczyk-WecngmAT-KY-unsplash-VALHALLA.webp" alt="" loading="lazy" decoding="async" width="200" height="112" />
+                  <img src="assets/wallpapers/thumbs/alex-shuper-YWnLVmW7F4U-unsplash-VALHALLA.webp" alt="" loading="lazy" decoding="async" width="200" height="112" />
+                  <img src="assets/wallpapers/thumbs/greg-rakozy-oMpAz-DN-9I-unsplash-VALHALLA.webp" alt="" loading="lazy" decoding="async" width="200" height="112" />
                 </div>
               </div>
               <a
@@ -1270,19 +1284,19 @@
               <!-- اسلایدر تمام‌عرض بنرهای سینمایی با سوییچ خودکار -->
               <div class="ava-slides" id="ava-slides">
                 <figure class="ava-slide is-active" data-ava-slide="0">
-                  <img src="assets/avamovie/slide-action.jpg" alt="ژانر اکشن و بلاک‌باسترهای سینمایی در آوا مووی" loading="lazy" width="1200" height="600" />
+                  <img src="assets/avamovie/slide-action.jpg" alt="ژانر اکشن و بلاک‌باسترهای سینمایی در آوا مووی" loading="lazy" decoding="async" width="1200" height="600" />
                 </figure>
                 <figure class="ava-slide" data-ava-slide="1">
-                  <img src="assets/avamovie/slide-thriller.jpg" alt="سریال‌های جنایی، معمایی و نئو-نوار در آوا مووی" loading="lazy" width="1200" height="600" />
+                  <img src="assets/avamovie/slide-thriller.jpg" alt="سریال‌های جنایی، معمایی و نئو-نوار در آوا مووی" loading="lazy" decoding="async" width="1200" height="600" />
                 </figure>
                 <figure class="ava-slide" data-ava-slide="2">
-                  <img src="assets/avamovie/slide-scifi.jpg" alt="آثار علمی‌تخیلی و فضایی با کیفیت بالا در آوا مووی" loading="lazy" width="1200" height="600" />
+                  <img src="assets/avamovie/slide-scifi.jpg" alt="آثار علمی‌تخیلی و فضایی با کیفیت بالا در آوا مووی" loading="lazy" decoding="async" width="1200" height="600" />
                 </figure>
                 <figure class="ava-slide" data-ava-slide="3">
-                  <img src="assets/avamovie/slide-epic.jpg" alt="فیلم‌ها و سریال‌های درام و تاریخی در آوا مووی" loading="lazy" width="1200" height="600" />
+                  <img src="assets/avamovie/slide-epic.jpg" alt="فیلم‌ها و سریال‌های درام و تاریخی در آوا مووی" loading="lazy" decoding="async" width="1200" height="600" />
                 </figure>
                 <figure class="ava-slide" data-ava-slide="4">
-                  <img src="assets/avamovie/slide-drama.jpg" alt="پیشنهادهای سینمایی آخر هفته در آوا مووی" loading="lazy" width="1200" height="600" />
+                  <img src="assets/avamovie/slide-drama.jpg" alt="پیشنهادهای سینمایی آخر هفته در آوا مووی" loading="lazy" decoding="async" width="1200" height="600" />
                 </figure>
               </div>
 

@@ -2074,7 +2074,7 @@
     document.getElementById("print-invoice-area").innerHTML = `
       <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;border-bottom:2px solid #0f172a;padding-bottom:16px;margin-bottom:18px;gap:12px;">
         <div style="display:flex;align-items:center;gap:12px;">
-          <img src="assets/forge/logo/forge-emblem.png" alt="Valhalla Forge" style="width:46px;height:46px;" />
+          <img src="assets/forge/logo/forge-emblem.png" alt="Valhalla Forge" style="width:46px;height:46px;" loading="lazy" decoding="async" />
           <div>
             <h2 style="margin:0;font-size:1.35rem;font-weight:900;font-family:monospace;">VALHALLA <span style="color:#ea580c;">FORGE</span></h2>
             <p style="margin:2px 0 0;font-size:0.75rem;color:#475569;">برگهٔ برآورد تقریبی و مشخصات فنی اسمبل • @Valhalla_HQ</p>

@@ -2084,7 +2084,7 @@ function renderArtbooksGrid() {
             aria-label="مشاهده جزئیات ${book.title}"
           >
             <div class="artbook-cover-wrap${book.containedCover ? " is-contained" : ""}">
-              <img src="${book.cover}" alt="کاور آرت‌بوک ${book.title}" loading="lazy" />
+              <img src="${book.cover}" alt="کاور آرت‌بوک ${book.title}" loading="lazy" decoding="async" />
               <span class="artbook-spine" aria-hidden="true"></span>
               <span class="artbook-sheen" aria-hidden="true"></span>
               ${book.pickBadge ? `<span class="artbook-pick-badge">${book.pickBadge}</span>` : ""}
@@ -2885,9 +2885,10 @@ async function initAvaMovieBillboard() {
         const safeImg = String(slide.image || fb).replace(/"/g, "&quot;");
         const safeFb = String(fb).replace(/"/g, "&quot;");
         const safeTitle = String(slide.title || "AvaMovie").replace(/"/g, "&quot;");
+        const isFirst = idx === 0;
         return `
-          <figure class="ava-slide ${idx === 0 ? "is-active" : ""}" data-ava-slide="${idx}">
-            <img src="${safeImg}" alt="${safeTitle} — آوا مووی" loading="${idx === 0 ? "eager" : "lazy"}" referrerpolicy="no-referrer" onerror="if(this.dataset.retried!=='1'){this.dataset.retried='1';this.src='${safeFb}';}" />
+          <figure class="ava-slide ${isFirst ? "is-active" : ""}" data-ava-slide="${idx}">
+            <img src="${safeImg}" alt="${safeTitle} — آوا مووی" loading="${isFirst ? "eager" : "lazy"}" decoding="${isFirst ? "sync" : "async"}" referrerpolicy="no-referrer" onerror="if(this.dataset.retried!=='1'){this.dataset.retried='1';this.src='${safeFb}';}" />
           </figure>
         `;
       })
@@ -3836,7 +3837,7 @@ function renderOrders(orders) {
   list.hidden = false;
   list.innerHTML = orders.map(o => `
     <li class="account-order-item">
-      <div class="account-order-thumb"><img src="${o.image || "assets/artbooks/01-god-of-war-ragnarok.jpg"}" alt="" loading="lazy"></div>
+      <div class="account-order-thumb"><img src="${o.image || "assets/artbooks/01-god-of-war-ragnarok.jpg"}" alt="" loading="lazy" decoding="async"></div>
       <div class="account-order-info">
         <h4 class="account-order-title">${o.title}</h4>
         <p class="account-order-meta">${new Date(o.createdAt).toLocaleDateString("fa-IR")} · ${o.price.toLocaleString("fa-IR")} تومان</p>
@@ -3855,7 +3856,7 @@ function renderBookmarks(bookmarks) {
   grid.hidden = false;
   grid.innerHTML = bookmarks.map(b => `
     <article class="account-bookmark-card" data-bookmark-type="${b.type}">
-      <div class="account-bookmark-thumb"><img src="${b.image || "assets/artbooks/01-god-of-war-ragnarok.jpg"}" alt="" loading="lazy"></div>
+      <div class="account-bookmark-thumb"><img src="${b.image || "assets/artbooks/01-god-of-war-ragnarok.jpg"}" alt="" loading="lazy" decoding="async"></div>
       <div class="account-bookmark-body">
         <h4 class="account-bookmark-title">${b.title}</h4>
         <div class="account-bookmark-meta">

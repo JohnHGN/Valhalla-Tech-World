@@ -607,7 +607,7 @@
     body.innerHTML = `
       <div class="bazaar-detail-top">
         <div class="bazaar-detail-thumb">
-          <img src="${escapeHtml(imgSrc)}" alt="${escapeHtml(product.titleFa)}" onerror="this.onerror=null;this.src='${fallbackSrc}'" />
+          <img src="${escapeHtml(imgSrc)}" alt="${escapeHtml(product.titleFa)}" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='${fallbackSrc}'" />
         </div>
         <div class="bazaar-detail-info">
           <span class="section-label">${escapeHtml(product.categoryFa || "جست‌وجوی بازار")} · ${escapeHtml(product.brand || "")}</span>
