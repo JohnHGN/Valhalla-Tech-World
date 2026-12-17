@@ -73,30 +73,6 @@ html {
   font-size: 16px;
 }
 
-@font-face {
-  font-family: "Vazirmatn";
-  font-style: normal;
-  font-weight: 300 900;
-  font-display: swap;
-  src: url(https://fonts.gstatic.com/s/vazirmatn/v31/5QJUY6y9OvGmAAk.ttf) format("truetype");
-}
-
-@font-face {
-  font-family: "Inter";
-  font-style: normal;
-  font-weight: 400 700;
-  font-display: swap;
-  src: url(https://fonts.gstatic.com/s/inter/v18/UcCO3FwrK3iLTeHuS_fvQtMwCp50KnMw2boKoduKmMEVuLyfAZ9hiJ-Ek-_EeA.ttf) format("truetype");
-}
-
-@font-face {
-  font-family: "Orbitron";
-  font-style: normal;
-  font-weight: 500 800;
-  font-display: swap;
-  src: url(https://fonts.gstatic.com/s/orbitron/v28/yMJMMIlzdpvBhQQL_SC3X9yhF25-T1nyGy9huEY.ttf) format("truetype");
-}
-
 body {
   position: relative;
   font-family: var(--font-fa);
@@ -3163,7 +3139,7 @@ body.is-hero-loaded .hero-video {
   width: 32px;
   height: 32px;
   background: url('assets/brand/valhalla-icon-dark-transparent.svg') center/contain no-repeat;
-  filter: drop-shadow(0 0 5px rgba(22, 208, 186, 0.7));
+  filter: invert(1) drop-shadow(0 0 5px rgba(22, 208, 186, 0.7));
 }
 
 @keyframes valhalla-mobile-glow {

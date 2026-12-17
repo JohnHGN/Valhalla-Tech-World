@@ -223,79 +223,80 @@ function otpEmailTemplate(otp) {
 /* ---------- Main Handler ---------- */
 export default {
   async fetch(request, env, ctx) {
-    const origin = request.headers.get("Origin") || "";
-    const cors = corsHeaders(origin);
+    try {
+      const origin = request.headers.get("Origin") || "";
+      const cors = corsHeaders(origin);
 
-    if (request.method === "OPTIONS") {
-      return new Response(null, { status: 204, headers: cors });
-    }
-
-    const url = new URL(request.url);
-    const kv = await getKV(env);
-    const jwtSecret = await getSecret(env, "AUTH_JWT_SECRET");
-    const clientIP = request.headers.get("CF-Connecting-IP") || "unknown";
-
-    // Health check
-    if (url.pathname === "/health") {
-      return jsonResponse({ ok: true, service: "valhalla-auth-api", time: new Date().toISOString() }, 200, { origin });
-    }
-
-    /* ---------- Session Check ---------- */
-    if (url.pathname === "/session") {
-      const token = getSessionToken(request);
-      if (!token) return jsonResponse({ authenticated: false }, 200, { origin });
-      const payload = await verifyJWT(token, jwtSecret);
-      if (!payload) return jsonResponse({ authenticated: false }, 200, { origin });
-      const user = await kv.get(`user:${payload.sub}`, { type: "json" });
-      if (!user) return jsonResponse({ authenticated: false }, 200, { origin });
-      const { passwordHash, passwordSalt, recoveryHash, recoverySalt, ...safeUser } = user;
-      return jsonResponse({ authenticated: true, user: safeUser }, 200, { origin });
-    }
-
-    /* ---------- Register ---------- */
-    if (url.pathname === "/register" && request.method === "POST") {
-      const rateKey = `ratelimit:register:${clientIP}`;
-      const rate = await checkRateLimit(kv, rateKey);
-      if (!rate.allowed) return jsonResponse({ error: "ت دفعات تلاش بیش از حد. بعداً تلاش کنید." }, 429, { origin });
-
-      const body = await request.json().catch(() => ({}));
-      const { displayName, email, telegramId, password } = body;
-
-      if (!displayName || displayName.length < 2 || displayName.length > 40) {
-        return jsonResponse({ error: "نام نمایشی باید ۲ تا ۴۰ کاراکتر باشد" }, 400, { origin });
-      }
-      if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
-        return jsonResponse({ error: "فرمت ایمیل نامعتبر است" }, 400, { origin });
-      }
-      if (!password || password.length < 10) {
-        return jsonResponse({ error: "رمز عبور باید حداقل ۱۰ کاراکتر باشد" }, 400, { origin });
-      }
-      if (telegramId && (telegramId.length > 32 || !/^[A-Za-z0-9_]+$/.test(telegramId))) {
-        return jsonResponse({ error: "شناسه تلگرام نامعتبر است" }, 400, { origin });
+      if (request.method === "OPTIONS") {
+        return new Response(null, { status: 204, headers: cors });
       }
 
-      const existing = await kv.get(`user:email:${email.toLowerCase()}`, { type: "json" });
-      if (existing) return jsonResponse({ error: "این ایمیل قبلاً ثبت شده است" }, 409, { origin });
+      const url = new URL(request.url);
+      const kv = await getKV(env);
+      const jwtSecret = await getSecret(env, "AUTH_JWT_SECRET");
+      const clientIP = request.headers.get("CF-Connecting-IP") || "unknown";
 
-      const userId = crypto.randomUUID();
-      const { salt, hash } = await hashPassword(password);
-      const recoveryCode = generateRecoveryCode();
-      const { salt: recSalt, hash: recHash } = await hashRecoveryCode(recoveryCode);
+      // Health check
+      if (url.pathname === "/health") {
+        return jsonResponse({ ok: true, service: "valhalla-auth-api", time: new Date().toISOString() }, 200, { origin });
+      }
 
-      const now = new Date().toISOString();
-      const user = {
-        id: userId,
-        displayName: displayName.trim(),
-        email: email.toLowerCase(),
-        telegramId: telegramId?.trim() || null,
-        passwordSalt: salt,
-        passwordHash: hash,
-        recoverySalt: recSalt,
-        recoveryHash: recHash,
-        createdAt: now,
-        lastLogin: now,
-        emailVerified: false,
-      };
+      /* ---------- Session Check ---------- */
+      if (url.pathname === "/session") {
+        const token = getSessionToken(request);
+        if (!token) return jsonResponse({ authenticated: false }, 200, { origin });
+        const payload = await verifyJWT(token, jwtSecret);
+        if (!payload) return jsonResponse({ authenticated: false }, 200, { origin });
+        const user = await kv.get(`user:${payload.sub}`, { type: "json" });
+        if (!user) return jsonResponse({ authenticated: false }, 200, { origin });
+        const { passwordHash, passwordSalt, recoveryHash, recoverySalt, ...safeUser } = user;
+        return jsonResponse({ authenticated: true, user: safeUser }, 200, { origin });
+      }
+
+      /* ---------- Register ---------- */
+      if (url.pathname === "/register" && request.method === "POST") {
+        const rateKey = `ratelimit:register:${clientIP}`;
+        const rate = await checkRateLimit(kv, rateKey);
+        if (!rate.allowed) return jsonResponse({ error: "ت دفعات تلاش بیش از حد. بعداً تلاش کنید." }, 429, { origin });
+
+        const body = await request.json().catch(() => ({}));
+        const { displayName, email, telegramId, password } = body;
+
+        if (!displayName || displayName.length < 2 || displayName.length > 40) {
+          return jsonResponse({ error: "نام نمایشی باید ۲ تا ۴۰ کاراکتر باشد" }, 400, { origin });
+        }
+        if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+          return jsonResponse({ error: "فرمت ایمیل نامعتبر است" }, 400, { origin });
+        }
+        if (!password || password.length < 10) {
+          return jsonResponse({ error: "رمز عبور باید حداقل ۱۰ کاراکتر باشد" }, 400, { origin });
+        }
+        if (telegramId && (telegramId.length > 32 || !/^[A-Za-z0-9_]+$/.test(telegramId))) {
+          return jsonResponse({ error: "شناسه تلگرام نامعتبر است" }, 400, { origin });
+        }
+
+        const existing = await kv.get(`user:email:${email.toLowerCase()}`, { type: "json" });
+        if (existing) return jsonResponse({ error: "این ایمیل قبلاً ثبت شده است" }, 409, { origin });
+
+        const userId = crypto.randomUUID();
+        const { salt, hash } = await hashPassword(password);
+        const recoveryCode = generateRecoveryCode();
+        const { salt: recSalt, hash: recHash } = await hashRecoveryCode(recoveryCode);
+
+        const now = new Date().toISOString();
+        const user = {
+          id: userId,
+          displayName: displayName.trim(),
+          email: email.toLowerCase(),
+          telegramId: telegramId?.trim() || null,
+          passwordSalt: salt,
+          passwordHash: hash,
+          recoverySalt: recSalt,
+          recoveryHash: recHash,
+          createdAt: now,
+          lastLogin: now,
+          emailVerified: false,
+        };
 
       await Promise.all([
         kv.put(`user:${userId}`, JSON.stringify(user)),
@@ -591,5 +592,9 @@ export default {
     }
 
     return jsonResponse({ error: "Not Found" }, 404, { origin });
+    } catch (err) {
+      console.error("Auth worker unhandled error:", err);
+      return jsonResponse({ error: err instanceof Error ? err.message : String(err) }, 500, { origin });
+    }
   },
 };

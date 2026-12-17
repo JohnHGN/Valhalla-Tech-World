@@ -1937,56 +1937,61 @@ const WORKER_VERSION = "2026-12-17-v2";
 
 export default {
   async fetch(request, env, ctx) {
-    if (request.method === "OPTIONS") {
-      return new Response(null, { status: 204, headers: corsHeaders() });
-    }
-    if (request.method !== "GET") {
-      return jsonResponse({ error: "Method Not Allowed" }, 405);
-    }
+    try {
+      if (request.method === "OPTIONS") {
+        return new Response(null, { status: 204, headers: corsHeaders() });
+      }
+      if (request.method !== "GET") {
+        return jsonResponse({ error: "Method Not Allowed" }, 405);
+      }
 
-    const url = new URL(request.url);
-    if (url.pathname === "/health" || url.pathname === "/") {
-      return jsonResponse(
-        {
-          ok: true,
-          service: "valhalla-bazaar-api",
-          version: 6,
-          sources: ["torob-agg", "technolife", "basalam", "exogame", "fafait", "call2tech", "loadingpc", "amiranexp", "hamora", "avamovie", "farsisaz", "news-live"],
-          time: new Date().toISOString(),
-        },
-        200,
-        30
-      );
-    }
+      const url = new URL(request.url);
+      if (url.pathname === "/health" || url.pathname === "/") {
+        return jsonResponse(
+          {
+            ok: true,
+            service: "valhalla-bazaar-api",
+            version: 6,
+            sources: ["torob-agg", "technolife", "basalam", "exogame", "fafait", "call2tech", "loadingpc", "amiranexp", "hamora", "avamovie", "farsisaz", "news-live"],
+            time: new Date().toISOString(),
+          },
+          200,
+          30
+        );
+      }
 
-    if (url.pathname === "/go") {
-      return handleGo(url);
-    }
+      if (url.pathname === "/go") {
+        return handleGo(url);
+      }
 
-    const cache = caches.default;
-    const cacheKey = new Request(`${url.toString()}&v=${WORKER_VERSION}`, { method: "GET" });
-    const forceRefresh = url.searchParams.get("force") === "1";
-    if (!forceRefresh) {
-      const cached = await cache.match(cacheKey);
-      if (cached) return cached;
-    }
+      const cache = caches.default;
+      const cacheKey = new Request(`${url.toString()}&v=${WORKER_VERSION}`, { method: "GET" });
+      const forceRefresh = url.searchParams.get("force") === "1";
+      if (!forceRefresh) {
+        const cached = await cache.match(cacheKey);
+        if (cached) return cached;
+      }
 
-    let response;
-    if (url.pathname === "/search") {
-      response = await handleSearch(url);
-    } else if (url.pathname === "/avamovie") {
-      response = await handleAvaMovie();
-    } else if (url.pathname === "/farsisaz") {
-      response = await handleFarsisaz();
-    } else if (url.pathname === "/news-live") {
-      response = await handleLiveNews(url, env);
-    } else {
-      response = jsonResponse({ error: "Not Found" }, 404);
-    }
+      let response;
+      if (url.pathname === "/search") {
+        response = await handleSearch(url);
+      } else if (url.pathname === "/avamovie") {
+        response = await handleAvaMovie();
+      } else if (url.pathname === "/farsisaz") {
+        response = await handleFarsisaz();
+      } else if (url.pathname === "/news-live") {
+        response = await handleLiveNews(url, env);
+      } else {
+        response = jsonResponse({ error: "Not Found" }, 404);
+      }
 
-    if (response.status === 200 && !forceRefresh) {
-      ctx.waitUntil(cache.put(cacheKey, response.clone()));
+      if (response.status === 200 && !forceRefresh) {
+        ctx.waitUntil(cache.put(cacheKey, response.clone()));
+      }
+      return response;
+    } catch (err) {
+      console.error("Worker unhandled error:", err);
+      return jsonResponse({ error: err instanceof Error ? err.message : String(err) }, 500);
     }
-    return response;
   },
 };
