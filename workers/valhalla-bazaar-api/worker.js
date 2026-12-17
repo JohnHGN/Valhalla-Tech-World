@@ -273,35 +273,53 @@ function hasExcludedWord(str) {
 }
 
 function decodeHtmlEntities(s) {
-  return String(s || "")
+  if (!s) return "";
+  return String(s)
+    .replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, "$1")
+    .replace(/<![\s\S]*?>/g, "")
     .replace(/&amp;/g, "&")
     .replace(/&quot;/g, '"')
     .replace(/&#39;/g, "'")
     .replace(/&apos;/g, "'")
     .replace(/&nbsp;/g, " ")
-    .replace(/&#8211;/g, "–")
-    .replace(/&#8212;/g, "—")
-    .replace(/&#8216;/g, "'")
-    .replace(/&#8217;/g, "'")
-    .replace(/&#8220;/g, '"')
-    .replace(/&#8221;/g, '"')
+    .replace(/&hellip;/g, "…")
     .replace(/&#8230;/g, "…")
+    .replace(/&mdash;/g, "—")
+    .replace(/&#8212;/g, "—")
+    .replace(/&ndash;/g, "–")
+    .replace(/&#8211;/g, "–")
+    .replace(/&lsquo;/g, "'")
+    .replace(/&#8216;/g, "'")
+    .replace(/&rsquo;/g, "'")
+    .replace(/&#8217;/g, "'")
+    .replace(/&ldquo;/g, '"')
+    .replace(/&#8220;/g, '"')
+    .replace(/&rdquo;/g, '"')
+    .replace(/&#8221;/g, '"')
+    .replace(/&bull;/g, "•")
     .replace(/&#8226;/g, "•")
+    .replace(/&copy;/g, "©")
+    .replace(/&#169;/g, "©")
+    .replace(/&reg;/g, "®")
+    .replace(/&#174;/g, "®")
+    .replace(/&trade;/g, "™")
+    .replace(/&#8482;/g, "™")
+    .replace(/&lt;/g, "<")
+    .replace(/&#60;/g, "<")
+    .replace(/&gt;/g, ">")
+    .replace(/&#62;/g, ">")
     .replace(/&#160;/g, " ")
     .replace(/&#173;/g, "")
-    .replace(/&lt;/g, "<")
-    .replace(/&gt;/g, ">")
-    .replace(/&copy;/g, "©")
-    .replace(/&reg;/g, "®")
-    .replace(/&trade;/g, "™")
-    .replace(/&#(\d+);/g, (_, d) => {
+    .replace(/&#(\d+);/g: (_, d) => {
       const n = Number(d);
       return n >= 0x10000 || n < 0 ? "" : String.fromCharCode(n);
     })
     .replace(/&#x([0-9a-fA-F]+);/g, (_, h) => {
       const n = parseInt(h, 16);
       return n >= 0x10000 || n < 0 ? "" : String.fromCharCode(n);
-    });
+    })
+    .replace(/\s+/g, " ")
+    .trim();
 }
 
 function canonicalShopName(name) {
@@ -1445,9 +1463,71 @@ function canonicalUrl(url) {
   }
 }
 
-async function translateText(text, targetLang = "fa") {
+async function translateWithNVIDIA(texts, targetLang = "fa", env) {
+  const apiKey = env.NVIDIA_API_KEY;
+  if (!apiKey || !texts?.length) return null;
+
+  const prompt = `Translate the following texts to natural, fluent ${targetLang === "fa" ? "Persian" : targetLang}. Return ONLY a JSON array of translated strings in the same order. No explanations, no markdown, no extra text.\n\nTexts:\n${texts.map((t, i) => `${i + 1}. ${t}`).join("\n")}`;
+
+  try {
+    const res = await fetchWithTimeout(
+      "https://integrate.api.nvidia.com/v1/chat/completions",
+      {
+        method: "POST",
+        headers: {
+          "Authorization": `Bearer ${apiKey}`,
+          "Content-Type": "application/json",
+          "Accept": "application/json",
+        },
+        body: JSON.stringify({
+          model: "nvidia/nemotron-3.5-lightning-30b-a3b",
+          messages: [{ role: "user", content: prompt }],
+          max_tokens: 2048,
+          temperature: 0.1,
+          top_p: 0.9,
+          enable_thinking: false,
+          stream: false,
+        }),
+      },
+      15000
+    );
+
+    if (!res.ok) {
+      console.warn(`NVIDIA API error: ${res.status}`);
+      return null;
+    }
+
+    const data = await res.json();
+    const content = data.choices?.[0]?.message?.content?.trim();
+    if (!content) return null;
+
+    let translations;
+    try {
+      translations = JSON.parse(content);
+    } catch {
+      const match = content.match(/\[[\s\S]*\]/);
+      if (match) translations = JSON.parse(match[0]);
+    }
+
+    if (Array.isArray(translations) && translations.length === texts.length) {
+      return translations.map(t => decodeHtmlEntities(String(t).trim()));
+    }
+    return null;
+  } catch (e) {
+    console.warn("NVIDIA translation failed:", e.message);
+    return null;
+  }
+}
+
+async function translateText(text, targetLang = "fa", env) {
   if (!text || !text.trim()) return "";
   const cleanText = decodeHtmlEntities(text.trim()).slice(0, 1200);
+
+  if (env?.NVIDIA_API_KEY) {
+    const batchResult = await translateWithNVIDIA([cleanText], targetLang, env);
+    if (batchResult?.[0]) return batchResult[0];
+  }
+
   try {
     const q = encodeURIComponent(cleanText);
     const url = `https://translate.googleapis.com/translate_a/single?client=gtx&sl=auto&tl=${targetLang}&dt=t&q=${q}`;
@@ -1470,6 +1550,23 @@ async function translateText(text, targetLang = "fa") {
     console.warn("MyMemory Translate failed:", e.message);
   }
   return "";
+}
+
+async function translateBatch(texts, targetLang = "fa", env) {
+  if (!texts?.length) return [];
+
+  if (env?.NVIDIA_API_KEY) {
+    const batchResult = await translateWithNVIDIA(texts, targetLang, env);
+    if (batchResult) return batchResult;
+  }
+
+  const results = [];
+  for (const text of texts) {
+    const translated = await translateText(text, targetLang, env);
+    results.push(translated || text);
+    await new Promise(r => setTimeout(r, 50));
+  }
+  return results;
 }
 
 async function fetchArticleImage(articleUrl) {
@@ -1498,16 +1595,6 @@ async function fetchArticleImage(articleUrl) {
     return "";
   }
   return "";
-}
-
-async function translateBatch(texts, targetLang = "fa") {
-  const results = [];
-  for (const text of texts) {
-    const translated = await translateText(text, targetLang);
-    results.push(translated || text);
-    await new Promise(r => setTimeout(r, 50));
-  }
-  return results;
 }
 
 async function fetchFeedItems(source, maxAgeDays = 10, now = new Date()) {
@@ -1665,7 +1752,7 @@ function classifyCategory(channel, item, catMap) {
   return catMap[best] || best;
 }
 
-async function handleLiveNews(url) {
+async function handleLiveNews(url, env) {
   const channel = url.searchParams.get("channel");
   if (channel !== "tech" && channel !== "gaming") {
     return jsonResponse({ error: "Invalid channel. Use ?channel=tech or ?channel=gaming" }, 400);
@@ -1711,8 +1798,8 @@ async function handleLiveNews(url) {
   const excerptsToTranslate = englishItems.map(item => item.excerptEn);
 
   const [translatedTitles, translatedExcerpts] = await Promise.all([
-    translateBatch(titlesToTranslate),
-    translateBatch(excerptsToTranslate),
+    translateBatch(titlesToTranslate, "fa", env),
+    translateBatch(excerptsToTranslate, "fa", env),
   ]);
 
   const finalArticles = [];
@@ -1849,7 +1936,7 @@ export default {
     } else if (url.pathname === "/farsisaz") {
       response = await handleFarsisaz();
     } else if (url.pathname === "/news-live") {
-      response = await handleLiveNews(url);
+      response = await handleLiveNews(url, env);
     } else {
       response = jsonResponse({ error: "Not Found" }, 404);
     }
