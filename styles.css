@@ -6871,6 +6871,9 @@ html[data-theme="light"] .forge-portal-preset-link {
 @media (max-width: 767px) {
   .valhalla-3d-wrapper { width: 56px; height: 56px; }
   .valhalla-mobile-ai-btn { display: flex; width: 56px; height: 56px; }
+  #valhalla-canvas-box,
+  .valhalla-mini-hint,
+  .valhalla-3d-toolbar { display: none !important; }
   .valhalla-chat-box { bottom: 78px; }
 }
 @media (max-width: 420px) {
