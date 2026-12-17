@@ -1,19 +1,21 @@
 {
-  "name": "valhalla-news-api",
-  "main": "worker.js",
-  "compatibility_date": "2024-12-17",
-  "compatibility_flags": ["nodejs_compat"],
-  "observability": {
-    "enabled": true
-  },
-  "vars": {
-    "WORKER_VERSION": "2026-12-17-v1"
-  },
-  "kv_namespaces": [
-    {
-      "binding": "VALHALLA_NEWS_CACHE",
-      "id": "valhalla-news-cache-kv",
-      "preview_id": "valhalla-news-cache-kv-preview"
-    }
-  ]
+	"name": "valhalla-news-api",
+	"main": "worker.js",
+	"compatibility_date": "2024-12-17",
+	"compatibility_flags": [
+		"nodejs_compat"
+	],
+	"observability": {
+		"enabled": true
+	},
+	"vars": {
+		"WORKER_VERSION": "2026-12-17-v1"
+	},
+	"kv_namespaces": [
+		{
+			"binding": "VALHALLA_NEWS_CACHE",
+			"id": "efd43809f2ac4e388aca284fb078d679",
+			"preview_id": "valhalla-news-cache-kv-preview"
+		}
+	]
 }
