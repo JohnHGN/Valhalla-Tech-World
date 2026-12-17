@@ -53,7 +53,7 @@
       href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Inter:wght@400;500;600;700&family=Orbitron:wght@500;600;700;800&family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap"
       rel="stylesheet"
       media="print"
-      onload="this.media='all'; this.onload=null    />
+      onload="this.media='all'; this.onload=null" />
     <noscript>
       <link
         href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Inter:wght@400;500;600;700&family=Orbitron:wght@500;600;700;800&family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap"
@@ -2884,13 +2884,13 @@
         if (mobile) {
           canvasBox.style.display = 'none';
           miniHint.style.display = 'none';
-          toolbar?.style.display = 'none';
+          if (toolbar) toolbar.style.display = 'none';
           mobileAiBtn.hidden = false;
           mobileAiBtn.style.display = 'flex';
         } else {
           canvasBox.style.display = '';
           miniHint.style.display = '';
-          toolbar?.style.display = '';
+          if (toolbar) toolbar.style.display = '';
           mobileAiBtn.hidden = true;
           mobileAiBtn.style.display = 'none';
         }
