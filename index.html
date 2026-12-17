@@ -2748,13 +2748,16 @@
       const canvasBox = document.getElementById('valhalla-canvas-box');
       const miniHint = document.getElementById('mini-hint');
       const mobileAiBtn = document.getElementById('valhalla-mobile-ai-btn');
+      const toolbar = document.querySelector('.valhalla-3d-toolbar');
       const modal = document.getElementById('valhalla-3d-modal');
       const modalCanvas = document.getElementById('valhalla-modal-canvas');
       const closeModal = document.getElementById('v3d-modal-close');
       let widgetViewer = null;
       let modalViewer = null;
 
-      const isMobile = window.matchMedia('(max-width: 767px)').matches;
+      const mqMobile = window.matchMedia('(max-width: 767px)');
+      const isTouch = 'ontouchstart' in window || navigator.maxTouchPoints > 0;
+      const isMobile = mqMobile.matches || isTouch;
 
       function createViewer(container, fov = 36) {
         const scene = new THREE.Scene();
@@ -2877,6 +2880,29 @@
         catch (error) { console.error('3D viewer unavailable:', error); }
       }
 
+      function applyMobileState(mobile) {
+        if (mobile) {
+          canvasBox.style.display = 'none';
+          miniHint.style.display = 'none';
+          toolbar?.style.display = 'none';
+          mobileAiBtn.hidden = false;
+          mobileAiBtn.style.display = 'flex';
+        } else {
+          canvasBox.style.display = '';
+          miniHint.style.display = '';
+          toolbar?.style.display = '';
+          mobileAiBtn.hidden = true;
+          mobileAiBtn.style.display = 'none';
+        }
+      }
+
+      applyMobileState(isMobile);
+
+      mqMobile.addEventListener('change', (e) => {
+        const mobileNow = e.matches || isTouch;
+        applyMobileState(mobileNow);
+      });
+
       if (!isMobile) {
         (() => {
           let started = false;
@@ -2895,19 +2921,17 @@
           document.getElementById('v3d-expand')?.addEventListener('click', start, { once: true });
           document.getElementById('v3d-toggle')?.addEventListener('click', start, { once: true });
         })();
-        document.getElementById('v3d-expand')?.addEventListener('click', () => {
-          modal.hidden = false;
-          requestAnimationFrame(() => {
-            if (!modalViewer) modalViewer = createViewer(modalCanvas, 35);
-            else modalViewer.resize();
-          });
-        });
-      } else {
-        canvasBox.style.display = 'none';
-        miniHint.style.display = 'none';
-        document.querySelector('.valhalla-3d-toolbar')?.style.display = 'none';
-        mobileAiBtn.hidden = false;
       }
+
+      document.getElementById('v3d-expand')?.addEventListener('click', () => {
+        modal.hidden = false;
+        requestAnimationFrame(() => {
+          if (!modalViewer) modalViewer = createViewer(modalCanvas, 35);
+          else modalViewer.resize();
+        });
+      });
+
+      mobileAiBtn.addEventListener('click', () => window.__valhallaToggleChat?.(true));
 
       const hideModal = () => {
         modal.hidden = true;
