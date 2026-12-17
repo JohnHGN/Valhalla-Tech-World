@@ -1466,6 +1466,10 @@ function canonicalUrl(url) {
 async function translateWithNVIDIA(texts, targetLang = "fa", env) {
   const apiKey = env.NVIDIA_API_KEY;
   if (!apiKey || !texts?.length) return null;
+  if (apiKey.includes("YOUR_") || apiKey.includes("PLACEHOLDER") || apiKey.length < 20) {
+    console.warn("NVIDIA API key appears to be a placeholder, skipping");
+    return null;
+  }
 
   const prompt = `Translate the following texts to natural, fluent ${targetLang === "fa" ? "Persian" : targetLang}. Return ONLY a JSON array of translated strings in the same order. No explanations, no markdown, no extra text.\n\nTexts:\n${texts.map((t, i) => `${i + 1}. ${t}`).join("\n")}`;
 
@@ -1523,6 +1527,10 @@ async function translateWithNVIDIA(texts, targetLang = "fa", env) {
 async function translateBatchNVIDIA(texts, targetLang, env, batchSize = 8) {
   const apiKey = env.NVIDIA_API_KEY;
   if (!apiKey || !texts?.length) return null;
+  if (apiKey.includes("YOUR_") || apiKey.includes("PLACEHOLDER") || apiKey.length < 20) {
+    console.warn("NVIDIA API key appears to be a placeholder, skipping batch");
+    return null;
+  }
 
   const allResults = [];
   for (let i = 0; i < texts.length; i += batchSize) {
@@ -1544,7 +1552,10 @@ async function translateText(text, targetLang = "fa", env) {
   if (!text || !text.trim()) return "";
   const cleanText = decodeHtmlEntities(text.trim()).slice(0, 1200);
 
-  if (env?.NVIDIA_API_KEY) {
+  const apiKey = env?.NVIDIA_API_KEY;
+  const hasValidNvidiaKey = apiKey && !apiKey.includes("YOUR_") && !apiKey.includes("PLACEHOLDER") && apiKey.length >= 20;
+  
+  if (hasValidNvidiaKey) {
     const batchResult = await translateWithNVIDIA([cleanText], targetLang, env);
     if (batchResult?.[0]) return batchResult[0];
   }
@@ -1552,24 +1563,37 @@ async function translateText(text, targetLang = "fa", env) {
   try {
     const q = encodeURIComponent(cleanText);
     const url = `https://translate.googleapis.com/translate_a/single?client=gtx&sl=auto&tl=${targetLang}&dt=t&q=${q}`;
-    const res = await fetchWithTimeout(url, { headers: { Accept: "application/json" } }, 8000);
-    if (!res.ok) throw new Error(`HTTP ${res.status}`);
-    const data = await res.json();
-    const translated = data[0]?.map(p => p[0]).join("") || "";
-    if (translated && translated.trim()) return decodeHtmlEntities(translated.trim());
+    const res = await fetchWithTimeout(url, { headers: { Accept: "application/json" } }, 10000);
+    if (res.ok) {
+      const data = await res.json();
+      const translated = data[0]?.map(p => p[0]).join("") || "";
+      if (translated && translated.trim()) {
+        console.log("Google Translate success for:", cleanText.slice(0, 40));
+        return decodeHtmlEntities(translated.trim());
+      }
+    } else {
+      console.warn("Google Translate HTTP error:", res.status);
+    }
   } catch (e) {
     console.warn("Google Translate failed:", e.message);
   }
   try {
     const mmUrl = `https://api.mymemory.translated.net/get?q=${encodeURIComponent(cleanText.slice(0, 480))}&langpair=en|${targetLang}`;
-    const res2 = await fetchWithTimeout(mmUrl, { headers: { Accept: "application/json" } }, 8000);
-    if (!res2.ok) throw new Error(`HTTP ${res2.status}`);
-    const data2 = await res2.json();
-    const translated = data2?.responseData?.translatedText || "";
-    if (translated && translated.trim() && !translated.includes("MYMEMORY WARNING")) return decodeHtmlEntities(translated.trim());
+    const res2 = await fetchWithTimeout(mmUrl, { headers: { Accept: "application/json" } }, 10000);
+    if (res2.ok) {
+      const data2 = await res2.json();
+      const translated = data2?.responseData?.translatedText || "";
+      if (translated && translated.trim() && !translated.includes("MYMEMORY WARNING")) {
+        console.log("MyMemory Translate success for:", cleanText.slice(0, 40));
+        return decodeHtmlEntities(translated.trim());
+      }
+    } else {
+      console.warn("MyMemory Translate HTTP error:", res2.status);
+    }
   } catch (e) {
     console.warn("MyMemory Translate failed:", e.message);
   }
+  console.warn("All translation services failed for:", cleanText.slice(0, 40));
   return "";
 }
 
