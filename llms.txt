@@ -60,7 +60,7 @@
 
 ## 🤖 API و Workerها (برای توسعه‌دهندگان)
 
-### [Valhalla Bazaar API](https://valhalla-bazaar-api.knjhgbtbp9.workers.dev/)
+### [Valhalla Bazaar API](https://valhalla-bazaar-api.valhalla-hq.workers.dev/)
 Worker جست‌وجوی چندفروشندگی زنده: Torob، Technolife، Basalam، ExoGame، FafaIT، ۳۰+ فروشگاه WooCommerce. endpoints:
 - `GET /search?q=<query>&page=<n>` — جست‌وجو محصولات
 - `GET /go?u=<torob_redirect_url>&store=<name>&q=<title>` — ریدایرکت امن به فروشنده

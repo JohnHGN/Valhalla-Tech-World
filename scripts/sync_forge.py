@@ -35,7 +35,7 @@ USER_AGENT = (
     "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36"
 )
 
-WORKER_SEARCH_URL = "https://valhalla-bazaar-api.knjhgbtbp9.workers.dev/search?q="
+WORKER_SEARCH_URL = "https://valhalla-bazaar-api.valhalla-hq.workers.dev/search?q="
 
 EXCLUDED_WORDS = (
     "ترب", "torob", "دیجی پی", "دیجی‌پی", "digipay", "اسنپ پی", "اسنپ‌پی",

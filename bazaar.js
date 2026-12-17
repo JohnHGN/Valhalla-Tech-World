@@ -10,7 +10,7 @@
 (function () {
   "use strict";
 
-  const LIVE_API_BASE = "https://valhalla-bazaar-api.knjhgbtbp9.workers.dev";
+  const LIVE_API_BASE = "https://valhalla-bazaar-api.valhalla-hq.workers.dev";
 
   function escapeHtml(val) {
     return String(val || "")

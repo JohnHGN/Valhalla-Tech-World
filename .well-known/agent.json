@@ -24,9 +24,9 @@
     "ai_assistant"
   ],
   "endpoints": {
-    "search": "https://valhalla-bazaar-api.knjhgbtbp9.workers.dev/search",
+    "search": "https://valhalla-bazaar-api.valhalla-hq.workers.dev/search",
     "ai_chat": "https://valhalla-ai-proxy.knjhgbtbp9.workers.dev/",
-    "redirect": "https://valhalla-bazaar-api.knjhgbtbp9.workers.dev/go"
+    "redirect": "https://valhalla-bazaar-api.valhalla-hq.workers.dev/go"
   },
   "pages": {
     "home": "https://valhallahq.ir/",

@@ -310,7 +310,7 @@ function decodeHtmlEntities(s) {
     .replace(/&#62;/g, ">")
     .replace(/&#160;/g, " ")
     .replace(/&#173;/g, "")
-    .replace(/&#(\d+);/g: (_, d) => {
+    .replace(/&#(\d+);/g, (_, d) => {
       const n = Number(d);
       return n >= 0x10000 || n < 0 ? "" : String.fromCharCode(n);
     })
@@ -1482,14 +1482,14 @@ async function translateWithNVIDIA(texts, targetLang = "fa", env) {
         body: JSON.stringify({
           model: "nvidia/nemotron-3.5-lightning-30b-a3b",
           messages: [{ role: "user", content: prompt }],
-          max_tokens: 2048,
+          max_tokens: 4096,
           temperature: 0.1,
           top_p: 0.9,
           enable_thinking: false,
           stream: false,
         }),
       },
-      15000
+      20000
     );
 
     if (!res.ok) {
@@ -1512,11 +1512,32 @@ async function translateWithNVIDIA(texts, targetLang = "fa", env) {
     if (Array.isArray(translations) && translations.length === texts.length) {
       return translations.map(t => decodeHtmlEntities(String(t).trim()));
     }
+    console.warn(`NVIDIA translation count mismatch: expected ${texts.length}, got ${translations?.length}`);
     return null;
   } catch (e) {
     console.warn("NVIDIA translation failed:", e.message);
     return null;
   }
+}
+
+async function translateBatchNVIDIA(texts, targetLang, env, batchSize = 8) {
+  const apiKey = env.NVIDIA_API_KEY;
+  if (!apiKey || !texts?.length) return null;
+
+  const allResults = [];
+  for (let i = 0; i < texts.length; i += batchSize) {
+    const batch = texts.slice(i, i + batchSize);
+    const batchResult = await translateWithNVIDIA(batch, targetLang, env);
+    if (batchResult) {
+      allResults.push(...batchResult);
+    } else {
+      return null;
+    }
+    if (i + batchSize < texts.length) {
+      await new Promise(r => setTimeout(r, 200));
+    }
+  }
+  return allResults.length === texts.length ? allResults : null;
 }
 
 async function translateText(text, targetLang = "fa", env) {
@@ -1556,14 +1577,14 @@ async function translateBatch(texts, targetLang = "fa", env) {
   if (!texts?.length) return [];
 
   if (env?.NVIDIA_API_KEY) {
-    const batchResult = await translateWithNVIDIA(texts, targetLang, env);
+    const batchResult = await translateBatchNVIDIA(texts, targetLang, env, 8);
     if (batchResult) return batchResult;
   }
 
   const results = [];
   for (const text of texts) {
     const translated = await translateText(text, targetLang, env);
-    results.push(translated || text);
+    results.push(translated || null);
     await new Promise(r => setTimeout(r, 50));
   }
   return results;
@@ -1813,8 +1834,21 @@ async function handleLiveNews(url, env) {
     let summaryFa = item.excerptEn;
 
     if (!isFa) {
-      titleFa = translatedTitles[engIdx] || item.titleEn;
-      summaryFa = translatedExcerpts[engIdx] || item.excerptEn;
+      const translatedTitle = translatedTitles[engIdx];
+      const translatedExcerpt = translatedExcerpts[engIdx];
+      
+      if (translatedTitle && translatedTitle.trim()) {
+        titleFa = translatedTitle;
+      } else {
+        titleFa = `خبر جدید از ${item.sourceName}`;
+        console.warn(`Translation failed for title: ${item.titleEn.slice(0, 80)}`);
+      }
+      
+      if (translatedExcerpt && translatedExcerpt.trim()) {
+        summaryFa = translatedExcerpt;
+      } else {
+        summaryFa = "";
+      }
       engIdx++;
     } else {
       titleFa = decodeHtmlEntities(titleFa);
@@ -1888,9 +1922,11 @@ async function handleLiveNews(url, env) {
       articles: finalArticles,
     },
     200,
-    300
+    180
   );
 }
+
+const WORKER_VERSION = "2026-12-17-v2";
 
 export default {
   async fetch(request, env, ctx) {
@@ -1921,7 +1957,7 @@ export default {
     }
 
     const cache = caches.default;
-    const cacheKey = new Request(url.toString(), { method: "GET" });
+    const cacheKey = new Request(`${url.toString()}&v=${WORKER_VERSION}`, { method: "GET" });
     const forceRefresh = url.searchParams.get("force") === "1";
     if (!forceRefresh) {
       const cached = await cache.match(cacheKey);

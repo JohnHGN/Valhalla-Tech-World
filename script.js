@@ -2816,7 +2816,7 @@ async function initFarsisazShowcase() {
 
   if (location.protocol !== "file:") {
     const sources = [
-      "https://valhalla-bazaar-api.knjhgbtbp9.workers.dev/farsisaz",
+      "https://valhalla-bazaar-api.valhalla-hq.workers.dev/farsisaz",
       `assets/farsisaz/live-games.json?ts=${Date.now()}`,
     ];
     for (const srcUrl of sources) {
@@ -2953,7 +2953,7 @@ async function initAvaMovieBillboard() {
 
   if (location.protocol !== "file:") {
     const sources = [
-      "https://valhalla-bazaar-api.knjhgbtbp9.workers.dev/avamovie",
+      "https://valhalla-bazaar-api.valhalla-hq.workers.dev/avamovie",
       `assets/avamovie/live-banners.json?ts=${Date.now()}`,
     ];
     for (const srcUrl of sources) {
