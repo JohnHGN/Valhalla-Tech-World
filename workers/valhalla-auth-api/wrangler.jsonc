@@ -16,16 +16,6 @@
 			"preview_id": "your-preview-kv-namespace-id-here"
 		}
 	],
-	"routes": [
-		{
-			"pattern": "valhallahq.ir/api/auth/*",
-			"zone_name": "valhallahq.ir"
-		},
-		{
-			"pattern": "www.valhallahq.ir/api/auth/*",
-			"zone_name": "valhallahq.ir"
-		}
-	],
 	"observability": {
 		"enabled": true,
 		"head_sampling_rate": 0.1
