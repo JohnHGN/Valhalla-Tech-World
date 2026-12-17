@@ -72,7 +72,7 @@
   }
 
   async function fetchFreshChannelData(channel, force = false, signal) {
-    const workerUrl = `https://valhalla-bazaar-api.valhalla-hq.workers.dev/news-live?channel=${channel}${force ? "&force=1" : ""}`;
+    const workerUrl = `https://valhalla-news-api.knjhgbtbp9.workers.dev/news-live?channel=${channel}${force ? "&force=1" : ""}`;
     try {
       const res = await fetch(workerUrl, { cache: "no-store", signal });
       if (res.ok) {

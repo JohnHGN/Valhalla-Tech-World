@@ -26,7 +26,7 @@ export default {
           ok: true,
           service: "valhalla-bazaar-api",
           version: 6,
-          sources: ["torob-agg", "technolife", "basalam", "exogame", "fafait", "call2tech", "loadingpc", "amiranexp", "hamora", "avamovie", "farsisaz", "news-live"],
+          sources: ["torob-agg", "technolife", "basalam", "exogame", "fafait", "call2tech", "loadingpc", "amiranexp", "hamora", "avamovie", "farsisaz"],
           time: new Date().toISOString(),
         },
         200,
@@ -56,8 +56,6 @@ export default {
       response = await handleAvaMovie();
     } else if (url.pathname === "/farsisaz") {
       response = await handleFarsisaz();
-    } else if (url.pathname === "/news-live") {
-      response = await handleLiveNews(url, env, { translateBatchFn: translateBatch });
     } else {
       response = jsonResponse({ error: "Not Found" }, 404);
     }
