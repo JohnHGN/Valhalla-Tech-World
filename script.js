@@ -3165,6 +3165,11 @@ function initHeroVideoReveal() {
     document.body.classList.add("is-hero-loaded");
   };
 
+  if (window.matchMedia("(max-width: 767px)").matches) {
+    markLoaded();
+    return;
+  }
+
   if (heroVideo.readyState >= 3) {
     markLoaded();
     return;

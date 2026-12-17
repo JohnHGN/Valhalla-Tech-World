@@ -426,14 +426,14 @@
             muted
             loop
             playsinline
-            preload="metadata"
+            preload="none"
             poster="assets/valhalla-hero-bg.webp"
             fetchpriority="high"
             decoding="sync"
             aria-hidden="true"
             tabindex="-1"
           >
-            <source src="assets/valhalla-home-hero.mp4" type="video/mp4" />
+            <source data-src="assets/valhalla-home-hero.mp4" type="video/mp4" />
           </video>
           <div class="hero-video-scrim" aria-hidden="true"></div>
           <div class="hero-hud-corners" aria-hidden="true">
@@ -2553,6 +2553,8 @@
           toggleChat();
         });
 
+        document.getElementById('valhalla-mobile-ai-btn')?.addEventListener('click', () => toggleChat(true));
+
         navAiBtn?.addEventListener('click', (e) => {
           e.preventDefault();
           e.stopPropagation();
@@ -2691,29 +2693,63 @@
       (() => {
         const heroVideo = document.getElementById('hero-video');
         if (!heroVideo) return;
+        const heroSource = heroVideo.querySelector('source[data-src]');
+        const mobileQuery = window.matchMedia('(max-width: 767px)');
         let played = false;
-        const maybePlay = () => {
-          if (played) return;
-          if (window.innerWidth >= 768) {
+        const prepareDesktopVideo = () => {
+          heroVideo.preload = 'metadata';
+          if (heroSource && !heroSource.hasAttribute('src')) heroSource.src = heroSource.dataset.src;
+        };
+        const unloadVideo = () => {
+          heroVideo.pause();
+          heroVideo.preload = 'none';
+          if (heroSource?.hasAttribute('src')) {
+            heroSource.removeAttribute('src');
             heroVideo.load();
-            heroVideo.play().catch(() => {});
-            played = true;
-            cleanup();
           }
+          played = false;
+        };
+        const enableDesktopVideo = () => {
+          if (mobileQuery.matches || played) return;
+          prepareDesktopVideo();
+          heroVideo.load();
+          heroVideo.play().catch(() => {});
+          played = true;
+          cleanup();
+        };
+        const maybePlay = () => {
+          enableDesktopVideo();
         };
         const cleanup = () => {
           ['mousemove', 'scroll', 'keydown'].forEach(e => window.removeEventListener(e, maybePlay, { passive: true }));
         };
-        ['mousemove', 'scroll', 'keydown'].forEach(e => window.addEventListener(e, maybePlay, { passive: true }));
+        if (mobileQuery.matches) unloadVideo();
+        else {
+          prepareDesktopVideo();
+          ['mousemove', 'scroll', 'keydown'].forEach(e => window.addEventListener(e, maybePlay, { passive: true }));
+        }
+        mobileQuery.addEventListener('change', (event) => {
+          if (event.matches) unloadVideo();
+          else if (!played) {
+            prepareDesktopVideo();
+            ['mousemove', 'scroll', 'keydown'].forEach(e => window.addEventListener(e, maybePlay, { passive: true }));
+          }
+        });
       })();
     </script>
 
     <!-- نمایشگر سه‌بعدی دستیار؛ کلیپ‌های انیمیشن داخل GLB به‌صورت خودکار پخش می‌شوند (فقط دسکتاپ) -->
     <script type="module">
-      import * as THREE from 'https://esm.sh/three@0.160.0';
-      import { GLTFLoader } from 'https://esm.sh/three@0.160.0/examples/jsm/loaders/GLTFLoader.js';
-      import { OrbitControls } from 'https://esm.sh/three@0.160.0/examples/jsm/controls/OrbitControls.js';
-      import { RoomEnvironment } from 'https://esm.sh/three@0.160.0/examples/jsm/environments/RoomEnvironment.js';
+      (async () => {
+      const isMobile = window.matchMedia('(max-width: 767px)').matches;
+      const [THREE, GLTFLoader, OrbitControls, RoomEnvironment] = isMobile
+        ? [null, null, null, null]
+        : await Promise.all([
+            import('https://esm.sh/three@0.160.0'),
+            import('https://esm.sh/three@0.160.0/examples/jsm/loaders/GLTFLoader.js'),
+            import('https://esm.sh/three@0.160.0/examples/jsm/controls/OrbitControls.js'),
+            import('https://esm.sh/three@0.160.0/examples/jsm/environments/RoomEnvironment.js'),
+          ]);
 
       const widget = document.querySelector('.valhalla-widget-container');
       const canvasBox = document.getElementById('valhalla-canvas-box');
@@ -2724,8 +2760,6 @@
       const closeModal = document.getElementById('v3d-modal-close');
       let widgetViewer = null;
       let modalViewer = null;
-
-      const isMobile = window.matchMedia('(max-width: 767px)').matches || 'ontouchstart' in window;
 
       function createViewer(container, fov = 36) {
         const scene = new THREE.Scene();
@@ -2878,7 +2912,6 @@
         miniHint.style.display = 'none';
         document.querySelector('.valhalla-3d-toolbar')?.style.display = 'none';
         mobileAiBtn.hidden = false;
-        mobileAiBtn.addEventListener('click', () => window.__valhallaToggleChat?.(true));
       }
 
       const hideModal = () => {
@@ -2909,7 +2942,7 @@
         pointerStart = null;
         if (moved < 6) window.__valhallaToggleChat?.();
       });
-
+      })();
     </script>
 
     <!-- Account Modal (Liquid Glass) -->
