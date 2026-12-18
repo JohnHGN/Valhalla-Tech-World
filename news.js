@@ -343,18 +343,33 @@
     // Race condition prevention
     let currentAbortController = null;
     let currentRequestId = 0;
+    let periodicTimer = null;
+    let lastUpdateTime = null;
+    let isTabVisible = !document.hidden;
+
+    function updateStatusDisplay(data, isError = false, errorMsg = "") {
+      if (!statusEl) return;
+      const updatedRel = formatRelativeFa(data?.updatedAt) || "هم‌اکنون";
+      const updatedExact = formatExactDateFa(data?.updatedAt) || "";
+      let html = `
+        <span class="nav-status-dot${isError ? " is-error" : ""}" aria-hidden="true"></span>
+        <span>بروزرسانی: ${escapeHtml(updatedRel)}</span>
+      `;
+      if (updatedExact && updatedExact !== updatedRel) {
+        html += `<span class="news-exact-time" title="${escapeHtml(updatedExact)}">${escapeHtml(updatedExact)}</span>`;
+      }
+      if (isError && errorMsg) {
+        html += `<span class="news-error-msg" title="${escapeHtml(errorMsg)}">${escapeHtml(errorMsg)}</span>`;
+      }
+      statusEl.innerHTML = html;
+    }
 
     function render(data) {
       if (!data) return;
       channelStore[channel] = data;
+      lastUpdateTime = data.updatedAt;
 
-      const updatedRel = formatRelativeFa(data.updatedAt) || "هم‌اکنون";
-      if (statusEl) {
-        statusEl.innerHTML = `
-          <span class="nav-status-dot" aria-hidden="true"></span>
-          <span>بروزرسانی: ${escapeHtml(updatedRel)}</span>
-        `;
-      }
+      updateStatusDisplay(data);
 
       if (catsContainer && Array.isArray(data.categories)) {
         catsContainer.innerHTML = data.categories
@@ -389,12 +404,50 @@
       renderSourceStrip(stripEl, data.sourceReports);
     }
 
-    async function loadAndRender(force = false, requestId) {
+      if (catsContainer && Array.isArray(data.categories)) {
+        catsContainer.innerHTML = data.categories
+          .map((cat) => {
+            const isActive = cat.id === activeCat;
+            return `
+              <button
+                type="button"
+                class="news-pill${isActive ? " is-active" : ""}"
+                data-cat="${escapeHtml(cat.id)}"
+                aria-pressed="${isActive}"
+              >
+                <span>${escapeHtml(cat.labelFa)}</span>
+              </button>`;
+          })
+          .join("");
+      }
+
+      const pool = (data.articles || []).filter((a) => activeCat === "all" || a.category === activeCat);
+      const visible = pool.slice(0, 5);
+
+      if (gridEl) {
+        if (!visible.length) {
+          gridEl.innerHTML = `<div class="news-empty-state">هنوز خبری در این دسته‌بندی ثبت نشده است. لطفاً دکمهٔ بروزرسانی زنده را بزنید یا دسته‌بندی دیگری را انتخاب کنید.</div>`;
+        } else {
+          gridEl.innerHTML = visible
+            .map((art, idx) => buildCardHtml(art, idx, { isFeatured: idx < 2, standalone: false }))
+            .join("");
+        }
+      }
+
+      renderSourceStrip(stripEl, data.sourceReports);
+    }
+
+    async function loadAndRender(force = false, requestId, silent = false) {
       // Abort previous in-flight request
       if (currentAbortController) {
         currentAbortController.abort();
       }
       currentAbortController = new AbortController();
+
+      if (!silent && syncBtn) {
+        syncBtn.classList.add("is-syncing");
+        syncBtn.disabled = true;
+      }
 
       try {
         const fresh = await fetchFreshChannelData(channel, force, currentAbortController.signal);
@@ -402,12 +455,56 @@
         if (requestId !== currentRequestId) return;
         if (fresh && Array.isArray(fresh.articles) && fresh.articles.length) {
           render(fresh);
+          updateStatusDisplay(fresh);
         }
       } catch (err) {
         if (err.name === "AbortError" || requestId !== currentRequestId) return;
-        // Keep current data on error
+        // Show error in status
+        const data = channelStore[channel];
+        updateStatusDisplay(data, true, err.message || "خطا در دریافت اخبار");
+      } finally {
+        if (!silent && syncBtn && reqId === currentRequestId) {
+          setTimeout(() => {
+            syncBtn.classList.remove("is-syncing");
+            syncBtn.disabled = false;
+          }, 450);
+        }
       }
     }
+
+    function startPeriodicRefresh() {
+      stopPeriodicRefresh();
+      // Refresh every 45 minutes when tab is visible
+      periodicTimer = setInterval(() => {
+        if (isTabVisible && !document.hidden) {
+          currentRequestId++;
+          const reqId = currentRequestId;
+          loadAndRender(false, reqId, true);
+        }
+      }, 45 * 60 * 1000);
+    }
+
+    function stopPeriodicRefresh() {
+      if (periodicTimer) {
+        clearInterval(periodicTimer);
+        periodicTimer = null;
+      }
+    }
+
+    function handleVisibilityChange() {
+      isTabVisible = !document.hidden;
+      if (isTabVisible && lastUpdateTime) {
+        const age = Date.now() - new Date(lastUpdateTime).getTime();
+        // If data is older than 10 minutes, do a silent refresh
+        if (age > 10 * 60 * 1000) {
+          currentRequestId++;
+          const reqId = currentRequestId;
+          loadAndRender(false, reqId, true);
+        }
+      }
+    }
+
+    document.addEventListener("visibilitychange", handleVisibilityChange);
 
     rootEl.addEventListener("click", (e) => {
       const catBtn = e.target.closest("[data-cat]");
@@ -435,16 +532,9 @@
 
     if (syncBtn) {
       syncBtn.addEventListener("click", async () => {
-        syncBtn.classList.add("is-syncing");
         currentRequestId++;
         const reqId = currentRequestId;
-        try {
-          await loadAndRender(true, reqId);
-        } finally {
-          if (reqId === currentRequestId) {
-            setTimeout(() => syncBtn.classList.remove("is-syncing"), 450);
-          }
-        }
+        await loadAndRender(true, reqId, false);
       });
     }
 
@@ -454,7 +544,16 @@
     // Silent background check so live static site always picks up newer GitHub Actions syncs
     currentRequestId++;
     const initialReqId = currentRequestId;
-    loadAndRender(false, initialReqId);
+    loadAndRender(false, initialReqId, true);
+
+    // Start periodic refresh timer
+    startPeriodicRefresh();
+
+    // Cleanup on unload
+    rootEl._cleanup = () => {
+      stopPeriodicRefresh();
+      document.removeEventListener("visibilitychange", handleVisibilityChange);
+    };
   }
 
   /* ==================== مقداردهی صفحات اختصاصی اخبار (Tech / Gaming Pages) ==================== */
@@ -470,6 +569,9 @@
     // Race condition prevention
     let currentAbortController = null;
     let currentRequestId = 0;
+    let periodicTimer = null;
+    let lastUpdateTime = null;
+    let isTabVisible = !document.hidden;
 
     const searchInput = document.getElementById("news-search-input");
     const catsWrap = document.getElementById("news-page-cats");
@@ -530,14 +632,26 @@
       }
     }
 
+    function updateTelemetryDisplay(data, isError = false, errorMsg = "") {
+      if (!telemetryStatus) return;
+      const updatedExact = formatExactDateFa(data?.updatedAt) || "هم‌اکنون";
+      const updatedRel = formatRelativeFa(data?.updatedAt) || "هم‌اکنون";
+      let html = `<span class="nav-status-dot${isError ? " is-error" : ""}" aria-hidden="true"></span><span>آخرین بروزرسانی: ${escapeHtml(updatedExact)}</span>`;
+      if (updatedRel && updatedRel !== updatedExact) {
+        html += `<span class="news-relative-time" title="${escapeHtml(updatedRel)}">${escapeHtml(updatedRel)}</span>`;
+      }
+      if (isError && errorMsg) {
+        html += `<span class="news-error-msg" title="${escapeHtml(errorMsg)}">${escapeHtml(errorMsg)}</span>`;
+      }
+      telemetryStatus.innerHTML = html;
+    }
+
     function render(data) {
       if (!data) return;
       channelStore[channel] = data;
+      lastUpdateTime = data.updatedAt;
 
-      const updatedExact = formatExactDateFa(data.updatedAt) || "هم‌اکنون";
-      if (telemetryStatus) {
-        telemetryStatus.innerHTML = `<span class="nav-status-dot" aria-hidden="true"></span><span>آخرین بروزرسانی: ${escapeHtml(updatedExact)}</span>`;
-      }
+      updateTelemetryDisplay(data);
 
       if (catsWrap && Array.isArray(data.categories)) {
         catsWrap.innerHTML = data.categories
@@ -603,12 +717,17 @@
       }
     }
 
-    async function loadAndRender(force = false, requestId) {
+    async function loadAndRender(force = false, requestId, silent = false) {
       // Abort previous in-flight request
       if (currentAbortController) {
         currentAbortController.abort();
       }
       currentAbortController = new AbortController();
+
+      if (!silent && syncBtn) {
+        syncBtn.classList.add("is-syncing");
+        syncBtn.disabled = true;
+      }
 
       try {
         const fresh = await fetchFreshChannelData(channel, force, currentAbortController.signal);
@@ -616,12 +735,55 @@
         if (requestId !== currentRequestId) return;
         if (fresh && Array.isArray(fresh.articles) && fresh.articles.length) {
           render(fresh);
+          updateTelemetryDisplay(fresh);
         }
       } catch (err) {
         if (err.name === "AbortError" || requestId !== currentRequestId) return;
-        // Keep current data on error
+        const data = channelStore[channel];
+        updateTelemetryDisplay(data, true, err.message || "خطا در دریافت اخبار");
+      } finally {
+        if (!silent && syncBtn && reqId === currentRequestId) {
+          setTimeout(() => {
+            syncBtn.classList.remove("is-syncing");
+            syncBtn.disabled = false;
+          }, 450);
+        }
       }
     }
+
+    function startPeriodicRefresh() {
+      stopPeriodicRefresh();
+      // Refresh every 45 minutes when tab is visible
+      periodicTimer = setInterval(() => {
+        if (isTabVisible && !document.hidden) {
+          currentRequestId++;
+          const reqId = currentRequestId;
+          loadAndRender(false, reqId, true);
+        }
+      }, 45 * 60 * 1000);
+    }
+
+    function stopPeriodicRefresh() {
+      if (periodicTimer) {
+        clearInterval(periodicTimer);
+        periodicTimer = null;
+      }
+    }
+
+    function handleVisibilityChange() {
+      isTabVisible = !document.hidden;
+      if (isTabVisible && lastUpdateTime) {
+        const age = Date.now() - new Date(lastUpdateTime).getTime();
+        // If data is older than 10 minutes, do a silent refresh
+        if (age > 10 * 60 * 1000) {
+          currentRequestId++;
+          const reqId = currentRequestId;
+          loadAndRender(false, reqId, true);
+        }
+      }
+    }
+
+    document.addEventListener("visibilitychange", handleVisibilityChange);
 
     catsWrap?.addEventListener("click", (e) => {
       const btn = e.target.closest("[data-cat]");
@@ -677,16 +839,9 @@
     });
 
     syncBtn?.addEventListener("click", async () => {
-      syncBtn.classList.add("is-syncing");
       currentRequestId++;
       const reqId = currentRequestId;
-      try {
-        await loadAndRender(true, reqId);
-      } finally {
-        if (reqId === currentRequestId) {
-          setTimeout(() => syncBtn.classList.remove("is-syncing"), 450);
-        }
-      }
+      await loadAndRender(true, reqId, false);
     });
 
     const initial = getInitialChannelData(channel);
@@ -695,7 +850,16 @@
     // Silent background check so live static site always picks up newer GitHub Actions syncs
     currentRequestId++;
     const initialReqId = currentRequestId;
-    loadAndRender(false, initialReqId);
+    loadAndRender(false, initialReqId, true);
+
+    // Start periodic refresh timer
+    startPeriodicRefresh();
+
+    // Cleanup on unload
+    pageEl._cleanup = () => {
+      stopPeriodicRefresh();
+      document.removeEventListener("visibilitychange", handleVisibilityChange);
+    };
   }
 
   document.addEventListener("DOMContentLoaded", () => {

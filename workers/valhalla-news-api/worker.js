@@ -128,6 +128,42 @@ async function fetchWithTimeout(url, opts = {}, ms = 6500) {
   }
 }
 
+async function fetchArticleImage(articleUrl) {
+  if (!articleUrl || articleUrl.includes("news.google.com")) return "";
+  try {
+    const res = await fetchWithTimeout(articleUrl, { headers: { Accept: "text/html,application/xhtml+xml" } }, 4000);
+    if (!res.ok) return "";
+    const html = await res.text();
+    const headEnd = html.indexOf("</head>");
+    const headHtml = headEnd > 0 ? html.slice(0, headEnd) : html.slice(0, 50000);
+    const patterns = [
+      /<meta[^>]+property=["']og:image["'][^>]+content=["']([^"']+)["']/i,
+      /<meta[^>]+content=["']([^"']+)["'][^>]+property=["']og:image["']/i,
+      /<meta[^>]+name=["']twitter:image(?::src)?["'][^>]+content=["']([^"']+)["']/i,
+      /<meta[^>]+content=["']([^"']+)["'][^>]+name=["']twitter:image(?::src)?["']/i,
+    ];
+    for (const pat of patterns) {
+      const m = headHtml.match(pat);
+      if (m && m[1]) {
+        let url = m[1].trim();
+        if (url.startsWith("//")) url = "https:" + url;
+        if (url.startsWith("http")) return url;
+      }
+    }
+    const bodyImgMatches = html.matchAll(/<img[^>]+src=["']([^"']+)["']/gi);
+    for (const m of bodyImgMatches) {
+      const src = m[1];
+      if (!src) continue;
+      const low = src.toLowerCase();
+      if (low.includes("pixel") || low.includes("tracker") || low.includes("1x1") || low.includes("blank.gif") || low.includes("spacer") || low.includes("beacon")) continue;
+      let url = src.trim();
+      if (url.startsWith("//")) url = "https:" + url;
+      if (url.startsWith("http")) return url;
+    }
+  } catch {}
+  return "";
+}
+
 async function fetchFeedItems(source, maxAgeDays = 10, now = new Date()) {
   const cutoff = new Date(now.getTime() - maxAgeDays * 86400000);
   const items = [];
@@ -191,6 +227,10 @@ async function fetchFeedItems(source, maxAgeDays = 10, now = new Date()) {
         }
 
         const canonUrl = canonicalUrl(link);
+
+        if (!imgUrl && link) {
+          imgUrl = await fetchArticleImage(link);
+        }
 
         items.push({
           sourceId: source.id,
@@ -316,36 +356,43 @@ function classifyCategory(channel, item, catMap, techCats, gamingCats) {
   return item.defaultCategory || (channel === "tech" ? "gadgets" : "releases");
 }
 
-async function translateWithNVIDIA(texts, targetLang = "fa", env) {
-  const apiKey = env.NVIDIA_API_KEY;
+async function translateWithGemini(texts, targetLang = "fa", env) {
+  const apiKey = env.GEMINI_API_KEY;
   if (!apiKey || !texts?.length) return null;
   if (apiKey.includes("YOUR_") || apiKey.includes("PLACEHOLDER") || apiKey.length < 20) return null;
 
   try {
-    const res = await fetchWithTimeout("https://integrate.api.nvidia.com/v1/chat/completions", {
-      method: "POST",
-      headers: {
-        "Authorization": `Bearer ${apiKey}`,
-        "Content-Type": "application/json",
-        "Accept": "application/json",
+    const model = env.GEMINI_MODEL || "gemini-1.5-flash";
+    const res = await fetchWithTimeout(
+      `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${apiKey}`,
+      {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+        },
+        body: JSON.stringify({
+          contents: [{
+            role: "user",
+            parts: [{
+              text: `Translate the following texts to natural, fluent ${targetLang === "fa" ? "Persian" : targetLang}. Return ONLY a JSON array of translated strings in the same order. No explanations, no markdown, no extra text.\n\nTexts:\n${texts.map((t, i) => `${i + 1}. ${t}`).join("\n")}`
+            }]
+          }],
+          generationConfig: {
+            temperature: 0.1,
+            maxOutputTokens: 4096,
+            responseMimeType: "application/json",
+          },
+        }),
       },
-      body: JSON.stringify({
-        model: "nvidia/nemotron-3-ultra",
-        messages: [{
-          role: "user",
-          content: `Translate the following texts to natural, fluent ${targetLang === "fa" ? "Persian" : targetLang}. Return ONLY a JSON array of translated strings in the same order. No explanations, no markdown, no extra text.\n\nTexts:\n${texts.map((t, i) => `${i + 1}. ${t}`).join("\n")}`
-        }],
-        max_tokens: 4096,
-        temperature: 0.1,
-      }),
-    }, 15000);
+      15000
+    );
 
     if (!res.ok) {
-      console.warn("NVIDIA translation failed:", res.status);
+      console.warn("Gemini translation failed:", res.status);
       return null;
     }
     const data = await res.json();
-    const content = data.choices?.[0]?.message?.content?.trim();
+    const content = data.candidates?.[0]?.content?.parts?.[0]?.text?.trim();
     if (!content) return null;
 
     const match = content.match(/\[[\s\S]*\]/);
@@ -354,7 +401,7 @@ async function translateWithNVIDIA(texts, targetLang = "fa", env) {
     if (!Array.isArray(parsed) || parsed.length !== texts.length) return null;
     return parsed.map(t => String(t).trim());
   } catch (e) {
-    console.warn("NVIDIA translation error:", e);
+    console.warn("Gemini translation error:", e);
     return null;
   }
 }
@@ -399,15 +446,54 @@ async function translateWithMyMemory(texts, targetLang = "fa") {
   }
 }
 
+function cleanTranslationArtifacts(text) {
+  if (!text) return "";
+  return String(text)
+    .replace(/[\[\]\(\)\{\}\<\>]/g, "")
+    .replace(/\s*[.,;:!?]\s*[.,;:!?]+\s*/g, " ")
+    .replace(/\s*[.]{2,}\s*/g, " ")
+    .replace(/[<>]/g, "")
+    .replace(/\s{2,}/g, " ")
+    .replace(/^\s*[.،؛]\s*/, "")
+    .replace(/\s*[.،؛]\s*$/, "")
+    .trim();
+}
+
+async function translateSingle(text, targetLang, env) {
+  const googleResult = await translateWithGoogle([text], targetLang);
+  if (googleResult?.[0]) return cleanTranslationArtifacts(googleResult[0]);
+  const mymemoryResult = await translateWithMyMemory([text], targetLang);
+  if (mymemoryResult?.[0]) return cleanTranslationArtifacts(mymemoryResult[0]);
+  const geminiResult = await translateWithGemini([text], targetLang, env);
+  if (geminiResult?.[0]) return cleanTranslationArtifacts(geminiResult[0]);
+  return null;
+}
+
 async function translateBatch(texts, targetLang, env) {
   if (!texts?.length) return texts;
-  const nvidiaResult = await translateWithNVIDIA(texts, targetLang, env);
-  if (nvidiaResult) return nvidiaResult;
+  
   const googleResult = await translateWithGoogle(texts, targetLang);
-  if (googleResult) return googleResult;
+  if (googleResult && googleResult.every(t => t && t.trim())) {
+    return googleResult.map(cleanTranslationArtifacts);
+  }
+  
   const mymemoryResult = await translateWithMyMemory(texts, targetLang);
-  if (mymemoryResult) return mymemoryResult;
-  return texts;
+  if (mymemoryResult && mymemoryResult.every(t => t && t.trim())) {
+    return mymemoryResult.map(cleanTranslationArtifacts);
+  }
+  
+  const geminiResult = await translateWithGemini(texts, targetLang, env);
+  if (geminiResult && geminiResult.every(t => t && t.trim())) {
+    return geminiResult.map(cleanTranslationArtifacts);
+  }
+  
+  const results = [];
+  for (const text of texts) {
+    const single = await translateSingle(text, targetLang, env);
+    results.push(single || text);
+    await new Promise(r => setTimeout(r, 50));
+  }
+  return results.map(cleanTranslationArtifacts);
 }
 
 async function handleLiveNews(url, env) {
@@ -557,9 +643,8 @@ async function handleLiveNews(url, env) {
     1800
   );
 
-  if (!forceRefresh) {
-    await cache.put(cacheKey, response.clone());
-  }
+  // Always update cache (both for force and non-force requests)
+  await cache.put(cacheKey, response.clone());
   return response;
 }
 

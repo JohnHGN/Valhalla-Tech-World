@@ -1310,7 +1310,38 @@ function firstFaHook(descHtml, titleFa) {
   return `«تجربهٔ کامل داستان ${titleFa} با زیرنویس فارسی روان»`;
 }
 
-async function handleFarsisaz() {
+const FARSISAZ_LOCAL_FALLBACK_URLS = [
+  "https://valhallahq.ir/assets/farsisaz/live-games.json",
+  "https://valhalla-hq.pages.dev/assets/farsisaz/live-games.json",
+];
+
+async function fetchFarsisazLocalFallback() {
+  for (const url of FARSISAZ_LOCAL_FALLBACK_URLS) {
+    try {
+      const res = await fetchWithTimeout(url, { headers: { Accept: "application/json" } }, 4000);
+      if (res.ok) {
+        const data = await res.json();
+        if (data && Array.isArray(data.games) && data.games.length) {
+          return { ...data, source: "local-fallback", fallbackUsed: true };
+        }
+      }
+    } catch {
+      continue;
+    }
+  }
+  return null;
+}
+
+async function handleFarsisaz(url) {
+  const forceRefresh = url.searchParams.get("force") === "1";
+  const cache = caches.default;
+  const cacheKey = new Request(`${url.toString()}&v=${WORKER_VERSION}`, { method: "GET" });
+
+  if (!forceRefresh) {
+    const cached = await cache.match(cacheKey);
+    if (cached) return cached;
+  }
+
   try {
     const res = await fetchWithTimeout(
       "https://farsisaz.com/wp-json/wc/store/v1/products?per_page=12&orderby=date&order=desc",
@@ -1318,11 +1349,11 @@ async function handleFarsisaz() {
       9000
     );
     if (!res.ok) {
-      return jsonResponse({ error: "خطا در ارتباط با فارسی‌ساز", status: res.status }, 502);
+      throw new Error(`Farsisaz API error: ${res.status}`);
     }
     const products = await res.json();
     if (!Array.isArray(products) || !products.length) {
-      return jsonResponse({ error: "محصولی از فارسی‌ساز دریافت نشد." }, 502);
+      throw new Error("No products from Farsisaz");
     }
     const stopWords = new Set(["farsisaz", "com", "for", "the", "and", "of", "part", "remastered"]);
     const games = [];
@@ -1357,21 +1388,35 @@ async function handleFarsisaz() {
       });
     }
     if (!games.length) {
-      return jsonResponse({ error: "لیست بازی‌های فارسی‌ساز خالی است." }, 502);
+      throw new Error("No valid games parsed from Farsisaz");
     }
-    return jsonResponse(
+    const response = jsonResponse(
       {
         source: "https://farsisaz.com/",
         updatedAt: new Date().toISOString(),
         total: games.length,
         games,
+        fallbackUsed: false,
       },
       200,
       1800
     );
+    await cache.put(cacheKey, response.clone());
+    return response;
   } catch (err) {
+    console.warn("Farsisaz primary fetch failed:", err.message);
+    const fallback = await fetchFarsisazLocalFallback();
+    if (fallback) {
+      const response = jsonResponse(
+        { ...fallback, updatedAt: new Date().toISOString() },
+        200,
+        300
+      );
+      await cache.put(cacheKey, response.clone());
+      return response;
+    }
     return jsonResponse(
-      { error: err instanceof Error ? err.message : String(err) },
+      { error: "فارسی‌ساز در دسترس نیست و فالت‌بک هم thất bại کرد", detail: err instanceof Error ? err.message : String(err) },
       502
     );
   }
@@ -1422,7 +1467,7 @@ export default {
       } else if (url.pathname === "/avamovie") {
         response = await handleAvaMovie();
       } else if (url.pathname === "/farsisaz") {
-        response = await handleFarsisaz();
+        response = await handleFarsisaz(url);
       } else {
         response = jsonResponse({ error: "Not Found" }, 404);
       }

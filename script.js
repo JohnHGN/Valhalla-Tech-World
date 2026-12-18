@@ -2814,11 +2814,17 @@ async function initFarsisazShowcase() {
   renderTabs(activeGames);
   startAuto();
 
-  if (location.protocol !== "file:") {
-    const sources = [
-      "https://valhalla-bazaar-api.valhalla-hq.workers.dev/farsisaz",
-      `assets/farsisaz/live-games.json?ts=${Date.now()}`,
-    ];
+  let farsisazSyncTimer = null;
+  let farsisazLastSync = null;
+
+  async function syncFarsisaz(force = false) {
+    if (location.protocol === "file:") return;
+    const sources = force
+      ? [`https://valhalla-bazaar-api.valhalla-hq.workers.dev/farsisaz?force=1`]
+      : [
+          `https://valhalla-bazaar-api.valhalla-hq.workers.dev/farsisaz`,
+          `assets/farsisaz/live-games.json?ts=${Date.now()}`,
+        ];
     for (const srcUrl of sources) {
       try {
         const res = await fetch(srcUrl, { cache: "no-store" });
@@ -2829,16 +2835,102 @@ async function initFarsisazShowcase() {
             payload.games.length === activeGames.length &&
             payload.games[0]?.img === activeGames[0]?.img &&
             payload.games[0]?.key === activeGames[0]?.key;
-          if (!sameAll) {
+          if (!sameAll || force) {
             renderTabs(payload.games.slice(0, 5));
             startAuto();
+            farsisazLastSync = payload.updatedAt || new Date().toISOString();
+            updateFarsisazSyncStatus(payload);
           }
-          break;
+          return true;
         }
       } catch {
-        // Fallback cleanly to next Farsisaz source
+        continue;
       }
     }
+    return false;
+  }
+
+  function updateFarsisazSyncStatus(payload) {
+    const stage = document.querySelector(".farsisaz-stage");
+    if (!stage) return;
+    let statusEl = stage.querySelector(".fs-sync-status");
+    if (!statusEl) {
+      statusEl = document.createElement("div");
+      statusEl.className = "fs-sync-status";
+      statusEl.style.cssText = "font-size:0.7rem;color:var(--text-muted);margin-top:8px;text-align:center;font-family:var(--font-mono),monospace;";
+      const screen = stage.querySelector(".fs-cinema-screen");
+      if (screen) screen.after(statusEl);
+    }
+    const updatedRel = payload.updatedAt ? formatRelativeFa(payload.updatedAt) : "هم‌اکنون";
+    const updatedExact = payload.updatedAt ? formatExactDateFa(payload.updatedAt) : "";
+    let html = `<span class="nav-status-dot${payload.fallbackUsed ? " is-error" : ""}" aria-hidden="true"></span>منبع: ${payload.fallbackUsed ? "فالت‌بک محلی" : "فارسساز"} · بروزرسانی: ${updatedRel}`;
+    if (updatedExact && updatedExact !== updatedRel) {
+      html += ` (${updatedExact})`;
+    }
+    if (payload.fallbackUsed) {
+      html += ` ⚠ فالت‌بک فعال`;
+    }
+    statusEl.innerHTML = html;
+  }
+
+  function formatRelativeFa(isoDate) {
+    if (!isoDate) return "";
+    const ts = new Date(isoDate).getTime();
+    if (!Number.isFinite(ts)) return "";
+    const diffMin = Math.max(0, Math.floor((Date.now() - ts) / 60000));
+    const toFa = (n) => String(n).replace(/\d/g, (d) => "۰۱۲۳۴۵۶۷۸۹"[Number(d)]);
+    if (diffMin < 5) return "لحظاتی پیش";
+    if (diffMin < 60) return `${toFa(diffMin)} دقیقه پیش`;
+    const diffHr = Math.floor(diffMin / 60);
+    if (diffHr < 24) return `${toFa(diffHr)} ساعت پیش`;
+    const diffDay = Math.floor(diffHr / 24);
+    if (diffDay <= 7) return `${toFa(diffDay)} روز پیش`;
+    return formatExactDateFa(isoDate);
+  }
+
+  function formatExactDateFa(isoDate) {
+    if (!isoDate) return "";
+    const dt = new Date(isoDate);
+    if (Number.isNaN(dt.getTime())) return "";
+    try {
+      return new Intl.DateTimeFormat("fa-IR", {
+        dateStyle: "medium",
+        timeStyle: "short",
+      }).format(dt);
+    } catch {
+      return dt.toLocaleDateString("fa-IR");
+    }
+  }
+
+  function startFarsisazPeriodicSync() {
+    stopFarsisazPeriodicSync();
+    farsisazSyncTimer = setInterval(() => {
+      if (!document.hidden) {
+        syncFarsisaz(false);
+      }
+    }, 60 * 60 * 1000);
+  }
+
+  function stopFarsisazPeriodicSync() {
+    if (farsisazSyncTimer) {
+      clearInterval(farsisazSyncTimer);
+      farsisazSyncTimer = null;
+    }
+  }
+
+  document.addEventListener("visibilitychange", () => {
+    if (!document.hidden && farsisazLastSync) {
+      const age = Date.now() - new Date(farsisazLastSync).getTime();
+      if (age > 15 * 60 * 1000) {
+        syncFarsisaz(false);
+      }
+    }
+  });
+
+  startFarsisazPeriodicSync();
+
+  if (location.protocol !== "file:") {
+    syncFarsisaz(false);
   }
 }
 
@@ -3094,6 +3186,18 @@ const VALHALLA_PET_FEATURES = {
   ],
 };
 
+let valhallaPetThreeLoaded = false;
+
+async function loadValhallaPetThree() {
+  if (valhallaPetThreeLoaded) return;
+  try {
+    await import("./valhalla-animations.js?v=20261218-perf-v1");
+    valhallaPetThreeLoaded = true;
+  } catch (err) {
+    console.warn("Failed to load Valhalla Pet Three.js module:", err);
+  }
+}
+
 function initValhallaPetShowcase() {
   const grid = document.getElementById("pet-feature-grid");
   const tabsWrap = document.querySelector(".pet-tabs");
@@ -3124,6 +3228,7 @@ function initValhallaPetShowcase() {
       btn.setAttribute("aria-selected", String(active));
     });
     renderPetFeatures(tab.dataset.petTab);
+    loadValhallaPetThree();
   });
 
   const stage = document.getElementById("pet-banner-stage");
@@ -3135,6 +3240,7 @@ function initValhallaPetShowcase() {
     playBtn?.addEventListener("click", () => {
       stage.classList.add("is-playing");
       videoEl.play().catch(() => {});
+      loadValhallaPetThree();
     });
 
     exitBtn?.addEventListener("click", () => {
@@ -3145,6 +3251,25 @@ function initValhallaPetShowcase() {
     videoEl.addEventListener("ended", () => {
       stage.classList.remove("is-playing");
     });
+  }
+
+  const petSection = document.getElementById("valhalla-pet");
+  if (petSection && "IntersectionObserver" in window) {
+    const observer = new IntersectionObserver(
+      (entries) => {
+        for (const entry of entries) {
+          if (entry.isIntersecting) {
+            loadValhallaPetThree();
+            observer.disconnect();
+            break;
+          }
+        }
+      },
+      { rootMargin: "200px", threshold: 0.01 }
+    );
+    observer.observe(petSection);
+  } else if (petSection) {
+    setTimeout(loadValhallaPetThree, 3000);
   }
 
   renderPetFeatures("desktop-ui");

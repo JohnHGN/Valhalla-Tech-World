@@ -98,6 +98,43 @@
   font-weight: 600;
 }
 
+.nav-status-dot.is-error {
+  background: var(--error, #ef4444) !important;
+  box-shadow: 0 0 8px var(--error, #ef4444);
+}
+
+.news-exact-time,
+.news-relative-time {
+  font-size: 0.7rem;
+  color: var(--text-muted);
+  margin-right: 8px;
+  font-family: var(--font-mono), monospace;
+}
+
+.news-error-msg {
+  font-size: 0.7rem;
+  color: var(--error, #ef4444);
+  margin-right: 8px;
+  padding: 2px 8px;
+  border-radius: var(--radius-pill);
+  background: rgba(239, 68, 68, 0.12);
+  border: 1px solid rgba(239, 68, 68, 0.25);
+}
+
+.news-live-btn.is-syncing {
+  pointer-events: none;
+  opacity: 0.7;
+}
+
+.news-live-btn.is-syncing svg {
+  animation: news-spin 1s linear infinite;
+}
+
+@keyframes news-spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
 .news-telemetry-chip strong {
   color: var(--text);
 }
