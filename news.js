@@ -430,7 +430,7 @@
         const data = channelStore[channel];
         updateStatusDisplay(data, true, err.message || "خطا در دریافت اخبار");
       } finally {
-        if (!silent && syncBtn && reqId === currentRequestId) {
+        if (!silent && syncBtn && requestId === currentRequestId) {
           setTimeout(() => {
             syncBtn.classList.remove("is-syncing");
             syncBtn.disabled = false;
@@ -709,7 +709,7 @@
         const data = channelStore[channel];
         updateTelemetryDisplay(data, true, err.message || "خطا در دریافت اخبار");
       } finally {
-        if (!silent && syncBtn && reqId === currentRequestId) {
+        if (!silent && syncBtn && requestId === currentRequestId) {
           setTimeout(() => {
             syncBtn.classList.remove("is-syncing");
             syncBtn.disabled = false;

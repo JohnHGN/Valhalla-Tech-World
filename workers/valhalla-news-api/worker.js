@@ -5,6 +5,9 @@
 
 const WORKER_VERSION = "2026-12-17-v1";
 
+const SUBREQUEST_BUDGET = 38;
+const MAX_IMAGE_FETCHES = 8;
+
 const NEWS_SOURCES_TECH = [
   { id: "zoomit", name: "زومیت", language: "fa", homepage: "https://www.zoomit.ir/", feeds: ["https://www.zoomit.ir/feed/"], priority: 10, defaultCategory: "gadgets", exclude: ["خودرو", "قیمت ماشین", "کوییک", "شاهین", "پژو", "تیگو", "فیدلیتی", "وام", "طلا و سکه"] },
   { id: "digiato", name: "دیجیاتو", language: "fa", homepage: "https://digiato.com/", feeds: ["https://digiato.com/feed"], priority: 10, defaultCategory: "ai", exclude: ["قیمت خودرو", "سایپا", "ایران‌خودرو", "کوییک", "سدان", "شاسی‌بلند"] },
@@ -164,13 +167,15 @@ async function fetchArticleImage(articleUrl) {
   return "";
 }
 
-async function fetchFeedItems(source, maxAgeDays = 10, now = new Date()) {
+async function fetchFeedItems(source, maxAgeDays = 10, now = new Date(), budget = { used: 0 }) {
   const cutoff = new Date(now.getTime() - maxAgeDays * 86400000);
   const items = [];
 
   for (const feedUrl of source.feeds) {
     try {
+      if (budget.used >= SUBREQUEST_BUDGET) break;
       const res = await fetchWithTimeout(feedUrl);
+      budget.used++;
       if (!res.ok) continue;
       const xml = await res.text();
 
@@ -228,7 +233,9 @@ async function fetchFeedItems(source, maxAgeDays = 10, now = new Date()) {
 
         const canonUrl = canonicalUrl(link);
 
-        if (!imgUrl && link) {
+        if (!imgUrl && link && budget.used < SUBREQUEST_BUDGET && budget.imageFetches < MAX_IMAGE_FETCHES) {
+          budget.used++;
+          budget.imageFetches++;
           imgUrl = await fetchArticleImage(link);
         }
 
@@ -497,51 +504,76 @@ async function translateBatch(texts, targetLang, env) {
 }
 
 async function handleLiveNews(url, env) {
-  const channel = url.searchParams.get("channel");
-  if (channel !== "tech" && channel !== "gaming") {
-    return jsonResponse({ error: "Invalid channel. Use ?channel=tech or ?channel=gaming" }, 400);
-  }
-
-  const forceRefresh = url.searchParams.get("force") === "1";
-  const sources = channel === "tech" ? NEWS_SOURCES_TECH : NEWS_SOURCES_GAMING;
-  const catMap = channel === "tech" ? TECH_CATS : GAMING_CATS;
-  const maxAge = channel === "tech" ? 10 : 14;
-  const now = new Date();
-
-  const cache = caches.default;
-  const cacheKey = new Request(`${url.toString()}&v=${WORKER_VERSION}`, { method: "GET" });
-  if (!forceRefresh) {
-    const cached = await cache.match(cacheKey);
-    if (cached) return cached;
-  }
-
-  const allItems = [];
-  const fetchPromises = sources.map(src => fetchFeedItems(src, maxAge, now));
-  const results = await Promise.allSettled(fetchPromises);
-  for (const result of results) {
-    if (result.status === "fulfilled" && result.value) {
-      allItems.push(...result.value);
+  try {
+    const channel = url.searchParams.get("channel");
+    if (channel !== "tech" && channel !== "gaming") {
+      return jsonResponse({ error: "Invalid channel. Use ?channel=tech or ?channel=gaming" }, 400);
     }
-  }
 
-  if (allItems.length === 0) {
-    return jsonResponse({ error: "No fresh articles found" }, 502);
-  }
+    const forceRefresh = url.searchParams.get("force") === "1";
+    const sources = channel === "tech" ? NEWS_SOURCES_TECH : NEWS_SOURCES_GAMING;
+    const catMap = channel === "tech" ? TECH_CATS : GAMING_CATS;
+    const maxAge = channel === "tech" ? 10 : 14;
+    const now = new Date();
 
-  const unique = deduplicate(allItems, 48);
-  unique.sort((a, b) => b.publishedTs - a.publishedTs);
+    const cache = caches.default;
+    const cacheKey = new Request(`${url.toString()}&v=${WORKER_VERSION}`, { method: "GET" });
+    if (!forceRefresh) {
+      const cached = await cache.match(cacheKey);
+      if (cached) return cached;
+    }
 
-  const topItems = unique.slice(0, channel === "tech" ? 40 : 60);
+    const budget = { used: 0, imageFetches: 0 };
+    const allItems = [];
+    const fetchPromises = sources.map(src => fetchFeedItems(src, maxAge, now, budget));
+    const results = await Promise.allSettled(fetchPromises);
+    for (const result of results) {
+      if (result.status === "fulfilled" && result.value) {
+        allItems.push(...result.value);
+      }
+    }
 
-  const englishItems = topItems.filter(item => item.sourceLanguage !== "fa" && !hasPersian(item.titleEn));
-  const persianItems = topItems.filter(item => item.sourceLanguage === "fa" || hasPersian(item.titleEn));
+    if (allItems.length === 0) {
+      const stale = await cache.match(cacheKey);
+      if (stale) return stale;
+      return jsonResponse({ error: "No fresh articles found", fallback: true }, 502);
+    }
 
-  const titlesToTranslate = englishItems.map(item => item.titleEn);
-  const excerptsToTranslate = englishItems.map(item => item.excerptEn);
+    const unique = deduplicate(allItems, 48);
+    unique.sort((a, b) => b.publishedTs - a.publishedTs);
+
+    const topItems = unique.slice(0, channel === "tech" ? 40 : 60);
+
+    const englishItems = topItems.filter(item => item.sourceLanguage !== "fa" && !hasPersian(item.titleEn));
+    const persianItems = topItems.filter(item => item.sourceLanguage === "fa" || hasPersian(item.titleEn));
+
+    const titlesToTranslate = englishItems.map(item => item.titleEn);
+    const excerptsToTranslate = englishItems.map(item => item.excerptEn);
+
+  const translateWithCache = async (texts, targetLang, env, type) => {
+    if (!texts?.length) return texts;
+    const kv = env.VALHALLA_NEWS_CACHE;
+    if (kv) {
+      const cached = await Promise.all(texts.map(async (t) => {
+        const key = `trans:${type}:${targetLang}:${t.slice(0, 100)}`;
+        const val = await kv.get(key);
+        return val || null;
+      }));
+      const missing = texts.filter((_, i) => !cached[i]);
+      if (missing.length === 0) return cached;
+      const translated = await translateBatch(missing, targetLang, env);
+      await Promise.all(missing.map((t, i) => {
+        const key = `trans:${type}:${targetLang}:${t.slice(0, 100)}`;
+        return kv.put(key, translated[i], { expirationTtl: 86400 * 7 });
+      }));
+      return texts.map((t, i) => cached[i] || translated[missing.indexOf(t)]);
+    }
+    return translateBatch(texts, targetLang, env);
+  };
 
   const [translatedTitles, translatedExcerpts] = await Promise.all([
-    translateBatch(titlesToTranslate, "fa", env),
-    translateBatch(excerptsToTranslate, "fa", env),
+    translateWithCache(titlesToTranslate, "fa", env, "title"),
+    translateWithCache(excerptsToTranslate, "fa", env, "excerpt"),
   ]);
 
   const finalArticles = [];
@@ -646,6 +678,11 @@ async function handleLiveNews(url, env) {
   // Always update cache (both for force and non-force requests)
   await cache.put(cacheKey, response.clone());
   return response;
+} catch (err) {
+  console.error("handleLiveNews error:", err);
+  const stale = await cache.match(cacheKey);
+  if (stale) return stale;
+  return jsonResponse({ error: err instanceof Error ? err.message : String(err), fallback: true }, 502);
 }
 
 export default {
