@@ -684,6 +684,7 @@ async function handleLiveNews(url, env) {
   if (stale) return stale;
   return jsonResponse({ error: err instanceof Error ? err.message : String(err), fallback: true }, 502);
 }
+}
 
 export default {
   async fetch(request, env, ctx) {
