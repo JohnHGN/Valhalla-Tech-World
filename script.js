@@ -3275,6 +3275,23 @@ function initValhallaPetShowcase() {
   renderPetFeatures("desktop-ui");
 }
 
+/* ---------- حذف پوستر هیرو در دسکتاپ (min-width: 1024px) ---------- */
+function initHeroPosterDesktop() {
+  const heroVideo = document.getElementById("hero-video");
+  const preloadLink = document.querySelector('link[rel="preload"][href*="valhalla-hero-bg.webp"]');
+  const mql = window.matchMedia("(min-width: 1024px)");
+
+  const apply = (matches) => {
+    if (matches) {
+      heroVideo?.removeAttribute("poster");
+      preloadLink?.remove();
+    }
+  };
+
+  apply(mql.matches);
+  mql.addEventListener?.("change", (e) => apply(e.matches));
+}
+
 /* ---------- نمایش تدریجی ویدیوی هیرو پس از آماده شدن ---------- */
 function initHeroVideoReveal() {
   const heroVideo = document.getElementById("hero-video");
@@ -3413,6 +3430,7 @@ function initForgeBuildGallery() {
 /* ---------- راه‌اندازی اولیه ---------- */
 function initValhallaApp() {
   initNightSkyCanvas();
+  initHeroPosterDesktop();
   initHeroVideoReveal();
   initForgeHomeWidget();
   initForgeBuildGallery();
