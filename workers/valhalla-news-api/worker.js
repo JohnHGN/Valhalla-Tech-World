@@ -5,8 +5,8 @@
 
 const WORKER_VERSION = "2026-12-17-v1";
 
-const SUBREQUEST_BUDGET = 38;
-const MAX_IMAGE_FETCHES = 8;
+const SUBREQUEST_BUDGET = 10;
+const MAX_IMAGE_FETCHES = 2;
 
 const NEWS_SOURCES_TECH = [
   { id: "zoomit", name: "زومیت", language: "fa", homepage: "https://www.zoomit.ir/", feeds: ["https://www.zoomit.ir/feed/"], priority: 10, defaultCategory: "gadgets", exclude: ["خودرو", "قیمت ماشین", "کوییک", "شاهین", "پژو", "تیگو", "فیدلیتی", "وام", "طلا و سکه"] },
@@ -113,10 +113,14 @@ function canonicalUrl(url) {
   }
 }
 
-async function fetchWithTimeout(url, opts = {}, ms = 6500) {
+async function fetchWithTimeout(url, opts = {}, ms = 6500, budget = null) {
+  if (budget && budget.used >= SUBREQUEST_BUDGET) {
+    throw new Error("Budget exhausted");
+  }
   const controller = new AbortController();
   const id = setTimeout(() => controller.abort(), ms);
   try {
+    if (budget) budget.used++;
     return await fetch(url, {
       ...opts,
       signal: controller.signal,
@@ -131,10 +135,10 @@ async function fetchWithTimeout(url, opts = {}, ms = 6500) {
   }
 }
 
-async function fetchArticleImage(articleUrl) {
+async function fetchArticleImage(articleUrl, budget = null) {
   if (!articleUrl || articleUrl.includes("news.google.com")) return "";
   try {
-    const res = await fetchWithTimeout(articleUrl, { headers: { Accept: "text/html,application/xhtml+xml" } }, 4000);
+    const res = await fetchWithTimeout(articleUrl, { headers: { Accept: "text/html,application/xhtml+xml" } }, 4000, budget);
     if (!res.ok) return "";
     const html = await res.text();
     const headEnd = html.indexOf("</head>");
@@ -174,8 +178,7 @@ async function fetchFeedItems(source, maxAgeDays = 10, now = new Date(), budget 
   for (const feedUrl of source.feeds) {
     try {
       if (budget.used >= SUBREQUEST_BUDGET) break;
-      const res = await fetchWithTimeout(feedUrl);
-      budget.used++;
+      const res = await fetchWithTimeout(feedUrl, {}, 6500, budget);
       if (!res.ok) continue;
       const xml = await res.text();
 
@@ -233,10 +236,9 @@ async function fetchFeedItems(source, maxAgeDays = 10, now = new Date(), budget 
 
         const canonUrl = canonicalUrl(link);
 
-        if (!imgUrl && link && budget.used < SUBREQUEST_BUDGET && budget.imageFetches < MAX_IMAGE_FETCHES) {
-          budget.used++;
+        if (!imgUrl && link && budget.used < SUBREQUEST_BUDGET && budget.imageFetches < (budget.maxImageFetches || MAX_IMAGE_FETCHES)) {
           budget.imageFetches++;
-          imgUrl = await fetchArticleImage(link);
+          imgUrl = await fetchArticleImage(link, budget);
         }
 
         items.push({
@@ -363,7 +365,7 @@ function classifyCategory(channel, item, catMap, techCats, gamingCats) {
   return item.defaultCategory || (channel === "tech" ? "gadgets" : "releases");
 }
 
-async function translateWithGemini(texts, targetLang = "fa", env) {
+async function translateWithGemini(texts, targetLang = "fa", env, budget = null) {
   const apiKey = env.GEMINI_API_KEY;
   if (!apiKey || !texts?.length) return null;
   if (apiKey.includes("YOUR_") || apiKey.includes("PLACEHOLDER") || apiKey.length < 20) return null;
@@ -391,7 +393,8 @@ async function translateWithGemini(texts, targetLang = "fa", env) {
           },
         }),
       },
-      15000
+      15000,
+      budget
     );
 
     if (!res.ok) {
@@ -413,13 +416,14 @@ async function translateWithGemini(texts, targetLang = "fa", env) {
   }
 }
 
-async function translateWithGoogle(texts, targetLang = "fa") {
+async function translateWithGoogle(texts, targetLang = "fa", budget = null) {
   if (!texts?.length) return null;
   try {
     const res = await fetchWithTimeout(
       `https://translate.googleapis.com/translate_a/single?client=gtx&sl=auto&tl=${targetLang}&dt=t&q=${encodeURIComponent(texts.join("|||"))}`,
       { headers: { "User-Agent": "Mozilla/5.0" } },
-      10000
+      10000,
+      budget
     );
     if (!res.ok) return null;
     const data = await res.json();
@@ -433,13 +437,14 @@ async function translateWithGoogle(texts, targetLang = "fa") {
   }
 }
 
-async function translateWithMyMemory(texts, targetLang = "fa") {
+async function translateWithMyMemory(texts, targetLang = "fa", budget = null) {
   if (!texts?.length) return null;
   try {
     const res = await fetchWithTimeout(
       `https://api.mymemory.translated.net/get?q=${encodeURIComponent(texts.join("|||"))}&langpair=en|${targetLang}`,
       { headers: { "User-Agent": "Mozilla/5.0" } },
-      10000
+      10000,
+      budget
     );
     if (!res.ok) return null;
     const data = await res.json();
@@ -466,37 +471,41 @@ function cleanTranslationArtifacts(text) {
     .trim();
 }
 
-async function translateSingle(text, targetLang, env) {
-  const googleResult = await translateWithGoogle([text], targetLang);
+async function translateSingle(text, targetLang, env, budget = null) {
+  const googleResult = await translateWithGoogle([text], targetLang, budget);
   if (googleResult?.[0]) return cleanTranslationArtifacts(googleResult[0]);
-  const mymemoryResult = await translateWithMyMemory([text], targetLang);
+  const mymemoryResult = await translateWithMyMemory([text], targetLang, budget);
   if (mymemoryResult?.[0]) return cleanTranslationArtifacts(mymemoryResult[0]);
-  const geminiResult = await translateWithGemini([text], targetLang, env);
+  const geminiResult = await translateWithGemini([text], targetLang, env, budget);
   if (geminiResult?.[0]) return cleanTranslationArtifacts(geminiResult[0]);
   return null;
 }
 
-async function translateBatch(texts, targetLang, env) {
+async function translateBatch(texts, targetLang, env, budget = null) {
   if (!texts?.length) return texts;
   
-  const googleResult = await translateWithGoogle(texts, targetLang);
+  const googleResult = await translateWithGoogle(texts, targetLang, budget);
   if (googleResult && googleResult.every(t => t && t.trim())) {
     return googleResult.map(cleanTranslationArtifacts);
   }
   
-  const mymemoryResult = await translateWithMyMemory(texts, targetLang);
+  const mymemoryResult = await translateWithMyMemory(texts, targetLang, budget);
   if (mymemoryResult && mymemoryResult.every(t => t && t.trim())) {
     return mymemoryResult.map(cleanTranslationArtifacts);
   }
   
-  const geminiResult = await translateWithGemini(texts, targetLang, env);
+  const geminiResult = await translateWithGemini(texts, targetLang, env, budget);
   if (geminiResult && geminiResult.every(t => t && t.trim())) {
     return geminiResult.map(cleanTranslationArtifacts);
   }
   
   const results = [];
   for (const text of texts) {
-    const single = await translateSingle(text, targetLang, env);
+    if (budget && budget.used >= SUBREQUEST_BUDGET) {
+      results.push(text);
+      continue;
+    }
+    const single = await translateSingle(text, targetLang, env, budget);
     results.push(single || text);
     await new Promise(r => setTimeout(r, 50));
   }
@@ -504,27 +513,29 @@ async function translateBatch(texts, targetLang, env) {
 }
 
 async function handleLiveNews(url, env) {
+  const channel = url.searchParams.get("channel");
+  if (channel !== "tech" && channel !== "gaming") {
+    return jsonResponse({ error: "Invalid channel. Use ?channel=tech or ?channel=gaming" }, 400);
+  }
+
+  const forceRefresh = url.searchParams.get("force") === "1";
+  const sources = channel === "tech" ? NEWS_SOURCES_TECH : NEWS_SOURCES_GAMING;
+  const catMap = channel === "tech" ? TECH_CATS : GAMING_CATS;
+  const maxAge = channel === "tech" ? 10 : 14;
+  const now = new Date();
+  const cache = caches.default;
+  const cacheKey = new Request(`${url.toString()}&v=${WORKER_VERSION}`, { method: "GET" });
+
+  if (!forceRefresh) {
+    const cached = await cache.match(cacheKey);
+    if (cached) return cached;
+  }
+
+  const maxImageFetches = forceRefresh ? 0 : MAX_IMAGE_FETCHES;
+  const budget = { used: 0, imageFetches: 0, maxImageFetches };
+  const allItems = [];
+
   try {
-    const channel = url.searchParams.get("channel");
-    if (channel !== "tech" && channel !== "gaming") {
-      return jsonResponse({ error: "Invalid channel. Use ?channel=tech or ?channel=gaming" }, 400);
-    }
-
-    const forceRefresh = url.searchParams.get("force") === "1";
-    const sources = channel === "tech" ? NEWS_SOURCES_TECH : NEWS_SOURCES_GAMING;
-    const catMap = channel === "tech" ? TECH_CATS : GAMING_CATS;
-    const maxAge = channel === "tech" ? 10 : 14;
-    const now = new Date();
-
-    const cache = caches.default;
-    const cacheKey = new Request(`${url.toString()}&v=${WORKER_VERSION}`, { method: "GET" });
-    if (!forceRefresh) {
-      const cached = await cache.match(cacheKey);
-      if (cached) return cached;
-    }
-
-    const budget = { used: 0, imageFetches: 0 };
-    const allItems = [];
     const fetchPromises = sources.map(src => fetchFeedItems(src, maxAge, now, budget));
     const results = await Promise.allSettled(fetchPromises);
     for (const result of results) {
@@ -550,31 +561,37 @@ async function handleLiveNews(url, env) {
     const titlesToTranslate = englishItems.map(item => item.titleEn);
     const excerptsToTranslate = englishItems.map(item => item.excerptEn);
 
-  const translateWithCache = async (texts, targetLang, env, type) => {
-    if (!texts?.length) return texts;
-    const kv = env.VALHALLA_NEWS_CACHE;
-    if (kv) {
-      const cached = await Promise.all(texts.map(async (t) => {
-        const key = `trans:${type}:${targetLang}:${t.slice(0, 100)}`;
-        const val = await kv.get(key);
-        return val || null;
-      }));
-      const missing = texts.filter((_, i) => !cached[i]);
-      if (missing.length === 0) return cached;
-      const translated = await translateBatch(missing, targetLang, env);
-      await Promise.all(missing.map((t, i) => {
-        const key = `trans:${type}:${targetLang}:${t.slice(0, 100)}`;
-        return kv.put(key, translated[i], { expirationTtl: 86400 * 7 });
-      }));
-      return texts.map((t, i) => cached[i] || translated[missing.indexOf(t)]);
-    }
-    return translateBatch(texts, targetLang, env);
-  };
+    const translateWithCache = async (texts, targetLang, env, type) => {
+      if (!texts?.length) return texts;
+      const kv = env.VALHALLA_NEWS_CACHE;
+      if (kv && budget.used < SUBREQUEST_BUDGET) {
+        const cached = await Promise.all(texts.map(async (t) => {
+          if (budget.used >= SUBREQUEST_BUDGET) return null;
+          budget.used++;
+          const key = `trans:${type}:${targetLang}:${t.slice(0, 100)}`;
+          const val = await kv.get(key);
+          return val || null;
+        }));
+        const missing = texts.filter((_, i) => !cached[i]);
+        if (missing.length === 0) return cached;
+        if (budget.used >= SUBREQUEST_BUDGET) return texts.map((t, i) => cached[i] || t);
+        const translated = await translateBatch(missing, targetLang, env, budget);
+        if (budget.used >= SUBREQUEST_BUDGET) return texts.map((t, i) => cached[i] || translated[missing.indexOf(t)] || t);
+        await Promise.all(missing.map((t, i) => {
+          if (budget.used >= SUBREQUEST_BUDGET) return;
+          budget.used++;
+          const key = `trans:${type}:${targetLang}:${t.slice(0, 100)}`;
+          return kv.put(key, translated[i], { expirationTtl: 86400 * 7 });
+        }));
+        return texts.map((t, i) => cached[i] || translated[missing.indexOf(t)] || t);
+      }
+      return translateBatch(texts, targetLang, env, budget);
+    };
 
-  const [translatedTitles, translatedExcerpts] = await Promise.all([
-    translateWithCache(titlesToTranslate, "fa", env, "title"),
-    translateWithCache(excerptsToTranslate, "fa", env, "excerpt"),
-  ]);
+    const [translatedTitles, translatedExcerpts] = await Promise.all([
+      translateWithCache(titlesToTranslate, "fa", env, "title"),
+      translateWithCache(excerptsToTranslate, "fa", env, "excerpt"),
+    ]);
 
   const finalArticles = [];
   let engIdx = 0;
@@ -680,8 +697,6 @@ async function handleLiveNews(url, env) {
   return response;
 } catch (err) {
   console.error("handleLiveNews error:", err);
-  const stale = await cache.match(cacheKey);
-  if (stale) return stale;
   return jsonResponse({ error: err instanceof Error ? err.message : String(err), fallback: true }, 502);
 }
 }
