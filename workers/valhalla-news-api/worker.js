@@ -9,6 +9,155 @@ const MAX_LIVE_FETCHES = 4;
 const SUBREQUEST_BUDGET = 4;
 const MAX_IMAGE_FETCHES = 2;
 
+/**
+ * AI Provider Layer - unified interface for different AI models
+ * - NVIDIA: refinement/ranking/summarization of tech/gaming feeds (optional)
+ * - Gemini: Persian translation, titles, banners, covers (required)
+ */
+class AIProvider {
+  constructor(env) {
+    this.env = env;
+    this.nvidiaKey = env.NVIDIA_API_KEY;
+    this.geminiKey = env.GEMINI_API_KEY;
+    this.geminiModel = env.GEMINI_MODEL || "gemini-1.5-flash";
+  }
+
+  /**
+   * Check if NVIDIA provider is available (for feed refinement/ranking)
+   */
+  hasNVIDIA() {
+    return !!(
+      this.nvidiaKey &&
+      !this.nvidiaKey.includes("YOUR_") &&
+      !this.nvidiaKey.includes("PLACEHOLDER") &&
+      this.nvidiaKey.length >= 20
+    );
+  }
+
+  /**
+   * Check if Gemini provider is available (for translation)
+   */
+  hasGemini() {
+    return !!(
+      this.geminiKey &&
+      !this.geminiKey.includes("YOUR_") &&
+      !this.geminiKey.includes("PLACEHOLDER") &&
+      this.geminiKey.length >= 20
+    );
+  }
+
+  /**
+   * NVIDIA Nemotron 3 Ultra - Feed refinement, ranking, summarization
+   * Only for tech/gaming feed processing (optional, graceful fallback)
+   */
+  async nvidiaRefine(items, channel, budget) {
+    if (!this.hasNVIDIA() || !items?.length || !tryUseBudget(budget)) {
+      return items; // graceful fallback to original items
+    }
+
+    try {
+      const prompt = channel === "tech"
+        ? `Rank and summarize these tech news items. Return top 10 most important with 1-sentence summary each. Output JSON array: ${JSON.stringify(items.slice(0, 20).map(i => ({ title: i.titleEn, excerpt: i.excerptEn, source: i.sourceName })))}`
+        : `Rank and summarize these gaming news items. Return top 10 most important with 1-sentence summary each. Output JSON array: ${JSON.stringify(items.slice(0, 20).map(i => ({ title: i.titleEn, excerpt: i.excerptEn, source: i.sourceName })))}`;
+
+      const res = await fetchWithTimeout(
+        `https://integrate.api.nvidia.com/v1/chat/completions`,
+        {
+          method: "POST",
+          headers: {
+            "Authorization": `Bearer ${this.nvidiaKey}`,
+            "Content-Type": "application/json",
+            "Accept": "application/json",
+          },
+          body: JSON.stringify({
+            model: "nvidia/nemotron-3-ultra",
+            messages: [{ role: "user", content: prompt }],
+            temperature: 0.1,
+            max_tokens: 2048,
+            response_format: { type: "json_object" },
+          }),
+        },
+        15000,
+        budget
+      );
+
+      if (!res.ok) {
+        console.warn("NVIDIA refinement failed:", res.status);
+        return items;
+      }
+
+      const data = await res.json();
+      const content = data.choices?.[0]?.message?.content?.trim();
+      if (!content) return items;
+
+      const parsed = JSON.parse(content);
+      if (!Array.isArray(parsed)) return items;
+
+      // Merge refined data back to original items
+      const refinedMap = new Map(parsed.map(p => [p.title, p]));
+      return items.map(item => {
+        const refined = refinedMap.get(item.titleEn);
+        if (refined) {
+          return { ...item, titleEn: refined.title || item.titleEn, excerptEn: refined.summary || item.excerptEn, nvidiaRanked: true };
+        }
+        return item;
+      });
+    } catch (e) {
+      console.warn("NVIDIA refinement error:", e);
+      return items; // graceful fallback
+    }
+  }
+
+  /**
+   * Gemini - Persian translation, titles, banners, covers
+   * Used for: translateBatch, titles, banners, covers
+   */
+  async geminiTranslate(texts, targetLang = "fa", budget) {
+    if (!this.hasGemini() || !texts?.length || !tryUseBudget(budget)) {
+      return null; // signal to use fallback
+    }
+
+    try {
+      const res = await fetchWithTimeout(
+        `https://generativelanguage.googleapis.com/v1beta/models/${this.geminiModel}:generateContent?key=${this.geminiKey}`,
+        {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            contents: [{
+              role: "user",
+              parts: [{
+                text: `Translate the following texts to natural, fluent ${targetLang === "fa" ? "Persian" : targetLang}. Return ONLY a JSON array of translated strings in the same order. No explanations, no markdown, no extra text.\n\nTexts:\n${texts.map((t, i) => `${i + 1}. ${t}`).join("\n")}`
+              }]
+            }],
+            generationConfig: {
+              temperature: 0.1,
+              maxOutputTokens: 4096,
+              responseMimeType: "application/json",
+            },
+          }),
+        },
+        15000,
+        budget
+      );
+
+      if (!res.ok) return null;
+      const data = await res.json();
+      const content = data.candidates?.[0]?.content?.parts?.[0]?.text?.trim();
+      if (!content) return null;
+
+      const match = content.match(/\[[\s\S]*\]/);
+      if (!match) return null;
+      const parsed = JSON.parse(match[0]);
+      if (!Array.isArray(parsed) || parsed.length !== texts.length) return null;
+      return parsed.map(t => String(t).trim());
+    } catch (e) {
+      console.warn("Gemini translation error:", e);
+      return null;
+    }
+  }
+}
+
 const NEWS_SOURCES_TECH = [
   { id: "zoomit", name: "زومیت", language: "fa", homepage: "https://www.zoomit.ir/", feeds: ["https://www.zoomit.ir/feed/"], priority: 10, defaultCategory: "gadgets", exclude: ["خودرو", "قیمت ماشین", "کوییک", "شاهین", "پژو", "تیگو", "فیدلیتی", "وام", "طلا و سکه"] },
   { id: "digiato", name: "دیجیاتو", language: "fa", homepage: "https://digiato.com/", feeds: ["https://digiato.com/feed"], priority: 10, defaultCategory: "ai", exclude: ["قیمت خودرو", "سایپا", "ایران‌خودرو", "کوییک", "سدان", "شاسی‌بلند"] },
@@ -373,54 +522,8 @@ function classifyCategory(channel, item, catMap, techCats, gamingCats) {
 }
 
 async function translateWithGemini(texts, targetLang = "fa", env, budget = null) {
-  const apiKey = env.GEMINI_API_KEY;
-  if (!apiKey || !texts?.length) return null;
-  if (apiKey.includes("YOUR_") || apiKey.includes("PLACEHOLDER") || apiKey.length < 20) return null;
-
-  try {
-    const model = env.GEMINI_MODEL || "gemini-1.5-flash";
-    const res = await fetchWithTimeout(
-      `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${apiKey}`,
-      {
-        method: "POST",
-        headers: {
-          "Content-Type": "application/json",
-        },
-        body: JSON.stringify({
-          contents: [{
-            role: "user",
-            parts: [{
-              text: `Translate the following texts to natural, fluent ${targetLang === "fa" ? "Persian" : targetLang}. Return ONLY a JSON array of translated strings in the same order. No explanations, no markdown, no extra text.\n\nTexts:\n${texts.map((t, i) => `${i + 1}. ${t}`).join("\n")}`
-            }]
-          }],
-          generationConfig: {
-            temperature: 0.1,
-            maxOutputTokens: 4096,
-            responseMimeType: "application/json",
-          },
-        }),
-      },
-      15000,
-      budget
-    );
-
-    if (!res.ok) {
-      console.warn("Gemini translation failed:", res.status);
-      return null;
-    }
-    const data = await res.json();
-    const content = data.candidates?.[0]?.content?.parts?.[0]?.text?.trim();
-    if (!content) return null;
-
-    const match = content.match(/\[[\s\S]*\]/);
-    if (!match) return null;
-    const parsed = JSON.parse(match[0]);
-    if (!Array.isArray(parsed) || parsed.length !== texts.length) return null;
-    return parsed.map(t => String(t).trim());
-  } catch (e) {
-    console.warn("Gemini translation error:", e);
-    return null;
-  }
+  const provider = new AIProvider(env);
+  return provider.geminiTranslate(texts, targetLang, budget);
 }
 
 async function translateWithGoogle(texts, targetLang = "fa", budget = null) {
@@ -491,21 +594,25 @@ async function translateSingle(text, targetLang, env, budget = null) {
 async function translateBatch(texts, targetLang, env, budget = null) {
   if (!texts?.length) return texts;
   
+  // Priority 1: Google Translate (free, no API key needed)
   const googleResult = await translateWithGoogle(texts, targetLang, budget);
   if (googleResult && googleResult.every(t => t && t.trim())) {
     return googleResult.map(cleanTranslationArtifacts);
   }
   
+  // Priority 2: MyMemory (free, no API key needed)
   const mymemoryResult = await translateWithMyMemory(texts, targetLang, budget);
   if (mymemoryResult && mymemoryResult.every(t => t && t.trim())) {
     return mymemoryResult.map(cleanTranslationArtifacts);
   }
   
+  // Priority 3: Gemini (requires API key)
   const geminiResult = await translateWithGemini(texts, targetLang, env, budget);
   if (geminiResult && geminiResult.every(t => t && t.trim())) {
     return geminiResult.map(cleanTranslationArtifacts);
   }
   
+  // Fallback: translate single with delays
   const results = [];
   for (const text of texts) {
     if (budget && budget.used >= MAX_LIVE_FETCHES) {
@@ -596,7 +703,11 @@ async function handleLiveNews(url, env) {
       }, 200);
     }
 
-    const unique = deduplicate(allItems, 48);
+    // NVIDIA refinement/ranking (optional, graceful fallback if no key)
+    const provider = new AIProvider(env);
+    const refinedItems = await provider.nvidiaRefine(allItems, channel, budget);
+
+    const unique = deduplicate(refinedItems, 48);
     unique.sort((a, b) => b.publishedTs - a.publishedTs);
 
     const topItems = unique.slice(0, channel === "tech" ? 40 : 60);

@@ -7803,7 +7803,320 @@ html[data-theme="dark"] .forge-portal-preset-link .forge-tag-icon { color: #ffb5
   .account-panel { padding: 20px 16px 16px; }
   .account-bookmarks-grid { grid-template-columns: 1fr; }
 }
-
+ 
+/* =========================================================
+   Account Modal — Light Theme (Arctic Frost)
+   ========================================================= */
+html[data-theme="light"] .account-modal-backdrop {
+  background: rgba(17, 24, 28, 0.35);
+  backdrop-filter: blur(12px) saturate(150%);
+  -webkit-backdrop-filter: blur(12px) saturate(150%);
+}
+ 
+html[data-theme="light"] .account-modal-dialog {
+  background:
+    linear-gradient(135deg, rgba(255, 255, 255, 0.98) 0%, rgba(242, 246, 247, 0.96) 100%),
+    radial-gradient(ellipse 80% 60% at 50% 0%, rgba(22, 208, 186, 0.06) 0%, transparent 70%);
+  border: 1px solid rgba(17, 24, 28, 0.14);
+  box-shadow:
+    0 0 0 1px rgba(22, 208, 186, 0.12),
+    0 8px 32px rgba(17, 24, 28, 0.12),
+    0 0 60px rgba(22, 208, 186, 0.05),
+    inset 0 1px 0 rgba(255, 255, 255, 0.95),
+    inset 0 -1px 0 rgba(17, 24, 28, 0.04);
+  backdrop-filter: blur(40px) saturate(200%);
+  -webkit-backdrop-filter: blur(40px) saturate(200%);
+}
+ 
+html[data-theme="light"] .account-modal-dialog::before,
+html[data-theme="light"] .account-modal-dialog::after {
+  border-color: rgba(22, 208, 186, 0.25);
+}
+ 
+html[data-theme="light"] .account-modal-dialog:hover::before,
+html[data-theme="light"] .account-modal-dialog:hover::after {
+  border-color: var(--accent);
+}
+ 
+html[data-theme="light"] .account-modal-close {
+  border: 1px solid rgba(22, 208, 186, 0.18);
+  background: rgba(255, 255, 255, 0.92);
+  color: var(--text-secondary);
+  backdrop-filter: blur(10px);
+}
+ 
+html[data-theme="light"] .account-modal-close:hover {
+  color: var(--accent);
+  border-color: var(--accent);
+  background: rgba(22, 208, 186, 0.1);
+  box-shadow: 0 0 16px rgba(22, 208, 186, 0.25);
+}
+ 
+html[data-theme="light"] .account-tabs {
+  border-bottom-color: rgba(22, 208, 186, 0.08);
+  background: linear-gradient(90deg, transparent, rgba(22, 208, 186, 0.015), transparent);
+}
+ 
+html[data-theme="light"] .account-tab-btn {
+  color: var(--text-muted);
+}
+ 
+html[data-theme="light"] .account-tab-btn:hover {
+  color: var(--text);
+  background: rgba(22, 208, 186, 0.04);
+}
+ 
+html[data-theme="light"] .account-tab-btn.is-active {
+  color: var(--accent);
+}
+ 
+html[data-theme="light"] .account-tab-btn.is-active::after {
+  background: linear-gradient(90deg, var(--accent), #5ff4e1);
+}
+ 
+html[data-theme="light"] .account-panel {
+  border-top: 1px solid var(--border);
+}
+ 
+html[data-theme="light"] .account-field input,
+html[data-theme="light"] .account-field select {
+  background: var(--surface-inset);
+  border-color: var(--border);
+  color: var(--text);
+}
+ 
+html[data-theme="light"] .account-field input::placeholder {
+  color: var(--text-muted);
+}
+ 
+html[data-theme="light"] .account-field input:focus,
+html[data-theme="light"] .account-field select:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px var(--accent-surface);
+  background: var(--surface-solid);
+}
+ 
+html[data-theme="light"] .account-field input[aria-invalid="true"] {
+  border-color: #ff6b6b;
+}
+ 
+html[data-theme="light"] .account-toggle-password {
+  color: var(--text-muted);
+}
+ 
+html[data-theme="light"] .account-toggle-password:hover {
+  color: var(--accent);
+  background: rgba(22, 208, 186, 0.06);
+}
+ 
+html[data-theme="light"] .account-input-prefix .prefix {
+  color: var(--text-muted);
+}
+ 
+html[data-theme="light"] .account-checkbox .checkbox-custom {
+  border-color: var(--border);
+  background: var(--surface-inset);
+}
+ 
+html[data-theme="light"] .account-checkbox input:focus-visible + .checkbox-custom {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px var(--accent-surface);
+}
+ 
+html[data-theme="light"] .account-checkbox input:checked + .checkbox-custom {
+  border-color: var(--accent);
+  background: var(--accent);
+}
+ 
+html[data-theme="light"] .account-forgot-link {
+  color: var(--accent);
+}
+ 
+html[data-theme="light"] .account-password-strength {
+  background: var(--surface-inset);
+  border-color: var(--border);
+}
+ 
+html[data-theme="light"] .strength-bars i {
+  background: var(--border);
+}
+ 
+html[data-theme="light"] .account-submit-btn {
+  --btn-bg: var(--accent);
+  --btn-text: var(--on-accent);
+}
+ 
+html[data-theme="light"] .account-switch-link a {
+  color: var(--accent);
+}
+ 
+html[data-theme="light"] .account-recovery-code {
+  background: linear-gradient(135deg, rgba(22, 208, 186, 0.1), rgba(22, 208, 186, 0.03));
+  border-color: var(--accent-border);
+}
+ 
+html[data-theme="light"] .account-recovery-code strong {
+  color: var(--accent);
+}
+ 
+html[data-theme="light"] .account-recovery-code code {
+  background: var(--bg-deep);
+  border-color: var(--border);
+  color: var(--accent);
+}
+ 
+html[data-theme="light"] .account-forgot-methods {
+  background: var(--surface-inset);
+}
+ 
+html[data-theme="light"] .account-forgot-method {
+  color: var(--text-muted);
+  background: transparent;
+}
+ 
+html[data-theme="light"] .account-forgot-method.is-active {
+  background: var(--accent);
+  color: var(--on-accent);
+  box-shadow: 0 2px 8px rgba(22, 208, 186, 0.25);
+}
+ 
+html[data-theme="light"] .account-dashboard-header {
+  border-bottom-color: var(--border);
+}
+ 
+html[data-theme="light"] .account-user-avatar {
+  background: linear-gradient(135deg, var(--accent-surface), rgba(22, 208, 186, 0.04));
+  border-color: var(--accent-border);
+  color: var(--accent);
+}
+ 
+html[data-theme="light"] .account-dashboard-tabs {
+  background: var(--surface-inset);
+}
+ 
+html[data-theme="light"] .account-dashboard-tab {
+  color: var(--text-muted);
+  background: transparent;
+}
+ 
+html[data-theme="light"] .account-dashboard-tab:hover {
+  color: var(--text);
+  background: rgba(22, 208, 186, 0.05);
+}
+ 
+html[data-theme="light"] .account-dashboard-tab.is-active {
+  background: var(--accent);
+  color: var(--on-accent);
+}
+ 
+html[data-theme="light"] .account-readonly-field .readonly-value {
+  background: var(--surface-inset);
+  border-color: var(--border);
+  color: var(--text-secondary);
+}
+ 
+html[data-theme="light"] .account-empty-state h3 {
+  color: var(--text);
+}
+ 
+html[data-theme="light"] .account-order-item {
+  background: var(--surface-inset);
+  border-color: var(--border);
+}
+ 
+html[data-theme="light"] .account-order-thumb {
+  background: var(--bg-deep);
+}
+ 
+html[data-theme="light"] .account-order-title {
+  color: var(--text);
+}
+ 
+html[data-theme="light"] .account-order-meta {
+  color: var(--text-muted);
+}
+ 
+html[data-theme="light"] .account-bookmark-filter {
+  border-color: var(--border);
+  background: var(--surface-inset);
+  color: var(--text-secondary);
+}
+ 
+html[data-theme="light"] .account-bookmark-filter:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+ 
+html[data-theme="light"] .account-bookmark-filter.is-active {
+  border-color: var(--accent);
+  background: var(--accent-surface);
+  color: var(--accent);
+}
+ 
+html[data-theme="light"] .account-bookmark-card {
+  background: var(--surface-inset);
+  border-color: var(--border);
+}
+ 
+html[data-theme="light"] .account-bookmark-card:hover {
+  border-color: var(--accent-border);
+}
+ 
+html[data-theme="light"] .account-bookmark-thumb {
+  background: var(--bg-deep);
+}
+ 
+html[data-theme="light"] .account-bookmark-title {
+  color: var(--text);
+}
+ 
+html[data-theme="light"] .account-bookmark-meta {
+  color: var(--text-muted);
+}
+ 
+html[data-theme="light"] .account-bookmark-type {
+  background: var(--accent-surface);
+  color: var(--accent);
+}
+ 
+html[data-theme="light"] .account-bookmark-remove {
+  border-color: var(--border);
+  color: var(--text-muted);
+}
+ 
+html[data-theme="light"] .account-bookmark-remove:hover {
+  border-color: #ff4444;
+  color: #ff4444;
+  background: rgba(255, 68, 68, 0.08);
+}
+ 
+html[data-theme="light"] .account-security-section h3 {
+  color: var(--text);
+}
+ 
+html[data-theme="light"] .account-danger-zone {
+  border-top-color: var(--border);
+}
+ 
+html[data-theme="light"] .account-danger-zone h3 {
+  color: #e04a4a;
+}
+ 
+html[data-theme="light"] .btn-danger {
+  --btn-bg: rgba(255, 68, 68, 0.08);
+  --btn-border: rgba(255, 68, 68, 0.2);
+  --btn-text: #e04a4a;
+  --btn-hover-bg: rgba(255, 68, 68, 0.14);
+  --btn-hover-border: #ff6b6b;
+}
+ 
+/* Responsive */
+@media (max-width: 480px) {
+  html[data-theme="light"] .account-modal {
+    background: rgba(17, 24, 28, 0.25);
+  }
+}
+ 
 /* =========================================================
    Account Modal — Cyberpunk Valhalla HUD Liquid Glass (OVERRIDES)
    ========================================================= */
