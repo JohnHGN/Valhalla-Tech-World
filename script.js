@@ -3764,8 +3764,15 @@ async function authFetch(endpoint, options = {}) {
     headers,
     credentials: "include",
   });
-  const data = await res.json().catch(() => ({}));
-  if (!res.ok) throw { status: res.status, ...data };
+  let data = {};
+  const contentType = res.headers.get("content-type") || "";
+  if (contentType.includes("application/json")) {
+    data = await res.json().catch(() => ({}));
+  } else {
+    const text = await res.text().catch(() => "");
+    if (text) data = { message: text.slice(0, 500) };
+  }
+  if (!res.ok) throw { status: res.status, message: data.error || data.message || `HTTP ${res.status}`, ...data };
   return data;
 }
 
