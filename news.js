@@ -347,7 +347,7 @@
     let lastUpdateTime = null;
     let isTabVisible = !document.hidden;
 
-    function updateStatusDisplay(data, isError = false, errorMsg = "") {
+    function updateStatusDisplay(data, isError = false, extraMsg = "") {
       if (!statusEl) return;
       const updatedRel = formatRelativeFa(data?.updatedAt) || "هم‌اکنون";
       const updatedExact = formatExactDateFa(data?.updatedAt) || "";
@@ -358,8 +358,10 @@
       if (updatedExact && updatedExact !== updatedRel) {
         html += `<span class="news-exact-time" title="${escapeHtml(updatedExact)}">${escapeHtml(updatedExact)}</span>`;
       }
-      if (isError && errorMsg) {
-        html += `<span class="news-error-msg" title="${escapeHtml(errorMsg)}">${escapeHtml(errorMsg)}</span>`;
+      if (isError && extraMsg) {
+        html += `<span class="news-error-msg" title="${escapeHtml(extraMsg)}">${escapeHtml(extraMsg)}</span>`;
+      } else if (!isError && extraMsg) {
+        html += `<span class="news-info-msg" title="${escapeHtml(extraMsg)}">${escapeHtml(extraMsg)}</span>`;
       }
       statusEl.innerHTML = html;
     }
@@ -421,8 +423,22 @@
         // Ignore stale response
         if (requestId !== currentRequestId) return;
         if (fresh && Array.isArray(fresh.articles) && fresh.articles.length) {
+          const prevData = channelStore[channel];
+          const isNewData = force && prevData && fresh.updatedAt === prevData.updatedAt;
+          const hasNewTranslations = force && fresh.translation && (fresh.translation.titlesFromCache > 0 || fresh.translation.excerptsFromCache > 0);
+
           render(fresh);
           updateStatusDisplay(fresh);
+
+          if (force && !silent) {
+            if (isNewData && !hasNewTranslations) {
+              updateStatusDisplay(fresh, false, "کش فعلی تازه است / تغییری ثبت نشد");
+            } else if (hasNewTranslations) {
+              updateStatusDisplay(fresh, false, "ترجمه‌های جدید از کش اعمال شد");
+            } else {
+              updateStatusDisplay(fresh, false, "داده‌های تازه دریافت شد");
+            }
+          }
         }
       } catch (err) {
         if (err.name === "AbortError" || requestId !== currentRequestId) return;
@@ -599,7 +615,7 @@
       }
     }
 
-    function updateTelemetryDisplay(data, isError = false, errorMsg = "") {
+    function updateTelemetryDisplay(data, isError = false, extraMsg = "") {
       if (!telemetryStatus) return;
       const updatedExact = formatExactDateFa(data?.updatedAt) || "هم‌اکنون";
       const updatedRel = formatRelativeFa(data?.updatedAt) || "هم‌اکنون";
@@ -607,8 +623,10 @@
       if (updatedRel && updatedRel !== updatedExact) {
         html += `<span class="news-relative-time" title="${escapeHtml(updatedRel)}">${escapeHtml(updatedRel)}</span>`;
       }
-      if (isError && errorMsg) {
-        html += `<span class="news-error-msg" title="${escapeHtml(errorMsg)}">${escapeHtml(errorMsg)}</span>`;
+      if (isError && extraMsg) {
+        html += `<span class="news-error-msg" title="${escapeHtml(extraMsg)}">${escapeHtml(extraMsg)}</span>`;
+      } else if (!isError && extraMsg) {
+        html += `<span class="news-info-msg" title="${escapeHtml(extraMsg)}">${escapeHtml(extraMsg)}</span>`;
       }
       telemetryStatus.innerHTML = html;
     }
@@ -701,8 +719,22 @@
         // Ignore stale response
         if (requestId !== currentRequestId) return;
         if (fresh && Array.isArray(fresh.articles) && fresh.articles.length) {
+          const prevData = channelStore[channel];
+          const isNewData = force && prevData && fresh.updatedAt === prevData.updatedAt;
+          const hasNewTranslations = force && fresh.translation && (fresh.translation.titlesFromCache > 0 || fresh.translation.excerptsFromCache > 0);
+
           render(fresh);
           updateTelemetryDisplay(fresh);
+
+          if (force && !silent) {
+            if (isNewData && !hasNewTranslations) {
+              updateTelemetryDisplay(fresh, false, "کش فعلی تازه است / تغییری ثبت نشد");
+            } else if (hasNewTranslations) {
+              updateTelemetryDisplay(fresh, false, "ترجمه‌های جدید از کش اعمال شد");
+            } else {
+              updateTelemetryDisplay(fresh, false, "داده‌های تازه دریافت شد");
+            }
+          }
         }
       } catch (err) {
         if (err.name === "AbortError" || requestId !== currentRequestId) return;

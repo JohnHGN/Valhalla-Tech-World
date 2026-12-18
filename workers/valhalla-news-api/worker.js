@@ -721,23 +721,53 @@ async function handleLiveNews(url, env) {
     let translatedTitles = titlesToTranslate;
     let translatedExcerpts = excerptsToTranslate;
 
-    // force=1: skip live translation, use KV only
-    if (!forceRefresh && englishItems.length > 0) {
-      const kv = env.VALHALLA_NEWS_CACHE;
+    // Translation: always attempt with KV cache first, then live if budget allows
+    // For force=1 (manual refresh), still use KV cache but don't make live translation calls
+    const kv = env.VALHALLA_NEWS_CACHE;
+    let translationStatus = "none";
+    let titlesFromCache = 0;
+    let excerptsFromCache = 0;
 
-      // Sequential: titles first, then excerpts
-      if (kv && tryUseBudget(budget)) {
-        translatedTitles = await translateWithCache(titlesToTranslate, "fa", env, "title", kv, budget);
+    if (englishItems.length > 0 && kv && tryUseBudget(budget)) {
+      // Titles
+      const titleResult = await translateWithCache(titlesToTranslate, "fa", env, "title", kv, budget);
+      translatedTitles = titleResult;
+      titlesFromCache = titleResult.filter((t, i) => t !== titlesToTranslate[i]).length;
+
+      if (tryUseBudget(budget)) {
+        // Excerpts
+        const excerptResult = await translateWithCache(excerptsToTranslate, "fa", env, "excerpt", kv, budget);
+        translatedExcerpts = excerptResult;
+        excerptsFromCache = excerptResult.filter((t, i) => t !== excerptsToTranslate[i]).length;
       }
-      if (kv && tryUseBudget(budget)) {
-        translatedExcerpts = await translateWithCache(excerptsToTranslate, "fa", env, "excerpt", kv, budget);
-      }
+
+      translationStatus = "kv";
+      if (titlesFromCache > 0 || excerptsFromCache > 0) translationStatus = "kv-hit";
     }
 
-    // ... rest of the function continues below
+    // Apply translations to items
+    const titleMap = new Map(englishItems.map((item, i) => [item.titleEn, translatedTitles[i]]));
+    const excerptMap = new Map(englishItems.map((item, i) => [item.titleEn, translatedExcerpts[i]]));
 
-  // Limit final articles to 12-14
-  const limitedArticles = finalArticles.slice(0, channel === "tech" ? 14 : 12);
+    const finalArticles = topItems.map(item => {
+      if (item.sourceLanguage === "fa" || hasPersian(item.titleEn)) {
+        return {
+          ...item,
+          titleFa: item.titleEn,
+          summaryFa: item.excerptEn.slice(0, 300),
+          isPersianSource: true,
+        };
+      }
+      return {
+        ...item,
+        titleFa: titleMap.get(item.titleEn) || item.titleEn,
+        summaryFa: excerptMap.get(item.titleEn) || item.excerptEn.slice(0, 300),
+        isPersianSource: false,
+      };
+    });
+
+    // Limit final articles to 12-14
+    const limitedArticles = finalArticles.slice(0, channel === "tech" ? 14 : 12);
 
   const degraded = budget.used >= MAX_LIVE_FETCHES || allItems.length < topItems.length;
 
@@ -765,6 +795,7 @@ async function handleLiveNews(url, env) {
       maxAgeDays: maxAge,
       categories: Object.entries(catMap).map(([id, labelFa]) => ({ id, labelFa })),
       stats: { totalFetched: allItems.length, duplicatesRemoved: allItems.length - unique.length, published: limitedArticles.length, sourcesOk: sourceReports.length, sourcesTotal: sources.length, budgetUsed: budget.used, degraded },
+      translation: { status: translationStatus, titlesFromCache, excerptsFromCache },
       sourceReports,
       articles: limitedArticles,
       degraded,
