@@ -396,7 +396,11 @@ export default {
         const otpHash = await hashPassword(otp);
         await kv.put(`otp:${user.id}`, JSON.stringify({ hash: otpHash.hash, salt: otpHash.salt, createdAt: Date.now() }), { expirationTtl: OTP_TTL_SECONDS + 60 });
 
-        await sendEmail(env, user.email, "کد تأیید بازیابی رمز عبور - Valhalla", otpEmailTemplate(otp));
+        const emailResult = await sendEmail(env, user.email, "کد تأیید بازیابی رمز عبور - Valhalla", otpEmailTemplate(otp));
+        if (!emailResult.success) {
+          console.error("Failed to send OTP email:", emailResult.reason || emailResult.data);
+          return jsonResponse({ error: "ارسال ایمیل ناموفق بود. لطفاً بعداً تلاش کنید یا از روش کد بازیابی استفاده کنید.", details: emailResult.reason }, 500, { origin });
+        }
 
         return jsonResponse({ success: true, message: "کد تأیید به ایمیل ارسال شد" }, 200, { origin });
       } else if (method === "recovery") {
