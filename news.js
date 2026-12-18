@@ -404,39 +404,6 @@
       renderSourceStrip(stripEl, data.sourceReports);
     }
 
-      if (catsContainer && Array.isArray(data.categories)) {
-        catsContainer.innerHTML = data.categories
-          .map((cat) => {
-            const isActive = cat.id === activeCat;
-            return `
-              <button
-                type="button"
-                class="news-pill${isActive ? " is-active" : ""}"
-                data-cat="${escapeHtml(cat.id)}"
-                aria-pressed="${isActive}"
-              >
-                <span>${escapeHtml(cat.labelFa)}</span>
-              </button>`;
-          })
-          .join("");
-      }
-
-      const pool = (data.articles || []).filter((a) => activeCat === "all" || a.category === activeCat);
-      const visible = pool.slice(0, 5);
-
-      if (gridEl) {
-        if (!visible.length) {
-          gridEl.innerHTML = `<div class="news-empty-state">هنوز خبری در این دسته‌بندی ثبت نشده است. لطفاً دکمهٔ بروزرسانی زنده را بزنید یا دسته‌بندی دیگری را انتخاب کنید.</div>`;
-        } else {
-          gridEl.innerHTML = visible
-            .map((art, idx) => buildCardHtml(art, idx, { isFeatured: idx < 2, standalone: false }))
-            .join("");
-        }
-      }
-
-      renderSourceStrip(stripEl, data.sourceReports);
-    }
-
     async function loadAndRender(force = false, requestId, silent = false) {
       // Abort previous in-flight request
       if (currentAbortController) {
