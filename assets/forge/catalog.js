@@ -1,6 +1,6 @@
 window.__VALHALLA_FORGE_PRICES__ = {
-  "updatedAt": "2026-12-17T23:20:43.551909+00:00",
-  "usdToToman": 293811,
+  "updatedAt": "2026-12-18T03:23:15.413493+00:00",
+  "usdToToman": 293755,
   "totalItems": 197,
   "liveAverageItems": 118,
   "fxEstimateItems": 79,
@@ -23,10 +23,10 @@ window.__VALHALLA_FORGE_PRICES__ = {
       "id": "cpu_14600k",
       "query": "Core i5 14600K",
       "usdPrice": 259,
-      "price": 60.5,
+      "price": 60.6,
       "minPrice": 55.0,
       "maxPrice": 185.0,
-      "sampleCount": 69,
+      "sampleCount": 70,
       "sourceMode": "live_avg",
       "storesPreview": [
         "رهاورد تک",
@@ -41,13 +41,18 @@ window.__VALHALLA_FORGE_PRICES__ = {
       "id": "cpu_7800x3d",
       "query": "Ryzen 7 7800X3D",
       "usdPrice": 419,
-      "price": 79.8,
-      "minPrice": 79.8,
-      "maxPrice": 79.8,
-      "sampleCount": 1,
+      "price": 80.4,
+      "minPrice": 77.9,
+      "maxPrice": 95.8,
+      "sampleCount": 34,
       "sourceMode": "live_avg",
       "storesPreview": [
-        "فناوری ومینو"
+        "آیرا شاپ",
+        "ویکو گیم",
+        "کامپیوتر کوثر",
+        "حراج کامپیوتر",
+        "اگزو گیم",
+        "ماهسوتک"
       ]
     },
     "cpu_9800x3d": {
@@ -111,9 +116,9 @@ window.__VALHALLA_FORGE_PRICES__ = {
       "storesPreview": [
         "آیرا شاپ",
         "سامان پیسی",
-        "لپ مال",
         "فیض کامپیوتر",
         "باب دل",
+        "لپ مال",
         "معدن کامپیوتر"
       ]
     },
@@ -145,7 +150,7 @@ window.__VALHALLA_FORGE_PRICES__ = {
       "sampleCount": 12,
       "sourceMode": "live_avg",
       "storesPreview": [
-        "توس آراکس",
+        "اگزو گیم",
         "مرکز کامپیوتر آرکانوم",
         "ماهسوتک",
         "لودینگ پی سی",
@@ -190,8 +195,8 @@ window.__VALHALLA_FORGE_PRICES__ = {
       "sampleCount": 4,
       "sourceMode": "live_avg",
       "storesPreview": [
-        "گسترش سیستم ایران",
         "مای تیسفون",
+        "گسترش سیستم ایران",
         "سامان پیسی",
         "کامپیوتر کوثر"
       ]
@@ -200,9 +205,9 @@ window.__VALHALLA_FORGE_PRICES__ = {
       "id": "gpu_4060ti",
       "query": "RTX 4060 Ti",
       "usdPrice": 449,
-      "price": 182.1,
-      "minPrice": 171.2,
-      "maxPrice": 196.7,
+      "price": 182.0,
+      "minPrice": 171.1,
+      "maxPrice": 196.6,
       "sampleCount": 0,
       "sourceMode": "fx_est",
       "storesPreview": []
@@ -224,9 +229,9 @@ window.__VALHALLA_FORGE_PRICES__ = {
       "id": "gpu_4070s_msi",
       "query": "RTX 4070 Super",
       "usdPrice": 629,
-      "price": 286.5,
-      "minPrice": 269.3,
-      "maxPrice": 309.4,
+      "price": 286.4,
+      "minPrice": 269.2,
+      "maxPrice": 309.3,
       "sampleCount": 0,
       "sourceMode": "fx_est",
       "storesPreview": []
@@ -261,9 +266,9 @@ window.__VALHALLA_FORGE_PRICES__ = {
       "id": "gpu_4080s_rog",
       "query": "RTX 4080 Super ROG",
       "usdPrice": 1099,
-      "price": 532.8,
-      "minPrice": 500.8,
-      "maxPrice": 575.4,
+      "price": 532.7,
+      "minPrice": 500.7,
+      "maxPrice": 575.3,
       "sampleCount": 0,
       "sourceMode": "fx_est",
       "storesPreview": []
@@ -311,9 +316,9 @@ window.__VALHALLA_FORGE_PRICES__ = {
       "id": "gpu_5090_rog",
       "query": "RTX 5090",
       "usdPrice": 2499,
-      "price": 1431.8,
-      "minPrice": 1345.9,
-      "maxPrice": 1546.3,
+      "price": 1431.5,
+      "minPrice": 1345.6,
+      "maxPrice": 1546.0,
       "sampleCount": 0,
       "sourceMode": "fx_est",
       "storesPreview": []
@@ -344,9 +349,9 @@ window.__VALHALLA_FORGE_PRICES__ = {
       "id": "ram_64_corsair",
       "query": "Corsair Dominator 64GB DDR5",
       "usdPrice": 279,
-      "price": 98.4,
-      "minPrice": 92.5,
-      "maxPrice": 106.3,
+      "price": 98.3,
+      "minPrice": 92.4,
+      "maxPrice": 106.2,
       "sampleCount": 0,
       "sourceMode": "fx_est",
       "storesPreview": []
@@ -374,12 +379,12 @@ window.__VALHALLA_FORGE_PRICES__ = {
       "sampleCount": 38,
       "sourceMode": "live_avg",
       "storesPreview": [
-        "سحر رایانه",
+        "ویونا آی تی",
+        "کالا آمد",
         "سامانه پرداز",
+        "سحر رایانه",
         "ویکو گیم",
-        "انتخاب سیستم",
-        "ماهسوتک",
-        "ویونا آی تی"
+        "انتخاب سیستم"
       ]
     },
     "ssd_2tb": {
@@ -410,7 +415,7 @@ window.__VALHALLA_FORGE_PRICES__ = {
       "sampleCount": 12,
       "sourceMode": "live_avg",
       "storesPreview": [
-        "اگزو گیم",
+        "اسنپ شاپ",
         "سحر رایانه",
         "ماهسوتک",
         "کالا آمد",
@@ -495,15 +500,15 @@ window.__VALHALLA_FORGE_PRICES__ = {
       "id": "cool_aio_360_rog",
       "query": "ROG Ryujin III 360",
       "usdPrice": 349,
-      "price": 92.7,
+      "price": 93.0,
       "minPrice": 88.0,
       "maxPrice": 112.8,
-      "sampleCount": 30,
+      "sampleCount": 31,
       "sourceMode": "live_avg",
       "storesPreview": [
         "اگزو گیم",
-        "پی اس پرو",
         "رهام پی سی کامپیوتر",
+        "پی اس پرو",
         "آینده آی تی",
         "ویکو گیم",
         "لودینگ پی سی"
@@ -539,10 +544,10 @@ window.__VALHALLA_FORGE_PRICES__ = {
       "id": "psu_850",
       "query": "MSI A850G",
       "usdPrice": 149,
-      "price": 30.4,
+      "price": 30.3,
       "minPrice": 28.5,
       "maxPrice": 38.0,
-      "sampleCount": 20,
+      "sampleCount": 19,
       "sourceMode": "live_avg",
       "storesPreview": [
         "توس آراکس",
@@ -570,16 +575,16 @@ window.__VALHALLA_FORGE_PRICES__ = {
       "id": "psu_1200",
       "query": "ROG Thor 1200W",
       "usdPrice": 349,
-      "price": 108.8,
+      "price": 109.4,
       "minPrice": 103.0,
       "maxPrice": 121.0,
       "sampleCount": 21,
       "sourceMode": "live_avg",
       "storesPreview": [
         "اگزو گیم",
-        "معدن کامپیوتر",
-        "گلکسی پیکسل",
         "آیرا شاپ",
+        "گلکسی پیکسل",
+        "معدن کامپیوتر",
         "سله شاپ",
         "گیک ها"
       ]
@@ -664,17 +669,17 @@ window.__VALHALLA_FORGE_PRICES__ = {
       "id": "mon_rog_27ips",
       "query": "ROG Strix XG27ACS",
       "usdPrice": 289,
-      "price": 120.2,
-      "minPrice": 118.9,
+      "price": 120.0,
+      "minPrice": 117.8,
       "maxPrice": 127.4,
       "sampleCount": 8,
       "sourceMode": "live_avg",
       "storesPreview": [
         "اگزو گیم",
+        "ویکو گیم",
         "توس آراکس",
         "سامان پیسی",
         "دیار آی تی",
-        "ویکو گیم",
         "داستل"
       ]
     },
@@ -682,9 +687,9 @@ window.__VALHALLA_FORGE_PRICES__ = {
       "id": "mon_rog_360",
       "query": "ROG Swift PG27AQN",
       "usdPrice": 799,
-      "price": 291.1,
-      "minPrice": 273.6,
-      "maxPrice": 314.4,
+      "price": 291.0,
+      "minPrice": 273.5,
+      "maxPrice": 314.3,
       "sampleCount": 0,
       "sourceMode": "fx_est",
       "storesPreview": []
@@ -717,9 +722,9 @@ window.__VALHALLA_FORGE_PRICES__ = {
       "id": "mon_sam_g8",
       "query": "Odyssey OLED G8 32",
       "usdPrice": 1149,
-      "price": 418.6,
-      "minPrice": 393.5,
-      "maxPrice": 452.1,
+      "price": 418.5,
+      "minPrice": 393.4,
+      "maxPrice": 452.0,
       "sampleCount": 0,
       "sourceMode": "fx_est",
       "storesPreview": []
@@ -781,33 +786,33 @@ window.__VALHALLA_FORGE_PRICES__ = {
       "id": "kb_rog_azoth",
       "query": "ASUS ROG Azoth",
       "usdPrice": 239,
-      "price": 67.1,
+      "price": 66.5,
       "minPrice": 60.5,
       "maxPrice": 70.8,
-      "sampleCount": 9,
+      "sampleCount": 8,
       "sourceMode": "live_avg",
       "storesPreview": [
-        "پی سی مانستر",
+        "توس آراکس",
         "عرفان رایانه",
         "جانبی استار دیجیتال",
         "مهرگان آی تی",
         "ماهسوتک",
-        "ای بای"
+        "پی سی مانستر"
       ]
     },
     "kb_rog_scope": {
       "id": "kb_rog_scope",
       "query": "ROG Strix Scope II 96",
       "usdPrice": 179,
-      "price": 44.9,
+      "price": 45.1,
       "minPrice": 33.0,
       "maxPrice": 74.2,
       "sampleCount": 5,
       "sourceMode": "live_avg",
       "storesPreview": [
-        "پی سی مانستر",
         "توس آراکس",
         "ماهسوتک",
+        "پی سی مانستر",
         "الفا مارک",
         "عرفان رایانه"
       ]
@@ -829,13 +834,13 @@ window.__VALHALLA_FORGE_PRICES__ = {
       "id": "kb_razer_hunts",
       "query": "Huntsman V3 Pro TKL",
       "usdPrice": 219,
-      "price": 57.2,
-      "minPrice": 57.2,
-      "maxPrice": 57.2,
+      "price": 89.0,
+      "minPrice": 89.0,
+      "maxPrice": 89.0,
       "sampleCount": 1,
       "sourceMode": "live_avg",
       "storesPreview": [
-        "ماکرو کالا"
+        "اگزو گیم"
       ]
     },
     "kb_cor_k70": {
@@ -894,17 +899,16 @@ window.__VALHALLA_FORGE_PRICES__ = {
       "query": "ROG Harpe Ace",
       "usdPrice": 129,
       "price": 31.4,
-      "minPrice": 28.0,
+      "minPrice": 31.4,
       "maxPrice": 32.5,
-      "sampleCount": 7,
+      "sampleCount": 5,
       "sourceMode": "live_avg",
       "storesPreview": [
         "توس آراکس",
-        "تک سیستم",
-        "گلکسی پیکسل",
-        "ای بای",
+        "مهرگان آی تی",
         "لودینگ پی سی",
-        "مهرگان آی تی"
+        "گلکسی پیکسل",
+        "سله شاپ"
       ]
     },
     "ms_logi_gpx2": {
@@ -929,12 +933,13 @@ window.__VALHALLA_FORGE_PRICES__ = {
       "id": "ms_logi_g502",
       "query": "Logitech G502 X Plus",
       "usdPrice": 139,
-      "price": 39.0,
-      "minPrice": 39.0,
+      "price": 38.7,
+      "minPrice": 38.3,
       "maxPrice": 39.0,
-      "sampleCount": 1,
+      "sampleCount": 2,
       "sourceMode": "live_avg",
       "storesPreview": [
+        "پارادایس ارتباط",
         "ایران لاجیتک"
       ]
     },
@@ -942,22 +947,27 @@ window.__VALHALLA_FORGE_PRICES__ = {
       "id": "ms_razer_vv3",
       "query": "Razer Viper V3 Pro",
       "usdPrice": 159,
-      "price": 39.0,
-      "minPrice": 39.0,
-      "maxPrice": 39.0,
-      "sampleCount": 1,
+      "price": 45.0,
+      "minPrice": 36.5,
+      "maxPrice": 85.4,
+      "sampleCount": 35,
       "sourceMode": "live_avg",
       "storesPreview": [
-        "آرس سیستم"
+        "مای ریزر",
+        "فیض کامپیوتر",
+        "دیجی استورم",
+        "آرس سیستم",
+        "اورگیم",
+        "پی سی مانستر"
       ]
     },
     "ms_cor_m75": {
       "id": "ms_cor_m75",
       "query": "Corsair M75 AIR",
       "usdPrice": 119,
-      "price": 43.4,
-      "minPrice": 40.8,
-      "maxPrice": 46.9,
+      "price": 43.3,
+      "minPrice": 40.7,
+      "maxPrice": 46.8,
       "sampleCount": 0,
       "sourceMode": "fx_est",
       "storesPreview": []
@@ -977,52 +987,65 @@ window.__VALHALLA_FORGE_PRICES__ = {
       "id": "hs_rog_delta",
       "query": "ROG Delta II",
       "usdPrice": 199,
-      "price": 68.3,
-      "minPrice": 68.3,
-      "maxPrice": 68.3,
-      "sampleCount": 1,
+      "price": 63.0,
+      "minPrice": 62.3,
+      "maxPrice": 67.0,
+      "sampleCount": 6,
       "sourceMode": "live_avg",
       "storesPreview": [
-        "تکنولایف"
+        "توس آراکس",
+        "ماهسوتک",
+        "لودینگ پی سی",
+        "پی سی مانستر",
+        "دراگون شاپ",
+        "معدن کامپیوتر"
       ]
     },
     "hs_logi_prox2": {
       "id": "hs_logi_prox2",
       "query": "Logitech G PRO X 2 LIGHTSPEED",
       "usdPrice": 229,
-      "price": 78.5,
-      "minPrice": 78.5,
-      "maxPrice": 78.5,
+      "price": 78.6,
+      "minPrice": 78.6,
+      "maxPrice": 78.6,
       "sampleCount": 1,
       "sourceMode": "live_avg",
       "storesPreview": [
-        "اگزوگیم"
+        "بارافا"
       ]
     },
     "hs_razer_bsv2": {
       "id": "hs_razer_bsv2",
       "query": "Razer BlackShark V2 Pro",
       "usdPrice": 189,
-      "price": 46.0,
-      "minPrice": 46.0,
-      "maxPrice": 46.0,
-      "sampleCount": 1,
+      "price": 63.5,
+      "minPrice": 58.5,
+      "maxPrice": 68.5,
+      "sampleCount": 4,
       "sourceMode": "live_avg",
       "storesPreview": [
-        "آرس سیستم"
+        "دراگون شاپ",
+        "گیم آن",
+        "پی اس پرو",
+        "دانیال استور"
       ]
     },
     "hs_ss_nova": {
       "id": "hs_ss_nova",
       "query": "Arctis Nova Pro Wireless",
       "usdPrice": 319,
-      "price": 105.0,
-      "minPrice": 105.0,
-      "maxPrice": 105.0,
-      "sampleCount": 1,
+      "price": 108.4,
+      "minPrice": 99.0,
+      "maxPrice": 133.1,
+      "sampleCount": 7,
       "sourceMode": "live_avg",
       "storesPreview": [
-        "آرس سیستم"
+        "دراگون شاپ",
+        "آرس سیستم",
+        "دیجی استورم",
+        "اورگیم",
+        "هلو گیمز",
+        "تک سیرو"
       ]
     },
     "hs_cor_virt": {
@@ -1508,9 +1531,9 @@ window.__VALHALLA_FORGE_PRICES__ = {
       "id": "gpu_3060_12",
       "query": "RTX 3060 12GB",
       "usdPrice": 220,
-      "price": 80.2,
-      "minPrice": 75.4,
-      "maxPrice": 86.6,
+      "price": 80.1,
+      "minPrice": 75.3,
+      "maxPrice": 86.5,
       "sampleCount": 0,
       "sourceMode": "fx_est",
       "storesPreview": []
@@ -1563,9 +1586,9 @@ window.__VALHALLA_FORGE_PRICES__ = {
       "id": "gpu_rx9070xt",
       "query": "RX 9070 XT",
       "usdPrice": 766,
-      "price": 279.1,
-      "minPrice": 262.4,
-      "maxPrice": 301.4,
+      "price": 279.0,
+      "minPrice": 262.3,
+      "maxPrice": 301.3,
       "sampleCount": 0,
       "sourceMode": "fx_est",
       "storesPreview": []
@@ -1574,9 +1597,9 @@ window.__VALHALLA_FORGE_PRICES__ = {
       "id": "gpu_rx7900xtx",
       "query": "RX 7900 XTX 24GB",
       "usdPrice": 901,
-      "price": 328.3,
-      "minPrice": 308.6,
-      "maxPrice": 354.6,
+      "price": 328.2,
+      "minPrice": 308.5,
+      "maxPrice": 354.5,
       "sampleCount": 0,
       "sourceMode": "fx_est",
       "storesPreview": []
@@ -1585,9 +1608,9 @@ window.__VALHALLA_FORGE_PRICES__ = {
       "id": "gpu_5080_aorus",
       "query": "AORUS RTX 5080",
       "usdPrice": 2003,
-      "price": 729.7,
-      "minPrice": 685.9,
-      "maxPrice": 788.1,
+      "price": 729.6,
+      "minPrice": 685.8,
+      "maxPrice": 788.0,
       "sampleCount": 0,
       "sourceMode": "fx_est",
       "storesPreview": []
@@ -1596,9 +1619,9 @@ window.__VALHALLA_FORGE_PRICES__ = {
       "id": "gpu_5090_msi",
       "query": "MSI RTX 5090 SUPRIM",
       "usdPrice": 3790,
-      "price": 1380.8,
-      "minPrice": 1298.0,
-      "maxPrice": 1491.3,
+      "price": 1380.5,
+      "minPrice": 1297.7,
+      "maxPrice": 1490.9,
       "sampleCount": 0,
       "sourceMode": "fx_est",
       "storesPreview": []
@@ -1786,9 +1809,9 @@ window.__VALHALLA_FORGE_PRICES__ = {
       "id": "ssd_gen5_mp700_4tb",
       "query": "Corsair MP700 4TB",
       "usdPrice": 578,
-      "price": 210.6,
-      "minPrice": 198.0,
-      "maxPrice": 227.4,
+      "price": 210.5,
+      "minPrice": 197.9,
+      "maxPrice": 227.3,
       "sampleCount": 0,
       "sourceMode": "fx_est",
       "storesPreview": []
@@ -1885,9 +1908,9 @@ window.__VALHALLA_FORGE_PRICES__ = {
       "id": "ssd_sata_mx_4tb",
       "query": "Crucial MX500 4TB",
       "usdPrice": 301,
-      "price": 109.7,
-      "minPrice": 103.1,
-      "maxPrice": 118.5,
+      "price": 109.6,
+      "minPrice": 103.0,
+      "maxPrice": 118.4,
       "sampleCount": 0,
       "sourceMode": "fx_est",
       "storesPreview": []
@@ -1951,9 +1974,9 @@ window.__VALHALLA_FORGE_PRICES__ = {
       "id": "ext_sandisk_4tb",
       "query": "SanDisk Extreme PRO 4TB",
       "usdPrice": 371,
-      "price": 135.2,
-      "minPrice": 127.1,
-      "maxPrice": 146.0,
+      "price": 135.1,
+      "minPrice": 127.0,
+      "maxPrice": 145.9,
       "sampleCount": 0,
       "sourceMode": "fx_est",
       "storesPreview": []
@@ -2270,9 +2293,9 @@ window.__VALHALLA_FORGE_PRICES__ = {
       "id": "mon_sam_g9_49",
       "query": "Samsung Odyssey OLED G9",
       "usdPrice": 1250,
-      "price": 455.4,
-      "minPrice": 428.1,
-      "maxPrice": 491.8,
+      "price": 455.3,
+      "minPrice": 428.0,
+      "maxPrice": 491.7,
       "sampleCount": 0,
       "sourceMode": "fx_est",
       "storesPreview": []
@@ -2303,9 +2326,9 @@ window.__VALHALLA_FORGE_PRICES__ = {
       "id": "mon_giga_fo32u2",
       "query": "AORUS FO32U2P",
       "usdPrice": 1169,
-      "price": 425.9,
+      "price": 425.8,
       "minPrice": 400.3,
-      "maxPrice": 460.0,
+      "maxPrice": 459.9,
       "sampleCount": 0,
       "sourceMode": "fx_est",
       "storesPreview": []
@@ -2339,9 +2362,9 @@ window.__VALHALLA_FORGE_PRICES__ = {
       "id": "kb_wooting_80he",
       "query": "Wooting 80HE",
       "usdPrice": 231,
-      "price": 84.2,
+      "price": 84.1,
       "minPrice": 79.1,
-      "maxPrice": 90.9,
+      "maxPrice": 90.8,
       "sampleCount": 0,
       "sourceMode": "fx_est",
       "storesPreview": []
@@ -2390,9 +2413,9 @@ window.__VALHALLA_FORGE_PRICES__ = {
       "id": "kb_akko_5075",
       "query": "Akko 5075B",
       "usdPrice": 91,
-      "price": 33.2,
-      "minPrice": 31.2,
-      "maxPrice": 35.9,
+      "price": 33.1,
+      "minPrice": 31.1,
+      "maxPrice": 35.7,
       "sampleCount": 0,
       "sourceMode": "fx_est",
       "storesPreview": []
