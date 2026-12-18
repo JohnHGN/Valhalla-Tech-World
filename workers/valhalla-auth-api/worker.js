@@ -233,7 +233,9 @@ export default {
 
       const url = new URL(request.url);
       const kv = await getKV(env);
+      if (!kv) return jsonResponse({ error: "Service unavailable: KV binding missing" }, 503, { origin });
       const jwtSecret = await getSecret(env, "AUTH_JWT_SECRET");
+      if (!jwtSecret) return jsonResponse({ error: "Service unavailable: JWT secret not configured" }, 503, { origin });
       const clientIP = request.headers.get("CF-Connecting-IP") || "unknown";
 
       // Health check
@@ -278,41 +280,46 @@ export default {
         const existing = await kv.get(`user:email:${email.toLowerCase()}`, { type: "json" });
         if (existing) return jsonResponse({ error: "این ایمیل قبلاً ثبت شده است" }, 409, { origin });
 
-        const userId = crypto.randomUUID();
-        const { salt, hash } = await hashPassword(password);
-        const recoveryCode = generateRecoveryCode();
-        const { salt: recSalt, hash: recHash } = await hashRecoveryCode(recoveryCode);
+        try {
+          const userId = crypto.randomUUID();
+          const { salt, hash } = await hashPassword(password);
+          const recoveryCode = generateRecoveryCode();
+          const { salt: recSalt, hash: recHash } = await hashRecoveryCode(recoveryCode);
 
-        const now = new Date().toISOString();
-        const user = {
-          id: userId,
-          displayName: displayName.trim(),
-          email: email.toLowerCase(),
-          telegramId: telegramId?.trim() || null,
-          passwordSalt: salt,
-          passwordHash: hash,
-          recoverySalt: recSalt,
-          recoveryHash: recHash,
-          createdAt: now,
-          lastLogin: now,
-          emailVerified: false,
-        };
+          const now = new Date().toISOString();
+          const user = {
+            id: userId,
+            displayName: displayName.trim(),
+            email: email.toLowerCase(),
+            telegramId: telegramId?.trim() || null,
+            passwordSalt: salt,
+            passwordHash: hash,
+            recoverySalt: recSalt,
+            recoveryHash: recHash,
+            createdAt: now,
+            lastLogin: now,
+            emailVerified: false,
+          };
 
-      await Promise.all([
-        kv.put(`user:${userId}`, JSON.stringify(user)),
-        kv.put(`user:email:${email.toLowerCase()}`, JSON.stringify({ id: userId })),
-      ]);
+          await Promise.all([
+            kv.put(`user:${userId}`, JSON.stringify(user)),
+            kv.put(`user:email:${email.toLowerCase()}`, JSON.stringify({ id: userId })),
+          ]);
 
-      const token = await signJWT({ sub: userId, iat: Math.floor(Date.now() / 1000), exp: Math.floor(Date.now() / 1000) + SESSION_TTL_SECONDS }, jwtSecret);
-      const headers = { origin };
-      setSessionCookie(headers, token);
+          const token = await signJWT({ sub: userId, iat: Math.floor(Date.now() / 1000), exp: Math.floor(Date.now() / 1000) + SESSION_TTL_SECONDS }, jwtSecret);
+          const headers = { origin };
+          setSessionCookie(headers, token);
 
-      await clearRateLimit(kv, rateKey);
+          await clearRateLimit(kv, rateKey);
 
-      return jsonResponse({
-        user: { id: userId, displayName: user.displayName, email: user.email, telegramId: user.telegramId, createdAt: user.createdAt, lastLogin: user.lastLogin },
-        recoveryCode,
-      }, 200, headers);
+          return jsonResponse({
+            user: { id: userId, displayName: user.displayName, email: user.email, telegramId: user.telegramId, createdAt: user.createdAt, lastLogin: user.lastLogin },
+            recoveryCode,
+          }, 200, headers);
+        } catch (e) {
+          console.error("Register error:", e);
+          return jsonResponse({ error: "خطای سرور در ایجاد حساب. لطفاً بعداً تلاش کنید." }, 500, { origin });
+        }
     }
 
     /* ---------- Login ---------- */

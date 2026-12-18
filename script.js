@@ -3777,7 +3777,7 @@ async function authFetch(endpoint, options = {}) {
 }
 
 function setFieldError(form, fieldName, message) {
-  const errorEl = form.querySelector(`#${fieldName}-error`);
+  const errorEl = form.querySelector(`#${fieldName}-error`) || form.querySelector(`#register-${fieldName}-error`) || form.querySelector(`#login-${fieldName}-error`) || form.querySelector(`#forgot-${fieldName}-error`) || form.querySelector(`#otp-${fieldName}-error`);
   const input = form.querySelector(`[name="${fieldName}"]`);
   if (errorEl) errorEl.textContent = message || "";
   if (input && message) input.setAttribute("aria-invalid", "true"); else if (input) input.removeAttribute("aria-invalid");
