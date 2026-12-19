@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-18T21:37:23.117718+00:00",
+  "updatedAt": "2026-12-19T01:00:54.683677+00:00",
   "disclaimerFa": "مجموعهٔ والهالا هیچ‌گونه مسئولیتی در قبال محصولات، نوسانات قیمت، موجودی و شرایط فروشندگان موجود در بازار ندارد و این بخش تنها برای راحتی، شفافیت نرخ ارز و مقایسهٔ سریع‌تر شما فراهم شده است.",
   "fx": {
-    "usdToToman": 291512,
-    "aedToToman": 79377,
+    "usdToToman": 291400,
+    "aedToToman": 79346,
     "usdToAed": 3.6725,
     "noteFa": "نرخ زنده بازار تتر/دلار + نرخ جهانی درهم"
   },
   "liveRetailMatches": 40,
-  "totalDirectSellers": 586,
+  "totalDirectSellers": 588,
   "categories": [
     {
       "id": "all",
@@ -141,7 +141,7 @@
           "360W · کانکتور 16-Pin"
         ]
       ],
-      "syncedUsdRate": 291512,
+      "syncedUsdRate": 291400,
       "minPriceToman": 629000000,
       "maxPriceToman": 1139000000,
       "usdPrice": 1199,
@@ -287,11 +287,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-06-22",
-          "toman": 685900000,
-          "usd": 1151.08
-        },
         {
           "date": "2026-06-23",
           "toman": 686200000,
@@ -1186,6 +1181,11 @@
           "date": "2026-12-18",
           "toman": 629000000,
           "usd": 1199
+        },
+        {
+          "date": "2026-12-19",
+          "toman": 629000000,
+          "usd": 1199
         }
       ]
     },
@@ -1217,7 +1217,7 @@
           "750W ATX 3.1"
         ]
       ],
-      "syncedUsdRate": 291512,
+      "syncedUsdRate": 291400,
       "minPriceToman": 327000000,
       "maxPriceToman": 718500000,
       "usdPrice": 849,
@@ -1225,9 +1225,9 @@
       "bestBuyUrl": "https://loadingpc.com/product/%da%a9%d8%a7%d8%b1%d8%aa-%da%af%d8%b1%d8%a7%d9%81%db%8c%da%a9-%d8%a7%db%8c%d8%b3%d9%88%d8%b3-%d9%85%d8%af%d9%84-geforce-dual-rtx-5070-12gb-gddr7-oc-edition/",
       "bestStoreName": "لودینگ پی‌سی",
       "torobUrl": "https://torob.com/search/?query=RTX%205070%20Ti%2016GB",
-      "torobMinPriceToman": 327000000,
-      "torobMaxPriceToman": 718500000,
-      "torobSellerCount": 37,
+      "torobMinPriceToman": 749900000,
+      "torobMaxPriceToman": 630000000,
+      "torobSellerCount": 18,
       "stores": [
         {
           "storeName": "لودینگ پی‌سی",
@@ -1510,11 +1510,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-06-22",
-          "toman": 335600000,
-          "usd": 822.73
-        },
         {
           "date": "2026-06-23",
           "toman": 335800000,
@@ -2409,6 +2404,11 @@
           "date": "2026-12-18",
           "toman": 327000000,
           "usd": 849
+        },
+        {
+          "date": "2026-12-19",
+          "toman": 327000000,
+          "usd": 849
         }
       ]
     },
@@ -2440,7 +2440,7 @@
           "AM5 · DDR5"
         ]
       ],
-      "syncedUsdRate": 291512,
+      "syncedUsdRate": 291400,
       "minPriceToman": 104500000,
       "maxPriceToman": 245432000,
       "usdPrice": 479,
@@ -2448,9 +2448,9 @@
       "bestBuyUrl": "https://rinokala.com/amd-ryzen-7-9800x3d-tray-desktop-processor-without-cooler-100-000001084",
       "bestStoreName": "رینوکالا",
       "torobUrl": "https://torob.com/search/?query=Ryzen%207%209800X3D",
-      "torobMinPriceToman": 104500000,
-      "torobMaxPriceToman": 245432000,
-      "torobSellerCount": 46,
+      "torobMinPriceToman": 124990000,
+      "torobMaxPriceToman": 129000000,
+      "torobSellerCount": 2,
       "stores": [
         {
           "storeName": "رینوکالا",
@@ -2755,7 +2755,7 @@
         },
         {
           "storeName": "چاوش سیستم",
-          "priceToman": 130000000,
+          "priceToman": 129000000,
           "warranty": "پردازنده AMD Ryzen 7 9800X3D BOX 8-Core 4.7GHz Socket AM5",
           "inStock": true,
           "url": "https://chavoshsystem.com/product/amd-ryzen-7-9800x3d-box/"
@@ -2796,11 +2796,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-06-22",
-          "toman": 97800000,
-          "usd": 475.29
-        },
         {
           "date": "2026-06-23",
           "toman": 97800000,
@@ -3695,6 +3690,11 @@
           "date": "2026-12-18",
           "toman": 104500000,
           "usd": 479
+        },
+        {
+          "date": "2026-12-19",
+          "toman": 104500000,
+          "usd": 479
         }
       ]
     },
@@ -3726,17 +3726,17 @@
           "PC · Laptop · PS5"
         ]
       ],
-      "syncedUsdRate": 291512,
+      "syncedUsdRate": 291400,
       "minPriceToman": 73900000,
-      "maxPriceToman": 165000000,
+      "maxPriceToman": 159908000,
       "usdPrice": 169,
       "aedPrice": 649,
       "bestBuyUrl": "https://zamanit.ir/product/%d8%a7%d8%b3-%d8%a7%d8%b3-%d8%af%db%8c-%d8%a7%db%8c%d9%86%d8%aa%d8%b1%d9%86%d8%a7%d9%84-m-2-nvme-%d8%a8%d8%b1%d9%86%d8%af-%d8%b3%d8%a7%d9%85%d8%b3%d9%88%d9%86%da%af-%d9%85%d8%af%d9%84-samsung-990-pro/",
       "bestStoreName": "زمان آی تی",
       "torobUrl": "https://torob.com/search/?query=Samsung%20990%20PRO%202TB",
-      "torobMinPriceToman": 73900000,
-      "torobMaxPriceToman": 165000000,
-      "torobSellerCount": 57,
+      "torobMinPriceToman": 120330000,
+      "torobMaxPriceToman": 156000000,
+      "torobSellerCount": 47,
       "stores": [
         {
           "storeName": "زمان آی تی",
@@ -4129,13 +4129,6 @@
           "warranty": "اس اس دی اینترنال PCIe Gen4 x4 سامسونگ مدل PRO 990 ظرفیت 2",
           "inStock": true,
           "url": "https://api.torob.com/v4/product-page/redirect/?source=torob_search&uid=&discover_method=search&_bt__experiment=&search_id=01a27d59bd227465abf082680ef1f486&suid=01a27d59bd227465abf082680ef1f486&bvid=01a27d59c371747b87bbbf7f94beaddf&session_id=vpawtaxbweefsytrbwbsdeawxromsseo&device_id=&algorithm=smart_fusion_lexical&init_suid=01a27d59bd227465abf082680ef1f486&prk=8b646b53-c408-4f13-bb0d-f7a6b693671a&btn=buy&shop_rank=62&user_delivery_city=0&pdp_display=seller_card&view=&app_ver=&init_suid=01a27d59bd227465abf082680ef1f486"
-        },
-        {
-          "storeName": "ماهان شبکه ایرانیان",
-          "priceToman": 165000000,
-          "warranty": "SSD سرور سامسونگ Samsung 990 PRO M.2 NVMe 2TB",
-          "inStock": true,
-          "url": "https://api.torob.com/v4/product-page/redirect/?source=torob_search&uid=&discover_method=search&_bt__experiment=&search_id=01a27fbcefd077a98d68f5190b6fe126&suid=01a27fbcefd077a98d68f5190b6fe126&bvid=01a27fbcf7b37459a822b6441e0c8402&session_id=prlgxnasrwdabzdewiukjdkpjeejthlb&device_id=&algorithm=smart_fusion_lexical&init_suid=01a27fbcefd077a98d68f5190b6fe126&prk=b208bed3-c876-40e4-be86-00ea9ed226b0&btn=buy&shop_rank=57&user_delivery_city=0&pdp_display=seller_card&view=&app_ver=&init_suid=01a27fbcefd077a98d68f5190b6fe126"
         }
       ],
       "globalStores": [
@@ -4159,11 +4152,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-06-22",
-          "toman": 56600000,
-          "usd": 167.76
-        },
         {
           "date": "2026-06-23",
           "toman": 56600000,
@@ -5058,6 +5046,11 @@
           "date": "2026-12-18",
           "toman": 73900000,
           "usd": 169
+        },
+        {
+          "date": "2026-12-19",
+          "toman": 73900000,
+          "usd": 169
         }
       ]
     },
@@ -5089,7 +5082,7 @@
           "3x Thunderbolt 5 · HDMI · MagSafe 3"
         ]
       ],
-      "syncedUsdRate": 291512,
+      "syncedUsdRate": 291400,
       "minPriceToman": 612000000,
       "maxPriceToman": 660100000,
       "usdPrice": 1999,
@@ -5097,7 +5090,7 @@
       "bestBuyUrl": "https://call2tech.com/product/لپ-تاپ-اپل-14-اینچی-مدل-مک-بوک-پرو-mx2h3-2024-m4-pro-24gb-512gb/",
       "bestStoreName": "کال تو تک",
       "torobUrl": "https://torob.com/search/?query=MacBook%20Pro%2014%20M4%20Pro",
-      "torobMinPriceToman": 612000000,
+      "torobMinPriceToman": 660100000,
       "torobMaxPriceToman": 660100000,
       "torobSellerCount": 2,
       "stores": [
@@ -5137,11 +5130,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-06-22",
-          "toman": 533600000,
-          "usd": 1518.61
-        },
         {
           "date": "2026-06-23",
           "toman": 533600000,
@@ -6036,6 +6024,11 @@
           "date": "2026-12-18",
           "toman": 612000000,
           "usd": 1999
+        },
+        {
+          "date": "2026-12-19",
+          "toman": 612000000,
+          "usd": 1999
         }
       ]
     },
@@ -6067,17 +6060,17 @@
           "1.24 کیلوگرم · بدون فن"
         ]
       ],
-      "syncedUsdRate": 291512,
+      "syncedUsdRate": 291400,
       "minPriceToman": 310000000,
-      "maxPriceToman": 365000000,
+      "maxPriceToman": 370000000,
       "usdPrice": 999,
       "aedPrice": 3899,
       "bestBuyUrl": "https://texirstore.com/مک-بوک-ایر-13-اینچ-mw0w3-m4-16-256-2025-silver83/",
       "bestStoreName": "تکسیر",
       "torobUrl": "https://torob.com/search/?query=MacBook%20Air%2013%20M4",
-      "torobMinPriceToman": 310000000,
-      "torobMaxPriceToman": 365000000,
-      "torobSellerCount": 3,
+      "torobMinPriceToman": 370000000,
+      "torobMaxPriceToman": 370000000,
+      "torobSellerCount": 2,
       "stores": [
         {
           "storeName": "تکسیر",
@@ -6099,6 +6092,13 @@
           "warranty": "مک‌بوک ایر ۱۳ اینچی اپل مدل MacBook Air M4 MW123 - رنگ مید",
           "inStock": true,
           "url": "https://iphonechi.com/macbook-air/13781-apple-13-macbook-air-m4-midnight-MW123.html"
+        },
+        {
+          "storeName": "گارانتی آرتل",
+          "priceToman": 370000000,
+          "warranty": "لپ‌تاپ اپل مدل MacBook Air MC6T4 2025 LLA با پردازنده Appl",
+          "inStock": true,
+          "url": "https://www.rtel-co.com/product/لپتاپ-اپل-مدل-macbook-air-mc6t4-2025-lla-با-پردازنده-apple-m4،-رم-16gb/"
         }
       ],
       "globalStores": [
@@ -6122,11 +6122,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-06-22",
-          "toman": 266300000,
-          "usd": 960.67
-        },
         {
           "date": "2026-06-23",
           "toman": 266400000,
@@ -7021,6 +7016,11 @@
           "date": "2026-12-18",
           "toman": 310000000,
           "usd": 999
+        },
+        {
+          "date": "2026-12-19",
+          "toman": 310000000,
+          "usd": 999
         }
       ]
     },
@@ -7052,7 +7052,7 @@
           "Tri-Fan + Liquid Metal Conductonaut"
         ]
       ],
-      "syncedUsdRate": 291512,
+      "syncedUsdRate": 291400,
       "minPriceToman": 465930000,
       "maxPriceToman": 1533000000,
       "usdPrice": 1699,
@@ -7060,9 +7060,9 @@
       "bestBuyUrl": "https://cebit.ir/product/asus-rog-strix-g16-2025-g615jhr-i7-14650hx-16g-1tssd-8g-rtx-5050-wuxga-gaming-laptop",
       "bestStoreName": "سبیت",
       "torobUrl": "https://torob.com/search/?query=ASUS%20ROG%20Strix%20G16",
-      "torobMinPriceToman": 465930000,
-      "torobMaxPriceToman": 1533000000,
-      "torobSellerCount": 20,
+      "torobMinPriceToman": 473100000,
+      "torobMaxPriceToman": 809480000,
+      "torobSellerCount": 14,
       "stores": [
         {
           "storeName": "سبیت",
@@ -7226,11 +7226,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-06-22",
-          "toman": 546200000,
-          "usd": 1697.77
-        },
         {
           "date": "2026-06-23",
           "toman": 546500000,
@@ -8125,6 +8120,11 @@
           "date": "2026-12-18",
           "toman": 465930000,
           "usd": 1699
+        },
+        {
+          "date": "2026-12-19",
+          "toman": 465930000,
+          "usd": 1699
         }
       ]
     },
@@ -8156,7 +8156,7 @@
           "TrueStrike 4-Zone RGB"
         ]
       ],
-      "syncedUsdRate": 291512,
+      "syncedUsdRate": 291400,
       "minPriceToman": 294000000,
       "maxPriceToman": 1076700000,
       "usdPrice": 1499,
@@ -8164,9 +8164,9 @@
       "bestBuyUrl": "https://basalam.com/moghankala/product/47100412",
       "bestStoreName": "مغانکالا",
       "torobUrl": "https://torob.com/search/?query=Lenovo%20Legion%20Pro%205%20RTX",
-      "torobMinPriceToman": 294000000,
-      "torobMaxPriceToman": 1076700000,
-      "torobSellerCount": 20,
+      "torobMinPriceToman": 390347000,
+      "torobMaxPriceToman": 716500000,
+      "torobSellerCount": 3,
       "stores": [
         {
           "storeName": "مغانکالا",
@@ -8330,11 +8330,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-06-22",
-          "toman": 264800000,
-          "usd": 1452.92
-        },
         {
           "date": "2026-06-23",
           "toman": 264800000,
@@ -9229,6 +9224,11 @@
           "date": "2026-12-18",
           "toman": 294000000,
           "usd": 1499
+        },
+        {
+          "date": "2026-12-19",
+          "toman": 294000000,
+          "usd": 1499
         }
       ]
     },
@@ -9260,7 +9260,7 @@
           "کنسول + یک دسته DualSense"
         ]
       ],
-      "syncedUsdRate": 291512,
+      "syncedUsdRate": 291400,
       "minPriceToman": 175642000,
       "maxPriceToman": 448000000,
       "usdPrice": 499,
@@ -9679,11 +9679,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-06-22",
-          "toman": 162600000,
-          "usd": 480.54
-        },
         {
           "date": "2026-06-23",
           "toman": 162700000,
@@ -10578,6 +10573,11 @@
           "date": "2026-12-18",
           "toman": 175642000,
           "usd": 499
+        },
+        {
+          "date": "2026-12-19",
+          "toman": 175642000,
+          "usd": 499
         }
       ]
     },
@@ -10609,7 +10609,7 @@
           "کلیه بازی‌های PS5 و PS4"
         ]
       ],
-      "syncedUsdRate": 291512,
+      "syncedUsdRate": 291400,
       "minPriceToman": 355000000,
       "maxPriceToman": 594429000,
       "usdPrice": 699,
@@ -11238,11 +11238,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-06-22",
-          "toman": 352300000,
-          "usd": 671.35
-        },
         {
           "date": "2026-06-23",
           "toman": 352600000,
@@ -12137,6 +12132,11 @@
           "date": "2026-12-18",
           "toman": 355000000,
           "usd": 699
+        },
+        {
+          "date": "2026-12-19",
+          "toman": 355000000,
+          "usd": 699
         }
       ]
     },
@@ -12168,7 +12168,7 @@
           "SteamOS (پشتیبانی کامل ویندوز/پروتون)"
         ]
       ],
-      "syncedUsdRate": 291512,
+      "syncedUsdRate": 291400,
       "minPriceToman": 265000000,
       "maxPriceToman": 325130000,
       "usdPrice": 549,
@@ -12230,11 +12230,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-06-22",
-          "toman": 306100000,
-          "usd": 548.97
-        },
         {
           "date": "2026-06-23",
           "toman": 306200000,
@@ -13129,6 +13124,11 @@
           "date": "2026-12-18",
           "toman": 265000000,
           "usd": 549
+        },
+        {
+          "date": "2026-12-19",
+          "toman": 265000000,
+          "usd": 549
         }
       ]
     },
@@ -13160,7 +13160,7 @@
           "4K 60fps روی تلویزیون"
         ]
       ],
-      "syncedUsdRate": 291512,
+      "syncedUsdRate": 291400,
       "minPriceToman": 150995000,
       "maxPriceToman": 180000000,
       "usdPrice": 449,
@@ -13236,11 +13236,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-06-22",
-          "toman": 148700000,
-          "usd": 436.73
-        },
         {
           "date": "2026-06-23",
           "toman": 148800000,
@@ -14135,6 +14130,11 @@
           "date": "2026-12-18",
           "toman": 150995000,
           "usd": 449
+        },
+        {
+          "date": "2026-12-19",
+          "toman": 150995000,
+          "usd": 449
         }
       ]
     },
@@ -14166,7 +14166,7 @@
           "میکروفون داخلی + جک 3.5mm"
         ]
       ],
-      "syncedUsdRate": 291512,
+      "syncedUsdRate": 291400,
       "minPriceToman": 14379000,
       "maxPriceToman": 39268544,
       "usdPrice": 74,
@@ -14557,11 +14557,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-06-22",
-          "toman": 10800000,
-          "usd": 71.08
-        },
         {
           "date": "2026-06-23",
           "toman": 10800000,
@@ -15456,6 +15451,11 @@
           "date": "2026-12-18",
           "toman": 14379000,
           "usd": 74
+        },
+        {
+          "date": "2026-12-19",
+          "toman": 14379000,
+          "usd": 74
         }
       ]
     },
@@ -15487,7 +15487,7 @@
           "G-SYNC Compatible · FreeSync Premium"
         ]
       ],
-      "syncedUsdRate": 291512,
+      "syncedUsdRate": 291400,
       "minPriceToman": 156995000,
       "maxPriceToman": 455707186,
       "usdPrice": 749,
@@ -15626,11 +15626,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-06-22",
-          "toman": 231500000,
-          "usd": 727.19
-        },
         {
           "date": "2026-06-23",
           "toman": 231500000,
@@ -16525,6 +16520,11 @@
           "date": "2026-12-18",
           "toman": 156995000,
           "usd": 749
+        },
+        {
+          "date": "2026-12-19",
+          "toman": 156995000,
+          "usd": 749
         }
       ]
     },
@@ -16556,7 +16556,7 @@
           "تا ۹۵ ساعت شارژدهی · USB-C"
         ]
       ],
-      "syncedUsdRate": 291512,
+      "syncedUsdRate": 291400,
       "minPriceToman": 41000000,
       "maxPriceToman": 51800000,
       "usdPrice": 159,
@@ -16688,11 +16688,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-06-22",
-          "toman": 54700000,
-          "usd": 158.81
-        },
         {
           "date": "2026-06-23",
           "toman": 54700000,
@@ -17587,6 +17582,11 @@
           "date": "2026-12-18",
           "toman": 41000000,
           "usd": 159
+        },
+        {
+          "date": "2026-12-19",
+          "toman": 41000000,
+          "usd": 159
         }
       ]
     },
@@ -17618,7 +17618,7 @@
           "استراحتگاه مچ چرمی مغناطیسی · بدنه آلومینیومی 5052"
         ]
       ],
-      "syncedUsdRate": 291512,
+      "syncedUsdRate": 291400,
       "minPriceToman": 38000000,
       "maxPriceToman": 94400000,
       "usdPrice": 169,
@@ -17701,11 +17701,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-06-22",
-          "toman": 45800000,
-          "usd": 164.15
-        },
         {
           "date": "2026-06-23",
           "toman": 45800000,
@@ -18600,6 +18595,11 @@
           "date": "2026-12-18",
           "toman": 38000000,
           "usd": 169
+        },
+        {
+          "date": "2026-12-19",
+          "toman": 38000000,
+          "usd": 169
         }
       ]
     },
@@ -18631,7 +18631,7 @@
           "ZAA / CHA دو سیم‌کارت · تیتانیوم"
         ]
       ],
-      "syncedUsdRate": 291512,
+      "syncedUsdRate": 291400,
       "minPriceToman": 310000000,
       "maxPriceToman": 538964200,
       "usdPrice": 1199,
@@ -18714,11 +18714,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-06-22",
-          "toman": 287300000,
-          "usd": 1171.2
-        },
         {
           "date": "2026-06-23",
           "toman": 287500000,
@@ -19613,6 +19608,11 @@
           "date": "2026-12-18",
           "toman": 310000000,
           "usd": 1199
+        },
+        {
+          "date": "2026-12-19",
+          "toman": 310000000,
+          "usd": 1199
         }
       ]
     },
@@ -19644,7 +19644,7 @@
           "Galaxy AI · ۷ سال آپدیت اندروید"
         ]
       ],
-      "syncedUsdRate": 291512,
+      "syncedUsdRate": 291400,
       "minPriceToman": 245000000,
       "maxPriceToman": 414089000,
       "usdPrice": 1149,
@@ -19748,11 +19748,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-06-22",
-          "toman": 255800000,
-          "usd": 1121.92
-        },
         {
           "date": "2026-06-23",
           "toman": 255600000,
@@ -20647,6 +20642,11 @@
           "date": "2026-12-18",
           "toman": 245000000,
           "usd": 1149
+        },
+        {
+          "date": "2026-12-19",
+          "toman": 245000000,
+          "usd": 1149
         }
       ]
     },
@@ -20678,7 +20678,7 @@
           "650W ATX 3.1"
         ]
       ],
-      "syncedUsdRate": 291512,
+      "syncedUsdRate": 291400,
       "minPriceToman": 170000000,
       "maxPriceToman": 505000000,
       "usdPrice": 599,
@@ -20803,11 +20803,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-06-22",
-          "toman": 160100000,
-          "usd": 595.21
-        },
         {
           "date": "2026-06-23",
           "toman": 160100000,
@@ -21702,6 +21697,11 @@
           "date": "2026-12-18",
           "toman": 170000000,
           "usd": 599
+        },
+        {
+          "date": "2026-12-19",
+          "toman": 170000000,
+          "usd": 599
         }
       ]
     },
@@ -21733,7 +21733,7 @@
           "AM5 · DDR5 + PCIe 5.0"
         ]
       ],
-      "syncedUsdRate": 291512,
+      "syncedUsdRate": 291400,
       "minPriceToman": 123300000,
       "maxPriceToman": 142500000,
       "usdPrice": 649,
@@ -21837,11 +21837,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-06-22",
-          "toman": 115200000,
-          "usd": 637.23
-        },
         {
           "date": "2026-06-23",
           "toman": 115300000,
@@ -22736,6 +22731,11 @@
           "date": "2026-12-18",
           "toman": 123300000,
           "usd": 649
+        },
+        {
+          "date": "2026-12-19",
+          "toman": 123300000,
+          "usd": 649
         }
       ]
     },
@@ -22767,7 +22767,7 @@
           "۲۵۰ گرم فوق‌راحت"
         ]
       ],
-      "syncedUsdRate": 291512,
+      "syncedUsdRate": 291400,
       "minPriceToman": 64999000,
       "maxPriceToman": 90907590,
       "usdPrice": 299,
@@ -22871,11 +22871,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-06-22",
-          "toman": 57400000,
-          "usd": 291.39
-        },
         {
           "date": "2026-06-23",
           "toman": 57500000,
@@ -23770,6 +23765,11 @@
           "date": "2026-12-18",
           "toman": 64999000,
           "usd": 299
+        },
+        {
+          "date": "2026-12-19",
+          "toman": 64999000,
+          "usd": 299
         }
       ]
     },
@@ -23801,7 +23801,7 @@
           "تا ۶ ساعت گوش دادن + ۳۰ ساعت با کیس"
         ]
       ],
-      "syncedUsdRate": 291512,
+      "syncedUsdRate": 291400,
       "minPriceToman": 49600000,
       "maxPriceToman": 55000000,
       "usdPrice": 249,
@@ -23849,11 +23849,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-06-22",
-          "toman": 51900000,
-          "usd": 247.07
-        },
         {
           "date": "2026-06-23",
           "toman": 51900000,
@@ -24748,6 +24743,11 @@
           "date": "2026-12-18",
           "toman": 49600000,
           "usd": 249
+        },
+        {
+          "date": "2026-12-19",
+          "toman": 49600000,
+          "usd": 249
         }
       ]
     },
@@ -24779,7 +24779,7 @@
           "80Wh · دو پورت USB4 / Type-C"
         ]
       ],
-      "syncedUsdRate": 291512,
+      "syncedUsdRate": 291400,
       "minPriceToman": 256220000,
       "maxPriceToman": 421863702,
       "usdPrice": 799,
@@ -24841,11 +24841,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-06-22",
-          "toman": 257100000,
-          "usd": 795.81
-        },
         {
           "date": "2026-06-23",
           "toman": 257200000,
@@ -25740,6 +25735,11 @@
           "date": "2026-12-18",
           "toman": 256220000,
           "usd": 799
+        },
+        {
+          "date": "2026-12-19",
+          "toman": 256220000,
+          "usd": 799
         }
       ]
     },
@@ -25771,21 +25771,21 @@
           "Touch Plus بدون حلقه + ردیابی دست"
         ]
       ],
-      "syncedUsdRate": 291512,
-      "minPriceToman": 188558010,
+      "syncedUsdRate": 291400,
+      "minPriceToman": 188023910,
       "maxPriceToman": 241255300,
       "usdPrice": 499,
       "aedPrice": 1999,
       "bestBuyUrl": "https://basalam.com/hydra-cloth/product/68094222",
       "bestStoreName": "هایدرا گیم استور",
       "torobUrl": "https://torob.com/search/?query=Meta%20Quest%203%20512GB",
-      "torobMinPriceToman": 188558010,
+      "torobMinPriceToman": 188023910,
       "torobMaxPriceToman": 241255300,
       "torobSellerCount": 7,
       "stores": [
         {
           "storeName": "هایدرا گیم استور",
-          "priceToman": 188558010,
+          "priceToman": 188023910,
           "warranty": "کنسول Meta Quest 3 ظرفیت 512 گیگابایت · ارسال مستقیم از تهران",
           "inStock": true,
           "url": "https://basalam.com/hydra-cloth/product/68094222"
@@ -25854,11 +25854,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-06-22",
-          "toman": 204700000,
-          "usd": 481.57
-        },
         {
           "date": "2026-06-23",
           "toman": 204700000,
@@ -26753,6 +26748,11 @@
           "date": "2026-12-18",
           "toman": 188558010,
           "usd": 499
+        },
+        {
+          "date": "2026-12-19",
+          "toman": 188023910,
+          "usd": 499
         }
       ]
     },
@@ -26784,7 +26784,7 @@
           "550W 80+ Bronze"
         ]
       ],
-      "syncedUsdRate": 291512,
+      "syncedUsdRate": 291400,
       "minPriceToman": 94000000,
       "maxPriceToman": 186300000,
       "usdPrice": 299,
@@ -26867,11 +26867,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-06-22",
-          "toman": 84000000,
-          "usd": 288.03
-        },
         {
           "date": "2026-06-23",
           "toman": 84100000,
@@ -27766,6 +27761,11 @@
           "date": "2026-12-18",
           "toman": 94000000,
           "usd": 299
+        },
+        {
+          "date": "2026-12-19",
+          "toman": 94000000,
+          "usd": 299
         }
       ]
     },
@@ -27797,7 +27797,7 @@
           "650W - 750W ATX 3.0"
         ]
       ],
-      "syncedUsdRate": 291512,
+      "syncedUsdRate": 291400,
       "minPriceToman": 230000000,
       "maxPriceToman": 356500000,
       "usdPrice": 599,
@@ -27845,11 +27845,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-06-22",
-          "toman": 208300000,
-          "usd": 576.87
-        },
         {
           "date": "2026-06-23",
           "toman": 208500000,
@@ -28744,6 +28739,11 @@
           "date": "2026-12-18",
           "toman": 230000000,
           "usd": 599
+        },
+        {
+          "date": "2026-12-19",
+          "toman": 230000000,
+          "usd": 599
         }
       ]
     },
@@ -28775,7 +28775,7 @@
           "Intel UHD Graphics 770"
         ]
       ],
-      "syncedUsdRate": 291512,
+      "syncedUsdRate": 291400,
       "minPriceToman": 108000000,
       "maxPriceToman": 128627500,
       "usdPrice": 349,
@@ -28858,11 +28858,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-06-22",
-          "toman": 108000000,
-          "usd": 338.64
-        },
         {
           "date": "2026-06-23",
           "toman": 108000000,
@@ -29757,6 +29752,11 @@
           "date": "2026-12-18",
           "toman": 108000000,
           "usd": 349
+        },
+        {
+          "date": "2026-12-19",
+          "toman": 108000000,
+          "usd": 349
         }
       ]
     },
@@ -29788,7 +29788,7 @@
           "هیت‌سینک آلومینیومی Vengeance / RGB"
         ]
       ],
-      "syncedUsdRate": 291512,
+      "syncedUsdRate": 291400,
       "minPriceToman": 132000000,
       "maxPriceToman": 174000000,
       "usdPrice": 149,
@@ -29871,11 +29871,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-06-22",
-          "toman": 128900000,
-          "usd": 146.39
-        },
         {
           "date": "2026-06-23",
           "toman": 128800000,
@@ -30770,6 +30765,11 @@
           "date": "2026-12-18",
           "toman": 132000000,
           "usd": 149
+        },
+        {
+          "date": "2026-12-19",
+          "toman": 132000000,
+          "usd": 149
         }
       ]
     },
@@ -30801,7 +30801,7 @@
           "128GB · USB-C + MagSafe"
         ]
       ],
-      "syncedUsdRate": 291512,
+      "syncedUsdRate": 291400,
       "minPriceToman": 216999000,
       "maxPriceToman": 370083600,
       "usdPrice": 799,
@@ -30811,7 +30811,7 @@
       "torobUrl": "https://torob.com/search/?query=%D8%A2%DB%8C%D9%81%D9%88%D9%86%2016%20128%20CH",
       "torobMinPriceToman": 216999000,
       "torobMaxPriceToman": 370083600,
-      "torobSellerCount": 4,
+      "torobSellerCount": 5,
       "stores": [
         {
           "storeName": "مستر اپل دات آی آر",
@@ -30833,6 +30833,13 @@
           "warranty": "گوشی آیفون 16 نرمال | حافظه 128 گیگابایت نات اکتیو دو سیم  · فروشگاه کال تو تک",
           "inStock": true,
           "url": "https://call2tech.com/product/%da%af%d9%88%d8%b4%db%8c-%d8%a7%d9%be%d9%84-iphone-16-normal-%d8%ad%d8%a7%d9%81%d8%b8%d9%87-128%d9%85%d8%b4%da%a9%db%8c-%d8%af%d9%88%d8%b3%db%8c%d9%85-%d8%a2%da%a9%d8%a8%d9%86%d8%af-%d8%b1%db%8c/"
+        },
+        {
+          "storeName": "گوشی لند",
+          "priceToman": 365000000,
+          "warranty": "گوشی آیفون 16 | حافظه 128 گیگابایت دو سیم‌کارت نات اکتیو ( · فروشگاه تخصصی موبایل گوشی‌لند",
+          "inStock": true,
+          "url": "https://goshiland.com/product/%da%af%d9%88%d8%b4%db%8c-%d8%a2%db%8c%d9%81%d9%88%d9%86-16-%d8%ad%d8%a7%d9%81%d8%b8%d9%87-128-%da%af%db%8c%da%af%d8%a7%d8%a8%d8%a7%db%8c%d8%aa-%d8%af%d9%88-%d8%b3%db%8c%d9%85%da%a9%d8%a7/"
         },
         {
           "storeName": "زون تل شاپ",
@@ -30863,11 +30870,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-06-22",
-          "toman": 201700000,
-          "usd": 772.11
-        },
         {
           "date": "2026-06-23",
           "toman": 201800000,
@@ -31762,6 +31764,11 @@
           "date": "2026-12-18",
           "toman": 216999000,
           "usd": 799
+        },
+        {
+          "date": "2026-12-19",
+          "toman": 216999000,
+          "usd": 799
         }
       ]
     },
@@ -31793,7 +31800,7 @@
           "256GB / 8GB RAM · 4700mAh"
         ]
       ],
-      "syncedUsdRate": 291512,
+      "syncedUsdRate": 291400,
       "minPriceToman": 179389000,
       "maxPriceToman": 260000000,
       "usdPrice": 649,
@@ -31855,11 +31862,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-06-22",
-          "toman": 185400000,
-          "usd": 643.65
-        },
         {
           "date": "2026-06-23",
           "toman": 185300000,
@@ -32754,6 +32756,11 @@
           "date": "2026-12-18",
           "toman": 179389000,
           "usd": 649
+        },
+        {
+          "date": "2026-12-19",
+          "toman": 179389000,
+          "usd": 649
         }
       ]
     },
@@ -32785,7 +32792,7 @@
           "5000mAh · 120W HyperCharge + 50W Wireless"
         ]
       ],
-      "syncedUsdRate": 291512,
+      "syncedUsdRate": 291400,
       "minPriceToman": 273741500,
       "maxPriceToman": 273741500,
       "usdPrice": 699,
@@ -32826,11 +32833,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-06-22",
-          "toman": 253100000,
-          "usd": 673.76
-        },
         {
           "date": "2026-06-23",
           "toman": 253300000,
@@ -33725,6 +33727,11 @@
           "date": "2026-12-18",
           "toman": 273741500,
           "usd": 699
+        },
+        {
+          "date": "2026-12-19",
+          "toman": 273741500,
+          "usd": 699
         }
       ]
     },
@@ -33756,7 +33763,7 @@
           "15.6\" FHD IPS 144Hz G-SYNC"
         ]
       ],
-      "syncedUsdRate": 291512,
+      "syncedUsdRate": 291400,
       "minPriceToman": 408000000,
       "maxPriceToman": 408000000,
       "usdPrice": 1099,
@@ -33797,11 +33804,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-06-22",
-          "toman": 376200000,
-          "usd": 1060.68
-        },
         {
           "date": "2026-06-23",
           "toman": 376300000,
@@ -34696,6 +34698,11 @@
           "date": "2026-12-18",
           "toman": 408000000,
           "usd": 1099
+        },
+        {
+          "date": "2026-12-19",
+          "toman": 408000000,
+          "usd": 1099
         }
       ]
     },
@@ -34727,7 +34734,7 @@
           "کنسول + یک دسته DualSense"
         ]
       ],
-      "syncedUsdRate": 291512,
+      "syncedUsdRate": 291400,
       "minPriceToman": 215000000,
       "maxPriceToman": 349170000,
       "usdPrice": 449,
@@ -34737,7 +34744,7 @@
       "torobUrl": "https://torob.com/search/?query=%D9%BE%D9%84%DB%8C%20%D8%A7%D8%B3%D8%AA%DB%8C%D8%B4%D9%86%205%20%D8%A7%D8%B3%D9%84%DB%8C%D9%85%20%D8%AF%DB%8C%D8%AC%DB%8C%D8%AA%D8%A7%D9%84",
       "torobMinPriceToman": 215000000,
       "torobMaxPriceToman": 349170000,
-      "torobSellerCount": 8,
+      "torobSellerCount": 9,
       "stores": [
         {
           "storeName": "پیکسو شیش کنسول",
@@ -34752,6 +34759,13 @@
           "warranty": "پلی استیشن 5 اسلیم دیجیتال 1TB ریجن امریکا CFI-2015 · فروشگاه کال تو تک",
           "inStock": true,
           "url": "https://call2tech.com/product/%d9%be%d9%84%db%8c-%d8%a7%d8%b3%d8%aa%db%8c%d8%b4%d9%86-5-%d8%a7%d8%b3%d9%84%db%8c%d9%85-%d8%af%db%8c%d8%ac%db%8c%d8%aa%d8%a7%d9%84-1tb-%d8%b1%db%8c%d8%ac%d9%86-%d8%a7%d9%85%d8%b1%db%8c%da%a9%d8%a7/"
+        },
+        {
+          "storeName": "گیم شاپ آی آر",
+          "priceToman": 245000000,
+          "warranty": "خرید پلی استیشن 5 اسلیم دیجیتالی · تهران · گیمینگ و کنسول",
+          "inStock": true,
+          "url": "https://gameshopir.com/product/%d8%ae%d8%b1%db%8c%d8%af-%d9%be%d9%84%db%8c-%d8%a7%d8%b3%d8%aa%db%8c%d8%b4%d9%86-5-%d8%a7%d8%b3%d9%84%db%8c%d9%85-%d8%af%db%8c%d8%ac%db%8c%d8%aa%d8%a7%d9%84%db%8c/"
         },
         {
           "storeName": "تکنولایف",
@@ -34817,11 +34831,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-06-22",
-          "toman": 211600000,
-          "usd": 448.56
-        },
         {
           "date": "2026-06-23",
           "toman": 211500000,
@@ -35716,6 +35725,11 @@
           "date": "2026-12-18",
           "toman": 215000000,
           "usd": 449
+        },
+        {
+          "date": "2026-12-19",
+          "toman": 215000000,
+          "usd": 449
         }
       ]
     },
@@ -35747,7 +35761,7 @@
           "LAN سیمی + HDMI"
         ]
       ],
-      "syncedUsdRate": 291512,
+      "syncedUsdRate": 291400,
       "minPriceToman": 73094000,
       "maxPriceToman": 124936000,
       "usdPrice": 349,
@@ -35837,11 +35851,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-06-22",
-          "toman": 89900000,
-          "usd": 335.17
-        },
         {
           "date": "2026-06-23",
           "toman": 90000000,
@@ -36736,6 +36745,11 @@
           "date": "2026-12-18",
           "toman": 73094000,
           "usd": 349
+        },
+        {
+          "date": "2026-12-19",
+          "toman": 73094000,
+          "usd": 349
         }
       ]
     },
@@ -36767,7 +36781,7 @@
           "تا ۷۰ روز با شارژ USB-C"
         ]
       ],
-      "syncedUsdRate": 291512,
+      "syncedUsdRate": 291400,
       "minPriceToman": 25200000,
       "maxPriceToman": 41000000,
       "usdPrice": 119,
@@ -36843,11 +36857,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-06-22",
-          "toman": 23200000,
-          "usd": 117.48
-        },
         {
           "date": "2026-06-23",
           "toman": 23200000,
@@ -37742,6 +37751,11 @@
           "date": "2026-12-18",
           "toman": 25200000,
           "usd": 119
+        },
+        {
+          "date": "2026-12-19",
+          "toman": 25200000,
+          "usd": 119
         }
       ]
     },
@@ -37773,7 +37787,7 @@
           "MIL-STD-810H · رم DDR5 + NVMe"
         ]
       ],
-      "syncedUsdRate": 291512,
+      "syncedUsdRate": 291400,
       "minPriceToman": 277000000,
       "maxPriceToman": 420000000,
       "usdPrice": 1149,
@@ -37870,11 +37884,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-06-22",
-          "toman": 275600000,
-          "usd": 1105.71
-        },
         {
           "date": "2026-06-23",
           "toman": 275700000,
@@ -38769,6 +38778,11 @@
           "date": "2026-12-18",
           "toman": 277000000,
           "usd": 1149
+        },
+        {
+          "date": "2026-12-19",
+          "toman": 277000000,
+          "usd": 1149
         }
       ]
     },
@@ -38800,7 +38814,7 @@
           "1000W+ ATX 3.1 PCIe 5.1"
         ]
       ],
-      "syncedUsdRate": 291512,
+      "syncedUsdRate": 291400,
       "minPriceToman": 2700000000,
       "maxPriceToman": 3000000000,
       "usdPrice": 1999,
@@ -38876,11 +38890,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-06-22",
-          "toman": 2472400000,
-          "usd": 1921.48
-        },
         {
           "date": "2026-06-23",
           "toman": 2475800000,
@@ -39775,6 +39784,11 @@
           "date": "2026-12-18",
           "toman": 2700000000,
           "usd": 1999
+        },
+        {
+          "date": "2026-12-19",
+          "toman": 2700000000,
+          "usd": 1999
         }
       ]
     },
@@ -39806,7 +39820,7 @@
           "آکبند پلمپ نات‌اکتیو"
         ]
       ],
-      "syncedUsdRate": 291512,
+      "syncedUsdRate": 291400,
       "minPriceToman": 390150000,
       "maxPriceToman": 505620142,
       "usdPrice": 1299,
@@ -39889,11 +39903,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-06-22",
-          "toman": 387200000,
-          "usd": 1267.3
-        },
         {
           "date": "2026-06-23",
           "toman": 387300000,
@@ -40788,6 +40797,11 @@
           "date": "2026-12-18",
           "toman": 390150000,
           "usd": 1299
+        },
+        {
+          "date": "2026-12-19",
+          "toman": 390150000,
+          "usd": 1299
         }
       ]
     },
@@ -40819,7 +40833,7 @@
           "Wi-Fi 7 · USB-C · MagSafe"
         ]
       ],
-      "syncedUsdRate": 291512,
+      "syncedUsdRate": 291400,
       "minPriceToman": 340000000,
       "maxPriceToman": 579000000,
       "usdPrice": 1199,
@@ -40895,11 +40909,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-06-22",
-          "toman": 341700000,
-          "usd": 1185.84
-        },
         {
           "date": "2026-06-23",
           "toman": 341600000,
@@ -41794,6 +41803,11 @@
           "date": "2026-12-18",
           "toman": 340000000,
           "usd": 1199
+        },
+        {
+          "date": "2026-12-19",
+          "toman": 340000000,
+          "usd": 1199
         }
       ]
     },
@@ -41825,7 +41839,7 @@
           "550W 80+ Bronze"
         ]
       ],
-      "syncedUsdRate": 291512,
+      "syncedUsdRate": 291400,
       "minPriceToman": 164990000,
       "maxPriceToman": 166000000,
       "usdPrice": 299,
@@ -41873,11 +41887,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-06-22",
-          "toman": 155200000,
-          "usd": 298.99
-        },
         {
           "date": "2026-06-23",
           "toman": 155200000,
@@ -42770,6 +42779,11 @@
         },
         {
           "date": "2026-12-18",
+          "toman": 164990000,
+          "usd": 299
+        },
+        {
+          "date": "2026-12-19",
           "toman": 164990000,
           "usd": 299
         }
