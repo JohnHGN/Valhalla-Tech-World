@@ -1,8 +1,21 @@
 window.__VALHALLA_AVAMOVIE__ = {
   "source": "https://avamovie.shop/",
-  "updatedAt": "2026-12-19T13:43:06.568390+00:00",
+  "updatedAt": "2026-12-19T17:58:37.861402+00:00",
   "total": 8,
   "slides": [
+    {
+      "title": "Dune: Part Three",
+      "year": "",
+      "imdb": "7.9",
+      "genres": [
+        "اکشن",
+        "درام",
+        "ماجراجویی"
+      ],
+      "image": "https://avamovie.shop/wp-content/uploads/2026/12/a562c48f60a87e850e6bec39438a32d0-1024x576.jpg",
+      "fallback": "assets/avamovie/slide-thriller.jpg",
+      "link": "https://avamovie.shop/dune-part-three-2026/"
+    },
     {
       "title": "Avengers: Doomsday",
       "year": "",
@@ -13,7 +26,7 @@ window.__VALHALLA_AVAMOVIE__ = {
         "ماجراجویی"
       ],
       "image": "https://avamovie.shop/wp-content/uploads/2026/12/e2e7f37cb59a3b95c98963a060869f40-1024x576.jpg",
-      "fallback": "assets/avamovie/slide-thriller.jpg",
+      "fallback": "assets/avamovie/slide-action.jpg",
       "link": "https://avamovie.shop/avengers-doomsday-2026/"
     },
     {
@@ -26,7 +39,7 @@ window.__VALHALLA_AVAMOVIE__ = {
         "ماجراجویی"
       ],
       "image": "https://avamovie.shop/wp-content/uploads/2026/12/8bfa7d285b434d1655e7a8b7d6d0991f-1024x576.jpg",
-      "fallback": "assets/avamovie/slide-action.jpg",
+      "fallback": "assets/avamovie/slide-scifi.jpg",
       "link": "https://avamovie.shop/ray-gunn-2026/"
     },
     {
@@ -39,7 +52,7 @@ window.__VALHALLA_AVAMOVIE__ = {
         "رازآلود"
       ],
       "image": "https://avamovie.shop/wp-content/uploads/2026/10/Nocturne.AvaMovie-1024x576.jpg",
-      "fallback": "assets/avamovie/slide-scifi.jpg",
+      "fallback": "assets/avamovie/slide-epic.jpg",
       "link": "https://avamovie.shop/series/nocturne/"
     },
     {
@@ -52,7 +65,7 @@ window.__VALHALLA_AVAMOVIE__ = {
         "درام"
       ],
       "image": "https://avamovie.shop/wp-content/uploads/2026/10/cd95c4083430f7d873f4eaf57562ca5c-1024x577.jpg",
-      "fallback": "assets/avamovie/slide-epic.jpg",
+      "fallback": "assets/avamovie/slide-drama.jpg",
       "link": "https://avamovie.shop/series/the-apothecary-diaries/"
     },
     {
@@ -64,7 +77,7 @@ window.__VALHALLA_AVAMOVIE__ = {
         "درام"
       ],
       "image": "https://avamovie.shop/wp-content/uploads/2024/11/Tulsa.King_.AvaMovie-1024x576.jpg",
-      "fallback": "assets/avamovie/slide-drama.jpg",
+      "fallback": "assets/avamovie/slide-thriller.jpg",
       "link": "https://avamovie.shop/series/tulsa-king/"
     },
     {
@@ -77,7 +90,7 @@ window.__VALHALLA_AVAMOVIE__ = {
         "رازآلود"
       ],
       "image": "https://avamovie.shop/wp-content/uploads/2026/10/Dexter.Resurrection.AvaMovie-1024x576.jpg",
-      "fallback": "assets/avamovie/slide-thriller.jpg",
+      "fallback": "assets/avamovie/slide-action.jpg",
       "link": "https://avamovie.shop/series/dexter-resurrection/"
     },
     {
@@ -90,21 +103,8 @@ window.__VALHALLA_AVAMOVIE__ = {
         "ماجراجویی"
       ],
       "image": "https://avamovie.shop/wp-content/uploads/2026/11/2f3709f8e98a8e3084835804c1b0e8b8-1024x576.jpg",
-      "fallback": "assets/avamovie/slide-action.jpg",
-      "link": "https://avamovie.shop/ebenezer-2026/"
-    },
-    {
-      "title": "I Play Rocky",
-      "year": "",
-      "imdb": "8.2",
-      "genres": [
-        "بیوگرافی",
-        "درام",
-        "کمدی"
-      ],
-      "image": "https://avamovie.shop/wp-content/uploads/2026/12/b720ddb48cc46ea47d66f0d55f8d2fee-1024x576.jpg",
       "fallback": "assets/avamovie/slide-scifi.jpg",
-      "link": "https://avamovie.shop/i-play-rocky-2026/"
+      "link": "https://avamovie.shop/ebenezer-2026/"
     }
   ]
 };
