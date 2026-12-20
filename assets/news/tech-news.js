@@ -3,7 +3,7 @@ window.__VALHALLA_TECH_NEWS__ = {
   "titleFa": "تازه‌های تکنولوژی",
   "titleEn": "Valhalla Tech News",
   "subtitleFa": "پوشش زنده و گلچین‌شدهٔ اخبار هوش مصنوعی، سخت‌افزار، موبایل و امنیت سایبری از معتبرترین رسانه‌های ایرانی و جهانی",
-  "updatedAt": "2026-12-19T22:51:15.960256+00:00",
+  "updatedAt": "2026-12-20T04:04:59.979775+00:00",
   "maxAgeDays": 10,
   "categories": [
     {
@@ -42,7 +42,7 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://www.zoomit.ir/feed/",
       "count": 32,
-      "latencyMs": 1087,
+      "latencyMs": 888,
       "noteFa": "مرجع فارسی اخبار فناوری، موبایل، سخت‌افزار و هوش مصنوعی",
       "publishedCount": 4
     },
@@ -53,7 +53,7 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://digiato.com/feed",
       "count": 10,
-      "latencyMs": 874,
+      "latencyMs": 819,
       "noteFa": "رسانهٔ فارسی علم، فناوری، هوش مصنوعی و اکوسیستم دیجیتال",
       "publishedCount": 4
     },
@@ -64,7 +64,7 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://www.sakhtafzarmag.com/feed/",
       "count": 15,
-      "latencyMs": 2426,
+      "latencyMs": 2268,
       "noteFa": "رسانهٔ تخصصی فارسی سخت‌افزار، پردازنده، کارت گرافیک و PC",
       "publishedCount": 4
     },
@@ -75,7 +75,7 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://gadgetnews.net/category/technology/feed/",
       "count": 0,
-      "latencyMs": 3446,
+      "latencyMs": 2925,
       "noteFa": "پوشش فارسی اخبار گجت‌ها، موبایل و فناوری‌های روز",
       "publishedCount": 0
     },
@@ -86,7 +86,7 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://peivast.com/feed/",
       "count": 10,
-      "latencyMs": 3578,
+      "latencyMs": 2933,
       "noteFa": "رسانهٔ تحلیلی حوزهٔ فناوری اطلاعات، اینترنت و امنیت شبکه",
       "publishedCount": 4
     },
@@ -97,7 +97,7 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://www.theverge.com/rss/index.xml",
       "count": 10,
-      "latencyMs": 118,
+      "latencyMs": 127,
       "noteFa": "اخبار فناوری، گجت، هوش مصنوعی و محصولات جدید",
       "publishedCount": 4
     },
@@ -108,7 +108,7 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://techcrunch.com/feed/",
       "count": 20,
-      "latencyMs": 88,
+      "latencyMs": 129,
       "noteFa": "استارتاپ‌ها، هوش مصنوعی و شرکت‌های فناوری",
       "publishedCount": 4
     },
@@ -119,7 +119,7 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://videocardz.com/rss-feed",
       "count": 30,
-      "latencyMs": 753,
+      "latencyMs": 708,
       "noteFa": "اخبار تخصصی کارت گرافیک انویدیا، AMD، اینتل و قطعات PC",
       "publishedCount": 4
     },
@@ -130,7 +130,7 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://wccftech.com/feed/",
       "count": 20,
-      "latencyMs": 246,
+      "latencyMs": 173,
       "noteFa": "تحلیل و اخبار سریع سخت‌افزار، نیمه‌هادی‌ها و پردازنده‌ها",
       "publishedCount": 4
     },
@@ -141,7 +141,7 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://www.tomshardware.com/feeds/all",
       "count": 35,
-      "latencyMs": 198,
+      "latencyMs": 306,
       "noteFa": "سخت‌افزار، پردازنده، کارت گرافیک و قطعات PC",
       "publishedCount": 4
     },
@@ -152,7 +152,7 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://feeds.arstechnica.com/arstechnica/index",
       "count": 20,
-      "latencyMs": 147,
+      "latencyMs": 100,
       "noteFa": "تحلیل تخصصی سخت‌افزار و نرم‌افزار",
       "publishedCount": 4
     },
@@ -163,7 +163,7 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://9to5mac.com/feed/",
       "count": 35,
-      "latencyMs": 276,
+      "latencyMs": 105,
       "noteFa": "اخبار فوری محصولات اپل، آیفون، مک‌بوک و iOS",
       "publishedCount": 4
     },
@@ -174,7 +174,7 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://9to5google.com/feed/",
       "count": 35,
-      "latencyMs": 246,
+      "latencyMs": 144,
       "noteFa": "اخبار گوگل، اندروید، پیکسل و هوش مصنوعی جمینای",
       "publishedCount": 4
     },
@@ -185,7 +185,7 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://feeds.macrumors.com/MacRumors-All",
       "count": 20,
-      "latencyMs": 99,
+      "latencyMs": 157,
       "noteFa": "شایعات و اخبار رسمی سخت‌افزار و سیستم‌عامل‌های اپل",
       "publishedCount": 4
     },
@@ -196,7 +196,7 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://www.bleepingcomputer.com/feed/",
       "count": 15,
-      "latencyMs": 79,
+      "latencyMs": 147,
       "noteFa": "مرجع امنیت سایبری، باج‌افزارها و آپدیت‌های امنیتی",
       "publishedCount": 4
     },
@@ -207,7 +207,7 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://www.wired.com/feed/rss",
       "count": 35,
-      "latencyMs": 109,
+      "latencyMs": 143,
       "noteFa": "فناوری‌های نوظهور، امنیت و علم",
       "publishedCount": 4
     },
@@ -218,7 +218,7 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://www.engadget.com/rss.xml",
       "count": 20,
-      "latencyMs": 137,
+      "latencyMs": 168,
       "noteFa": "گجت‌ها، لپ‌تاپ، موبایل و تکنولوژی مصرفی",
       "publishedCount": 4
     },
@@ -229,7 +229,7 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://www.cnet.com/rss/news/",
       "count": 25,
-      "latencyMs": 150,
+      "latencyMs": 158,
       "noteFa": "محصولات دیجیتال، تکنولوژی و بررسی تجهیزات",
       "publishedCount": 4
     },
@@ -240,8 +240,8 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "error",
       "feedUsed": "https://www.techradar.com/feeds/all",
       "count": 0,
-      "latencyMs": 330,
-      "error": "XML parse failed (https://www.techradar.com/feeds/all): unclosed CDATA section: line 1387, column 2332",
+      "latencyMs": 374,
+      "error": "XML parse failed (https://www.techradar.com/feeds/all): unclosed CDATA section: line 1419, column 12985",
       "noteFa": "کامپیوتر، لپ‌تاپ، موبایل و فناوری‌های جدید",
       "publishedCount": 0
     },
@@ -252,7 +252,7 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://www.technologyreview.com/feed/",
       "count": 10,
-      "latencyMs": 197,
+      "latencyMs": 82,
       "noteFa": "هوش مصنوعی، فناوری‌های آینده و تحقیقات علمی",
       "publishedCount": 3
     },
@@ -263,33 +263,187 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://www.phoronix.com/rss.php",
       "count": 32,
-      "latencyMs": 83,
+      "latencyMs": 146,
       "noteFa": "لینوکس، کرنل، درایورهای گرافیکی و بنچمارک‌های متن‌باز",
       "publishedCount": 4
     }
   ],
   "articles": [
     {
-      "id": "tech-how-ai-solved-a-200-year-old-art-mystery-i-08f344f5",
+      "id": "tech-tech-cc7ca40a",
       "channel": "tech",
-      "category": "ai",
-      "categoryFa": "هوش مصنوعی",
-      "titleFa": "چگونه هوش مصنوعی یک معمای هنری 200 ساله را در کمتر از 30 دقیقه حل کرد",
-      "titleEn": "How AI solved a 200-year-old art mystery in less than 30 minutes",
-      "isPersianSource": false,
-      "summaryFa": "GPT-6.2 Astra از OpenAI، هنرمند احتمالی کتاب طراحی بدون امضا 1808 را در 22 دقیقه معرفی کرد. این گزارش در حوزهٔ هوش مصنوعی توسط رسانهٔ معتبر Engadget منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
+      "category": "gadgets",
+      "categoryFa": "گجت و موبایل",
+      "titleFa": "آمریکا به‌دنبال بستن راه فرار غول‌های فناوری از قوانین ضدانحصار است",
+      "titleEn": "",
+      "isPersianSource": true,
+      "summaryFa": "نهادهای نظارتی آمریکا اعلام کردند توافق‌های موسوم به جذب معکوس مشمول قوانین ضدانحصار هستند و باید گزارش شوند. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر زومیت منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
       "highlightsFa": [
-        "دسته‌بندی موضوعی: هوش مصنوعی (هوش مصنوعی)",
+        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
+        "منبع اصلی انتشار: زومیت"
+      ],
+      "image": "https://api2.zoomit.ir/media/apple-google-66b8b4629a162903d9c1d0e4?w=1920&q=75",
+      "sourceId": "zoomit",
+      "sourceName": "زومیت",
+      "sourceHomepage": "https://www.zoomit.ir/",
+      "url": "https://www.zoomit.ir/business/473424-ftc-doj-antitrust-reverse-acquihires/",
+      "publishedAt": "2026-12-20T02:30:00+00:00",
+      "alsoReportedBy": [],
+      "featured": true
+    },
+    {
+      "id": "tech-linux-7-5-to-drop-its-bios-memory-corrupti-667fee6a",
+      "channel": "tech",
+      "category": "software",
+      "categoryFa": "نرم‌افزار و امنیت",
+      "titleFa": "لینوکس 7.5 بررسی خرابی حافظه بایوس خود را حذف می کند - بیش از 5 سال خراب شده است",
+      "titleEn": "Linux 7.5 To Drop Its BIOS Memory Corruption Checker - It's Been Broken 5+ Years",
+      "isPersianSource": false,
+      "summaryFa": "هسته آینده لینوکس 7.5 قرار است بررسی کننده خرابی حافظه داخلی بایوس خود را حذف کند. این ویژگی از اواسط سال 2021 بدون اینکه کسی متوجه شود تا کنون شکسته شده است و کاربرد آن در دنیای مدرن بسیار محدود به غیر عملی است. این گزارش در حوزهٔ نرم‌افزار و امنیت توسط رسانهٔ معتبر Phoronix منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: نرم‌افزار و امنیت (نرم‌افزار و امنیت)",
+        "منبع اصلی انتشار: Phoronix"
+      ],
+      "image": "",
+      "sourceId": "phoronix",
+      "sourceName": "Phoronix",
+      "sourceHomepage": "https://www.phoronix.com/",
+      "url": "https://www.phoronix.com/news/Linux-Dropping-BIOS-Mem-Check",
+      "publishedAt": "2026-12-20T01:37:47+00:00",
+      "alsoReportedBy": [],
+      "featured": true
+    },
+    {
+      "id": "tech-what-do-the-different-lines-mean-on-google-50131d1f",
+      "channel": "tech",
+      "category": "gadgets",
+      "categoryFa": "گجت و موبایل",
+      "titleFa": "خطوط مختلف در Google Maps به چه معنا هستند؟",
+      "titleEn": "What do the different lines mean on Google Maps?",
+      "isPersianSource": false,
+      "summaryFa": "Google Maps از رنگ ها برای نشان دادن سرعت حرکت ترافیک استفاده می کند که به اندازه کافی شهودی هستند. اما خطوط آبی و سبز نازک تر به چه معنا هستند؟. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر Engadget منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
         "منبع اصلی انتشار: Engadget"
       ],
-      "image": "https://www.engadget.com/img/gallery/how-ai-solved-a-200-year-old-art-mystery-in-less-than-30-minutes/l-intro-1796839867.jpg",
+      "image": "https://www.engadget.com/img/gallery/what-do-the-different-lines-mean-on-google-maps/l-intro-1796852259.jpg",
       "sourceId": "engadget",
       "sourceName": "Engadget",
       "sourceHomepage": "https://www.engadget.com/",
-      "url": "https://www.engadget.com/2345312/how-ai-solved-200-year-old-art-mystery/",
-      "publishedAt": "2026-12-19T22:30:00+00:00",
+      "url": "https://www.engadget.com/2345348/google-maps-different-lines-meaning/",
+      "publishedAt": "2026-12-20T01:30:00+00:00",
       "alsoReportedBy": [],
       "featured": true
+    },
+    {
+      "id": "tech-what-does-it-mean-when-your-roku-player-ha-f70448ed",
+      "channel": "tech",
+      "category": "gadgets",
+      "categoryFa": "گجت و موبایل",
+      "titleFa": "وقتی پخش کننده Roku شما چراغ قرمز دارد به چه معناست؟",
+      "titleEn": "What does it mean when your Roku player has a red light?",
+      "isPersianSource": false,
+      "summaryFa": "بیابید که چگونه استریمر خود را مانند جدید اجرا کنید. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر Engadget منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
+        "منبع اصلی انتشار: Engadget"
+      ],
+      "image": "https://www.engadget.com/img/gallery/what-does-it-mean-when-your-roku-player-has-a-red-light/l-intro-1796849431.jpg",
+      "sourceId": "engadget",
+      "sourceName": "Engadget",
+      "sourceHomepage": "https://www.engadget.com/",
+      "url": "https://www.engadget.com/2345343/red-light-on-roku-player-meaning/",
+      "publishedAt": "2026-12-20T01:00:00+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-these-chromebooks-will-stop-getting-update-030f215e",
+      "channel": "tech",
+      "category": "gadgets",
+      "categoryFa": "گجت و موبایل",
+      "titleFa": "این کروم‌بوک‌ها در سال ۲۰۲۷ به‌روزرسانی دریافت نمی‌کنند",
+      "titleEn": "These Chromebooks will stop getting updates in 2027",
+      "isPersianSource": false,
+      "summaryFa": "می‌توانید به استفاده از Chromebook خود ادامه دهید، اما در پایان به‌روزرسانی‌ها مواردی وجود دارد که باید در نظر بگیرید. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر Engadget منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
+        "منبع اصلی انتشار: Engadget"
+      ],
+      "image": "https://www.engadget.com/img/gallery/these-chromebooks-will-stop-getting-updates-in-2027/l-intro-1796920574.jpg",
+      "sourceId": "engadget",
+      "sourceName": "Engadget",
+      "sourceHomepage": "https://www.engadget.com/",
+      "url": "https://www.engadget.com/2345332/chromebooks-stop-getting-updates-2027/",
+      "publishedAt": "2026-12-20T00:30:00+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-9-things-you-should-never-do-with-lithium-9c6b5603",
+      "channel": "tech",
+      "category": "gadgets",
+      "categoryFa": "گجت و موبایل",
+      "titleFa": "9 کاری که هرگز نباید با باتری های لیتیوم یون انجام دهید",
+      "titleEn": "9 things you should never do with lithium-ion batteries",
+      "isPersianSource": false,
+      "summaryFa": "اگر مشکلی پیش بیاید، باتری ها می توانند خطرات بزرگی ایجاد کنند، بنابراین باید بدانید که چگونه با آنها به درستی رفتار کنید. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر Engadget منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
+        "منبع اصلی انتشار: Engadget"
+      ],
+      "image": "https://www.engadget.com/img/gallery/10-things-you-should-never-do-with-lithium-ion-batteries/l-intro-1796838265.jpg",
+      "sourceId": "engadget",
+      "sourceName": "Engadget",
+      "sourceHomepage": "https://www.engadget.com/",
+      "url": "https://www.engadget.com/2345023/lithium-ion-batteries-things-you-should-never-do/",
+      "publishedAt": "2026-12-20T00:15:00+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-the-year-ai-got-better-and-the-backlash-go-e0308b72",
+      "channel": "tech",
+      "category": "ai",
+      "categoryFa": "هوش مصنوعی",
+      "titleFa": "سالی که هوش مصنوعی بهتر شد و واکنش منفی بدتر شد",
+      "titleEn": "The year AI got better, and the backlash got worse",
+      "isPersianSource": false,
+      "summaryFa": "امروز، هیدن فیلد، گزارشگر ارشد هوش مصنوعی Verge برای بررسی هوش مصنوعی پایان سال ما بازگشته است، جایی که ما به بررسی سوالات شما در مورد هوش مصنوعی و نحوه پوشش آن می پردازیم. و ما چیزهای زیادی برای پوشش داشتیم. این سالی بود که هوش مصنوعی از ربات‌های چت به عوامل تبدیل شد، زمانی که مدل‌ها به طرز شگفت‌انگیزی توانمندتر شدند و عموم مردم از همه آن‌ها عصبانی‌تر شدند: مراکز داده، پول و مدیران اجرایی فناوری که در کاخ سفید صف کشیده بودند. Anthropic از یک شرکت شرکتی خواب‌آلود به یک شرکت عمومی تبدیل شد، جنسن هوانگ انویدیا از چهره صنعت به ستاره یک جلسه استماع کنگره تبدیل شد، و اکنون یک کنگره دموکرات جدید متعهد شده است که این فناوری را برگزار کند. این گزارش در حوزهٔ هوش مصنوعی توسط رسانهٔ معتبر The Verge منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: هوش مصنوعی (هوش مصنوعی)",
+        "منبع اصلی انتشار: The Verge"
+      ],
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268921_Decoder_Lead_Art_for_12_19_EOY_AI_wrapup_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "sourceId": "the-verge",
+      "sourceName": "The Verge",
+      "sourceHomepage": "https://www.theverge.com/",
+      "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+      "publishedAt": "2026-12-20T00:06:08+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-tech-a26c27ab",
+      "channel": "tech",
+      "category": "software",
+      "categoryFa": "نرم‌افزار و امنیت",
+      "titleFa": "یک نقص امنیتی عجیب، ۳۷ میلیون وسیله هوشمند خانگی را در معرض هک قرار داد",
+      "titleEn": "",
+      "isPersianSource": true,
+      "summaryFa": "آسیب‌پذیری امنیتی گسترده در نرم‌افزار محصولات گووی، ۳۷ میلیون دستگاه خانه هوشمند را در معرض خطر نفوذ و کنترل از راه دور قرار داد. این گزارش در حوزهٔ نرم‌افزار و امنیت توسط رسانهٔ معتبر زومیت منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: نرم‌افزار و امنیت (نرم‌افزار و امنیت)",
+        "منبع اصلی انتشار: زومیت"
+      ],
+      "image": "https://api2.zoomit.ir/media/smart-home-outdoor-lighting-security-6b260daca905481a53d13e28?w=1920&q=75",
+      "sourceId": "zoomit",
+      "sourceName": "زومیت",
+      "sourceHomepage": "https://www.zoomit.ir/",
+      "url": "https://www.zoomit.ir/security/473423-govee-smart-home-security-flaws/",
+      "publishedAt": "2026-12-19T23:15:00+00:00",
+      "alsoReportedBy": [],
+      "featured": false
     },
     {
       "id": "tech-apple-says-its-siri-team-is-building-the-n-b39cef20",
@@ -311,7 +465,7 @@ window.__VALHALLA_TECH_NEWS__ = {
       "url": "https://9to5mac.com/2026/12/19/apple-siri-ai-agents-on-device/",
       "publishedAt": "2026-12-19T22:11:01+00:00",
       "alsoReportedBy": [],
-      "featured": true
+      "featured": false
     },
     {
       "id": "tech-today-s-nyt-wordle-hints-answer-and-help-f-f7db63ce",
@@ -332,28 +486,6 @@ window.__VALHALLA_TECH_NEWS__ = {
       "sourceHomepage": "https://www.cnet.com/",
       "url": "https://www.cnet.com/tech/gaming/todays-wordle-hints-answer-december-20-puzzle-2010/",
       "publishedAt": "2026-12-19T22:00:06+00:00",
-      "alsoReportedBy": [],
-      "featured": true
-    },
-    {
-      "id": "tech-what-s-the-difference-between-a-power-stri-42812c48",
-      "channel": "tech",
-      "category": "gadgets",
-      "categoryFa": "گجت و موبایل",
-      "titleFa": "تفاوت بین نوار برق و محافظ برق چیست؟",
-      "titleEn": "What's the difference between a power strip and a surge protector?",
-      "isPersianSource": false,
-      "summaryFa": "هم نوارهای برق و هم محافظ‌های برق به شما امکان می‌دهند چیزهای بیشتری را به یک پریز وصل کنید، اما فقط یکی از آن‌ها از نوسانات محافظت می‌کند - برای حدس زدن کدام یک جوایزی وجود ندارد. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر Engadget منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
-        "منبع اصلی انتشار: Engadget"
-      ],
-      "image": "https://www.engadget.com/img/gallery/whats-the-difference-between-a-power-strip-and-a-surge-protector/l-intro-1796845671.jpg",
-      "sourceId": "engadget",
-      "sourceName": "Engadget",
-      "sourceHomepage": "https://www.engadget.com/",
-      "url": "https://www.engadget.com/2345303/surge-protector-vs-power-strip-differences/",
-      "publishedAt": "2026-12-19T22:00:00+00:00",
       "alsoReportedBy": [],
       "featured": false
     },
@@ -402,28 +534,6 @@ window.__VALHALLA_TECH_NEWS__ = {
       "featured": false
     },
     {
-      "id": "tech-everything-on-your-ps5-you-can-and-can-t-s-3c3670bf",
-      "channel": "tech",
-      "category": "gadgets",
-      "categoryFa": "گجت و موبایل",
-      "titleFa": "همه چیز را در PS5 خود می توانید (و نمی توانید) روی یک درایو خارجی USB ذخیره کنید",
-      "titleEn": "Everything on your PS5 you can (and can't) store on a USB external drive",
-      "isPersianSource": false,
-      "summaryFa": "بازی‌ها بزرگ‌تر از همیشه هستند، به این معنی که فضای اضافی برای PS5 شما تقریباً اجتناب‌ناپذیر است. هر چند محدودیتی در مورد آنچه می توانید به صورت خارجی بازی کنید وجود دارد. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر Engadget منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
-        "منبع اصلی انتشار: Engadget"
-      ],
-      "image": "https://www.engadget.com/img/gallery/everything-on-your-ps5-you-can-and-cant-store-on-a-usb-external-drive/l-intro-1796847254.jpg",
-      "sourceId": "engadget",
-      "sourceName": "Engadget",
-      "sourceHomepage": "https://www.engadget.com/",
-      "url": "https://www.engadget.com/2345299/everything-ps5-can-cant-store-usb-external-drive/",
-      "publishedAt": "2026-12-19T21:30:00+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
       "id": "tech-kathy-hochul-s-veto-looks-like-good-news-f-767d82bf",
       "channel": "tech",
       "category": "ai",
@@ -442,28 +552,6 @@ window.__VALHALLA_TECH_NEWS__ = {
       "sourceHomepage": "https://techcrunch.com/",
       "url": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/",
       "publishedAt": "2026-12-19T21:26:42+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-4-useful-tricks-to-get-the-most-out-of-you-7fd63e12",
-      "channel": "tech",
-      "category": "gadgets",
-      "categoryFa": "گجت و موبایل",
-      "titleFa": "4 ترفند مفید برای استفاده حداکثری از دکمه سریع ساعت گلکسی سامسونگ",
-      "titleEn": "4 useful tricks to get the most out of your Samsung Galaxy Watch's quick button",
-      "isPersianSource": false,
-      "summaryFa": "با استفاده از ساعت یا برنامه Galaxy Wearable، کاری را که دکمه سریع Galaxy Watch انجام می دهد، از کرونومتر یا چراغ قوه تا تمرین مورد علاقه خود تغییر دهید. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر Engadget منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
-        "منبع اصلی انتشار: Engadget"
-      ],
-      "image": "https://www.engadget.com/img/gallery/4-useful-tricks-to-get-the-most-out-of-your-samsung-galaxy-watchs-quick-button/l-intro-1796921709.jpg",
-      "sourceId": "engadget",
-      "sourceName": "Engadget",
-      "sourceHomepage": "https://www.engadget.com/",
-      "url": "https://www.engadget.com/2345294/underrated-samsung-galaxy-watch-tricks-tips-quick-setup/",
-      "publishedAt": "2026-12-19T21:00:00+00:00",
       "alsoReportedBy": [],
       "featured": false
     },
@@ -622,28 +710,6 @@ window.__VALHALLA_TECH_NEWS__ = {
       "featured": false
     },
     {
-      "id": "tech-tech-db703a2c",
-      "channel": "tech",
-      "category": "gadgets",
-      "categoryFa": "گجت و موبایل",
-      "titleFa": "تورم و افق آینده‌؛ چرا رؤیاهای پنج‌ساله‌مان به آخر همین ماه خلاصه شدند؟",
-      "titleEn": "",
-      "isPersianSource": true,
-      "summaryFa": "وقتی قیمت‌ها مدام عوض می‌شوند، خریدهای ماه بعد جلو می‌افتند و برنامه‌های چندساله عقب می‌روند. کم‌کم حتی تاریخ شروعشان را هم کنار می‌گذاریم. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر زومیت منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
-        "منبع اصلی انتشار: زومیت"
-      ],
-      "image": "https://api2.zoomit.ir/media/money-grocery-inflation-concept-6b26d4a0ae5afc5f6f4a2b1c?w=1920&q=75",
-      "sourceId": "zoomit",
-      "sourceName": "زومیت",
-      "sourceHomepage": "https://www.zoomit.ir/",
-      "url": "https://www.zoomit.ir/economics/473487-inflation-shrinking-future-featured/",
-      "publishedAt": "2026-12-19T20:30:00+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
       "id": "tech-is-anthropic-restricting-ai-research-for-s-a0810aa1",
       "channel": "tech",
       "category": "ai",
@@ -662,28 +728,6 @@ window.__VALHALLA_TECH_NEWS__ = {
       "sourceHomepage": "https://techcrunch.com/",
       "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
       "publishedAt": "2026-12-19T20:05:57+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-s23-fe-one-ui-9-c9274e7d",
-      "channel": "tech",
-      "category": "gadgets",
-      "categoryFa": "گجت و موبایل",
-      "titleFa": "گلکسی S23 FE آپدیت شد؛ اما خبری از One UI 9 نیست",
-      "titleEn": "",
-      "isPersianSource": true,
-      "summaryFa": "سامسونگ آپدیت جدیدی برای گلکسی S23 FE منتشر کرد که برخلاف انتظار کاربران، شامل رابط کاربری One UI 9.0 نمی‌شود. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر زومیت منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
-        "منبع اصلی انتشار: زومیت"
-      ],
-      "image": "https://api2.zoomit.ir/media/galaxy-s23-fe-edge-screen-6542498f7c0c309f944301dd?w=1920&q=75",
-      "sourceId": "zoomit",
-      "sourceName": "زومیت",
-      "sourceHomepage": "https://www.zoomit.ir/",
-      "url": "https://www.zoomit.ir/mobile/473420-galaxy-s23-fe-december-update/",
-      "publishedAt": "2026-12-19T20:00:00+00:00",
       "alsoReportedBy": [],
       "featured": false
     },
@@ -1350,28 +1394,6 @@ window.__VALHALLA_TECH_NEWS__ = {
       "featured": false
     },
     {
-      "id": "tech-linux-7-5-amd-edac-driver-ready-for-zen-6-1c70abb1",
-      "channel": "tech",
-      "category": "hardware",
-      "categoryFa": "سخت‌افزار و تراشه",
-      "titleFa": "درایور Linux 7.5 AMD EDAC برای مشتریان Zen 6 با حافظه ECC آماده است",
-      "titleEn": "Linux 7.5 AMD EDAC Driver Ready For Zen 6 Clients With ECC Memory",
-      "isPersianSource": false,
-      "summaryFa": "در میان تعداد فزاینده درخواست‌های اولیه برای ادغام کد که برای کرنل Linux 7.5 آینده ارسال شده‌اند، تغییرات «EDAC» یا «تشخیص و اصلاح خطا» نیز وجود دارد که امروز ارسال شد. این گزارش در حوزهٔ سخت‌افزار توسط رسانهٔ معتبر Phoronix منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: سخت‌افزار و تراشه (سخت‌افزار)",
-        "منبع اصلی انتشار: Phoronix"
-      ],
-      "image": "",
-      "sourceId": "phoronix",
-      "sourceName": "Phoronix",
-      "sourceHomepage": "https://www.phoronix.com/",
-      "url": "https://www.phoronix.com/news/Linux-7.5-EDAC",
-      "publishedAt": "2026-12-19T13:42:27+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
       "id": "tech-gta-vi-688eabd1",
       "channel": "tech",
       "category": "hardware",
@@ -1636,28 +1658,6 @@ window.__VALHALLA_TECH_NEWS__ = {
       "featured": false
     },
     {
-      "id": "tech-the-year-ai-got-better-and-the-backlash-go-e0308b72",
-      "channel": "tech",
-      "category": "ai",
-      "categoryFa": "هوش مصنوعی",
-      "titleFa": "سالی که هوش مصنوعی بهتر شد و واکنش منفی بدتر شد",
-      "titleEn": "The year AI got better, and the backlash got worse",
-      "isPersianSource": false,
-      "summaryFa": "امروز، هیدن فیلد، گزارشگر ارشد هوش مصنوعی Verge برای بررسی هوش مصنوعی پایان سال ما بازگشته است، جایی که ما به بررسی سوالات شما در مورد هوش مصنوعی و نحوه پوشش آن می پردازیم. و ما چیزهای زیادی برای پوشش داشتیم. این سالی بود که هوش مصنوعی از ربات‌های چت به عوامل تبدیل شد، زمانی که مدل‌ها به طرز شگفت‌انگیزی توانمندتر شدند و عموم مردم از همه آن‌ها عصبانی‌تر شدند: مراکز داده، پول و مدیران اجرایی فناوری که در کاخ سفید صف کشیده بودند. Anthropic از یک شرکت شرکتی خواب‌آلود به یک شرکت عمومی تبدیل شد، جنسن هوانگ انویدیا از چهره صنعت به ستاره یک جلسه استماع کنگره تبدیل شد، و اکنون یک کنگره دموکرات جدید متعهد شده است که این فناوری را برگزار کند. این گزارش در حوزهٔ هوش مصنوعی توسط رسانهٔ معتبر The Verge منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: هوش مصنوعی (هوش مصنوعی)",
-        "منبع اصلی انتشار: The Verge"
-      ],
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268921_Decoder_Lead_Art_for_12_19_EOY_AI_wrapup_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "sourceId": "the-verge",
-      "sourceName": "The Verge",
-      "sourceHomepage": "https://www.theverge.com/",
-      "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
-      "publishedAt": "2026-12-19T05:56:32+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
       "id": "tech-meta-to-use-muse-ai-chats-for-facebook-and-1376b1c7",
       "channel": "tech",
       "category": "ai",
@@ -1816,7 +1816,7 @@ window.__VALHALLA_TECH_NEWS__ = {
       "channel": "tech",
       "category": "gadgets",
       "categoryFa": "گجت و موبایل",
-      "titleFa": "Nomad دوباره به دنیای اندروید بازگشته است و قاب‌های چرمی آن برای Galaxy S26 Ultra ارزش انتظار را داشتند.",
+      "titleFa": "Nomad به اندروید بازگشته است و قاب های چرمی Galaxy S26 Ultra ارزش انتظار را داشت",
       "titleEn": "Nomad is back on Android, and its Galaxy S26 Ultra leather cases were worth the wait",
       "isPersianSource": false,
       "summaryFa": "اگر کمی با لوازم جانبی آیفون سر و کار داشته‌اید، حتماً Nomad را می‌شناسید. این شرکت سال‌هاست که برخی از بهترین قاب‌های چرمی موجود را تولید می‌کند، اما صاحبان گوشی‌های اندرویدی بیشتر مجبور بودند از دور به آنها نگاه کنند. آخرین قاب‌های Nomad برای گوشی‌های اندرویدی مربوط به گوشی Pixel 4 در سال ۲۰۱۹ بود. این موضوع با Galaxy S26 Ultra تغییر می‌کند. Nomad اکنون سه قاب چرمی Horween برای بزرگترین گوشی سامسونگ تولید می‌کند و این شرکت می‌گوید این تنها آغاز کار برای خط تولید Galaxy آن است. بعد از چند روز استفاده از آنها. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر 9to5Google منتشر شده است.",
@@ -1838,7 +1838,7 @@ window.__VALHALLA_TECH_NEWS__ = {
       "channel": "tech",
       "category": "gadgets",
       "categoryFa": "گجت و موبایل",
-      "titleFa": "این تخفیف‌های لحظه آخری Galaxy Watch تا 42% تخفیف دارند",
+      "titleFa": "این تخفیف‌های لحظه آخری Galaxy Watch تا 42 درصد تخفیف دارند",
       "titleEn": "These last-minute Galaxy Watch deals are up to 42% off",
       "isPersianSource": false,
       "summaryFa": "یک Samsung Galaxy Watch جدید را با قیمت تنها 229 دلار خریداری کنید، هنوز هم زمان برای ارسال قبل از کریسمس وجود دارد. بیشتر…. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر 9to5Google منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
