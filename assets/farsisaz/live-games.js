@@ -1,8 +1,20 @@
 window.__VALHALLA_FARSISAZ__ = {
   "source": "https://farsisaz.com/",
-  "updatedAt": "2026-12-20T00:21:14.808902+00:00",
+  "updatedAt": "2026-12-20T07:28:32.183419+00:00",
   "total": 5,
   "games": [
+    {
+      "key": "mafia-2-definitive-edition",
+      "tabLabel": "Mafia II",
+      "titleFa": "مافیا 2",
+      "speaker": "MAFIA II · مافیا 2",
+      "platform": "PC",
+      "img": "https://farsisaz.com/wp-content/uploads/2026/12/mafia2-cover.png",
+      "fallback": "assets/artbooks/01-god-of-war-ragnarok.jpg",
+      "link": "https://farsisaz.com/product/mafia-2-definitive-edition/",
+      "en": "\"Mafia II — Full Persian Story Experience.\"",
+      "fa": "«گاهی برای رسیدن به رؤیای آمریکایی، باید از مسیری عبور کنی که هیچ راه برگشتی ندارد»"
+    },
     {
       "key": "grand-theft-auto-vi",
       "tabLabel": "GTA VI",
@@ -10,7 +22,7 @@ window.__VALHALLA_FARSISAZ__ = {
       "speaker": "LUCIA · GRAND THEFT AUTO VI",
       "platform": "PC · PS4 / PS5",
       "img": "https://farsisaz.com/wp-content/uploads/2026/11/GTA-Vi-gallery-1.jpg",
-      "fallback": "assets/artbooks/01-god-of-war-ragnarok.jpg",
+      "fallback": "assets/artbooks/02-cyberpunk-2077.jpg",
       "link": "https://farsisaz.com/product/grand-theft-auto-vi/",
       "en": "\"The only way we get through this is by sticking together.\"",
       "fa": "«تنها راهی که از این وضعیت بیرون بیاییم این است که پشت هم بایستیم.»"
@@ -22,7 +34,7 @@ window.__VALHALLA_FARSISAZ__ = {
       "speaker": "HERSHEL · ZERO PARADES",
       "platform": "PC",
       "img": "https://farsisaz.com/wp-content/uploads/2026/10/zero-parades-cover.jpg",
-      "fallback": "assets/artbooks/02-cyberpunk-2077.jpg",
+      "fallback": "assets/artbooks/05-the-witcher.jpg",
       "link": "https://farsisaz.com/product/zero-parades-for-dead-spies/",
       "en": "\"The hardest mission is facing the past that never lets you go.\"",
       "fa": "«سخت‌ترین مأموریت، روبه‌رو شدن با گذشته‌ای است که هنوز رهایت نمی‌کند.»"
@@ -34,7 +46,7 @@ window.__VALHALLA_FARSISAZ__ = {
       "speaker": "ARTYOM · METRO EXODUS",
       "platform": "PC",
       "img": "https://farsisaz.com/wp-content/uploads/2026/10/metro-exodus-cover.jpg",
-      "fallback": "assets/artbooks/05-the-witcher.jpg",
+      "fallback": "assets/artbooks/03-elden-ring.jpg",
       "link": "https://farsisaz.com/product/metro-exodus/",
       "en": "\"If not us, then who?\"",
       "fa": "«اگر ما برای آینده نجنگیم، پس چه کسی می‌جنگد؟»"
@@ -46,22 +58,10 @@ window.__VALHALLA_FARSISAZ__ = {
       "speaker": "BAYEK · ASSASSIN'S CREED ORIGINS",
       "platform": "PC",
       "img": "https://farsisaz.com/wp-content/uploads/2026/09/assassins-creed-origins-cover.jpeg",
-      "fallback": "assets/artbooks/03-elden-ring.jpg",
+      "fallback": "assets/artbooks/07-ac-valhalla.jpg",
       "link": "https://farsisaz.com/product/asassins-creed-origins/",
       "en": "\"Sleep? I never sleep. I just wait in the shadows.\"",
       "fa": "«خواب؟ من هرگز نمی‌خوابم؛ فقط در میان سایه‌ها منتظر می‌مانم.»"
-    },
-    {
-      "key": "ace-combat-8-wings-of-theve",
-      "tabLabel": "Ace Combat 8",
-      "titleFa": "نبرد هوایی ۸: بال‌های تِو",
-      "speaker": "PILOT · ACE COMBAT 8",
-      "platform": "PC",
-      "img": "https://farsisaz.com/wp-content/uploads/2026/10/ace-combat-8-cover.jpg",
-      "fallback": "assets/artbooks/07-ac-valhalla.jpg",
-      "link": "https://farsisaz.com/product/ace-combat-8-wings-of-theve/",
-      "en": "\"When the sky falls, only one wing can reclaim it.\"",
-      "fa": "«وقتی آسمان سقوط می‌کند، فقط یک خلبان می‌تواند دوباره آن را پس بگیرد.»"
     }
   ]
 };
