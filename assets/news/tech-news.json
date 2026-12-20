@@ -3,7 +3,7 @@
   "titleFa": "تازه‌های تکنولوژی",
   "titleEn": "Valhalla Tech News",
   "subtitleFa": "پوشش زنده و گلچین‌شدهٔ اخبار هوش مصنوعی، سخت‌افزار، موبایل و امنیت سایبری از معتبرترین رسانه‌های ایرانی و جهانی",
-  "updatedAt": "2026-12-20T19:50:57.464502+00:00",
+  "updatedAt": "2026-12-20T23:10:13.425251+00:00",
   "maxAgeDays": 10,
   "categories": [
     {
@@ -28,10 +28,10 @@
     }
   ],
   "stats": {
-    "totalFetched": 427,
-    "duplicatesRemoved": 18,
+    "totalFetched": 411,
+    "duplicatesRemoved": 21,
     "published": 75,
-    "sourcesOk": 20,
+    "sourcesOk": 19,
     "sourcesTotal": 21
   },
   "sourceReports": [
@@ -41,8 +41,8 @@
       "homepage": "https://www.zoomit.ir/",
       "status": "ok",
       "feedUsed": "https://www.zoomit.ir/feed/",
-      "count": 29,
-      "latencyMs": 959,
+      "count": 28,
+      "latencyMs": 957,
       "noteFa": "مرجع فارسی اخبار فناوری، موبایل، سخت‌افزار و هوش مصنوعی",
       "publishedCount": 4
     },
@@ -53,7 +53,7 @@
       "status": "ok",
       "feedUsed": "https://digiato.com/feed",
       "count": 10,
-      "latencyMs": 834,
+      "latencyMs": 923,
       "noteFa": "رسانهٔ فارسی علم، فناوری، هوش مصنوعی و اکوسیستم دیجیتال",
       "publishedCount": 4
     },
@@ -61,12 +61,13 @@
       "id": "sakhtafzarmag",
       "name": "سخت‌افزار مگ",
       "homepage": "https://www.sakhtafzarmag.com/",
-      "status": "ok",
+      "status": "error",
       "feedUsed": "https://www.sakhtafzarmag.com/feed/",
-      "count": 15,
-      "latencyMs": 2102,
+      "count": 0,
+      "latencyMs": 1978,
+      "error": "HTTP Error 502: Bad Gateway | curl: Command '['curl', '-fsSL', '--compressed', '--connect-timeout', '5', '--max-time', '16', '-A', 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) ",
       "noteFa": "رسانهٔ تخصصی فارسی سخت‌افزار، پردازنده، کارت گرافیک و PC",
-      "publishedCount": 4
+      "publishedCount": 0
     },
     {
       "id": "gadgetnews",
@@ -75,9 +76,9 @@
       "status": "ok",
       "feedUsed": "https://gadgetnews.net/category/technology/feed/",
       "count": 1,
-      "latencyMs": 3520,
+      "latencyMs": 3134,
       "noteFa": "پوشش فارسی اخبار گجت‌ها، موبایل و فناوری‌های روز",
-      "publishedCount": 0
+      "publishedCount": 1
     },
     {
       "id": "peivast",
@@ -86,7 +87,7 @@
       "status": "ok",
       "feedUsed": "https://peivast.com/feed/",
       "count": 10,
-      "latencyMs": 3815,
+      "latencyMs": 3308,
       "noteFa": "رسانهٔ تحلیلی حوزهٔ فناوری اطلاعات، اینترنت و امنیت شبکه",
       "publishedCount": 4
     },
@@ -97,7 +98,7 @@
       "status": "ok",
       "feedUsed": "https://www.theverge.com/rss/index.xml",
       "count": 10,
-      "latencyMs": 163,
+      "latencyMs": 184,
       "noteFa": "اخبار فناوری، گجت، هوش مصنوعی و محصولات جدید",
       "publishedCount": 4
     },
@@ -108,7 +109,7 @@
       "status": "ok",
       "feedUsed": "https://techcrunch.com/feed/",
       "count": 20,
-      "latencyMs": 146,
+      "latencyMs": 140,
       "noteFa": "استارتاپ‌ها، هوش مصنوعی و شرکت‌های فناوری",
       "publishedCount": 4
     },
@@ -119,7 +120,7 @@
       "status": "ok",
       "feedUsed": "https://videocardz.com/rss-feed",
       "count": 30,
-      "latencyMs": 618,
+      "latencyMs": 676,
       "noteFa": "اخبار تخصصی کارت گرافیک انویدیا، AMD، اینتل و قطعات PC",
       "publishedCount": 4
     },
@@ -130,7 +131,7 @@
       "status": "ok",
       "feedUsed": "https://wccftech.com/feed/",
       "count": 20,
-      "latencyMs": 201,
+      "latencyMs": 331,
       "noteFa": "تحلیل و اخبار سریع سخت‌افزار، نیمه‌هادی‌ها و پردازنده‌ها",
       "publishedCount": 4
     },
@@ -141,7 +142,7 @@
       "status": "ok",
       "feedUsed": "https://www.tomshardware.com/feeds/all",
       "count": 35,
-      "latencyMs": 369,
+      "latencyMs": 440,
       "noteFa": "سخت‌افزار، پردازنده، کارت گرافیک و قطعات PC",
       "publishedCount": 4
     },
@@ -152,7 +153,7 @@
       "status": "ok",
       "feedUsed": "https://feeds.arstechnica.com/arstechnica/index",
       "count": 20,
-      "latencyMs": 165,
+      "latencyMs": 112,
       "noteFa": "تحلیل تخصصی سخت‌افزار و نرم‌افزار",
       "publishedCount": 4
     },
@@ -163,7 +164,7 @@
       "status": "ok",
       "feedUsed": "https://9to5mac.com/feed/",
       "count": 35,
-      "latencyMs": 187,
+      "latencyMs": 209,
       "noteFa": "اخبار فوری محصولات اپل، آیفون، مک‌بوک و iOS",
       "publishedCount": 4
     },
@@ -174,7 +175,7 @@
       "status": "ok",
       "feedUsed": "https://9to5google.com/feed/",
       "count": 35,
-      "latencyMs": 96,
+      "latencyMs": 127,
       "noteFa": "اخبار گوگل، اندروید، پیکسل و هوش مصنوعی جمینای",
       "publishedCount": 4
     },
@@ -185,7 +186,7 @@
       "status": "ok",
       "feedUsed": "https://feeds.macrumors.com/MacRumors-All",
       "count": 20,
-      "latencyMs": 127,
+      "latencyMs": 143,
       "noteFa": "شایعات و اخبار رسمی سخت‌افزار و سیستم‌عامل‌های اپل",
       "publishedCount": 4
     },
@@ -196,7 +197,7 @@
       "status": "ok",
       "feedUsed": "https://www.bleepingcomputer.com/feed/",
       "count": 15,
-      "latencyMs": 105,
+      "latencyMs": 137,
       "noteFa": "مرجع امنیت سایبری، باج‌افزارها و آپدیت‌های امنیتی",
       "publishedCount": 4
     },
@@ -207,7 +208,7 @@
       "status": "ok",
       "feedUsed": "https://www.wired.com/feed/rss",
       "count": 35,
-      "latencyMs": 96,
+      "latencyMs": 127,
       "noteFa": "فناوری‌های نوظهور، امنیت و علم",
       "publishedCount": 4
     },
@@ -218,9 +219,9 @@
       "status": "ok",
       "feedUsed": "https://www.engadget.com/rss.xml",
       "count": 20,
-      "latencyMs": 175,
+      "latencyMs": 147,
       "noteFa": "گجت‌ها، لپ‌تاپ، موبایل و تکنولوژی مصرفی",
-      "publishedCount": 4
+      "publishedCount": 6
     },
     {
       "id": "cnet",
@@ -229,7 +230,7 @@
       "status": "ok",
       "feedUsed": "https://www.cnet.com/rss/news/",
       "count": 25,
-      "latencyMs": 106,
+      "latencyMs": 126,
       "noteFa": "محصولات دیجیتال، تکنولوژی و بررسی تجهیزات",
       "publishedCount": 4
     },
@@ -240,8 +241,8 @@
       "status": "error",
       "feedUsed": "https://www.techradar.com/feeds/all",
       "count": 0,
-      "latencyMs": 457,
-      "error": "XML parse failed (https://www.techradar.com/feeds/all): unclosed CDATA section: line 1183, column 5422",
+      "latencyMs": 441,
+      "error": "XML parse failed (https://www.techradar.com/feeds/all): unclosed CDATA section: line 1267, column 93341",
       "noteFa": "کامپیوتر، لپ‌تاپ، موبایل و فناوری‌های جدید",
       "publishedCount": 0
     },
@@ -252,9 +253,9 @@
       "status": "ok",
       "feedUsed": "https://www.technologyreview.com/feed/",
       "count": 10,
-      "latencyMs": 141,
+      "latencyMs": 129,
       "noteFa": "هوش مصنوعی، فناوری‌های آینده و تحقیقات علمی",
-      "publishedCount": 3
+      "publishedCount": 4
     },
     {
       "id": "phoronix",
@@ -263,33 +264,451 @@
       "status": "ok",
       "feedUsed": "https://www.phoronix.com/rss.php",
       "count": 32,
-      "latencyMs": 88,
+      "latencyMs": 103,
       "noteFa": "لینوکس، کرنل، درایورهای گرافیکی و بنچمارک‌های متن‌باز",
       "publishedCount": 4
     }
   ],
   "articles": [
     {
-      "id": "tech-3-cool-ai-features-you-can-try-on-your-app-d30ce903",
+      "id": "tech-tesla-s-cybertruck-is-winding-down-in-prod-865c299b",
+      "channel": "tech",
+      "category": "gadgets",
+      "categoryFa": "گجت و موبایل",
+      "titleFa": "سایبرتراک تسلا در حال کاهش است اما در بازار دست دوم آماده می شود",
+      "titleEn": "Tesla's Cybertruck is winding down in production but gearing up in the used market",
+      "isPersianSource": false,
+      "summaryFa": "شاید روزهای بحث‌برانگیز تسلا سایبرتراک به شماره افتاده باشد، اما خریداران دست دوم سریع‌تر از هر پیکاپ دیگری در بازار آن‌ها را خریداری می‌کنند. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر Engadget منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
+        "منبع اصلی انتشار: Engadget"
+      ],
+      "image": "https://www.engadget.com/img/gallery/teslas-cybertruck-is-winding-down-in-production-but-gearing-up-in-the-used-market/l-intro-1796919906.jpg",
+      "sourceId": "engadget",
+      "sourceName": "Engadget",
+      "sourceHomepage": "https://www.engadget.com/",
+      "url": "https://www.engadget.com/2345261/tesla-cybertruck-used-market-growth/",
+      "publishedAt": "2026-12-20T22:30:00+00:00",
+      "alsoReportedBy": [],
+      "featured": true
+    },
+    {
+      "id": "tech-these-are-the-best-macbook-deals-right-now-257666be",
+      "channel": "tech",
+      "category": "gadgets",
+      "categoryFa": "گجت و موبایل",
+      "titleFa": "اینها بهترین معاملات مک بوک در حال حاضر هستند: راهنمای خرید دسامبر 2026",
+      "titleEn": "These are the best MacBook deals right now: December 2026 Buyer’s Guide",
+      "isPersianSource": false,
+      "summaryFa": "در سال‌های اخیر، مک‌ها ارزان‌تر و مقرون به صرفه‌تر شده‌اند. نقطه شروع ارزان تر، حافظه و فضای ذخیره سازی بیشتر به ازای هر دلار، و معرفی مک بوک نئو. برای اولین بار، اپل شروع به تبدیل شدن به یکی از بهترین ارزش ها در بازار کرده بود. در حالی که اپل در اوایل سال جاری به دلیل کمبود مداوم حافظه، قیمت‌های خود را به شدت افزایش داد، ما در نهایت شاهد بهبود قیمت‌ها نسبت به قیمت اولیه هستیم. برای فصل تعطیلات، در مدت زمان زیادی شاهد برخی از بهترین تخفیف ها هستیم. بیشتر…. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر 9to5Mac منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
+        "منبع اصلی انتشار: 9to5Mac"
+      ],
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/macbook-pro-proled-xdr-top-down.jpg?quality=82&strip=all&w=1600",
+      "sourceId": "9to5mac",
+      "sourceName": "9to5Mac",
+      "sourceHomepage": "https://9to5mac.com/",
+      "url": "https://9to5mac.com/2026/12/20/best-macbook-deals-for-holidays-december-2026/",
+      "publishedAt": "2026-12-20T22:21:43+00:00",
+      "alsoReportedBy": [],
+      "featured": true
+    },
+    {
+      "id": "tech-today-s-nyt-strands-hints-spangram-and-ans-ffb6980b",
+      "channel": "tech",
+      "category": "gadgets",
+      "categoryFa": "گجت و موبایل",
+      "titleFa": "نکات، اسپانگرام و پاسخ‌های امروز NYT Strands برای دوشنبه، 21 دسامبر، #1023",
+      "titleEn": "Today’s NYT Strands Hints, Spangram and Answers for Monday, Dec. 21, #1023",
+      "isPersianSource": false,
+      "summaryFa": "امروز به راهنمایی Strands نیاز دارید؟ در دوشنبه، 21 دسامبر، اشاره موضوع، اسپنگرام و هر پاسخی را برای NYT Strands #1023 دریافت کنید. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر CNET منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
+        "منبع اصلی انتشار: CNET"
+      ],
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/859c9110-e596-432b-8690-95e6102759c9.jpg",
+      "sourceId": "cnet",
+      "sourceName": "CNET",
+      "sourceHomepage": "https://www.cnet.com/",
+      "url": "https://www.cnet.com/tech/gaming/todays-nyt-strands-hints-answers-spangram-december-21-puzzle-1023/",
+      "publishedAt": "2026-12-20T22:00:12+00:00",
+      "alsoReportedBy": [],
+      "featured": true
+    },
+    {
+      "id": "tech-why-ios-is-hiding-an-invisible-watermark-i-e6c153e2",
       "channel": "tech",
       "category": "ai",
       "categoryFa": "هوش مصنوعی",
-      "titleFa": "3 ویژگی جالب هوش مصنوعی که می توانید در اپل واچ خود امتحان کنید",
-      "titleEn": "3 cool AI features you can try on your Apple Watch",
+      "titleFa": "چرا iOS یک واترمارک نامرئی را در عکس های ویرایش شده با هوش مصنوعی پنهان می کند؟",
+      "titleEn": "Why iOS is hiding an invisible watermark in your AI-edited photos",
       "isPersianSource": false,
-      "summaryFa": "Apple Intelligence راه خود را به اپل واچ باز کرده است. در اینجا سه ​​ویژگی هوش مصنوعی برای امتحان کردن آخرین مدل‌ها و آنچه برای اجرای آنها نیاز دارید آورده شده است. این گزارش در حوزهٔ هوش مصنوعی توسط رسانهٔ معتبر Engadget منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
+      "summaryFa": "ابزارهای عکس هوش مصنوعی اپل ممکن است حتی پس از ویرایش‌های کوچک، اثری نامرئی بر روی تصاویر شما بر جای بگذارند. در اینجا معنی آن چیست و چگونه می توانید آن را پیدا کنید. این گزارش در حوزهٔ هوش مصنوعی توسط رسانهٔ معتبر Engadget منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
       "highlightsFa": [
         "دسته‌بندی موضوعی: هوش مصنوعی (هوش مصنوعی)",
         "منبع اصلی انتشار: Engadget"
       ],
-      "image": "https://www.engadget.com/img/gallery/3-cool-ai-features-you-can-try-on-your-apple-watch/l-intro-1796926298.jpg",
+      "image": "https://www.engadget.com/img/gallery/why-ios-is-hiding-an-invisible-watermark-in-your-ai-edited-photos/l-intro-1796846069.jpg",
       "sourceId": "engadget",
       "sourceName": "Engadget",
       "sourceHomepage": "https://www.engadget.com/",
-      "url": "https://www.engadget.com/2345350/cool-ai-features-for-apple-watch/",
+      "url": "https://www.engadget.com/2345278/why-ios-27-hides-invisible-watermark-ai-photos/",
+      "publishedAt": "2026-12-20T22:00:00+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-googlebook-apps-lab-adds-linux-app-support-e09ff5b9",
+      "channel": "tech",
+      "category": "software",
+      "categoryFa": "نرم‌افزار و امنیت",
+      "titleFa": "Googlebook 'Apps Lab' پشتیبانی برنامه لینوکس را اضافه می کند که حتی بهتر از Chromebook است",
+      "titleEn": "Googlebook ‘Apps Lab’ adds Linux app support that’s even better than Chromebook",
+      "isPersianSource": false,
+      "summaryFa": "Googlebook در جدیدترین به‌روزرسانی خود، از طریق ویژگی جدید «Apps Lab»، پشتیبانی مجدد از برنامه‌های رابط کاربری گرافیکی لینوکس را اضافه می‌کند که از این کتابخانه افزوده شده از ابزارهای کمکی پشتیبانی می‌کند، حتی بهتر از آنچه ChromeOS ارائه می‌دهد. بیشتر…. این گزارش در حوزهٔ نرم‌افزار و امنیت توسط رسانهٔ معتبر 9to5Google منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: نرم‌افزار و امنیت (نرم‌افزار و امنیت)",
+        "منبع اصلی انتشار: 9to5Google"
+      ],
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/10/Googlebook-Multiple-Apps-.jpg?quality=82&strip=all&w=1600",
+      "sourceId": "9to5google",
+      "sourceName": "9to5Google",
+      "sourceHomepage": "https://9to5google.com/",
+      "url": "https://9to5google.com/2026/12/20/googlebook-linux-apps-lab-feature/",
+      "publishedAt": "2026-12-20T21:55:00+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-dune-director-says-there-s-no-ai-in-the-fi-bb3ff95e",
+      "channel": "tech",
+      "category": "ai",
+      "categoryFa": "هوش مصنوعی",
+      "titleFa": "کارگردان \"تلماسه\" می گوید \"هیچ هوش مصنوعی در فیلم وجود ندارد\"",
+      "titleEn": "‘Dune’ director says ‘there’s no AI in the film’",
+      "isPersianSource": false,
+      "summaryFa": "اگر جایگزین خلاقیت انسان شود، مشکلی وجود دارد.». این گزارش در حوزهٔ هوش مصنوعی توسط رسانهٔ معتبر TechCrunch منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: هوش مصنوعی (هوش مصنوعی)",
+        "منبع اصلی انتشار: TechCrunch"
+      ],
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/dune-part-3.jpg?resize=1200,800",
+      "sourceId": "techcrunch",
+      "sourceName": "TechCrunch",
+      "sourceHomepage": "https://techcrunch.com/",
+      "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+      "publishedAt": "2026-12-20T21:48:42+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-bought-one-of-these-iphones-you-have-until-ac12097f",
+      "channel": "tech",
+      "category": "gadgets",
+      "categoryFa": "گجت و موبایل",
+      "titleFa": "یکی از این آیفون ها را خریدی؟ شما تا دوشنبه فرصت دارید تا سهمی از تسویه حساب 250 میلیون دلاری اپل را مطالبه کنید",
+      "titleEn": "Bought one of these iPhones? You have until Monday to claim a share of Apple’s $250 million settlement",
+      "isPersianSource": false,
+      "summaryFa": "دوشنبه، 21 دسامبر، آخرین مهلت ارسال ادعای تسویه حساب 250 میلیون دلاری اپل در خصوص ویژگی‌های هوشمند سیری و اپل است. اگر یکی از هفت مدل آیفون واجد شرایط را خریداری کرده باشید، می توانید حق پرداخت داشته باشید. بیشتر…. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر 9to5Mac منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
+        "منبع اصلی انتشار: 9to5Mac"
+      ],
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2024/09/siri-glow-activation-iphone-16-pro.jpg?quality=82&strip=all&w=1600",
+      "sourceId": "9to5mac",
+      "sourceName": "9to5Mac",
+      "sourceHomepage": "https://9to5mac.com/",
+      "url": "https://9to5mac.com/2026/12/20/apple-siri-settlement-claim-deadline/",
+      "publishedAt": "2026-12-20T21:40:12+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-tech-9d233891",
+      "channel": "tech",
+      "category": "ai",
+      "categoryFa": "هوش مصنوعی",
+      "titleFa": "مایکروسافت حتی با اشتراک یک دلاری کوپایلت برای جذب مشتری به مشکل خورده است",
+      "titleEn": "",
+      "isPersianSource": true,
+      "summaryFa": "مایکروسافت تعداد مشترکان پولی ابزار هوش مصنوعی مایکروسافت ۳۶۵ کوپایلت را به‌دلیل کاهش چشمگیر سرعت رشد در گزارش مالی اخیر اعلام نکرد. این گزارش در حوزهٔ هوش مصنوعی توسط رسانهٔ معتبر زومیت منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: هوش مصنوعی (هوش مصنوعی)",
+        "منبع اصلی انتشار: زومیت"
+      ],
+      "image": "https://api2.zoomit.ir/media/surface-laptop-7-copilot-key-6815c55b3b25d5e8d8e0af27?w=1920&q=75",
+      "sourceId": "zoomit",
+      "sourceName": "زومیت",
+      "sourceHomepage": "https://www.zoomit.ir/",
+      "url": "https://www.zoomit.ir/ai-articles/473465-microsoft-copilot-growth-slows-sharply/",
+      "publishedAt": "2026-12-20T21:40:00+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-google-antigravity-now-lets-you-create-cus-e8f4a240",
+      "channel": "tech",
+      "category": "gadgets",
+      "categoryFa": "گجت و موبایل",
+      "titleFa": "Google Antigravity اکنون به شما امکان می‌دهد تا با دریافت Remote Agents، تم‌های رابط کاربری سفارشی ایجاد کنید",
+      "titleEn": "Google Antigravity now lets you create custom UI themes as free tier gets Remote Agents",
+      "isPersianSource": false,
+      "summaryFa": "آخرین نسخه Google Antigravity تم های رابط کاربری سفارشی را معرفی می کند، در حالی که کاربران رایگان اکنون به Remote Agents دسترسی دارند. بیشتر…. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر 9to5Google منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
+        "منبع اصلی انتشار: 9to5Google"
+      ],
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Google-Antigravity-Custom-Themes.jpg?quality=82&strip=all&w=1600",
+      "sourceId": "9to5google",
+      "sourceName": "9to5Google",
+      "sourceHomepage": "https://9to5google.com/",
+      "url": "https://9to5google.com/2026/12/20/google-antigravity-custom-themes-remote-agents/",
+      "publishedAt": "2026-12-20T21:28:48+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-motorola-razr-flex-gets-us-release-date-pr-efce2091",
+      "channel": "tech",
+      "category": "gadgets",
+      "categoryFa": "گجت و موبایل",
+      "titleFa": "Motorola Razr Flex تاریخ عرضه و قیمت، مشخصات و مقایسه iPhone Duo را در ایالات متحده دریافت می کند [گالری]",
+      "titleEn": "Motorola Razr Flex gets US release date & price, specs, and iPhone Duo comparison [Gallery]",
+      "isPersianSource": false,
+      "summaryFa": "گوشی تاشوی کوچک Razr Flex موتورولا در چند روز گذشته اطلاعات زیادی از جمله آیفون Duo به بیرون درز کرده است که مشخصات و حتی قیمت آن را فاش کرده است. بیشتر…. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر 9to5Mac منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
+        "منبع اصلی انتشار: 9to5Mac"
+      ],
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/motorola-razr-flex-wf-leak-1.webp?w=1200",
+      "sourceId": "9to5mac",
+      "sourceName": "9to5Mac",
+      "sourceHomepage": "https://9to5mac.com/",
+      "url": "https://9to5google.com/2026/12/20/motorola-razr-flex-price-release-date-iphone-duo/",
+      "publishedAt": "2026-12-20T21:24:16+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-us-senate-passes-new-chip-export-controls-bf683966",
+      "channel": "tech",
+      "category": "hardware",
+      "categoryFa": "سخت‌افزار و تراشه",
+      "titleFa": "سنای آمریکا کنترل‌های جدید صادرات تراشه را تصویب کرد",
+      "titleEn": "US Senate passes new chip export controls",
+      "isPersianSource": false,
+      "summaryFa": "مجلس می تواند این لایحه را روز دوشنبه بررسی کند. این گزارش در حوزهٔ سخت‌افزار توسط رسانهٔ معتبر TechCrunch منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: سخت‌افزار و تراشه (سخت‌افزار)",
+        "منبع اصلی انتشار: TechCrunch"
+      ],
+      "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2264644532.jpg?resize=1200,800",
+      "sourceId": "techcrunch",
+      "sourceName": "TechCrunch",
+      "sourceHomepage": "https://techcrunch.com/",
+      "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+      "publishedAt": "2026-12-20T21:05:06+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-5-apple-carplay-workarounds-to-try-when-yo-3e866d48",
+      "channel": "tech",
+      "category": "gadgets",
+      "categoryFa": "گجت و موبایل",
+      "titleFa": "5 راه حل Apple CarPlay برای امتحان کردن در صورت قطع سرویس آیفون شما",
+      "titleEn": "5 Apple CarPlay workarounds to try when your iPhone loses service",
+      "isPersianSource": false,
+      "summaryFa": "در صورتی که مجبور به رانندگی در جایی بدون سرویس تلفن همراه باشید، می توانید چند چیز را در آیفون خود دانلود کنید. متأسفانه سیری عمدتاً یک علت گمشده است. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر Engadget منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
+        "منبع اصلی انتشار: Engadget"
+      ],
+      "image": "https://www.engadget.com/img/gallery/5-apple-carplay-workarounds-to-try-when-your-iphone-loses-service/l-intro-1796851394.jpg",
+      "sourceId": "engadget",
+      "sourceName": "Engadget",
+      "sourceHomepage": "https://www.engadget.com/",
+      "url": "https://www.engadget.com/2345313/apple-carplay-workarounds-for-lost-iphone-internet-service/",
+      "publishedAt": "2026-12-20T21:00:00+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-linux-7-4-released-with-greater-performanc-f07a5e26",
+      "channel": "tech",
+      "category": "hardware",
+      "categoryFa": "سخت‌افزار و تراشه",
+      "titleFa": "Linux 7.4 با عملکرد بهتر، AMD HDMI 2.1 به صورت پیش فرض و سخت افزار جدید منتشر شد",
+      "titleEn": "Linux 7.4 Released With Greater Performance, AMD HDMI 2.1 By Default & New Hardware",
+      "isPersianSource": false,
+      "summaryFa": "همانطور که پیش بینی می شد، هسته پایدار لینوکس 7.4 امروز به عنوان نسخه نهایی هسته 2026 منتشر شد. نسخه هسته 2026 LTS هنوز به طور رسمی به عنوان آخرین نسخه اصلی هسته اصلی سال تقویم اعلام نشده است، اما Greg KH قبلاً پیشنهاد کرده بود که لینوکس 7.3 احتمالاً نسخه LTS خواهد بود. این گزارش در حوزهٔ سخت‌افزار توسط رسانهٔ معتبر Phoronix منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: سخت‌افزار و تراشه (سخت‌افزار)",
+        "منبع اصلی انتشار: Phoronix"
+      ],
+      "image": "",
+      "sourceId": "phoronix",
+      "sourceName": "Phoronix",
+      "sourceHomepage": "https://www.phoronix.com/",
+      "url": "https://www.phoronix.com/news/Linux-7.4-Released",
+      "publishedAt": "2026-12-20T20:53:35+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-tech-d4c5da4f",
+      "channel": "tech",
+      "category": "gadgets",
+      "categoryFa": "گجت و موبایل",
+      "titleFa": "آیا زمین شبیه سیاره‌های زیست‌پذیر به‌نظر می‌رسد؟ آزمایش جدید ناسا پاسخ می‌دهد",
+      "titleEn": "",
+      "isPersianSource": true,
+      "summaryFa": "بازتاب نور خورشید از اقیانوس‌های زمین می‌تواند سرنخی ارزشمند برای اخترشناسان در شناسایی سیاره‌های فراخورشیدی زیست‌پذیر باشد. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر زومیت منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
+        "منبع اصلی انتشار: زومیت"
+      ],
+      "image": "https://api2.zoomit.ir/media/earth-osiris-apex-6b283b202f2d1ef622501741?w=1920&q=75",
+      "sourceId": "zoomit",
+      "sourceName": "زومیت",
+      "sourceHomepage": "https://www.zoomit.ir/",
+      "url": "https://www.zoomit.ir/space/473534-far-away-earth-like-alien-planet/",
+      "publishedAt": "2026-12-20T20:50:00+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-apple-s-ios-won-t-autocorrect-certain-word-98ec3f2b",
+      "channel": "tech",
+      "category": "software",
+      "categoryFa": "نرم‌افزار و امنیت",
+      "titleFa": "iOS اپل کلمات و عبارات خاصی را برای شما تصحیح خودکار نمی کند - دلیل آن در اینجا آمده است",
+      "titleEn": "Apple's iOS won't autocorrect certain words and phrases for you — here's why",
+      "isPersianSource": false,
+      "summaryFa": "یک محقق یک لیست مخفی در داخل iOS پیدا کرد که آیفون شما را از پیش بینی کلمات و عبارات خاص باز می دارد. در اینجا چیزی است که ما تاکنون در مورد آن می دانیم. این گزارش در حوزهٔ نرم‌افزار و امنیت توسط رسانهٔ معتبر Engadget منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: نرم‌افزار و امنیت (نرم‌افزار و امنیت)",
+        "منبع اصلی انتشار: Engadget"
+      ],
+      "image": "https://www.engadget.com/img/gallery/apples-ios-wont-autocorrect-certain-words-and-phrases-for-you-heres-why/l-intro-1797017120.jpg",
+      "sourceId": "engadget",
+      "sourceName": "Engadget",
+      "sourceHomepage": "https://www.engadget.com/",
+      "url": "https://www.engadget.com/2345327/why-apple-ios-wont-autocorrect-certain-words-phrases-gray-list/",
+      "publishedAt": "2026-12-20T20:30:00+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-cxl-3-0-s-back-invalidate-bi-hdm-db-featur-42530e58",
+      "channel": "tech",
+      "category": "software",
+      "categoryFa": "نرم‌افزار و امنیت",
+      "titleFa": "CXL 3.0 Back-Invalidate \"BI\" & HDM-DB ویژگی های آماده برای لینوکس 7.5",
+      "titleEn": "CXL 3.0's Back-Invalidate \"BI\" & HDM-DB Features Ready For Linux 7.5",
+      "isPersianSource": false,
+      "summaryFa": "به‌روزرسانی‌های زیرسیستم Compute Express Link (CXL) قبل از پنجره ادغام لینوکس 7.5 ارائه شده است که مهم‌ترین آن پشتیبانی از CXL 3.0 Back-Invalidate است. این گزارش در حوزهٔ نرم‌افزار و امنیت توسط رسانهٔ معتبر Phoronix منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: نرم‌افزار و امنیت (نرم‌افزار و امنیت)",
+        "منبع اصلی انتشار: Phoronix"
+      ],
+      "image": "",
+      "sourceId": "phoronix",
+      "sourceName": "Phoronix",
+      "sourceHomepage": "https://www.phoronix.com/",
+      "url": "https://www.phoronix.com/news/CXL-3.0-Back-Invalidate-Linux",
+      "publishedAt": "2026-12-20T20:02:14+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-xgimi-built-a-laser-engraver-with-a-projec-84e7694f",
+      "channel": "tech",
+      "category": "hardware",
+      "categoryFa": "سخت‌افزار و تراشه",
+      "titleFa": "XGIMI یک حکاکی لیزری با یک پروژکتور در داخل ساخت",
+      "titleEn": "XGIMI built a laser engraver with a projector inside",
+      "isPersianSource": false,
+      "summaryFa": "شرکتی که پروژکتورهای سینمای خانگی تولید می کند، تلاش خود را در زمینه لیزرهای MOPA و دایود امتحان می کند. عجیب به نظر می رسد؟ نه واقعا. XGIMI یک متخصص در ساخت منابع نور است و می گوید که از نمایش سرگرمی های خانگی به ارائه خلاقیت گسترش خواهد یافت. این گزارش در حوزهٔ سخت‌افزار توسط رسانهٔ معتبر Tom's Hardware منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: سخت‌افزار و تراشه (سخت‌افزار)",
+        "منبع اصلی انتشار: Tom's Hardware"
+      ],
+      "image": "https://cdn.mos.cms.futurecdn.net/Bn2JAPonX5iH3Brbss7gjS-1920-80.jpg",
+      "sourceId": "toms-hardware",
+      "sourceName": "Tom's Hardware",
+      "sourceHomepage": "https://www.tomshardware.com/",
+      "url": "https://www.tomshardware.com/maker-stem/xgimi-built-a-laser-engraver-with-a-projector-inside-dual-60w-makezen-laser-ditches-vague-red-dots-debuts-at-ces-2027",
+      "publishedAt": "2026-12-20T20:00:00+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-5-signs-you-need-to-replace-your-home-secu-1992be60",
+      "channel": "tech",
+      "category": "gadgets",
+      "categoryFa": "گجت و موبایل",
+      "titleFa": "5 نشانه برای تعویض دوربین امنیتی خانه",
+      "titleEn": "5 signs you need to replace your home security camera",
+      "isPersianSource": false,
+      "summaryFa": "آیا دوربین امنیتی شما واقعا از شما محافظت می کند؟ ویدیوی دانه دار و شکاف های امنیتی مهم پنج نشانه واضح هستند که زمان ارتقای سیستم شما فرا رسیده است. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر Engadget منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
+        "منبع اصلی انتشار: Engadget"
+      ],
+      "image": "https://www.engadget.com/img/gallery/5-signs-you-need-to-replace-your-home-security-camera/l-intro-1796989326.jpg",
+      "sourceId": "engadget",
+      "sourceName": "Engadget",
+      "sourceHomepage": "https://www.engadget.com/",
+      "url": "https://www.engadget.com/2345339/signs-you-need-to-replace-security-camera/",
+      "publishedAt": "2026-12-20T20:00:00+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-5-underrated-xbox-series-x-features-you-ll-5361ac5d",
+      "channel": "tech",
+      "category": "gadgets",
+      "categoryFa": "گجت و موبایل",
+      "titleFa": "5 ویژگی کم ارزش Xbox Series X که می خواهید از آنها استفاده کنید",
+      "titleEn": "5 underrated Xbox Series X features you'll want to use",
+      "isPersianSource": false,
+      "summaryFa": "توانایی بازی GTA6 ممکن است مهمترین ویژگی Xbox Series X شما باشد، اما کنسول مایکروسافت چند ترفند کوچکتر در آستین خود دارد. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر Engadget منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
+        "منبع اصلی انتشار: Engadget"
+      ],
+      "image": "https://www.engadget.com/img/gallery/5-underrated-xbox-series-x-features-youll-want-to-use/l-intro-1796830530.jpg",
+      "sourceId": "engadget",
+      "sourceName": "Engadget",
+      "sourceHomepage": "https://www.engadget.com/",
+      "url": "https://www.engadget.com/2345346/underrated-xbox-series-x-features/",
+      "publishedAt": "2026-12-20T19:45:00+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-tech-bacd3913",
+      "channel": "tech",
+      "category": "ai",
+      "categoryFa": "هوش مصنوعی",
+      "titleFa": "کارنامه هوش مصنوعی در سال ۲۰۲۶: گذار از چت‌بات‌های ساده به ایجنت‌های خودمختار",
+      "titleEn": "",
+      "isPersianSource": true,
+      "summaryFa": "هوش مصنوعی از ابتدا تا انتهای سال ۲۰۲۶ چقدر پیشرفت کرد، به چه توانایی‌هایی مجهز شد و چه هزینه‌هایی داشت. The post کارنامه هوش مصنوعی در سال ۲۰۲۶: گذار از چت‌بات‌های ساده به ایجنت‌های خودمختار appeared first on دیجیاتو. این گزارش در حوزهٔ هوش مصنوعی توسط رسانهٔ معتبر دیجیاتو منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: هوش مصنوعی (هوش مصنوعی)",
+        "منبع اصلی انتشار: دیجیاتو"
+      ],
+      "image": "https://static.digiato.com/digiato/2026/12/AI-2026_-Future-Technology-Dashboard.webp",
+      "sourceId": "digiato",
+      "sourceName": "دیجیاتو",
+      "sourceHomepage": "https://digiato.com/",
+      "url": "https://digiato.com/artificial-intelligence/ai-progress-top-models-2026-review",
       "publishedAt": "2026-12-20T19:30:00+00:00",
       "alsoReportedBy": [],
-      "featured": true
+      "featured": false
     },
     {
       "id": "tech-tech-1cf670cb",
@@ -311,29 +730,7 @@
       "url": "https://www.zoomit.ir/health-medical/473456-fda-approves-novo-nordisk-glemway-weight-loss-drug/",
       "publishedAt": "2026-12-20T19:20:00+00:00",
       "alsoReportedBy": [],
-      "featured": true
-    },
-    {
-      "id": "tech-before-you-replace-your-wi-fi-router-do-th-6b1d424c",
-      "channel": "tech",
-      "category": "gadgets",
-      "categoryFa": "گجت و موبایل",
-      "titleFa": "قبل از اینکه روتر وای فای خود را تعویض کنید، ابتدا این کار را انجام دهید",
-      "titleEn": "Before you replace your Wi-Fi router, do this first",
-      "isPersianSource": false,
-      "summaryFa": "هنوز روتر وای فای خود را تعویض نکنید. بیاموزید که چگونه قرارگیری، باندهای فرکانس، ازدحام کانال و تنظیمات ترافیک می توانند مناطق مرده و سرعت های آهسته را برطرف کنند. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر Engadget منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
-        "منبع اصلی انتشار: Engadget"
-      ],
-      "image": "https://www.engadget.com/img/gallery/before-you-replace-your-wi-fi-router-do-this-first/l-intro-1796921997.jpg",
-      "sourceId": "engadget",
-      "sourceName": "Engadget",
-      "sourceHomepage": "https://www.engadget.com/",
-      "url": "https://www.engadget.com/2345356/before-replace-wifi-router-do-this-first/",
-      "publishedAt": "2026-12-20T19:15:00+00:00",
-      "alsoReportedBy": [],
-      "featured": true
+      "featured": false
     },
     {
       "id": "tech-axiloop-mc8-hands-on-1-499-eight-tool-klip-9c2b85b5",
@@ -380,28 +777,6 @@
       "featured": false
     },
     {
-      "id": "tech-how-to-hide-your-notification-previews-on-9e3c0605",
-      "channel": "tech",
-      "category": "gadgets",
-      "categoryFa": "گجت و موبایل",
-      "titleFa": "چگونه پیش نمایش های اعلان های خود را در مک پنهان کنیم",
-      "titleEn": "How to hide your notification previews on Mac",
-      "isPersianSource": false,
-      "summaryFa": "اگر صفحه نمایش خود را به اشتراک می گذارید، ارائه می دهید یا صرفاً به صورت عمومی کار می کنید، ممکن است نخواهید همه iMessage ورودی برای خواندن افراد ظاهر شود. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر Engadget منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
-        "منبع اصلی انتشار: Engadget"
-      ],
-      "image": "https://www.engadget.com/img/gallery/how-to-hide-your-notification-previews-on-mac/l-intro-1796918757.jpg",
-      "sourceId": "engadget",
-      "sourceName": "Engadget",
-      "sourceHomepage": "https://www.engadget.com/",
-      "url": "https://www.engadget.com/2345364/hide-notification-previews-on-mac/",
-      "publishedAt": "2026-12-20T19:00:00+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
       "id": "tech-ksmbd-brings-some-very-nice-performance-im-e1afa504",
       "channel": "tech",
       "category": "software",
@@ -420,28 +795,6 @@
       "sourceHomepage": "https://www.phoronix.com/",
       "url": "https://www.phoronix.com/news/Linux-7.5-KSMBD",
       "publishedAt": "2026-12-20T18:55:57+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-this-common-mistake-could-be-eating-gigaby-b40e0123",
-      "channel": "tech",
-      "category": "gadgets",
-      "categoryFa": "گجت و موبایل",
-      "titleFa": "این اشتباه رایج می تواند خوردن گیگابایت از فضای ذخیره سازی مک بوک شما باشد",
-      "titleEn": "This common mistake could be eating gigabytes of your MacBook's storage",
-      "isPersianSource": false,
-      "summaryFa": "با بررسی دسته بندی فضای ذخیره سازی که ممکن است نادیده گرفته باشید، مقداری فضا را خالی کنید. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر Engadget منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
-        "منبع اصلی انتشار: Engadget"
-      ],
-      "image": "https://www.engadget.com/img/gallery/this-common-mistake-could-be-eating-gigabytes-of-your-macbooks-storage/l-intro-1796914542.jpg",
-      "sourceId": "engadget",
-      "sourceName": "Engadget",
-      "sourceHomepage": "https://www.engadget.com/",
-      "url": "https://www.engadget.com/2345380/this-common-mistake-could-be-eating-gigabytes-of-your-macbooks-storage/",
-      "publishedAt": "2026-12-20T18:45:00+00:00",
       "alsoReportedBy": [],
       "featured": false
     },
@@ -490,28 +843,6 @@
       "featured": false
     },
     {
-      "id": "tech-tech-6181e7dd",
-      "channel": "tech",
-      "category": "gadgets",
-      "categoryFa": "گجت و موبایل",
-      "titleFa": "معمای کشتی مرموز کوبا؛ آیا وایکینگ‌ها ۵۰۰ سال پیش از کلمب به کارائیب رسیده بودند؟",
-      "titleEn": "",
-      "isPersianSource": true,
-      "summaryFa": "کشف قطعه‌ای چوب از کشتی مرموز مدفون در سواحل کوبا، احتمال حضور وایکینگ‌ها در کارائیب، قرن‌ها پیش از کلمب را مطرح کرده است. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر زومیت منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
-        "منبع اصلی انتشار: زومیت"
-      ],
-      "image": "https://api2.zoomit.ir/media/discovery-mysterious-shipwreck-cuba-6b24f6d646675b3e78d447b8?w=1920&q=75",
-      "sourceId": "zoomit",
-      "sourceName": "زومیت",
-      "sourceHomepage": "https://www.zoomit.ir/",
-      "url": "https://www.zoomit.ir/human-science/473390-possible-viking-ship-buried-cuba-beach/",
-      "publishedAt": "2026-12-20T18:30:00+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
       "id": "tech-mit-study-highlights-pollution-levels-from-c3031ce8",
       "channel": "tech",
       "category": "ai",
@@ -552,28 +883,6 @@
       "sourceHomepage": "https://www.theverge.com/",
       "url": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
       "publishedAt": "2026-12-20T18:00:23+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-tech-1feacc18",
-      "channel": "tech",
-      "category": "gadgets",
-      "categoryFa": "گجت و موبایل",
-      "titleFa": "رؤیای شارژ باتری در ۴ دقیقه با کشف جدید دانشمندان دست‌یافتنی‌تر شد",
-      "titleEn": "",
-      "isPersianSource": true,
-      "summaryFa": "محققان دانشگاه رایس روشی ابداع کرده‌اند که زمان شارژ باتری‌های لیتیوم‌یونی را به چهار دقیقه می‌رساند و هزینه‌ی تولید آند گرافیت را ۸۰ درصد کاهش می‌دهد. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر زومیت منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
-        "منبع اصلی انتشار: زومیت"
-      ],
-      "image": "https://api2.zoomit.ir/media/lithium-ion-battery-pack-cells-6b261ea9a905481a53d13e4a?w=1920&q=75",
-      "sourceId": "zoomit",
-      "sourceName": "زومیت",
-      "sourceHomepage": "https://www.zoomit.ir/",
-      "url": "https://www.zoomit.ir/tech/473434-fast-charging-cheap-synthetic-graphite/",
-      "publishedAt": "2026-12-20T17:45:00+00:00",
       "alsoReportedBy": [],
       "featured": false
     },
@@ -688,28 +997,6 @@
       "featured": false
     },
     {
-      "id": "tech-iphone-duo-three-ipad-inspired-improvement-e2375822",
-      "channel": "tech",
-      "category": "gadgets",
-      "categoryFa": "گجت و موبایل",
-      "titleFa": "iPhone Duo: سه پیشرفت الهام گرفته از iPad که می‌خواهم با iOS 28 ببینم",
-      "titleEn": "iPhone Duo: Three iPad-inspired improvements I’d like to see with iOS 28",
-      "isPersianSource": false,
-      "summaryFa": "iPhone Duo یک گوشی فوق العاده برای استفاده بوده است، اما این بدان معنا نیست که کامل است. از نظر سخت افزاری، من در واقع کاملاً از آن راضی هستم - به جز عدم قفل باز کردن چهره در صفحه نمایش داخلی. با این حال، در بخش نرم‌افزاری، چیزهای زیادی وجود دارد که من دوست دارم اپل در آنها پیشرفت کند. بیشتر…. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر 9to5Mac منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
-        "منبع اصلی انتشار: 9to5Mac"
-      ],
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/DSC04556-2048x1024.jpg.jpeg?quality=82&strip=all&w=1600",
-      "sourceId": "9to5mac",
-      "sourceName": "9to5Mac",
-      "sourceHomepage": "https://9to5mac.com/",
-      "url": "https://9to5mac.com/2026/12/20/iphone-duo-ios-28-feature-suggestions-based-on-ipad/",
-      "publishedAt": "2026-12-20T17:17:42+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
       "id": "tech-how-to-check-and-stop-nvidia-drivers-from-9b208be8",
       "channel": "tech",
       "category": "hardware",
@@ -749,28 +1036,6 @@
       "sourceName": "9to5Google",
       "sourceHomepage": "https://9to5google.com/",
       "url": "https://9to5google.com/2026/12/20/google-nest-cam-floodlight-2nd-gen-2k-leak/",
-      "publishedAt": "2026-12-20T17:05:00+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-techcrunch-mobility-from-a-beer-run-to-a-d-5732bfd5",
-      "channel": "tech",
-      "category": "ai",
-      "categoryFa": "هوش مصنوعی",
-      "titleFa": "TechCrunch Mobility: از یک آبجو تا یک تجارت کامیون بدون راننده",
-      "titleEn": "TechCrunch Mobility: From a beer run to a driverless truck business",
-      "isPersianSource": false,
-      "summaryFa": "به TechCrunch Mobility، مرکز شما برای آینده حمل و نقل و اکنون بیش از هر زمان دیگری، نقشی که هوش مصنوعی در آن ایفا می کند، خوش آمدید. این گزارش در حوزهٔ هوش مصنوعی توسط رسانهٔ معتبر TechCrunch منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: هوش مصنوعی (هوش مصنوعی)",
-        "منبع اصلی انتشار: TechCrunch"
-      ],
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Kodiak_Driverless_1_1.jpg?resize=1200,675",
-      "sourceId": "techcrunch",
-      "sourceName": "TechCrunch",
-      "sourceHomepage": "https://techcrunch.com/",
-      "url": "https://techcrunch.com/2026/12/20/techcrunch-mobility-from-a-beer-run-to-a-driverless-truck-business/",
       "publishedAt": "2026-12-20T17:05:00+00:00",
       "alsoReportedBy": [],
       "featured": false
@@ -842,28 +1107,6 @@
       "featured": false
     },
     {
-      "id": "tech-tech-a4f98776",
-      "channel": "tech",
-      "category": "ai",
-      "categoryFa": "هوش مصنوعی",
-      "titleFa": "تاکسی‌های بدون فرمان و پدال تسلا یکی پس از دیگری تصادف می‌کنند",
-      "titleEn": "",
-      "isPersianSource": true,
-      "summaryFa": "پس از تصادف سایبرکب، خدمات تاکسی خودران تسلا در دو شهر تگزاس موقتاً متوقف شد. The post تاکسی‌های بدون فرمان و پدال تسلا یکی پس از دیگری تصادف می‌کنند appeared first on دیجیاتو. این گزارش در حوزهٔ هوش مصنوعی توسط رسانهٔ معتبر دیجیاتو منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: هوش مصنوعی (هوش مصنوعی)",
-        "منبع اصلی انتشار: دیجیاتو"
-      ],
-      "image": "https://static.digiato.com/digiato/2026/12/more-crashes-reported-as-tesla-expands-cybercab-driverless-operations-are-we-ready-to-accept-them_4.webp",
-      "sourceId": "digiato",
-      "sourceName": "دیجیاتو",
-      "sourceHomepage": "https://digiato.com/",
-      "url": "https://digiato.com/car-news/tesla-cybercab-crashes-raise-safety-concerns-as-robotaxi-services-are-suspended-in-texas",
-      "publishedAt": "2026-12-20T16:30:00+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
       "id": "tech-new-pc-power-supplies-include-a-built-in-b-92ae924e",
       "channel": "tech",
       "category": "hardware",
@@ -882,50 +1125,6 @@
       "sourceHomepage": "https://www.tomshardware.com/",
       "url": "https://www.tomshardware.com/pc-components/power-supplies/new-pc-power-supplies-include-a-built-in-battery-to-keep-your-pc-running-during-outages-and-blackouts-65w-usb-pd-port-keeps-your-display-on-during-blackouts-batteries-can-keep-a-550w-system-running-an-extra-10-minutes-after-the-lights-go-out",
       "publishedAt": "2026-12-20T16:25:00+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-get-70-off-meshy-7-5-create-detailed-3d-ga-535063f5",
-      "channel": "tech",
-      "category": "ai",
-      "categoryFa": "هوش مصنوعی",
-      "titleFa": "70% تخفیف در Meshy 7.5 دریافت کنید — مدل‌های بازی سه بعدی دقیقی ایجاد کنید که به راحتی روی GPU شما کار می‌کنند.",
-      "titleEn": "Get 70% off Meshy 7.5 — create detailed 3D game models that go easy on your GPU",
-      "isPersianSource": false,
-      "summaryFa": "مدل های سه بعدی دقیق در بازی ها شگفت انگیز به نظر می رسند، اما کارت گرافیک شما باید تک تک آنها را رندر کند. Meshy 7.5، جدیدترین نسخه نسل مدل‌های سه‌بعدی AI مشی، این مشکل را برطرف می‌کند و می‌توانید با کد انحصاری Tom's Hardware TOMESHY70، در ماه اول خود 70 درصد تخفیف دریافت کنید. این باعث می شود که طرح Pro از 20 دلار به تنها 6 دلار کاهش یابد. قرارداد Meshy 7.5 را بررسی کنید بزرگترین افزوده به Meshy 7.5 ویژگی Add Low-Poly است که به یک نسل اجازه می‌دهد دو نسخه از یک شی را به کاربر تحویل دهد. این گزارش در حوزهٔ هوش مصنوعی توسط رسانهٔ معتبر Tom's Hardware منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: هوش مصنوعی (هوش مصنوعی)",
-        "منبع اصلی انتشار: Tom's Hardware"
-      ],
-      "image": "https://cdn.mos.cms.futurecdn.net/CJup9A8P8hoozEGNC4NrFT-1920-80.png",
-      "sourceId": "toms-hardware",
-      "sourceName": "Tom's Hardware",
-      "sourceHomepage": "https://www.tomshardware.com/",
-      "url": "https://www.tomshardware.com/software/get-70-percent-off-meshy-7-5-create-detailed-3d-game-models-that-go-easy-on-your-gpu",
-      "publishedAt": "2026-12-20T16:15:00+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-a16z-s-martin-casado-has-been-so-successfu-42f62d9a",
-      "channel": "tech",
-      "category": "ai",
-      "categoryFa": "هوش مصنوعی",
-      "titleFa": "مارتین کاسادو از a16z در هوش مصنوعی بسیار موفق بوده است، او در حال ساخت Westworld خود است",
-      "titleEn": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
-      "isPersianSource": false,
-      "summaryFa": "مارتین کاسادو آنقدر روی هوش مصنوعی کار کرده است که در حال ساختن دنیایی ماندگار با الهام از Westworld است و خانه‌اش را به Grokbot سپرد و به آن اجازه داد تا یک خانه «علم عجیب» بسازد. این گزارش در حوزهٔ هوش مصنوعی توسط رسانهٔ معتبر TechCrunch منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: هوش مصنوعی (هوش مصنوعی)",
-        "منبع اصلی انتشار: TechCrunch"
-      ],
-      "image": "https://techcrunch.com/wp-content/uploads/2022/11/yp94aOXzuqcQHva90B3jxLfnOO9.jpg?resize=1200,675",
-      "sourceId": "techcrunch",
-      "sourceName": "TechCrunch",
-      "sourceHomepage": "https://techcrunch.com/",
-      "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
-      "publishedAt": "2026-12-20T16:10:00+00:00",
       "alsoReportedBy": [],
       "featured": false
     },
@@ -1106,28 +1305,6 @@
       "featured": false
     },
     {
-      "id": "tech-tech-fa29b55a",
-      "channel": "tech",
-      "category": "hardware",
-      "categoryFa": "سخت‌افزار و تراشه",
-      "titleFa": "چمران: گزارش حمله سایبری به سامانه‌های شهرداری تهران هنوز آماده نشده است",
-      "titleEn": "",
-      "isPersianSource": true,
-      "summaryFa": "مهدی چمران، رئیس شورای شهر تهران، حمله سایبری به سامانه‌های شهرداری پایتخت را تأیید کرد. او گفت کارشناسان فنی در حال بررسی ابعاد این حمله و آماده‌سازی گزارش نهایی هستند. رئیس شورای شهر تهران در پاسخ به پرسشی درباره اختلال در سامانه‌های فناوری اطلاعات شهرداری تهران و اقدامات انجام‌شده در این زمینه اظهار کرد: «حمله‌ای صورت پذیرفته است. من دیشب آماری گرفتم که آمریکا نیز طول همین چند روز، 65 حمله به ادارات دولتی آن‌ها پذیرفته است. این گزارش در حوزهٔ سخت‌افزار توسط رسانهٔ معتبر سخت‌افزار مگ منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: سخت‌افزار و تراشه (سخت‌افزار)",
-        "منبع اصلی انتشار: سخت‌افزار مگ"
-      ],
-      "image": "https://sakhtafzarmag.com/wp-content/uploads/2025/06/مجوز-تاکسی-های-اینترنتی-576x324.jpg",
-      "sourceId": "sakhtafzarmag",
-      "sourceName": "سخت‌افزار مگ",
-      "sourceHomepage": "https://www.sakhtafzarmag.com/",
-      "url": "https://sakhtafzarmag.com/tehran-municipality-cyberattack-report-pending/",
-      "publishedAt": "2026-12-20T12:30:00+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
       "id": "tech-the-best-at-t-iphone-deals-trade-ins-plans-1764313b",
       "channel": "tech",
       "category": "gadgets",
@@ -1282,28 +1459,6 @@
       "featured": false
     },
     {
-      "id": "tech-1000-8-4-78ff148c",
-      "channel": "tech",
-      "category": "hardware",
-      "categoryFa": "سخت‌افزار و تراشه",
-      "titleFa": "کامپیوترهای گیمینگ آماده زیر 1000 دلار با رم 8 گیگابایتی و گرافیک 4 گیگابایتی عرضه می‌شوند",
-      "titleEn": "",
-      "isPersianSource": true,
-      "summaryFa": "کامپیوتر گیمینگ آماده سایبرپاور پی‌سی با قیمت 849 دلار و تنها 8 گیگابایت رم و کارت گرافیک RX 9050 با حافظه 4 گیگابایتی عرضه شده است. کامپیوترهای مدرن نه‌تنها گران‌تر شده‌اند بلکه با کاهش ظرفیت رم و حافظه گرافیکی به‌شدت از نظر عملکرد نیز محدود می‌شوند. همچنین ایسوس به تازگی عرضه کامپیوترهای اقتصادی با 8 گیگابایت حافظه رم را اعلام کرده بود. فروش کامپیوتر گیمینگ آماده CyberPowerPC با قیمت 849 دلار در بست‌بای؛ مجهز به RX 9050 با 4 گیگابایت حافظه گرافیکی و رم DDR4 با ظرفیت 8 گیگابایت یکپارچه‌سازهای مطرح سیستم اکنون برای عرضه کامپیوترهای گیمینگ اقتصادی به سراغ راهکارهای بحث‌برانگیزی رفته‌اند. این گزارش در حوزهٔ سخت‌افزار توسط رسانهٔ معتبر سخت‌افزار مگ منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: سخت‌افزار و تراشه (سخت‌افزار)",
-        "منبع اصلی انتشار: سخت‌افزار مگ"
-      ],
-      "image": "https://sakhtafzarmag.com/wp-content/uploads/2026/12/CyberPowerPC-featured-576x324.jpg",
-      "sourceId": "sakhtafzarmag",
-      "sourceName": "سخت‌افزار مگ",
-      "sourceHomepage": "https://www.sakhtafzarmag.com/",
-      "url": "https://sakhtafzarmag.com/gaming-pc-8gb-ram-4gb-gpu-under-1000-dollars/",
-      "publishedAt": "2026-12-20T11:30:00+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
       "id": "tech-the-us-has-a-poop-problem-and-congress-jus-2a9cc9e8",
       "channel": "tech",
       "category": "software",
@@ -1348,50 +1503,6 @@
       "featured": false
     },
     {
-      "id": "tech-fuse-bringing-atomic-open-to-linux-7-5-47b6e43f",
-      "channel": "tech",
-      "category": "software",
-      "categoryFa": "نرم‌افزار و امنیت",
-      "titleFa": "FUSE آوردن Atomic Open به لینوکس 7.5",
-      "titleEn": "FUSE Bringing Atomic Open To Linux 7.5",
-      "isPersianSource": false,
-      "summaryFa": "تغییرات FUSE برای لینوکس 7.5 برای بهبود بیشتر پیاده سازی سیستم فایل-فضای کاربر ارائه شده است. ویژگی اصلی برای این هسته بعدی پشتیبانی باز اتمی است. این گزارش در حوزهٔ نرم‌افزار و امنیت توسط رسانهٔ معتبر Phoronix منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: نرم‌افزار و امنیت (نرم‌افزار و امنیت)",
-        "منبع اصلی انتشار: Phoronix"
-      ],
-      "image": "",
-      "sourceId": "phoronix",
-      "sourceName": "Phoronix",
-      "sourceHomepage": "https://www.phoronix.com/",
-      "url": "https://www.phoronix.com/news/Linux-7.5-FUSE",
-      "publishedAt": "2026-12-20T11:11:42+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-darling-gets-more-of-the-older-macos-games-5a0a1349",
-      "channel": "tech",
-      "category": "software",
-      "categoryFa": "نرم‌افزار و امنیت",
-      "titleFa": "Darling بیشتر از بازی‌های قدیمی macOS که روی Linux Plus MacPaint 1.0 اجرا می‌شوند، بیشتر می‌برد",
-      "titleEn": "Darling Gets More Of The Older macOS Games Running On Linux Plus MacPaint 1.0",
-      "isPersianSource": false,
-      "summaryFa": "Darling یک دهه پروژه منبع باز برای فعال کردن نرم افزار macOS اصلاح نشده برای اجرای لینوکس است. در طول سال‌ها، آن‌ها پیشرفت‌های عادلانه‌ای در بازی‌ها/برنامه‌های macOS در لینوکس داشته‌اند، در حالی که اخیراً در تلاش‌های خود از هوش مصنوعی استفاده کردند و به نظر می‌رسد که به تسریع تلاش‌های آنها کمک کرده است. این گزارش در حوزهٔ نرم‌افزار و امنیت توسط رسانهٔ معتبر Phoronix منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: نرم‌افزار و امنیت (نرم‌افزار و امنیت)",
-        "منبع اصلی انتشار: Phoronix"
-      ],
-      "image": "",
-      "sourceId": "phoronix",
-      "sourceName": "Phoronix",
-      "sourceHomepage": "https://www.phoronix.com/",
-      "url": "https://www.phoronix.com/news/Darling-Old-macOS-Games-Linux",
-      "publishedAt": "2026-12-20T11:01:11+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
       "id": "tech-japanese-retailer-surprises-customers-by-d-136f95da",
       "channel": "tech",
       "category": "hardware",
@@ -1414,46 +1525,24 @@
       "featured": false
     },
     {
-      "id": "tech-tech-43639423",
+      "id": "tech-tech-e903ac77",
       "channel": "tech",
-      "category": "hardware",
-      "categoryFa": "سخت‌افزار و تراشه",
-      "titleFa": "مهدی فقیهی از مدیریت رایتل کناره‌گیری کرد",
+      "category": "gadgets",
+      "categoryFa": "گجت و موبایل",
+      "titleFa": "آدرس جدید سامانه حسام بانک مرکزی اعلام شد؛ لینک ورود مستقیم",
       "titleEn": "",
       "isPersianSource": true,
-      "summaryFa": "مهدی فقیهی، مدیرعامل رایتل، با انتشار پیامی خطاب به همکاران و کارکنان این شرکت، از پایان مسئولیت مدیریتی خود در رایتل خبر داد. او ضمن تشریح مهم‌ترین دستاوردهای شش ماهه حضور خود در این مجموعه، از تلاش‌های بی‌وقفه کارکنان برای پیشبرد برنامه‌های توسعه‌ای شرکت قدردانی کرد. فقیهی در پیام خود با اشاره به دوره شش‌ماهه حضور در کنار خانواده بزرگ رایتل، آن را یکی از ارزشمندترین و به‌یادماندنی‌ترین دوره‌های زندگی حرفه‌ای خود تصویب کرد. او با یادآوری به روزهای پرچالش، تصمیم‌های دشوار و موفقیت کسب‌شده، اظهار داشت: «در شرایطی که رایتل با ابهامات و چالش‌های متعددی مواجه بود، تلاش کردیم چراغ توسعه شرکت را روشن نگه داریم و اجازه. این گزارش در حوزهٔ سخت‌افزار توسط رسانهٔ معتبر سخت‌افزار مگ منتشر شده است.",
+      "summaryFa": "بانک مرکزی نشانی اینترنتی سامانه حسام را تغییر داده است و کاربران از این پس باید برای مشاهده و مدیریت حساب‌های بانکی خود به آدرس جدید مراجعه کنند. این تغییر از ۲۸ آذر ۱۴۰۵ اعمال شده و به گفته بانک مرکزی، به‌دلیل انجام به‌روزرسانی‌ها و تغییرات فنی در سامانه صورت گرفته است. بر همین اساس، ... The post آدرس جدید سامانه حسام بانک مرکزی اعلام شد؛ لینک ورود مستقیم appeared first on گجت نیوز. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر گجت‌نیوز منتشر شده است.",
       "highlightsFa": [
-        "دسته‌بندی موضوعی: سخت‌افزار و تراشه (سخت‌افزار)",
-        "منبع اصلی انتشار: سخت‌افزار مگ"
+        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
+        "منبع اصلی انتشار: گجت‌نیوز"
       ],
-      "image": "https://sakhtafzarmag.com/wp-content/uploads/2026/10/man-in-suit-rightel-office-6ac5e30d0b38b9fce6b519a3_11zon-576x324.jpg",
-      "sourceId": "sakhtafzarmag",
-      "sourceName": "سخت‌افزار مگ",
-      "sourceHomepage": "https://www.sakhtafzarmag.com/",
-      "url": "https://sakhtafzarmag.com/mehdi-faghihi-leaves-rightel-achievements/",
-      "publishedAt": "2026-12-20T10:00:00+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-rtx-3070-ti-ga102-93685f43",
-      "channel": "tech",
-      "category": "hardware",
-      "categoryFa": "سخت‌افزار و تراشه",
-      "titleFa": "گیگابایت بازگشت RTX 3070 Ti با پردازنده گرافیکی قدرتمند GA102 را در بازار اروپا تایید کرد",
-      "titleEn": "",
-      "isPersianSource": true,
-      "summaryFa": "گیگابایت نسخه جدید RTX 3070 Ti مجهز به پردازنده گرافیکی GA102 را در بازار اروپا عرضه می‌کند. این کارت با 8 گیگابایت حافظه GDDR6X و طراحی مشابه RTX 3080 Ti همراه است. نسخه بازنگری‌شده کارت گرافیک GAMING OC گیگابایت از طراحی بک‌پلیت مشترکی با RTX 3080 Ti بهره می‌برد. احتمالاً بازگشت GeForce RTX 3070 Ti به بازار، به چین محدود نخواهد بود. این گزارش در حوزهٔ سخت‌افزار توسط رسانهٔ معتبر سخت‌افزار مگ منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: سخت‌افزار و تراشه (سخت‌افزار)",
-        "منبع اصلی انتشار: سخت‌افزار مگ"
-      ],
-      "image": "https://sakhtafzarmag.com/wp-content/uploads/2026/12/gigabyte-rtx-3070-ti-ga102-relaunch-576x324.jpg",
-      "sourceId": "sakhtafzarmag",
-      "sourceName": "سخت‌افزار مگ",
-      "sourceHomepage": "https://www.sakhtafzarmag.com/",
-      "url": "https://sakhtafzarmag.com/gigabyte-rtx-3070-ti-ga102-relaunch/",
-      "publishedAt": "2026-12-20T09:00:00+00:00",
+      "image": "https://gadgetnews.net/wp-content/uploads/2026/12/آدرس-جدید-سامانه-حسام.jpg",
+      "sourceId": "gadgetnews",
+      "sourceName": "گجت‌نیوز",
+      "sourceHomepage": "https://gadgetnews.net/",
+      "url": "https://gadgetnews.net/1244434/new-address-hemam-bank-system/",
+      "publishedAt": "2026-12-20T08:51:04+00:00",
       "alsoReportedBy": [],
       "featured": false
     },
@@ -1480,50 +1569,6 @@
       "featured": false
     },
     {
-      "id": "tech-apple-says-its-siri-team-is-building-the-n-b39cef20",
-      "channel": "tech",
-      "category": "ai",
-      "categoryFa": "هوش مصنوعی",
-      "titleFa": "اپل می گوید تیم سیری آن در حال ساخت «نسل بعدی نمایندگان» است.",
-      "titleEn": "Apple says its Siri team is building the ‘next generation of agents’",
-      "isPersianSource": false,
-      "summaryFa": "تیم سیری اپل ظاهراً در حال ساخت عوامل هوش مصنوعی هستند که برای اجرا بر روی دستگاه هایی مانند آیفون طراحی شده اند. در فهرست مشاغل جدید، اپل می گوید که \"نسل بعدی نمایندگان را می سازد و آنها را در بزرگترین مقیاس مشتری در جهان مستقر می کند.\" بیشتر…. این گزارش در حوزهٔ هوش مصنوعی توسط رسانهٔ معتبر 9to5Mac منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: هوش مصنوعی (هوش مصنوعی)",
-        "منبع اصلی انتشار: 9to5Mac"
-      ],
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/06/Seeing-Siri-AI-in-action-has-me-excited-for-the-future.jpg?quality=82&strip=all&w=1600",
-      "sourceId": "9to5mac",
-      "sourceName": "9to5Mac",
-      "sourceHomepage": "https://9to5mac.com/",
-      "url": "https://9to5mac.com/2026/12/19/apple-siri-ai-agents-on-device/",
-      "publishedAt": "2026-12-19T22:11:01+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-today-s-nyt-wordle-hints-answer-and-help-f-f7db63ce",
-      "channel": "tech",
-      "category": "gadgets",
-      "categoryFa": "گجت و موبایل",
-      "titleFa": "نکات، پاسخ و راهنمایی وردل امروز NYT برای یکشنبه، 20 دسامبر، #2010",
-      "titleEn": "Today’s NYT Wordle Hints, Answer and Help for Sunday, Dec. 20, #2010",
-      "isPersianSource": false,
-      "summaryFa": "امروز به یک راهنمایی Wordle نیاز دارید؟ نکات بدون اسپویلر برای NYT Wordle #2010 در روز یکشنبه، 20 دسامبر، سپس پاسخ، به علاوه کلمه دیروز دریافت کنید. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر CNET منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
-        "منبع اصلی انتشار: CNET"
-      ],
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/20480816-214e-4fcc-a9b4-b02f0ac71e7c.jpg",
-      "sourceId": "cnet",
-      "sourceName": "CNET",
-      "sourceHomepage": "https://www.cnet.com/",
-      "url": "https://www.cnet.com/tech/gaming/todays-wordle-hints-answer-december-20-puzzle-2010/",
-      "publishedAt": "2026-12-19T22:00:06+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
       "id": "tech-review-with-dune-part-iii-we-have-a-sci-fi-ccc85795",
       "channel": "tech",
       "category": "hardware",
@@ -1542,28 +1587,6 @@
       "sourceHomepage": "https://arstechnica.com/",
       "url": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/",
       "publishedAt": "2026-12-19T21:46:30+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-hands-on-anker-s-smarttrack-card-e40-lets-f126bb80",
-      "channel": "tech",
-      "category": "gadgets",
-      "categoryFa": "گجت و موبایل",
-      "titleFa": "عملی: Anker's SmartTrack Card E40 به شما امکان می دهد کیف پول خود را با Find My ردیابی کنید",
-      "titleEn": "Hands-on: Anker’s SmartTrack Card E40 lets you track your wallet with Find My",
-      "isPersianSource": false,
-      "summaryFa": "از زمان افتتاح شبکه Find My برای سازندگان لوازم جانبی شخص ثالث، گزینه‌های زیادی در بازار وجود داشته است. بسیاری از گزینه ها به دنبال فاکتورهای فرم منحصر به فرد هستند، مانند گزینه ای که می تواند در کیف پول شما قرار بگیرد. بیشتر…. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر 9to5Mac منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
-        "منبع اصلی انتشار: 9to5Mac"
-      ],
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/DSC04573-2-2048x1024.jpg.jpeg?quality=82&strip=all&w=1600",
-      "sourceId": "9to5mac",
-      "sourceName": "9to5Mac",
-      "sourceHomepage": "https://9to5mac.com/",
-      "url": "https://9to5mac.com/2026/12/19/anker-eufy-smarttrack-card-e40-find-my-hands-on/",
-      "publishedAt": "2026-12-19T20:55:20+00:00",
       "alsoReportedBy": [],
       "featured": false
     },
@@ -1766,28 +1789,6 @@
       "featured": false
     },
     {
-      "id": "tech-how-to-enable-the-gemini-app-s-deeper-goog-3b211ce8",
-      "channel": "tech",
-      "category": "software",
-      "categoryFa": "نرم‌افزار و امنیت",
-      "titleFa": "چگونه می توان ادغام عمیق تر پیام های گوگل در برنامه Gemini را در اندروید فعال کرد",
-      "titleEn": "How to enable the Gemini app’s deeper Google Messages integration on Android",
-      "isPersianSource": false,
-      "summaryFa": "همانطور که در اوایل این هفته با اعلام نمایندگی Gemini پیش‌بینی شد، گوگل در حال ارائه یکپارچگی عمیق‌تر برای پیام‌های گوگل در اندروید است. بیشتر…. این گزارش در حوزهٔ نرم‌افزار و امنیت توسط رسانهٔ معتبر 9to5Google منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: نرم‌افزار و امنیت (نرم‌افزار و امنیت)",
-        "منبع اصلی انتشار: 9to5Google"
-      ],
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/03/gemini-logo.jpg?quality=82&strip=all&w=1600",
-      "sourceId": "9to5google",
-      "sourceName": "9to5Google",
-      "sourceHomepage": "https://9to5google.com/",
-      "url": "https://9to5google.com/2026/12/18/gemini-integration-google-messages-android/",
-      "publishedAt": "2026-12-18T23:41:00+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
       "id": "tech-chemists-turn-carbon-dioxide-from-the-air-168e50cd",
       "channel": "tech",
       "category": "hardware",
@@ -1828,28 +1829,6 @@
       "sourceHomepage": "https://www.bleepingcomputer.com/",
       "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
       "publishedAt": "2026-12-18T22:41:27+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-pixelated-129-gemini-now-for-your-face-ec8221ba",
-      "channel": "tech",
-      "category": "ai",
-      "categoryFa": "هوش مصنوعی",
-      "titleFa": "Pixelated 129: Gemini، اکنون برای چهره شما",
-      "titleEn": "Pixelated 129: Gemini, now for your face",
-      "isPersianSource": false,
-      "summaryFa": "به قسمت 128 Pixelated خوش آمدید. این هفته، Abner با یک عینک فقط صوتی، پس از دو هفته درباره زمان خود با پلتفرم جدید عینک هوشمند Google صحبت می‌کند. از نمایش لذت می برید؟ می‌توانید با ثبت‌نام در 9to5Google Pro فقط با 5 دلار در ماه یا حدود 1 دلار در هر قسمت، به قسمت پاداش هفتگی Pixelated Pro فقط برای اعضا گوش دهید. این گزارش در حوزهٔ هوش مصنوعی توسط رسانهٔ معتبر 9to5Google منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: هوش مصنوعی (هوش مصنوعی)",
-        "منبع اصلی انتشار: 9to5Google"
-      ],
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2024/03/Pixelated-cover.jpg?quality=82&strip=all&w=1600",
-      "sourceId": "9to5google",
-      "sourceName": "9to5Google",
-      "sourceHomepage": "https://9to5google.com/",
-      "url": "https://9to5google.com/2026/12/18/pixelated-129-gemini-now-for-your-face/",
-      "publishedAt": "2026-12-18T21:45:31+00:00",
       "alsoReportedBy": [],
       "featured": false
     },
@@ -1916,6 +1895,28 @@
       "sourceHomepage": "https://www.technologyreview.com/",
       "url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
       "publishedAt": "2026-12-18T10:00:00+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-longevity-seekers-are-usually-the-bad-guys-bcdd30af",
+      "channel": "tech",
+      "category": "software",
+      "categoryFa": "نرم‌افزار و امنیت",
+      "titleFa": "افرادی که به دنبال طول عمر هستند معمولا افراد بدی هستند. یک زوج می خواهند فیلمنامه را ورق بزنند.",
+      "titleEn": "Longevity seekers are usually the bad guys. One couple wants to flip the script.",
+      "isPersianSource": false,
+      "summaryFa": "ورق زدن فیلمنامه در مورد افراد شرور طول عمر: یک زوج لس آنجلسی ALSAE را راه اندازی کردند تا نحوه نمایش هالیوود از دانشمندانی را که پیری را مطالعه می کنند - از چهره های شوم گرفته تا قهرمانان - به این باور که تغییر روایت فرهنگی می تواند حمایت عمومی و بودجه برای این رشته را باز کند. جذب فیلمسازان به داخل آزمایشگاه: ALSAE نویسندگان و تهیه‌کنندگان سطح بالا را به تورهایی در مراکز تحقیقاتی واقعی کهنه می‌رساند، ایده‌های داستانی مبتنی بر علم واقعی را به جای داستان‌های علمی تخیلی درباره اکسیرها و میلیاردرهای شیفته جاودانگی، کاشته است. همه فروخته نمی شوند: یک محقق برجسته بریتانیایی کهنسال مشکل تصویر این رشته را استدلال می کند. این گزارش در حوزهٔ نرم‌افزار و امنیت توسط رسانهٔ معتبر MIT Technology Review منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: نرم‌افزار و امنیت (نرم‌افزار و امنیت)",
+        "منبع اصلی انتشار: MIT Technology Review"
+      ],
+      "image": "",
+      "sourceId": "mit-tech-review",
+      "sourceName": "MIT Technology Review",
+      "sourceHomepage": "https://www.technologyreview.com/",
+      "url": "https://www.technologyreview.com/2026/12/17/1153912/longevity-seekers-bad-guys-flip-the-script/",
+      "publishedAt": "2026-12-17T18:30:17+00:00",
       "alsoReportedBy": [],
       "featured": false
     }
