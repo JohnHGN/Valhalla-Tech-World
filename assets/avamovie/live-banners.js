@@ -1,6 +1,6 @@
 window.__VALHALLA_AVAMOVIE__ = {
   "source": "https://avamovie.shop/",
-  "updatedAt": "2026-12-20T07:22:39.291082+00:00",
+  "updatedAt": "2026-12-20T13:56:31.619931+00:00",
   "total": 8,
   "slides": [
     {
@@ -30,6 +30,19 @@ window.__VALHALLA_AVAMOVIE__ = {
       "link": "https://avamovie.shop/dune-part-three-2026/"
     },
     {
+      "title": "12 12 12",
+      "year": "",
+      "imdb": "5.6",
+      "genres": [
+        "اکشن",
+        "جنایی",
+        "درام"
+      ],
+      "image": "https://avamovie.shop/wp-content/uploads/2026/11/12.12.12.AvaMovie-1024x575.jpg",
+      "fallback": "assets/avamovie/slide-scifi.jpg",
+      "link": "https://avamovie.shop/series/12-12-12/"
+    },
+    {
       "title": "Avengers: Doomsday",
       "year": "",
       "imdb": "7.0",
@@ -39,7 +52,7 @@ window.__VALHALLA_AVAMOVIE__ = {
         "ماجراجویی"
       ],
       "image": "https://avamovie.shop/wp-content/uploads/2026/12/e2e7f37cb59a3b95c98963a060869f40-1024x576.jpg",
-      "fallback": "assets/avamovie/slide-scifi.jpg",
+      "fallback": "assets/avamovie/slide-epic.jpg",
       "link": "https://avamovie.shop/avengers-doomsday-2026/"
     },
     {
@@ -52,7 +65,7 @@ window.__VALHALLA_AVAMOVIE__ = {
         "ماجراجویی"
       ],
       "image": "https://avamovie.shop/wp-content/uploads/2026/12/8bfa7d285b434d1655e7a8b7d6d0991f-1024x576.jpg",
-      "fallback": "assets/avamovie/slide-epic.jpg",
+      "fallback": "assets/avamovie/slide-drama.jpg",
       "link": "https://avamovie.shop/ray-gunn-2026/"
     },
     {
@@ -65,7 +78,7 @@ window.__VALHALLA_AVAMOVIE__ = {
         "رازآلود"
       ],
       "image": "https://avamovie.shop/wp-content/uploads/2026/10/Nocturne.AvaMovie-1024x576.jpg",
-      "fallback": "assets/avamovie/slide-drama.jpg",
+      "fallback": "assets/avamovie/slide-thriller.jpg",
       "link": "https://avamovie.shop/series/nocturne/"
     },
     {
@@ -78,7 +91,7 @@ window.__VALHALLA_AVAMOVIE__ = {
         "درام"
       ],
       "image": "https://avamovie.shop/wp-content/uploads/2026/10/cd95c4083430f7d873f4eaf57562ca5c-1024x577.jpg",
-      "fallback": "assets/avamovie/slide-thriller.jpg",
+      "fallback": "assets/avamovie/slide-action.jpg",
       "link": "https://avamovie.shop/series/the-apothecary-diaries/"
     },
     {
@@ -90,21 +103,8 @@ window.__VALHALLA_AVAMOVIE__ = {
         "درام"
       ],
       "image": "https://avamovie.shop/wp-content/uploads/2024/11/Tulsa.King_.AvaMovie-1024x576.jpg",
-      "fallback": "assets/avamovie/slide-action.jpg",
-      "link": "https://avamovie.shop/series/tulsa-king/"
-    },
-    {
-      "title": "Dexter: Resurrection",
-      "year": "",
-      "imdb": "9.0",
-      "genres": [
-        "جنایی",
-        "درام",
-        "رازآلود"
-      ],
-      "image": "https://avamovie.shop/wp-content/uploads/2026/10/Dexter.Resurrection.AvaMovie-1024x576.jpg",
       "fallback": "assets/avamovie/slide-scifi.jpg",
-      "link": "https://avamovie.shop/series/dexter-resurrection/"
+      "link": "https://avamovie.shop/series/tulsa-king/"
     }
   ]
 };
