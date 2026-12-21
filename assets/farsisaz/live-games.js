@@ -1,6 +1,6 @@
 window.__VALHALLA_FARSISAZ__ = {
   "source": "https://farsisaz.com/",
-  "updatedAt": "2026-12-21T03:31:16.955688+00:00",
+  "updatedAt": "2026-12-21T11:26:22.044817+00:00",
   "total": 5,
   "games": [
     {
