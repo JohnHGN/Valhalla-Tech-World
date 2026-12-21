@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-21T11:41:28.615100+00:00",
+  "updatedAt": "2026-12-21T20:48:57.743831+00:00",
   "disclaimerFa": "مجموعهٔ والهالا هیچ‌گونه مسئولیتی در قبال محصولات، نوسانات قیمت، موجودی و شرایط فروشندگان موجود در بازار ندارد و این بخش تنها برای راحتی، شفافیت نرخ ارز و مقایسهٔ سریع‌تر شما فراهم شده است.",
   "fx": {
-    "usdToToman": 290900,
-    "aedToToman": 79210,
+    "usdToToman": 291831,
+    "aedToToman": 79464,
     "usdToAed": 3.6725,
     "noteFa": "نرخ زنده بازار تتر/دلار + نرخ جهانی درهم"
   },
@@ -141,7 +141,7 @@
           "360W · کانکتور 16-Pin"
         ]
       ],
-      "syncedUsdRate": 290900,
+      "syncedUsdRate": 291831,
       "minPriceToman": 629000000,
       "maxPriceToman": 1139000000,
       "usdPrice": 1199,
@@ -1217,7 +1217,7 @@
           "750W ATX 3.1"
         ]
       ],
-      "syncedUsdRate": 290900,
+      "syncedUsdRate": 291831,
       "minPriceToman": 327000000,
       "maxPriceToman": 718500000,
       "usdPrice": 849,
@@ -1468,18 +1468,18 @@
           "url": "https://www.poromix.com/product-5669/geforce-rtx-5070-ti-solid-sff-16gb"
         },
         {
+          "storeName": "تکنولایف",
+          "priceToman": 650440000,
+          "warranty": "کارت گرافیک ایسوس مدل PRIME GeForce RTX 5070 Ti 16GB GDDR7 OC · گارانتی رسمی",
+          "inStock": true,
+          "url": "https://www.technolife.ir/product-259429/%DA%A9%D8%A7%D8%B1%D8%AA-%DA%AF%D8%B1%D8%A7%D9%81%DB%8C%DA%A9-%D8%A7%DB%8C%D8%B3%D9%88%D8%B3-%D9%85%D8%AF%D9%84-PRIME-GeForce-RTX-5070-Ti-16GB-GDDR7"
+        },
+        {
           "storeName": "فروشگاه درفک کالا",
           "priceToman": 653000000,
           "warranty": "کارت گرافیک Asus TUF Gaming RTX 5070ti OC 16G · ارسال مستقیم از رشت",
           "inStock": true,
           "url": "https://basalam.com/dorfak-kala/product/66409618"
-        },
-        {
-          "storeName": "تکنولایف",
-          "priceToman": 657030000,
-          "warranty": "کارت گرافیک ایسوس مدل PRIME GeForce RTX 5070 Ti 16GB GDDR7 OC · گارانتی رسمی",
-          "inStock": true,
-          "url": "https://www.technolife.ir/product-259429/%DA%A9%D8%A7%D8%B1%D8%AA-%DA%AF%D8%B1%D8%A7%D9%81%DB%8C%DA%A9-%D8%A7%DB%8C%D8%B3%D9%88%D8%B3-%D9%85%D8%AF%D9%84-PRIME-GeForce-RTX-5070-Ti-16GB-GDDR7"
         },
         {
           "storeName": "بیا دیجی",
@@ -2440,7 +2440,7 @@
           "AM5 · DDR5"
         ]
       ],
-      "syncedUsdRate": 290900,
+      "syncedUsdRate": 291831,
       "minPriceToman": 104500000,
       "maxPriceToman": 245432000,
       "usdPrice": 479,
@@ -3733,7 +3733,7 @@
           "PC · Laptop · PS5"
         ]
       ],
-      "syncedUsdRate": 290900,
+      "syncedUsdRate": 291831,
       "minPriceToman": 73900000,
       "maxPriceToman": 154698000,
       "usdPrice": 169,
@@ -5103,7 +5103,7 @@
           "3x Thunderbolt 5 · HDMI · MagSafe 3"
         ]
       ],
-      "syncedUsdRate": 290900,
+      "syncedUsdRate": 291831,
       "minPriceToman": 612000000,
       "maxPriceToman": 660100000,
       "usdPrice": 1999,
@@ -6081,7 +6081,7 @@
           "1.24 کیلوگرم · بدون فن"
         ]
       ],
-      "syncedUsdRate": 290900,
+      "syncedUsdRate": 291831,
       "minPriceToman": 310000000,
       "maxPriceToman": 365000000,
       "usdPrice": 999,
@@ -7066,7 +7066,7 @@
           "Tri-Fan + Liquid Metal Conductonaut"
         ]
       ],
-      "syncedUsdRate": 290900,
+      "syncedUsdRate": 291831,
       "minPriceToman": 465930000,
       "maxPriceToman": 1533000000,
       "usdPrice": 1699,
@@ -8170,7 +8170,7 @@
           "TrueStrike 4-Zone RGB"
         ]
       ],
-      "syncedUsdRate": 290900,
+      "syncedUsdRate": 291831,
       "minPriceToman": 294000000,
       "maxPriceToman": 1076700000,
       "usdPrice": 1499,
@@ -9274,7 +9274,7 @@
           "کنسول + یک دسته DualSense"
         ]
       ],
-      "syncedUsdRate": 290900,
+      "syncedUsdRate": 291831,
       "minPriceToman": 175642000,
       "maxPriceToman": 448000000,
       "usdPrice": 499,
@@ -9553,13 +9553,6 @@
           "url": "https://www.rtel-co.com/?s=%D9%BE%D9%84%DB%8C%20%D8%A7%D8%B3%D8%AA%DB%8C%D8%B4%D9%86%205"
         },
         {
-          "storeName": "تکنولایف",
-          "priceToman": 268790000,
-          "warranty": "پلی استیشن 5 اسلیم دیسک خور اروپا CFI-2116 · گارانتی رسمی",
-          "inStock": true,
-          "url": "https://www.technolife.ir/product-479621/%D9%BE%D9%84%DB%8C-%D8%A7%D8%B3%D8%AA%DB%8C%D8%B4%D9%86-5-%D8%A7%D8%B3%D9%84%DB%8C%D9%85-%D8%AF%DB%8C%D8%B3%DA%A9-%D8%AE%D9%88%D8%B1-%D8%A7%D8%B1%D9%88%D9%BE%D8%A7-CFI-2116"
-        },
-        {
           "storeName": "تک سیرو",
           "priceToman": 269000000,
           "warranty": "کنسول بازی پلی استیشن 5 اسلیم (PS5 Slim Standard Edition) ",
@@ -9586,6 +9579,13 @@
           "warranty": "پلی استیشن 5 مدل اسلیم – دیسک خور – سری 2116 · تهران · موبایل و تبلت",
           "inStock": true,
           "url": "https://amiranexp.com/shop/%d9%be%d9%84%db%8c-%d8%a7%d8%b3%d8%aa%db%8c%d8%b4%d9%86-5-%d9%85%d8%af%d9%84-%d8%a7%d8%b3%d9%84%db%8c%d9%85-%d8%af%db%8c%d8%b3%da%a9-%d8%ae%d9%88%d8%b1-%d8%b3%d8%b1%db%8c-2116/"
+        },
+        {
+          "storeName": "تکنولایف",
+          "priceToman": 271999000,
+          "warranty": "پلی استیشن 5 اسلیم دیسک خور اروپا CFI-2116 · گارانتی رسمی",
+          "inStock": true,
+          "url": "https://www.technolife.ir/product-479621/%D9%BE%D9%84%DB%8C-%D8%A7%D8%B3%D8%AA%DB%8C%D8%B4%D9%86-5-%D8%A7%D8%B3%D9%84%DB%8C%D9%85-%D8%AF%DB%8C%D8%B3%DA%A9-%D8%AE%D9%88%D8%B1-%D8%A7%D8%B1%D9%88%D9%BE%D8%A7-CFI-2116"
         },
         {
           "storeName": "تجارت آریا",
@@ -10630,7 +10630,7 @@
           "کلیه بازی‌های PS5 و PS4"
         ]
       ],
-      "syncedUsdRate": 290900,
+      "syncedUsdRate": 291831,
       "minPriceToman": 355000000,
       "maxPriceToman": 594429000,
       "usdPrice": 699,
@@ -12189,7 +12189,7 @@
           "SteamOS (پشتیبانی کامل ویندوز/پروتون)"
         ]
       ],
-      "syncedUsdRate": 290900,
+      "syncedUsdRate": 291831,
       "minPriceToman": 265000000,
       "maxPriceToman": 325130000,
       "usdPrice": 549,
@@ -13181,7 +13181,7 @@
           "4K 60fps روی تلویزیون"
         ]
       ],
-      "syncedUsdRate": 290900,
+      "syncedUsdRate": 291831,
       "minPriceToman": 150995000,
       "maxPriceToman": 180000000,
       "usdPrice": 449,
@@ -14187,7 +14187,7 @@
           "میکروفون داخلی + جک 3.5mm"
         ]
       ],
-      "syncedUsdRate": 290900,
+      "syncedUsdRate": 291831,
       "minPriceToman": 14379000,
       "maxPriceToman": 52205400,
       "usdPrice": 74,
@@ -14212,13 +14212,6 @@
           "warranty": "دسته بازی بیسیم پلی استیشن 5 سونی PS5 مدل DualSense CF · ارسال مستقیم از تهران",
           "inStock": true,
           "url": "https://basalam.com/4zone/product/62059708"
-        },
-        {
-          "storeName": "پیکسو شیش کنسول",
-          "priceToman": 16200000,
-          "warranty": "دسته PS5 قرمز مدل DualSense Cosmic Red · تخصصی کنسول و گیمینگ",
-          "inStock": true,
-          "url": "https://console.pixo6.com/product/%d8%af%d8%b3%d8%aa%d9%87-ps5-%d9%82%d8%b1%d9%85%d8%b2-%d9%85%d8%af%d9%84-dualsense-cosmic-red/"
         },
         {
           "storeName": "شاینی شاپ (✨ غرفه برتر ✨)",
@@ -14366,6 +14359,13 @@
           "warranty": "دسته بازی پلی استیشن 5 سونی مدل DualSense سری CFI-ZCT1 · ارسال مستقیم از تهران",
           "inStock": true,
           "url": "https://basalam.com/eleciya/product/69328203"
+        },
+        {
+          "storeName": "زمان آی تی",
+          "priceToman": 19590000,
+          "warranty": "دسته بازی سونی مدل Sony PS5 DualSense Wireless Controller  · فروشگاه تخصصی زمان آی‌تی",
+          "inStock": true,
+          "url": "https://zamanit.ir/product/%d8%af%d8%b3%d8%aa%d9%87-%d8%a8%d8%a7%d8%b2%db%8c-%d8%b3%d9%88%d9%86%db%8c-%d9%85%d8%af%d9%84-sony-ps5-dualsense-wireless-controller-%d9%85%d8%b4%da%a9%db%8c-%d8%a7%d9%88%d8%b1%d8%ac%db%8c%d9%86%d8%a7/"
         },
         {
           "storeName": "تور تکنو",
@@ -15515,7 +15515,7 @@
           "G-SYNC Compatible · FreeSync Premium"
         ]
       ],
-      "syncedUsdRate": 290900,
+      "syncedUsdRate": 291831,
       "minPriceToman": 156995000,
       "maxPriceToman": 455707186,
       "usdPrice": 749,
@@ -16584,7 +16584,7 @@
           "تا ۹۵ ساعت شارژدهی · USB-C"
         ]
       ],
-      "syncedUsdRate": 290900,
+      "syncedUsdRate": 291831,
       "minPriceToman": 41000000,
       "maxPriceToman": 51800000,
       "usdPrice": 159,
@@ -17646,7 +17646,7 @@
           "استراحتگاه مچ چرمی مغناطیسی · بدنه آلومینیومی 5052"
         ]
       ],
-      "syncedUsdRate": 290900,
+      "syncedUsdRate": 291831,
       "minPriceToman": 38000000,
       "maxPriceToman": 94400000,
       "usdPrice": 169,
@@ -17656,7 +17656,7 @@
       "torobUrl": "https://torob.com/search/?query=Razer%20BlackWidow%20V4",
       "torobMinPriceToman": 38000000,
       "torobMaxPriceToman": 94400000,
-      "torobSellerCount": 7,
+      "torobSellerCount": 8,
       "stores": [
         {
           "storeName": "بارافا",
@@ -17671,6 +17671,13 @@
           "warranty": "کیبورد Razer BlackWidow V4 X Fortnite Edition - Yellow Switch · گارانتی اصالت",
           "inStock": true,
           "url": "https://exo.ir/product/razer-blackwidow-v4-x-fortnite-edition-yellow-switch"
+        },
+        {
+          "storeName": "تکنولایف",
+          "priceToman": 49940000,
+          "warranty": "کیبورد گیمینگ ریزر مدل BlackWidow V4 Low-profile HyperSpeed سو · گارانتی رسمی",
+          "inStock": true,
+          "url": "https://www.technolife.ir/product-569174/%DA%A9%DB%8C%D8%A8%D9%88%D8%B1%D8%AF-%DA%AF%DB%8C%D9%85%DB%8C%D9%86%DA%AF-%D8%B1%DB%8C%D8%B2%D8%B1-%D9%85%D8%AF%D9%84-BlackWidow-V4-Low-profile-HyperSpee"
         },
         {
           "storeName": "آرس سیستم",
@@ -18659,7 +18666,7 @@
           "ZAA / CHA دو سیم‌کارت · تیتانیوم"
         ]
       ],
-      "syncedUsdRate": 290900,
+      "syncedUsdRate": 291831,
       "minPriceToman": 310000000,
       "maxPriceToman": 538964200,
       "usdPrice": 1199,
@@ -19672,7 +19679,7 @@
           "Galaxy AI · ۷ سال آپدیت اندروید"
         ]
       ],
-      "syncedUsdRate": 290900,
+      "syncedUsdRate": 291831,
       "minPriceToman": 245000000,
       "maxPriceToman": 414089000,
       "usdPrice": 1149,
@@ -20706,21 +20713,21 @@
           "650W ATX 3.1"
         ]
       ],
-      "syncedUsdRate": 290900,
-      "minPriceToman": 170000000,
+      "syncedUsdRate": 291831,
+      "minPriceToman": 168500000,
       "maxPriceToman": 505000000,
       "usdPrice": 599,
       "aedPrice": 2399,
       "bestBuyUrl": "https://amiranexp.com/shop/%d9%85%d8%a7%d8%b4%db%8c%d9%86-%d8%b8%d8%b1%d9%81%d8%b4%d9%88%db%8c%db%8c-%d8%b3%d8%a7%d9%85%d8%b3%d9%88%d9%86%da%af-%d9%85%d8%af%d9%84-60m5070/",
       "bestStoreName": "امیران اکسپرس",
       "torobUrl": "https://torob.com/search/?query=RTX%205070%2012GB",
-      "torobMinPriceToman": 170000000,
+      "torobMinPriceToman": 168500000,
       "torobMaxPriceToman": 505000000,
       "torobSellerCount": 13,
       "stores": [
         {
           "storeName": "امیران اکسپرس",
-          "priceToman": 170000000,
+          "priceToman": 168500000,
           "warranty": "ماشین ظرفشویی سامسونگ مدل 60M5070 · تهران · موبایل و تبلت",
           "inStock": true,
           "url": "https://amiranexp.com/shop/%d9%85%d8%a7%d8%b4%db%8c%d9%86-%d8%b8%d8%b1%d9%81%d8%b4%d9%88%db%8c%db%8c-%d8%b3%d8%a7%d9%85%d8%b3%d9%88%d9%86%da%af-%d9%85%d8%af%d9%84-60m5070/"
@@ -21728,7 +21735,7 @@
         },
         {
           "date": "2026-12-21",
-          "toman": 170000000,
+          "toman": 168500000,
           "usd": 599
         }
       ]
@@ -21761,7 +21768,7 @@
           "AM5 · DDR5 + PCIe 5.0"
         ]
       ],
-      "syncedUsdRate": 290900,
+      "syncedUsdRate": 291831,
       "minPriceToman": 123300000,
       "maxPriceToman": 141800000,
       "usdPrice": 649,
@@ -22795,7 +22802,7 @@
           "۲۵۰ گرم فوق‌راحت"
         ]
       ],
-      "syncedUsdRate": 290900,
+      "syncedUsdRate": 291831,
       "minPriceToman": 64999000,
       "maxPriceToman": 90907590,
       "usdPrice": 299,
@@ -23829,21 +23836,21 @@
           "تا ۶ ساعت گوش دادن + ۳۰ ساعت با کیس"
         ]
       ],
-      "syncedUsdRate": 290900,
-      "minPriceToman": 48953000,
+      "syncedUsdRate": 291831,
+      "minPriceToman": 48800000,
       "maxPriceToman": 55000000,
       "usdPrice": 249,
       "aedPrice": 949,
       "bestBuyUrl": "https://www.technolife.ir/product-29029/%D9%87%D9%86%D8%AF%D8%B2%D9%81%D8%B1%DB%8C-%D8%A8%D9%84%D9%88%D8%AA%D9%88%D8%AB%DB%8C-%D8%A7%D9%BE%D9%84-%D9%85%D8%AF%D9%84-AirPods-Pro-2nd-Generation",
       "bestStoreName": "تکنولایف",
       "torobUrl": "https://torob.com/search/?query=AirPods%20Pro%202nd%20Gen",
-      "torobMinPriceToman": 48953000,
+      "torobMinPriceToman": 48800000,
       "torobMaxPriceToman": 55000000,
       "torobSellerCount": 2,
       "stores": [
         {
           "storeName": "تکنولایف",
-          "priceToman": 48953000,
+          "priceToman": 48800000,
           "warranty": "هندزفری بلوتوثی اپل مدل AirPods Pro 2nd Generation · گارانتی رسمی",
           "inStock": true,
           "url": "https://www.technolife.ir/product-29029/%D9%87%D9%86%D8%AF%D8%B2%D9%81%D8%B1%DB%8C-%D8%A8%D9%84%D9%88%D8%AA%D9%88%D8%AB%DB%8C-%D8%A7%D9%BE%D9%84-%D9%85%D8%AF%D9%84-AirPods-Pro-2nd-Generation"
@@ -24774,7 +24781,7 @@
         },
         {
           "date": "2026-12-21",
-          "toman": 48953000,
+          "toman": 48800000,
           "usd": 249
         }
       ]
@@ -24807,7 +24814,7 @@
           "80Wh · دو پورت USB4 / Type-C"
         ]
       ],
-      "syncedUsdRate": 290900,
+      "syncedUsdRate": 291831,
       "minPriceToman": 256220000,
       "maxPriceToman": 421863702,
       "usdPrice": 799,
@@ -25799,7 +25806,7 @@
           "Touch Plus بدون حلقه + ردیابی دست"
         ]
       ],
-      "syncedUsdRate": 290900,
+      "syncedUsdRate": 291831,
       "minPriceToman": 171300000,
       "maxPriceToman": 241255300,
       "usdPrice": 499,
@@ -26819,7 +26826,7 @@
           "550W 80+ Bronze"
         ]
       ],
-      "syncedUsdRate": 290900,
+      "syncedUsdRate": 291831,
       "minPriceToman": 94000000,
       "maxPriceToman": 198900000,
       "usdPrice": 299,
@@ -27846,7 +27853,7 @@
           "650W - 750W ATX 3.0"
         ]
       ],
-      "syncedUsdRate": 290900,
+      "syncedUsdRate": 291831,
       "minPriceToman": 230000000,
       "maxPriceToman": 356500000,
       "usdPrice": 599,
@@ -28824,7 +28831,7 @@
           "Intel UHD Graphics 770"
         ]
       ],
-      "syncedUsdRate": 290900,
+      "syncedUsdRate": 291831,
       "minPriceToman": 108000000,
       "maxPriceToman": 135000000,
       "usdPrice": 349,
@@ -29844,7 +29851,7 @@
           "هیت‌سینک آلومینیومی Vengeance / RGB"
         ]
       ],
-      "syncedUsdRate": 290900,
+      "syncedUsdRate": 291831,
       "minPriceToman": 132000000,
       "maxPriceToman": 174000000,
       "usdPrice": 149,
@@ -30857,16 +30864,16 @@
           "128GB · USB-C + MagSafe"
         ]
       ],
-      "syncedUsdRate": 290900,
+      "syncedUsdRate": 291831,
       "minPriceToman": 216999000,
-      "maxPriceToman": 373661700,
+      "maxPriceToman": 374720900,
       "usdPrice": 799,
       "aedPrice": 3199,
       "bestBuyUrl": "https://mrapplew.ir/product/%da%af%d9%88%d8%b4%db%8c-%d9%85%d9%88%d8%a8%d8%a7%db%8c%d9%84-%d8%a7%d9%be%d9%84-%d9%85%d8%af%d9%84-iphone-16-ch-%d8%af%d9%88-%d8%b3%db%8c%d9%85-%da%a9%d8%a7%d8%b1%d8%aa-%d8%b8%d8%b1%d9%81%db%8c%d8%aa/",
       "bestStoreName": "مستر اپل دات آی آر",
       "torobUrl": "https://torob.com/search/?query=%D8%A2%DB%8C%D9%81%D9%88%D9%86%2016%20128%20CH",
       "torobMinPriceToman": 216999000,
-      "torobMaxPriceToman": 373661700,
+      "torobMaxPriceToman": 374720900,
       "torobSellerCount": 5,
       "stores": [
         {
@@ -30875,13 +30882,6 @@
           "warranty": "گوشی موبایل اپل مدل iPhone 16 CH دو سیم کارت ظرفیت 128 گیگ · تخصصی محصولات اپل",
           "inStock": true,
           "url": "https://mrapplew.ir/product/%da%af%d9%88%d8%b4%db%8c-%d9%85%d9%88%d8%a8%d8%a7%db%8c%d9%84-%d8%a7%d9%be%d9%84-%d9%85%d8%af%d9%84-iphone-16-ch-%d8%af%d9%88-%d8%b3%db%8c%d9%85-%da%a9%d8%a7%d8%b1%d8%aa-%d8%b8%d8%b1%d9%81%db%8c%d8%aa/"
-        },
-        {
-          "storeName": "تکنولایف",
-          "priceToman": 305000000,
-          "warranty": "گوشی موبایل جعبه باز اپل مدل iPhone 16 CH/A Not Active 8GB 128 · گارانتی رسمی",
-          "inStock": true,
-          "url": "https://www.technolife.ir/product-638358/%DA%AF%D9%88%D8%B4%DB%8C-%D9%85%D9%88%D8%A8%D8%A7%DB%8C%D9%84-%D8%AC%D8%B9%D8%A8%D9%87-%D8%A8%D8%A7%D8%B2-%D8%A7%D9%BE%D9%84-%D9%85%D8%AF%D9%84-iPhone-16-CH/A-Not-Active-8GB"
         },
         {
           "storeName": "کال تو تک",
@@ -30898,8 +30898,15 @@
           "url": "https://goshiland.com/product/%da%af%d9%88%d8%b4%db%8c-%d8%a2%db%8c%d9%81%d9%88%d9%86-16-%d8%ad%d8%a7%d9%81%d8%b8%d9%87-128-%da%af%db%8c%da%af%d8%a7%d8%a8%d8%a7%db%8c%d8%aa-%d8%af%d9%88-%d8%b3%db%8c%d9%85%da%a9%d8%a7/"
         },
         {
+          "storeName": "تکنولایف",
+          "priceToman": 369000000,
+          "warranty": "گوشی موبایل اپل مدل iPhone 16 CH/A ظرفیت 128 گیگابایت رم 8 گیگ · گارانتی رسمی",
+          "inStock": true,
+          "url": "https://www.technolife.ir/product-69610/%DA%AF%D9%88%D8%B4%DB%8C-%D9%85%D9%88%D8%A8%D8%A7%DB%8C%D9%84-%D8%A7%D9%BE%D9%84-%D9%85%D8%AF%D9%84-iPhone-16-CH/A-%D8%B8%D8%B1%D9%81%DB%8C%D8%AA-128-%DA%AF%DB%8C%DA%AF%D8%A7%D8%A8%D8%A7%DB%8C%D8%AA-%D8%B1%D9%85-8"
+        },
+        {
           "storeName": "زون تل شاپ",
-          "priceToman": 373661700,
+          "priceToman": 374720900,
           "warranty": "گوشی موبایل مدل Iphone 16 Normal 128G CH/A-ریجستری شرکتی · موبایل و گجت زون‌تل",
           "inStock": true,
           "url": "https://www.zonetel.co/product/%da%af%d9%88%d8%b4%db%8c-%d9%85%d9%88%d8%a8%d8%a7%db%8c%d9%84-%d9%85%d8%af%d9%84-iphone-16-normal-128g-ch-a-active-%d8%b1%db%8c%d8%ac%d8%b3%d8%aa%d8%b1%db%8c-%d8%b4%d8%b1%da%a9%d8%aa%db%8c/"
@@ -31856,21 +31863,21 @@
           "256GB / 8GB RAM · 4700mAh"
         ]
       ],
-      "syncedUsdRate": 290900,
-      "minPriceToman": 178769000,
+      "syncedUsdRate": 291831,
+      "minPriceToman": 178689000,
       "maxPriceToman": 260000000,
       "usdPrice": 649,
       "aedPrice": 2199,
       "bestBuyUrl": "https://goshiland.com/product/%da%af%d9%88%d8%b4%db%8c-%d8%b3%d8%a7%d9%85%d8%b3%d9%88%d9%86%da%af-%d9%88%db%8c%d8%aa%d9%86%d8%a7%d9%85-s24-fe-5g-%d8%ad%d8%a7%d9%81%d8%b8%d9%87-256-%d8%b1%d9%85-8-%da%af%db%8c%da%af%d8%a7%d8%a8/",
       "bestStoreName": "گوشی لند",
       "torobUrl": "https://torob.com/search/?query=Galaxy%20S24%20FE%20256",
-      "torobMinPriceToman": 178769000,
+      "torobMinPriceToman": 178689000,
       "torobMaxPriceToman": 260000000,
       "torobSellerCount": 4,
       "stores": [
         {
           "storeName": "گوشی لند",
-          "priceToman": 178769000,
+          "priceToman": 178689000,
           "warranty": "گوشی سامسونگ S24 FE 5G | حافظه 256 رم 8 گیگابایت · فروشگاه تخصصی موبایل گوشی‌لند",
           "inStock": true,
           "url": "https://goshiland.com/product/%da%af%d9%88%d8%b4%db%8c-%d8%b3%d8%a7%d9%85%d8%b3%d9%88%d9%86%da%af-%d9%88%db%8c%d8%aa%d9%86%d8%a7%d9%85-s24-fe-5g-%d8%ad%d8%a7%d9%81%d8%b8%d9%87-256-%d8%b1%d9%85-8-%da%af%db%8c%da%af%d8%a7%d8%a8/"
@@ -32815,7 +32822,7 @@
         },
         {
           "date": "2026-12-21",
-          "toman": 178769000,
+          "toman": 178689000,
           "usd": 649
         }
       ]
@@ -32848,7 +32855,7 @@
           "5000mAh · 120W HyperCharge + 50W Wireless"
         ]
       ],
-      "syncedUsdRate": 290900,
+      "syncedUsdRate": 291831,
       "minPriceToman": 273741500,
       "maxPriceToman": 273741500,
       "usdPrice": 699,
@@ -33819,7 +33826,7 @@
           "15.6\" FHD IPS 144Hz G-SYNC"
         ]
       ],
-      "syncedUsdRate": 290900,
+      "syncedUsdRate": 291831,
       "minPriceToman": 408000000,
       "maxPriceToman": 408000000,
       "usdPrice": 1099,
@@ -34790,17 +34797,17 @@
           "کنسول + یک دسته DualSense"
         ]
       ],
-      "syncedUsdRate": 290900,
+      "syncedUsdRate": 291831,
       "minPriceToman": 205000000,
-      "maxPriceToman": 349170000,
+      "maxPriceToman": 275000000,
       "usdPrice": 449,
       "aedPrice": 1649,
       "bestBuyUrl": "https://console.pixo6.com/product/ps5slimdigital/",
       "bestStoreName": "پیکسو شیش کنسول",
       "torobUrl": "https://torob.com/search/?query=%D9%BE%D9%84%DB%8C%20%D8%A7%D8%B3%D8%AA%DB%8C%D8%B4%D9%86%205%20%D8%A7%D8%B3%D9%84%DB%8C%D9%85%20%D8%AF%DB%8C%D8%AC%DB%8C%D8%AA%D8%A7%D9%84",
       "torobMinPriceToman": 205000000,
-      "torobMaxPriceToman": 349170000,
-      "torobSellerCount": 9,
+      "torobMaxPriceToman": 275000000,
+      "torobSellerCount": 8,
       "stores": [
         {
           "storeName": "پیکسو شیش کنسول",
@@ -34857,13 +34864,6 @@
           "warranty": "پلی استیشن 5 اسلیم ( PS5 Slim ) دیجیتال ریجن اروپا CFI · ارسال مستقیم از پاوه",
           "inStock": true,
           "url": "https://basalam.com/eboshin_paveh/product/40374630"
-        },
-        {
-          "storeName": "پخش کالای مرکزی",
-          "priceToman": 349170000,
-          "warranty": "کنسول بازی پلی استیشن 5 اسلیم (PS5 Slim Digital Edition) M · تامین کالا و موبایل",
-          "inStock": true,
-          "url": "https://pakhshshop.com/product/pap-919247/%da%a9%d9%86%d8%b3%d9%88%d9%84-%d8%a8%d8%a7%d8%b2%db%8c-%d9%be%d9%84%db%8c-%d8%a7%d8%b3%d8%aa%db%8c%d8%b4%d9%86-5-%d8%a7%d8%b3%d9%84%db%8c%d9%85-ps5-slim-digital-edition-marvels-wolverine-b/"
         }
       ],
       "globalStores": [
@@ -35817,7 +35817,7 @@
           "LAN سیمی + HDMI"
         ]
       ],
-      "syncedUsdRate": 290900,
+      "syncedUsdRate": 291831,
       "minPriceToman": 73094000,
       "maxPriceToman": 124936000,
       "usdPrice": 349,
@@ -36837,7 +36837,7 @@
           "تا ۷۰ روز با شارژ USB-C"
         ]
       ],
-      "syncedUsdRate": 290900,
+      "syncedUsdRate": 291831,
       "minPriceToman": 25200000,
       "maxPriceToman": 41000000,
       "usdPrice": 119,
@@ -37843,7 +37843,7 @@
           "MIL-STD-810H · رم DDR5 + NVMe"
         ]
       ],
-      "syncedUsdRate": 290900,
+      "syncedUsdRate": 291831,
       "minPriceToman": 277000000,
       "maxPriceToman": 420000000,
       "usdPrice": 1149,
@@ -38870,7 +38870,7 @@
           "1000W+ ATX 3.1 PCIe 5.1"
         ]
       ],
-      "syncedUsdRate": 290900,
+      "syncedUsdRate": 291831,
       "minPriceToman": 2700000000,
       "maxPriceToman": 3000000000,
       "usdPrice": 1999,
@@ -39876,7 +39876,7 @@
           "آکبند پلمپ نات‌اکتیو"
         ]
       ],
-      "syncedUsdRate": 290900,
+      "syncedUsdRate": 291831,
       "minPriceToman": 390150000,
       "maxPriceToman": 505620142,
       "usdPrice": 1299,
@@ -40889,7 +40889,7 @@
           "Wi-Fi 7 · USB-C · MagSafe"
         ]
       ],
-      "syncedUsdRate": 290900,
+      "syncedUsdRate": 291831,
       "minPriceToman": 340000000,
       "maxPriceToman": 579000000,
       "usdPrice": 1199,
@@ -41895,7 +41895,7 @@
           "550W 80+ Bronze"
         ]
       ],
-      "syncedUsdRate": 290900,
+      "syncedUsdRate": 291831,
       "minPriceToman": 164990000,
       "maxPriceToman": 232900000,
       "usdPrice": 299,
