@@ -9334,6 +9334,316 @@
       "id": "tech-the-six-worst-technologies-of-2026-e5abe30f",
       "firstSeenAt": "2026-12-21T17:40:57.949097+00:00",
       "publishedAt": "2026-12-21T10:00:00+00:00"
+    },
+    "https://phoronix.com/news/Linux-7.5-KCSAN-Rust": {
+      "id": "tech-linux-7-5-kcsan-to-help-detect-data-races-f5ea4c71",
+      "firstSeenAt": "2026-12-22T01:59:22.280676+00:00",
+      "publishedAt": "2026-12-22T01:35:15+00:00"
+    },
+    "https://engadget.com/2347320/reasons-start-using-vpn": {
+      "id": "tech-5-reasons-you-should-start-using-a-vpn-eac6f824",
+      "firstSeenAt": "2026-12-22T01:59:22.280676+00:00",
+      "publishedAt": "2026-12-22T01:30:00+00:00"
+    },
+    "https://phoronix.com/news/Intel-Mesa-Xe35-FP8": {
+      "id": "tech-intel-s-open-source-mesa-graphics-driver-c-a4b51199",
+      "firstSeenAt": "2026-12-22T01:59:22.280676+00:00",
+      "publishedAt": "2026-12-22T01:20:02+00:00"
+    },
+    "https://techradar.com/pro/next-gen-hbm-memory-could-do-its-own-ai-math-to-take-the-load-off-gpus-cutting-power-draw-and-heat-ahead-of-a-possible-2030-launch": {
+      "id": "tech-next-gen-hbm-memory-could-do-its-own-ai-ma-d151ece2",
+      "firstSeenAt": "2026-12-22T01:59:22.280676+00:00",
+      "publishedAt": "2026-12-22T01:20:00+00:00"
+    },
+    "https://techradar.com/televisions/a-company-just-demoed-hd-video-streaming-over-bluetooth-higher-data-rates-up-to-7-5mbps-in-the-latest-version-could-make-for-easy-wireless-video-though-im-not-holding-my-breath-when-we-can-barely-get-companies-to-offer-hi-res-audio-support": {
+      "id": "tech-a-company-just-demoed-hd-video-streaming-o-cc72e720",
+      "firstSeenAt": "2026-12-22T01:59:22.280676+00:00",
+      "publishedAt": "2026-12-22T01:00:00+00:00"
+    },
+    "https://cnet.com/tech/gaming/epic-games-ai-terms-of-service-hypocrisy": {
+      "id": "tech-epic-games-terms-of-service-change-ai-hypo-b4b7dbed",
+      "firstSeenAt": "2026-12-22T01:59:22.280676+00:00",
+      "publishedAt": "2026-12-22T00:52:42+00:00"
+    },
+    "https://macrumors.com/2026/12/21/meta-muse-network": {
+      "id": "tech-your-meta-muse-can-now-make-plans-with-you-34473204",
+      "firstSeenAt": "2026-12-22T01:59:22.280676+00:00",
+      "publishedAt": "2026-12-22T00:43:15+00:00"
+    },
+    "https://engadget.com/2347326/improve-apple-tv-4k-experience-doing-simple-things": {
+      "id": "tech-improve-your-apple-tv-4k-experience-by-doi-4d89f37e",
+      "firstSeenAt": "2026-12-22T01:59:22.280676+00:00",
+      "publishedAt": "2026-12-22T00:30:00+00:00"
+    },
+    "https://cnet.com/tech/metas-muse-ai-agent-data-collection-targeted-ads": {
+      "id": "tech-meta-s-muse-ai-agent-is-about-to-get-even-bb887e0f",
+      "firstSeenAt": "2026-12-22T01:59:22.280676+00:00",
+      "publishedAt": "2026-12-22T00:15:50+00:00"
+    },
+    "https://techradar.com/pro/no-your-calendar-isnt-wrong-its-2026-and-microsoft-is-removing-legacy-bios-boot-support-from-future-versions-of-windows": {
+      "id": "tech-no-your-calendar-isn-t-wrong-it-s-2026-and-72965c08",
+      "firstSeenAt": "2026-12-22T01:59:22.280676+00:00",
+      "publishedAt": "2026-12-22T00:10:00+00:00"
+    },
+    "https://techradar.com/gaming/nyt-connections-today-answers-hints-22-december-2026": {
+      "id": "tech-nyt-connections-hints-and-answers-for-tues-e9401a71",
+      "firstSeenAt": "2026-12-22T01:59:22.280676+00:00",
+      "publishedAt": "2026-12-22T00:00:00+00:00"
+    },
+    "https://cnet.com/tech/amazons-new-ai-agent-instinct-can-browse-shop-cant-buy": {
+      "id": "tech-amazon-s-new-ai-agent-instinct-can-browse-f1fdf54a",
+      "firstSeenAt": "2026-12-22T01:59:22.280676+00:00",
+      "publishedAt": "2026-12-21T23:58:03+00:00"
+    },
+    "https://engadget.com/2353546/meta-launches-muse-network-letting-users-personal-ai-agents-work-together": {
+      "id": "tech-meta-launches-muse-network-letting-users-p-540474a3",
+      "firstSeenAt": "2026-12-22T01:59:22.280676+00:00",
+      "publishedAt": "2026-12-21T23:50:55+00:00"
+    },
+    "https://9to5google.com/2026/12/21/december-2026-google-system-updates": {
+      "id": "tech-what-s-new-in-android-s-december-2026-goog-971543ba",
+      "firstSeenAt": "2026-12-22T01:59:22.280676+00:00",
+      "publishedAt": "2026-12-21T23:45:00+00:00"
+    },
+    "https://cnet.com/tech/nvidia-shake-up-mean-for-gaming-industry": {
+      "id": "tech-what-does-the-shake-up-at-nvidia-mean-for-f6b7930a",
+      "firstSeenAt": "2026-12-22T01:59:22.280676+00:00",
+      "publishedAt": "2026-12-21T23:35:24+00:00"
+    },
+    "https://engadget.com/2347333/ethernet-cable-type-vs-categories-differences-explained": {
+      "id": "tech-why-the-difference-between-ethernet-cable-475b2df2",
+      "firstSeenAt": "2026-12-22T01:59:22.280676+00:00",
+      "publishedAt": "2026-12-21T23:30:00+00:00"
+    },
+    "https://9to5mac.com/2026/12/21/whatsapp-is-testing-a-new-way-to-alert-you-about-incoming-messages-and-calls": {
+      "id": "tech-whatsapp-is-testing-a-new-way-to-alert-you-a67d71da",
+      "firstSeenAt": "2026-12-22T01:59:22.280676+00:00",
+      "publishedAt": "2026-12-21T23:27:55+00:00"
+    },
+    "https://zoomit.ir/ai-articles/473546-microsoft-ceo-warns-ai-cybersecurity-risks": {
+      "id": "tech-tech-a145b05f",
+      "firstSeenAt": "2026-12-22T01:59:22.280676+00:00",
+      "publishedAt": "2026-12-21T23:15:00+00:00"
+    },
+    "https://zoomit.ir/space/473592-spacex-starship-flight-16-super-heavy-catch": {
+      "id": "tech-tech-3963f5d4",
+      "firstSeenAt": "2026-12-22T01:59:22.280676+00:00",
+      "publishedAt": "2026-12-21T23:09:00+00:00"
+    },
+    "https://theverge.com/policy/1060680/congress-chip-export-controls-nvidia": {
+      "id": "tech-nvidia-scandal-propels-congress-to-crack-d-fac3ad5b",
+      "firstSeenAt": "2026-12-22T01:59:22.280676+00:00",
+      "publishedAt": "2026-12-21T23:05:26+00:00"
+    },
+    "https://bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users": {
+      "id": "tech-yazio-data-breach-exposes-personal-data-of-d4ab6c41",
+      "firstSeenAt": "2026-12-22T01:59:22.280676+00:00",
+      "publishedAt": "2026-12-21T23:00:16+00:00"
+    },
+    "https://phoronix.com/news/Linux-7.5-No-Zen-6-VMScape": {
+      "id": "tech-linux-7-5-merges-change-to-confirm-amd-zen-f86426ba",
+      "firstSeenAt": "2026-12-22T01:59:22.280676+00:00",
+      "publishedAt": "2026-12-21T22:42:29+00:00"
+    },
+    "https://theverge.com/tech/1060653/fisa-section-702-extension-passed": {
+      "id": "tech-congress-approves-warrantless-surveillance-aa450d21",
+      "firstSeenAt": "2026-12-22T01:59:22.280676+00:00",
+      "publishedAt": "2026-12-21T22:41:50+00:00"
+    },
+    "https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links": {
+      "id": "tech-eff-s-new-browser-extension-strips-google-a9d71f54",
+      "firstSeenAt": "2026-12-22T01:59:22.280676+00:00",
+      "publishedAt": "2026-12-21T22:11:56+00:00"
+    },
+    "https://9to5mac.com/2026/12/21/this-hidden-safari-setting-is-a-must-for-anyone-who-uses-profiles": {
+      "id": "tech-this-hidden-safari-setting-is-a-must-for-a-c5241155",
+      "firstSeenAt": "2026-12-22T01:59:22.280676+00:00",
+      "publishedAt": "2026-12-21T22:08:13+00:00"
+    },
+    "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it": {
+      "id": "tech-microsoft-ceo-blasts-ai-labs-for-creating-50c18b99",
+      "firstSeenAt": "2026-12-22T01:59:22.280676+00:00",
+      "publishedAt": "2026-12-21T21:55:48+00:00"
+    },
+    "https://wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands": {
+      "id": "tech-congress-just-took-the-ai-chip-war-against-a64fad56",
+      "firstSeenAt": "2026-12-22T01:59:22.280676+00:00",
+      "publishedAt": "2026-12-21T21:52:38+00:00"
+    },
+    "https://techcrunch.com/2026/12/21/this-retro-looking-bluetooth-speaker-from-syitren-is-my-new-favorite-desktop-accessory": {
+      "id": "tech-this-retro-looking-bluetooth-speaker-from-7dd2e5e7",
+      "firstSeenAt": "2026-12-22T01:59:22.280676+00:00",
+      "publishedAt": "2026-12-21T21:46:02+00:00"
+    },
+    "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall": {
+      "id": "tech-vibe-coders-take-on-strava-s-80-year-in-sp-f1e5e454",
+      "firstSeenAt": "2026-12-22T01:59:22.280676+00:00",
+      "publishedAt": "2026-12-21T21:44:38+00:00"
+    },
+    "https://theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1": {
+      "id": "tech-linux-7-4-launches-with-hdmi-2-1-support-f-63aef705",
+      "firstSeenAt": "2026-12-22T01:59:22.280676+00:00",
+      "publishedAt": "2026-12-21T21:42:20+00:00"
+    },
+    "https://techcrunch.com/2026/12/21/less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-decade": {
+      "id": "tech-less-diligence-smaller-stakes-how-vc-has-c-3880b466",
+      "firstSeenAt": "2026-12-22T01:59:22.280676+00:00",
+      "publishedAt": "2026-12-21T21:41:00+00:00"
+    },
+    "https://zoomit.ir/mobile/473545-chip-prices-hike-early-2027": {
+      "id": "tech-tech-9e6838aa",
+      "firstSeenAt": "2026-12-22T01:59:22.280676+00:00",
+      "publishedAt": "2026-12-21T21:40:00+00:00"
+    },
+    "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros": {
+      "id": "tech-openai-is-loosening-restrictions-on-its-mo-6d7f51d5",
+      "firstSeenAt": "2026-12-22T01:59:22.280676+00:00",
+      "publishedAt": "2026-12-21T21:35:40+00:00"
+    },
+    "https://arstechnica.com/culture/2026/12/avengers-doomsday-doesnt-deserve-the-hate-its-also-not-really-a-great-movie": {
+      "id": "tech-avengers-doomsday-doesn-t-deserve-the-hate-538f497f",
+      "firstSeenAt": "2026-12-22T01:59:22.280676+00:00",
+      "publishedAt": "2026-12-21T21:31:05+00:00"
+    },
+    "https://theverge.com/tech/1060449/nasa-mars-odyssey-orbiter-final-images-mission-ended": {
+      "id": "tech-the-final-images-from-nasa-s-mars-odyssey-c016d23c",
+      "firstSeenAt": "2026-12-22T01:59:22.280676+00:00",
+      "publishedAt": "2026-12-21T21:22:53+00:00"
+    },
+    "https://9to5mac.com/2026/12/21/ios-27s-find-my-app-adds-convenient-feature-ive-long-wished-for": {
+      "id": "tech-ios-27-s-find-my-app-adds-convenient-featu-46c7d348",
+      "firstSeenAt": "2026-12-22T01:59:22.280676+00:00",
+      "publishedAt": "2026-12-21T21:22:23+00:00"
+    },
+    "https://9to5toys.com/2026/12/21/holiday-highlight-google-play-deals": {
+      "id": "tech-monday-s-android-app-deals-and-freebies-na-74a9d90a",
+      "firstSeenAt": "2026-12-22T01:59:22.280676+00:00",
+      "publishedAt": "2026-12-21T21:15:31+00:00"
+    },
+    "https://9to5mac.com/2026/12/21/x-liquid-glass-iphone": {
+      "id": "tech-x-for-iphone-gets-its-long-overdue-liquid-113baa62",
+      "firstSeenAt": "2026-12-22T01:59:22.280676+00:00",
+      "publishedAt": "2026-12-21T21:11:27+00:00"
+    },
+    "https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special": {
+      "id": "tech-when-ai-can-outthink-us-what-still-makes-h-3a7e46b4",
+      "firstSeenAt": "2026-12-22T01:59:22.280676+00:00",
+      "publishedAt": "2026-12-21T21:08:03+00:00"
+    },
+    "https://macrumors.com/2026/12/21/apple-2026-product-of-the-year": {
+      "id": "tech-apple-s-2026-product-of-the-year-e0a76c20",
+      "firstSeenAt": "2026-12-22T01:59:22.280676+00:00",
+      "publishedAt": "2026-12-21T21:04:20+00:00"
+    },
+    "https://bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding": {
+      "id": "tech-openai-pauses-experimental-ai-model-after-6b0a9f7f",
+      "firstSeenAt": "2026-12-22T01:59:22.280676+00:00",
+      "publishedAt": "2026-12-21T21:02:55+00:00"
+    },
+    "https://macrumors.com/2026/12/21/anthropic-claude-opus-5-6": {
+      "id": "tech-anthropic-s-new-claude-models-can-design-3-995d0781",
+      "firstSeenAt": "2026-12-22T01:59:22.280676+00:00",
+      "publishedAt": "2026-12-21T20:34:49+00:00"
+    },
+    "https://wccftech.com/modder-uses-5-raspberry-pi-to-double-nvidia-a30x-gpus-cuda-core-count-to-7168-unlocking-more-cores-than-an-a100": {
+      "id": "tech-modder-uses-5-raspberry-pi-to-double-nvidi-1c4835f0",
+      "firstSeenAt": "2026-12-22T01:59:22.280676+00:00",
+      "publishedAt": "2026-12-21T20:17:56+00:00"
+    },
+    "https://wired.com/story/best-tech-gifts-2026": {
+      "id": "tech-the-13-best-gifts-for-the-techie-in-your-l-09de86ee",
+      "firstSeenAt": "2026-12-22T01:59:22.280676+00:00",
+      "publishedAt": "2026-12-21T20:15:00+00:00"
+    },
+    "https://zoomit.ir/space/473590-christmas-eve-supermoon-2026": {
+      "id": "tech-tech-ea740c87",
+      "firstSeenAt": "2026-12-22T01:59:22.280676+00:00",
+      "publishedAt": "2026-12-21T20:15:00+00:00"
+    },
+    "https://phoronix.com/news/Linux-Faster-Writes-Cheap-Flash": {
+      "id": "tech-linux-now-2-3x-faster-for-writing-to-cheap-bff86330",
+      "firstSeenAt": "2026-12-22T01:59:22.280676+00:00",
+      "publishedAt": "2026-12-21T20:06:31+00:00"
+    },
+    "https://tomshardware.com/tech-industry/artificial-intelligence/openai-voyager-debuts-for-ai-assisted-chip-design-and-the-next-generation-of-game-development-amd-and-epic-games-among-first-customers-using-new-gpt-ada-model": {
+      "id": "tech-openai-voyager-debuts-for-ai-assisted-chip-c0f6acbe",
+      "firstSeenAt": "2026-12-22T01:59:22.280676+00:00",
+      "publishedAt": "2026-12-21T20:00:00+00:00"
+    },
+    "https://macrumors.com/2026/12/21/ios-27-3-1-vulnerability-fix": {
+      "id": "tech-update-now-ios-27-3-1-fixes-flaw-possibly-220e51bc",
+      "firstSeenAt": "2026-12-22T01:59:22.280676+00:00",
+      "publishedAt": "2026-12-21T19:54:56+00:00"
+    },
+    "https://digiato.com/artificial-intelligence/anthropic-claude-5-6-sonnet-5-6-announced": {
+      "id": "tech-opus-5-6-sonnet-5-6-858cf3a8",
+      "firstSeenAt": "2026-12-22T01:59:22.280676+00:00",
+      "publishedAt": "2026-12-21T19:44:20+00:00"
+    },
+    "https://digiato.com/interdisciplinary/underrated-science-tech-breakthroughs-2026": {
+      "id": "tech-tech-0083d22e",
+      "firstSeenAt": "2026-12-22T01:59:22.280676+00:00",
+      "publishedAt": "2026-12-21T19:30:00+00:00"
+    },
+    "https://technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead": {
+      "id": "tech-why-biologists-sense-an-ai-reckoning-ahead-10f7e4f3",
+      "firstSeenAt": "2026-12-22T01:59:22.280676+00:00",
+      "publishedAt": "2026-12-21T19:26:41+00:00"
+    },
+    "https://9to5google.com/2026/12/21/google-home-automations-help-me-create-update": {
+      "id": "tech-google-home-update-brings-big-automations-69bd61c7",
+      "firstSeenAt": "2026-12-22T01:59:22.280676+00:00",
+      "publishedAt": "2026-12-21T19:15:00+00:00"
+    },
+    "https://bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies": {
+      "id": "tech-ai-powered-artex-attacks-target-us-chipmak-e43d861a",
+      "firstSeenAt": "2026-12-22T01:59:22.280676+00:00",
+      "publishedAt": "2026-12-21T19:02:59+00:00"
+    },
+    "https://videocardz.com/newz/gamer-buys-16gb-of-ddr4-3200-rgb-memory-for-just-5-90": {
+      "id": "tech-gamer-buys-16gb-of-ddr4-3200-rgb-memory-fo-cb5ac780",
+      "firstSeenAt": "2026-12-22T01:59:22.280676+00:00",
+      "publishedAt": "2026-12-21T18:42:09+00:00"
+    },
+    "https://digiato.com/artificial-intelligence/will-ai-replace-software": {
+      "id": "tech-tech-d00ce168",
+      "firstSeenAt": "2026-12-22T01:59:22.280676+00:00",
+      "publishedAt": "2026-12-21T18:30:00+00:00"
+    },
+    "https://9to5google.com/2026/12/21/google-confirms-what-vehicles-support-android-auto-video-apps-and-how-to-check": {
+      "id": "tech-google-confirms-cars-that-support-android-ed67a51d",
+      "firstSeenAt": "2026-12-22T01:59:22.280676+00:00",
+      "publishedAt": "2026-12-21T18:30:00+00:00"
+    },
+    "https://wccftech.com/amd-epyc-9006-sp8-server-cpus-enter-full-production-128-zen-6-cores-mainstream": {
+      "id": "tech-amd-epyc-9006-sp8-server-cpus-enter-full-p-f2e1b477",
+      "firstSeenAt": "2026-12-22T01:59:22.280676+00:00",
+      "publishedAt": "2026-12-21T18:25:49+00:00"
+    },
+    "https://wired.com/story/a-far-right-hero-emerged-in-arizona-over-the-weekend-it-wasnt-jd-vance": {
+      "id": "tech-a-far-right-hero-emerged-in-arizona-over-t-96ae028f",
+      "firstSeenAt": "2026-12-22T01:59:22.280676+00:00",
+      "publishedAt": "2026-12-21T18:11:26+00:00"
+    },
+    "https://wccftech.com/cliff-bleszinski-ai-developers-tim-sweeney-2027-new-gaming-era": {
+      "id": "tech-cliff-bleszinski-ai-is-used-by-almost-ever-14b1cb24",
+      "firstSeenAt": "2026-12-22T01:59:22.280676+00:00",
+      "publishedAt": "2026-12-21T18:10:00+00:00"
+    },
+    "https://wccftech.com/gigabyte-aero-aion-gaming-laptop-ces-2027-leak": {
+      "id": "tech-gigabyte-s-aero-aion-gaming-laptop-lineup-5362132a",
+      "firstSeenAt": "2026-12-22T01:59:22.280676+00:00",
+      "publishedAt": "2026-12-21T18:07:48+00:00"
+    },
+    "https://videocardz.com/newz/msi-teases-meg-z990-ace-motherboard-for-intel-nova-lake-cpus": {
+      "id": "tech-msi-teases-meg-z990-ace-motherboard-for-in-31826982",
+      "firstSeenAt": "2026-12-22T01:59:22.280676+00:00",
+      "publishedAt": "2026-12-21T17:47:50+00:00"
+    },
+    "https://videocardz.com/newz/modder-brings-6x-fsr-4-ml-based-multi-frame-generation-to-three-radeon-generations-before-amd-does-calls-it-noexcuse": {
+      "id": "tech-modder-brings-6x-fsr-4-ml-based-multi-fram-0da8b20d",
+      "firstSeenAt": "2026-12-22T01:59:22.280676+00:00",
+      "publishedAt": "2026-12-21T17:00:09+00:00"
     }
   },
   "gaming": {
@@ -19711,6 +20021,266 @@
       "id": "gaming-brave-the-midwinter-blight-diablo-iv-blizz-f7a1f0fd",
       "firstSeenAt": "2026-12-21T17:40:57.949097+00:00",
       "publishedAt": "2026-12-17T18:00:00+00:00"
+    },
+    "https://nintendolife.com/news/2026/12/capcom-officially-reveals-pragmata-x-cup-noodle-diana-outfit": {
+      "id": "gaming-capcom-officially-reveals-pragmata-x-cup-n-0749cacc",
+      "firstSeenAt": "2026-12-22T01:59:22.280676+00:00",
+      "publishedAt": "2026-12-22T01:45:00+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTE95OWFrWW5RbGo3Y01tbHN0Qklydmk5S1JXYUlzbEFpeUpXUjlkems3LUh4cmlKczR3VDhCZTloOXdWVXZCYlV3X3Z1Z1h4ZUFmTmFvZXJpblN2ckhCdjQydW5uMlFELUZQTERyVy1IT0ZEcGJjV2pQdlV5cnEyTG8?oc=5": {
+      "id": "gaming-hotfixes-december-21-2026-world-of-warcraf-e36953dd",
+      "firstSeenAt": "2026-12-22T01:59:22.280676+00:00",
+      "publishedAt": "2026-12-22T01:30:45+00:00"
+    },
+    "https://nintendolife.com/news/2026/12/avatar-legends-the-fighting-game-gets-switch-2-crossplay-and-much-more-in-patch-5-0": {
+      "id": "gaming-avatar-legends-the-fighting-game-gets-swit-fe4bab2d",
+      "firstSeenAt": "2026-12-22T01:59:22.280676+00:00",
+      "publishedAt": "2026-12-22T01:30:00+00:00"
+    },
+    "https://bazicenter.com/games/all-about-gta-5": {
+      "id": "gaming-gta-v-3908a053",
+      "firstSeenAt": "2026-12-22T01:59:22.280676+00:00",
+      "publishedAt": "2026-12-22T01:11:47+00:00"
+    },
+    "https://gamefa.com/1647903/gears-war-creator-developers-hide-ai-use": {
+      "id": "gaming-gears-of-war-ad0eeee9",
+      "firstSeenAt": "2026-12-22T01:59:22.280676+00:00",
+      "publishedAt": "2026-12-22T01:11:00+00:00"
+    },
+    "https://polygon.com/avengers-doomsday-who-dies-most-heartbreaking-deaths": {
+      "id": "gaming-avengers-doomsday-s-5-most-heartbreaking-d-609c2a9f",
+      "firstSeenAt": "2026-12-22T01:59:22.280676+00:00",
+      "publishedAt": "2026-12-22T01:00:18+00:00"
+    },
+    "https://gamefa.com/1647901/gta-6-story-completion-rate-remains-low": {
+      "id": "gaming-gta-6-6893a7fe",
+      "firstSeenAt": "2026-12-22T01:59:22.280676+00:00",
+      "publishedAt": "2026-12-22T00:58:58+00:00"
+    },
+    "https://nintendolife.com/news/2026/12/divinity-original-sin-2-adds-cross-gen-multiplayer-in-surprise-game-update": {
+      "id": "gaming-divinity-original-sin-2-adds-cross-gen-mul-ea419cdb",
+      "firstSeenAt": "2026-12-22T01:59:22.280676+00:00",
+      "publishedAt": "2026-12-22T00:55:00+00:00"
+    },
+    "https://gamefa.com/1647895/cluby-online-football-manager": {
+      "id": "gaming-gaming-9bf5ea9c",
+      "firstSeenAt": "2026-12-22T01:59:22.280676+00:00",
+      "publishedAt": "2026-12-22T00:32:57+00:00"
+    },
+    "https://gamefa.com/1647885/%d8%a8%d8%b1%d8%b1%d8%b3%db%8c-%d8%af%d9%84%d8%a7%db%8c%d9%84-%d9%81%d8%b1%d9%88%d8%b4-%d8%a8%d8%a7%d9%84%d8%a7%db%8c-%d9%81%d8%a7%d9%86%d8%aa%d9%88%d9%85-%d8%a8%d9%84%db%8c%d8%af": {
+      "id": "gaming-phantom-blade-zero-b5ee1919",
+      "firstSeenAt": "2026-12-22T01:59:22.280676+00:00",
+      "publishedAt": "2026-12-22T00:29:07+00:00"
+    },
+    "https://pushsquare.com/reviews/ps5/silver-palace": {
+      "id": "gaming-review-silver-palace-ps5-sherlock-holmes-g-cf61c0ef",
+      "firstSeenAt": "2026-12-22T01:59:22.280676+00:00",
+      "publishedAt": "2026-12-22T00:00:00+00:00"
+    },
+    "https://pcgamer.com/games/fps/the-half-life-3-subreddit-has-gone-feral": {
+      "id": "gaming-the-half-life-3-subreddit-has-gone-feral-e17fb9b0",
+      "firstSeenAt": "2026-12-22T01:59:22.280676+00:00",
+      "publishedAt": "2026-12-21T23:55:03+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE51dTdjbi1XZ0pBZWNidWdMWkVJcnF1eVZKVDU3NnNtSnVwanJDMG9qUmczT3BUT3VXa056b3I2alhjX3h4Z2VHWXJ2b29MU1hIZEt3TjRROUROMk0?oc=5": {
+      "id": "gaming-gta-6-finally-gets-a-true-price-drop-on-ps-ecb8f340",
+      "firstSeenAt": "2026-12-22T01:59:22.280676+00:00",
+      "publishedAt": "2026-12-21T23:54:47+00:00"
+    },
+    "https://kotaku.com/doom-maker-id-software-confirms-it-explored-making-a-perfect-dark-reboot-2001011804": {
+      "id": "gaming-doom-maker-id-software-confirms-it-explore-a31a4e6c",
+      "firstSeenAt": "2026-12-22T01:59:22.280676+00:00",
+      "publishedAt": "2026-12-21T23:45:02+00:00"
+    },
+    "https://insider-gaming.com/star-wars-kotor-remake-rewritten": {
+      "id": "gaming-star-wars-kotor-remake-was-rewritten-from-c98f9c37",
+      "firstSeenAt": "2026-12-22T01:59:22.280676+00:00",
+      "publishedAt": "2026-12-21T23:39:09+00:00"
+    },
+    "https://polygon.com/avengers-doomsday-dune-3-dunesday-body-count-billions-dead": {
+      "id": "gaming-avengers-doomsday-and-dune-3-break-hollywo-a8f54e23",
+      "firstSeenAt": "2026-12-22T01:59:22.280676+00:00",
+      "publishedAt": "2026-12-21T23:30:18+00:00"
+    },
+    "https://kotaku.com/playstation-deletes-christmas-tweet-referencing-physical-games-as-backlash-to-sony-killing-discs-shows-no-signs-of-stopping-2001011797": {
+      "id": "gaming-playstation-deletes-christmas-tweet-refere-c7b477c5",
+      "firstSeenAt": "2026-12-22T01:59:22.280676+00:00",
+      "publishedAt": "2026-12-21T23:19:03+00:00"
+    },
+    "https://ign.com/articles/avengers-doomsday-plot-is-a-little-too-similar-to-super-smash-bros-brawls-story-mode-fans-say": {
+      "id": "gaming-avengers-doomsday-plot-is-a-little-too-sim-3692d209",
+      "firstSeenAt": "2026-12-22T01:59:22.280676+00:00",
+      "publishedAt": "2026-12-21T23:11:07+00:00"
+    },
+    "https://kotaku.com/final-fantasy-x-is-the-platonic-ideal-of-a-final-fantasy-game-2001011743": {
+      "id": "gaming-final-fantasy-x-is-the-platonic-ideal-of-a-30522132",
+      "firstSeenAt": "2026-12-22T01:59:22.280676+00:00",
+      "publishedAt": "2026-12-21T22:20:45+00:00"
+    },
+    "https://pcgamer.com/games/fps/next-year-begins-the-journey-to-bring-destinys-future-into-reality-bungie-head-of-product-says-and-hes-pretty-upbeat-about-marathon-too": {
+      "id": "gaming-next-year-begins-the-journey-to-bring-dest-23d002e9",
+      "firstSeenAt": "2026-12-22T01:59:22.280676+00:00",
+      "publishedAt": "2026-12-21T22:16:23+00:00"
+    },
+    "https://polygon.com/gta-6-la-cascara-safe-code-standout-vehicle-weapon-location": {
+      "id": "gaming-la-cascara-motel-safe-code-location-in-gta-fd22a64b",
+      "firstSeenAt": "2026-12-22T01:59:22.280676+00:00",
+      "publishedAt": "2026-12-21T22:06:43+00:00"
+    },
+    "https://polygon.com/witcher-cyberpunk-cd-projekt-red-games-all-updates-release-dates": {
+      "id": "gaming-what-we-know-about-every-witcher-and-cyber-c52128b6",
+      "firstSeenAt": "2026-12-22T01:59:22.280676+00:00",
+      "publishedAt": "2026-12-21T22:00:19+00:00"
+    },
+    "https://insider-gaming.com/lol-ranked-rush-explained-iron-reset-timeless-victorious-skins": {
+      "id": "gaming-lol-ranked-rush-explained-start-date-iron-0d82ad39",
+      "firstSeenAt": "2026-12-22T01:59:22.280676+00:00",
+      "publishedAt": "2026-12-21T21:45:38+00:00"
+    },
+    "https://gamesradar.com/games/destiny/bungie-chief-teases-forever-home-for-guardians-beyond-destiny-2-reports-highest-in-game-satisfaction-ever-for-marathon-after-pve-update": {
+      "id": "gaming-bungie-chief-teases-forever-home-for-guard-9b07cd6f",
+      "firstSeenAt": "2026-12-22T01:59:22.280676+00:00",
+      "publishedAt": "2026-12-21T21:44:47+00:00"
+    },
+    "https://insider-gaming.com/nintendo-holiday-sale-2026": {
+      "id": "gaming-nintendo-holiday-sale-has-tons-of-amazing-62eb985e",
+      "firstSeenAt": "2026-12-22T01:59:22.280676+00:00",
+      "publishedAt": "2026-12-21T21:33:30+00:00"
+    },
+    "https://kotaku.com/many-of-2026s-best-and-biggest-games-are-on-sale-on-ps5-right-now-2001011749": {
+      "id": "gaming-many-of-2026-s-best-and-biggest-games-are-9da49e07",
+      "firstSeenAt": "2026-12-22T01:59:22.280676+00:00",
+      "publishedAt": "2026-12-21T21:30:32+00:00"
+    },
+    "https://pcgamer.com/games/sony-beats-lawsuit-seeking-tariff-refunds-on-playstation-price-increases": {
+      "id": "gaming-sony-beats-lawsuit-seeking-tariff-refunds-9d2ef69a",
+      "firstSeenAt": "2026-12-22T01:59:22.280676+00:00",
+      "publishedAt": "2026-12-21T20:37:14+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMibkFVX3lxTE9aZnphemN6R2VhalQyX1ZxYWswNTZKTW4wZGd1dVZFWF9ZeEZ5MV9KTG4wUXgtWVhkd05vNVBIQ3lnRHZUbDAxVENSUFpESXlxVnlweXpOQ3RWb3hxNmlzMUpnOW5rRHF6RmtnZDFB?oc=5": {
+      "id": "gaming-xbox-s-ai-mod-suspended-gta-6-players-afte-b35dc671",
+      "firstSeenAt": "2026-12-22T01:59:22.280676+00:00",
+      "publishedAt": "2026-12-21T20:15:49+00:00"
+    },
+    "https://eurogamer.net/doom-studio-head-fallout-fps-perfect-dark": {
+      "id": "gaming-doom-studio-head-shoots-down-talk-of-a-fal-5354c931",
+      "firstSeenAt": "2026-12-22T01:59:22.280676+00:00",
+      "publishedAt": "2026-12-21T20:04:30+00:00"
+    },
+    "https://gamespot.com/articles/bioshock-creator-was-asked-about-things-hed-fix-in-remake-but-hes-not-very-involved": {
+      "id": "gaming-bioshock-creator-was-asked-about-things-he-41cbf8f6",
+      "firstSeenAt": "2026-12-22T01:59:22.280676+00:00",
+      "publishedAt": "2026-12-21T19:52:50+00:00"
+    },
+    "https://ign.com/articles/no-the-wow-token-isnt-coming-to-world-of-warcraft-forever-not-yet-at-least": {
+      "id": "gaming-no-the-wow-token-isn-t-coming-to-world-of-629e2a71",
+      "firstSeenAt": "2026-12-22T01:59:22.280676+00:00",
+      "publishedAt": "2026-12-21T19:44:27+00:00"
+    },
+    "https://gematsu.com/2026/12/saturday-am-battle-manga-adds-ps5-version-launches-in-2027": {
+      "id": "gaming-saturday-am-battle-manga-adds-ps5-version-37a1b7d6",
+      "firstSeenAt": "2026-12-22T01:59:22.280676+00:00",
+      "publishedAt": "2026-12-21T19:30:08+00:00"
+    },
+    "https://ign.com/articles/legend-of-zelda-ocarina-of-time-switch-2-december-2026": {
+      "id": "gaming-save-15-off-the-legend-of-zelda-ocarina-of-5ab0b05c",
+      "firstSeenAt": "2026-12-22T01:59:22.280676+00:00",
+      "publishedAt": "2026-12-21T19:30:00+00:00"
+    },
+    "https://gamespot.com/articles/a-lot-went-into-making-onimusha-way-of-the-sword-sound-so-good": {
+      "id": "gaming-a-lot-went-into-making-onimusha-way-of-the-aecff3ea",
+      "firstSeenAt": "2026-12-22T01:59:22.280676+00:00",
+      "publishedAt": "2026-12-21T19:18:01+00:00"
+    },
+    "https://eurogamer.net/destiny-mobile-spin-off-shutting-down": {
+      "id": "gaming-following-destiny-2-s-final-update-the-mmo-1c3c1e5b",
+      "firstSeenAt": "2026-12-22T01:59:22.280676+00:00",
+      "publishedAt": "2026-12-21T19:00:20+00:00"
+    },
+    "https://pushsquare.com/guides/all-ps-plus-games-available-now": {
+      "id": "gaming-guide-all-ps-plus-games-available-now-f5e50333",
+      "firstSeenAt": "2026-12-22T01:59:22.280676+00:00",
+      "publishedAt": "2026-12-21T19:00:00+00:00"
+    },
+    "https://pcgamer.com/games/third-person-shooter/the-destiny-2-mobile-game-that-was-nominated-at-the-game-awards-last-year-is-being-shut-down-next-year": {
+      "id": "gaming-the-destiny-2-mobile-game-that-was-nominat-ad86f94a",
+      "firstSeenAt": "2026-12-22T01:59:22.280676+00:00",
+      "publishedAt": "2026-12-21T18:59:40+00:00"
+    },
+    "https://gamespot.com/articles/microsoft-getting-rid-of-dishonored-studio-didnt-surprise-bioshock-creator": {
+      "id": "gaming-microsoft-getting-rid-of-dishonored-studio-217b146f",
+      "firstSeenAt": "2026-12-22T01:59:22.280676+00:00",
+      "publishedAt": "2026-12-21T18:57:56+00:00"
+    },
+    "https://dsogaming.com/mods/this-mod-adds-a-fully-playable-batwing-in-batman-arkham-knight": {
+      "id": "gaming-this-mod-adds-a-fully-playable-batwing-in-5658d196",
+      "firstSeenAt": "2026-12-22T01:59:22.280676+00:00",
+      "publishedAt": "2026-12-21T18:56:53+00:00"
+    },
+    "https://gamesradar.com/games/survival/palworld-fans-want-so-much-more-content-that-they-just-want-a-new-game-at-this-point-lead-says-and-pocketpair-is-thinking-about-our-next-big-thing": {
+      "id": "gaming-palworld-fans-want-so-much-more-content-th-14391875",
+      "firstSeenAt": "2026-12-22T01:59:22.280676+00:00",
+      "publishedAt": "2026-12-21T18:45:20+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBBRExURjBTXzJzRVlXRV9BNVRhcXBTTWdwR1VrQ3Z0c3JtUURNemUydXMzSGNoMjJRN1h5bkFJcHFlMVkyVTNZcUxsUXdVTUVaMkNRbVZlVQ?oc=5": {
+      "id": "gaming-gta-6-review-is-grand-theft-auto-vi-worth-a7cc1f61",
+      "firstSeenAt": "2026-12-22T01:59:22.280676+00:00",
+      "publishedAt": "2026-12-21T18:40:34+00:00"
+    },
+    "https://dsogaming.com/mods/fallout-new-vegas-got-a-cool-destructible-environments-mod": {
+      "id": "gaming-fallout-new-vegas-got-a-cool-destructible-30a5de80",
+      "firstSeenAt": "2026-12-22T01:59:22.280676+00:00",
+      "publishedAt": "2026-12-21T18:39:25+00:00"
+    },
+    "https://gamesradar.com/entertainment/horror-movies/new-trailer-for-mike-flanagans-the-exorcist-martyrs-all-but-confirms-its-a-direct-sequel-to-the-exorcist-3": {
+      "id": "gaming-the-exorcist-martyrs-trailer-arrives-onlin-4edb8f02",
+      "firstSeenAt": "2026-12-22T01:59:22.280676+00:00",
+      "publishedAt": "2026-12-21T18:36:19+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMinAFBVV95cUxOdkU4MlZnT3pUOTJpVWkyTFpyMS0wcUVVVmVPclZVdzFhcWJNdVJhUDVEVzQ1UVRYaUNQaVhoOU82MWRYWUxCSTVWNG5LUFVUTW9CTmRVeEFweHEtOVNXeGFOTXFOenZFa3JMQS1nNnJXam04NTBKcXNjTlZpa3FyQ29hclhWeE9Sa0VuQ3JYbFV0ajRIUkJkZ0hSNTU?oc=5": {
+      "id": "gaming-gta-6-ultimate-edition-clothes-keep-gettin-4a81370d",
+      "firstSeenAt": "2026-12-22T01:59:22.280676+00:00",
+      "publishedAt": "2026-12-21T18:31:04+00:00"
+    },
+    "https://vigiato.net/r/steam-winter-sale-2026-best-deals": {
+      "id": "gaming-gaming-1e455e87",
+      "firstSeenAt": "2026-12-22T01:59:22.280676+00:00",
+      "publishedAt": "2026-12-21T18:30:43+00:00"
+    },
+    "https://eurogamer.net/mass-effect-universe-gameplay-leak": {
+      "id": "gaming-mass-effect-universe-gameplay-continues-to-e92f6329",
+      "firstSeenAt": "2026-12-22T01:59:22.280676+00:00",
+      "publishedAt": "2026-12-21T18:10:20+00:00"
+    },
+    "https://news.xbox.com/en-us/2026/12/21/2026-xbox-console-experience-wrap-up-official-xbox-podcast": {
+      "id": "gaming-2026-xbox-console-experience-wrap-up-offic-09a98ddd",
+      "firstSeenAt": "2026-12-22T01:59:22.280676+00:00",
+      "publishedAt": "2026-12-21T18:05:00+00:00"
+    },
+    "https://gematsu.com/2026/12/mortal-shell-ii-sales-top-one-million": {
+      "id": "gaming-mortal-shell-ii-sales-top-one-million-60275106",
+      "firstSeenAt": "2026-12-22T01:59:22.280676+00:00",
+      "publishedAt": "2026-12-21T18:01:31+00:00"
+    },
+    "https://vigiato.net/r/oddworld-munchs-oddysee-mobile-game-review": {
+      "id": "gaming-oddworld-munch-s-oddysee-29bd94aa",
+      "firstSeenAt": "2026-12-22T01:59:22.280676+00:00",
+      "publishedAt": "2026-12-21T17:45:00+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMiygFBVV95cUxNOHhPQTBhXzdpX3o1R2NVRWRrQmEtZkVTSXRDbEpPSDRFX2I0alh6OXM1WVdHX1QwVXJpdFlwX0FyVF9ZM3FKUEFSRUFYUTdOaFBPdnZJMlhlbjJHajZpUzAxakhpR1p0RnNzazdWbHViRExvVVoxcHE3YVE4M3g4ZndYUFAtclhDQWFSSXZhZ3A2Ui05SjdyRW83T2o2S2wzQTF2TUVBeWw2M3BISnJKNXNiZ0xGN05qeG5VQjNmWDlXdHlFQUotakFB?oc=5": {
+      "id": "gaming-celebrate-assassin-s-creed-day-with-iconic-fbd2d3f7",
+      "firstSeenAt": "2026-12-22T01:59:22.280676+00:00",
+      "publishedAt": "2026-12-21T17:06:07+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMi3wFBVV95cUxORmY1eXZiWURNM3lsVWwwU1piR29UNlgtN0hFdm8wVzZwR1dDNHB4eHp5cUxPckhjOUlIRXluOEl2Rm5wcHN0OE91VllwUjF2MDBGTlNtaG1XcHgtTS1nSGp4SjZCa2NYTEJEcDlzeFBJclBKTTFPLUt0WExoWUgwTGswWkVyay1MWV9wOF84djBGTnQ2RklUaS1kSkdxTUsxWlVETDV0T0ZYS3gtNWhPVFBLWVU0UFBUUzRQempnMDI5TlctYV82WnNhMXk3eDR3djJJOHJyRVpiRUlBMUhr?oc=5": {
+      "id": "gaming-the-witcher-4-is-still-all-about-cool-side-49ddd3d7",
+      "firstSeenAt": "2026-12-22T01:59:22.280676+00:00",
+      "publishedAt": "2026-12-19T18:43:29+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMiggJBVV95cUxPYkpwTlVtTXBjLUl5eUNMRzZKYUZaVTdHakhKb0Y4UTZIeDBkdk9ZbzdweHRXVmg3SUxuZEtlaXZlcnFDNEJOMTlEQUxhTkZXM0NXdUVzdXRNUTM5RlZKZE1JbHdvdTJOazZZQy1aMUlTSFJMbUxCZDE0SExKT0hRRlJWY3VZQ2prMGtIMXl4UmhERVpMV0pKeS01X3EtU0VHZnlNdjVtVGQwN2NNQkdaekJ5M3ZGV3ltWjF0REVmb1RLQWg0YVhHYmxqWTNmVUxtUmk4czNjWFFqb1hhWnNnN3YwWXBPN0dLTk56NUo5Z2VkbjEzdkdlMFNramRXeVp6SkE?oc=5": {
+      "id": "gaming-this-is-going-to-be-a-bloodbath-wow-foreve-2494749c",
+      "firstSeenAt": "2026-12-22T01:59:22.280676+00:00",
+      "publishedAt": "2026-12-17T21:02:52+00:00"
     }
   }
 }
