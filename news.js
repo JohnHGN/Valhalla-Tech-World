@@ -337,7 +337,6 @@
     const catsContainer = rootEl.querySelector("[data-news-cats]");
     const gridEl = rootEl.querySelector("[data-news-grid]");
     const statusEl = rootEl.querySelector("[data-news-status]");
-    const syncBtn = rootEl.querySelector("[data-news-sync]");
     const stripEl = rootEl.querySelector("[data-news-sources]");
 
     // Race condition prevention
@@ -395,7 +394,7 @@
 
       if (gridEl) {
         if (!visible.length) {
-          gridEl.innerHTML = `<div class="news-empty-state">هنوز خبری در این دسته‌بندی ثبت نشده است. لطفاً دکمهٔ بروزرسانی زنده را بزنید یا دسته‌بندی دیگری را انتخاب کنید.</div>`;
+          gridEl.innerHTML = `<div class="news-empty-state">هنوز خبری در این دسته‌بندی ثبت نشده است. لطفاً دسته‌بندی دیگری را انتخاب کنید یا کمی بعد دوباره بررسی کنید.</div>`;
         } else {
           gridEl.innerHTML = visible
             .map((art, idx) => buildCardHtml(art, idx, { isFeatured: idx < 2, standalone: false }))
@@ -412,11 +411,6 @@
         currentAbortController.abort();
       }
       currentAbortController = new AbortController();
-
-      if (!silent && syncBtn) {
-        syncBtn.classList.add("is-syncing");
-        syncBtn.disabled = true;
-      }
 
       try {
         const fresh = await fetchFreshChannelData(channel, force, currentAbortController.signal);
@@ -445,13 +439,6 @@
         // Show error in status
         const data = channelStore[channel];
         updateStatusDisplay(data, true, err.message || "خطا در دریافت اخبار");
-      } finally {
-        if (!silent && syncBtn && requestId === currentRequestId) {
-          setTimeout(() => {
-            syncBtn.classList.remove("is-syncing");
-            syncBtn.disabled = false;
-          }, 450);
-        }
       }
     }
 
@@ -513,14 +500,6 @@
       }
     });
 
-    if (syncBtn) {
-      syncBtn.addEventListener("click", async () => {
-        currentRequestId++;
-        const reqId = currentRequestId;
-        await loadAndRender(true, reqId, false);
-      });
-    }
-
     const initial = getInitialChannelData(channel);
     if (initial) render(initial);
 
@@ -561,7 +540,6 @@
     const sourcesWrap = document.getElementById("news-page-sources");
     const gridEl = document.getElementById("news-page-grid");
     const telemetryStatus = document.getElementById("news-page-telemetry");
-    const syncBtn = document.getElementById("news-page-sync");
     const loadMoreBtn = document.getElementById("news-load-more");
     const loadMoreRow = document.getElementById("news-load-more-row");
     const listView = document.getElementById("news-list-view");
@@ -709,11 +687,6 @@
       }
       currentAbortController = new AbortController();
 
-      if (!silent && syncBtn) {
-        syncBtn.classList.add("is-syncing");
-        syncBtn.disabled = true;
-      }
-
       try {
         const fresh = await fetchFreshChannelData(channel, force, currentAbortController.signal);
         // Ignore stale response
@@ -740,13 +713,6 @@
         if (err.name === "AbortError" || requestId !== currentRequestId) return;
         const data = channelStore[channel];
         updateTelemetryDisplay(data, true, err.message || "خطا در دریافت اخبار");
-      } finally {
-        if (!silent && syncBtn && requestId === currentRequestId) {
-          setTimeout(() => {
-            syncBtn.classList.remove("is-syncing");
-            syncBtn.disabled = false;
-          }, 450);
-        }
       }
     }
 
@@ -835,12 +801,6 @@
       const aid = params.get("article");
       if (aid) showDetail(aid, false);
       else showList(false);
-    });
-
-    syncBtn?.addEventListener("click", async () => {
-      currentRequestId++;
-      const reqId = currentRequestId;
-      await loadAndRender(true, reqId, false);
     });
 
     const initial = getInitialChannelData(channel);

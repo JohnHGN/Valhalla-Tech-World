@@ -121,36 +121,8 @@
   border: 1px solid rgba(239, 68, 68, 0.25);
 }
 
-.news-live-btn.is-syncing {
-  pointer-events: none;
-  opacity: 0.7;
-}
-
-.news-live-btn.is-syncing svg {
-  animation: news-spin 1s linear infinite;
-}
-
-@keyframes news-spin {
-  from { transform: rotate(0deg); }
-  to { transform: rotate(360deg); }
-}
-
 .news-telemetry-chip strong {
   color: var(--text);
-}
-
-.news-live-btn svg {
-  transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
-}
-
-.news-live-btn.is-syncing svg {
-  animation: newsSpin 0.85s linear infinite;
-}
-
-@keyframes newsSpin {
-  to {
-    transform: rotate(360deg);
-  }
 }
 
 /* شبکه کارت‌های خبری در صفحه اصلی */

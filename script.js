@@ -2637,13 +2637,25 @@ function initSideDockSpy() {
 /* ---------- شبیه‌ساز تعاملی و خودکار پارتنر گیمینگ فارسیساز ---------- */
 const FARSISAZ_FALLBACK_GAMES = [
   {
+    key: "mafia-2-definitive-edition",
+    tabLabel: "Mafia II",
+    titleFa: "مافیا 2",
+    speaker: "VITO SCALETTA · MAFIA II",
+    platform: "PC",
+    img: "https://farsisaz.com/wp-content/uploads/2026/12/mafia2-cover.png",
+    fallback: "assets/artbooks/01-god-of-war-ragnarok.jpg",
+    link: "https://farsisaz.com/product/mafia-2-definitive-edition/",
+    en: '"You live by the family, or you die alone."',
+    fa: "«گاهی برای رسیدن به رؤیای آمریکایی، باید از مسیری عبور کنی که هیچ راه برگشتی ندارد.»",
+  },
+  {
     key: "grand-theft-auto-vi",
     tabLabel: "GTA VI",
     titleFa: "سرقت بزرگ اتومبیل 6",
     speaker: "LUCIA · GRAND THEFT AUTO VI",
     platform: "PC · PS4 / PS5",
     img: "https://farsisaz.com/wp-content/uploads/2026/11/GTA-Vi-gallery-1.jpg",
-    fallback: "assets/artbooks/01-god-of-war-ragnarok.jpg",
+    fallback: "assets/artbooks/02-cyberpunk-2077.jpg",
     link: "https://farsisaz.com/product/grand-theft-auto-vi/",
     en: '"The only way we get through this is by sticking together."',
     fa: "«تنها راهی که از این وضعیت بیرون بیاییم این است که پشت هم بایستیم.»",
@@ -2655,7 +2667,7 @@ const FARSISAZ_FALLBACK_GAMES = [
     speaker: "HERSHEL · ZERO PARADES",
     platform: "PC",
     img: "https://farsisaz.com/wp-content/uploads/2026/10/zero-parades-cover.jpg",
-    fallback: "assets/artbooks/02-cyberpunk-2077.jpg",
+    fallback: "assets/artbooks/05-the-witcher.jpg",
     link: "https://farsisaz.com/product/zero-parades-for-dead-spies/",
     en: '"The hardest mission is facing the past that never lets you go."',
     fa: "«سخت‌ترین مأموریت، روبه‌رو شدن با گذشته‌ای است که هنوز رهایت نمی‌کند.»",
@@ -2667,7 +2679,7 @@ const FARSISAZ_FALLBACK_GAMES = [
     speaker: "ARTYOM · METRO EXODUS",
     platform: "PC",
     img: "https://farsisaz.com/wp-content/uploads/2026/10/metro-exodus-cover.jpg",
-    fallback: "assets/artbooks/05-the-witcher.jpg",
+    fallback: "assets/artbooks/03-elden-ring.jpg",
     link: "https://farsisaz.com/product/metro-exodus/",
     en: '"If not us, then who?"',
     fa: "«اگر ما برای آینده نجنگیم، پس چه کسی می‌جنگد؟»",
@@ -2679,22 +2691,10 @@ const FARSISAZ_FALLBACK_GAMES = [
     speaker: "BAYEK · ASSASSIN'S CREED ORIGINS",
     platform: "PC",
     img: "https://farsisaz.com/wp-content/uploads/2026/09/assassins-creed-origins-cover.jpeg",
-    fallback: "assets/artbooks/03-elden-ring.jpg",
+    fallback: "assets/artbooks/07-ac-valhalla.jpg",
     link: "https://farsisaz.com/product/asassins-creed-origins/",
     en: '"Sleep? I never sleep. I just wait in the shadows."',
     fa: "«خواب؟ من هرگز نمی‌خوابم؛ فقط در میان سایه‌ها منتظر می‌مانم.»",
-  },
-  {
-    key: "ace-combat-8-wings-of-theve",
-    tabLabel: "Ace Combat 8",
-    titleFa: "نبرد هوایی ۸: بال‌های تِو",
-    speaker: "PILOT · ACE COMBAT 8",
-    platform: "PC",
-    img: "https://farsisaz.com/wp-content/uploads/2026/10/ace-combat-8-cover.jpg",
-    fallback: "assets/artbooks/07-ac-valhalla.jpg",
-    link: "https://farsisaz.com/product/ace-combat-8-wings-of-theve/",
-    en: '"When the sky falls, only one wing can reclaim it."',
-    fa: "«وقتی آسمان سقوط می‌کند، فقط یک خلبان می‌تواند دوباره آن را پس بگیرد.»",
   },
 ];
 
@@ -2820,8 +2820,12 @@ async function initFarsisazShowcase() {
   async function syncFarsisaz(force = false) {
     if (location.protocol === "file:") return;
     const sources = force
-      ? [`https://valhalla-bazaar-api.valhalla-hq.workers.dev/farsisaz?force=1`]
+      ? [
+          `https://valhalla-bazaar-api.knjhgbtbp9.workers.dev/farsisaz?force=1&_t=${Date.now()}`,
+          `https://valhalla-bazaar-api.valhalla-hq.workers.dev/farsisaz?force=1&_t=${Date.now()}`,
+        ]
       : [
+          `https://valhalla-bazaar-api.knjhgbtbp9.workers.dev/farsisaz?_t=${Date.now()}`,
           `https://valhalla-bazaar-api.valhalla-hq.workers.dev/farsisaz`,
           `assets/farsisaz/live-games.json?ts=${Date.now()}`,
         ];
@@ -2830,17 +2834,26 @@ async function initFarsisazShowcase() {
         const res = await fetch(srcUrl, { cache: "no-store" });
         if (!res.ok) continue;
         const payload = await res.json();
-        if (Array.isArray(payload.games) && payload.games.length) {
+        const incoming = Array.isArray(payload.games)
+          ? payload.games.filter((g) => g && g.img && g.key).slice(0, 5)
+          : [];
+        if (incoming.length) {
           const sameAll =
-            payload.games.length === activeGames.length &&
-            payload.games[0]?.img === activeGames[0]?.img &&
-            payload.games[0]?.key === activeGames[0]?.key;
+            incoming.length === activeGames.length &&
+            incoming.every(
+              (g, idx) =>
+                g.key === activeGames[idx]?.key &&
+                g.img === activeGames[idx]?.img &&
+                g.titleFa === activeGames[idx]?.titleFa &&
+                g.platform === activeGames[idx]?.platform &&
+                g.link === activeGames[idx]?.link
+            );
           if (!sameAll || force) {
-            renderTabs(payload.games.slice(0, 5));
+            renderTabs(incoming);
             startAuto();
-            farsisazLastSync = payload.updatedAt || new Date().toISOString();
-            updateFarsisazSyncStatus(payload);
           }
+          farsisazLastSync = payload.updatedAt || new Date().toISOString();
+          updateFarsisazSyncStatus({ ...payload, games: incoming });
           return true;
         }
       } catch {
@@ -2863,12 +2876,12 @@ async function initFarsisazShowcase() {
     }
     const updatedRel = payload.updatedAt ? formatRelativeFa(payload.updatedAt) : "هم‌اکنون";
     const updatedExact = payload.updatedAt ? formatExactDateFa(payload.updatedAt) : "";
-    let html = `<span class="nav-status-dot${payload.fallbackUsed ? " is-error" : ""}" aria-hidden="true"></span>منبع: ${payload.fallbackUsed ? "فالت‌بک محلی" : "فارسساز"} · بروزرسانی: ${updatedRel}`;
+    let html = `<span class="nav-status-dot${payload.fallbackUsed ? " is-error" : ""}" aria-hidden="true"></span>منبع: ${payload.fallbackUsed ? "نسخه پشتیبان محلی" : "فارسی‌ساز (۵ بازی اول کامپیوتر)"} · بروزرسانی: ${updatedRel}`;
     if (updatedExact && updatedExact !== updatedRel) {
       html += ` (${updatedExact})`;
     }
     if (payload.fallbackUsed) {
-      html += ` ⚠ فالت‌بک فعال`;
+      html += ` ⚠ پشتیبان فعال`;
     }
     statusEl.innerHTML = html;
   }
@@ -2908,7 +2921,7 @@ async function initFarsisazShowcase() {
       if (!document.hidden) {
         syncFarsisaz(false);
       }
-    }, 60 * 60 * 1000);
+    }, 5 * 60 * 1000);
   }
 
   function stopFarsisazPeriodicSync() {
@@ -2921,7 +2934,7 @@ async function initFarsisazShowcase() {
   document.addEventListener("visibilitychange", () => {
     if (!document.hidden && farsisazLastSync) {
       const age = Date.now() - new Date(farsisazLastSync).getTime();
-      if (age > 15 * 60 * 1000) {
+      if (age > 5 * 60 * 1000) {
         syncFarsisaz(false);
       }
     }
@@ -3815,7 +3828,7 @@ async function handleLogin(e) {
     closeAccountModal();
     showToast("ورود با موفقیت انجام شد", "success");
   } catch (err) {
-    if (err.status === 429) setFieldError(form, "email", "ت دفعات تلاش بیش از حد. بعداً تلاش کنید.");
+    if (err.status === 429) setFieldError(form, "email", "تعداد دفعات تلاش بیش از حد. بعداً تلاش کنید.");
     else if (err.status === 401) setFieldError(form, "password", "ایمیل یا رمز عبور نادرست است");
     else setFieldError(form, "email", err.message || "خطای سرور");
   } finally {
@@ -3832,7 +3845,7 @@ async function handleRegister(e) {
 
   const pass = form.password.value;
   if (pass !== form.confirmPassword.value) {
-    setFieldError(form, "confirmPassword", "رمزهای عبور совпадают نمی‌کنند");
+    setFieldError(form, "confirmPassword", "رمزهای عبور مطابقت ندارند");
     setButtonLoading(btn, false);
     return;
   }
@@ -3860,7 +3873,7 @@ async function handleRegister(e) {
     showToast("حساب کاربری با موفقیت ساخته شد", "success");
   } catch (err) {
     if (err.status === 409) setFieldError(form, "email", "این ایمیل قبلاً ثبت شده است");
-    else if (err.status === 429) setFieldError(form, "email", "ت دفعات تلاش بیش از حد");
+    else if (err.status === 429) setFieldError(form, "email", "تعداد دفعات تلاش بیش از حد");
     else setFieldError(form, "email", err.message || "خطای سرور");
   } finally {
     setButtonLoading(btn, false);
@@ -3900,7 +3913,7 @@ async function handleOTP(e) {
   setButtonLoading(btn, true);
 
   if (form.newPassword.value !== form.confirmPassword.value) {
-    setFieldError(form, "confirmPassword", "رمزهای عبور совпадают نمی‌کنند");
+    setFieldError(form, "confirmPassword", "رمزهای عبور مطابقت ندارند");
     setButtonLoading(btn, false);
     return;
   }
@@ -3932,7 +3945,7 @@ async function handleRecoveryReset(e) {
   setButtonLoading(btn, true);
 
   if (form.newPassword.value !== form.confirmPassword.value) {
-    setFieldError(form, "confirmPassword", "رمزهای عبور совпадают نمی‌کنند");
+    setFieldError(form, "confirmPassword", "رمزهای عبور مطابقت ندارند");
     setButtonLoading(btn, false);
     return;
   }
@@ -4066,7 +4079,7 @@ async function handlePasswordChange(e) {
   clearFormErrors(form);
   setButtonLoading(btn, true);
   if (form.newPassword.value !== form.confirmPassword.value) {
-    setFieldError(form, "confirmPassword", "رمزهای عبور совпадают نمی‌کنند");
+    setFieldError(form, "confirmPassword", "رمزهای عبور مطابقت ندارند");
     setButtonLoading(btn, false);
     return;
   }

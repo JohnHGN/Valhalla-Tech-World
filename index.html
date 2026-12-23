@@ -68,17 +68,17 @@
     <link rel="preload" as="video" href="assets/valhalla-home-hero.mp4" type="video/mp4" />
     <script src="theme.js?v=20261209-thm-v27"></script>
     <link rel="stylesheet" href="styles.css?v=20261217-account-modal-v1" />
-    <link rel="stylesheet" href="news.css?v=20261209-thm-v27" />
+    <link rel="stylesheet" href="news.css?v=20261223-news-v2" />
     <link rel="stylesheet" href="bazaar.css?v=20261209-thm-v27" />
-    <script src="assets/farsisaz/live-games.js?v=20261209-thm-v27" defer></script>
+    <script src="assets/farsisaz/live-games.js?v=20261223-fs-v2" defer></script>
     <script src="assets/avamovie/live-banners.js?v=20261209-thm-v27" defer></script>
     <script src="assets/news/tech-news.js?v=20261209-thm-v27" defer></script>
     <script src="assets/news/gaming-news.js?v=20261209-thm-v27" defer></script>
     <script src="assets/bazaar/catalog.js?v=20261209-thm-v27" defer></script>
     <script src="assets/forge/catalog.js?v=20261209-thm-v27" defer></script>
-    <script src="script.js?v=20261217-account-modal-v1" defer></script>
+    <script src="script.js?v=20261223-fs-v2" defer></script>
     <script src="daily-motivation.js?v=20261212-daily-v2" defer></script>
-    <script src="news.js?v=20261209-thm-v27" defer></script>
+    <script src="news.js?v=20261223-news-v2" defer></script>
     <script src="bazaar.js?v=20261209-thm-v27" defer></script>
     <link rel="canonical" href="https://valhallahq.ir/" />
     <link rel="alternate" type="text/plain" title="LLMs.txt" href="/llms.txt" />
@@ -1102,7 +1102,10 @@
               <!-- نمایشگر تعاملی حس واقعی فارسی‌ساز در بازی‌ها -->
               <div class="farsisaz-stage" aria-label="پیش‌نمایش تعاملی زیرنویس فارسی بازی‌ها">
                 <div class="fs-game-tabs" id="fs-game-tabs" role="tablist" aria-label="نمونه بازی‌ها برای پیش‌نمایش زیرنویس">
-                  <button type="button" class="btn btn-hud btn-sm fs-game-tab is-active" role="tab" aria-selected="true" data-fs-game="grand-theft-auto-vi">
+                  <button type="button" class="btn btn-hud btn-sm fs-game-tab is-active" role="tab" aria-selected="true" data-fs-game="mafia-2-definitive-edition">
+                    <span>Mafia II</span>
+                  </button>
+                  <button type="button" class="btn btn-hud btn-sm fs-game-tab" role="tab" aria-selected="false" data-fs-game="grand-theft-auto-vi">
                     <span>GTA VI</span>
                   </button>
                   <button type="button" class="btn btn-hud btn-sm fs-game-tab" role="tab" aria-selected="false" data-fs-game="zero-parades-for-dead-spies">
@@ -1113,9 +1116,6 @@
                   </button>
                   <button type="button" class="btn btn-hud btn-sm fs-game-tab" role="tab" aria-selected="false" data-fs-game="asassins-creed-origins">
                     <span>AC Origins</span>
-                  </button>
-                  <button type="button" class="btn btn-hud btn-sm fs-game-tab" role="tab" aria-selected="false" data-fs-game="ace-combat-8-wings-of-theve">
-                    <span>Ace Combat 8</span>
                   </button>
                 </div>
 
@@ -1130,7 +1130,7 @@
                 </a>
 
                 <div class="fs-screen-topbar">
-                  <span class="fs-platform-tag" id="fs-platform-tag" dir="ltr">PC · PS4 / PS5</span>
+                  <span class="fs-platform-tag" id="fs-platform-tag" dir="ltr">PC</span>
                   <div class="fs-lang-toggle" role="group" aria-label="تغییر حالت زیرنویس">
                     <button type="button" class="fs-mode-btn" data-fs-mode="en" aria-pressed="false">بدون فارسی‌ساز (EN)</button>
                     <button type="button" class="fs-mode-btn is-active" data-fs-mode="fa" aria-pressed="true">با فارسی‌ساز ✦</button>
@@ -1140,8 +1140,8 @@
                 <div class="fs-cinema-screen" id="fs-cinema-screen">
                   <img
                     id="fs-screen-img"
-                    src="https://farsisaz.com/wp-content/uploads/2026/11/GTA-Vi-gallery-1.jpg"
-                    alt="پیش‌نمایش تجربه زیرنویس فارسی بازی در سایت فارسیساز"
+                    src="https://farsisaz.com/wp-content/uploads/2026/12/mafia2-cover.png"
+                    alt="مافیا 2 — پیش‌نمایش فارسی‌ساز"
                     loading="lazy"
                     referrerpolicy="no-referrer"
                     width="1200"
@@ -1151,18 +1151,18 @@
                   <div class="fs-screen-scrim" aria-hidden="true"></div>
 
                   <div class="fs-subtitle-box" id="fs-subtitle-box">
-                    <span class="fs-speaker-tag" id="fs-speaker-tag" dir="ltr">LUCIA · GRAND THEFT AUTO VI</span>
+                    <span class="fs-speaker-tag" id="fs-speaker-tag" dir="ltr">VITO SCALETTA · MAFIA II</span>
                     <p class="fs-quote-en" id="fs-quote-en" dir="ltr" lang="en">
-                      "The only way we get through this is by sticking together."
+                      "You live by the family, or you die alone."
                     </p>
                     <p class="fs-quote-fa" id="fs-quote-fa">
-                      «تنها راهی که از این وضعیت بیرون بیاییم این است که پشت هم بایستیم.»
+                      «گاهی برای رسیدن به رؤیای آمریکایی، باید از مسیری عبور کنی که هیچ راه برگشتی ندارد.»
                     </p>
                   </div>
                 </div>
 
                 <p class="fs-stage-caption">
-                  ۵ نمونهٔ پیش‌نمایش از میان ده‌ها عنوان فارسی‌سازی‌شده
+                  ۵ بازی اول بخش فارسی‌سازهای کامپیوتر · همگام‌سازی آنلاین از فارسی‌ساز
                 </p>
               </div>
             </article>
@@ -1596,15 +1596,6 @@
               <div class="news-cat-pills" data-news-cats role="group" aria-label="دسته‌بندی اخبار تکنولوژی"></div>
               <div class="news-hub-actions">
                 <span class="news-telemetry-chip" data-news-status>در حال بارگذاری...</span>
-                <button type="button" class="btn btn-hud btn-sm news-live-btn" data-news-sync title="بررسی آخرین اخبار از منابع">
-                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                    <path d="M21 12a9 9 0 0 0-9-9 9.75 9.75 0 0 0-6.74 2.74L3 8" />
-                    <path d="M3 3v5h5" />
-                    <path d="M3 12a9 9 0 0 0 9 9 9.75 9.75 0 0 0 6.74-2.74L21 16" />
-                    <path d="M16 16h5v5" />
-                  </svg>
-                  <span>بروزرسانی زنده</span>
-                </button>
                 <a class="btn btn-hud btn-hud-accent btn-sm" href="tech-news.html" target="_blank" rel="noopener noreferrer">
                   <span>صفحه اختصاصی تازه‌های تکنولوژی</span>
                   <span aria-hidden="true">↗</span>
@@ -1639,15 +1630,6 @@
               <div class="news-cat-pills" data-news-cats role="group" aria-label="دسته‌بندی اخبار ویدیوگیم"></div>
               <div class="news-hub-actions">
                 <span class="news-telemetry-chip" data-news-status>در حال بارگذاری...</span>
-                <button type="button" class="btn btn-hud btn-sm news-live-btn" data-news-sync title="بررسی آخرین اخبار از منابع">
-                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                    <path d="M21 12a9 9 0 0 0-9-9 9.75 9.75 0 0 0-6.74 2.74L3 8" />
-                    <path d="M3 3v5h5" />
-                    <path d="M3 12a9 9 0 0 0 9 9 9.75 9.75 0 0 0 6.74-2.74L21 16" />
-                    <path d="M16 16h5v5" />
-                  </svg>
-                  <span>بروزرسانی زنده</span>
-                </button>
                 <a class="btn btn-hud btn-hud-accent btn-sm" href="gaming-news.html" target="_blank" rel="noopener noreferrer">
                   <span>صفحه اختصاصی آخرین‌های ویدیوگیم</span>
                   <span aria-hidden="true">↗</span>
