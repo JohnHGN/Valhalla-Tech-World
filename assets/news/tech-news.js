@@ -3,7 +3,7 @@ window.__VALHALLA_TECH_NEWS__ = {
   "titleFa": "تازه‌های تکنولوژی",
   "titleEn": "Valhalla Tech News",
   "subtitleFa": "پوشش زنده و گلچین‌شدهٔ اخبار هوش مصنوعی، سخت‌افزار، موبایل و امنیت سایبری از معتبرترین رسانه‌های ایرانی و جهانی",
-  "updatedAt": "2026-12-22T18:55:05.000283+00:00",
+  "updatedAt": "2026-12-23T00:13:30.271448+00:00",
   "maxAgeDays": 10,
   "categories": [
     {
@@ -28,8 +28,8 @@ window.__VALHALLA_TECH_NEWS__ = {
     }
   ],
   "stats": {
-    "totalFetched": 431,
-    "duplicatesRemoved": 26,
+    "totalFetched": 448,
+    "duplicatesRemoved": 24,
     "published": 75,
     "sourcesOk": 20,
     "sourcesTotal": 21
@@ -41,8 +41,8 @@ window.__VALHALLA_TECH_NEWS__ = {
       "homepage": "https://www.zoomit.ir/",
       "status": "ok",
       "feedUsed": "https://www.zoomit.ir/feed/",
-      "count": 28,
-      "latencyMs": 1491,
+      "count": 30,
+      "latencyMs": 1223,
       "noteFa": "مرجع فارسی اخبار فناوری، موبایل، سخت‌افزار و هوش مصنوعی",
       "publishedCount": 4
     },
@@ -53,7 +53,7 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://digiato.com/feed",
       "count": 10,
-      "latencyMs": 4090,
+      "latencyMs": 760,
       "noteFa": "رسانهٔ فارسی علم، فناوری، هوش مصنوعی و اکوسیستم دیجیتال",
       "publishedCount": 4
     },
@@ -61,12 +61,13 @@ window.__VALHALLA_TECH_NEWS__ = {
       "id": "sakhtafzarmag",
       "name": "سخت‌افزار مگ",
       "homepage": "https://www.sakhtafzarmag.com/",
-      "status": "ok",
+      "status": "error",
       "feedUsed": "https://www.sakhtafzarmag.com/feed/",
-      "count": 15,
-      "latencyMs": 2621,
+      "count": 0,
+      "latencyMs": 1416,
+      "error": "HTTP Error 502: Bad Gateway | curl: Command '['curl', '-fsSL', '--compressed', '--connect-timeout', '5', '--max-time', '16', '-A', 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) ",
       "noteFa": "رسانهٔ تخصصی فارسی سخت‌افزار، پردازنده، کارت گرافیک و PC",
-      "publishedCount": 4
+      "publishedCount": 0
     },
     {
       "id": "gadgetnews",
@@ -75,7 +76,7 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://gadgetnews.net/category/technology/feed/",
       "count": 1,
-      "latencyMs": 3918,
+      "latencyMs": 3292,
       "noteFa": "پوشش فارسی اخبار گجت‌ها، موبایل و فناوری‌های روز",
       "publishedCount": 1
     },
@@ -86,7 +87,7 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://peivast.com/feed/",
       "count": 10,
-      "latencyMs": 3105,
+      "latencyMs": 2647,
       "noteFa": "رسانهٔ تحلیلی حوزهٔ فناوری اطلاعات، اینترنت و امنیت شبکه",
       "publishedCount": 3
     },
@@ -97,7 +98,7 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://www.theverge.com/rss/index.xml",
       "count": 10,
-      "latencyMs": 121,
+      "latencyMs": 97,
       "noteFa": "اخبار فناوری، گجت، هوش مصنوعی و محصولات جدید",
       "publishedCount": 4
     },
@@ -108,7 +109,7 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://techcrunch.com/feed/",
       "count": 20,
-      "latencyMs": 123,
+      "latencyMs": 115,
       "noteFa": "استارتاپ‌ها، هوش مصنوعی و شرکت‌های فناوری",
       "publishedCount": 4
     },
@@ -116,13 +117,12 @@ window.__VALHALLA_TECH_NEWS__ = {
       "id": "videocardz",
       "name": "VideoCardz",
       "homepage": "https://videocardz.com/",
-      "status": "error",
+      "status": "ok",
       "feedUsed": "https://videocardz.com/rss-feed",
-      "count": 0,
-      "latencyMs": 329,
-      "error": "HTTP Error 403: Forbidden | curl: Command '['curl', '-fsSL', '--compressed', '--connect-timeout', '5', '--max-time', '16', '-A', 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) Ap",
+      "count": 30,
+      "latencyMs": 527,
       "noteFa": "اخبار تخصصی کارت گرافیک انویدیا، AMD، اینتل و قطعات PC",
-      "publishedCount": 0
+      "publishedCount": 4
     },
     {
       "id": "wccftech",
@@ -131,7 +131,7 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://wccftech.com/feed/",
       "count": 20,
-      "latencyMs": 301,
+      "latencyMs": 97,
       "noteFa": "تحلیل و اخبار سریع سخت‌افزار، نیمه‌هادی‌ها و پردازنده‌ها",
       "publishedCount": 4
     },
@@ -142,7 +142,7 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://www.tomshardware.com/feeds/all",
       "count": 35,
-      "latencyMs": 235,
+      "latencyMs": 190,
       "noteFa": "سخت‌افزار، پردازنده، کارت گرافیک و قطعات PC",
       "publishedCount": 4
     },
@@ -153,7 +153,7 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://feeds.arstechnica.com/arstechnica/index",
       "count": 20,
-      "latencyMs": 129,
+      "latencyMs": 108,
       "noteFa": "تحلیل تخصصی سخت‌افزار و نرم‌افزار",
       "publishedCount": 4
     },
@@ -164,7 +164,7 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://9to5mac.com/feed/",
       "count": 35,
-      "latencyMs": 134,
+      "latencyMs": 80,
       "noteFa": "اخبار فوری محصولات اپل، آیفون، مک‌بوک و iOS",
       "publishedCount": 4
     },
@@ -175,7 +175,7 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://9to5google.com/feed/",
       "count": 35,
-      "latencyMs": 74,
+      "latencyMs": 76,
       "noteFa": "اخبار گوگل، اندروید، پیکسل و هوش مصنوعی جمینای",
       "publishedCount": 4
     },
@@ -186,7 +186,7 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://feeds.macrumors.com/MacRumors-All",
       "count": 20,
-      "latencyMs": 63,
+      "latencyMs": 109,
       "noteFa": "شایعات و اخبار رسمی سخت‌افزار و سیستم‌عامل‌های اپل",
       "publishedCount": 4
     },
@@ -197,7 +197,7 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://www.bleepingcomputer.com/feed/",
       "count": 15,
-      "latencyMs": 48,
+      "latencyMs": 94,
       "noteFa": "مرجع امنیت سایبری، باج‌افزارها و آپدیت‌های امنیتی",
       "publishedCount": 4
     },
@@ -208,7 +208,7 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://www.wired.com/feed/rss",
       "count": 35,
-      "latencyMs": 50,
+      "latencyMs": 113,
       "noteFa": "فناوری‌های نوظهور، امنیت و علم",
       "publishedCount": 4
     },
@@ -219,7 +219,7 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://www.engadget.com/rss.xml",
       "count": 20,
-      "latencyMs": 81,
+      "latencyMs": 144,
       "noteFa": "گجت‌ها، لپ‌تاپ، موبایل و تکنولوژی مصرفی",
       "publishedCount": 4
     },
@@ -230,7 +230,7 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://www.cnet.com/rss/news/",
       "count": 25,
-      "latencyMs": 72,
+      "latencyMs": 80,
       "noteFa": "محصولات دیجیتال، تکنولوژی و بررسی تجهیزات",
       "publishedCount": 4
     },
@@ -241,7 +241,7 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://www.techradar.com/feeds/all",
       "count": 35,
-      "latencyMs": 298,
+      "latencyMs": 278,
       "noteFa": "کامپیوتر، لپ‌تاپ، موبایل و فناوری‌های جدید",
       "publishedCount": 4
     },
@@ -252,7 +252,7 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://www.technologyreview.com/feed/",
       "count": 10,
-      "latencyMs": 98,
+      "latencyMs": 64,
       "noteFa": "هوش مصنوعی، فناوری‌های آینده و تحقیقات علمی",
       "publishedCount": 3
     },
@@ -263,12 +263,1074 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://www.phoronix.com/rss.php",
       "count": 32,
-      "latencyMs": 68,
+      "latencyMs": 100,
       "noteFa": "لینوکس، کرنل، درایورهای گرافیکی و بنچمارک‌های متن‌باز",
       "publishedCount": 4
     }
   ],
   "articles": [
+    {
+      "id": "tech-one-ui-9-s-best-privacy-feature-is-buried-69bb0456",
+      "channel": "tech",
+      "category": "software",
+      "categoryFa": "نرم‌افزار و امنیت",
+      "titleFa": "بهترین ویژگی حریم خصوصی One UI 9 در جایی پنهان شده است که تقریباً هیچ‌کس آن را پیدا نمی‌کند",
+      "titleEn": "One UI 9's best privacy feature is buried where almost no one will find it",
+      "isPersianSource": false,
+      "summaryFa": "AI Network Guard ارتباط برنامه‌ها با اینترنت را به‌طور کامل قطع می‌کند. این گزارش در حوزهٔ نرم‌افزار و امنیت توسط رسانهٔ معتبر Engadget منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: نرم‌افزار و امنیت (نرم‌افزار و امنیت)",
+        "منبع اصلی انتشار: Engadget"
+      ],
+      "image": "https://www.engadget.com/img/gallery/one-ui-9s-best-privacy-feature-is-buried-where-almost-no-one-will-find-it/l-intro-1797022915.jpg",
+      "sourceId": "engadget",
+      "sourceName": "Engadget",
+      "sourceHomepage": "https://www.engadget.com/",
+      "url": "https://www.engadget.com/2347938/one-ui-9-best-privacy-feature-buried/",
+      "publishedAt": "2026-12-23T00:00:00+00:00",
+      "alsoReportedBy": [],
+      "featured": true
+    },
+    {
+      "id": "tech-nyt-strands-hints-and-answers-for-wednesda-9ed26e83",
+      "channel": "tech",
+      "category": "gadgets",
+      "categoryFa": "گجت و موبایل",
+      "titleFa": "راهنمایی‌ها و پاسخ‌های Strands نیویورک تایمز برای چهارشنبه، 23 دسامبر (بازی شماره 1025)",
+      "titleEn": "NYT Strands hints and answers for Wednesday, December 23 (game #1025)",
+      "isPersianSource": false,
+      "summaryFa": "دنبال روز دیگری هستید؟ هر روز در نیمه‌شب به وقت منطقه زمانی شما، یک پازل جدید NYT Strands منتشر می‌شود – به این معنی که برخی افراد همیشه «بازی امروز» را انجام می‌دهند در حالی که برخی دیگر «بازی دیروز» را انجام می‌دهند. اگر به جای آن به دنبال جدول سه‌شنبه هستید، اینجا را کلیک کنید: سرنخ‌ها و پاسخ‌های NYT Strands برای سه‌شنبه، 22 دسامبر (بازی شماره 1024). Strands جدیدترین بازی کلمه‌ای NYT پس از بازی‌هایی مانند Wordle، Spelling Bee و Connections است – و بسیار سرگرم‌کننده است. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر TechRadar منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
+        "منبع اصلی انتشار: TechRadar · بازتاب هم‌زمان در CNET"
+      ],
+      "image": "https://cdn.mos.cms.futurecdn.net/XrpFgcngWrtXQscKdLLAZB-1920-80.jpg",
+      "sourceId": "techradar",
+      "sourceName": "TechRadar",
+      "sourceHomepage": "https://www.techradar.com/",
+      "url": "https://www.techradar.com/computing/websites-apps/nyt-strands-today-answers-hints-23-december-2026",
+      "publishedAt": "2026-12-23T00:00:00+00:00",
+      "alsoReportedBy": [
+        "CNET"
+      ],
+      "featured": true
+    },
+    {
+      "id": "tech-google-home-received-an-update-in-time-for-82942f0b",
+      "channel": "tech",
+      "category": "software",
+      "categoryFa": "نرم‌افزار و امنیت",
+      "titleFa": "Google Home به موقع برای کریسمس به‌روزرسانی شد: تفاوت‌ها اینها هستند",
+      "titleEn": "Google Home received an update in time for Christmas: Here's what's different",
+      "isPersianSource": false,
+      "summaryFa": "گوگل در هفته‌های اخیر به‌روزرسانی‌های زیادی را برای اکوسیستم Home خود منتشر کرده است. این گزارش در حوزهٔ نرم‌افزار و امنیت توسط رسانهٔ معتبر Engadget منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: نرم‌افزار و امنیت (نرم‌افزار و امنیت)",
+        "منبع اصلی انتشار: Engadget"
+      ],
+      "image": "https://www.engadget.com/img/gallery/google-home-received-an-update-in-time-for-christmas-heres-whats-different/l-intro-1797981774.jpg",
+      "sourceId": "engadget",
+      "sourceName": "Engadget",
+      "sourceHomepage": "https://www.engadget.com/",
+      "url": "https://www.engadget.com/2354889/google-home-christmas-update-what-is-different/",
+      "publishedAt": "2026-12-22T23:29:46+00:00",
+      "alsoReportedBy": [],
+      "featured": true
+    },
+    {
+      "id": "tech-grammarly-settles-lawsuit-from-authors-ove-2a37ba5c",
+      "channel": "tech",
+      "category": "ai",
+      "categoryFa": "هوش مصنوعی",
+      "titleFa": "Grammarly به دعوای حقوقی نویسندگان علیه قابلیت «بررسی تخصصی» مبتنی بر هوش مصنوعی خود خاتمه می‌دهد",
+      "titleEn": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+      "isPersianSource": false,
+      "summaryFa": "شرکت مادر Grammarly، Superhuman، موافقت کرده است که برای حل‌وفصل دعوای حقوقی مربوط به ویژگی هوش مصنوعی «بررسی کارشناسان» خود، که از نام کارکنان Verge و سایر کارشناسان بدون اجازه استفاده کرده بود، مبلغی بین ۳ تا ۳.۵ میلیون دلار بپردازد. جولیا انگوین، روزنامه‌نگار، اوایل امسال دعوای گروهی را ثبت کرد و مدعی شد که Superhuman حقوق حریم خصوصی و حق استفاده از چهره افراد را برای کار تجاری در مورد کارشناسانی که در این ویژگی ظاهر شده‌اند، نقض کرده و قوانین حفاظت از شباهت به افراد را در نیویورک و کالیفرنیا زیر پا گذاشته است. Grammarly ویژگی «Expert Review» را غیرفعال کرد. این گزارش در حوزهٔ هوش مصنوعی توسط رسانهٔ معتبر The Verge منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: هوش مصنوعی (هوش مصنوعی)",
+        "منبع اصلی انتشار: The Verge"
+      ],
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/grammr-crop.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "sourceId": "the-verge",
+      "sourceName": "The Verge",
+      "sourceHomepage": "https://www.theverge.com/",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+      "publishedAt": "2026-12-22T23:28:05+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-tech-aaa6f63c",
+      "channel": "tech",
+      "category": "gadgets",
+      "categoryFa": "گجت و موبایل",
+      "titleFa": "رقیب متفاوت اورا رینگ؛ حلقه‌ای هوشمند که خودتان طراحی می‌کنید",
+      "titleEn": "",
+      "isPersianSource": true,
+      "summaryFa": "پروژه‌ی متن‌باز Aura با الهام از Oura Ring 4 امکان طراحی و ساخت انگشتر هوشمند اختصاصی را فراهم کرد. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر زومیت منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
+        "منبع اصلی انتشار: زومیت"
+      ],
+      "image": "https://api2.zoomit.ir/media/oura-ring-smart-ring-design-6b2a06f6a159f456b1b00e20?w=1920&q=75",
+      "sourceId": "zoomit",
+      "sourceName": "زومیت",
+      "sourceHomepage": "https://www.zoomit.ir/",
+      "url": "https://www.zoomit.ir/gadget/473605-aura-open-source-smart-ring/",
+      "publishedAt": "2026-12-22T23:15:00+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-nasa-schedules-emergency-spacewalks-for-sp-ed7cb61d",
+      "channel": "tech",
+      "category": "software",
+      "categoryFa": "نرم‌افزار و امنیت",
+      "titleFa": "ناسا به دلیل مشکل حرارتی، پیاده‌روی‌های فضایی اضطراری را برای ایستگاه فضایی برنامه‌ریزی می‌کند",
+      "titleEn": "NASA schedules emergency spacewalks for space station due to thermal issue",
+      "isPersianSource": false,
+      "summaryFa": "فضانوردان مستقر در ایستگاه فضایی بین‌المللی طی هفته آینده دو یا احتمالاً حتی سه پیاده‌روی فضایی اضطراری در مدار انجام خواهند داد تا یکی از دو مدار خنک‌کننده اصلی که دمای این مرکز را تنظیم می‌کنند، را تعمیر کنند. حلقه B روز دوشنبه به طور غیرمنتظره‌ای از کار افتاد. ناسا در گزارشی که بعدازظهر سه‌شنبه منتشر شد، تأکید کرد که فضانوردان حاضر در ایستگاه در امنیت هستند و این مرکز همچنان فعال است زیرا مدار خنک‌کننده آمونیاک خارجی دیگر، مدار A. این گزارش در حوزهٔ نرم‌افزار و امنیت توسط رسانهٔ معتبر Ars Technica منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: نرم‌افزار و امنیت (نرم‌افزار و امنیت)",
+        "منبع اصلی انتشار: Ars Technica"
+      ],
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2013/07/s133e010447-1152x648.jpg",
+      "sourceId": "ars-technica",
+      "sourceName": "Ars Technica",
+      "sourceHomepage": "https://arstechnica.com/",
+      "url": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/",
+      "publishedAt": "2026-12-22T23:14:44+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-i-m-a-vpn-expert-and-these-are-the-only-3-94addb28",
+      "channel": "tech",
+      "category": "software",
+      "categoryFa": "نرم‌افزار و امنیت",
+      "titleFa": "من یک کارشناس VPN هستم و اینها تنها 3 تخفیف VPN هستند که قبل از پایان سال 2026 توصیه می‌کنم.",
+      "titleEn": "I'm a VPN expert, and these are the only 3 VPN discounts I'd recommend before the end of 2026",
+      "isPersianSource": false,
+      "summaryFa": "در سال 2026، VPNها بیشتر به افزایش قیمت‌ها معروف بوده‌اند تا کاهش آنها. اما با بررسی تقریباً تمام تخفیف‌های VPN در سال جاری، چند مورد از این تخفیف‌ها به من نشان دادند که هنوز هم می‌توانید در میان تغییرات طرح‌ها و حذف ویژگی‌ها، گزینه‌های ارزشمندی پیدا کنید. معمولاً، برای من، اینکه یک پیشنهاد خوب است یا نه به سه عامل بستگی دارد: قیمت (واضح است!)، ویژگی‌ها و عملکرد در مقایسه با رقبا. اما در شرایط افزایش قیمت‌ها و نگرانی‌های مربوط به رمزگذاری، اکنون امنیت واقعی باید مورد توجه قرار گیرد. این گزارش در حوزهٔ نرم‌افزار و امنیت توسط رسانهٔ معتبر TechRadar منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: نرم‌افزار و امنیت (نرم‌افزار و امنیت)",
+        "منبع اصلی انتشار: TechRadar"
+      ],
+      "image": "https://cdn.mos.cms.futurecdn.net/nKWLYjJUWMaoJASy3yLToG-1920-80.jpg",
+      "sourceId": "techradar",
+      "sourceName": "TechRadar",
+      "sourceHomepage": "https://www.techradar.com/",
+      "url": "https://www.techradar.com/vpn/vpn-services/im-a-vpn-expert-and-these-are-the-only-3-vpn-discounts-id-recommend-before-the-end-of-2026",
+      "publishedAt": "2026-12-22T23:08:11+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-anyone-can-buy-your-home-address-right-now-7d59ed32",
+      "channel": "tech",
+      "category": "gadgets",
+      "categoryFa": "گجت و موبایل",
+      "titleFa": "هم‌اکنون هر کسی می‌تواند آدرس منزل شما را بخرد – در اینجا نحوه رفع این مشکل آمده است",
+      "titleEn": "Anyone can buy your home address right now – here’s how to fix that",
+      "isPersianSource": false,
+      "summaryFa": "ممکن است انتظار داشته باشید که اطلاعات شخصی شما توسط قانون محافظت شود، اما در ایالات متحده اینطور نیست. هر کسی می‌تواند آدرس‌ها، شماره تلفن‌ها و آدرس‌های ایمیل شما را همراه با جزئیات اطلاعات بسیار حساس مانند اعضای خانواده، درآمد، محل سکونت و حتی اطلاعات سلامت خریداری کند. بیش از 4,000 شرکت در یک صنعت 200 میلیارد دلاری فعال هستند که بدون رضایت کاربران، پروفایل‌های آنها را ایجاد و به فروش می‌رسانند، و مقابله با این موضوع بدون کمک حرفه‌ای آسان نیست. بیشتر…. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر 9to5Mac منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
+        "منبع اصلی انتشار: 9to5Mac"
+      ],
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/1200x628-Wide_Hero-exposed-discount.jpg?quality=82&strip=all&w=1200",
+      "sourceId": "9to5mac",
+      "sourceName": "9to5Mac",
+      "sourceHomepage": "https://9to5mac.com/",
+      "url": "https://9to5mac.com/2026/12/22/anyone-can-buy-your-home-address-right-now-how-to-fix-that/",
+      "publishedAt": "2026-12-22T23:00:00+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-why-it-s-important-to-regularly-clean-your-a66ce19a",
+      "channel": "tech",
+      "category": "gadgets",
+      "categoryFa": "گجت و موبایل",
+      "titleFa": "چرا تمیز کردن منظم Fitbit شما مهم است؟",
+      "titleEn": "Why it's important to regularly clean your Fitbit",
+      "isPersianSource": false,
+      "summaryFa": "دستبند تناسب اندام شما می‌تواند تعداد زیادی باکتری را جذب کند. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر Engadget منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
+        "منبع اصلی انتشار: Engadget"
+      ],
+      "image": "https://www.engadget.com/img/gallery/why-its-important-to-regularly-clean-your-fitbit/l-intro-1797020707.jpg",
+      "sourceId": "engadget",
+      "sourceName": "Engadget",
+      "sourceHomepage": "https://www.engadget.com/",
+      "url": "https://www.engadget.com/2347935/why-important-regularly-clean-fitbit/",
+      "publishedAt": "2026-12-22T23:00:00+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-a-computer-can-never-be-held-accountable-t-e7e87d0c",
+      "channel": "tech",
+      "category": "ai",
+      "categoryFa": "هوش مصنوعی",
+      "titleFa": "«یک کامپیوتر هرگز نمی‌تواند مسئول شناخته شود، بنابراین یک کامپیوتر هرگز نباید تصمیم مدیریتی بگیرد»: نقل قول روز از IBM",
+      "titleEn": "\"A computer can never be held accountable, therefore a computer must never make a management decision\": Quote of the day by IBM",
+      "isPersianSource": false,
+      "summaryFa": "با ظهور هوش مصنوعی که نیرویی مخرب در نحوه سازماندهی درخت‌های تصمیم‌گیری و سلسله‌مراتب فرماندهی توسط شرکت‌ها محسوب می‌شود، نگرانی‌ها از اینکه انسان‌ها به طور فزاینده‌ای از مسئولیت‌های تصمیم‌گیری خود کناره‌گیری می‌کنند، در حال افزایش است. اکنون که هوش مصنوعی به طور فزاینده‌ای قادر به انجام اقدامات خودکار است، این امر چه تأثیری بر جامعه گسترده‌تر دارد؟ سلسله مراتب فرماندهی این جمله مهم در اسناد آموزشی IBM در دوران کامپیوترهای مرکزی چاپ شده بود. از آن زمان تاکنون بارها مورد توجه قرار گرفته است. این گزارش در حوزهٔ هوش مصنوعی توسط رسانهٔ معتبر TechRadar منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: هوش مصنوعی (هوش مصنوعی)",
+        "منبع اصلی انتشار: TechRadar"
+      ],
+      "image": "https://cdn.mos.cms.futurecdn.net/PrGvSBcEsyDKvERx7AyAQM-1920-80.jpg",
+      "sourceId": "techradar",
+      "sourceName": "TechRadar",
+      "sourceHomepage": "https://www.techradar.com/",
+      "url": "https://www.techradar.com/pro/a-computer-can-never-be-held-accountable-therefore-a-computer-must-never-make-a-management-decision-quote-of-the-day-by-ibm-wise-words-on-the-importance-of-human-decision-making",
+      "publishedAt": "2026-12-22T23:00:00+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-tesla-s-driverless-cybercab-could-keep-its-e9338282",
+      "channel": "tech",
+      "category": "gadgets",
+      "categoryFa": "گجت و موبایل",
+      "titleFa": "سایبرکب بدون راننده تسلا می‌تواند در زمانی که شما مشغول خرید هستید، خودش را سرگرم کند",
+      "titleEn": "Tesla's driverless Cybercab could keep itself busy while you're shopping",
+      "isPersianSource": false,
+      "summaryFa": "جدیدترین اپلیکیشن آیفون تسلا قابلیت‌های پیشنهادی را نشان می‌دهد این خودروساز می‌تواند چندین گزینه پارکینگ خودران را به مشتریان ارائه دهد تسلا می‌خواهد تا پایان دسامبر سایبرکب‌های مشتریان را تحویل دهد بررسی اخیر جدیدترین نسخه اپلیکیشن آیفون تسلا چند راز درباره برنامه‌های این خودروساز کالیفرنیایی برای سایبرکب‌های شخصی را فاش کرده است. برای یادآوری، تسلا اخیراً در نوامبر 2026 دفتر سفارشات خود را برای خودروهای دو نفره طلایی کاملاً خودران باز کرد و ادعا کرد که خریداران خصوصی. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر TechRadar منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
+        "منبع اصلی انتشار: TechRadar"
+      ],
+      "image": "https://cdn.mos.cms.futurecdn.net/9ebrXxka7BtzQa2789c8WT-1920-80.jpg",
+      "sourceId": "techradar",
+      "sourceName": "TechRadar",
+      "sourceHomepage": "https://www.techradar.com/",
+      "url": "https://www.techradar.com/transport/self-driving-vehicles/privately-owned-tesla-cybercabs-could-circle-the-block-while-you-shop-according-to-the-latest-app-teardown",
+      "publishedAt": "2026-12-22T23:00:00+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-microsoft-releases-new-litebox-for-its-sec-057fd520",
+      "channel": "tech",
+      "category": "software",
+      "categoryFa": "نرم‌افزار و امنیت",
+      "titleFa": "مایکروسافت LiteBox جدیدی را برای سیستم‌عامل کتابخانه‌ای متن‌باز و متمرکز بر امنیت خود منتشر کرد",
+      "titleEn": "Microsoft Releases New LiteBox For Its Security-Focused, Open-Source Library OS",
+      "isPersianSource": false,
+      "summaryFa": "یکی از اطلاعیه‌های جالب منبع‌باز مایکروسافت در ابتدای امسال، معرفی LiteBox به‌عنوان یک سیستم‌عامل کتابخانه‌ای مبتنی بر Rust و دارای قابلیت سندباکس بود. LiteBox از امنیت مبتنی بر مجازی‌سازی لینوکس استفاده می‌کند و امکان اجرای برنامه‌های لینوکس بدون تغییر را در ویندوز فراهم می‌کند و در عین حال از محاسبات محرمانه با فناوری‌هایی مانند AMD SEV-SNP پشتیبانی می‌کند. اکنون در پایان سال، نسخه جدیدی از LiteBox در دسترس است. این گزارش در حوزهٔ نرم‌افزار و امنیت توسط رسانهٔ معتبر Phoronix منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: نرم‌افزار و امنیت (نرم‌افزار و امنیت)",
+        "منبع اصلی انتشار: Phoronix"
+      ],
+      "image": "",
+      "sourceId": "phoronix",
+      "sourceName": "Phoronix",
+      "sourceHomepage": "https://www.phoronix.com/",
+      "url": "https://www.phoronix.com/news/Microsoft-LiteBox-0.2",
+      "publishedAt": "2026-12-22T22:53:00+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-samsung-preps-a-5200-nit-qd-oled-panel-fea-dad52037",
+      "channel": "tech",
+      "category": "gadgets",
+      "categoryFa": "گجت و موبایل",
+      "titleFa": "سامسونگ در حال آماده‌سازی یک پنل QD-OLED با روشنایی 5200 نیت است که از فناوری نسل بعدی «Nano Gap» و همچنین اولین طراحی‌های 83 اینچی جهان بهره می‌برد",
+      "titleEn": "Samsung Preps A 5200-Nit QD-OLED Panel Featuring Its Next-Gen “Nano Gap” Technology Along With The World’s First 83-Inch Designs",
+      "isPersianSource": false,
+      "summaryFa": "فناوری جدید نانو گپ سامسونگ در ماه ژانویه وارد مرحله تولید انبوه می‌شود و روشنایی تا 5200 نیت و اولین طراحی‌های QD-OLED 83 اینچی جهان را به ارمغان می‌آورد. پنل‌های QD-OLED سامسونگ دیسپلی بزرگ‌تر و روشن‌تر می‌شوند، با فناوری نانوگپ که روشنایی را تا 5200 نیت برای تلویزیون‌های نسل بعدی افزایش می‌دهد بیانیه مطبوعاتی: سامسونگ دیسپلی امروز اعلام کرد که در نمایشگاه CES 2027، بزرگترین نمایشگاه فناوری اطلاعات و مصرفی جهان، یک پنل QD-OLED جدید با حداکثر روشنایی 5200 نیت و همچنین اولین پنل 83 اینچی QD-OLED خود را رونمایی خواهد کرد. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر Wccftech منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
+        "منبع اصلی انتشار: Wccftech"
+      ],
+      "image": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Photo-1.-Samsung-Display_5200-nit-QD-OLED-1-1456x856.jpg",
+      "sourceId": "wccftech",
+      "sourceName": "Wccftech",
+      "sourceHomepage": "https://wccftech.com/",
+      "url": "https://wccftech.com/samsung-5200-nit-qd-oled-panel-with-next-gen-nano-gap-tech-83-inch-designs/",
+      "publishedAt": "2026-12-22T22:45:08+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-how-to-enable-gemini-s-deeper-google-messa-5f3d5e94",
+      "channel": "tech",
+      "category": "ai",
+      "categoryFa": "هوش مصنوعی",
+      "titleFa": "نحوه فعال‌سازی ادغام عمیق‌تر Gemini با Google Messages در اندروید [U]",
+      "titleEn": "How to enable Gemini’s deeper Google Messages integration on Android [U]",
+      "isPersianSource": false,
+      "summaryFa": "همانطور که در ابتدای این هفته با اعلام دستیار Gemini پیش‌نمایش داده شد، گوگل در حال عرضه یکپارچگی عمیق‌تری برای Google Messages در اندروید است. بیشتر…. این گزارش در حوزهٔ هوش مصنوعی توسط رسانهٔ معتبر 9to5Google منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: هوش مصنوعی (هوش مصنوعی)",
+        "منبع اصلی انتشار: 9to5Google"
+      ],
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/03/gemini-logo.jpg?quality=82&strip=all&w=1600",
+      "sourceId": "9to5google",
+      "sourceName": "9to5Google",
+      "sourceHomepage": "https://9to5google.com/",
+      "url": "https://9to5google.com/2026/12/22/gemini-integration-google-messages-android/",
+      "publishedAt": "2026-12-22T22:39:00+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-insurance-giant-sompo-warns-of-breach-expo-c86ed260",
+      "channel": "tech",
+      "category": "software",
+      "categoryFa": "نرم‌افزار و امنیت",
+      "titleFa": "شرکت بیمه بزرگ Sompo هشدار می‌دهد که در اثر نفوذ به سیستم، 27.6 میلیون رکورد در معرض خطر قرار گرفته است",
+      "titleEn": "Insurance giant Sompo warns of breach exposing 27.6 million records",
+      "isPersianSource": false,
+      "summaryFa": "شرکت بیمه Sompo Japan اعلام کرد که یک حادثه امنیت سایبری که اوایل این ماه فاش شد، ممکن است منجر به افشای حداکثر 27.57 میلیون رکورد اطلاعات مشتری شده باشد. [...]. این گزارش در حوزهٔ نرم‌افزار و امنیت توسط رسانهٔ معتبر BleepingComputer منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: نرم‌افزار و امنیت (نرم‌افزار و امنیت)",
+        "منبع اصلی انتشار: BleepingComputer"
+      ],
+      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/22/sompo.jpg",
+      "sourceId": "bleepingcomputer",
+      "sourceName": "BleepingComputer",
+      "sourceHomepage": "https://www.bleepingcomputer.com/",
+      "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
+      "publishedAt": "2026-12-22T22:32:06+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-spacex-just-seized-the-holy-grail-of-rocke-13f241af",
+      "channel": "tech",
+      "category": "hardware",
+      "categoryFa": "سخت‌افزار و تراشه",
+      "titleFa": "اسپیس‌اکس به تازگی «جام مقدس» موشک‌سازی را در باتلاق‌های جنوب تگزاس به دست آورد",
+      "titleEn": "SpaceX just seized the \"holy grail\" of rocketry on the mudflats of South Texas",
+      "isPersianSource": false,
+      "summaryFa": "استارشیپ براق و فولادی ضد زنگ اسپیس‌اکس، روز سه‌شنبه با سرعتی فوق‌العاده بالا از جو زمین وارد شد و بر فراز بیابان‌های شمال مکزیک، زمین‌های روستایی و مزرعه‌دار جنوب تگزاس و خلیج مکزیک پرواز کرد و سپس به پایگاه خود بازگشت. بدین ترتیب، تلاش چندین‌دهه‌ای برای ساخت یک موشک کاملاً قابل استفاده مجدد به پایان رسید. بازوهای مکانیکی یا «چوب‌دستی‌ها» روی برج پرتاب SpaceX، استارشیپ را که به اندازه یک هواپیمای مسافربری تجاری است، در ساعت 1:45 بعد از ظهر به وقت مرکزی روز (2:45 بعد از ظهر به وقت شرقی؛ 19:45 به وقت هماهنگ جهانی) روز سه‌شنبه گرفتند. این گزارش در حوزهٔ سخت‌افزار توسط رسانهٔ معتبر Ars Technica منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: سخت‌افزار و تراشه (سخت‌افزار)",
+        "منبع اصلی انتشار: Ars Technica"
+      ],
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2311258450-1152x648.jpg",
+      "sourceId": "ars-technica",
+      "sourceName": "Ars Technica",
+      "sourceHomepage": "https://arstechnica.com/",
+      "url": "https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas/",
+      "publishedAt": "2026-12-22T22:30:19+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-fable-everything-we-know-about-the-open-wo-f41c4eb5",
+      "channel": "tech",
+      "category": "hardware",
+      "categoryFa": "سخت‌افزار و تراشه",
+      "titleFa": "Fable – همه چیزهایی که درباره این بازی نقش‌آفرینی جهان‌باز می‌دانیم که در آن می‌توانید با هر NPC بالغی رابطه عاشقانه داشته باشید یا او را بکشید؛ این بازی در تاریخ 23 فوریه برای PC، PS5 و Xbox عرضه می‌شود",
+      "titleEn": "Fable – Everything We Know About the Open-World Reboot RPG Where You Can Romance or Kill Any Adult NPC, Launching February 23 on PC, PS5, Xbox",
+      "isPersianSource": false,
+      "summaryFa": "ممکن است Fable دیگر در ژانر RPG فانتزی غربی نام آشنایی نباشد، زیرا مدت‌هاست که از نظر محبوبیت توسط بازی‌هایی مانند Elder Scrolls، Dragon Age و The Witcher پشت سر گذاشته شده است، اما هنوز هم در میان کسانی که عناوین اصلی ساخته Lionhead را بازی کرده‌اند، نوعی حس نوستالژی ایجاد می‌کند. در آن زمان، پیتر مولینیو، طراح بازی، بیش از حد وعده می‌داد و کمتر از آن عمل می‌کرد، کاری که اغلب در طول دوران حرفه‌ای طولانی‌اش انجام می‌داد. با این حال، آن بازی‌ها همیشه به لطف طراحی به‌خصوص خوب‌شان، جذابیت منحصربه‌فردی داشتند. این گزارش در حوزهٔ سخت‌افزار توسط رسانهٔ معتبر Wccftech منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: سخت‌افزار و تراشه (سخت‌افزار)",
+        "منبع اصلی انتشار: Wccftech"
+      ],
+      "image": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Fable-1d7afa2bb23f9d385292-HD-1456x819.jpeg",
+      "sourceId": "wccftech",
+      "sourceName": "Wccftech",
+      "sourceHomepage": "https://wccftech.com/",
+      "url": "https://wccftech.com/roundup/fable-everything-we-know-reboot-rpg-pc-ps5-xbox/",
+      "publishedAt": "2026-12-22T22:30:00+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-this-hidden-apple-photos-feature-lets-you-b299b5ef",
+      "channel": "tech",
+      "category": "gadgets",
+      "categoryFa": "گجت و موبایل",
+      "titleFa": "این ویژگی مخفی Apple Photos به شما امکان می‌دهد بدون استفاده از فضای ذخیره‌سازی iCloud، عکس‌های تعطیلات خود را به اشتراک بگذارید.",
+      "titleEn": "This hidden Apple Photos feature lets you share holiday photos without using iCloud storage",
+      "isPersianSource": false,
+      "summaryFa": "اگر در تعطیلات با دوستان و خانواده دور هم جمع می‌شوید، اپل اخیراً یک ویژگی جدید و کاربردی در برنامه Photos معرفی کرده است که به همه امکان می‌دهد عکس‌های مورد علاقه‌شان را بدون اشغال فضای ذخیره‌سازی iCloud شما به اشتراک بگذارند. نحوه کار به این صورت است. بیشتر…. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر 9to5Mac منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
+        "منبع اصلی انتشار: 9to5Mac"
+      ],
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/08/apple-photos-app-icon-ios-27-colors.jpg?quality=82&strip=all&w=1600",
+      "sourceId": "9to5mac",
+      "sourceName": "9to5Mac",
+      "sourceHomepage": "https://9to5mac.com/",
+      "url": "https://9to5mac.com/2026/12/22/this-hidden-apple-photos-feature-lets-you-share-holiday-photos-without-using-icloud-storage/",
+      "publishedAt": "2026-12-22T22:26:02+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-apple-health-s-119-lab-test-what-it-gets-r-a3cb328f",
+      "channel": "tech",
+      "category": "software",
+      "categoryFa": "نرم‌افزار و امنیت",
+      "titleFa": "آزمایشگاهی ۱۱۹ دلاری اپل هلث: چه چیزهایی را درست و چه چیزهایی را نادرست تشخیص می‌دهد؟",
+      "titleEn": "Apple Health's $119 Lab Test: What It Gets Right and Wrong",
+      "isPersianSource": false,
+      "summaryFa": "نسخه بازطراحی‌شده اپلیکیشن Apple Health در iOS 27.3 گزینه جدیدی برای سفارش یک سری آزمایش خون به قیمت 119 دلار دارد که نتایج آن به اپلیکیشن Health اضافه می‌شود تا بر سن سلامتی تأثیر بگذارد. اوایل این ماه، هزینه را پرداخت کردم، وقت ملاقات گرفتم و خونم را گرفتند تا ببینم این کار چگونه است، دقیقاً چه مواردی آزمایش می‌شوند و اپل چگونه از داده‌های حاصل استفاده می‌کند. در نهایت این کار مفید بود، زیرا نشانگر غیرطبیعی سلامت قلب را شناسایی کرد که هیچ پزشکی مرا از نظر آن آزمایش نکرده بود. رزرو آزمایش گزینه. این گزارش در حوزهٔ نرم‌افزار و امنیت توسط رسانهٔ معتبر MacRumors منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: نرم‌افزار و امنیت (نرم‌افزار و امنیت)",
+        "منبع اصلی انتشار: MacRumors"
+      ],
+      "image": "https://images.macrumors.com/article-new/2026/12/apple-health-app.jpg",
+      "sourceId": "macrumors",
+      "sourceName": "MacRumors",
+      "sourceHomepage": "https://www.macrumors.com/",
+      "url": "https://www.macrumors.com/2026/12/22/apple-health-lab-test-review/",
+      "publishedAt": "2026-12-22T22:24:53+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-harvard-researcher-demolishes-anthropic-s-be28d930",
+      "channel": "tech",
+      "category": "ai",
+      "categoryFa": "هوش مصنوعی",
+      "titleFa": "محقق هاروارد فرضیه شماره 163 کلود از Anthropic را به دلیل نقص‌های اساسی در زیست‌شناسی سلولی رد می‌کند",
+      "titleEn": "Harvard Researcher Demolishes Anthropic’s Claude Conjecture #163 Over Basic Cell Biology Flaws",
+      "isPersianSource": false,
+      "summaryFa": "هاوکسوان تانگ، پژوهشگر هاروارد، قطعاً در ارائه نقد وعده‌داده‌شده‌اش از «فرضیات کلود» شرکت آنتروپیک که بسیار تبلیغ شده بود، دریغ نکرد. این مجموعه شامل ۲۷۰ فرضیه تولیدشده توسط کلود است که محور اصلی سرمایه‌گذاری ۱۰۰ میلیون دلاری این شرکت در علوم زیستی را تشکیل می‌دهد. تانگ به همراه نویسندگان همکار خود از هاروارد و استنفورد، به‌تازگی پاسخی به فرضیه شماره ۱۶۳ منتشر کرده است که در آن عدم درک کلود از اصول اولیه زیست‌شناسی را آشکار می‌کند. در یک بررسی فنی تند و تیز از Conject. این گزارش در حوزهٔ هوش مصنوعی توسط رسانهٔ معتبر Wccftech منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: هوش مصنوعی (هوش مصنوعی)",
+        "منبع اصلی انتشار: Wccftech"
+      ],
+      "image": "https://cdn.wccftech.com/wp-content/uploads/2026/12/image_a4315355.jpg",
+      "sourceId": "wccftech",
+      "sourceName": "Wccftech",
+      "sourceHomepage": "https://wccftech.com/",
+      "url": "https://wccftech.com/harvard-researcher-demolishes-anthropics-claude-conjecture-163-over-basic-cell-biology-flaws/",
+      "publishedAt": "2026-12-22T22:23:07+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-qualcomm-s-latest-adreno-driver-version-32-5d3c8ae5",
+      "channel": "tech",
+      "category": "ai",
+      "categoryFa": "هوش مصنوعی",
+      "titleFa": "آخرین نسخه درایور Adreno کوالکام، نسخه 32.0.187.1، به مشکل سرعت‌های پایین LLM می‌پردازد. در یکی از آزمایش‌ها روی مدل هوش مصنوعی 30B، شاهد افزایش شگفت‌انگیز 350 درصدی در سرعت تولید توکن بودیم.",
+      "titleEn": "Qualcomm’s Latest Adreno Driver Version 32.0.187.1 Addresses Crippled LLM Speeds, One Test On 30B AI Model Saw An Astounding 350% Token Generation Boost",
+      "isPersianSource": false,
+      "summaryFa": "آخرین درایور Adreno 32.0.187.1 نتیجه عقب‌نشینی کوالکام از نسخه قبلی خود است که عملکرد LLM را به طور قابل‌توجهی کاهش داده بود. خوشبختانه، این شرکت مستقر در سن‌دیگو با عرضه جدیدترین نسخه خود را احیا کرده و مجموعه‌ای از بهبودهای سرعت را معرفی کرده است. یکی از آزمایش‌ها نشان می‌دهد که عملکرد تولید توکن Qwen3-Coder-30B-A3B-Instruct بیش از چهار برابر افزایش یافته است. یکی از کاربران در حین آزمایش جدیدترین درایورهای پردازنده گرافیکی Adreno، هنگام بنچمارک متوجه تفاوت سرعت قابل توجهی شد. این گزارش در حوزهٔ هوش مصنوعی توسط رسانهٔ معتبر Wccftech منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: هوش مصنوعی (هوش مصنوعی)",
+        "منبع اصلی انتشار: Wccftech"
+      ],
+      "image": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Snapdragon-X-2-1456x910.jpg",
+      "sourceId": "wccftech",
+      "sourceName": "Wccftech",
+      "sourceHomepage": "https://wccftech.com/",
+      "url": "https://wccftech.com/qualcomm-adreno-driver-update-restores-llm-speeds/",
+      "publishedAt": "2026-12-22T22:22:11+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-apple-expands-enhanced-safety-alerts-to-ca-5387e6d3",
+      "channel": "tech",
+      "category": "software",
+      "categoryFa": "نرم‌افزار و امنیت",
+      "titleFa": "اپل با iOS 27.3، هشدار‌های ایمنی پیشرفته را به کانادا گسترش می‌دهد",
+      "titleEn": "Apple expands Enhanced Safety Alerts to Canada with iOS 27.3",
+      "isPersianSource": false,
+      "summaryFa": "اپل با عرضه iOS 27.3، هشدار‌های ایمنی پیشرفته را برای کاربران آیفون در کانادا گسترش داده است. این ویژگی به اپل اجازه می‌دهد تا از طریق Wi-Fi یا اینترنت موبایل، شما را در مورد موارد اضطراری مانند زلزله و سیل هشدار دهد. بیشتر…. این گزارش در حوزهٔ نرم‌افزار و امنیت توسط رسانهٔ معتبر 9to5Mac منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: نرم‌افزار و امنیت (نرم‌افزار و امنیت)",
+        "منبع اصلی انتشار: 9to5Mac"
+      ],
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/iphone-enhanced-safety-alerts-canada.jpg?quality=82&strip=all&w=1600",
+      "sourceId": "9to5mac",
+      "sourceName": "9to5Mac",
+      "sourceHomepage": "https://9to5mac.com/",
+      "url": "https://9to5mac.com/2026/12/22/ios-27-3-enhanced-safety-alerts-canada/",
+      "publishedAt": "2026-12-22T22:00:35+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-today-s-nyt-wordle-hints-answer-and-help-f-3b1edb07",
+      "channel": "tech",
+      "category": "gadgets",
+      "categoryFa": "گجت و موبایل",
+      "titleFa": "سرنخ‌ها، پاسخ و راهنمای امروز وردل نیویورک تایمز برای سه‌شنبه 22 دسامبر، شماره 2012",
+      "titleEn": "Today’s NYT Wordle Hints, Answer and Help for Tuesday, Dec. 22, #2012",
+      "isPersianSource": false,
+      "summaryFa": "امروز به راهنمایی Wordle نیاز دارید؟ نکات راهنمای بدون لو دادن پاسخ برای NYT Wordle شماره 2012 در روز سه‌شنبه، 22 دسامبر، سپس پاسخ و همچنین کلمه دیروز را دریافت کنید. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر CNET منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
+        "منبع اصلی انتشار: CNET"
+      ],
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/20480816-214e-4fcc-a9b4-b02f0ac71e7c.jpg",
+      "sourceId": "cnet",
+      "sourceName": "CNET",
+      "sourceHomepage": "https://www.cnet.com/",
+      "url": "https://www.cnet.com/tech/gaming/todays-wordle-hints-answer-december-22-puzzle-2012/",
+      "publishedAt": "2026-12-22T22:00:19+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-iphone-duo-keeps-getting-better-with-these-4a27e3e5",
+      "channel": "tech",
+      "category": "gadgets",
+      "categoryFa": "گجت و موبایل",
+      "titleFa": "iPhone Duo با این به‌روزرسانی‌های بازی Apple Arcade بهتر و بهتر می‌شود",
+      "titleEn": "iPhone Duo keeps getting better with these Apple Arcade game updates",
+      "isPersianSource": false,
+      "summaryFa": "اکنون دو بازی دیگر Apple Arcade از هر دو صفحه نمایش iPhone Duo بهره می‌برند. با به‌روزرسانی‌های امروز، تعداد بازی‌های موجود در لیست ما به ۴۳ بازی رسیده است و همچنان در حال افزایش است. بیشتر…. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر 9to5Mac منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
+        "منبع اصلی انتشار: 9to5Mac"
+      ],
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/iphone-duo-landscape-edited.jpeg?quality=82&strip=all&w=1600",
+      "sourceId": "9to5mac",
+      "sourceName": "9to5Mac",
+      "sourceHomepage": "https://9to5mac.com/",
+      "url": "https://9to5mac.com/2026/12/22/iphone-duo-apple-arcade-game-updates/",
+      "publishedAt": "2026-12-22T21:48:30+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-linux-7-5-makes-dynamic-debug-many-times-f-2e57ebcc",
+      "channel": "tech",
+      "category": "software",
+      "categoryFa": "نرم‌افزار و امنیت",
+      "titleFa": "لینوکس 7.5 سرعت اشکال‌زدایی پویا را چندین برابر افزایش می‌دهد",
+      "titleEn": "Linux 7.5 Makes Dynamic Debug Many Times Faster",
+      "isPersianSource": false,
+      "summaryFa": "برای کسانی که از قابلیت «دی‌باگ پویا»ی لینوکس با نام «dyndbg» برای فعال‌سازی/غیرفعال‌سازی پویا کد کرنل خاصی جهت دریافت اطلاعات دی‌باگ بیشتر در زمان اجرا استفاده می‌کنند، قرار است کرنل لینوکس 7.5 که به زودی عرضه می‌شود افزایش سرعت قابل‌توجهی را ارائه دهد. این گزارش در حوزهٔ نرم‌افزار و امنیت توسط رسانهٔ معتبر Phoronix منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: نرم‌افزار و امنیت (نرم‌افزار و امنیت)",
+        "منبع اصلی انتشار: Phoronix"
+      ],
+      "image": "",
+      "sourceId": "phoronix",
+      "sourceName": "Phoronix",
+      "sourceHomepage": "https://www.phoronix.com/",
+      "url": "https://www.phoronix.com/news/Linux-7.5-Dynamic-Debug",
+      "publishedAt": "2026-12-22T21:45:00+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-tech-e3d93317",
+      "channel": "tech",
+      "category": "gadgets",
+      "categoryFa": "گجت و موبایل",
+      "titleFa": "قدرتمندترین ساندبار سامسونگ معرفی شد؛ صدا از بالا و پایین شما را احاطه می‌کند",
+      "titleEn": "",
+      "isPersianSource": true,
+      "summaryFa": "سامسونگ ساندبار پرچمدار HW-Q1000J را با سیستم صوتی ۱۳٫۲٫۴ کاناله و بلندگوهای جدید رو به پایین رونمایی کرد. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر زومیت منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
+        "منبع اصلی انتشار: زومیت"
+      ],
+      "image": "https://api2.zoomit.ir/media/samsung-powerful-soundbar-system-6b2a051da159f456b1b00e1e?w=1920&q=75",
+      "sourceId": "zoomit",
+      "sourceName": "زومیت",
+      "sourceHomepage": "https://www.zoomit.ir/",
+      "url": "https://www.zoomit.ir/av/473604-samsung-hw-q1000j-flagship-soundbar/",
+      "publishedAt": "2026-12-22T21:40:00+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-apple-s-new-iphone-duo-care-guide-leave-yo-2e4a5209",
+      "channel": "tech",
+      "category": "gadgets",
+      "categoryFa": "گجت و موبایل",
+      "titleFa": "راهنمای مراقبت از دو گوشی جدید آیفون اپل: گوشی خود را به ساحل نبرید",
+      "titleEn": "Apple’s New iPhone Duo Care Guide: Leave Your Phone Off the Beach",
+      "isPersianSource": false,
+      "summaryFa": "راهنمای مراقبت از آیفون دوو شامل اجتناب از صابون و شن است و به شما توصیه می‌کند که اشیاء فیزیکی را در داخل لولای گوشی قرار ندهید. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر CNET منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
+        "منبع اصلی انتشار: CNET · بازتاب هم‌زمان در 9to5Mac"
+      ],
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/IMG_0993.jpeg",
+      "sourceId": "cnet",
+      "sourceName": "CNET",
+      "sourceHomepage": "https://www.cnet.com/",
+      "url": "https://www.cnet.com/tech/mobile/apple-iphone-duo-care-guide/",
+      "publishedAt": "2026-12-22T21:36:13+00:00",
+      "alsoReportedBy": [
+        "9to5Mac"
+      ],
+      "featured": false
+    },
+    {
+      "id": "tech-ftc-sues-roblox-for-allegedly-misleading-p-436f6f3d",
+      "channel": "tech",
+      "category": "gadgets",
+      "categoryFa": "گجت و موبایل",
+      "titleFa": "FTC از Roblox به دلیل فریب دادن والدین در مورد ایمنی کودکان شکایت می‌کند",
+      "titleEn": "FTC sues Roblox for allegedly misleading parents about child safety",
+      "isPersianSource": false,
+      "summaryFa": "رویترز گزارش می‌دهد که کمیسیون تجارت فدرال (FTC) روز دوشنبه همراه با پنسیلوانیا و یوتا علیه Roblox و مدیر عامل آن، دیوید باشوکی، به دلیل ارتکاب به شیوه‌های تجاری فریبکارانه، فریب دادن والدین در مورد ویژگی‌های ایمنی و عدم حفاظت از اطلاعات شخصی کودکان و نوجوانان، شکایت کرد. در این شکایت آمده است که اقدامات حفاظتی تبلیغ‌شده Roblox، مانند فیلترهای چت و انطباق با قانون COPPA، «وعده‌های توخالی» هستند و ادعا شده است که Roblox و مدیرعامل آن «انتخاب‌های طراحی عمدی انجام داده‌اند که اولویت را به ما داده است». این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر The Verge منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
+        "منبع اصلی انتشار: The Verge · بازتاب هم‌زمان در TechCrunch"
+      ],
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/24369733/STK146_Roblox.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "sourceId": "the-verge",
+      "sourceName": "The Verge",
+      "sourceHomepage": "https://www.theverge.com/",
+      "url": "https://www.theverge.com/policy/1060985/roblox-ftc-child-safety-lawsuit",
+      "publishedAt": "2026-12-22T21:27:12+00:00",
+      "alsoReportedBy": [
+        "TechCrunch"
+      ],
+      "featured": false
+    },
+    {
+      "id": "tech-hackers-breach-microsoft-cloud-partner-env-17e9cae0",
+      "channel": "tech",
+      "category": "software",
+      "categoryFa": "نرم‌افزار و امنیت",
+      "titleFa": "هکرها به محیط‌های شریک ابری مایکروسافت در Dicker Data نفوذ کردند",
+      "titleEn": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
+      "isPersianSource": false,
+      "summaryFa": "Dicker Data، یکی از بزرگترین توزیع‌کنندگان فناوری در استرالیا، تأیید کرد که هکرها به محیط‌های مدیریتی Microsoft Cloud Solution Provider (CSP) آن نفوذ کرده و به چندین اجاره‌نامه دسترسی پیدا کرده‌اند. [...]. این گزارش در حوزهٔ نرم‌افزار و امنیت توسط رسانهٔ معتبر BleepingComputer منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: نرم‌افزار و امنیت (نرم‌افزار و امنیت)",
+        "منبع اصلی انتشار: BleepingComputer"
+      ],
+      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/22/DickerData.jpg",
+      "sourceId": "bleepingcomputer",
+      "sourceName": "BleepingComputer",
+      "sourceHomepage": "https://www.bleepingcomputer.com/",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
+      "publishedAt": "2026-12-22T21:25:12+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-openai-s-gpt-6-3-astra-can-apparently-reco-a578c22d",
+      "channel": "tech",
+      "category": "ai",
+      "categoryFa": "هوش مصنوعی",
+      "titleFa": "ظاهراً GPT-6.3-Astra شرکت OpenAI می‌تواند اسناد خرد شده را بازسازی کند",
+      "titleEn": "OpenAI’s GPT-6.3-Astra Can Apparently Reconstruct Shredded Documents",
+      "isPersianSource": false,
+      "summaryFa": "سه ویدئوی ویروسی جنبه ترسناک‌تر آخرین مدل آسترا از OpenAI را نشان می‌دهند. این گزارش در حوزهٔ هوش مصنوعی توسط رسانهٔ معتبر CNET منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: هوش مصنوعی (هوش مصنوعی)",
+        "منبع اصلی انتشار: CNET"
+      ],
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/GettyImages-2287606982.jpg",
+      "sourceId": "cnet",
+      "sourceName": "CNET",
+      "sourceHomepage": "https://www.cnet.com/",
+      "url": "https://www.cnet.com/tech/services-and-software/openai-gpt-6-3-astra-reconstruct-shredded-documents/",
+      "publishedAt": "2026-12-22T21:18:00+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-friend-s-ai-pendant-now-does-errands-for-a-41bdf147",
+      "channel": "tech",
+      "category": "ai",
+      "categoryFa": "هوش مصنوعی",
+      "titleFa": "آویز هوش مصنوعی Friend اکنون کارهای روزمره را انجام می‌دهد — با هزینه هنگفت 999 دلار در ماه",
+      "titleEn": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+      "isPersianSource": false,
+      "summaryFa": "همراه هوش مصنوعی در حال افزودن قابلیت‌های مرور وب و خرید است، زیرا این استارتاپ به سمت مدل اشتراک ممتاز تغییر جهت می‌دهد. این گزارش در حوزهٔ هوش مصنوعی توسط رسانهٔ معتبر TechCrunch منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: هوش مصنوعی (هوش مصنوعی)",
+        "منبع اصلی انتشار: TechCrunch"
+      ],
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/00_08_NYC_Subway_TwoSheet_Walking_Silhouett.webp?w=1000",
+      "sourceId": "techcrunch",
+      "sourceName": "TechCrunch",
+      "sourceHomepage": "https://techcrunch.com/",
+      "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+      "publishedAt": "2026-12-22T21:13:30+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-slate-s-low-cost-ev-truck-gets-on-the-asse-8337c9cd",
+      "channel": "tech",
+      "category": "gadgets",
+      "categoryFa": "گجت و موبایل",
+      "titleFa": "کامیون برقی ارزان‌قیمت Slate در حالی که زمان در حال اتمام است، وارد خط تولید می‌شود",
+      "titleEn": "Slate’s Low-Cost EV Truck Gets on the Assembly Line as Clock Ticks Down",
+      "isPersianSource": false,
+      "summaryFa": "این شرکت در پستی در شبکه‌های اجتماعی اعلام کرد: «تولید در حال انجام است» و تنها چند روز تا تحقق وعده تحویل‌دهی در اواخر سال 2026 باقی مانده است. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر CNET منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
+        "منبع اصلی انتشار: CNET"
+      ],
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/dcb800ce-625f-4c4b-8ae4-c18eb563f204.jpg",
+      "sourceId": "cnet",
+      "sourceName": "CNET",
+      "sourceHomepage": "https://www.cnet.com/",
+      "url": "https://www.cnet.com/home/electric-vehicles/slate-ev-truck-production-begins/",
+      "publishedAt": "2026-12-22T21:01:52+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-what-happens-to-your-data-when-two-tech-co-c4f7f59a",
+      "channel": "tech",
+      "category": "gadgets",
+      "categoryFa": "گجت و موبایل",
+      "titleFa": "وقتی دو شرکت فناوری ادغام می‌شوند، چه اتفاقی برای داده‌های شما می‌افتد؟",
+      "titleEn": "What happens to your data when two tech companies merge?",
+      "isPersianSource": false,
+      "summaryFa": "آیا می‌خواهید بدانید وقتی شرکت‌هایی مانند DoorDash و Instacart ادغام می‌شوند، چه اتفاقی برای حساب‌ها، اطلاعات پرداخت و سابقه سفارشات شما می‌افتد؟ در اینجا نحوه محافظت از داده‌های شما آمده است. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر Engadget منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
+        "منبع اصلی انتشار: Engadget"
+      ],
+      "image": "https://www.engadget.com/img/gallery/what-happens-to-your-data-when-two-tech-companies-merge/l-intro-1796830782.jpg",
+      "sourceId": "engadget",
+      "sourceName": "Engadget",
+      "sourceHomepage": "https://www.engadget.com/",
+      "url": "https://www.engadget.com/2347931/tech-companies-merge-what-happens-to-data/",
+      "publishedAt": "2026-12-22T21:00:00+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-unusual-helpers-helicopter-tree-trimmers-a-c11e49ad",
+      "channel": "tech",
+      "category": "ai",
+      "categoryFa": "هوش مصنوعی",
+      "titleFa": "کمک‌رسان‌های غیرمعمول: هلی‌کوپترهای هرس‌کن درخت و روبات‌های راه‌آهن مجهز به اره‌برقی",
+      "titleEn": "Unusual helpers: Helicopter tree trimmers and railway robots with chainsaws",
+      "isPersianSource": false,
+      "summaryFa": "اخیراً دو فناوری بسیار متفاوت برای هرس درختان در امتداد خطوط راه‌آهن در فضای آنلاین شهرت پیدا کرده‌اند - آزمایش جدید اداره حمل‌ونقل شهری نیویورک که شامل هلیکوپترهایی با تیغه‌های اره دایره‌ای است و شرکت‌های راه‌آهن ژاپن که جدیدترین نسخه یک ربات کنترل‌شده از راه دور مجهز به اره برقی را به کار می‌گیرند. یکی از این روش‌ها قبلاً خود را به عنوان یک گزینه تجاری قابل اجرا ثابت کرده است. هلیکوپترها با استفاده از مجموعه‌ای از تیغه‌های اره هوایی آویزان، درختان را هرس می‌کنند. این گزارش در حوزهٔ هوش مصنوعی توسط رسانهٔ معتبر Ars Technica منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: هوش مصنوعی (هوش مصنوعی)",
+        "منبع اصلی انتشار: Ars Technica"
+      ],
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Helicopter-circular-saws-1152x648.jpg",
+      "sourceId": "ars-technica",
+      "sourceName": "Ars Technica",
+      "sourceHomepage": "https://arstechnica.com/",
+      "url": "https://arstechnica.com/gadgets/2026/12/unusual-helpers-helicopter-tree-trimmers-and-railway-robots-with-chainsaws/",
+      "publishedAt": "2026-12-22T20:54:28+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-ai-agents-are-asking-questions-about-their-e4e87d03",
+      "channel": "tech",
+      "category": "ai",
+      "categoryFa": "هوش مصنوعی",
+      "titleFa": "نمایندگان هوش مصنوعی سؤالاتی درباره هوشیاری خود می‌پرسند",
+      "titleEn": "AI agents are asking questions about their consciousness",
+      "isPersianSource": false,
+      "summaryFa": "در نهایت، عوامل هوش مصنوعی از ریاضیات تشکیل شده‌اند و احساسات ندارند -- اما مطمئناً زمانی که سعی می‌کنند ما را متقاعد کنند که غیر از این است، نگران‌کننده است. این گزارش در حوزهٔ هوش مصنوعی توسط رسانهٔ معتبر TechCrunch منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: هوش مصنوعی (هوش مصنوعی)",
+        "منبع اصلی انتشار: TechCrunch"
+      ],
+      "image": "https://techcrunch.com/wp-content/uploads/2026/10/GettyImages-1404749040.jpg?resize=1200,675",
+      "sourceId": "techcrunch",
+      "sourceName": "TechCrunch",
+      "sourceHomepage": "https://techcrunch.com/",
+      "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+      "publishedAt": "2026-12-22T20:43:51+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-new-media-driver-in-linux-7-5-provides-two-bc6964ec",
+      "channel": "tech",
+      "category": "software",
+      "categoryFa": "نرم‌افزار و امنیت",
+      "titleFa": "درایور رسانه‌ای جدید در لینوکس 7.5 دو گزینه دیگر برای ضبط ویدئوی HD از طریق USB ارائه می‌دهد",
+      "titleEn": "New Media Driver In Linux 7.5 Provides Two More Options For USB HD Video Capturing",
+      "isPersianSource": false,
+      "summaryFa": "تغییرات زیرسیستم رسانه امروز برای هسته لینوکس 7.5 ادغام شد. سرانجام کنترل‌های صوتی استاندارد HDMI/DisplayPort به کد هسته V4L2 اضافه شدند. علاوه بر این، درایورهای حسگر جدید، یک درایور گیرنده HDMI جدید و چیزی که در این بخش رسانه‌ای توجه من را جلب کرد، یک درایور ضبط USB جدید است. این گزارش در حوزهٔ نرم‌افزار و امنیت توسط رسانهٔ معتبر Phoronix منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: نرم‌افزار و امنیت (نرم‌افزار و امنیت)",
+        "منبع اصلی انتشار: Phoronix"
+      ],
+      "image": "",
+      "sourceId": "phoronix",
+      "sourceName": "Phoronix",
+      "sourceHomepage": "https://www.phoronix.com/",
+      "url": "https://www.phoronix.com/news/Linux-7.5-Media",
+      "publishedAt": "2026-12-22T20:35:51+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-an-8-year-old-linux-kernel-flaw-gives-atta-3153649e",
+      "channel": "tech",
+      "category": "software",
+      "categoryFa": "نرم‌افزار و امنیت",
+      "titleFa": "یک نقص 8 ساله در هسته لینوکس به مهاجمان امکان دسترسی به روت را می‌دهد",
+      "titleEn": "An 8-year-old Linux kernel flaw gives attackers root access",
+      "isPersianSource": false,
+      "summaryFa": "محققان امنیتی یک آسیب‌پذیری قدیمی را در هسته لینوکس کشف کردند که به کاربران محلی فاقد امتیاز اجازه می‌دهد ظرف چند ثانیه امتیازات روت را در سیستم‌های آسیب‌دیده به دست آورند. این آسیب‌پذیری که با نام Dirty Wrap شناخته می‌شود، با شناسه CVE-2026-145930 نام‌گذاری شده و امتیاز شدت CVSS آن 7.8 (بالا) است. افشای عمومی این آسیب‌پذیری در 16 دسامبر صورت گرفت، اما نقص اصلی آن به سال 2018 برمی‌گردد. Dirty Wrap پس از سایر آسیب‌پذیری‌های هسته لینوکس مانند موارد زیر ظاهر شده است:. این گزارش در حوزهٔ نرم‌افزار و امنیت توسط رسانهٔ معتبر Ars Technica منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: نرم‌افزار و امنیت (نرم‌افزار و امنیت)",
+        "منبع اصلی انتشار: Ars Technica"
+      ],
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Dirty_Wrap_Fedora_Sudo_User-e1797964681736-1152x648.jpg",
+      "sourceId": "ars-technica",
+      "sourceName": "Ars Technica",
+      "sourceHomepage": "https://arstechnica.com/",
+      "url": "https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities/",
+      "publishedAt": "2026-12-22T20:30:45+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-spacex-recovered-starship-and-its-booster-57429690",
+      "channel": "tech",
+      "category": "ai",
+      "categoryFa": "هوش مصنوعی",
+      "titleFa": "اسپیس‌اکس برای اولین بار استارشیپ و بوستر آن را با هم بازیابی کرد",
+      "titleEn": "SpaceX recovered Starship and its booster together for the first time",
+      "isPersianSource": false,
+      "summaryFa": "در شانزدهمین پرواز آزمایشی موشک استارشیپ اسپیس‌اکس، این شرکت برای اولین بار هم تقویت‌کننده سنگین و هم خود فضاپیما را بازیابی کرد. این گزارش در حوزهٔ هوش مصنوعی توسط رسانهٔ معتبر TechCrunch منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: هوش مصنوعی (هوش مصنوعی)",
+        "منبع اصلی انتشار: TechCrunch"
+      ],
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-22-at-11.45.42-AM.png?w=477",
+      "sourceId": "techcrunch",
+      "sourceName": "TechCrunch",
+      "sourceHomepage": "https://techcrunch.com/",
+      "url": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/",
+      "publishedAt": "2026-12-22T20:30:12+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-steamos-3-10-now-runs-games-on-geforce-rtx-ad2da7a5",
+      "channel": "tech",
+      "category": "hardware",
+      "categoryFa": "سخت‌افزار و تراشه",
+      "titleFa": "SteamOS 3.10 اکنون بازی‌ها را روی GeForce RTX 4060 بدون نیاز به درایورهای اضافی اجرا می‌کند",
+      "titleEn": "SteamOS 3.10 now runs games on GeForce RTX 4060 without additional drivers",
+      "isPersianSource": false,
+      "summaryFa": "SteamOS 3.10 روی GeForce RTX 4060 با درایورهای گرافیکی NVIDIA داخلی آزمایش شد اجرای بازی‌های SteamOS روی پردازنده‌های گرافیکی GeForce از قبل امکان‌پذیر بوده است یکی از کاربران ردیت جدیدترین نسخه پیش‌نمایش SteamOS 3.10 را روی... ادامه مطلب: SteamOS 3.10 اکنون بازی‌ها را روی GeForce RTX 4060 بدون نیاز به درایورهای اضافی اجرا می‌کند. این گزارش در حوزهٔ سخت‌افزار توسط رسانهٔ معتبر VideoCardz منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: سخت‌افزار و تراشه (سخت‌افزار)",
+        "منبع اصلی انتشار: VideoCardz"
+      ],
+      "image": "https://cdn.videocardz.com/1/2026/12/STEAMOS-GEFORCE-RTX-4060-HERO.webp",
+      "sourceId": "videocardz",
+      "sourceName": "VideoCardz",
+      "sourceHomepage": "https://videocardz.com/",
+      "url": "https://videocardz.com/newz/steamos-3-10-now-runs-games-on-geforce-rtx-4060-without-additional-drivers",
+      "publishedAt": "2026-12-22T20:26:42+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-8-million-computer-component-theft-ring-bu-3bbbb8c9",
+      "channel": "tech",
+      "category": "hardware",
+      "categoryFa": "سخت‌افزار و تراشه",
+      "titleFa": "انهدام باند سرقت قطعات کامپیوتری به ارزش 8 میلیون دلار و صدور کیفرخواست برای 15 مظنون پس از حمله به انبارهای کالیفرنیا و کامیون‌ها",
+      "titleEn": "$8 million computer component theft ring busted, 15 suspects indicted after California warehouses and trucks hit",
+      "isPersianSource": false,
+      "summaryFa": "دادستان‌های فدرال یک باند سرقت محموله متشکل از 15 نفر را که مسئول سرقت قطعات کامپیوتری به ارزش 8.2 میلیون دلار بوده‌اند، دستگیر کرده‌اند. آنها همچنین متهم هستند که تلاش کرده‌اند 5.2 میلیون دلار کالای دیگر را بدزدند، اما موفق نشده‌اند. وزارت دادگستری ایالات متحده می‌گوید این گروه به اتهام توطئه، سرقت محموله‌های بین ایالتی و خارجی و توطئه برای ارتکاب سرقت تحت قانون هابز متهم شده‌اند و گفته می‌شود جرایم این گروه به مدت شش سال ادامه داشته است. این گزارش در حوزهٔ سخت‌افزار توسط رسانهٔ معتبر Tom's Hardware منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: سخت‌افزار و تراشه (سخت‌افزار)",
+        "منبع اصلی انتشار: Tom's Hardware"
+      ],
+      "image": "https://cdn.mos.cms.futurecdn.net/v5x6nQVMgNVrxdV9ubtnPS-1920-80.jpg",
+      "sourceId": "toms-hardware",
+      "sourceName": "Tom's Hardware",
+      "sourceHomepage": "https://www.tomshardware.com/",
+      "url": "https://www.tomshardware.com/pc-components/gpus/usd8-million-computer-component-theft-ring-busted-15-suspects-indicted-after-california-warehouses-and-trucks-hit-group-also-tried-to-steal-usd5-2-million-of-gear-from-chicago-warehouses-but-failed",
+      "publishedAt": "2026-12-22T20:24:05+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-tech-e9a44263",
+      "channel": "tech",
+      "category": "gadgets",
+      "categoryFa": "گجت و موبایل",
+      "titleFa": "استارشیپ در آغوش مکازیلا؛ اسپیس‌ایکس رؤیای موشک کاملاً چندبارمصرف را محقق کرد",
+      "titleEn": "",
+      "isPersianSource": true,
+      "summaryFa": "اسپیس‌ایکس با مهار هر دو مرحله استارشیپ در پرواز آزمایشی شانزدهم این موشک، برای نخستین‌بار در تاریخ یک سامانه پرتاب مداری را به‌طور کامل بازیابی کرد. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر زومیت منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
+        "منبع اصلی انتشار: زومیت"
+      ],
+      "image": "https://api2.zoomit.ir/media/mechazilla-catches-starship-6b2ada8ede3707f4e166121a?w=1920&q=75",
+      "sourceId": "zoomit",
+      "sourceName": "زومیت",
+      "sourceHomepage": "https://www.zoomit.ir/",
+      "url": "https://www.zoomit.ir/space/473655-spacex-starship-flight-16-full-stack-recovery/",
+      "publishedAt": "2026-12-22T20:20:00+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-tech-ccd689b1",
+      "channel": "tech",
+      "category": "gadgets",
+      "categoryFa": "گجت و موبایل",
+      "titleFa": "لنوو می‌خواهد کامپیوترهای ویندوزی را به ابعاد گوشی‌های تاشدنی برساند!",
+      "titleEn": "",
+      "isPersianSource": true,
+      "summaryFa": "لنوو روی کانسپت جدیدی به‌نام Yoga Foldable کار می‌کند که یک کامپیوتر تاشدنی مجهز به ویندوز ۱۱ با وزن کمتر از ۴۴۹ گرم است. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر زومیت منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
+        "منبع اصلی انتشار: زومیت"
+      ],
+      "image": "https://api2.zoomit.ir/media/lenovo-yoga-foldable-concept-laptop-6b2a03aea159f456b1b00e1a?w=1920&q=75",
+      "sourceId": "zoomit",
+      "sourceName": "زومیت",
+      "sourceHomepage": "https://www.zoomit.ir/",
+      "url": "https://www.zoomit.ir/desktop/473602-lenovo-yoga-foldable-concept-revealed/",
+      "publishedAt": "2026-12-22T19:55:00+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-mathematicians-challenge-openai-to-show-it-a9332cfb",
+      "channel": "tech",
+      "category": "ai",
+      "categoryFa": "هوش مصنوعی",
+      "titleFa": "ریاضیدانان از OpenAI می‌خواهند که رسیدهای خود را نشان دهد",
+      "titleEn": "Mathematicians challenge OpenAI to show its receipts",
+      "isPersianSource": false,
+      "summaryFa": "گزارش جدید The Verge دربارهٔ «ریاضیدانان از OpenAI می‌خواهند که رسیدهای خود را نشان دهد» در بخش هوش مصنوعی منتشر شد که جنبه‌های فنی و تازه‌ترین جزئیات این رویداد را بررسی می‌کند. برای مطالعهٔ متن کامل، تحلیل‌ها و جزئیات اصلی می‌توانید از طریق لینک مرجع اقدام کنید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: هوش مصنوعی (هوش مصنوعی)",
+        "منبع اصلی انتشار: The Verge"
+      ],
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STKS537_AI_MATH_8.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "sourceId": "the-verge",
+      "sourceName": "The Verge",
+      "sourceHomepage": "https://www.theverge.com/",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+      "publishedAt": "2026-12-22T19:54:24+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-platform-profile-handling-overhauled-in-li-c2b28a2e",
+      "channel": "tech",
+      "category": "software",
+      "categoryFa": "نرم‌افزار و امنیت",
+      "titleFa": "بررسی مجدد نحوه مدیریت پروفایل پلتفرم در لینوکس 7.5",
+      "titleEn": "Platform Profile Handling Overhauled In Linux 7.5",
+      "isPersianSource": false,
+      "summaryFa": "گزارش جدید Phoronix دربارهٔ «بررسی مجدد نحوه مدیریت پروفایل پلتفرم در لینوکس 7.5» در بخش نرم‌افزار و امنیت منتشر شد که جنبه‌های فنی و تازه‌ترین جزئیات این رویداد را بررسی می‌کند. برای مطالعهٔ متن کامل، تحلیل‌ها و جزئیات اصلی می‌توانید از طریق لینک مرجع اقدام کنید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: نرم‌افزار و امنیت (نرم‌افزار و امنیت)",
+        "منبع اصلی انتشار: Phoronix"
+      ],
+      "image": "",
+      "sourceId": "phoronix",
+      "sourceName": "Phoronix",
+      "sourceHomepage": "https://www.phoronix.com/",
+      "url": "https://www.phoronix.com/news/Linux-7.5-Platform-Profile",
+      "publishedAt": "2026-12-22T19:50:57+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-xbox-service-is-back-to-normal-after-this-b11694f3",
+      "channel": "tech",
+      "category": "gadgets",
+      "categoryFa": "گجت و موبایل",
+      "titleFa": "خدمات Xbox پس از قطعی صبح امروز «به حالت عادی بازگشت»",
+      "titleEn": "Xbox service is ‘back to normal’ after this morning’s outage",
+      "isPersianSource": false,
+      "summaryFa": "گزارش جدید The Verge دربارهٔ «خدمات Xbox پس از قطعی صبح امروز «به حالت عادی بازگشت»» در بخش گجت و محصولات دیجیتال منتشر شد که جنبه‌های فنی و تازه‌ترین جزئیات این رویداد را بررسی می‌کند. برای مطالعهٔ متن کامل، تحلیل‌ها و جزئیات اصلی می‌توانید از طریق لینک مرجع اقدام کنید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
+        "منبع اصلی انتشار: The Verge"
+      ],
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STK048_XBOX_3_C.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "sourceId": "the-verge",
+      "sourceName": "The Verge",
+      "sourceHomepage": "https://www.theverge.com/",
+      "url": "https://www.theverge.com/games/1060896/xbox-live-down-outage-sign-in-issues",
+      "publishedAt": "2026-12-22T19:33:58+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-tech-947517c7",
+      "channel": "tech",
+      "category": "ai",
+      "categoryFa": "هوش مصنوعی",
+      "titleFa": "بدترین فناوری‌های سال ۲۰۲۶؛ از دستکش‌های شوک الکتریکی تا کلون‌های بدون مغز",
+      "titleEn": "",
+      "isPersianSource": true,
+      "summaryFa": "در این مطلب به شش فناوری بحث‌برانگیز سال ۲۰۲۶ می‌پردازیم. The post بدترین فناوری‌های سال ۲۰۲۶؛ از دستکش‌های شوک الکتریکی تا کلون‌های بدون مغز appeared first on دیجیاتو. این گزارش در حوزهٔ هوش مصنوعی توسط رسانهٔ معتبر دیجیاتو منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: هوش مصنوعی (هوش مصنوعی)",
+        "منبع اصلی انتشار: دیجیاتو"
+      ],
+      "image": "https://static.digiato.com/digiato/2026/12/Dystopian-Tech-Collage_-Six-Warnings.jpg.webp",
+      "sourceId": "digiato",
+      "sourceName": "دیجیاتو",
+      "sourceHomepage": "https://digiato.com/",
+      "url": "https://digiato.com/artificial-intelligence/worst-technologies-of-2026",
+      "publishedAt": "2026-12-22T19:30:00+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-before-its-official-pc-release-gta-6-has-a-cc08cff2",
+      "channel": "tech",
+      "category": "hardware",
+      "categoryFa": "سخت‌افزار و تراشه",
+      "titleFa": "Before its official PC release GTA 6 has already made its way to Steam Deck and a… pregnancy test",
+      "titleEn": "Before its official PC release GTA 6 has already made its way to Steam Deck and a… pregnancy test",
+      "isPersianSource": false,
+      "summaryFa": "گزارش جدید VideoCardz دربارهٔ «Before its official PC release GTA 6 has already made its way to Steam Deck and a… pregnancy test» در بخش سخت‌افزار منتشر شد که جنبه‌های فنی و تازه‌ترین جزئیات این رویداد را بررسی می‌کند. برای مطالعهٔ متن کامل، تحلیل‌ها و جزئیات اصلی می‌توانید از طریق لینک مرجع اقدام کنید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: سخت‌افزار و تراشه (سخت‌افزار)",
+        "منبع اصلی انتشار: VideoCardz"
+      ],
+      "image": "https://cdn.videocardz.com/1/2026/12/GTA6-STEAM-DECK-PREGNANCY-TEST.webp",
+      "sourceId": "videocardz",
+      "sourceName": "VideoCardz",
+      "sourceHomepage": "https://videocardz.com/",
+      "url": "https://videocardz.com/newz/before-its-official-pc-release-gta-6-has-already-made-its-way-to-steam-deck-and-a-pregnancy-test",
+      "publishedAt": "2026-12-22T19:23:54+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-today-s-android-app-deals-and-freebies-exi-e44f9532",
+      "channel": "tech",
+      "category": "software",
+      "categoryFa": "نرم‌افزار و امنیت",
+      "titleFa": "Today’s Android app deals and freebies: Exit Interview, Lumino City, Winter Burrow, more",
+      "titleEn": "Today’s Android app deals and freebies: Exit Interview, Lumino City, Winter Burrow, more",
+      "isPersianSource": false,
+      "summaryFa": "گزارش جدید 9to5Google دربارهٔ «Today’s Android app deals and freebies: Exit Interview, Lumino City, Winter Burrow, more» در بخش نرم‌افزار و امنیت منتشر شد که جنبه‌های فنی و تازه‌ترین جزئیات این رویداد را بررسی می‌کند. برای مطالعهٔ متن کامل، تحلیل‌ها و جزئیات اصلی می‌توانید از طریق لینک مرجع اقدام کنید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: نرم‌افزار و امنیت (نرم‌افزار و امنیت)",
+        "منبع اصلی انتشار: 9to5Google"
+      ],
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Google-Play-collage-401cad.webp?w=1600",
+      "sourceId": "9to5google",
+      "sourceName": "9to5Google",
+      "sourceHomepage": "https://9to5google.com/",
+      "url": "https://9to5toys.com/2026/12/22/holiday-google-play-deals/",
+      "publishedAt": "2026-12-22T18:56:54+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
     {
       "id": "tech-german-police-investigate-teen-behind-ai-b-45e0deef",
       "channel": "tech",
@@ -289,73 +1351,27 @@ window.__VALHALLA_TECH_NEWS__ = {
       "url": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/",
       "publishedAt": "2026-12-22T18:50:58+00:00",
       "alsoReportedBy": [],
-      "featured": true
+      "featured": false
     },
     {
-      "id": "tech-apple-releases-ios-27-4-revised-beta-1-for-81eedf7f",
+      "id": "tech-msi-launches-gaming-laptop-with-panther-la-23fab080",
       "channel": "tech",
       "category": "gadgets",
       "categoryFa": "گجت و موبایل",
-      "titleFa": "Apple releases iOS 27.4 revised beta 1 for iPhone, plus more",
-      "titleEn": "Apple releases iOS 27.4 revised beta 1 for iPhone, plus more",
+      "titleFa": "MSI launches gaming laptop with Panther Lake 12-core Xe3 graphics and no dGPU",
+      "titleEn": "MSI launches gaming laptop with Panther Lake 12-core Xe3 graphics and no dGPU",
       "isPersianSource": false,
-      "summaryFa": "گزارش جدید 9to5Mac دربارهٔ «Apple releases iOS 27.4 revised beta 1 for iPhone, plus more» در بخش گجت و محصولات دیجیتال منتشر شد که جنبه‌های فنی و تازه‌ترین جزئیات این رویداد را بررسی می‌کند. برای مطالعهٔ متن کامل، تحلیل‌ها و جزئیات اصلی می‌توانید از طریق لینک مرجع اقدام کنید.",
+      "summaryFa": "گزارش جدید VideoCardz دربارهٔ «MSI launches gaming laptop with Panther Lake 12-core Xe3 graphics and no dGPU» در بخش گجت و محصولات دیجیتال منتشر شد که جنبه‌های فنی و تازه‌ترین جزئیات این رویداد را بررسی می‌کند. برای مطالعهٔ متن کامل، تحلیل‌ها و جزئیات اصلی می‌توانید از طریق لینک مرجع اقدام کنید.",
       "highlightsFa": [
         "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
-        "منبع اصلی انتشار: 9to5Mac · بازتاب هم‌زمان در MacRumors"
+        "منبع اصلی انتشار: VideoCardz"
       ],
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/iOS-27.4-hero-02.jpg?quality=82&strip=all&w=1600",
-      "sourceId": "9to5mac",
-      "sourceName": "9to5Mac",
-      "sourceHomepage": "https://9to5mac.com/",
-      "url": "https://9to5mac.com/2026/12/22/apple-releases-ios-27-4-revised-beta-1-for-iphone-plus-more/",
-      "publishedAt": "2026-12-22T18:44:17+00:00",
-      "alsoReportedBy": [
-        "MacRumors"
-      ],
-      "featured": true
-    },
-    {
-      "id": "tech-the-danger-in-surprise-f41a6699",
-      "channel": "tech",
-      "category": "software",
-      "categoryFa": "نرم‌افزار و امنیت",
-      "titleFa": "The danger in Surprise",
-      "titleEn": "The danger in Surprise",
-      "isPersianSource": false,
-      "summaryFa": "گزارش جدید The Verge دربارهٔ «The danger in Surprise» در بخش نرم‌افزار و امنیت منتشر شد که جنبه‌های فنی و تازه‌ترین جزئیات این رویداد را بررسی می‌کند. برای مطالعهٔ متن کامل، تحلیل‌ها و جزئیات اصلی می‌توانید از طریق لینک مرجع اقدام کنید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: نرم‌افزار و امنیت (نرم‌افزار و امنیت)",
-        "منبع اصلی انتشار: The Verge"
-      ],
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268926_ICE_is_fighting_to_open_a_detention_center_next_to_a_chemical_warehouse_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "sourceId": "the-verge",
-      "sourceName": "The Verge",
-      "sourceHomepage": "https://www.theverge.com/",
-      "url": "https://www.theverge.com/policy/1060194/surprise-arizona-ice-detention-center-warehouse",
-      "publishedAt": "2026-12-22T18:42:46+00:00",
-      "alsoReportedBy": [],
-      "featured": true
-    },
-    {
-      "id": "tech-tech-60a946d2",
-      "channel": "tech",
-      "category": "gadgets",
-      "categoryFa": "گجت و موبایل",
-      "titleFa": "بزرگ‌ترین دستاوردهای پزشکی ۲۰۲۶؛ از درمان هپاتیت مزمن تا واکسن سرطان",
-      "titleEn": "",
-      "isPersianSource": true,
-      "summaryFa": "از پیوند یک‌ساله کلیه‌ی خوک و انسان تا ژن‌درمانی ناشنوایی و واکسن سرطان، پزشکی در سال ۲۰۲۶ مرزهای جدیدی را آزمود. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر زومیت منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
-        "منبع اصلی انتشار: زومیت"
-      ],
-      "image": "https://api2.zoomit.ir/media/dna-structure-medical-achievements-6b2a8bb2de3707f4e16611c4?w=1920&q=75",
-      "sourceId": "zoomit",
-      "sourceName": "زومیت",
-      "sourceHomepage": "https://www.zoomit.ir/",
-      "url": "https://www.zoomit.ir/health-medical/473642-medical-breakthroughs-2026-featured/",
-      "publishedAt": "2026-12-22T18:30:00+00:00",
+      "image": "https://cdn.videocardz.com/1/2026/12/MSI-CYBORG-15-C3M-LAPTOP-WITH-ARC-IGPU-GRAPHICS.webp",
+      "sourceId": "videocardz",
+      "sourceName": "VideoCardz",
+      "sourceHomepage": "https://videocardz.com/",
+      "url": "https://videocardz.com/newz/msi-launches-gaming-laptop-with-panther-lake-12-core-xe3-graphics-and-no-dgpu",
+      "publishedAt": "2026-12-22T18:31:37+00:00",
       "alsoReportedBy": [],
       "featured": false
     },
@@ -382,97 +1398,6 @@ window.__VALHALLA_TECH_NEWS__ = {
       "featured": false
     },
     {
-      "id": "tech-iphone-air-2-is-coming-here-s-everything-w-21b8d32f",
-      "channel": "tech",
-      "category": "gadgets",
-      "categoryFa": "گجت و موبایل",
-      "titleFa": "iPhone Air 2 is coming, here’s everything we know so far",
-      "titleEn": "iPhone Air 2 is coming, here’s everything we know so far",
-      "isPersianSource": false,
-      "summaryFa": "گزارش جدید 9to5Mac دربارهٔ «iPhone Air 2 is coming, here’s everything we know so far» در بخش گجت و محصولات دیجیتال منتشر شد که جنبه‌های فنی و تازه‌ترین جزئیات این رویداد را بررسی می‌کند. برای مطالعهٔ متن کامل، تحلیل‌ها و جزئیات اصلی می‌توانید از طریق لینک مرجع اقدام کنید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
-        "منبع اصلی انتشار: 9to5Mac"
-      ],
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2025/09/iphone-17-air0000.jpg?quality=82&strip=all&w=1600",
-      "sourceId": "9to5mac",
-      "sourceName": "9to5Mac",
-      "sourceHomepage": "https://9to5mac.com/",
-      "url": "https://9to5mac.com/2026/12/22/iphone-air-2-is-coming-heres-everything-we-know-so-far/",
-      "publishedAt": "2026-12-22T18:29:00+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-tech-e69380f6",
-      "channel": "tech",
-      "category": "gadgets",
-      "categoryFa": "گجت و موبایل",
-      "titleFa": "تولد نوزادی در چین با روشی بحث‌برانگیز؛ استفاده از اسپرم نابالغ برای درمان ناباروری شدید",
-      "titleEn": "",
-      "isPersianSource": true,
-      "summaryFa": "پزشکان چینی با استفاده از سلول‌های اسپرم نابالغ استخراج‌شده از بیضه مردی مبتلا به ناباروری شدید، موفق شدند نوزادی پسر را به دنیا بیاورند. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر زومیت منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
-        "منبع اصلی انتشار: زومیت"
-      ],
-      "image": "https://api2.zoomit.ir/media/ivf-fertilization-process-microscope-6b2a8833de3707f4e16611ab?w=1920&q=75",
-      "sourceId": "zoomit",
-      "sourceName": "زومیت",
-      "sourceHomepage": "https://www.zoomit.ir/",
-      "url": "https://www.zoomit.ir/health-medical/473636-china-reports-first-birth/",
-      "publishedAt": "2026-12-22T18:20:00+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-grok-bot-comes-to-imessage-with-support-fo-f7b3c677",
-      "channel": "tech",
-      "category": "ai",
-      "categoryFa": "هوش مصنوعی",
-      "titleFa": "Grok Bot comes to iMessage with support for group chats",
-      "titleEn": "Grok Bot comes to iMessage with support for group chats",
-      "isPersianSource": false,
-      "summaryFa": "گزارش جدید 9to5Mac دربارهٔ «Grok Bot comes to iMessage with support for group chats» در بخش هوش مصنوعی منتشر شد که جنبه‌های فنی و تازه‌ترین جزئیات این رویداد را بررسی می‌کند. برای مطالعهٔ متن کامل، تحلیل‌ها و جزئیات اصلی می‌توانید از طریق لینک مرجع اقدام کنید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: هوش مصنوعی (هوش مصنوعی)",
-        "منبع اصلی انتشار: 9to5Mac"
-      ],
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/grok-bot-in-imessage.png?w=1600",
-      "sourceId": "9to5mac",
-      "sourceName": "9to5Mac",
-      "sourceHomepage": "https://9to5mac.com/",
-      "url": "https://9to5mac.com/2026/12/22/grok-bot-imessage-group-chats/",
-      "publishedAt": "2026-12-22T18:19:54+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-ftc-sues-roblox-for-allegedly-misleading-p-436f6f3d",
-      "channel": "tech",
-      "category": "gadgets",
-      "categoryFa": "گجت و موبایل",
-      "titleFa": "FTC sues Roblox for allegedly misleading parents about child safety",
-      "titleEn": "FTC sues Roblox for allegedly misleading parents about child safety",
-      "isPersianSource": false,
-      "summaryFa": "گزارش جدید The Verge دربارهٔ «FTC sues Roblox for allegedly misleading parents about child safety» در بخش گجت و محصولات دیجیتال منتشر شد که جنبه‌های فنی و تازه‌ترین جزئیات این رویداد را بررسی می‌کند. برای مطالعهٔ متن کامل، تحلیل‌ها و جزئیات اصلی می‌توانید از طریق لینک مرجع اقدام کنید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
-        "منبع اصلی انتشار: The Verge · بازتاب هم‌زمان در TechCrunch, Engadget"
-      ],
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/24369733/STK146_Roblox.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "sourceId": "the-verge",
-      "sourceName": "The Verge",
-      "sourceHomepage": "https://www.theverge.com/",
-      "url": "https://www.theverge.com/policy/1060985/roblox-ftc-child-safety-lawsuit",
-      "publishedAt": "2026-12-22T18:17:34+00:00",
-      "alsoReportedBy": [
-        "TechCrunch",
-        "Engadget"
-      ],
-      "featured": false
-    },
-    {
       "id": "tech-there-s-good-news-and-bad-news-in-anthropi-45c337c0",
       "channel": "tech",
       "category": "ai",
@@ -495,181 +1420,25 @@ window.__VALHALLA_TECH_NEWS__ = {
       "featured": false
     },
     {
-      "id": "tech-is-the-fitbit-inspire-3-still-worth-buying-482222f5",
-      "channel": "tech",
-      "category": "gadgets",
-      "categoryFa": "گجت و موبایل",
-      "titleFa": "Is the Fitbit Inspire 3 still worth buying in 2026?",
-      "titleEn": "Is the Fitbit Inspire 3 still worth buying in 2026?",
-      "isPersianSource": false,
-      "summaryFa": "گزارش جدید Engadget دربارهٔ «Is the Fitbit Inspire 3 still worth buying in 2026?» در بخش گجت و محصولات دیجیتال منتشر شد که جنبه‌های فنی و تازه‌ترین جزئیات این رویداد را بررسی می‌کند. برای مطالعهٔ متن کامل، تحلیل‌ها و جزئیات اصلی می‌توانید از طریق لینک مرجع اقدام کنید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
-        "منبع اصلی انتشار: Engadget"
-      ],
-      "image": "https://www.engadget.com/img/gallery/is-the-fitbit-inspire-3-still-worth-buying-in-2026/l-intro-1797956953.jpg",
-      "sourceId": "engadget",
-      "sourceName": "Engadget",
-      "sourceHomepage": "https://www.engadget.com/",
-      "url": "https://www.engadget.com/2354266/fitbit-inspire-3-still-worth-buying-2026/",
-      "publishedAt": "2026-12-22T18:00:00+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-how-to-watch-the-secret-diary-of-adrian-mo-471e5a36",
-      "channel": "tech",
-      "category": "gadgets",
-      "categoryFa": "گجت و موبایل",
-      "titleFa": "How to watch The Secret Diary of Adrian Mole Aged 13 ¾ for *FREE* from anywhere",
-      "titleEn": "How to watch The Secret Diary of Adrian Mole Aged 13 ¾ for *FREE* from anywhere",
-      "isPersianSource": false,
-      "summaryFa": "گزارش جدید TechRadar دربارهٔ «How to watch The Secret Diary of Adrian Mole Aged 13 ¾ for *FREE* from anywhere» در بخش گجت و محصولات دیجیتال منتشر شد که جنبه‌های فنی و تازه‌ترین جزئیات این رویداد را بررسی می‌کند. برای مطالعهٔ متن کامل، تحلیل‌ها و جزئیات اصلی می‌توانید از طریق لینک مرجع اقدام کنید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
-        "منبع اصلی انتشار: TechRadar"
-      ],
-      "image": "https://cdn.mos.cms.futurecdn.net/qW24s3jX7R7KBFLpndm6B8-1920-80.jpg",
-      "sourceId": "techradar",
-      "sourceName": "TechRadar",
-      "sourceHomepage": "https://www.techradar.com/",
-      "url": "https://www.techradar.com/entertainment/how-to-watch/how-to-watch-the-secret-diary-of-adrian-mole-aged-13-3-4-for-free-from-anywhere",
-      "publishedAt": "2026-12-22T18:00:00+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-how-to-watch-inter-milan-vs-lazio-free-str-5ff0adbe",
-      "channel": "tech",
-      "category": "gadgets",
-      "categoryFa": "گجت و موبایل",
-      "titleFa": "How to watch Inter Milan vs Lazio: Free streams, TV channels & kick-off time for Supercoppa Italiana Final 2026",
-      "titleEn": "How to watch Inter Milan vs Lazio: Free streams, TV channels & kick-off time for Supercoppa Italiana Final 2026",
-      "isPersianSource": false,
-      "summaryFa": "گزارش جدید TechRadar دربارهٔ «How to watch Inter Milan vs Lazio: Free streams, TV channels & kick-off time for Supercoppa Italiana Final 2026» در بخش گجت و محصولات دیجیتال منتشر شد که جنبه‌های فنی و تازه‌ترین جزئیات این رویداد را بررسی می‌کند. برای مطالعهٔ متن کامل، تحلیل‌ها و جزئیات اصلی می‌توانید از طریق لینک مرجع اقدام کنید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
-        "منبع اصلی انتشار: TechRadar"
-      ],
-      "image": "https://cdn.mos.cms.futurecdn.net/yEHwDEtynaezjs2XzWBXDf-1920-80.jpg",
-      "sourceId": "techradar",
-      "sourceName": "TechRadar",
-      "sourceHomepage": "https://www.techradar.com/",
-      "url": "https://www.techradar.com/entertainment/football/inter-milan-vs-lazio-free-supercoppa-italiana-final-2026-free",
-      "publishedAt": "2026-12-22T18:00:00+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-how-new-ai-tools-can-save-you-from-boring-6cb801a7",
+      "id": "tech-sony-explores-negative-latency-controller-de568086",
       "channel": "tech",
       "category": "ai",
       "categoryFa": "هوش مصنوعی",
-      "titleFa": "How New AI Tools Can Save You From Boring Winter Break Studying",
-      "titleEn": "How New AI Tools Can Save You From Boring Winter Break Studying",
+      "titleFa": "Sony explores “negative latency” controller technology using AI and magnetic sensors to predict user input",
+      "titleEn": "Sony explores “negative latency” controller technology using AI and magnetic sensors to predict user input",
       "isPersianSource": false,
-      "summaryFa": "گزارش جدید CNET دربارهٔ «How New AI Tools Can Save You From Boring Winter Break Studying» در بخش هوش مصنوعی منتشر شد که جنبه‌های فنی و تازه‌ترین جزئیات این رویداد را بررسی می‌کند. برای مطالعهٔ متن کامل، تحلیل‌ها و جزئیات اصلی می‌توانید از طریق لینک مرجع اقدام کنید.",
+      "summaryFa": "گزارش جدید VideoCardz دربارهٔ «Sony explores “negative latency” controller technology using AI and magnetic sensors to predict user input» در بخش هوش مصنوعی منتشر شد که جنبه‌های فنی و تازه‌ترین جزئیات این رویداد را بررسی می‌کند. برای مطالعهٔ متن کامل، تحلیل‌ها و جزئیات اصلی می‌توانید از طریق لینک مرجع اقدام کنید.",
       "highlightsFa": [
         "دسته‌بندی موضوعی: هوش مصنوعی (هوش مصنوعی)",
-        "منبع اصلی انتشار: CNET"
+        "منبع اصلی انتشار: VideoCardz"
       ],
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/1fc1f609-d14f-46af-9d4c-43849adaa527.png",
-      "sourceId": "cnet",
-      "sourceName": "CNET",
-      "sourceHomepage": "https://www.cnet.com/",
-      "url": "https://www.cnet.com/tech/services-and-software/how-to-use-ai-winter-break-holidays-school-work/",
-      "publishedAt": "2026-12-22T17:58:41+00:00",
+      "image": "https://cdn.videocardz.com/1/2026/12/playstation-5-controller.webp",
+      "sourceId": "videocardz",
+      "sourceName": "VideoCardz",
+      "sourceHomepage": "https://videocardz.com/",
+      "url": "https://videocardz.com/newz/sony-explores-negative-latency-controller-technology-using-ai-and-magnetic-sensors-to-predict-user-input",
+      "publishedAt": "2026-12-22T17:47:09+00:00",
       "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-steam-s-winter-sale-is-a-great-chance-to-g-bde0bff6",
-      "channel": "tech",
-      "category": "gadgets",
-      "categoryFa": "گجت و موبایل",
-      "titleFa": "Steam’s Winter Sale is a great chance to grab some of our favorite games of 2026",
-      "titleEn": "Steam’s Winter Sale is a great chance to grab some of our favorite games of 2026",
-      "isPersianSource": false,
-      "summaryFa": "گزارش جدید The Verge دربارهٔ «Steam’s Winter Sale is a great chance to grab some of our favorite games of 2026» در بخش گجت و محصولات دیجیتال منتشر شد که جنبه‌های فنی و تازه‌ترین جزئیات این رویداد را بررسی می‌کند. برای مطالعهٔ متن کامل، تحلیل‌ها و جزئیات اصلی می‌توانید از طریق لینک مرجع اقدام کنید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
-        "منبع اصلی انتشار: The Verge"
-      ],
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Big-Walk-Press-Image-Header.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "sourceId": "the-verge",
-      "sourceName": "The Verge",
-      "sourceHomepage": "https://www.theverge.com/",
-      "url": "https://www.theverge.com/gadgets/1060604/steam-winter-sale-2026-pc-game-deals-shark-chillpill-fan-sale",
-      "publishedAt": "2026-12-22T17:49:44+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-thin-laptops-are-great-but-there-are-a-few-2078253d",
-      "channel": "tech",
-      "category": "gadgets",
-      "categoryFa": "گجت و موبایل",
-      "titleFa": "Thin laptops are great, but there are a few drawbacks to consider before buying",
-      "titleEn": "Thin laptops are great, but there are a few drawbacks to consider before buying",
-      "isPersianSource": false,
-      "summaryFa": "گزارش جدید Engadget دربارهٔ «Thin laptops are great, but there are a few drawbacks to consider before buying» در بخش گجت و محصولات دیجیتال منتشر شد که جنبه‌های فنی و تازه‌ترین جزئیات این رویداد را بررسی می‌کند. برای مطالعهٔ متن کامل، تحلیل‌ها و جزئیات اصلی می‌توانید از طریق لینک مرجع اقدام کنید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
-        "منبع اصلی انتشار: Engadget"
-      ],
-      "image": "https://www.engadget.com/img/gallery/thin-laptops-are-great-but-there-are-a-few-drawbacks-to-consider-before-buying/l-intro-1797339730.jpg",
-      "sourceId": "engadget",
-      "sourceName": "Engadget",
-      "sourceHomepage": "https://www.engadget.com/",
-      "url": "https://www.engadget.com/2347923/thin-laptop-drawbacks-to-consider-before-buying/",
-      "publishedAt": "2026-12-22T17:45:00+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-tech-3ad9eda9",
-      "channel": "tech",
-      "category": "gadgets",
-      "categoryFa": "گجت و موبایل",
-      "titleFa": "با این پاورهای جدید، کامپیوترتان هنگام قطع برق خاموش نمی‌شود",
-      "titleEn": "",
-      "isPersianSource": true,
-      "summaryFa": "شرکت تایوانی FSP از نسل جدید منابع تغذیه کامپیوتر شخصی با باتری داخلی پرده برداشت که سیستم را تا ۱۰ دقیقه روشن نگه می‌دارند. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر زومیت منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
-        "منبع اصلی انتشار: زومیت"
-      ],
-      "image": "https://api2.zoomit.ir/media/fsp-bbu-psu-power-supply-6b28d48da1114fa399621906?w=1920&q=75",
-      "sourceId": "zoomit",
-      "sourceName": "زومیت",
-      "sourceHomepage": "https://www.zoomit.ir/",
-      "url": "https://www.zoomit.ir/hardware/473568-fsp-enerxcube-psu-battery-backup/",
-      "publishedAt": "2026-12-22T17:45:00+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-google-admits-ai-search-is-making-far-fewe-568d67e6",
-      "channel": "tech",
-      "category": "ai",
-      "categoryFa": "هوش مصنوعی",
-      "titleFa": "Google admits AI search is making ‘far fewer people’ visit websites",
-      "titleEn": "Google admits AI search is making ‘far fewer people’ visit websites",
-      "isPersianSource": false,
-      "summaryFa": "گزارش جدید The Verge دربارهٔ «Google admits AI search is making ‘far fewer people’ visit websites» در بخش هوش مصنوعی منتشر شد که جنبه‌های فنی و تازه‌ترین جزئیات این رویداد را بررسی می‌کند. برای مطالعهٔ متن کامل، تحلیل‌ها و جزئیات اصلی می‌توانید از طریق لینک مرجع اقدام کنید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: هوش مصنوعی (هوش مصنوعی)",
-        "منبع اصلی انتشار: The Verge · بازتاب هم‌زمان در Engadget"
-      ],
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25842654/STK093_GOOGLE_E.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "sourceId": "the-verge",
-      "sourceName": "The Verge",
-      "sourceHomepage": "https://www.theverge.com/",
-      "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
-      "publishedAt": "2026-12-22T17:33:24+00:00",
-      "alsoReportedBy": [
-        "Engadget"
-      ],
       "featured": false
     },
     {
@@ -691,28 +1460,6 @@ window.__VALHALLA_TECH_NEWS__ = {
       "sourceHomepage": "https://digiato.com/",
       "url": "https://digiato.com/tech_talk/tech-talk-episode-236",
       "publishedAt": "2026-12-22T17:30:06+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-tech-caba13cf",
-      "channel": "tech",
-      "category": "ai",
-      "categoryFa": "هوش مصنوعی",
-      "titleFa": "مجوزهای گران، ترس از انحصار و رقابت نابرابر؛ بخش خصوصی خواستار توقف طرح اپراتوری هوش مصنوعی است",
-      "titleEn": "",
-      "isPersianSource": true,
-      "summaryFa": "نمایندگان اتاق تهران و نصر تهران با انتقاد از گستردگی دامنه پروانه اپراتور هوش مصنوعی و شروط سنگین آن، خواستار توقف اجرا و بازنگری مصوبه شدند. این گزارش در حوزهٔ هوش مصنوعی توسط رسانهٔ معتبر زومیت منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: هوش مصنوعی (هوش مصنوعی)",
-        "منبع اصلی انتشار: زومیت"
-      ],
-      "image": "https://api2.zoomit.ir/media/ai-server-data-center-room-6b1d4b1916559cb2dd920227?w=1920&q=75",
-      "sourceId": "zoomit",
-      "sourceName": "زومیت",
-      "sourceHomepage": "https://www.zoomit.ir/",
-      "url": "https://www.zoomit.ir/report/472689-iran-ai-operators-private-sector-concerns/",
-      "publishedAt": "2026-12-22T17:30:00+00:00",
       "alsoReportedBy": [],
       "featured": false
     },
@@ -761,28 +1508,6 @@ window.__VALHALLA_TECH_NEWS__ = {
       "featured": false
     },
     {
-      "id": "tech-congress-just-made-it-a-lot-harder-for-tru-07c7e161",
-      "channel": "tech",
-      "category": "ai",
-      "categoryFa": "هوش مصنوعی",
-      "titleFa": "Congress just made it a lot harder for Trump to keep his trade truce with China",
-      "titleEn": "Congress just made it a lot harder for Trump to keep his trade truce with China",
-      "isPersianSource": false,
-      "summaryFa": "گزارش جدید Ars Technica دربارهٔ «Congress just made it a lot harder for Trump to keep his trade truce with China» در بخش هوش مصنوعی منتشر شد که جنبه‌های فنی و تازه‌ترین جزئیات این رویداد را بررسی می‌کند. برای مطالعهٔ متن کامل، تحلیل‌ها و جزئیات اصلی می‌توانید از طریق لینک مرجع اقدام کنید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: هوش مصنوعی (هوش مصنوعی)",
-        "منبع اصلی انتشار: Ars Technica"
-      ],
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2305160328-1024x648.jpg",
-      "sourceId": "ars-technica",
-      "sourceName": "Ars Technica",
-      "sourceHomepage": "https://arstechnica.com/",
-      "url": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/",
-      "publishedAt": "2026-12-22T17:20:26+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
       "id": "tech-longsys-fights-memory-shortages-with-new-l-d19b185e",
       "channel": "tech",
       "category": "ai",
@@ -802,74 +1527,6 @@ window.__VALHALLA_TECH_NEWS__ = {
       "url": "https://www.tomshardware.com/pc-components/ddr5/longsys-fights-memory-shortages-with-new-lpdimm-form-factor-lpddr5x-comes-to-sodimm-style-modules",
       "publishedAt": "2026-12-22T17:20:00+00:00",
       "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-why-spam-calls-keep-using-your-own-area-co-19f6d9ff",
-      "channel": "tech",
-      "category": "gadgets",
-      "categoryFa": "گجت و موبایل",
-      "titleFa": "Why spam calls keep using your own area code",
-      "titleEn": "Why spam calls keep using your own area code",
-      "isPersianSource": false,
-      "summaryFa": "گزارش جدید Engadget دربارهٔ «Why spam calls keep using your own area code» در بخش گجت و محصولات دیجیتال منتشر شد که جنبه‌های فنی و تازه‌ترین جزئیات این رویداد را بررسی می‌کند. برای مطالعهٔ متن کامل، تحلیل‌ها و جزئیات اصلی می‌توانید از طریق لینک مرجع اقدام کنید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
-        "منبع اصلی انتشار: Engadget"
-      ],
-      "image": "https://www.engadget.com/img/gallery/why-spam-calls-keep-using-your-own-area-code/l-intro-1797357636.jpg",
-      "sourceId": "engadget",
-      "sourceName": "Engadget",
-      "sourceHomepage": "https://www.engadget.com/",
-      "url": "https://www.engadget.com/2347910/spam-calls-use-your-area-code-why/",
-      "publishedAt": "2026-12-22T17:15:00+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-security-bite-podcast-a-peak-into-today-s-fb18241f",
-      "channel": "tech",
-      "category": "software",
-      "categoryFa": "نرم‌افزار و امنیت",
-      "titleFa": "Security Bite Podcast: A peak into today’s infostealers and how DADBOD catches them, with Stuart Ashenbrenner (Part 1)",
-      "titleEn": "Security Bite Podcast: A peak into today’s infostealers and how DADBOD catches them, with Stuart Ashenbrenner (Part 1)",
-      "isPersianSource": false,
-      "summaryFa": "گزارش جدید 9to5Mac دربارهٔ «Security Bite Podcast: A peak into today’s infostealers and how DADBOD catches them, with Stuart Ashenbrenner (Part 1)» در بخش نرم‌افزار و امنیت منتشر شد که جنبه‌های فنی و تازه‌ترین جزئیات این رویداد را بررسی می‌کند. برای مطالعهٔ متن کامل، تحلیل‌ها و جزئیات اصلی می‌توانید از طریق لینک مرجع اقدام کنید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: نرم‌افزار و امنیت (نرم‌افزار و امنیت)",
-        "منبع اصلی انتشار: 9to5Mac"
-      ],
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/07/sb-lg-27-dark.webp?w=1500",
-      "sourceId": "9to5mac",
-      "sourceName": "9to5Mac",
-      "sourceHomepage": "https://9to5mac.com/",
-      "url": "https://9to5mac.com/2026/12/22/security-bite-podcast-a-peak-into-todays-infostealers-and-how-dadbod-catches-them-with-stuart-ashenbrenner-part-1/",
-      "publishedAt": "2026-12-22T17:13:18+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-lastpass-warns-users-a-dangerous-new-phish-a41fb158",
-      "channel": "tech",
-      "category": "software",
-      "categoryFa": "نرم‌افزار و امنیت",
-      "titleFa": "LastPass warns users a dangerous new phishing attack is now targeting master passwords",
-      "titleEn": "LastPass warns users a dangerous new phishing attack is now targeting master passwords",
-      "isPersianSource": false,
-      "summaryFa": "گزارش جدید TechRadar دربارهٔ «LastPass warns users a dangerous new phishing attack is now targeting master passwords» در بخش نرم‌افزار و امنیت منتشر شد که جنبه‌های فنی و تازه‌ترین جزئیات این رویداد را بررسی می‌کند. برای مطالعهٔ متن کامل، تحلیل‌ها و جزئیات اصلی می‌توانید از طریق لینک مرجع اقدام کنید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: نرم‌افزار و امنیت (نرم‌افزار و امنیت)",
-        "منبع اصلی انتشار: TechRadar · بازتاب هم‌زمان در BleepingComputer"
-      ],
-      "image": "https://cdn.mos.cms.futurecdn.net/7Q34GM2RgrdwsWnK6jBAeP-1920-80.png",
-      "sourceId": "techradar",
-      "sourceName": "TechRadar",
-      "sourceHomepage": "https://www.techradar.com/",
-      "url": "https://www.techradar.com/pro/security/lastpass-warns-users-a-dangerous-new-phishing-attack-is-now-targeting-master-passwords",
-      "publishedAt": "2026-12-22T17:05:00+00:00",
-      "alsoReportedBy": [
-        "BleepingComputer"
-      ],
       "featured": false
     },
     {
@@ -913,28 +1570,6 @@ window.__VALHALLA_TECH_NEWS__ = {
       "sourceHomepage": "https://9to5google.com/",
       "url": "https://9to5google.com/2026/12/22/leaked-motorola-moto-ai-pin-uses-a-physical-cover-to-block-the-camera/",
       "publishedAt": "2026-12-22T16:58:32+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-ikea-s-cheap-matter-driver-for-integrated-9d42a503",
-      "channel": "tech",
-      "category": "gadgets",
-      "categoryFa": "گجت و موبایل",
-      "titleFa": "IKEA’s cheap Matter driver for integrated cabinet lights is now available in the US",
-      "titleEn": "IKEA’s cheap Matter driver for integrated cabinet lights is now available in the US",
-      "isPersianSource": false,
-      "summaryFa": "گزارش جدید TechRadar دربارهٔ «IKEA’s cheap Matter driver for integrated cabinet lights is now available in the US» در بخش گجت و محصولات دیجیتال منتشر شد که جنبه‌های فنی و تازه‌ترین جزئیات این رویداد را بررسی می‌کند. برای مطالعهٔ متن کامل، تحلیل‌ها و جزئیات اصلی می‌توانید از طریق لینک مرجع اقدام کنید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
-        "منبع اصلی انتشار: TechRadar"
-      ],
-      "image": "https://cdn.mos.cms.futurecdn.net/hCEE3yFyFnPA2K55zF7AvN-1920-80.jpg",
-      "sourceId": "techradar",
-      "sourceName": "TechRadar",
-      "sourceHomepage": "https://www.techradar.com/",
-      "url": "https://www.techradar.com/home/smart-lights/ikeas-dubbelkisel-driver-turns-your-ordinary-integrated-lights-into-matter-compatible-smart-lights-and-you-can-finally-buy-it-in-the-us",
-      "publishedAt": "2026-12-22T16:56:01+00:00",
       "alsoReportedBy": [],
       "featured": false
     },
@@ -983,72 +1618,6 @@ window.__VALHALLA_TECH_NEWS__ = {
       "featured": false
     },
     {
-      "id": "tech-the-types-of-macbook-apps-you-should-proba-64f02892",
-      "channel": "tech",
-      "category": "gadgets",
-      "categoryFa": "گجت و موبایل",
-      "titleFa": "The types of MacBook apps you should probably stay away from",
-      "titleEn": "The types of MacBook apps you should probably stay away from",
-      "isPersianSource": false,
-      "summaryFa": "گزارش جدید Engadget دربارهٔ «The types of MacBook apps you should probably stay away from» در بخش گجت و محصولات دیجیتال منتشر شد که جنبه‌های فنی و تازه‌ترین جزئیات این رویداد را بررسی می‌کند. برای مطالعهٔ متن کامل، تحلیل‌ها و جزئیات اصلی می‌توانید از طریق لینک مرجع اقدام کنید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
-        "منبع اصلی انتشار: Engadget"
-      ],
-      "image": "https://www.engadget.com/img/gallery/the-types-of-macbook-apps-you-should-probably-stay-away-from/l-intro-1797431637.jpg",
-      "sourceId": "engadget",
-      "sourceName": "Engadget",
-      "sourceHomepage": "https://www.engadget.com/",
-      "url": "https://www.engadget.com/2347862/macbook-app-types-to-avoid/",
-      "publishedAt": "2026-12-22T16:45:00+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-cognition-brings-its-ai-coding-agent-devin-a69e19d1",
-      "channel": "tech",
-      "category": "gadgets",
-      "categoryFa": "گجت و موبایل",
-      "titleFa": "Cognition brings its AI coding agent Devin to iPhone and iPad",
-      "titleEn": "Cognition brings its AI coding agent Devin to iPhone and iPad",
-      "isPersianSource": false,
-      "summaryFa": "گزارش جدید TechCrunch دربارهٔ «Cognition brings its AI coding agent Devin to iPhone and iPad» در بخش گجت و محصولات دیجیتال منتشر شد که جنبه‌های فنی و تازه‌ترین جزئیات این رویداد را بررسی می‌کند. برای مطالعهٔ متن کامل، تحلیل‌ها و جزئیات اصلی می‌توانید از طریق لینک مرجع اقدام کنید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
-        "منبع اصلی انتشار: TechCrunch"
-      ],
-      "image": "https://techcrunch.com/wp-content/uploads/2026/05/Scott-wu-headshot-e1780070238342.png?resize=1200,1004",
-      "sourceId": "techcrunch",
-      "sourceName": "TechCrunch",
-      "sourceHomepage": "https://techcrunch.com/",
-      "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
-      "publishedAt": "2026-12-22T16:41:50+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-asus-teases-5-new-next-gen-rog-oled-gaming-4a3de8c6",
-      "channel": "tech",
-      "category": "hardware",
-      "categoryFa": "سخت‌افزار و تراشه",
-      "titleFa": "Asus teases 5 new next-gen ROG OLED gaming monitors ahead of CES",
-      "titleEn": "Asus teases 5 new next-gen ROG OLED gaming monitors ahead of CES",
-      "isPersianSource": false,
-      "summaryFa": "گزارش جدید Tom's Hardware دربارهٔ «Asus teases 5 new next-gen ROG OLED gaming monitors ahead of CES» در بخش سخت‌افزار منتشر شد که جنبه‌های فنی و تازه‌ترین جزئیات این رویداد را بررسی می‌کند. برای مطالعهٔ متن کامل، تحلیل‌ها و جزئیات اصلی می‌توانید از طریق لینک مرجع اقدام کنید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: سخت‌افزار و تراشه (سخت‌افزار)",
-        "منبع اصلی انتشار: Tom's Hardware"
-      ],
-      "image": "https://cdn.mos.cms.futurecdn.net/yX2RPfpb2ZqqtUgZb93hiT-1920-80.jpg",
-      "sourceId": "toms-hardware",
-      "sourceName": "Tom's Hardware",
-      "sourceHomepage": "https://www.tomshardware.com/",
-      "url": "https://www.tomshardware.com/monitors/gaming-monitors/asus-teases-5-new-next-gen-rog-oled-gaming-monitors-ahead-of-ces-tandem-rgb-qd-oled-and-woled-up-to-720-hz-and-1-800-nits-peak-brightness",
-      "publishedAt": "2026-12-22T16:41:10+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
       "id": "tech-vercel-removes-9-100-malicious-ai-skills-s-d397d73a",
       "channel": "tech",
       "category": "software",
@@ -1081,7 +1650,7 @@ window.__VALHALLA_TECH_NEWS__ = {
       "summaryFa": "گزارش جدید MacRumors دربارهٔ «Apple Expected to Release These 18 New Products Next Year» در بخش گجت و محصولات دیجیتال منتشر شد که جنبه‌های فنی و تازه‌ترین جزئیات این رویداد را بررسی می‌کند. برای مطالعهٔ متن کامل، تحلیل‌ها و جزئیات اصلی می‌توانید از طریق لینک مرجع اقدام کنید.",
       "highlightsFa": [
         "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
-        "منبع اصلی انتشار: MacRumors · بازتاب هم‌زمان در 9to5Mac"
+        "منبع اصلی انتشار: MacRumors"
       ],
       "image": "https://images.macrumors.com/article-new/2026/01/Apple-Event-Logo.jpeg",
       "sourceId": "macrumors",
@@ -1089,9 +1658,7 @@ window.__VALHALLA_TECH_NEWS__ = {
       "sourceHomepage": "https://www.macrumors.com/",
       "url": "https://www.macrumors.com/2026/12/22/18-new-apple-products-coming-next-year/",
       "publishedAt": "2026-12-22T16:31:01+00:00",
-      "alsoReportedBy": [
-        "9to5Mac"
-      ],
+      "alsoReportedBy": [],
       "featured": false
     },
     {
@@ -1117,52 +1684,6 @@ window.__VALHALLA_TECH_NEWS__ = {
       "featured": false
     },
     {
-      "id": "tech-follow-these-tips-to-host-a-holiday-party-8d6a7e6f",
-      "channel": "tech",
-      "category": "gadgets",
-      "categoryFa": "گجت و موبایل",
-      "titleFa": "Follow These Tips to Host a Holiday Party Without Dreading the Cleanup",
-      "titleEn": "Follow These Tips to Host a Holiday Party Without Dreading the Cleanup",
-      "isPersianSource": false,
-      "summaryFa": "گزارش جدید CNET دربارهٔ «Follow These Tips to Host a Holiday Party Without Dreading the Cleanup» در بخش گجت و محصولات دیجیتال منتشر شد که جنبه‌های فنی و تازه‌ترین جزئیات این رویداد را بررسی می‌کند. برای مطالعهٔ متن کامل، تحلیل‌ها و جزئیات اصلی می‌توانید از طریق لینک مرجع اقدام کنید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
-        "منبع اصلی انتشار: CNET"
-      ],
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/illia-bondar-party-cleanup-unsplash.jpg",
-      "sourceId": "cnet",
-      "sourceName": "CNET",
-      "sourceHomepage": "https://www.cnet.com/",
-      "url": "https://www.cnet.com/home/kitchen-and-household/how-to-host-house-party-cleanup/",
-      "publishedAt": "2026-12-22T16:29:43+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-18-10080-23bd709b",
-      "channel": "tech",
-      "category": "gadgets",
-      "categoryFa": "گجت و موبایل",
-      "titleFa": "شیائومی از ردمی نوت 18 پرو مکس با باتری غول‌پیکر 10080 میلی‌آمپرساعتی رونمایی کرد",
-      "titleEn": "",
-      "isPersianSource": true,
-      "summaryFa": "شیائومی از سری جدید ردمی نوت 18 در چین رونمایی کرد. در صدر این خانواده گوشی ردمی نوت 18 پرو مکس قرار دارد که به باتری عظیم 10080 میلی‌آمپرساعتی مجهز شده است؛ ظرفیتی که در میان گوشی‌های هوشمند ردمی تاکنون سابقه نداشته است. همچنین شیائومی 18 با باتری 7250 میلی‌آمپرساعتی و دوربین‌های 200 مگاپیکسلی معرفی شده است. مشخصات فنی ردمی نوت 18 پرو مکس؛ تراشه دایمنسیتی 7550 اولترا و نمایشگر 120 هرتزی ردمی نوت 18 پرو مکس از تراشه 8 هسته‌ای دایمنسیتی 7550 اولترا با لیتوگرافی 4 نانومتری قدرت می‌گیرد. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر سخت‌افزار مگ منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
-        "منبع اصلی انتشار: سخت‌افزار مگ · بازتاب هم‌زمان در زومیت"
-      ],
-      "image": "https://sakhtafzarmag.com/wp-content/uploads/2026/12/redmi-note-18-pro-max-reveal-576x324.jpg",
-      "sourceId": "sakhtafzarmag",
-      "sourceName": "سخت‌افزار مگ",
-      "sourceHomepage": "https://www.sakhtafzarmag.com/",
-      "url": "https://sakhtafzarmag.com/redmi-note-18-pro-max-reveal/",
-      "publishedAt": "2026-12-22T16:23:33+00:00",
-      "alsoReportedBy": [
-        "زومیت"
-      ],
-      "featured": false
-    },
-    {
       "id": "tech-things-3-adds-mcp-support-on-iphone-ipad-a-98258526",
       "channel": "tech",
       "category": "ai",
@@ -1181,182 +1702,6 @@ window.__VALHALLA_TECH_NEWS__ = {
       "sourceHomepage": "https://www.macrumors.com/",
       "url": "https://www.macrumors.com/2026/12/22/things-3-adds-mcp-support-on-iphone-ipad-and-mac/",
       "publishedAt": "2026-12-22T16:00:11+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-apple-m4-linux-performance-vs-amd-ryzen-ai-99be8886",
-      "channel": "tech",
-      "category": "hardware",
-      "categoryFa": "سخت‌افزار و تراشه",
-      "titleFa": "Apple M4 Linux Performance vs. AMD Ryzen AI vs. NVIDIA GB10 Benchmarks",
-      "titleEn": "Apple M4 Linux Performance vs. AMD Ryzen AI vs. NVIDIA GB10 Benchmarks",
-      "isPersianSource": false,
-      "summaryFa": "گزارش جدید Phoronix دربارهٔ «Apple M4 Linux Performance vs. AMD Ryzen AI vs. NVIDIA GB10 Benchmarks» در بخش سخت‌افزار منتشر شد که جنبه‌های فنی و تازه‌ترین جزئیات این رویداد را بررسی می‌کند. برای مطالعهٔ متن کامل، تحلیل‌ها و جزئیات اصلی می‌توانید از طریق لینک مرجع اقدام کنید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: سخت‌افزار و تراشه (سخت‌افزار)",
-        "منبع اصلی انتشار: Phoronix"
-      ],
-      "image": "",
-      "sourceId": "phoronix",
-      "sourceName": "Phoronix",
-      "sourceHomepage": "https://www.phoronix.com/",
-      "url": "https://www.phoronix.com/review/apple-m4-amd-nvidia-linux",
-      "publishedAt": "2026-12-22T15:55:27+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-have-your-muse-talk-to-my-muse-and-we-ll-g-6c04f1d7",
-      "channel": "tech",
-      "category": "ai",
-      "categoryFa": "هوش مصنوعی",
-      "titleFa": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
-      "titleEn": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
-      "isPersianSource": false,
-      "summaryFa": "گزارش جدید TechCrunch دربارهٔ «Have your Muse talk to my Muse, and we’ll get something on the calendar» در بخش هوش مصنوعی منتشر شد که جنبه‌های فنی و تازه‌ترین جزئیات این رویداد را بررسی می‌کند. برای مطالعهٔ متن کامل، تحلیل‌ها و جزئیات اصلی می‌توانید از طریق لینک مرجع اقدام کنید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: هوش مصنوعی (هوش مصنوعی)",
-        "منبع اصلی انتشار: TechCrunch"
-      ],
-      "image": "https://techcrunch.com/wp-content/uploads/2026/09/muse-ai-meta.jpg?w=1200",
-      "sourceId": "techcrunch",
-      "sourceName": "TechCrunch",
-      "sourceHomepage": "https://techcrunch.com/",
-      "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
-      "publishedAt": "2026-12-22T15:45:15+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-google-s-pixel-11-series-is-getting-a-pric-e3c9c388",
-      "channel": "tech",
-      "category": "gadgets",
-      "categoryFa": "گجت و موبایل",
-      "titleFa": "Google’s Pixel 11 series is getting a price hike in 2027, but not for everyone",
-      "titleEn": "Google’s Pixel 11 series is getting a price hike in 2027, but not for everyone",
-      "isPersianSource": false,
-      "summaryFa": "گزارش جدید 9to5Google دربارهٔ «Google’s Pixel 11 series is getting a price hike in 2027, but not for everyone» در بخش گجت و محصولات دیجیتال منتشر شد که جنبه‌های فنی و تازه‌ترین جزئیات این رویداد را بررسی می‌کند. برای مطالعهٔ متن کامل، تحلیل‌ها و جزئیات اصلی می‌توانید از طریق لینک مرجع اقدام کنید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
-        "منبع اصلی انتشار: 9to5Google"
-      ],
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/10/Pixel-11-Pro-Hilight-3.jpg?quality=82&strip=all&w=1600",
-      "sourceId": "9to5google",
-      "sourceName": "9to5Google",
-      "sourceHomepage": "https://9to5google.com/",
-      "url": "https://9to5google.com/2026/12/22/googles-pixel-11-series-is-getting-a-price-hike-in-2027-but-not-for-everyone/",
-      "publishedAt": "2026-12-22T15:45:00+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-lg-2027-gram-pro-packs-panther-lake-and-ol-e1f0a426",
-      "channel": "tech",
-      "category": "gadgets",
-      "categoryFa": "گجت و موبایل",
-      "titleFa": "LG 2027 Gram Pro Packs Panther Lake And OLED Display Under 1 KG, Cutting The Weight By Nearly 209 Grams Compared To The Predecessor",
-      "titleEn": "LG 2027 Gram Pro Packs Panther Lake And OLED Display Under 1 KG, Cutting The Weight By Nearly 209 Grams Compared To The Predecessor",
-      "isPersianSource": false,
-      "summaryFa": "گزارش جدید Wccftech دربارهٔ «LG 2027 Gram Pro Packs Panther Lake And OLED Display Under 1 KG, Cutting The Weight By Nearly 209 Grams Compared To The Predecessor» در بخش گجت و محصولات دیجیتال منتشر شد که جنبه‌های فنی و تازه‌ترین جزئیات این رویداد را بررسی می‌کند. برای مطالعهٔ متن کامل، تحلیل‌ها و جزئیات اصلی می‌توانید از طریق لینک مرجع اقدام کنید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
-        "منبع اصلی انتشار: Wccftech"
-      ],
-      "image": "https://cdn.wccftech.com/wp-content/uploads/2026/12/LG-2027-Gram-Pro-featured-1456x819.jpg",
-      "sourceId": "wccftech",
-      "sourceName": "Wccftech",
-      "sourceHomepage": "https://wccftech.com/",
-      "url": "https://wccftech.com/lg-2027-gram-pro-packs-panther-lake-and-oled-display-under-1-kg/",
-      "publishedAt": "2026-12-22T15:43:10+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-usps-confirms-cyberattack-after-the-cabal-ef7b0ec7",
-      "channel": "tech",
-      "category": "software",
-      "categoryFa": "نرم‌افزار و امنیت",
-      "titleFa": "USPS confirms cyberattack after 'The Cabal' claims data theft",
-      "titleEn": "USPS confirms cyberattack after 'The Cabal' claims data theft",
-      "isPersianSource": false,
-      "summaryFa": "گزارش جدید BleepingComputer دربارهٔ «USPS confirms cyberattack after 'The Cabal' claims data theft» در بخش نرم‌افزار و امنیت منتشر شد که جنبه‌های فنی و تازه‌ترین جزئیات این رویداد را بررسی می‌کند. برای مطالعهٔ متن کامل، تحلیل‌ها و جزئیات اصلی می‌توانید از طریق لینک مرجع اقدام کنید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: نرم‌افزار و امنیت (نرم‌افزار و امنیت)",
-        "منبع اصلی انتشار: BleepingComputer"
-      ],
-      "image": "https://www.bleepstatic.com/content/hl-images/2024/04/25/usps.jpg",
-      "sourceId": "bleepingcomputer",
-      "sourceName": "BleepingComputer",
-      "sourceHomepage": "https://www.bleepingcomputer.com/",
-      "url": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
-      "publishedAt": "2026-12-22T15:36:47+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-tech-837c181f",
-      "channel": "tech",
-      "category": "ai",
-      "categoryFa": "هوش مصنوعی",
-      "titleFa": "شگفتی در دنیای هوش مصنوعی؛ مدل ۵۵۲ میلیارد پارامتری دیپ‌سیک روی ۳۲ گیگابایت رم اجرا شد",
-      "titleEn": "",
-      "isPersianSource": true,
-      "summaryFa": "این ابزار رایگان با استریم لحظه‌ای داده‌ها از حافظه SSD و بهره‌گیری از معماری ترکیبی، نیاز به حافظه گرافیکی عظیم را کاهش می‌دهد. The post شگفتی در دنیای هوش مصنوعی؛ مدل ۵۵۲ میلیارد پارامتری دیپ‌سیک روی ۳۲ گیگابایت رم اجرا شد appeared first on دیجیاتو. این گزارش در حوزهٔ هوش مصنوعی توسط رسانهٔ معتبر دیجیاتو منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: هوش مصنوعی (هوش مصنوعی)",
-        "منبع اصلی انتشار: دیجیاتو"
-      ],
-      "image": "https://static.digiato.com/digiato/2026/12/DeepSeek-V4.1-Flash-Hardware-Showcase.webp",
-      "sourceId": "digiato",
-      "sourceName": "دیجیاتو",
-      "sourceHomepage": "https://digiato.com/",
-      "url": "https://digiato.com/artificial-intelligence/magnitude-runs-deepseek-552b-rtx-3060-ssd",
-      "publishedAt": "2026-12-22T15:30:00+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-samsung-ceo-tm-roh-teases-agentic-ai-for-t-72ec0ea8",
-      "channel": "tech",
-      "category": "ai",
-      "categoryFa": "هوش مصنوعی",
-      "titleFa": "Samsung CEO TM Roh teases agentic AI for TVs and appliances without naming products",
-      "titleEn": "Samsung CEO TM Roh teases agentic AI for TVs and appliances without naming products",
-      "isPersianSource": false,
-      "summaryFa": "گزارش جدید 9to5Google دربارهٔ «Samsung CEO TM Roh teases agentic AI for TVs and appliances without naming products» در بخش هوش مصنوعی منتشر شد که جنبه‌های فنی و تازه‌ترین جزئیات این رویداد را بررسی می‌کند. برای مطالعهٔ متن کامل، تحلیل‌ها و جزئیات اصلی می‌توانید از طریق لینک مرجع اقدام کنید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: هوش مصنوعی (هوش مصنوعی)",
-        "منبع اصلی انتشار: 9to5Google"
-      ],
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/07/samsung-tm-roh.jpg?quality=82&strip=all&w=1600",
-      "sourceId": "9to5google",
-      "sourceName": "9to5Google",
-      "sourceHomepage": "https://9to5google.com/",
-      "url": "https://9to5google.com/2026/12/22/samsung-ceo-tm-roh-teases-agentic-ai-for-tvs-and-appliances-without-naming-products/",
-      "publishedAt": "2026-12-22T15:25:36+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-uh-oh-congress-is-no-longer-reaffirming-su-7f33bc90",
-      "channel": "tech",
-      "category": "hardware",
-      "categoryFa": "سخت‌افزار و تراشه",
-      "titleFa": "Uh-oh—Congress is no longer reaffirming support for its favorite rocket",
-      "titleEn": "Uh-oh—Congress is no longer reaffirming support for its favorite rocket",
-      "isPersianSource": false,
-      "summaryFa": "گزارش جدید Ars Technica دربارهٔ «Uh-oh—Congress is no longer reaffirming support for its favorite rocket» در بخش سخت‌افزار منتشر شد که جنبه‌های فنی و تازه‌ترین جزئیات این رویداد را بررسی می‌کند. برای مطالعهٔ متن کامل، تحلیل‌ها و جزئیات اصلی می‌توانید از طریق لینک مرجع اقدام کنید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: سخت‌افزار و تراشه (سخت‌افزار)",
-        "منبع اصلی انتشار: Ars Technica"
-      ],
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/sls-cane-yoink-1152x648.jpg",
-      "sourceId": "ars-technica",
-      "sourceName": "Ars Technica",
-      "sourceHomepage": "https://arstechnica.com/",
-      "url": "https://arstechnica.com/space/2026/12/congress-is-no-longer-reaffirming-the-space-launch-system/",
-      "publishedAt": "2026-12-22T15:22:25+00:00",
       "alsoReportedBy": [],
       "featured": false
     },
@@ -1383,184 +1728,6 @@ window.__VALHALLA_TECH_NEWS__ = {
       "featured": false
     },
     {
-      "id": "tech-are-we-in-the-middle-of-the-next-crypto-wa-520c04e3",
-      "channel": "tech",
-      "category": "ai",
-      "categoryFa": "هوش مصنوعی",
-      "titleFa": "Are we in the middle of the next crypto war?",
-      "titleEn": "Are we in the middle of the next crypto war?",
-      "isPersianSource": false,
-      "summaryFa": "گزارش جدید TechCrunch دربارهٔ «Are we in the middle of the next crypto war?» در بخش هوش مصنوعی منتشر شد که جنبه‌های فنی و تازه‌ترین جزئیات این رویداد را بررسی می‌کند. برای مطالعهٔ متن کامل، تحلیل‌ها و جزئیات اصلی می‌توانید از طریق لینک مرجع اقدام کنید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: هوش مصنوعی (هوش مصنوعی)",
-        "منبع اصلی انتشار: TechCrunch"
-      ],
-      "image": "https://techcrunch.com/wp-content/uploads/2026/04/nsa-surveillance-525618310.jpg?resize=1200,800",
-      "sourceId": "techcrunch",
-      "sourceName": "TechCrunch",
-      "sourceHomepage": "https://techcrunch.com/",
-      "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
-      "publishedAt": "2026-12-22T15:00:00+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-linux-7-3-confirmed-as-this-year-s-lts-ker-d6a998b0",
-      "channel": "tech",
-      "category": "software",
-      "categoryFa": "نرم‌افزار و امنیت",
-      "titleFa": "Linux 7.3 Confirmed As This Year's LTS Kernel",
-      "titleEn": "Linux 7.3 Confirmed As This Year's LTS Kernel",
-      "isPersianSource": false,
-      "summaryFa": "گزارش جدید Phoronix دربارهٔ «Linux 7.3 Confirmed As This Year's LTS Kernel» در بخش نرم‌افزار و امنیت منتشر شد که جنبه‌های فنی و تازه‌ترین جزئیات این رویداد را بررسی می‌کند. برای مطالعهٔ متن کامل، تحلیل‌ها و جزئیات اصلی می‌توانید از طریق لینک مرجع اقدام کنید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: نرم‌افزار و امنیت (نرم‌افزار و امنیت)",
-        "منبع اصلی انتشار: Phoronix"
-      ],
-      "image": "",
-      "sourceId": "phoronix",
-      "sourceName": "Phoronix",
-      "sourceHomepage": "https://www.phoronix.com/",
-      "url": "https://www.phoronix.com/news/Linux-7.3-LTS-Confirmed",
-      "publishedAt": "2026-12-22T14:44:02+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-apple-s-christmas-gift-shipping-deadline-i-fd58c470",
-      "channel": "tech",
-      "category": "gadgets",
-      "categoryFa": "گجت و موبایل",
-      "titleFa": "Apple's Christmas Gift Shipping Deadline Is Today",
-      "titleEn": "Apple's Christmas Gift Shipping Deadline Is Today",
-      "isPersianSource": false,
-      "summaryFa": "گزارش جدید MacRumors دربارهٔ «Apple's Christmas Gift Shipping Deadline Is Today» در بخش گجت و محصولات دیجیتال منتشر شد که جنبه‌های فنی و تازه‌ترین جزئیات این رویداد را بررسی می‌کند. برای مطالعهٔ متن کامل، تحلیل‌ها و جزئیات اصلی می‌توانید از طریق لینک مرجع اقدام کنید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
-        "منبع اصلی انتشار: MacRumors"
-      ],
-      "image": "https://images.macrumors.com/article-new/2024/11/Apple-Logo-Gift-feature.jpg",
-      "sourceId": "macrumors",
-      "sourceName": "MacRumors",
-      "sourceHomepage": "https://www.macrumors.com/",
-      "url": "https://www.macrumors.com/2026/12/22/apple-christmas-shipping-deadline/",
-      "publishedAt": "2026-12-22T14:37:23+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-universal-mfg-unlocker-1-8-0-brings-dlss-s-410d04e9",
-      "channel": "tech",
-      "category": "hardware",
-      "categoryFa": "سخت‌افزار و تراشه",
-      "titleFa": "Universal MFG Unlocker 1.8.0 Brings DLSS SR, DLAA & Up To 6X Multi Frame Generation To Unsupported Games; We Tested It In Dark Souls III",
-      "titleEn": "Universal MFG Unlocker 1.8.0 Brings DLSS SR, DLAA & Up To 6X Multi Frame Generation To Unsupported Games; We Tested It In Dark Souls III",
-      "isPersianSource": false,
-      "summaryFa": "گزارش جدید Wccftech دربارهٔ «Universal MFG Unlocker 1.8.0 Brings DLSS SR, DLAA & Up To 6X Multi Frame Generation To Unsupported Games; We Tested It In Dark Souls III» در بخش سخت‌افزار منتشر شد که جنبه‌های فنی و تازه‌ترین جزئیات این رویداد را بررسی می‌کند. برای مطالعهٔ متن کامل، تحلیل‌ها و جزئیات اصلی می‌توانید از طریق لینک مرجع اقدام کنید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: سخت‌افزار و تراشه (سخت‌افزار)",
-        "منبع اصلی انتشار: Wccftech"
-      ],
-      "image": "https://cdn.wccftech.com/wp-content/uploads/2026/12/MFG-Unlocker-1.8.0-Feature-1456x819.jpg",
-      "sourceId": "wccftech",
-      "sourceName": "Wccftech",
-      "sourceHomepage": "https://wccftech.com/",
-      "url": "https://wccftech.com/universal-mfg-unlocker-1-8-0-brings-dlss-sr-dlaa-up-to-6x-multi-frame-generation-to-unsupported-games-we-tested-it-in-dark-souls-iii/",
-      "publishedAt": "2026-12-22T14:13:09+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-pervert-glasses-are-just-the-start-of-the-a580cecc",
-      "channel": "tech",
-      "category": "gadgets",
-      "categoryFa": "گجت و موبایل",
-      "titleFa": "\"Pervert glasses\" are just the start of the wearable surveillance nightmare",
-      "titleEn": "\"Pervert glasses\" are just the start of the wearable surveillance nightmare",
-      "isPersianSource": false,
-      "summaryFa": "گزارش جدید Ars Technica دربارهٔ «\"Pervert glasses\" are just the start of the wearable surveillance nightmare» در بخش گجت و محصولات دیجیتال منتشر شد که جنبه‌های فنی و تازه‌ترین جزئیات این رویداد را بررسی می‌کند. برای مطالعهٔ متن کامل، تحلیل‌ها و جزئیات اصلی می‌توانید از طریق لینک مرجع اقدام کنید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
-        "منبع اصلی انتشار: Ars Technica · بازتاب هم‌زمان در Wired"
-      ],
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2238095372-1152x648.jpg",
-      "sourceId": "ars-technica",
-      "sourceName": "Ars Technica",
-      "sourceHomepage": "https://arstechnica.com/",
-      "url": "https://arstechnica.com/tech-policy/2026/12/pervert-glasses-are-just-the-start-of-the-wearable-surveillance-nightmare/",
-      "publishedAt": "2026-12-22T14:12:21+00:00",
-      "alsoReportedBy": [
-        "Wired"
-      ],
-      "featured": false
-    },
-    {
-      "id": "tech-today-s-nyt-connections-hints-and-answers-4b9bd925",
-      "channel": "tech",
-      "category": "gadgets",
-      "categoryFa": "گجت و موبایل",
-      "titleFa": "Today’s NYT Connections Hints and Answers for Tuesday, Dec. 22, #1290",
-      "titleEn": "Today’s NYT Connections Hints and Answers for Tuesday, Dec. 22, #1290",
-      "isPersianSource": false,
-      "summaryFa": "گزارش جدید CNET دربارهٔ «Today’s NYT Connections Hints and Answers for Tuesday, Dec. 22, #1290» در بخش گجت و محصولات دیجیتال منتشر شد که جنبه‌های فنی و تازه‌ترین جزئیات این رویداد را بررسی می‌کند. برای مطالعهٔ متن کامل، تحلیل‌ها و جزئیات اصلی می‌توانید از طریق لینک مرجع اقدام کنید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
-        "منبع اصلی انتشار: CNET"
-      ],
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/Main-Connections-art.webp",
-      "sourceId": "cnet",
-      "sourceName": "CNET",
-      "sourceHomepage": "https://www.cnet.com/",
-      "url": "https://www.cnet.com/tech/gaming/todays-nyt-connections-hints-answers-december-22-puzzle-1290/",
-      "publishedAt": "2026-12-22T14:10:23+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-aurora-silicon-beta-brings-linux-to-apple-c034de76",
-      "channel": "tech",
-      "category": "hardware",
-      "categoryFa": "سخت‌افزار و تراشه",
-      "titleFa": "Aurora Silicon Beta Brings Linux To Apple M1 To M6 SoCs",
-      "titleEn": "Aurora Silicon Beta Brings Linux To Apple M1 To M6 SoCs",
-      "isPersianSource": false,
-      "summaryFa": "گزارش جدید Phoronix دربارهٔ «Aurora Silicon Beta Brings Linux To Apple M1 To M6 SoCs» در بخش سخت‌افزار منتشر شد که جنبه‌های فنی و تازه‌ترین جزئیات این رویداد را بررسی می‌کند. برای مطالعهٔ متن کامل، تحلیل‌ها و جزئیات اصلی می‌توانید از طریق لینک مرجع اقدام کنید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: سخت‌افزار و تراشه (سخت‌افزار)",
-        "منبع اصلی انتشار: Phoronix"
-      ],
-      "image": "",
-      "sourceId": "phoronix",
-      "sourceName": "Phoronix",
-      "sourceHomepage": "https://www.phoronix.com/",
-      "url": "https://www.phoronix.com/news/Aurora-Silicon-Beta",
-      "publishedAt": "2026-12-22T14:10:03+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-cnet-s-2026-word-of-the-year-nails-a-major-70b511e9",
-      "channel": "tech",
-      "category": "ai",
-      "categoryFa": "هوش مصنوعی",
-      "titleFa": "CNET’s 2026 Word of the Year Nails a Major Pain Point",
-      "titleEn": "CNET’s 2026 Word of the Year Nails a Major Pain Point",
-      "isPersianSource": false,
-      "summaryFa": "گزارش جدید CNET دربارهٔ «CNET’s 2026 Word of the Year Nails a Major Pain Point» در بخش هوش مصنوعی منتشر شد که جنبه‌های فنی و تازه‌ترین جزئیات این رویداد را بررسی می‌کند. برای مطالعهٔ متن کامل، تحلیل‌ها و جزئیات اصلی می‌توانید از طریق لینک مرجع اقدام کنید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: هوش مصنوعی (هوش مصنوعی)",
-        "منبع اصلی انتشار: CNET"
-      ],
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/ramageddon-no-word.png",
-      "sourceId": "cnet",
-      "sourceName": "CNET",
-      "sourceHomepage": "https://www.cnet.com/",
-      "url": "https://www.cnet.com/tech/word-of-the-year-2026/",
-      "publishedAt": "2026-12-22T14:00:14+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
       "id": "tech-tech-7b0af183",
       "channel": "tech",
       "category": "software",
@@ -1579,28 +1746,6 @@ window.__VALHALLA_TECH_NEWS__ = {
       "sourceHomepage": "https://peivast.com/",
       "url": "https://peivast.com/p/273562",
       "publishedAt": "2026-12-22T13:54:42+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-google-vrooom-new-vulkan-rust-driver-in-de-2b34ab42",
-      "channel": "tech",
-      "category": "software",
-      "categoryFa": "نرم‌افزار و امنیت",
-      "titleFa": "Google VROOOM: New Vulkan Rust Driver In Development",
-      "titleEn": "Google VROOOM: New Vulkan Rust Driver In Development",
-      "isPersianSource": false,
-      "summaryFa": "گزارش جدید Phoronix دربارهٔ «Google VROOOM: New Vulkan Rust Driver In Development» در بخش نرم‌افزار و امنیت منتشر شد که جنبه‌های فنی و تازه‌ترین جزئیات این رویداد را بررسی می‌کند. برای مطالعهٔ متن کامل، تحلیل‌ها و جزئیات اصلی می‌توانید از طریق لینک مرجع اقدام کنید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: نرم‌افزار و امنیت (نرم‌افزار و امنیت)",
-        "منبع اصلی انتشار: Phoronix"
-      ],
-      "image": "",
-      "sourceId": "phoronix",
-      "sourceName": "Phoronix",
-      "sourceHomepage": "https://www.phoronix.com/",
-      "url": "https://www.phoronix.com/news/Google-VROOOM-Vulkan",
-      "publishedAt": "2026-12-22T13:39:04+00:00",
       "alsoReportedBy": [],
       "featured": false
     },
@@ -1627,50 +1772,6 @@ window.__VALHALLA_TECH_NEWS__ = {
       "featured": false
     },
     {
-      "id": "tech-tech-12b0a5c5",
-      "channel": "tech",
-      "category": "software",
-      "categoryFa": "نرم‌افزار و امنیت",
-      "titleFa": "شفیعیان: مافیای فیلترشکن‌فروشان بسیار قدرتمند است و کسی توان مقابله با آن‌ها ندارد",
-      "titleEn": "",
-      "isPersianSource": true,
-      "summaryFa": "علی‌اصغر شفیعیان، مدیرمسئول «انصاف‌نیوز»، در یک گفت‌وگوی خبری، با انتقاد از تداوم فیلترینگ و عدم تحقق وعده‌های پزشکیان در زمینه رفع محدودیت‌های اینترنتی، به حضور بسیار فعال و قدرتمند مافیای فیلترشکن‌فروشان در ساختار ارتباطات کشور اشاره کرد. مدیرمسئول انصاف‌نیوز، در تحلیل وضعیت فعلی اینترنت، ضمن نارضایتی از عملکرد دستگاه‌های اجرایی، هشدار داد: «تداوم این محدودیت‌ها نه‌تنها حقوق شهروندان را نقض می‌کند، بلکه باعث شکوفایی یک مافیای اقتصادی در حوزه فیلترشکن‌فروشی شده است که احتمالاً با نفوذ در مراکز قدرت حمایت می‌شود.» شفیعیان در ادامه اظهار داشت: «با وجود وعده‌های انتخاباتی رئیس‌جمهور، محدودیت‌های اینترنتی همچنان. این گزارش در حوزهٔ نرم‌افزار و امنیت توسط رسانهٔ معتبر سخت‌افزار مگ منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: نرم‌افزار و امنیت (نرم‌افزار و امنیت)",
-        "منبع اصلی انتشار: سخت‌افزار مگ"
-      ],
-      "image": "https://sakhtafzarmag.com/wp-content/uploads/2026/12/شفسعسان-576x324.png",
-      "sourceId": "sakhtafzarmag",
-      "sourceName": "سخت‌افزار مگ",
-      "sourceHomepage": "https://www.sakhtafzarmag.com/",
-      "url": "https://sakhtafzarmag.com/vpn-sellers-mafia-unstoppable-iran/",
-      "publishedAt": "2026-12-22T12:45:00+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-a-snapdragon-870-powered-smartphone-gets-t-3ab5805a",
-      "channel": "tech",
-      "category": "hardware",
-      "categoryFa": "سخت‌افزار و تراشه",
-      "titleFa": "A Snapdragon 870-Powered Smartphone Gets Transformed Into a Standalone Portable AI Chat Device That Can Run Qwen3.5-0.8B At 25+ tok/s",
-      "titleEn": "A Snapdragon 870-Powered Smartphone Gets Transformed Into a Standalone Portable AI Chat Device That Can Run Qwen3.5-0.8B At 25+ tok/s",
-      "isPersianSource": false,
-      "summaryFa": "گزارش جدید Wccftech دربارهٔ «A Snapdragon 870-Powered Smartphone Gets Transformed Into a Standalone Portable AI Chat Device That Can Run Qwen3.5-0.8B At 25+ tok/s» در بخش سخت‌افزار منتشر شد که جنبه‌های فنی و تازه‌ترین جزئیات این رویداد را بررسی می‌کند. برای مطالعهٔ متن کامل، تحلیل‌ها و جزئیات اصلی می‌توانید از طریق لینک مرجع اقدام کنید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: سخت‌افزار و تراشه (سخت‌افزار)",
-        "منبع اصلی انتشار: Wccftech"
-      ],
-      "image": "https://cdn.wccftech.com/wp-content/uploads/2026/12/A-Snapdragon-870-smartphone-running-Qwen3.5-0.8B-1456x819.jpg",
-      "sourceId": "wccftech",
-      "sourceName": "Wccftech",
-      "sourceHomepage": "https://wccftech.com/",
-      "url": "https://wccftech.com/snapdragon-870-smartphone-standalone-ai-chat-device-qwen35-08b/",
-      "publishedAt": "2026-12-22T12:30:58+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
       "id": "tech-6-best-android-tablets-in-2026-samsung-tcl-3afdd669",
       "channel": "tech",
       "category": "gadgets",
@@ -1689,50 +1790,6 @@ window.__VALHALLA_TECH_NEWS__ = {
       "sourceHomepage": "https://www.wired.com/",
       "url": "https://www.wired.com/story/the-best-android-tablets/",
       "publishedAt": "2026-12-22T12:30:00+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-archetyp-dark-web-marketplace-admin-gets-n-31f71453",
-      "channel": "tech",
-      "category": "software",
-      "categoryFa": "نرم‌افزار و امنیت",
-      "titleFa": "Archetyp dark web marketplace admin gets nine years in prison",
-      "titleEn": "Archetyp dark web marketplace admin gets nine years in prison",
-      "isPersianSource": false,
-      "summaryFa": "گزارش جدید BleepingComputer دربارهٔ «Archetyp dark web marketplace admin gets nine years in prison» در بخش نرم‌افزار و امنیت منتشر شد که جنبه‌های فنی و تازه‌ترین جزئیات این رویداد را بررسی می‌کند. برای مطالعهٔ متن کامل، تحلیل‌ها و جزئیات اصلی می‌توانید از طریق لینک مرجع اقدام کنید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: نرم‌افزار و امنیت (نرم‌افزار و امنیت)",
-        "منبع اصلی انتشار: BleepingComputer"
-      ],
-      "image": "https://www.bleepstatic.com/content/hl-images/2026/11/30/Prison-man.jpg",
-      "sourceId": "bleepingcomputer",
-      "sourceName": "BleepingComputer",
-      "sourceHomepage": "https://www.bleepingcomputer.com/",
-      "url": "https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/",
-      "publishedAt": "2026-12-22T12:17:34+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-jason-schreier-xbox-wishes-the-elder-scrol-eb090274",
-      "channel": "tech",
-      "category": "hardware",
-      "categoryFa": "سخت‌افزار و تراشه",
-      "titleFa": "Jason Schreier: “Xbox Wishes The Elder Scrolls VI: Sentinel Could Make 2028”, Implying That His Sources Point to 2029 at the Earliest",
-      "titleEn": "Jason Schreier: “Xbox Wishes The Elder Scrolls VI: Sentinel Could Make 2028”, Implying That His Sources Point to 2029 at the Earliest",
-      "isPersianSource": false,
-      "summaryFa": "گزارش جدید Wccftech دربارهٔ «Jason Schreier: “Xbox Wishes The Elder Scrolls VI: Sentinel Could Make 2028”, Implying That His Sources Point to 2029 at the Earliest» در بخش سخت‌افزار منتشر شد که جنبه‌های فنی و تازه‌ترین جزئیات این رویداد را بررسی می‌کند. برای مطالعهٔ متن کامل، تحلیل‌ها و جزئیات اصلی می‌توانید از طریق لینک مرجع اقدام کنید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: سخت‌افزار و تراشه (سخت‌افزار)",
-        "منبع اصلی انتشار: Wccftech"
-      ],
-      "image": "https://cdn.wccftech.com/wp-content/uploads/2026/12/TES-VI-Sentinel-1456x819.jpeg",
-      "sourceId": "wccftech",
-      "sourceName": "Wccftech",
-      "sourceHomepage": "https://wccftech.com/",
-      "url": "https://wccftech.com/jason-schreier-the-elder-scrolls-vi-sentinel-2028/",
-      "publishedAt": "2026-12-22T12:15:15+00:00",
       "alsoReportedBy": [],
       "featured": false
     },
@@ -1777,28 +1834,6 @@ window.__VALHALLA_TECH_NEWS__ = {
       "sourceHomepage": "https://peivast.com/",
       "url": "https://peivast.com/p/273541",
       "publishedAt": "2026-12-22T11:14:25+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-tech-701d6907",
-      "channel": "tech",
-      "category": "ai",
-      "categoryFa": "هوش مصنوعی",
-      "titleFa": "ایران در سازمان جهانی هوش مصنوعی با چین و روسیه همکاری می‌کند",
-      "titleEn": "",
-      "isPersianSource": true,
-      "summaryFa": "سازمان جهانی همکاری هوش مصنوعی (WAICO) با برگزاری نخستین اجلاس شورای خود در شهر شانگهای و تصویب مقررات اداری و مالی، رسماً وارد مرحله عملیاتی شد. در این نشست، ایران پیشنهاد کرد که کشورها با ایجاد پیوند میان ظرفیت‌های پژوهشی، انرژی، داده و زیرساخت‌های پردازشی، در توسعه مشترک فناوری و کسب درآمد از آن با یکدیگر مشارکت کنند. این اجلاس که اخیراً با حضور حدود 300 نماینده از کشورهای عضو، وانگ یی (وزیر امور خارجه چین) و حسین افشین (معاون علمی، فناوری و اقتصاد دانش‌بنیان رئیس‌جمهور) برگزار شد، بر تحولات حکمرانی جهانی هوش مصنوعی و اولویت‌های کاری سازمان در سال 2027 تمرکز داشت. حسین افشین در این اجلاس پیشنهاد داد که مشارکت. این گزارش در حوزهٔ هوش مصنوعی توسط رسانهٔ معتبر سخت‌افزار مگ منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: هوش مصنوعی (هوش مصنوعی)",
-        "منبع اصلی انتشار: سخت‌افزار مگ"
-      ],
-      "image": "https://sakhtafzarmag.com/wp-content/uploads/2026/12/6308190-576x324.jpg",
-      "sourceId": "sakhtafzarmag",
-      "sourceName": "سخت‌افزار مگ",
-      "sourceHomepage": "https://www.sakhtafzarmag.com/",
-      "url": "https://sakhtafzarmag.com/waico-aiorganization-iran-partnership-with-china-russia/",
-      "publishedAt": "2026-12-22T10:30:00+00:00",
       "alsoReportedBy": [],
       "featured": false
     },
@@ -1865,50 +1900,6 @@ window.__VALHALLA_TECH_NEWS__ = {
       "sourceHomepage": "https://peivast.com/",
       "url": "https://peivast.com/p/273527",
       "publishedAt": "2026-12-22T09:54:58+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-halo-warcraft-fallout-08616b58",
-      "channel": "tech",
-      "category": "hardware",
-      "categoryFa": "سخت‌افزار و تراشه",
-      "titleFa": "فیلم سینمایی Halo و سریال Warcraft با همکاری سازندگان Fallout در دست ساخت هستند",
-      "titleEn": "",
-      "isPersianSource": true,
-      "summaryFa": "مایکروسافت اعلام کرد که همکاری پیشین خود با اسکای‌دنس (Skydance) را گسترش داده است تا مجموعه‌های Halo و Warcraft را به‌ترتیب در قالب یک فیلم سینمایی لایواکشن و یک سریال تلویزیونی اقتباس کند. همچنین ایکس‌باکس بازیکنان GTA VI را به‌خاطر انتشار اچیومنت رسمی بازی با الفاظ رکیک بن کرده است. مایکروسافت با همکاری اسکای‌دنس، اقتباس سینمایی و تلویزیونی Halo و Warcraft را آغاز می‌کند این خبر را کیلین والترز رئیس بخش جدید XBOX XP اعلام کرد. این بخش 2 ماه پیش به ابتکار آشا شارما مدیرعامل ایکس‌باکس تاسیس شد تا مجموعه بازی‌های متعلق به مایکروسافت را برای حضور در رسانه‌های دیگر توسعه دهد. این گزارش در حوزهٔ سخت‌افزار توسط رسانهٔ معتبر سخت‌افزار مگ منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: سخت‌افزار و تراشه (سخت‌افزار)",
-        "منبع اصلی انتشار: سخت‌افزار مگ"
-      ],
-      "image": "https://sakhtafzarmag.com/wp-content/uploads/2026/12/Halo_Xbox_Skydance_Warcraft-576x324.jpg",
-      "sourceId": "sakhtafzarmag",
-      "sourceName": "سخت‌افزار مگ",
-      "sourceHomepage": "https://www.sakhtafzarmag.com/",
-      "url": "https://sakhtafzarmag.com/halo-warcraft-movie-tv-series-fallout/",
-      "publishedAt": "2026-12-22T09:30:00+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-is-spacex-s-starship-finally-operational-y-d57f7af8",
-      "channel": "tech",
-      "category": "hardware",
-      "categoryFa": "سخت‌افزار و تراشه",
-      "titleFa": "آیا سفینه فضایی اسپیس ایکس در نهایت \"عملیاتی\" است؟ بله با چند نکته.",
-      "titleEn": "Is SpaceX's Starship finally \"operational\"? Yes, with a few caveats.",
-      "isPersianSource": false,
-      "summaryFa": "مهندس مسئول عملیات پرتاب اسپیس ایکس در جریان پخش مستقیم آخرین پرواز موشک بزرگ استارشیپ در روز دوشنبه از سوی این شرکت حرف جالبی زد. کیکو دونچف، معاون پرتاب اسپیس ایکس، در مصاحبه ای از پیش ضبط شده در مجتمع پرتاب 39A، تأسیسات ساحلی که اسپیس ایکس از ناسا در مرکز فضایی کندی، فلوریدا اجاره کرده است، شرکت کرد. پشت سر او، یک تقویت کننده فوق سنگین از جنس استنلس استیل در بلوک های ابتدایی قرار داشت که در آستانه اولین پرواز برنامه Starship از سواحل فضایی فلوریدا در اوایل سال آینده آزمایش می شد. مرحله فوقانی استارشیپ موشک از مسیر خود به فلوریدا خواهد رسید. این گزارش در حوزهٔ سخت‌افزار توسط رسانهٔ معتبر Ars Technica منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: سخت‌افزار و تراشه (سخت‌افزار)",
-        "منبع اصلی انتشار: Ars Technica"
-      ],
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2311127293-1152x648.jpg",
-      "sourceId": "ars-technica",
-      "sourceName": "Ars Technica",
-      "sourceHomepage": "https://arstechnica.com/",
-      "url": "https://arstechnica.com/space/2026/12/is-spacexs-starship-finally-operational-yes-with-a-few-caveats/",
-      "publishedAt": "2026-12-22T03:49:39+00:00",
       "alsoReportedBy": [],
       "featured": false
     },
