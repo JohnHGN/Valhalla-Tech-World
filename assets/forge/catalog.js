@@ -1,6 +1,6 @@
 window.__VALHALLA_FORGE_PRICES__ = {
-  "updatedAt": "2026-12-24T15:20:45.542472+00:00",
-  "usdToToman": 291770,
+  "updatedAt": "2026-12-24T21:01:20.205484+00:00",
+  "usdToToman": 291776,
   "totalItems": 197,
   "liveAverageItems": 120,
   "fxEstimateItems": 77,
@@ -10,9 +10,9 @@ window.__VALHALLA_FORGE_PRICES__ = {
       "id": "cpu_7600x",
       "query": "Ryzen 5 7600X",
       "usdPrice": 199,
-      "price": 46.9,
-      "minPrice": 46.9,
-      "maxPrice": 46.9,
+      "price": 46.0,
+      "minPrice": 46.0,
+      "maxPrice": 46.0,
       "sampleCount": 1,
       "sourceMode": "live_avg",
       "storesPreview": [
@@ -29,11 +29,11 @@ window.__VALHALLA_FORGE_PRICES__ = {
       "sampleCount": 65,
       "sourceMode": "live_avg",
       "storesPreview": [
-        "رهاورد تک",
+        "کامپیوتر پارسیان",
         "اوج رایانه",
+        "توس آراکس",
         "آپانا آی تی",
         "پی سی ماد",
-        "توس آراکس",
         "گلکسی پیکسل"
       ]
     },
@@ -111,20 +111,20 @@ window.__VALHALLA_FORGE_PRICES__ = {
       "storesPreview": [
         "آیرا شاپ",
         "ماهسوتک",
-        "معدن کامپیوتر",
-        "فیض کامپیوتر",
-        "باب دل",
-        "لپ مال"
+        "لپ مال",
+        "فناوری ومینو",
+        "سامان پیسی",
+        "باب دل"
       ]
     },
     "mobo_x870e_rog": {
       "id": "mobo_x870e_rog",
       "query": "ROG STRIX X870E-E",
       "usdPrice": 449,
-      "price": 144.3,
+      "price": 144.6,
       "minPrice": 139.0,
       "maxPrice": 163.3,
-      "sampleCount": 19,
+      "sampleCount": 20,
       "sourceMode": "live_avg",
       "storesPreview": [
         "توس آراکس",
@@ -370,12 +370,12 @@ window.__VALHALLA_FORGE_PRICES__ = {
       "sampleCount": 38,
       "sourceMode": "live_avg",
       "storesPreview": [
-        "ویونا آی تی",
+        "گلکسی پیکسل",
         "سامانه پرداز",
         "کامپیوتر پارسیان",
         "ماهسوتک",
         "سحر رایانه",
-        "ترسیم گران"
+        "ویونا آی تی"
       ]
     },
     "ssd_2tb": {
@@ -411,7 +411,7 @@ window.__VALHALLA_FORGE_PRICES__ = {
         "ویکو گیم",
         "ماهسوتک",
         "نوترونیک",
-        "کالا آمد"
+        "گلکسی پیکسل"
       ]
     },
     "cool_air_cm": {
@@ -551,18 +551,16 @@ window.__VALHALLA_FORGE_PRICES__ = {
       "id": "psu_1200",
       "query": "ROG Thor 1200W",
       "usdPrice": 349,
-      "price": 110.7,
-      "minPrice": 103.0,
-      "maxPrice": 125.8,
-      "sampleCount": 18,
+      "price": 139.7,
+      "minPrice": 139.0,
+      "maxPrice": 140.0,
+      "sampleCount": 4,
       "sourceMode": "live_avg",
       "storesPreview": [
-        "توس آراکس",
-        "گلکسی پیکسل",
-        "آیرا شاپ",
-        "فناوری ومینو",
-        "گیک ها",
-        "حراج کامپیوتر"
+        "رهام پی سی کامپیوتر",
+        "آینده آی تی",
+        "لاجی لند",
+        "سله شاپ"
       ]
     },
     "case_hyperion": {
@@ -733,9 +731,9 @@ window.__VALHALLA_FORGE_PRICES__ = {
       "id": "mon_msi_oled",
       "query": "MSI MPG 321URX",
       "usdPrice": 949,
-      "price": 343.3,
-      "minPrice": 322.7,
-      "maxPrice": 370.8,
+      "price": 343.4,
+      "minPrice": 322.8,
+      "maxPrice": 370.9,
       "sampleCount": 0,
       "sourceMode": "fx_est",
       "storesPreview": []
@@ -2256,9 +2254,9 @@ window.__VALHALLA_FORGE_PRICES__ = {
       "id": "mon_sam_g9_49",
       "query": "Samsung Odyssey OLED G9",
       "usdPrice": 1250,
-      "price": 452.2,
-      "minPrice": 425.1,
-      "maxPrice": 488.4,
+      "price": 452.3,
+      "minPrice": 425.2,
+      "maxPrice": 488.5,
       "sampleCount": 0,
       "sourceMode": "fx_est",
       "storesPreview": []
