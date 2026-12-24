@@ -1,8 +1,21 @@
 window.__VALHALLA_AVAMOVIE__ = {
   "source": "https://avamovie.shop/",
-  "updatedAt": "2026-12-24T19:44:36.335599+00:00",
+  "updatedAt": "2026-12-24T23:51:06.904926+00:00",
   "total": 8,
   "slides": [
+    {
+      "title": "Runner",
+      "year": "",
+      "imdb": "6.2",
+      "genres": [
+        "اکشن",
+        "کمدی",
+        "هیجان انگیز"
+      ],
+      "image": "https://avamovie.shop/wp-content/uploads/2026/12/71FfOJaPZV3TKemtgm8A38DMUJf-1024x576.webp",
+      "fallback": "assets/avamovie/slide-thriller.jpg",
+      "link": "https://avamovie.shop/runner-2026/"
+    },
     {
       "title": "12 12 12",
       "year": "",
@@ -13,7 +26,7 @@ window.__VALHALLA_AVAMOVIE__ = {
         "درام"
       ],
       "image": "https://avamovie.shop/wp-content/uploads/2026/11/12.12.12.AvaMovie-1024x575.jpg",
-      "fallback": "assets/avamovie/slide-thriller.jpg",
+      "fallback": "assets/avamovie/slide-action.jpg",
       "link": "https://avamovie.shop/series/12-12-12/"
     },
     {
@@ -26,7 +39,7 @@ window.__VALHALLA_AVAMOVIE__ = {
         "رازآلود"
       ],
       "image": "https://avamovie.shop/wp-content/uploads/2026/10/Nocturne.AvaMovie-1024x576.jpg",
-      "fallback": "assets/avamovie/slide-action.jpg",
+      "fallback": "assets/avamovie/slide-scifi.jpg",
       "link": "https://avamovie.shop/series/nocturne/"
     },
     {
@@ -39,7 +52,7 @@ window.__VALHALLA_AVAMOVIE__ = {
         "رازآلود"
       ],
       "image": "https://avamovie.shop/wp-content/uploads/2026/10/Dexter.Resurrection.AvaMovie-1024x576.jpg",
-      "fallback": "assets/avamovie/slide-scifi.jpg",
+      "fallback": "assets/avamovie/slide-epic.jpg",
       "link": "https://avamovie.shop/series/dexter-resurrection/"
     },
     {
@@ -52,7 +65,7 @@ window.__VALHALLA_AVAMOVIE__ = {
         "کمدی"
       ],
       "image": "https://avamovie.shop/wp-content/uploads/2026/12/ce39a57613935d7f24eb56f2c7b5c4e3-1024x576.jpg",
-      "fallback": "assets/avamovie/slide-epic.jpg",
+      "fallback": "assets/avamovie/slide-drama.jpg",
       "link": "https://avamovie.shop/the-further-mis-adventures-of-cliff-booth-2026/"
     },
     {
@@ -65,7 +78,7 @@ window.__VALHALLA_AVAMOVIE__ = {
         "ماجراجویی"
       ],
       "image": "https://avamovie.shop/wp-content/uploads/2026/08/Spider-Man.Brand_.New_.Day_.2026.AvaMovie-1024x576.jpg",
-      "fallback": "assets/avamovie/slide-drama.jpg",
+      "fallback": "assets/avamovie/slide-thriller.jpg",
       "link": "https://avamovie.shop/spider-man-brand-new-day-2026/"
     },
     {
@@ -78,7 +91,7 @@ window.__VALHALLA_AVAMOVIE__ = {
         "کمدی"
       ],
       "image": "https://avamovie.shop/wp-content/uploads/2026/12/Only.Murders.in_.the_.Building.AvaMovie-1024x576.jpg",
-      "fallback": "assets/avamovie/slide-thriller.jpg",
+      "fallback": "assets/avamovie/slide-action.jpg",
       "link": "https://avamovie.shop/series/only-murders-in-the-building/"
     },
     {
@@ -90,21 +103,8 @@ window.__VALHALLA_AVAMOVIE__ = {
         "فانتزی"
       ],
       "image": "https://avamovie.shop/wp-content/uploads/2025/03/Anne.Rices_.Mayfair.Witches.AvaMovie-1024x576.jpg",
-      "fallback": "assets/avamovie/slide-action.jpg",
-      "link": "https://avamovie.shop/series/anne-rices-mayfair-witches/"
-    },
-    {
-      "title": "The Cat in the Hat",
-      "year": "",
-      "imdb": "6.5",
-      "genres": [
-        "انیمیشن",
-        "کمدی",
-        "ماجراجویی"
-      ],
-      "image": "https://avamovie.shop/wp-content/uploads/2026/12/1f29e4dc9de7e6b8752f7606de865f4d-1024x576.jpg",
       "fallback": "assets/avamovie/slide-scifi.jpg",
-      "link": "https://avamovie.shop/the-cat-in-the-hat-2026/"
+      "link": "https://avamovie.shop/series/anne-rices-mayfair-witches/"
     }
   ]
 };
