@@ -65,7 +65,7 @@
     <link rel="icon" href="assets/brand/favicon-light-512.png?v=20261129" type="image/png" media="(prefers-color-scheme: light)" />
     <link rel="apple-touch-icon" href="assets/brand/favicon-dark-512.png?v=20261129" />
     <link rel="preload" as="image" href="assets/valhalla-hero-bg.webp" fetchpriority="high" media="(max-width: 1023px)" />
-    <link rel="preload" as="video" href="assets/valhalla-home-hero.mp4" type="video/mp4" />
+    <link rel="preload" as="video" href="assets/valhalla-home-hero.mp4" type="video/mp4" media="(min-width: 768px)" />
     <script src="theme.js?v=20261209-thm-v27"></script>
     <link rel="stylesheet" href="styles.css?v=20261224-mobilenav-v2" />
     <link rel="stylesheet" href="news.css?v=20261223-news-v2" />
@@ -432,7 +432,7 @@
             muted
             loop
             playsinline
-            preload="metadata"
+            preload="none"
             poster="assets/valhalla-hero-bg.webp"
             fetchpriority="high"
             decoding="sync"
@@ -441,7 +441,7 @@
             width="1920"
             height="1080"
           >
-            <source src="assets/valhalla-home-hero.mp4" type="video/mp4" />
+            <source data-src="assets/valhalla-home-hero.mp4" type="video/mp4" />
           </video>
           <div class="hero-video-scrim" aria-hidden="true"></div>
           <div class="hero-hud-corners" aria-hidden="true">
@@ -2704,18 +2704,19 @@
           heroVideo.preload = 'metadata';
           if (heroSource && !heroSource.hasAttribute('src')) heroSource.src = heroSource.dataset.src;
           heroVideo.load();
+          heroVideo.play().catch(() => {});
         };
         const unloadVideo = () => {
           heroVideo.pause();
           heroVideo.preload = 'none';
           if (heroSource?.hasAttribute('src')) heroSource.removeAttribute('src');
+          heroVideo.removeAttribute('autoplay');
           heroVideo.load();
           played = false;
         };
         const enableDesktopVideo = () => {
           if (mobileQuery.matches || played) return;
-          prepareDesktopVideo();
-          heroVideo.load();
+          if (!heroSource?.hasAttribute('src')) prepareDesktopVideo();
           heroVideo.play().catch(() => {});
           played = true;
           cleanup();
