@@ -698,13 +698,83 @@ def make_article_id(channel_id: str, canonical_url: str, title_en: str) -> str:
     return f"{channel_id}-{slug}-{digest}"
 
 
+def _parse_iso_ts(value: str) -> float:
+    if not value:
+        return 0.0
+    try:
+        dt = datetime.fromisoformat(value.replace("Z", "+00:00"))
+        if dt.tzinfo is None:
+            dt = dt.replace(tzinfo=timezone.utc)
+        return dt.timestamp()
+    except Exception:
+        return 0.0
+
+
+def merge_articles_no_loss(
+    existing: list[dict[str, Any]],
+    incoming: list[dict[str, Any]],
+) -> list[dict[str, Any]]:
+    """Merge existing and incoming articles without deleting older items."""
+    by_key: dict[str, dict[str, Any]] = {}
+    url_to_key: dict[str, str] = {}
+
+    def _upsert(art: dict[str, Any], prefer_incoming: bool) -> None:
+        if not isinstance(art, dict):
+            return
+        aid = str(art.get("id") or "").strip()
+        curl = canonicalize_url(str(art.get("url") or ""))
+        if not aid and not curl:
+            return
+        existing_key = aid if aid in by_key else (url_to_key.get(curl) if curl else None)
+        if existing_key is None:
+            key = aid or curl
+            by_key[key] = dict(art)
+            if curl:
+                url_to_key[curl] = key
+            return
+
+        prev = by_key[existing_key]
+        if prefer_incoming:
+            merged = dict(prev)
+            merged.update(art)
+            if not art.get("image") and prev.get("image"):
+                merged["image"] = prev["image"]
+            if not art.get("summaryFa") and prev.get("summaryFa"):
+                merged["summaryFa"] = prev["summaryFa"]
+            if not art.get("titleFa") and prev.get("titleFa"):
+                merged["titleFa"] = prev["titleFa"]
+            prev_also = prev.get("alsoReportedBy") or []
+            new_also = art.get("alsoReportedBy") or []
+            if prev_also or new_also:
+                seen_src: list[str] = []
+                for name in [*new_also, *prev_also]:
+                    if name and name not in seen_src and name != merged.get("sourceName"):
+                        seen_src.append(name)
+                merged["alsoReportedBy"] = seen_src
+            by_key[existing_key] = merged
+        else:
+            if not prev.get("image") and art.get("image"):
+                prev["image"] = art["image"]
+        if curl:
+            url_to_key[curl] = existing_key
+
+    for art in existing or []:
+        _upsert(art, prefer_incoming=False)
+    for art in incoming or []:
+        _upsert(art, prefer_incoming=True)
+
+    merged_list = list(by_key.values())
+    merged_list.sort(key=lambda a: _parse_iso_ts(str(a.get("publishedAt") or "")), reverse=True)
+    return merged_list
+
+
 def sync_channel(
     channel_cfg: dict[str, Any],
     cache: dict[str, str],
     seen_index: dict[str, Any],
     now_utc: datetime,
     skip_og_scrape: bool = False,
-) -> dict[str, Any]:
+) -> tuple[dict[str, Any], dict[str, Any]]:
     channel_id = channel_cfg["id"]
     max_age_days = int(channel_cfg.get("maxAgeDays", 10))
     window_hours = int(channel_cfg.get("dedupeWindowHours", 48))
@@ -765,15 +835,39 @@ def sync_channel(
 
     ok_sources = sum(1 for r in source_reports if r["status"] == "ok")
 
-    # Preserve existing non-expired archive if network failed for all sources
+    # Preserve existing live feed and full permanent archive
     out_json = NEWS_DIR / f"{channel_id}-news.json"
-    if not raw_items and out_json.exists():
-        existing = load_json_file(out_json, {})
-        if existing.get("articles"):
-            existing["sourceReports"] = source_reports
-            existing["lastAttemptAt"] = now_utc.isoformat()
-            existing["syncWarning"] = "همگام‌سازی زنده موقتاً با خطای شبکه مواجه شد؛ آرشیو معتبر اخیر حفظ شده است."
-            return existing
+    archive_json = NEWS_DIR / f"{channel_id}-archive.json"
+    existing_live = load_json_file(out_json, {})
+    existing_archive = load_json_file(archive_json, {})
+    existing_live_articles = existing_live.get("articles") or []
+    existing_archive_articles = existing_archive.get("articles") or []
+
+    if not raw_items and (existing_live_articles or existing_archive_articles):
+        preserved_archive = merge_articles_no_loss(existing_archive_articles, existing_live_articles)
+        if existing_live:
+            existing_live["sourceReports"] = source_reports
+            existing_live["lastAttemptAt"] = now_utc.isoformat()
+            existing_live["syncWarning"] = "همگام‌سازی زنده موقتاً با خطای شبکه مواجه شد؛ آرشیو معتبر اخیر حفظ شده است."
+            existing_live.setdefault("stats", {})["archiveTotal"] = len(preserved_archive)
+        archive_payload = {
+            "channel": channel_id,
+            "titleFa": channel_cfg["titleFa"],
+            "titleEn": channel_cfg["titleEn"],
+            "subtitleFa": channel_cfg["subtitleFa"],
+            "updatedAt": (existing_live.get("updatedAt") or now_utc.isoformat()),
+            "isArchive": True,
+            "categories": channel_cfg["categories"],
+            "stats": {
+                "published": len(preserved_archive),
+                "archiveTotal": len(preserved_archive),
+                "sourcesOk": ok_sources,
+                "sourcesTotal": len(enabled_sources),
+            },
+            "sourceReports": source_reports,
+            "articles": preserved_archive,
+        }
+        return existing_live or archive_payload, archive_payload
 
     deduped, removed_dups = deduplicate_articles(raw_items, window_hours, max_articles, max_per_source=max_per_source)
 
@@ -836,20 +930,62 @@ def sync_channel(
             "featured": idx < 3,
         })
 
-    # Track published counts per source alongside raw fetched counts
-    pub_counts: dict[str, int] = {}
-    for a in final_articles:
-        pub_counts[a["sourceId"]] = pub_counts.get(a["sourceId"], 0) + 1
-    for rep in source_reports:
-        rep["publishedCount"] = pub_counts.get(rep["id"], 0)
+    # Merge with prior live articles so temporary source failures never drop recent items
+    live_articles = merge_articles_no_loss(existing_live_articles, final_articles)[:max_articles]
+    for idx, art in enumerate(live_articles):
+        art["featured"] = idx < 3
 
-    # Prune seen index entries older than 30 days
+    # Build permanent non-destructive archive (zero deletions, no maxAgeDays/maxArticles cap)
+    archive_articles = merge_articles_no_loss(
+        merge_articles_no_loss(existing_archive_articles, existing_live_articles),
+        final_articles,
+    )
+    for idx, art in enumerate(archive_articles):
+        art["featured"] = idx < 3
+
+    # Track published counts per source alongside raw fetched counts
+    live_pub_counts: dict[str, int] = {}
+    for a in live_articles:
+        live_pub_counts[a["sourceId"]] = live_pub_counts.get(a["sourceId"], 0) + 1
+    archive_pub_counts: dict[str, int] = {}
+    for a in archive_articles:
+        archive_pub_counts[a["sourceId"]] = archive_pub_counts.get(a["sourceId"], 0) + 1
+
+    live_reports = []
+    archive_reports = []
+    seen_report_ids: set[str] = set()
+    for rep in source_reports:
+        rid = rep["id"]
+        seen_report_ids.add(rid)
+        live_rep = dict(rep)
+        live_rep["publishedCount"] = live_pub_counts.get(rid, 0)
+        live_reports.append(live_rep)
+        arch_rep = dict(rep)
+        arch_rep["publishedCount"] = archive_pub_counts.get(rid, 0)
+        archive_reports.append(arch_rep)
+
+    # Ensure retired/historical sources that still have archived articles appear in archive filters
+    for a in archive_articles:
+        sid = a.get("sourceId")
+        if sid and sid not in seen_report_ids:
+            seen_report_ids.add(sid)
+            archive_reports.append({
+                "id": sid,
+                "name": a.get("sourceName") or sid,
+                "homepage": a.get("sourceHomepage") or "",
+                "status": "ok",
+                "count": 0,
+                "publishedCount": archive_pub_counts.get(sid, 0),
+                "noteFa": "موجود در آرشیو",
+            })
+
+    # Prune seen index entries older than 30 days (archive itself stays permanent)
     cutoff_30 = (now_utc - timedelta(days=30)).isoformat()
     seen_index[channel_id] = {
         k: v for k, v in channel_seen.items() if (v.get("publishedAt") or "") >= cutoff_30
     }
 
-    return {
+    live_payload = {
         "channel": channel_id,
         "titleFa": channel_cfg["titleFa"],
         "titleEn": channel_cfg["titleEn"],
@@ -860,22 +996,51 @@ def sync_channel(
         "stats": {
             "totalFetched": len(raw_items),
             "duplicatesRemoved": removed_dups,
-            "published": len(final_articles),
+            "published": len(live_articles),
+            "archiveTotal": len(archive_articles),
             "sourcesOk": ok_sources,
             "sourcesTotal": len(enabled_sources),
         },
-        "sourceReports": source_reports,
-        "articles": final_articles,
+        "sourceReports": live_reports,
+        "articles": live_articles,
     }
+    archive_payload = {
+        "channel": channel_id,
+        "titleFa": channel_cfg["titleFa"],
+        "titleEn": channel_cfg["titleEn"],
+        "subtitleFa": channel_cfg["subtitleFa"],
+        "updatedAt": now_utc.isoformat(),
+        "isArchive": True,
+        "categories": channel_cfg["categories"],
+        "stats": {
+            "totalFetched": len(raw_items),
+            "duplicatesRemoved": removed_dups,
+            "published": len(archive_articles),
+            "archiveTotal": len(archive_articles),
+            "sourcesOk": ok_sources,
+            "sourcesTotal": len(enabled_sources),
+        },
+        "sourceReports": archive_reports,
+        "articles": archive_articles,
+    }
+    return live_payload, archive_payload
 
 
-def write_channel_outputs(channel_id: str, payload: dict[str, Any]) -> None:
+def write_channel_outputs(
+    channel_id: str,
+    payload: dict[str, Any],
+    archive_payload: dict[str, Any] | None = None,
+) -> None:
     json_path = NEWS_DIR / f"{channel_id}-news.json"
     js_path = NEWS_DIR / f"{channel_id}-news.js"
+    archive_path = NEWS_DIR / f"{channel_id}-archive.json"
     global_var = "__VALHALLA_TECH_NEWS__" if channel_id == "tech" else "__VALHALLA_GAMING_NEWS__"
     serialized = json.dumps(payload, ensure_ascii=False, indent=2)
     json_path.write_text(serialized + "\n", encoding="utf-8")
     js_path.write_text(f"window.{global_var} = {serialized};\n", encoding="utf-8")
+    if archive_payload is not None:
+        compact = json.dumps(archive_payload, ensure_ascii=False, separators=(",", ":"))
+        archive_path.write_text(compact + "\n", encoding="utf-8")
 
 
 def main() -> None:
@@ -898,18 +1063,19 @@ def main() -> None:
     for cid in target_ids:
         if cid not in channels:
             continue
-        payload = sync_channel(
+        payload, archive_payload = sync_channel(
             channels[cid],
             cache=cache,
             seen_index=seen_index,
             now_utc=now_utc,
             skip_og_scrape=args.skip_og,
         )
-        write_channel_outputs(cid, payload)
+        write_channel_outputs(cid, payload, archive_payload)
         st = payload["stats"]
         print(
             f"[{cid}] synced {st['sourcesOk']}/{st['sourcesTotal']} sources | "
-            f"fetched={st['totalFetched']} | deduped=-{st['duplicatesRemoved']} | published={st['published']}"
+            f"fetched={st['totalFetched']} | deduped=-{st['duplicatesRemoved']} | "
+            f"live={st['published']} | archive={st.get('archiveTotal', st['published'])}"
         )
 
     # Cap translation cache neatly at ~600 latest entries
