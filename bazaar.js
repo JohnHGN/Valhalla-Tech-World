@@ -1502,9 +1502,9 @@
         .catch(() => {});
     };
 
-    if (isStandalone || !window.__VALHALLA_BAZAAR__) {
+    if (isStandalone || (!window.__VALHALLA_BAZAAR__ && !window.__VALHALLA_BAZAAR_LAZY_LOADED__)) {
       refreshCatalog();
-    } else if ("IntersectionObserver" in window) {
+    } else if (!window.__VALHALLA_BAZAAR_LAZY_LOADED__ && "IntersectionObserver" in window) {
       let syncedOnce = false;
       const io = new IntersectionObserver(
         (entries) => {
@@ -1520,7 +1520,94 @@
     }
   }
 
+  let bazaarLoadPromise = null;
+  function ensureValhallaBazaar() {
+    if (window.__VALHALLA_BAZAAR__ && Array.isArray(window.__VALHALLA_BAZAAR__.products)) {
+      return Promise.resolve(window.__VALHALLA_BAZAAR__);
+    }
+    if (!bazaarLoadPromise) {
+      const hourBucket = Math.floor(Date.now() / 3600000);
+      bazaarLoadPromise = fetch(`assets/bazaar/catalog.json?v=${hourBucket}`, { cache: "default" })
+        .then((res) => (res.ok ? res.json() : null))
+        .then((fresh) => {
+          if (fresh && Array.isArray(fresh.products)) {
+            window.__VALHALLA_BAZAAR__ = fresh;
+            window.__VALHALLA_BAZAAR_LAZY_LOADED__ = true;
+            window.dispatchEvent(new CustomEvent("valhalla:bazaar-ready"));
+            return fresh;
+          }
+          bazaarLoadPromise = null;
+          return null;
+        })
+        .catch(() => {
+          bazaarLoadPromise = null;
+          return null;
+        });
+    }
+    return bazaarLoadPromise;
+  }
+  window.__ensureValhallaBazaar = ensureValhallaBazaar;
+
   document.addEventListener("DOMContentLoaded", () => {
-    document.querySelectorAll("[data-bazaar-home], [data-bazaar-page]").forEach(initBazaarMount);
+    document.querySelectorAll("[data-bazaar-page]").forEach(initBazaarMount);
+
+    const homeMounts = Array.from(document.querySelectorAll("[data-bazaar-home]"));
+    if (!homeMounts.length) return;
+
+    const mountAllHome = () => {
+      ensureValhallaBazaar().then((loaded) => {
+        if (!loaded) return;
+        homeMounts.forEach((el) => {
+          if (el.dataset.bazaarMounted === "1") return;
+          el.dataset.bazaarMounted = "1";
+          initBazaarMount(el);
+        });
+      });
+    };
+
+    if (window.__VALHALLA_BAZAAR__) {
+      homeMounts.forEach((el) => {
+        el.dataset.bazaarMounted = "1";
+        initBazaarMount(el);
+      });
+      return;
+    }
+
+    if (window.location.hash === "#bazaar" || !("IntersectionObserver" in window)) {
+      mountAllHome();
+      return;
+    }
+
+    // Load well before user scrolls to #bazaar so cards are ready with zero blank frame
+    let triggered = false;
+    const triggerOnce = () => {
+      if (triggered) return;
+      triggered = true;
+      mountAllHome();
+    };
+
+    const io = new IntersectionObserver(
+      (entries) => {
+        if (entries.some((e) => e.isIntersecting)) {
+          io.disconnect();
+          triggerOnce();
+        }
+      },
+      { rootMargin: "800px 0px" }
+    );
+    homeMounts.forEach((el) => io.observe(el));
+
+    document.addEventListener("click", (e) => {
+      if (e.target.closest('a[href="#bazaar"], [data-dock-target="bazaar"]')) {
+        triggerOnce();
+      }
+    }, { passive: true });
+    window.addEventListener("valhalla:bazaar-ready", () => {
+      homeMounts.forEach((el) => {
+        if (el.dataset.bazaarMounted === "1") return;
+        el.dataset.bazaarMounted = "1";
+        initBazaarMount(el);
+      });
+    });
   });
 })();

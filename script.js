@@ -611,6 +611,14 @@ function toggleQuickSearch(forceOpen) {
   if (next) {
     input?.focus();
     renderSearchResults(input?.value || "");
+    if (!window.__VALHALLA_BAZAAR__ && typeof window.__ensureValhallaBazaar === "function") {
+      window.__ensureValhallaBazaar().then((loaded) => {
+        if (loaded) {
+          buildSearchIndex();
+          if (!panel.hidden) renderSearchResults(input?.value || "");
+        }
+      });
+    }
   } else {
     activeSearchIdx = -1;
   }
