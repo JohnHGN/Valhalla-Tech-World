@@ -71,24 +71,166 @@
     return null;
   }
 
-  async function fetchFreshChannelData(channel, force = false, signal) {
-    const workerUrl = `https://valhalla-news-api.valhalla-hq.workers.dev/news-live?channel=${channel}${force ? "&force=1" : ""}&_t=${Date.now()}`;
+  function normalizeArticleUrl(raw) {
+    if (!raw) return "";
     try {
-      const res = await fetch(workerUrl, { cache: "no-store", signal });
-      if (res.ok) {
-        const data = await res.json();
-        if (data && Array.isArray(data.articles) && data.articles.length) {
-          return data;
-        }
-      }
-    } catch (err) {
-      if (err.name === "AbortError") throw err;
-      // Fall through to local JSON
+      const u = new URL(String(raw).trim());
+      const host = u.hostname.toLowerCase().replace(/^www\./, "");
+      const drop = new Set(["ref", "source", "fbclid", "gclid", "mc_cid", "mc_eid", "taid", "ocid", "cmpid", "guccounter", "guce_referrer"]);
+      const params = [];
+      u.searchParams.forEach((v, k) => {
+        const kl = k.toLowerCase();
+        if (!kl.startsWith("utm_") && !drop.has(kl)) params.push([k, v]);
+      });
+      const qs = new URLSearchParams(params).toString();
+      const path = (u.pathname.replace(/\/+$/, "") || "/");
+      return `https://${host}${path}${qs ? "?" + qs : ""}`;
+    } catch {
+      return String(raw).trim().toLowerCase();
     }
-    const url = `assets/news/${channel}-news.json?t=${Date.now()}`;
-    const res = await fetch(url, { cache: "no-store", signal });
-    if (!res.ok) throw new Error(`HTTP ${res.status}`);
-    return await res.json();
+  }
+
+  function mergeChannelPayloads(base, incoming) {
+    if (!base && !incoming) return null;
+    if (!base) return incoming;
+    if (!incoming) return base;
+
+    const byKey = new Map();
+    const urlToKey = new Map();
+
+    const upsert = (art, preferIncoming) => {
+      if (!art || typeof art !== "object") return;
+      const aid = String(art.id || "").trim();
+      const normUrl = normalizeArticleUrl(art.url);
+      if (!aid && !normUrl) return;
+      const existingKey = byKey.has(aid) ? aid : (normUrl && urlToKey.has(normUrl) ? urlToKey.get(normUrl) : null);
+      if (!existingKey) {
+        const key = aid || normUrl;
+        byKey.set(key, { ...art });
+        if (normUrl) urlToKey.set(normUrl, key);
+        return;
+      }
+      const prev = byKey.get(existingKey);
+      if (preferIncoming) {
+        const merged = { ...prev, ...art };
+        if (!art.image && prev.image) merged.image = prev.image;
+        if (!art.summaryFa && prev.summaryFa) merged.summaryFa = prev.summaryFa;
+        if (!art.titleFa && prev.titleFa) merged.titleFa = prev.titleFa;
+        const also = [...new Set([...(art.alsoReportedBy || []), ...(prev.alsoReportedBy || [])])].filter(
+          (n) => n && n !== merged.sourceName
+        );
+        if (also.length) merged.alsoReportedBy = also;
+        byKey.set(existingKey, merged);
+      } else if (!prev.image && art.image) {
+        prev.image = art.image;
+      }
+      if (normUrl) urlToKey.set(normUrl, existingKey);
+    };
+
+    (base.articles || []).forEach((a) => upsert(a, false));
+    (incoming.articles || []).forEach((a) => upsert(a, true));
+
+    const articles = Array.from(byKey.values()).sort((a, b) => {
+      const ta = Date.parse(a.publishedAt || "") || 0;
+      const tb = Date.parse(b.publishedAt || "") || 0;
+      return tb - ta;
+    });
+
+    const pubCounts = {};
+    articles.forEach((a) => {
+      if (a.sourceId) pubCounts[a.sourceId] = (pubCounts[a.sourceId] || 0) + 1;
+    });
+
+    const reportMap = new Map();
+    [...(base.sourceReports || []), ...(incoming.sourceReports || [])].forEach((rep) => {
+      if (!rep || !rep.id) return;
+      reportMap.set(rep.id, { ...(reportMap.get(rep.id) || {}), ...rep });
+    });
+    articles.forEach((a) => {
+      if (a.sourceId && !reportMap.has(a.sourceId)) {
+        reportMap.set(a.sourceId, {
+          id: a.sourceId,
+          name: a.sourceName || a.sourceId,
+          homepage: a.sourceHomepage || "",
+          status: "ok",
+          count: 0,
+          noteFa: "موجود در آرشیو",
+        });
+      }
+    });
+    const sourceReports = Array.from(reportMap.values()).map((rep) => ({
+      ...rep,
+      publishedCount: pubCounts[rep.id] || 0,
+    }));
+
+    const baseTs = Date.parse(base.updatedAt || "") || 0;
+    const incTs = Date.parse(incoming.updatedAt || "") || 0;
+    const updatedAt = incTs >= baseTs ? (incoming.updatedAt || base.updatedAt) : (base.updatedAt || incoming.updatedAt);
+
+    return {
+      ...base,
+      ...incoming,
+      updatedAt,
+      categories: Array.isArray(incoming.categories) && incoming.categories.length ? incoming.categories : base.categories,
+      stats: {
+        ...(base.stats || {}),
+        ...(incoming.stats || {}),
+        published: articles.length,
+        archiveTotal: Math.max(articles.length, Number(base.stats?.archiveTotal || 0), Number(incoming.stats?.archiveTotal || 0)),
+      },
+      sourceReports,
+      articles,
+    };
+  }
+
+  async function fetchFreshChannelData(channel, force = false, signal, options = {}) {
+    const { includeArchive = false, baseData = null } = options;
+    const ts = Date.now();
+    const fetchJson = async (url) => {
+      const res = await fetch(url, { cache: "no-store", signal });
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      const json = await res.json();
+      if (!json || !Array.isArray(json.articles) || !json.articles.length) {
+        throw new Error("Empty feed");
+      }
+      return json;
+    };
+
+    const workerUrl = `https://valhalla-news-api.valhalla-hq.workers.dev/news-live?channel=${channel}${force ? "&force=1" : ""}&_t=${ts}`;
+    const liveJsonUrl = `assets/news/${channel}-news.json?t=${ts}`;
+    const archiveUrl = `assets/news/${channel}-archive.json?t=${ts}`;
+
+    const jobs = [
+      includeArchive ? fetchJson(archiveUrl) : Promise.reject(new Error("skip")),
+      fetchJson(liveJsonUrl),
+      fetchJson(workerUrl),
+    ];
+
+    const [archiveRes, liveRes, workerRes] = await Promise.allSettled(jobs);
+    if (
+      (archiveRes.status === "rejected" && archiveRes.reason?.name === "AbortError") ||
+      (liveRes.status === "rejected" && liveRes.reason?.name === "AbortError") ||
+      (workerRes.status === "rejected" && workerRes.reason?.name === "AbortError")
+    ) {
+      const abortErr = new Error("Aborted");
+      abortErr.name = "AbortError";
+      throw abortErr;
+    }
+
+    let merged = baseData || null;
+    let gotAny = false;
+    // Merge archive first, then latest hourly JSON, then live worker so older articles are NEVER dropped
+    for (const res of [archiveRes, liveRes, workerRes]) {
+      if (res.status === "fulfilled" && res.value) {
+        merged = mergeChannelPayloads(merged, res.value);
+        gotAny = true;
+      }
+    }
+
+    if (!gotAny) {
+      throw new Error("خطا در دریافت اخبار تازه");
+    }
+    return merged;
   }
 
   function buildCardHtml(article, index, options) {
@@ -413,7 +555,10 @@
       currentAbortController = new AbortController();
 
       try {
-        const fresh = await fetchFreshChannelData(channel, force, currentAbortController.signal);
+        const fresh = await fetchFreshChannelData(channel, force, currentAbortController.signal, {
+          includeArchive: false,
+          baseData: channelStore[channel] || null,
+        });
         // Ignore stale response
         if (requestId !== currentRequestId) return;
         if (fresh && Array.isArray(fresh.articles) && fresh.articles.length) {
@@ -601,6 +746,11 @@
       if (updatedRel && updatedRel !== updatedExact) {
         html += `<span class="news-relative-time" title="${escapeHtml(updatedRel)}">${escapeHtml(updatedRel)}</span>`;
       }
+      const totalArchived = Number(data?.stats?.archiveTotal || data?.articles?.length || 0);
+      if (totalArchived > 0) {
+        const totalFa = new Intl.NumberFormat("fa-IR").format(totalArchived);
+        html += `<span class="news-archive-count"> · آرشیو: ${totalFa} خبر</span>`;
+      }
       if (isError && extraMsg) {
         html += `<span class="news-error-msg" title="${escapeHtml(extraMsg)}">${escapeHtml(extraMsg)}</span>`;
       } else if (!isError && extraMsg) {
@@ -669,7 +819,12 @@
       }
 
       if (loadMoreRow) {
-        loadMoreRow.hidden = items.length <= slice.length;
+        const remaining = Math.max(0, items.length - slice.length);
+        loadMoreRow.hidden = remaining <= 0;
+        if (loadMoreBtn && remaining > 0) {
+          const remFa = new Intl.NumberFormat("fa-IR").format(remaining);
+          loadMoreBtn.innerHTML = `<span>نمایش اخبار بیشتر (${remFa} خبر دیگر در آرشیو)</span><span aria-hidden="true">↓</span>`;
+        }
       }
 
       // Check URL ?article= param on load
@@ -688,7 +843,10 @@
       currentAbortController = new AbortController();
 
       try {
-        const fresh = await fetchFreshChannelData(channel, force, currentAbortController.signal);
+        const fresh = await fetchFreshChannelData(channel, force, currentAbortController.signal, {
+          includeArchive: true,
+          baseData: channelStore[channel] || null,
+        });
         // Ignore stale response
         if (requestId !== currentRequestId) return;
         if (fresh && Array.isArray(fresh.articles) && fresh.articles.length) {
