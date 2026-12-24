@@ -1,19 +1,19 @@
 window.__VALHALLA_FARSISAZ__ = {
   "source": "https://farsisaz.com/",
-  "updatedAt": "2026-12-23T22:28:44.688537+00:00",
+  "updatedAt": "2026-12-24T04:29:15.139035+00:00",
   "total": 5,
   "games": [
     {
       "key": "mafia-2-definitive-edition",
       "tabLabel": "Mafia II",
       "titleFa": "مافیا 2",
-      "speaker": "MAFIA II · مافیا 2",
+      "speaker": "VITO SCALETTA · MAFIA II",
       "platform": "PC",
       "img": "https://farsisaz.com/wp-content/uploads/2026/12/mafia2-cover.png",
       "fallback": "assets/artbooks/01-god-of-war-ragnarok.jpg",
       "link": "https://farsisaz.com/product/mafia-2-definitive-edition/",
-      "en": "\"Mafia II — Full Persian Story Experience.\"",
-      "fa": "«گاهی برای رسیدن به رؤیای آمریکایی، باید از مسیری عبور کنی که هیچ راه برگشتی ندارد»"
+      "en": "\"You live by the family, or you die alone.\"",
+      "fa": "«گاهی برای رسیدن به رؤیای آمریکایی، باید از مسیری عبور کنی که هیچ راه برگشتی ندارد.»"
     },
     {
       "key": "grand-theft-auto-vi",
