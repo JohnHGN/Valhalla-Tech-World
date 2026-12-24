@@ -3,7 +3,7 @@ window.ValhallaPlaylist = [
   {
     title: "Valhalla ChatGPT Prompting - Part 1",
     src: "assets/tracks/valhalla-chatgpt-prompting-part-1.m4a",
-    cover: "assets/ChatGPT_Podcast_Logo.png"
+    cover: "assets/ChatGPT_Podcast_Logo.webp"
   }
 ];
 
