@@ -19,7 +19,8 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 OUT_DIR = ROOT / "assets" / "farsisaz"
 JSON_PATH = OUT_DIR / "live-games.json"
 JS_PATH = OUT_DIR / "live-games.js"
-FARSISAZ_API = "https://farsisaz.com/wp-json/wc/store/v1/products?per_page=12&orderby=date&order=desc"
+FARSISAZ_API = "https://farsisaz.com/wp-json/wc/store/v1/products?category=41&per_page=12&orderby=date&order=desc"
+FARSISAZ_PC_CATEGORY_ID = 41
 FARSISAZ_URL = "https://farsisaz.com/"
 
 LOCAL_FALLBACKS = [
@@ -32,6 +33,12 @@ LOCAL_FALLBACKS = [
 
 # Bilingual subtitle preview enrichment for popular & newly featured Farsisaz titles
 KNOWN_META: dict[str, dict[str, str]] = {
+    "mafia-2-definitive-edition": {
+        "tabLabel": "Mafia II",
+        "speaker": "VITO SCALETTA · MAFIA II",
+        "en": '"You live by the family, or you die alone."',
+        "fa": "«گاهی برای رسیدن به رؤیای آمریکایی، باید از مسیری عبور کنی که هیچ راه برگشتی ندارد.»",
+    },
     "grand-theft-auto-vi": {
         "tabLabel": "GTA VI",
         "speaker": "LUCIA · GRAND THEFT AUTO VI",
@@ -200,6 +207,13 @@ def shorten_tab_label(en_title: str, slug: str) -> str:
     return " ".join(out) if out else slug_to_title(slug)[:18]
 
 
+def is_pc_game(categories: list[dict]) -> bool:
+    return any(
+        c.get("id") == FARSISAZ_PC_CATEGORY_ID or "کامپیوتر" in str(c.get("name") or "")
+        for c in (categories or [])
+    )
+
+
 def derive_platform(categories: list[dict]) -> str:
     names = " ".join(c.get("name", "") for c in categories)
     has_pc = "کامپیوتر" in names
@@ -225,9 +239,12 @@ def first_fa_sentence(raw_desc: str, title_fa: str) -> str:
 
 def build_games(products: list[dict], limit: int = 5) -> list[dict]:
     games: list[dict] = []
-    for idx, prod in enumerate(products):
+    for prod in products:
         if len(games) >= limit:
             break
+        categories = prod.get("categories") or []
+        if not is_pc_game(categories):
+            continue
         images = prod.get("images") or []
         img_url = (images[0].get("src") if images else "") or ""
         slug = str(prod.get("slug") or "").strip()
@@ -251,9 +268,9 @@ def build_games(products: list[dict], limit: int = 5) -> list[dict]:
                 "tabLabel": tab_label,
                 "titleFa": title_fa,
                 "speaker": speaker,
-                "platform": derive_platform(prod.get("categories") or []),
+                "platform": derive_platform(categories),
                 "img": img_url,
-                "fallback": LOCAL_FALLBACKS[idx % len(LOCAL_FALLBACKS)],
+                "fallback": LOCAL_FALLBACKS[len(games) % len(LOCAL_FALLBACKS)],
                 "link": str(prod.get("permalink") or FARSISAZ_URL).strip(),
                 "en": en_quote,
                 "fa": fa_quote,
