@@ -1483,21 +1483,41 @@
     }
 
     // Silent background fetch to pick up latest GitHub Actions price sync
-    fetch(`assets/bazaar/catalog.json?t=${Date.now()}`, { cache: "no-store" })
-      .then((res) => (res.ok ? res.json() : null))
-      .then((fresh) => {
-        if (fresh && Array.isArray(fresh.products)) {
-          const userWasDefault = Math.abs(customUsdToman - syncedBaseUsd) < 50;
-          data = fresh;
-          syncedBaseUsd = Number(fresh.fx?.usdToToman || 302500);
-          if (userWasDefault) {
-            customUsdToman = syncedBaseUsd;
-            if (usdInput) usdInput.value = String(syncedBaseUsd);
+    // On home page, defer until user scrolls near #bazaar to avoid duplicating catalog.js during initial load
+    const refreshCatalog = () => {
+      fetch(`assets/bazaar/catalog.json?t=${Date.now()}`, { cache: "no-store" })
+        .then((res) => (res.ok ? res.json() : null))
+        .then((fresh) => {
+          if (fresh && Array.isArray(fresh.products)) {
+            const userWasDefault = Math.abs(customUsdToman - syncedBaseUsd) < 50;
+            data = fresh;
+            syncedBaseUsd = Number(fresh.fx?.usdToToman || 302500);
+            if (userWasDefault) {
+              customUsdToman = syncedBaseUsd;
+              if (usdInput) usdInput.value = String(syncedBaseUsd);
+            }
+            render();
           }
-          render();
-        }
-      })
-      .catch(() => {});
+        })
+        .catch(() => {});
+    };
+
+    if (isStandalone || !window.__VALHALLA_BAZAAR__) {
+      refreshCatalog();
+    } else if ("IntersectionObserver" in window) {
+      let syncedOnce = false;
+      const io = new IntersectionObserver(
+        (entries) => {
+          if (!syncedOnce && entries.some((e) => e.isIntersecting)) {
+            syncedOnce = true;
+            io.disconnect();
+            refreshCatalog();
+          }
+        },
+        { rootMargin: "400px 0px" }
+      );
+      io.observe(mountEl);
+    }
   }
 
   document.addEventListener("DOMContentLoaded", () => {

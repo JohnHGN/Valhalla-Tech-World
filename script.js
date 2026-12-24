@@ -2999,7 +2999,7 @@ async function initAvaMovieBillboard() {
         const isFirst = idx === 0;
         return `
           <figure class="ava-slide ${isFirst ? "is-active" : ""}" data-ava-slide="${idx}">
-            <img src="${safeImg}" alt="${safeTitle} — آوا مووی" loading="${isFirst ? "eager" : "lazy"}" decoding="${isFirst ? "sync" : "async"}" referrerpolicy="no-referrer" onerror="if(this.dataset.retried!=='1'){this.dataset.retried='1';this.src='${safeFb}';}" />
+            <img src="${safeImg}" alt="${safeTitle} — آوا مووی" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.retried!=='1'){this.dataset.retried='1';this.src='${safeFb}';}" />
           </figure>
         `;
       })
@@ -3257,6 +3257,12 @@ function initValhallaPetShowcase() {
 
   if (stage && videoEl) {
     playBtn?.addEventListener("click", () => {
+      const petSource = videoEl.querySelector("source[data-src]");
+      if (petSource && !petSource.hasAttribute("src")) {
+        petSource.src = petSource.dataset.src;
+        videoEl.preload = "auto";
+        videoEl.load();
+      }
       stage.classList.add("is-playing");
       videoEl.play().catch(() => {});
       loadValhallaPetThree();

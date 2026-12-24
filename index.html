@@ -46,7 +46,7 @@
     <title>Valhalla | قلمرو فناوری، دانش و نوآوری</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link rel="preconnect" href="https://esm.sh" crossorigin />
+    <link rel="dns-prefetch" href="https://esm.sh" />
     <link rel="preconnect" href="https://valhalla-gemini-proxy.knjhgbtbp9.workers.dev" crossorigin />
     <link rel="dns-prefetch" href="https://api.open-meteo.com" />
     <link
@@ -65,7 +65,6 @@
     <link rel="icon" href="assets/brand/favicon-light-512.png?v=20261129" type="image/png" media="(prefers-color-scheme: light)" />
     <link rel="apple-touch-icon" href="assets/brand/favicon-dark-512.png?v=20261129" />
     <link rel="preload" as="image" href="assets/valhalla-hero-bg.webp" fetchpriority="high" media="(max-width: 1023px)" />
-    <link rel="preload" as="video" href="assets/valhalla-home-hero.mp4" type="video/mp4" media="(min-width: 768px)" />
     <script src="theme.js?v=20261209-thm-v27"></script>
     <link rel="stylesheet" href="styles.css?v=20261224-cartbadge-v1" />
     <link rel="stylesheet" href="news.css?v=20261223-news-v2" />
@@ -76,10 +75,10 @@
     <script src="assets/news/gaming-news.js?v=20261209-thm-v27" defer></script>
     <script src="assets/bazaar/catalog.js?v=20261209-thm-v27" defer></script>
     <script src="assets/forge/catalog.js?v=20261209-thm-v27" defer></script>
-    <script src="script.js?v=20261224-mobilenav-v1" defer></script>
+    <script src="script.js?v=20261224-perf-v1" defer></script>
     <script src="daily-motivation.js?v=20261212-daily-v2" defer></script>
-    <script src="news.js?v=20261224-news-archive-v1" defer></script>
-    <script src="bazaar.js?v=20261209-thm-v27" defer></script>
+    <script src="news.js?v=20261224-perf-v1" defer></script>
+    <script src="bazaar.js?v=20261224-perf-v1" defer></script>
     <link rel="canonical" href="https://valhallahq.ir/" />
     <link rel="alternate" type="text/plain" title="LLMs.txt" href="/llms.txt" />
   <meta property="og:url" content="https://valhallahq.ir/" />
@@ -924,9 +923,8 @@
                     src="assets/valhalla-pet-banner.webp"
                     alt="بنر معرفی دستیار هوشمند دسکتاپ الهالا با هر دو اسکین سه‌بعدی در محیط ویندوز و مک"
                     class="pet-banner-img"
-                    loading="eager"
-                    fetchpriority="high"
-                    decoding="sync"
+                    loading="lazy"
+                    decoding="async"
                     width="1200"
                     height="600"
                   />
@@ -935,11 +933,10 @@
                   class="pet-banner-video"
                   controls
                   playsinline
-                  preload="metadata"
+                  preload="none"
                   poster="assets/valhalla-pet-banner.webp"
-                  decoding="sync"
                 >
-                  <source src="assets/valhalla-pet-showcase.mp4" type="video/mp4" />
+                  <source data-src="assets/valhalla-pet-showcase.mp4" type="video/mp4" />
                 </video>
                 <div class="pet-banner-scrim" aria-hidden="true"></div>
 
@@ -2770,10 +2767,23 @@
 
     <!-- نمایشگر سه‌بعدی دستیار؛ کلیپ‌های انیمیشن داخل GLB به‌صورت خودکار پخش می‌شوند (فقط دسکتاپ) -->
     <script type="module">
-      import * as THREE from 'https://esm.sh/three@0.160.0';
-      import { GLTFLoader } from 'https://esm.sh/three@0.160.0/examples/jsm/loaders/GLTFLoader.js';
-      import { OrbitControls } from 'https://esm.sh/three@0.160.0/examples/jsm/controls/OrbitControls.js';
-      import { RoomEnvironment } from 'https://esm.sh/three@0.160.0/examples/jsm/environments/RoomEnvironment.js';
+      let threeModsPromise = null;
+      function loadThreeModules() {
+        if (!threeModsPromise) {
+          threeModsPromise = Promise.all([
+            import('https://esm.sh/three@0.160.0'),
+            import('https://esm.sh/three@0.160.0/examples/jsm/loaders/GLTFLoader.js'),
+            import('https://esm.sh/three@0.160.0/examples/jsm/controls/OrbitControls.js'),
+            import('https://esm.sh/three@0.160.0/examples/jsm/environments/RoomEnvironment.js'),
+          ]).then(([THREE, { GLTFLoader }, { OrbitControls }, { RoomEnvironment }]) => ({
+            THREE,
+            GLTFLoader,
+            OrbitControls,
+            RoomEnvironment,
+          }));
+        }
+        return threeModsPromise;
+      }
 
       const widget = document.querySelector('.valhalla-widget-container');
       const canvasBox = document.getElementById('valhalla-canvas-box');
@@ -2790,7 +2800,8 @@
       const isTouch = 'ontouchstart' in window || navigator.maxTouchPoints > 0;
       const isMobile = mqMobile.matches || isTouch;
 
-      function createViewer(container, fov = 36) {
+      async function createViewer(container, fov = 36) {
+        const { THREE, GLTFLoader, OrbitControls, RoomEnvironment } = await loadThreeModules();
         const scene = new THREE.Scene();
         const camera = new THREE.PerspectiveCamera(fov, 1, 0.01, 100);
         const renderer = new THREE.WebGLRenderer({ alpha: true, antialias: true, powerPreference: 'low-power' });
@@ -2906,8 +2917,8 @@
         };
       }
 
-      function bootValhallaBot() {
-        try { widgetViewer = createViewer(canvasBox); }
+      async function bootValhallaBot() {
+        try { widgetViewer = await createViewer(canvasBox); }
         catch (error) { console.error('3D viewer unavailable:', error); }
       }
 
@@ -2956,8 +2967,8 @@
 
       document.getElementById('v3d-expand')?.addEventListener('click', () => {
         modal.hidden = false;
-        requestAnimationFrame(() => {
-          if (!modalViewer) modalViewer = createViewer(modalCanvas, 35);
+        requestAnimationFrame(async () => {
+          if (!modalViewer) modalViewer = await createViewer(modalCanvas, 35);
           else modalViewer.resize();
         });
       });

@@ -648,10 +648,17 @@
     const initial = getInitialChannelData(channel);
     if (initial) render(initial);
 
-    // Silent background check so live static site always picks up newer GitHub Actions syncs
-    currentRequestId++;
-    const initialReqId = currentRequestId;
-    loadAndRender(false, initialReqId, true);
+    // Silent background check deferred off critical path on home page so embedded feed renders instantly
+    const runDeferredSync = () => {
+      currentRequestId++;
+      const initialReqId = currentRequestId;
+      loadAndRender(false, initialReqId, true);
+    };
+    if ("requestIdleCallback" in window) {
+      requestIdleCallback(runDeferredSync, { timeout: 4000 });
+    } else {
+      setTimeout(runDeferredSync, 2800);
+    }
 
     // Start periodic refresh timer
     startPeriodicRefresh();
@@ -964,7 +971,7 @@
     const initial = getInitialChannelData(channel);
     if (initial) render(initial);
 
-    // Silent background check so live static site always picks up newer GitHub Actions syncs
+    // Silent background check so live static site always picks up newer GitHub Actions syncs & full archive
     currentRequestId++;
     const initialReqId = currentRequestId;
     loadAndRender(false, initialReqId, true);
