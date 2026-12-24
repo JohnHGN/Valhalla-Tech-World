@@ -8447,9 +8447,15 @@ html[data-theme="light"] .btn-danger {
   }
 
   /* نشانگر تعداد سبد خرید روی گوشهٔ بالایی کیف تا کلید مربعی بماند */
-  .btn-hud.cart-nav-btn {
+  .btn.btn-hud.cart-nav-btn {
     position: relative;
     overflow: visible;
+    clip-path: none !important;
+    border-radius: 5px !important;
+  }
+
+  .btn-hud.cart-nav-btn::before {
+    display: none;
   }
 
   .btn-hud.cart-nav-btn > svg {
