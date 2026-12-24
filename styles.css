@@ -1331,6 +1331,25 @@ body.is-hero-loaded .hero-video {
   z-index: 2;
 }
 
+.cta-yggdrasil {
+  width: 24px;
+  height: 24px;
+  flex-shrink: 0;
+  color: var(--accent-bright);
+  filter: drop-shadow(0 0 5px rgba(var(--accent-rgb), 0.45));
+  transition: transform 0.32s cubic-bezier(0.22, 1, 0.36, 1), filter 0.32s ease;
+}
+
+.hero-cta:hover .cta-yggdrasil {
+  transform: scale(1.1);
+  filter: drop-shadow(0 0 9px rgba(var(--accent-rgb), 0.78));
+}
+
+html[data-theme="light"] .cta-yggdrasil {
+  color: var(--accent);
+  filter: drop-shadow(0 0 3px rgba(var(--accent-rgb), 0.25));
+}
+
 .cta-hud-line {
   position: absolute;
   bottom: 0;
