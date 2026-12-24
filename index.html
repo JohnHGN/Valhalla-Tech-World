@@ -67,7 +67,7 @@
     <link rel="preload" as="image" href="assets/valhalla-hero-bg.webp" fetchpriority="high" media="(max-width: 1023px)" />
     <link rel="preload" as="video" href="assets/valhalla-home-hero.mp4" type="video/mp4" />
     <script src="theme.js?v=20261209-thm-v27"></script>
-    <link rel="stylesheet" href="styles.css?v=20261217-account-modal-v1" />
+    <link rel="stylesheet" href="styles.css?v=20261224-mobilenav-v2" />
     <link rel="stylesheet" href="news.css?v=20261223-news-v2" />
     <link rel="stylesheet" href="bazaar.css?v=20261209-thm-v27" />
     <script src="assets/farsisaz/live-games.js?v=20261223-fs-v2" defer></script>
@@ -76,7 +76,7 @@
     <script src="assets/news/gaming-news.js?v=20261209-thm-v27" defer></script>
     <script src="assets/bazaar/catalog.js?v=20261209-thm-v27" defer></script>
     <script src="assets/forge/catalog.js?v=20261209-thm-v27" defer></script>
-    <script src="script.js?v=20261223-fs-v2" defer></script>
+    <script src="script.js?v=20261224-mobilenav-v1" defer></script>
     <script src="daily-motivation.js?v=20261212-daily-v2" defer></script>
     <script src="news.js?v=20261223-news-v2" defer></script>
     <script src="bazaar.js?v=20261209-thm-v27" defer></script>
@@ -117,7 +117,7 @@
             <span class="account-status-dot" aria-hidden="true"></span>
           </button>
 
-          <a class="btn btn-hud btn-hud-accent vpn-tab" href="#vpn-guide" data-vpn-tab aria-current="false">
+          <a class="btn btn-hud btn-hud-accent vpn-tab" href="#vpn-guide" data-vpn-tab aria-current="false" aria-label="راهنمای VPN" title="راهنمای VPN">
             <span class="hud-btn-frame" aria-hidden="true">
               <span class="cta-corner cta-tl"></span>
               <span class="cta-corner cta-tr"></span>
@@ -126,6 +126,10 @@
             </span>
             <span aria-hidden="true">ᛉ</span>
             <span>راهنمای <bdi lang="en">VPN</bdi></span>
+            <svg class="vpn-shield-mobile" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+              <path class="vpn-shield-body" d="M14 2.5 4.5 6.3v7.1c0 5.9 4 10.6 9.5 12.1 5.5-1.5 9.5-6.2 9.5-12.1V6.3L14 2.5Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" />
+              <text x="14" y="16.4" text-anchor="middle" font-family="Orbitron, Inter, sans-serif" font-size="6.6" font-weight="800" fill="currentColor" letter-spacing="0.2">VPN</text>
+            </svg>
             <span class="cta-hud-line" aria-hidden="true"></span>
           </a>
 
@@ -2476,6 +2480,20 @@
       </div>
       <button class="valhalla-show-button" id="valhalla-show" type="button" aria-label="نمایش دستیار والهالا" aria-controls="valhalla-avatar-btn" aria-expanded="false">نمایش دستیار</button>
     </div>
+
+    <!-- دکمه شناور منوی موبایل (پایین سمت راست، هم‌ردیف دکمه هوش مصنوعی) -->
+    <button
+      type="button"
+      class="mobile-menu-fab"
+      id="mobile-menu-fab"
+      aria-label="باز کردن منو"
+      aria-controls="mobile-menu"
+      aria-expanded="false"
+    >
+      <span aria-hidden="true"></span>
+      <span aria-hidden="true"></span>
+      <span aria-hidden="true"></span>
+    </button>
 
     <!-- مودال بررسی تمام‌صفحه مدل سه‌بعدی -->
     <div id="valhalla-3d-modal" hidden role="dialog" aria-modal="true" aria-labelledby="v3d-modal-title">

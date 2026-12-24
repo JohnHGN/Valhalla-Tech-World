@@ -879,6 +879,22 @@ html[data-theme="light"] #valhalla-night-embers {
   font-size: 0.95rem;
 }
 
+.vpn-shield-mobile {
+  display: none;
+  width: 24px;
+  height: 24px;
+  flex-shrink: 0;
+  color: var(--accent-bright);
+}
+
+.vpn-shield-mobile .vpn-shield-body {
+  fill: rgba(var(--accent-rgb), 0.14);
+}
+
+.mobile-menu-fab {
+  display: none;
+}
+
 .mobile-toggle {
   display: none;
   flex-direction: column;
@@ -8344,4 +8360,215 @@ html[data-theme="light"] .btn-danger {
 .account-submit-btn .btn-text { position: relative; z-index: 2; }
 .account-submit-btn .btn-loading { display: none; position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; z-index: 3; }
 .account-submit-btn.loading .btn-text { display: none; }
-.account-submit-btn.loading .btn-loading {
+.account-submit-btn.loading .btn-loading { display: flex; }
+
+/* =========================================================
+   چیدمان اختصاصی نوار بالا و دکمه منو در نسخهٔ گوشی (<= 767px)
+   (تغییرات بدون اثر روی دسکتاپ و تبلت)
+   ========================================================= */
+@media (max-width: 767px) {
+  .nav-inner {
+    padding: 0 12px;
+    gap: 6px;
+  }
+
+  .nav-actions {
+    gap: 6px;
+  }
+
+  /* لوگوی والهالا زیر نوشتهٔ VALHALLA */
+  .brand {
+    flex-direction: column-reverse;
+    align-items: center;
+    justify-content: center;
+    gap: 2px;
+    padding: 2px 6px;
+    text-align: center;
+  }
+
+  .brand-logo {
+    width: 26px;
+    height: 26px;
+  }
+
+  .brand-copy {
+    line-height: 1;
+  }
+
+  .brand-copy strong {
+    font-size: 0.72rem;
+    letter-spacing: 0.14em;
+    line-height: 1.05;
+  }
+
+  /* یکسان‌سازی ابعاد مربعی کلیدهای نوار بالا در موبایل */
+  .account-btn.account-btn--icon,
+  .vpn-tab,
+  .cart-nav-btn,
+  .search-toggle,
+  .theme-studio-btn {
+    width: 36px;
+    min-width: 36px;
+    height: 36px;
+    padding: 0 !important;
+    gap: 0;
+    flex-shrink: 0;
+  }
+
+  /* کلید VPN به شکل سپر مربعی هم‌اندازهٔ بقیه */
+  .vpn-tab > span:not(.hud-btn-frame),
+  .vpn-tab .cta-hud-line {
+    display: none;
+  }
+
+  .vpn-tab .vpn-shield-mobile {
+    display: block;
+    width: 24px;
+    height: 24px;
+  }
+
+  /* نشانگر تعداد سبد خرید روی گوشهٔ بالایی کیف تا کلید مربعی بماند */
+  .btn-hud.cart-nav-btn {
+    position: relative;
+    overflow: visible;
+  }
+
+  .btn-hud.cart-nav-btn > svg {
+    width: 17px;
+    height: 17px;
+  }
+
+  #cart-toggle-btn > .cart-count {
+    position: absolute;
+    top: -6px;
+    right: -6px;
+    min-width: 18px;
+    height: 18px;
+    padding: 0 4px;
+    font-size: 0.66rem;
+    font-weight: 800;
+    line-height: 1;
+    border: 1.5px solid #0d1213;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.45);
+    z-index: 4;
+    pointer-events: none;
+  }
+
+  html[data-theme="light"] #cart-toggle-btn > .cart-count {
+    border-color: #f4f7f8;
+    box-shadow: 0 2px 5px rgba(17, 24, 28, 0.18);
+  }
+
+  /* مخفی کردن همبرگری بالای صفحه در گوشی و انتقال به پایین-راست */
+  #mobile-toggle {
+    display: none !important;
+  }
+
+  .mobile-menu-fab {
+    position: fixed;
+    right: 8px;
+    bottom: 8px;
+    z-index: 9998;
+    width: 60px;
+    height: 60px;
+    padding: 0;
+    border-radius: 50%;
+    border: 3px solid var(--accent);
+    background: linear-gradient(180deg, rgba(20, 26, 28, 0.94), rgba(11, 14, 15, 0.98));
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    cursor: pointer;
+    box-shadow: 0 0 0 4px rgba(var(--accent-rgb), 0.12), 0 8px 24px rgba(var(--accent-rgb), 0.28), inset 0 1px 0 rgba(253, 254, 254, 0.15);
+    transition: transform 0.2s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.2s ease, border-color 0.2s ease;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  .mobile-menu-fab span {
+    display: block;
+    width: 22px;
+    height: 2.2px;
+    border-radius: 2px;
+    background: var(--accent-bright);
+    transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.18s ease;
+  }
+
+  .mobile-menu-fab[aria-expanded="true"] span:nth-child(1) {
+    transform: translateY(7.2px) rotate(45deg);
+  }
+
+  .mobile-menu-fab[aria-expanded="true"] span:nth-child(2) {
+    opacity: 0;
+  }
+
+  .mobile-menu-fab[aria-expanded="true"] span:nth-child(3) {
+    transform: translateY(-7.2px) rotate(-45deg);
+  }
+
+  .mobile-menu-fab:active {
+    transform: scale(0.94);
+  }
+
+  .mobile-menu-fab:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+  }
+
+  html[data-theme="light"] .mobile-menu-fab {
+    background: #fff;
+    box-shadow: 0 0 0 4px rgba(10, 151, 137, 0.1), 0 8px 24px rgba(10, 151, 137, 0.2), inset 0 1px 0 #fff;
+  }
+
+  html[data-theme="light"] .mobile-menu-fab span {
+    background: var(--accent);
+  }
+
+  /* ارتفاع ایمن منوی موبایل تا کل صفحه را تمیز بپوشاند و انتهای لیست زیر دکمه‌های پایین گیر نکند */
+  .mobile-menu {
+    max-height: calc(100dvh - var(--nav-h));
+    overflow-y: auto;
+    overscroll-behavior: contain;
+  }
+
+  .mobile-menu-inner {
+    padding-bottom: 92px;
+  }
+}
+
+@media (max-width: 420px) {
+  .nav-inner {
+    padding: 0 10px;
+    gap: 4px;
+  }
+
+  .nav-actions {
+    gap: 5px;
+  }
+
+  .account-btn.account-btn--icon,
+  .vpn-tab,
+  .cart-nav-btn,
+  .search-toggle,
+  .theme-studio-btn {
+    width: 34px;
+    min-width: 34px;
+    height: 34px;
+  }
+
+  .vpn-tab .vpn-shield-mobile {
+    width: 22px;
+    height: 22px;
+  }
+
+  .brand-logo {
+    width: 24px;
+    height: 24px;
+  }
+
+  .brand-copy strong {
+    font-size: 0.68rem;
+    letter-spacing: 0.12em;
+  }
+}

@@ -2482,22 +2482,27 @@ document.addEventListener("click", (e) => {
   }
 
   // ۳. منوی موبایل
-  const mobileToggle = e.target.closest("#mobile-toggle");
+  const setMobileMenuOpen = (open) => {
+    const mobileMenu = document.getElementById("mobile-menu");
+    if (mobileMenu) mobileMenu.hidden = !open;
+    document.getElementById("mobile-toggle")?.setAttribute("aria-expanded", String(open));
+    document.getElementById("mobile-menu-fab")?.setAttribute("aria-expanded", String(open));
+  };
+
+  const mobileToggle = e.target.closest("#mobile-toggle, #mobile-menu-fab");
   if (mobileToggle) {
     const mobileMenu = document.getElementById("mobile-menu");
-    if (mobileMenu) {
-      const nextOpen = mobileMenu.hidden;
-      mobileMenu.hidden = !nextOpen;
-      mobileToggle.setAttribute("aria-expanded", String(nextOpen));
-    }
+    if (mobileMenu) setMobileMenuOpen(mobileMenu.hidden);
     return;
   }
 
   if (e.target.closest(".mobile-link")) {
-    const mobileMenu = document.getElementById("mobile-menu");
-    const toggle = document.getElementById("mobile-toggle");
-    if (mobileMenu) mobileMenu.hidden = true;
-    toggle?.setAttribute("aria-expanded", "false");
+    setMobileMenuOpen(false);
+  }
+
+  const openMobileMenu = document.getElementById("mobile-menu");
+  if (openMobileMenu && !openMobileMenu.hidden && !e.target.closest("#mobile-menu, #mobile-toggle, #mobile-menu-fab")) {
+    setMobileMenuOpen(false);
   }
 
   // ۴. جست‌وجوی سریع
@@ -2543,6 +2548,7 @@ document.addEventListener("click", (e) => {
       const mobileMenu = document.getElementById("mobile-menu");
       if (mobileMenu) mobileMenu.hidden = true;
       document.getElementById("mobile-toggle")?.setAttribute("aria-expanded", "false");
+      document.getElementById("mobile-menu-fab")?.setAttribute("aria-expanded", "false");
       switchSiteView("vpn-guide");
       history.replaceState(null, "", "#vpn-guide");
       return;
