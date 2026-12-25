@@ -2779,7 +2779,10 @@
             GLTFLoader,
             OrbitControls,
             RoomEnvironment,
-          }));
+          })).catch((err) => {
+            threeModsPromise = null;
+            throw err;
+          });
         }
         return threeModsPromise;
       }
@@ -2967,8 +2970,12 @@
       document.getElementById('v3d-expand')?.addEventListener('click', () => {
         modal.hidden = false;
         requestAnimationFrame(async () => {
-          if (!modalViewer) modalViewer = await createViewer(modalCanvas, 35);
-          else modalViewer.resize();
+          try {
+            if (!modalViewer) modalViewer = await createViewer(modalCanvas, 35);
+            else modalViewer.resize();
+          } catch (error) {
+            console.error('3D modal viewer unavailable:', error);
+          }
         });
       });
 
