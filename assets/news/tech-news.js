@@ -3,7 +3,7 @@ window.__VALHALLA_TECH_NEWS__ = {
   "titleFa": "تازه‌های تکنولوژی",
   "titleEn": "Valhalla Tech News",
   "subtitleFa": "پوشش زنده و گلچین‌شدهٔ اخبار هوش مصنوعی، سخت‌افزار، موبایل و امنیت سایبری از معتبرترین رسانه‌های ایرانی و جهانی",
-  "updatedAt": "2026-12-25T19:39:00.545661+00:00",
+  "updatedAt": "2026-12-25T23:46:53.418174+00:00",
   "maxAgeDays": 10,
   "categories": [
     {
@@ -28,11 +28,11 @@ window.__VALHALLA_TECH_NEWS__ = {
     }
   ],
   "stats": {
-    "totalFetched": 459,
-    "duplicatesRemoved": 28,
+    "totalFetched": 445,
+    "duplicatesRemoved": 25,
     "published": 75,
-    "archiveTotal": 352,
-    "sourcesOk": 21,
+    "archiveTotal": 367,
+    "sourcesOk": 20,
     "sourcesTotal": 21
   },
   "sourceReports": [
@@ -42,10 +42,10 @@ window.__VALHALLA_TECH_NEWS__ = {
       "homepage": "https://www.zoomit.ir/",
       "status": "ok",
       "feedUsed": "https://www.zoomit.ir/feed/",
-      "count": 26,
-      "latencyMs": 974,
+      "count": 27,
+      "latencyMs": 854,
       "noteFa": "مرجع فارسی اخبار فناوری، موبایل، سخت‌افزار و هوش مصنوعی",
-      "publishedCount": 8
+      "publishedCount": 9
     },
     {
       "id": "digiato",
@@ -54,7 +54,7 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://digiato.com/feed",
       "count": 10,
-      "latencyMs": 5137,
+      "latencyMs": 607,
       "noteFa": "رسانهٔ فارسی علم، فناوری، هوش مصنوعی و اکوسیستم دیجیتال",
       "publishedCount": 8
     },
@@ -62,12 +62,13 @@ window.__VALHALLA_TECH_NEWS__ = {
       "id": "sakhtafzarmag",
       "name": "سخت‌افزار مگ",
       "homepage": "https://www.sakhtafzarmag.com/",
-      "status": "ok",
+      "status": "error",
       "feedUsed": "https://www.sakhtafzarmag.com/feed/",
-      "count": 15,
-      "latencyMs": 2237,
+      "count": 0,
+      "latencyMs": 1383,
+      "error": "HTTP Error 502: Bad Gateway | curl: Command '['curl', '-fsSL', '--compressed', '--connect-timeout', '5', '--max-time', '16', '-A', 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) ",
       "noteFa": "رسانهٔ تخصصی فارسی سخت‌افزار، پردازنده، کارت گرافیک و PC",
-      "publishedCount": 3
+      "publishedCount": 1
     },
     {
       "id": "gadgetnews",
@@ -76,7 +77,7 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://gadgetnews.net/category/technology/feed/",
       "count": 1,
-      "latencyMs": 3033,
+      "latencyMs": 2669,
       "noteFa": "پوشش فارسی اخبار گجت‌ها، موبایل و فناوری‌های روز",
       "publishedCount": 0
     },
@@ -87,7 +88,7 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://peivast.com/feed/",
       "count": 10,
-      "latencyMs": 2890,
+      "latencyMs": 2615,
       "noteFa": "رسانهٔ تحلیلی حوزهٔ فناوری اطلاعات، اینترنت و امنیت شبکه",
       "publishedCount": 0
     },
@@ -98,7 +99,7 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://www.theverge.com/rss/index.xml",
       "count": 10,
-      "latencyMs": 138,
+      "latencyMs": 44,
       "noteFa": "اخبار فناوری، گجت، هوش مصنوعی و محصولات جدید",
       "publishedCount": 1
     },
@@ -109,9 +110,9 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://techcrunch.com/feed/",
       "count": 20,
-      "latencyMs": 83,
+      "latencyMs": 80,
       "noteFa": "استارتاپ‌ها، هوش مصنوعی و شرکت‌های فناوری",
-      "publishedCount": 0
+      "publishedCount": 2
     },
     {
       "id": "videocardz",
@@ -120,9 +121,9 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://videocardz.com/rss-feed",
       "count": 30,
-      "latencyMs": 430,
+      "latencyMs": 357,
       "noteFa": "اخبار تخصصی کارت گرافیک انویدیا، AMD، اینتل و قطعات PC",
-      "publishedCount": 8
+      "publishedCount": 6
     },
     {
       "id": "wccftech",
@@ -131,9 +132,9 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://wccftech.com/feed/",
       "count": 20,
-      "latencyMs": 152,
+      "latencyMs": 91,
       "noteFa": "تحلیل و اخبار سریع سخت‌افزار، نیمه‌هادی‌ها و پردازنده‌ها",
-      "publishedCount": 6
+      "publishedCount": 7
     },
     {
       "id": "toms-hardware",
@@ -142,7 +143,7 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://www.tomshardware.com/feeds/all",
       "count": 35,
-      "latencyMs": 304,
+      "latencyMs": 224,
       "noteFa": "سخت‌افزار، پردازنده، کارت گرافیک و قطعات PC",
       "publishedCount": 8
     },
@@ -153,9 +154,9 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://feeds.arstechnica.com/arstechnica/index",
       "count": 20,
-      "latencyMs": 98,
+      "latencyMs": 128,
       "noteFa": "تحلیل تخصصی سخت‌افزار و نرم‌افزار",
-      "publishedCount": 1
+      "publishedCount": 0
     },
     {
       "id": "9to5mac",
@@ -164,9 +165,9 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://9to5mac.com/feed/",
       "count": 35,
-      "latencyMs": 124,
+      "latencyMs": 63,
       "noteFa": "اخبار فوری محصولات اپل، آیفون، مک‌بوک و iOS",
-      "publishedCount": 1
+      "publishedCount": 2
     },
     {
       "id": "9to5google",
@@ -175,7 +176,7 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://9to5google.com/feed/",
       "count": 35,
-      "latencyMs": 138,
+      "latencyMs": 66,
       "noteFa": "اخبار گوگل، اندروید، پیکسل و هوش مصنوعی جمینای",
       "publishedCount": 3
     },
@@ -186,9 +187,9 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://feeds.macrumors.com/MacRumors-All",
       "count": 20,
-      "latencyMs": 113,
+      "latencyMs": 63,
       "noteFa": "شایعات و اخبار رسمی سخت‌افزار و سیستم‌عامل‌های اپل",
-      "publishedCount": 3
+      "publishedCount": 2
     },
     {
       "id": "bleepingcomputer",
@@ -197,7 +198,7 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://www.bleepingcomputer.com/feed/",
       "count": 15,
-      "latencyMs": 66,
+      "latencyMs": 85,
       "noteFa": "مرجع امنیت سایبری، باج‌افزارها و آپدیت‌های امنیتی",
       "publishedCount": 1
     },
@@ -208,9 +209,9 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://www.wired.com/feed/rss",
       "count": 35,
-      "latencyMs": 136,
+      "latencyMs": 64,
       "noteFa": "فناوری‌های نوظهور، امنیت و علم",
-      "publishedCount": 4
+      "publishedCount": 1
     },
     {
       "id": "engadget",
@@ -219,7 +220,7 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://www.engadget.com/rss.xml",
       "count": 20,
-      "latencyMs": 125,
+      "latencyMs": 40,
       "noteFa": "گجت‌ها، لپ‌تاپ، موبایل و تکنولوژی مصرفی",
       "publishedCount": 4
     },
@@ -230,9 +231,9 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://www.cnet.com/rss/news/",
       "count": 25,
-      "latencyMs": 270,
+      "latencyMs": 36,
       "noteFa": "محصولات دیجیتال، تکنولوژی و بررسی تجهیزات",
-      "publishedCount": 2
+      "publishedCount": 3
     },
     {
       "id": "techradar",
@@ -241,9 +242,9 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://www.techradar.com/feeds/all",
       "count": 35,
-      "latencyMs": 521,
+      "latencyMs": 256,
       "noteFa": "کامپیوتر، لپ‌تاپ، موبایل و فناوری‌های جدید",
-      "publishedCount": 8
+      "publishedCount": 11
     },
     {
       "id": "mit-tech-review",
@@ -252,9 +253,9 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://www.technologyreview.com/feed/",
       "count": 10,
-      "latencyMs": 176,
+      "latencyMs": 112,
       "noteFa": "هوش مصنوعی، فناوری‌های آینده و تحقیقات علمی",
-      "publishedCount": 1
+      "publishedCount": 0
     },
     {
       "id": "phoronix",
@@ -263,12 +264,344 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://www.phoronix.com/rss.php",
       "count": 32,
-      "latencyMs": 88,
+      "latencyMs": 112,
       "noteFa": "لینوکس، کرنل، درایورهای گرافیکی و بنچمارک‌های متن‌باز",
-      "publishedCount": 5
+      "publishedCount": 6
     }
   ],
   "articles": [
+    {
+      "id": "tech-a-look-back-at-the-european-unicorns-of-20-9511fc15",
+      "channel": "tech",
+      "category": "ai",
+      "categoryFa": "هوش مصنوعی",
+      "titleFa": "نگاهی به تک شاخ های اروپایی در سال 2026",
+      "titleEn": "A look back at the European unicorns of 2026",
+      "isPersianSource": false,
+      "summaryFa": "57 تک شاخ جدید در سال 2026 در خارج از اروپا متولد شدند - بیش از یک تک شاخ در هفته. این گزارش در حوزهٔ هوش مصنوعی توسط رسانهٔ معتبر TechCrunch منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: هوش مصنوعی (هوش مصنوعی)",
+        "منبع اصلی انتشار: TechCrunch"
+      ],
+      "image": "https://techcrunch.com/wp-content/uploads/2026/01/GettyImages-1464151513.jpg?resize=1200,800",
+      "sourceId": "techcrunch",
+      "sourceName": "TechCrunch",
+      "sourceHomepage": "https://techcrunch.com/",
+      "url": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
+      "publishedAt": "2026-12-25T23:45:00+00:00",
+      "alsoReportedBy": [],
+      "featured": true
+    },
+    {
+      "id": "tech-i-paid-full-price-for-this-shark-fan-and-i-0bd00cf4",
+      "channel": "tech",
+      "category": "gadgets",
+      "categoryFa": "گجت و موبایل",
+      "titleFa": "من قیمت کامل این فن کوسه را پرداخت کردم، و آنقدر خوب است که حتی عصبانی نیستم شما می توانید آن را با 48٪ تخفیف در حال حاضر دریافت کنید",
+      "titleEn": "I paid full price for this Shark fan, and it’s so good that I’m not even mad you can get it for 48% off right now",
+      "isPersianSource": false,
+      "summaryFa": "من از آن دسته افرادی هستم که حتی پس از خریدن چیزی، نمی‌توانم قیمت آن را در هفته‌های بعد زیر نظر داشته باشم تا ببینم آیا ارزان‌تر می‌شود یا خیر. به خصوص در حوزه کاری من، جایی که به خوبی می‌دانم فروش چقدر زیاد است. بنابراین خیلی اوقات اتفاق نمی افتد که از دیدن چیزی که اخیراً قیمت تمام شده را برای دریافت تخفیف قابل توجهی پرداخت کرده ام، خوشحال می شوم. با این حال، من مایلم برای فن Shark FlexBreeze استثنا قائل شوم که اکنون در آمازون به 155 دلار استرالیا کاهش یافته است. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر TechRadar منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
+        "منبع اصلی انتشار: TechRadar"
+      ],
+      "image": "https://cdn.mos.cms.futurecdn.net/n53AstxYHeQC7YJAsb6L8b-1920-80.jpg",
+      "sourceId": "techradar",
+      "sourceName": "TechRadar",
+      "sourceHomepage": "https://www.techradar.com/",
+      "url": "https://www.techradar.com/home/air-quality/i-paid-full-price-for-this-shark-fan-and-its-so-good-that-im-not-even-mad-you-can-get-it-for-48-percent-off-right-now",
+      "publishedAt": "2026-12-25T23:28:38+00:00",
+      "alsoReportedBy": [],
+      "featured": true
+    },
+    {
+      "id": "tech-2026-was-the-year-ai-pace-quitting-became-c29ce0ef",
+      "channel": "tech",
+      "category": "ai",
+      "categoryFa": "هوش مصنوعی",
+      "titleFa": "سال 2026 سالی بود که کنار گذاشتن سرعت هوش مصنوعی به یک موضوع تبدیل شد",
+      "titleEn": "2026 was the year AI pace-quitting became a thing",
+      "isPersianSource": false,
+      "summaryFa": "ترک خشم را فراموش کنید – محققان هوش مصنوعی به دلیل ترس از اینکه توسعه از ایمنی پیشی گرفته است، سرعت خود را کنار می گذارند و به فشار فزاینده ای برای مقرراتی دامن می زنند که می تواند رقابت به سوی ابرهوش در سال 2027 و پس از آن را تغییر دهد. این گزارش در حوزهٔ هوش مصنوعی توسط رسانهٔ معتبر TechCrunch منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: هوش مصنوعی (هوش مصنوعی)",
+        "منبع اصلی انتشار: TechCrunch"
+      ],
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/nick-fewings-GpplHQ-fyvA-unsplash.jpg?resize=1200,800",
+      "sourceId": "techcrunch",
+      "sourceName": "TechCrunch",
+      "sourceHomepage": "https://techcrunch.com/",
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "publishedAt": "2026-12-25T23:25:29+00:00",
+      "alsoReportedBy": [],
+      "featured": true
+    },
+    {
+      "id": "tech-tech-5aab5ea9",
+      "channel": "tech",
+      "category": "gadgets",
+      "categoryFa": "گجت و موبایل",
+      "titleFa": "ساعت هوشمند پبل با یک به‌روزرسانی نرم‌افزاری تقریباً دو برابر بیشتر شارژ نگه می‌دارد",
+      "titleEn": "",
+      "isPersianSource": true,
+      "summaryFa": "پبل با انتشار یک به‌روزرسانی نرم‌افزاری بزرگ برای ساعت‌های هوشمند خود، قابلیت‌های جدید و جهش چشمگیر در شارژدهی باتری را در دسترس کاربران قرار داد. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر زومیت منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
+        "منبع اصلی انتشار: زومیت"
+      ],
+      "image": "https://api2.zoomit.ir/media/pebble-smartwatch-orange-strap-6b2e090c8459ffbfb3b1ae9a?w=1920&q=75",
+      "sourceId": "zoomit",
+      "sourceName": "زومیت",
+      "sourceHomepage": "https://www.zoomit.ir/",
+      "url": "https://www.zoomit.ir/wearables/473768-pebble-smartwatch-major-update-rollout/",
+      "publishedAt": "2026-12-25T23:15:00+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-p-valley-star-nicco-annan-on-what-a-happy-814009b8",
+      "channel": "tech",
+      "category": "gadgets",
+      "categoryFa": "گجت و موبایل",
+      "titleFa": "نیکو عنان ستاره سریال P-Valley در مورد پایان خوش برای عمو کلیفورد",
+      "titleEn": "‘P-Valley’ Star Nicco Annan on What a Happy Ending Means for Uncle Clifford",
+      "isPersianSource": false,
+      "summaryFa": "در حالی که سریال از نیمه راه برای فصل آخر خود می گذرد، آینده ایده آلی برای عمو کلیفورد چگونه خواهد بود؟. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر CNET منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
+        "منبع اصلی انتشار: CNET"
+      ],
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/pvalley-season-3-unc-clifford-lil-murda.jpg",
+      "sourceId": "cnet",
+      "sourceName": "CNET",
+      "sourceHomepage": "https://www.cnet.com/",
+      "url": "https://www.cnet.com/culture/entertainment/p-valley-star-nicco-annan-uncle-clifford-interview/",
+      "publishedAt": "2026-12-25T23:00:14+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-walmart-s-apple-pay-rollout-is-back-on-tra-da8e035b",
+      "channel": "tech",
+      "category": "gadgets",
+      "categoryFa": "گجت و موبایل",
+      "titleFa": "عرضه Apple Pay Walmart برای خریداران آنلاین به مسیر خود بازگشته است",
+      "titleEn": "Walmart’s Apple Pay rollout is back on track for online shoppers",
+      "isPersianSource": false,
+      "summaryFa": "Apple Pay در حال بازگشت به کانال های آنلاین Walmart است. این هفته، پس از ناپدید شدن آن در ماه گذشته، متوجه شدم این گزینه هنگام خرید آنلاین در Walmart دوباره در دسترس بود. این شرکت همچنین برنامه‌های خود را برای ارائه کامل پشتیبانی تأیید می‌کند - ناپدید شدن را فقط یک اتفاق کوتاه می‌کند. بیشتر…. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر 9to5Mac منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
+        "منبع اصلی انتشار: 9to5Mac · بازتاب هم‌زمان در MacRumors"
+      ],
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/08/apple-pay-walmart.jpg?quality=82&strip=all&w=1600",
+      "sourceId": "9to5mac",
+      "sourceName": "9to5Mac",
+      "sourceHomepage": "https://9to5mac.com/",
+      "url": "https://9to5mac.com/2026/12/25/walmart-apple-pay-online-rollout-early-2027/",
+      "publishedAt": "2026-12-25T22:28:40+00:00",
+      "alsoReportedBy": [
+        "MacRumors"
+      ],
+      "featured": false
+    },
+    {
+      "id": "tech-tech-c0a9f704",
+      "channel": "tech",
+      "category": "software",
+      "categoryFa": "نرم‌افزار و امنیت",
+      "titleFa": "یک مجوز قدیمی، خسارتی چندمیلیون‌دلاری؛ جزئیات حمله سایبری به «باتر نتورک»",
+      "titleEn": "",
+      "isPersianSource": true,
+      "summaryFa": "پروتکل میان‌زنجیره‌ای باتر نتورک پس از نفوذ به قراردادهای هوشمند و سرقت ۳٫۲ میلیون دلار، خواستار لغو فوری دسترسی‌ها شد. این گزارش در حوزهٔ نرم‌افزار و امنیت توسط رسانهٔ معتبر زومیت منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: نرم‌افزار و امنیت (نرم‌افزار و امنیت)",
+        "منبع اصلی انتشار: زومیت"
+      ],
+      "image": "https://api2.zoomit.ir/media/cover-6a3a567a2c76e631e3da6a41?w=1920&q=75",
+      "sourceId": "zoomit",
+      "sourceName": "زومیت",
+      "sourceHomepage": "https://www.zoomit.ir/",
+      "url": "https://www.zoomit.ir/cryptocurrency/473767-butter-network-exploit-drains-millions/",
+      "publishedAt": "2026-12-25T21:40:00+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-google-s-new-850-million-uruguay-data-cent-35979cf1",
+      "channel": "tech",
+      "category": "gadgets",
+      "categoryFa": "گجت و موبایل",
+      "titleFa": "مرکز داده جدید 850 میلیون دلاری گوگل در اروگوئه دارای یک سیستم خنک کننده کاملاً جدید است که می تواند به مشکلات انتشار گازهای گلخانه ای در آینده کمک کند.",
+      "titleEn": "Google's new $850 million Uruguay data center sports an all-new cooling system which could help with emission woes going forward",
+      "isPersianSource": false,
+      "summaryFa": "گوگل یک مرکز داده جدید 850 میلیون دلاری را در اروگوئه افتتاح کرده است لس تروس دومین مرکز داده گوگل در آمریکای لاتین می شود این مرکز منابع محاسباتی را برای خدمات آنلاین اصلی گوگل فراهم می کند. تاسیسات Los Teros، در Parque de las Ciencias در Canelones واقع شده است، جایی که فعالیت‌های ساخت و ساز در سال 2024 آغاز شد. ارقام دولتی منتشر شده در طول راه‌اندازی پروژه، تعهد مالی را بالای 850 میلیون دلار نشان می‌دهد که شامل تملک زمین. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر TechRadar منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
+        "منبع اصلی انتشار: TechRadar"
+      ],
+      "image": "https://cdn.mos.cms.futurecdn.net/4ZZdD4s78aFud2XaM3S5W-1920-80.png",
+      "sourceId": "techradar",
+      "sourceName": "TechRadar",
+      "sourceHomepage": "https://www.techradar.com/",
+      "url": "https://www.techradar.com/pro/googles-new-usd850-million-uruguay-data-center-sports-an-all-new-cooling-system-which-could-help-with-emission-woes-going-forward",
+      "publishedAt": "2026-12-25T21:20:00+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-windows-11-26h2-can-now-run-on-23-year-old-0864cdcc",
+      "channel": "tech",
+      "category": "hardware",
+      "categoryFa": "سخت‌افزار و تراشه",
+      "titleFa": "ویندوز 11 26H2 به لطف WinPOPBit 1.1 اکنون می تواند روی پردازنده های AMD Athlon 64 23 ساله اجرا شود.",
+      "titleEn": "Windows 11 26H2 Can Now Run on 23-Year-Old AMD Athlon 64 CPUs Thanks to WinPOPBit 1.1",
+      "isPersianSource": false,
+      "summaryFa": "سخت‌افزار سخت‌افزاری مایکروسافت برای ویندوز 11، علاقه‌مندان را از یافتن راه‌های مبتکرانه برای دمیدن جان تازه‌ای به رایانه‌های چند دهه‌ای بازنداشته است. آخرین نمونه از WinPOPBit 1.1، یک ابزار منبع باز است که طبق گزارشات، حتی اولین پردازنده‌های x86-64 از سال 2003 را قادر می‌سازد تا ویندوز 11 26H2 و بیلدهای جدیدتر را اجرا کنند. WinPOPBit 1.1 ویندوز 11 26H2 و 27H2 را با کار بر روی دستورالعمل های CPU از دست رفته به CPU های AMD و Intel باستانی می آورد همانطور که توسط Bob Pony در X نشان داده شده است، Windows 11 27H2 Insider Build 29728 مایکروسافت می تواند بر روی سیستم مجهز به سوکت AMD44 AMD 75 اجرا شود. این گزارش در حوزهٔ سخت‌افزار توسط رسانهٔ معتبر Wccftech منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: سخت‌افزار و تراشه (سخت‌افزار)",
+        "منبع اصلی انتشار: Wccftech"
+      ],
+      "image": "https://cdn.wccftech.com/wp-content/uploads/2026/12/WinPOPBit-Feature.jpg",
+      "sourceId": "wccftech",
+      "sourceName": "Wccftech",
+      "sourceHomepage": "https://wccftech.com/",
+      "url": "https://wccftech.com/windows-11-26h2-can-now-run-on-23-year-old-amd-athlon-64-cpus-thanks-to-winpopbit-1-1/",
+      "publishedAt": "2026-12-25T21:01:16+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-got-a-new-iphone-how-to-get-free-temporary-af60a25f",
+      "channel": "tech",
+      "category": "gadgets",
+      "categoryFa": "گجت و موبایل",
+      "titleFa": "آیفون جدید دارید؟ نحوه دریافت حافظه موقت رایگان iCloud",
+      "titleEn": "Got a New iPhone? How to Get Free Temporary iCloud Storage",
+      "isPersianSource": false,
+      "summaryFa": "اگر آیفون یا آیپد جدیدی برای کریسمس دارید و فضای ذخیره‌سازی iCloud کافی برای پشتیبان‌گیری از دستگاه قدیمی خود ندارید، اپل فضای اضافی مورد نیاز را به صورت رایگان در اختیار شما قرار می‌دهد. اپل این ویژگی را با iOS 15 معرفی کرد. چه 5 گیگابایت فضای ذخیره‌سازی رایگان خود را پر کرده باشید و چه به سقف برنامه پولی iCloud+ رسیده باشید. برای ایجاد یک نسخه پشتیبان موقت، ابتدا مطمئن شوید که آیفون قدیمی شما آخرین نسخه iOS را اجرا می کند. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر MacRumors منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
+        "منبع اصلی انتشار: MacRumors"
+      ],
+      "image": "https://images.macrumors.com/article-new/2026/07/General-iCloud-App-Feature.jpg",
+      "sourceId": "macrumors",
+      "sourceName": "MacRumors",
+      "sourceHomepage": "https://www.macrumors.com/",
+      "url": "https://www.macrumors.com/2026/12/25/how-to-get-free-icloud-storage/",
+      "publishedAt": "2026-12-25T21:00:12+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-your-next-set-of-power-tools-may-include-b-33e769f2",
+      "channel": "tech",
+      "category": "gadgets",
+      "categoryFa": "گجت و موبایل",
+      "titleFa": "مجموعه بعدی ابزارهای برقی شما ممکن است شامل بلوتوث باشد — دلیل آن در اینجا آمده است",
+      "titleEn": "Your next set of power tools may include Bluetooth — here's why",
+      "isPersianSource": false,
+      "summaryFa": "ابزارهای برقی بلوتوث دارای مزایای قانونی هستند، اما همه نیازی به خرید آنها ندارند. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر Engadget منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
+        "منبع اصلی انتشار: Engadget"
+      ],
+      "image": "https://www.engadget.com/img/gallery/your-next-set-of-power-tools-may-include-bluetooth-heres-why/l-intro-1797108529.jpg",
+      "sourceId": "engadget",
+      "sourceName": "Engadget",
+      "sourceHomepage": "https://www.engadget.com/",
+      "url": "https://www.engadget.com/2356418/why-set-power-tools-may-include-bluetooth/",
+      "publishedAt": "2026-12-25T21:00:00+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-google-s-gfxstream-for-vulkan-in-vms-remov-ee3be44c",
+      "channel": "tech",
+      "category": "software",
+      "categoryFa": "نرم‌افزار و امنیت",
+      "titleFa": "GFXSTREAM گوگل برای Vulkan در ماشین های مجازی برای Mesa 27.0 برای تمرکز بر ونوس حذف شد",
+      "titleEn": "Google's GFXSTREAM For Vulkan In VMs Removed For Mesa 27.0 To Focus On Venus",
+      "isPersianSource": false,
+      "summaryFa": "ادغام روز کریسمس با Mesa 27.0 GFXSTREAM را حذف کرد. GFXSTREAM یک پیاده سازی درایور مجازی سازی Vulkan منبع باز در Mesa است که توسط گوگل توسعه داده شد و دو سال پیش در Mesa آپ استریم شد. GFXSTREAM تماس های API گرافیکی را از یک مهمان به میزبان به صورت سریالی و ارسال می کند. اما اکنون به دلیل عدم نگهداری و وجود جایگزین Venus نیز در Mesa، برای نسخه اصلی بعدی Mesa حذف شده است. این گزارش در حوزهٔ نرم‌افزار و امنیت توسط رسانهٔ معتبر Phoronix منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: نرم‌افزار و امنیت (نرم‌افزار و امنیت)",
+        "منبع اصلی انتشار: Phoronix"
+      ],
+      "image": "",
+      "sourceId": "phoronix",
+      "sourceName": "Phoronix",
+      "sourceHomepage": "https://www.phoronix.com/",
+      "url": "https://www.phoronix.com/news/Mesa-27.0-Drops-GFXSTREAM",
+      "publishedAt": "2026-12-25T20:45:15+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-how-to-watch-australia-vs-new-zealand-for-be1a0683",
+      "channel": "tech",
+      "category": "gadgets",
+      "categoryFa": "گجت و موبایل",
+      "titleFa": "نحوه تماشای رایگان بازی استرالیا و نیوزلند: پخش زنده و کانال های تلویزیونی برای روز اول آزمون سوم",
+      "titleEn": "How to watch Australia vs New Zealand for FREE: Live Streams & TV Channels for 1st Day of 3rd Test",
+      "isPersianSource": false,
+      "summaryFa": "پخش‌های زنده تست سوم استرالیا و نیوزلند را تماشا کنید، زیرا Black Caps تنها به دومین پیروزی سری خود در خاک استرالیا نگاه می‌کند، و اولین پیروزی آنها از سال 1985 است. 1-0 با دو تست برای بازی، نیوزیلند از موقعیتی با قدرت واقعی به زمین کریکت ملبورن می‌رود - و این قبل از اینکه به مسائل پرسنلی استرالیا بپردازیم. میچل سانتنر پس از بهبودی از شکستگی دست به تیم ملحق شده است، اگرچه راچین راویندرا تا کنون یکی از ستاره‌های این مجموعه بوده است که با سه ویکت او در روز آخر در آدلاید ساخته شده است. در همین حال، پت کامینز، جاش هزلوود و الکس کری به نظر می‌رسند که بازی کنند. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر TechRadar منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
+        "منبع اصلی انتشار: TechRadar"
+      ],
+      "image": "https://cdn.mos.cms.futurecdn.net/4HGtcsgBD2DkuFVji5WLPc-1920-80.jpg",
+      "sourceId": "techradar",
+      "sourceName": "TechRadar",
+      "sourceHomepage": "https://www.techradar.com/",
+      "url": "https://www.techradar.com/entertainment/cricket/watch-australia-vs-new-zealand-3rd-test-free",
+      "publishedAt": "2026-12-25T20:30:00+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-rewatching-the-lord-of-the-rings-this-chri-4c308376",
+      "channel": "tech",
+      "category": "gadgets",
+      "categoryFa": "گجت و موبایل",
+      "titleFa": "در کریسمس امسال ارباب حلقه ها را دوباره تماشا می کنید؟ با آزمون ما دانش خود را در زمینه سرزمین میانه آزمایش کنید",
+      "titleEn": "Rewatching The Lord of the Rings this Christmas? Put your Middle-earth knowledge to the test with our quiz",
+      "isPersianSource": false,
+      "summaryFa": "شما برای دومین بار صبحانه خورده اید، مقدار زیادی تنقلات دارید و هیچ برنامه ای برای خروج از خانه برای 12 ساعت آینده نداشته اید. تا آنجایی که سنت‌های کریسمس پیش می‌رود، بازی ماراتن فیلم‌های ارباب حلقه‌ها یکی از بهترین‌ها است. اما در حالی که ممکن است دقیقاً بدانید چه زمانی باید فریاد بزنید \"نمی گذری!\" در تلویزیون خود و سخنرانی آراگورن در دروازه سیاه را حفظ کرده اید، واقعا چقدر در مورد دنیای گسترده تر تالکین می دانید؟ از زمانی که هابیت در سال 1937 منتشر شد، نسل هایی از طرفداران فانتزی راه خود را به سرزمین میانه پیدا کردند. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر TechRadar منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
+        "منبع اصلی انتشار: TechRadar"
+      ],
+      "image": "https://cdn.mos.cms.futurecdn.net/SugihBWGYrYueQKjdEUxs3-1920-80.png",
+      "sourceId": "techradar",
+      "sourceName": "TechRadar",
+      "sourceHomepage": "https://www.techradar.com/",
+      "url": "https://www.techradar.com/entertainment/are-you-a-tolkien-scholar-or-just-here-for-second-breakfast-take-our-lord-of-the-rings-quiz",
+      "publishedAt": "2026-12-25T20:00:00+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-samsung-980-pro-s-ssd-health-dropped-to-0-91211075",
+      "channel": "tech",
+      "category": "hardware",
+      "categoryFa": "سخت‌افزار و تراشه",
+      "titleFa": "سلامت SSD سامسونگ 980 PRO پس از نوشتن 129 ترابایت به 0 درصد کاهش یافت، علیرغم اینکه ظرفیت 1 ترابایتی برای 4 برابر استقامت دارد. همه نشانه ها به سیستم عامل قدیمی تر و باگ اشاره دارند",
+      "titleEn": "Samsung 980 PRO’s SSD Health Dropped To 0% After Just 129TB Writes, Despite 1TB Capacity Rated For 4x The Endurance; All Signs Point To Older, Buggy Firmware",
+      "isPersianSource": false,
+      "summaryFa": "یک SSD NVMe از نام آشنای مانند سامسونگ، قابلیت اطمینان و طول عمر را برای خریدار تضمین می کند، به همین دلیل است که این ها اغلب ممتاز هستند. متأسفانه، یکی از کاربران گزارش می دهد که ویندوز پس از کاهش سلامت SSD 1 ترابایتی 980 PRO به 0 درصد، در دمای 55 درجه سانتیگراد و 129361 گیگابایت کل هاست، هشدار خرابی درایو صادر کرد. در حالی که هر درایو حالت جامد در هر مرحله مستعد خرابی است، این احتمال وجود دارد که خرابی 980 PRO ناشی از سیستم عامل باگ باشد. این فقط 980 PRO نیست که پیش از موعد به دلیل سیستم عامل باگ از کار افتاد، بلکه 990 PRO [...] مقاله کامل را در. این گزارش در حوزهٔ سخت‌افزار توسط رسانهٔ معتبر Wccftech منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: سخت‌افزار و تراشه (سخت‌افزار)",
+        "منبع اصلی انتشار: Wccftech"
+      ],
+      "image": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Samsung-980-PRO-1TB-SSD-health-dropped-to-0-percent-1456x819.jpg",
+      "sourceId": "wccftech",
+      "sourceName": "Wccftech",
+      "sourceHomepage": "https://wccftech.com/",
+      "url": "https://wccftech.com/samsung-980-pro-1tb-0-percent-health-129tb-buggy-firmware/",
+      "publishedAt": "2026-12-25T19:56:41+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
     {
       "id": "tech-tech-8caa0b5e",
       "channel": "tech",
@@ -289,7 +622,7 @@ window.__VALHALLA_TECH_NEWS__ = {
       "url": "https://digiato.com/astronomy/universe-created-its-own-time-machines",
       "publishedAt": "2026-12-25T19:30:00+00:00",
       "alsoReportedBy": [],
-      "featured": true
+      "featured": false
     },
     {
       "id": "tech-now-that-s-a-dream-tree-scientists-create-c926dd50",
@@ -311,7 +644,7 @@ window.__VALHALLA_TECH_NEWS__ = {
       "url": "https://www.techradar.com/pro/now-thats-a-dream-tree-scientists-create-a-christmas-tree-out-of-a-single-molecule-composed-of-39-carbon-atoms",
       "publishedAt": "2026-12-25T19:05:00+00:00",
       "alsoReportedBy": [],
-      "featured": true
+      "featured": false
     },
     {
       "id": "tech-5-siri-ai-tricks-every-iphone-user-should-9f6e6fde",
@@ -333,7 +666,7 @@ window.__VALHALLA_TECH_NEWS__ = {
       "url": "https://www.techradar.com/ai-platforms-assistants/got-a-new-iphone-for-christmas-here-are-5-amazing-things-you-should-try-with-siri-ai-straight-away",
       "publishedAt": "2026-12-25T19:00:00+00:00",
       "alsoReportedBy": [],
-      "featured": true
+      "featured": false
     },
     {
       "id": "tech-how-to-watch-the-amandaland-christmas-spec-013ab59d",
@@ -802,8 +1135,8 @@ window.__VALHALLA_TECH_NEWS__ = {
       "channel": "tech",
       "category": "gadgets",
       "categoryFa": "گجت و موبایل",
-      "titleFa": "ساخت سیستم دفاعی پهپاد مایکروویو خانگی با برد 1640 فوت فقط 270 دلار هزینه دارد - ویدئویی نشان می دهد که یک ابزار بزرگ چهار کوادکوپتر را ساقط می کند.",
-      "titleEn": "Homemade 1,640ft-range microwave drone defense system costs just $270 to make — video demonstrates large contraption downing four quadcopters",
+      "titleFa": "ساخت سیستم دفاعی پهپاد مایکروویو خانگی با برد 1640 فوتی تنها 270 دلار هزینه دارد",
+      "titleEn": "Homemade 1,640ft-range microwave drone defense system costs just $270 to make",
       "isPersianSource": false,
       "summaryFa": "Tech Ingredients، سازنده کامپیوترهای چوبی و خمیر حرارتی، در دفاع از هواپیماهای بدون سرنشین دموکراتیک فعالیت کرده است. در یک ویدیوی جدید در کانال یوتیوب این کسب و کار کوچک، یک قاتل پهپاد دست ساز با برد 1640 فوت (500 متر) را نشان داد که جمع آوری آن در مجموع حدود 270 دلار هزینه دارد. بخش های ویدیویی وجود دارد که در مورد ساخت این سلاح مایکروویو ضد پهپاد به طول می انجامد. فن‌آوران بی‌صبر که می‌خواهند بلافاصله قتل عام کوادکوپترها را به عنوان پیش غذا ببینند، می‌توانند ویدیو را به حدود ۱ ساعت و ۲۲ دقیقه و ۳۰ ثانیه بگذرانند تا ببینند چهار پهپاد متوالی به‌سرعت از هوا خارج می‌شوند. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر Tom's Hardware منتشر شده است.",
       "highlightsFa": [
@@ -956,8 +1289,8 @@ window.__VALHALLA_TECH_NEWS__ = {
       "channel": "tech",
       "category": "hardware",
       "categoryFa": "سخت‌افزار و تراشه",
-      "titleFa": "ساکنان ژاپنی از مرکز داده 170 فوتی در محله شکایت کردند و خواستار طبقه بندی آن به عنوان کارخانه شدند - ساکنان از دود سیاه و گرما شکایت دارند، اما دولت قضاوت را به توسعه دهندگان و دیگران واگذار می کند.",
-      "titleEn": "Japanese residents sue over 170-foot-tall data center in neighborhood, demand it be classified as a factory — residents complain about black smoke and heat, but gov’t leaves judgment call to developers, others",
+      "titleFa": "ساکنان ژاپنی از مرکز داده 170 فوتی در محله شکایت کردند و خواستار طبقه بندی آن به عنوان یک کارخانه شدند.",
+      "titleEn": "Japanese residents sue over 170-foot-tall data center in neighborhood, demand it be classified as a factory",
       "isPersianSource": false,
       "summaryFa": "شهر Inzai، که به دلیل تمرکز مراکز داده، DC Ginza نامیده شده و معادل ویرجینیای شمالی در کشور است، شاهد پروژه دیگری از مرکز داده است. اینزای در حدود 20 مایلی شمال شرقی توکیو واقع شده است که آن را به طور ایده آل نزدیک به پایتخت می کند و همچنین شبکه های برق و فیبر مورد نیاز مراکز داده را ارائه می دهد. با این حال، ژاپن وایر گزارش می دهد که ساکنان ساخت یک تاسیسات تقریباً 170 فوتی (52 متری) درست در قلب شهر را زیر سوال می برند. مرکز داده کلت توکیو اینزای 5، یک سایت با مقیاس 32 مگاواتی، پنجمین پروژه کلت در این شهر است. این گزارش در حوزهٔ سخت‌افزار توسط رسانهٔ معتبر Tom's Hardware منتشر شده است.",
       "highlightsFa": [
@@ -1588,336 +1921,6 @@ window.__VALHALLA_TECH_NEWS__ = {
       "sourceHomepage": "https://videocardz.com/",
       "url": "https://videocardz.com/newz/onexplayer-3-gets-evangelion-eva-01-limited-edition-with-intel-arc-g3-extreme",
       "publishedAt": "2026-12-25T11:23:44+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-element-roku-tv-smart-projector-review-sim-a9781de7",
-      "channel": "tech",
-      "category": "gadgets",
-      "categoryFa": "گجت و موبایل",
-      "titleFa": "بررسی پروژکتور هوشمند تلویزیون Element Roku: Simply Budget",
-      "titleEn": "Element Roku TV Smart Projector Review: Simply Budget",
-      "isPersianSource": false,
-      "summaryFa": "پروژکتور هوشمند تلویزیون Element Roku سطح ابتدایی است، با حداقل ویژگی ها و عملکرد خوب، اما سیستم عامل Roku استفاده از آن را آسان می کند. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر Wired منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
-        "منبع اصلی انتشار: Wired"
-      ],
-      "image": "https://media.wired.com/photos/6b2b210544802f3fb7dc989e/master/pass/Review--Element-Roku-TV-Smart-Projector.jpg",
-      "sourceId": "wired",
-      "sourceName": "Wired",
-      "sourceHomepage": "https://www.wired.com/",
-      "url": "https://www.wired.com/review/element-roku-tv-smart-projector/",
-      "publishedAt": "2026-12-25T11:15:00+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-x-s-free-users-can-now-post-long-form-arti-eda0e565",
-      "channel": "tech",
-      "category": "gadgets",
-      "categoryFa": "گجت و موبایل",
-      "titleFa": "کاربران رایگان X اکنون می توانند مقالات طولانی مدت ارسال کنند",
-      "titleEn": "X's free users can now post long-form articles",
-      "isPersianSource": false,
-      "summaryFa": "X پست های طولانی را در دسترس کاربران رایگان خود قرار داده است. این ویژگی قبلاً محدود به مشترکان پرداخت می شد. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر Engadget منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
-        "منبع اصلی انتشار: Engadget"
-      ],
-      "image": "https://www.engadget.com/img/gallery/xs-free-users-can-now-post-long-form-articles/l-intro-1798196136.jpg",
-      "sourceId": "engadget",
-      "sourceName": "Engadget",
-      "sourceHomepage": "https://www.engadget.com/",
-      "url": "https://www.engadget.com/2356544/x-free-users-long-form-articles/",
-      "publishedAt": "2026-12-25T11:02:53+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-my-smoke-alarm-expired-like-a-carton-of-mi-ddbaaa2b",
-      "channel": "tech",
-      "category": "gadgets",
-      "categoryFa": "گجت و موبایل",
-      "titleFa": "هشدار دود من مانند یک کارتن شیر منقضی شده است - وسایل تعطیلات شما مجبور نیستند",
-      "titleEn": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
-      "isPersianSource": false,
-      "summaryFa": "در این فصل تعطیلات، بسیاری از ما برای افرادی که دوستشان داریم، لوازم الکترونیکی می خریم. قبل از اینکه این کار را انجام دهید، اجازه دهید در مورد هشدار دود خود به شما بگویم. در ماه سپتامبر، هشدار دود من از طریق بلندگوی خود اعلام کرد که در شرف اتمام است. هرگز به این فکر نکرده بودم که زنگ خطر دود مانند یک کارتن شیر از بین برود. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر Ars Technica منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
-        "منبع اصلی انتشار: Ars Technica"
-      ],
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2246315763-1152x648.jpg",
-      "sourceId": "ars-technica",
-      "sourceName": "Ars Technica",
-      "sourceHomepage": "https://arstechnica.com/",
-      "url": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/",
-      "publishedAt": "2026-12-25T11:00:28+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-got-an-apple-gift-card-for-christmas-here-efc02703",
-      "channel": "tech",
-      "category": "software",
-      "categoryFa": "نرم‌افزار و امنیت",
-      "titleFa": "کارت هدیه اپل برای کریسمس دارید؟ در اینجا 10 راه برای خرج کردن حدود 50 دلار وجود دارد",
-      "titleEn": "Got an Apple Gift Card for Christmas? Here Are 10 Ways to Spend Around $50",
-      "isPersianSource": false,
-      "summaryFa": "اگر امروز یک کارت هدیه اپل برای کریسمس دریافت کرده‌اید، ما فهرستی از راه‌های خرج کردن آن را ارائه کرده‌ایم که هر ایده تا 60 دلار قیمت دارد. برای بازخرید گیفت کارت اپل در iPhone یا iPad، App Store را باز کنید، روی عکس خود در گوشه سمت راست بالا ضربه بزنید، روی دکمه «Redeem Code» ضربه بزنید و مراحل را دنبال کنید. در اینجا 10 ایده برای خرید با گیفت کارت اپل آورده شده است: حساب اپل: پس از بازخرید گیفت کارت اپل، وجوه به حساب اپل شما اضافه می شود. اگر بخواهید، می توانید به سادگی پول را در حساب خود بگذارید و به طور خودکار برای هر اشتراک موجودی که برای iCloud+ دارید اعمال می شود. این گزارش در حوزهٔ نرم‌افزار و امنیت توسط رسانهٔ معتبر MacRumors منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: نرم‌افزار و امنیت (نرم‌افزار و امنیت)",
-        "منبع اصلی انتشار: MacRumors"
-      ],
-      "image": "https://images.macrumors.com/article-new/2026/11/apple-gift-card-cyber.jpeg",
-      "sourceId": "macrumors",
-      "sourceName": "MacRumors",
-      "sourceHomepage": "https://www.macrumors.com/",
-      "url": "https://www.macrumors.com/2026/12/25/got-an-apple-gift-card-for-christmas-here-are-10-ways-to-spend-around-50/",
-      "publishedAt": "2026-12-25T11:00:11+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-folding-phones-finally-broke-through-in-20-e97b4990",
-      "channel": "tech",
-      "category": "gadgets",
-      "categoryFa": "گجت و موبایل",
-      "titleFa": "گوشی های تاشو سرانجام در سال 2026 شکست خوردند",
-      "titleEn": "Folding Phones Finally Broke Through in 2026",
-      "isPersianSource": false,
-      "summaryFa": "آیفون Duo اپل سرانجام نادیده گرفتن گوشی های تاشو را غیرممکن کرد و به رقبای اندرویدی رونق ناگهانی داد. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر Wired منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
-        "منبع اصلی انتشار: Wired"
-      ],
-      "image": "https://media.wired.com/photos/6b255694cd8c0e83a5d188fd/master/pass/The%20Year%20Foldables%20Went%20Mainstream_v1.jpg",
-      "sourceId": "wired",
-      "sourceName": "Wired",
-      "sourceHomepage": "https://www.wired.com/",
-      "url": "https://www.wired.com/story/expired-tired-wired-foldable-phones/",
-      "publishedAt": "2026-12-25T11:00:00+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-the-year-every-brand-promised-to-solve-you-891f39e9",
-      "channel": "tech",
-      "category": "software",
-      "categoryFa": "نرم‌افزار و امنیت",
-      "titleFa": "سالی که هر برند قول داد مشکل اسکرول شما را حل کند",
-      "titleEn": "The Year Every Brand Promised to Solve Your Scrolling Problem",
-      "isPersianSource": false,
-      "summaryFa": "در سال 2026، نمی‌توانستم بدون دیدن آگهی‌هایی برای «سرگرمی‌های ضد قیامت» وقت خود را به صورت آنلاین بگذرانم. اما آیا خرید ژورنال، فریزبی یا گلوله نخ واقعاً ما را از گوشی هایمان نجات می دهد؟. این گزارش در حوزهٔ نرم‌افزار و امنیت توسط رسانهٔ معتبر Wired منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: نرم‌افزار و امنیت (نرم‌افزار و امنیت)",
-        "منبع اصلی انتشار: Wired"
-      ],
-      "image": "https://media.wired.com/photos/6b230a3c5f2aae450956957b/master/pass/Doomscrolling%20hobbies%20final.jpg",
-      "sourceId": "wired",
-      "sourceName": "Wired",
-      "sourceHomepage": "https://www.wired.com/",
-      "url": "https://www.wired.com/story/expired-tired-wired-anti-doomscrolling-hobbies/",
-      "publishedAt": "2026-12-25T11:00:00+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-new-game-boy-cartridge-turns-nintendo-s-19-7ed1da03",
-      "channel": "tech",
-      "category": "hardware",
-      "categoryFa": "سخت‌افزار و تراشه",
-      "titleFa": "کارتریج جدید Game Boy دستگاه 1989 نینتندو را به پخش کننده موسیقی MP3 تبدیل می کند.",
-      "titleEn": "New Game Boy cartridge turns Nintendo’s 1989 handheld into a MP3 music player",
-      "isPersianSource": false,
-      "summaryFa": "Nintendo Game Boy یک کارتریج موسیقی اختصاصی با قیمت حدود 91 دلار دریافت می کند توسعه دهنده ژاپنی nanu درباره کارتریج جدید Game Boy خود به نام \"به هر حال\" با ما تماس گرفت. کارتریج را تبدیل می کند... به خواندن ادامه دهید: کارتریج جدید Game Boy دستگاه دستی نینتندو 1989 را به پخش کننده موسیقی MP3 تبدیل می کند. این گزارش در حوزهٔ سخت‌افزار توسط رسانهٔ معتبر VideoCardz منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: سخت‌افزار و تراشه (سخت‌افزار)",
-        "منبع اصلی انتشار: VideoCardz"
-      ],
-      "image": "https://cdn.videocardz.com/1/2026/12/ANYWAY-GAMEBOY-MP3-PLAYER-2.webp",
-      "sourceId": "videocardz",
-      "sourceName": "VideoCardz",
-      "sourceHomepage": "https://videocardz.com/",
-      "url": "https://videocardz.com/newz/new-game-boy-cartridge-turns-nintendos-1989-handheld-into-a-mp3-music-player",
-      "publishedAt": "2026-12-25T10:44:21+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-tech-597d6db4",
-      "channel": "tech",
-      "category": "gadgets",
-      "categoryFa": "گجت و موبایل",
-      "titleFa": "مدارس تهران شنبه ۵ دی حضوری است؛ فعالیت ورزشی در فضای باز ممنوع شد",
-      "titleEn": "",
-      "isPersianSource": true,
-      "summaryFa": "مدارس تهران شنبه ۵ دی با وجود آلودگی هوا حضوری است، اما برگزاری برنامه‌های صبحگاهی و فعالیت‌های ورزشی در فضای باز ممنوع خواهد بود. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر زومیت منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
-        "منبع اصلی انتشار: زومیت"
-      ],
-      "image": "https://api2.zoomit.ir/media/sample-image-upscaled-6b2e487d8459ffbfb3b1aed9?w=1920&q=75",
-      "sourceId": "zoomit",
-      "sourceName": "زومیت",
-      "sourceHomepage": "https://www.zoomit.ir/",
-      "url": "https://www.zoomit.ir/iran-news/473791-tehran-schools-in-person-classes-air-pollution-restrictions/",
-      "publishedAt": "2026-12-25T10:43:41+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-s27-200-02d596c8",
-      "channel": "tech",
-      "category": "gadgets",
-      "categoryFa": "گجت و موبایل",
-      "titleFa": "مشخصات کامل سری گلکسی S27 سامسونگ فاش شد؛ از دوربین 200 مگاپیکسلی تا تراشه جدید اسنپدراگون",
-      "titleEn": "",
-      "isPersianSource": true,
-      "summaryFa": "انتظار می‌رود سری گلکسی S27 سامسونگ در اواخر ژانویه یا اوایل فوریه معرفی شود. اکنون یکی از افشاگران در شبکه اجتماعی X جزئیات مشخصات هر 4 مدل این خانواده را منتشر کرده است. طبق این گزارش گلکسی S27 از نظر مشخصات تقریباً هیچ تفاوتی با گلکسی S26 نخواهد داشت و تنها به تراشه جدید اگزینوس 2700 مجهز می‌شود. گلکسی S27+ نیز ظاهراً همین رویکرد را در پیش می‌گیرد و مشخصات آن تا حد زیادی مشابه گلکسی S26+ خواهد بود؛ با این تفاوت که تراشه UWB موجود در نسل قبلی از این مدل حذف می‌شود. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر سخت‌افزار مگ منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
-        "منبع اصلی انتشار: سخت‌افزار مگ"
-      ],
-      "image": "https://sakhtafzarmag.com/wp-content/uploads/2026/12/samsung-galaxy-s27-series-specs-leak-576x324.jpg",
-      "sourceId": "sakhtafzarmag",
-      "sourceName": "سخت‌افزار مگ",
-      "sourceHomepage": "https://www.sakhtafzarmag.com/",
-      "url": "https://sakhtafzarmag.com/samsung-galaxy-s27-series-specs-leak/",
-      "publishedAt": "2026-12-25T10:30:00+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-tiny-trackers-are-unlocking-the-lives-of-i-f4d08581",
-      "channel": "tech",
-      "category": "gadgets",
-      "categoryFa": "گجت و موبایل",
-      "titleFa": "ردیاب های کوچک قفل زندگی حشرات را باز می کنند",
-      "titleEn": "Tiny trackers are unlocking the lives of insects",
-      "isPersianSource": false,
-      "summaryFa": "جارت دانیلز در اپلیکیشنی روی گوشی خود می‌توانست خطی از نقاط آبی کوچک را ببیند که از مرکز فلوریدا به سمت شمال حرکت می‌کنند. آنها از نزدیکی Gainesville شروع کردند و دوباره در نزدیکی آتلانتا، در شرق تنسی، و در نهایت در جنوب شرقی اوهایو ظاهر شدند. دنیلز، حشره شناس در دانشگاه فلوریدا، در حال تماشای یک پروانه سلطنتی بود که به شمال مهاجرت می کرد و صدها مایل از مکزیک می رفت. دانیلز در میان تعداد فزاینده‌ای از محققین است که نوعی اینترنت حشرات را ایجاد می‌کند که توسط شبکه‌های ردیاب‌های کوچک متصل به موجوداتی مانند پروانه‌ها و زنبورها تغذیه می‌شود. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر MIT Technology Review منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
-        "منبع اصلی انتشار: MIT Technology Review"
-      ],
-      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/usfws-tagged-black-and-gold-bumble-bee-participates-behavioral-study-thumb.jpg?resize=1200,600",
-      "sourceId": "mit-tech-review",
-      "sourceName": "MIT Technology Review",
-      "sourceHomepage": "https://www.technologyreview.com/",
-      "url": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
-      "publishedAt": "2026-12-25T10:00:00+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-the-ocarina-of-time-remake-reminded-me-how-bdabe11d",
-      "channel": "tech",
-      "category": "gadgets",
-      "categoryFa": "گجت و موبایل",
-      "titleFa": "بازسازی Ocarina of Time به من یادآوری کرد که چقدر دلم برای بازی های کلاسیک 3D Zelda تنگ شده است و توسعه دهندگان Onimusha: Way of the Swords می توانند کاندیدای عالی برای بازگشت آن باشند.",
-      "titleEn": "The Ocarina of Time remake reminded me how much I miss the classic 3D Zelda games, and Onimusha: Way of the Swords developers could be the perfect candidates for its return",
-      "isPersianSource": false,
-      "summaryFa": "نگاهی به گفتگوی امسال «بازی سال» کاملاً منحصر به فرد بوده است. در حالی که بازسازی ها بارها راه خود را به بحث باز کرده اند، معمولاً برای کسانی که تا حدودی به طور بنیادی مطالب منبع را تنظیم می کنند، در نظر گرفته شده است. بازی‌هایی مانند بازسازی‌های Capcom's Resident Evil یا سه‌گانه Final Fantasy 7 از Square Enix بیشتر شبیه بازسازی‌هایی هستند که ما در فیلم‌ها به دیدن آن عادت کرده‌ایم، جایی که صحنه و داستان یک فیلم را در ابعاد گسترده‌اش می‌گیرد اما چیز جدیدی از آن می‌سازد. به همین دلیل است که جای تعجب دارد که The Legend of Zelda: Ocarina of Time – که تقریباً مشابه ضربات نسخه اصلی است –. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر TechRadar منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
-        "منبع اصلی انتشار: TechRadar"
-      ],
-      "image": "https://cdn.mos.cms.futurecdn.net/sciJ8xaDPFgzpm2KJpiRUQ-1920-80.jpg",
-      "sourceId": "techradar",
-      "sourceName": "TechRadar",
-      "sourceHomepage": "https://www.techradar.com/",
-      "url": "https://www.techradar.com/gaming/the-ocarina-of-time-remake-reminded-me-how-much-i-miss-the-classic-3d-zelda-games-and-onimusha-way-of-the-swords-developers-could-be-the-perfect-candidates-for-its-return",
-      "publishedAt": "2026-12-25T10:00:00+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-tcl-confirms-world-s-first-sqd-mini-led-mo-2fc5138c",
-      "channel": "tech",
-      "category": "hardware",
-      "categoryFa": "سخت‌افزار و تراشه",
-      "titleFa": "TCL اولین مانیتور LED SQD-Mini جهان را برای CES 2027 تایید کرد",
-      "titleEn": "TCL confirms world’s first SQD-Mini LED monitor for CES 2027",
-      "isPersianSource": false,
-      "summaryFa": "TCL فناوری Super Quantum Dot را به مانیتورها می آورد TCL تأیید کرده است که اولین مانیتور LED SQD-Mini جهان را در نمایشگاه CES 2027 به نمایش خواهد گذاشت. این گزارش در حوزهٔ سخت‌افزار توسط رسانهٔ معتبر VideoCardz منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: سخت‌افزار و تراشه (سخت‌افزار)",
-        "منبع اصلی انتشار: VideoCardz"
-      ],
-      "image": "https://cdn.videocardz.com/1/2026/12/TCL-SQD-MINI-LED-MONITOR-HERO.jpg",
-      "sourceId": "videocardz",
-      "sourceName": "VideoCardz",
-      "sourceHomepage": "https://videocardz.com/",
-      "url": "https://videocardz.com/newz/tcl-confirms-worlds-first-sqd-mini-led-monitor-for-ces-2027",
-      "publishedAt": "2026-12-25T09:38:50+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-tech-e854ddfd",
-      "channel": "tech",
-      "category": "hardware",
-      "categoryFa": "سخت‌افزار و تراشه",
-      "titleFa": "کلاهبرداران با نام بابک زنجانی از دارایی‌های دیجیتال مردم سوءاستفاده می‌کنند",
-      "titleEn": "",
-      "isPersianSource": true,
-      "summaryFa": "در جدیدترین گزارش‌های مربوط به پرونده‌های کلاهبرداری در حوزه رمزارزها، وکیل بابک زنجانی از بروز یک کلاهبرداری گسترده با استفاده از هویت جعلی او خبر داد. برای مطالعه ادامه خبر «کلاهبرداری با جعل نام بابک زنجانی» همراه ما باشید. طبق اعلام رسول کوهپایه‌زاده، کلاهبرداران با سوءاستفاده از شهرت و نام بابک زنجانی، کاربران را در پلتفرم تلگرام فریب داده و اقدام به جذب و سرقت دارایی‌های دیجیتال آن‌ها کرده‌اند. گزارش‌ها از آن حکایت دارند که این گروه کلاهبردار با بهره‌گیری از مجموعه DotOne و ادعای مدیریت سرمایه‌ها، کاربران را به سمت انتقال ارز‌های دیجیتال خود ترغیب می‌کردند. این گزارش در حوزهٔ سخت‌افزار توسط رسانهٔ معتبر سخت‌افزار مگ منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: سخت‌افزار و تراشه (سخت‌افزار)",
-        "منبع اصلی انتشار: سخت‌افزار مگ"
-      ],
-      "image": "https://sakhtafzarmag.com/wp-content/uploads/2026/12/220141CsJN-1797724684-576x324.jpg",
-      "sourceId": "sakhtafzarmag",
-      "sourceName": "سخت‌افزار مگ",
-      "sourceHomepage": "https://www.sakhtafzarmag.com/",
-      "url": "https://sakhtafzarmag.com/babak-zanjani-crypto-scam-telegram/",
-      "publishedAt": "2026-12-25T09:30:00+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-claude-opus-5-5-hacked-a-gigabyte-oled-gam-096454a2",
-      "channel": "tech",
-      "category": "ai",
-      "categoryFa": "هوش مصنوعی",
-      "titleFa": "Claude Opus 5.5 یک مانیتور گیمینگ OLED گیگابایتی را هک کرد تا یک سوئیچ کم نور را باز کند زیرا یکی از Modder به دنبال نمایش بهتر و روشن تر در Path of Exile 2 بود.",
-      "titleEn": "Claude Opus 5.5 Hacked A GIGABYTE OLED Gaming Monitor To Unlock A Dimming Switch Because One Modder Wanted Better, Brighter Viewing In Path of Exile 2",
-      "isPersianSource": false,
-      "summaryFa": "دارندگان مانیتورهای بازی OLED که از کم شدن روشنایی تهاجمی در طول بازی‌های سنگین HUD مانند Path of Exile 2، صحنه‌های فیلم تاریک، یا جلسات کدنویسی اواخر شب ناامید شده‌اند، اکنون به لطف یک موددر، راه‌حلی برای GitHub دارند. او با استفاده از MO27Q28G گیگابایت، یک پروژه سفت‌افزار سفارشی غیررسمی به نام «mo27q28g_cfw06_static_control_enabler» منتشر کرده است که با کمک Claude Opus 5.5 Anthropic ساخته شده است و کلید خاکستری کنترل استاتیک مانیتور را باز می‌کند. یک وصله یک بایتی کنترل استاتیک را در مانیتور گیمینگ OLED گیگابایت بازیابی می‌کند، اما کاربران با بریکینگ، گارانتی و سوختن مواجه خواهند شد. این گزارش در حوزهٔ هوش مصنوعی توسط رسانهٔ معتبر Wccftech منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: هوش مصنوعی (هوش مصنوعی)",
-        "منبع اصلی انتشار: Wccftech"
-      ],
-      "image": "https://cdn.wccftech.com/wp-content/uploads/2026/12/GIGABYTE-OLED-gaming-monitor-hack-using-Claude-Opus-5.5-1456x819.jpg",
-      "sourceId": "wccftech",
-      "sourceName": "Wccftech",
-      "sourceHomepage": "https://wccftech.com/",
-      "url": "https://wccftech.com/claude-opus-5-5-gigabyte-oled-mod-path-of-exile-2/",
-      "publishedAt": "2026-12-25T09:14:20+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-here-s-what-macrumors-readers-got-for-chri-3b35aaa7",
-      "channel": "tech",
-      "category": "hardware",
-      "categoryFa": "سخت‌افزار و تراشه",
-      "titleFa": "در اینجا چیزی است که خوانندگان MacRumors برای کریسمس ۲۵ سال پیش دریافت کردند",
-      "titleEn": "Here's What MacRumors Readers Got for Christmas 25 Years Ago",
-      "isPersianSource": false,
-      "summaryFa": "بیست و پنج سال پیش در چنین روزی، عضو انجمن MacRumors \"جفتفیلد\" از او پرسید، \"برای کریسمس چه چیزهای سیبی گرفتی؟\" \"GeneralAntilles\" یک پاور مک جی 4 با فرکانس 867 مگاهرتز داشت که اپل آن را به قیمت 2499 دلار فروخت. \"sparkleyton\" اولین مک خود را به عنوان هدیه اولیه کریسمس دریافت کرد. آی‌بوک 600 مگاهرتزی دارای یک درایو دی‌وی‌دی، یک هارد 30 گیگابایتی و 640 مگابایت رم بود که بیشترین میزانی را که می‌توانست در خود جای دهد. Wi-Fi نیاز به یک کارت AirPort جداگانه داشت که آن هم جزو هدایا بود. این گزارش در حوزهٔ سخت‌افزار توسط رسانهٔ معتبر MacRumors منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: سخت‌افزار و تراشه (سخت‌افزار)",
-        "منبع اصلی انتشار: MacRumors"
-      ],
-      "image": "https://images.macrumors.com/article-new/2026/11/apple-logo-holiday-feature.jpg",
-      "sourceId": "macrumors",
-      "sourceName": "MacRumors",
-      "sourceHomepage": "https://www.macrumors.com/",
-      "url": "https://www.macrumors.com/2026/12/25/what-readers-got-for-christmas-25-years-ago/",
-      "publishedAt": "2026-12-25T09:00:09+00:00",
       "alsoReportedBy": [],
       "featured": false
     }
