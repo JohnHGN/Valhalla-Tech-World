@@ -35,5 +35,10 @@ jobs:
             git config user.email "actions@users.noreply.github.com"
             git add assets/news/
             git commit -m "chore(news): auto-sync live tech & gaming feeds"
-            git push
+            for attempt in 1 2 3; do
+              git pull --rebase --autostash origin main && git push && exit 0
+              echo "Push attempt ${attempt} failed; retrying..."
+              sleep 5
+            done
+            exit 1
           fi
