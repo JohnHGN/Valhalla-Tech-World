@@ -1,12 +1,12 @@
 window.__VALHALLA_AVAMOVIE__ = {
   "source": "https://avamovie.shop/",
-  "updatedAt": "2026-12-26T12:52:58.832323+00:00",
+  "updatedAt": "2026-12-26T18:49:31.535818+00:00",
   "total": 8,
   "slides": [
     {
       "title": "Harry Potter",
       "year": "",
-      "imdb": "8.0",
+      "imdb": "8.1",
       "genres": [
         "خانوادگی",
         "درام",
