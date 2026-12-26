@@ -3,7 +3,7 @@
   "titleFa": "تازه‌های تکنولوژی",
   "titleEn": "Valhalla Tech News",
   "subtitleFa": "پوشش زنده و گلچین‌شدهٔ اخبار هوش مصنوعی، سخت‌افزار، موبایل و امنیت سایبری از معتبرترین رسانه‌های ایرانی و جهانی",
-  "updatedAt": "2026-12-26T17:57:15.498822+00:00",
+  "updatedAt": "2026-12-26T21:39:22.102635+00:00",
   "maxAgeDays": 10,
   "categories": [
     {
@@ -28,11 +28,11 @@
     }
   ],
   "stats": {
-    "totalFetched": 415,
+    "totalFetched": 431,
     "duplicatesRemoved": 23,
     "published": 75,
-    "archiveTotal": 452,
-    "sourcesOk": 19,
+    "archiveTotal": 478,
+    "sourcesOk": 20,
     "sourcesTotal": 21
   },
   "sourceReports": [
@@ -42,10 +42,10 @@
       "homepage": "https://www.zoomit.ir/",
       "status": "ok",
       "feedUsed": "https://www.zoomit.ir/feed/",
-      "count": 32,
-      "latencyMs": 1741,
+      "count": 33,
+      "latencyMs": 1245,
       "noteFa": "مرجع فارسی اخبار فناوری، موبایل، سخت‌افزار و هوش مصنوعی",
-      "publishedCount": 8
+      "publishedCount": 9
     },
     {
       "id": "digiato",
@@ -54,21 +54,20 @@
       "status": "ok",
       "feedUsed": "https://digiato.com/feed",
       "count": 10,
-      "latencyMs": 4714,
+      "latencyMs": 1275,
       "noteFa": "رسانهٔ فارسی علم، فناوری، هوش مصنوعی و اکوسیستم دیجیتال",
-      "publishedCount": 8
+      "publishedCount": 9
     },
     {
       "id": "sakhtafzarmag",
       "name": "سخت‌افزار مگ",
       "homepage": "https://www.sakhtafzarmag.com/",
-      "status": "error",
+      "status": "ok",
       "feedUsed": "https://www.sakhtafzarmag.com/feed/",
-      "count": 0,
-      "latencyMs": 1819,
-      "error": "HTTP Error 502: Bad Gateway | curl: Command '['curl', '-fsSL', '--compressed', '--connect-timeout', '5', '--max-time', '16', '-A', 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) ",
+      "count": 15,
+      "latencyMs": 3265,
       "noteFa": "رسانهٔ تخصصی فارسی سخت‌افزار، پردازنده، کارت گرافیک و PC",
-      "publishedCount": 3
+      "publishedCount": 4
     },
     {
       "id": "gadgetnews",
@@ -77,7 +76,7 @@
       "status": "ok",
       "feedUsed": "https://gadgetnews.net/category/technology/feed/",
       "count": 1,
-      "latencyMs": 3491,
+      "latencyMs": 3612,
       "noteFa": "پوشش فارسی اخبار گجت‌ها، موبایل و فناوری‌های روز",
       "publishedCount": 0
     },
@@ -88,9 +87,9 @@
       "status": "ok",
       "feedUsed": "https://peivast.com/feed/",
       "count": 10,
-      "latencyMs": 3485,
+      "latencyMs": 3443,
       "noteFa": "رسانهٔ تحلیلی حوزهٔ فناوری اطلاعات، اینترنت و امنیت شبکه",
-      "publishedCount": 8
+      "publishedCount": 4
     },
     {
       "id": "the-verge",
@@ -99,7 +98,7 @@
       "status": "ok",
       "feedUsed": "https://www.theverge.com/rss/index.xml",
       "count": 10,
-      "latencyMs": 174,
+      "latencyMs": 68,
       "noteFa": "اخبار فناوری، گجت، هوش مصنوعی و محصولات جدید",
       "publishedCount": 0
     },
@@ -110,9 +109,9 @@
       "status": "ok",
       "feedUsed": "https://techcrunch.com/feed/",
       "count": 20,
-      "latencyMs": 75,
+      "latencyMs": 87,
       "noteFa": "استارتاپ‌ها، هوش مصنوعی و شرکت‌های فناوری",
-      "publishedCount": 1
+      "publishedCount": 4
     },
     {
       "id": "videocardz",
@@ -121,7 +120,7 @@
       "status": "ok",
       "feedUsed": "https://videocardz.com/rss-feed",
       "count": 30,
-      "latencyMs": 802,
+      "latencyMs": 812,
       "noteFa": "اخبار تخصصی کارت گرافیک انویدیا، AMD، اینتل و قطعات PC",
       "publishedCount": 7
     },
@@ -132,9 +131,9 @@
       "status": "ok",
       "feedUsed": "https://wccftech.com/feed/",
       "count": 20,
-      "latencyMs": 287,
+      "latencyMs": 356,
       "noteFa": "تحلیل و اخبار سریع سخت‌افزار، نیمه‌هادی‌ها و پردازنده‌ها",
-      "publishedCount": 6
+      "publishedCount": 7
     },
     {
       "id": "toms-hardware",
@@ -143,9 +142,9 @@
       "status": "ok",
       "feedUsed": "https://www.tomshardware.com/feeds/all",
       "count": 35,
-      "latencyMs": 231,
+      "latencyMs": 130,
       "noteFa": "سخت‌افزار، پردازنده، کارت گرافیک و قطعات PC",
-      "publishedCount": 8
+      "publishedCount": 6
     },
     {
       "id": "ars-technica",
@@ -154,7 +153,7 @@
       "status": "ok",
       "feedUsed": "https://feeds.arstechnica.com/arstechnica/index",
       "count": 20,
-      "latencyMs": 105,
+      "latencyMs": 90,
       "noteFa": "تحلیل تخصصی سخت‌افزار و نرم‌افزار",
       "publishedCount": 0
     },
@@ -165,9 +164,9 @@
       "status": "ok",
       "feedUsed": "https://9to5mac.com/feed/",
       "count": 35,
-      "latencyMs": 261,
+      "latencyMs": 133,
       "noteFa": "اخبار فوری محصولات اپل، آیفون، مک‌بوک و iOS",
-      "publishedCount": 2
+      "publishedCount": 4
     },
     {
       "id": "9to5google",
@@ -176,7 +175,7 @@
       "status": "ok",
       "feedUsed": "https://9to5google.com/feed/",
       "count": 35,
-      "latencyMs": 239,
+      "latencyMs": 151,
       "noteFa": "اخبار گوگل، اندروید، پیکسل و هوش مصنوعی جمینای",
       "publishedCount": 1
     },
@@ -187,7 +186,7 @@
       "status": "ok",
       "feedUsed": "https://feeds.macrumors.com/MacRumors-All",
       "count": 20,
-      "latencyMs": 55,
+      "latencyMs": 63,
       "noteFa": "شایعات و اخبار رسمی سخت‌افزار و سیستم‌عامل‌های اپل",
       "publishedCount": 2
     },
@@ -198,7 +197,7 @@
       "status": "ok",
       "feedUsed": "https://www.bleepingcomputer.com/feed/",
       "count": 15,
-      "latencyMs": 46,
+      "latencyMs": 118,
       "noteFa": "مرجع امنیت سایبری، باج‌افزارها و آپدیت‌های امنیتی",
       "publishedCount": 3
     },
@@ -209,9 +208,9 @@
       "status": "ok",
       "feedUsed": "https://www.wired.com/feed/rss",
       "count": 35,
-      "latencyMs": 96,
+      "latencyMs": 50,
       "noteFa": "فناوری‌های نوظهور، امنیت و علم",
-      "publishedCount": 4
+      "publishedCount": 0
     },
     {
       "id": "engadget",
@@ -220,9 +219,9 @@
       "status": "ok",
       "feedUsed": "https://www.engadget.com/rss.xml",
       "count": 20,
-      "latencyMs": 105,
+      "latencyMs": 76,
       "noteFa": "گجت‌ها، لپ‌تاپ، موبایل و تکنولوژی مصرفی",
-      "publishedCount": 6
+      "publishedCount": 10
     },
     {
       "id": "cnet",
@@ -231,9 +230,9 @@
       "status": "ok",
       "feedUsed": "https://www.cnet.com/rss/news/",
       "count": 25,
-      "latencyMs": 179,
+      "latencyMs": 136,
       "noteFa": "محصولات دیجیتال، تکنولوژی و بررسی تجهیزات",
-      "publishedCount": 3
+      "publishedCount": 2
     },
     {
       "id": "techradar",
@@ -242,8 +241,8 @@
       "status": "error",
       "feedUsed": "https://www.techradar.com/feeds/all",
       "count": 0,
-      "latencyMs": 316,
-      "error": "XML parse failed (https://www.techradar.com/feeds/all): unclosed CDATA section: line 1171, column 3500",
+      "latencyMs": 224,
+      "error": "XML parse failed (https://www.techradar.com/feeds/all): unclosed CDATA section: line 1201, column 175",
       "noteFa": "کامپیوتر، لپ‌تاپ، موبایل و فناوری‌های جدید",
       "publishedCount": 0
     },
@@ -254,7 +253,7 @@
       "status": "ok",
       "feedUsed": "https://www.technologyreview.com/feed/",
       "count": 10,
-      "latencyMs": 240,
+      "latencyMs": 91,
       "noteFa": "هوش مصنوعی، فناوری‌های آینده و تحقیقات علمی",
       "publishedCount": 0
     },
@@ -265,12 +264,518 @@
       "status": "ok",
       "feedUsed": "https://www.phoronix.com/rss.php",
       "count": 32,
-      "latencyMs": 122,
+      "latencyMs": 92,
       "noteFa": "لینوکس، کرنل، درایورهای گرافیکی و بنچمارک‌های متن‌باز",
-      "publishedCount": 5
+      "publishedCount": 3
     }
   ],
   "articles": [
+    {
+      "id": "tech-north-korean-crypto-hacks-are-reportedly-p-91b43cc4",
+      "channel": "tech",
+      "category": "software",
+      "categoryFa": "نرم‌افزار و امنیت",
+      "titleFa": "بر اساس گزارش‌ها، هک کریپتو در کره شمالی توسط هوش مصنوعی و مهندسی اجتماعی انجام می‌شود",
+      "titleEn": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "isPersianSource": false,
+      "summaryFa": "حتی قبل از هک 6.3 میلیارد دلاری که بایننس را وادار به توقف برداشت برای چند روز در پاییز امسال کرد، گزارش شده است که هکرهای کره شمالی رایانه‌های حداقل پنج کارگر در صرافی ارز دیجیتال را به خطر انداخته بودند. این گزارش در حوزهٔ نرم‌افزار و امنیت توسط رسانهٔ معتبر TechCrunch منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: نرم‌افزار و امنیت (نرم‌افزار و امنیت)",
+        "منبع اصلی انتشار: TechCrunch"
+      ],
+      "image": "https://techcrunch.com/wp-content/uploads/2023/09/crypto-hack-mixin.jpg?resize=1200,800",
+      "sourceId": "techcrunch",
+      "sourceName": "TechCrunch",
+      "sourceHomepage": "https://techcrunch.com/",
+      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+      "publishedAt": "2026-12-26T21:30:32+00:00",
+      "alsoReportedBy": [],
+      "featured": true
+    },
+    {
+      "id": "tech-the-reason-why-your-playstation-5-has-so-m-91cff2b3",
+      "channel": "tech",
+      "category": "gadgets",
+      "categoryFa": "گجت و موبایل",
+      "titleFa": "دلیل اینکه پلی استیشن 5 شما به‌روزرسانی‌های فریم‌ور زیادی دارد",
+      "titleEn": "The reason why your PlayStation 5 has so many firmware updates",
+      "isPersianSource": false,
+      "summaryFa": "ممکن است به نظر برسد که PlayStation 5 شما به‌روزرسانی‌های سیستم‌افزاری بیشتری از آنچه نیاز دارد دریافت می‌کند، اما سونی آنها را به چند دلیل خوب به کنسول شما منتقل می‌کند. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر Engadget منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
+        "منبع اصلی انتشار: Engadget"
+      ],
+      "image": "https://www.engadget.com/img/gallery/the-reason-why-your-playstation-5-has-so-many-firmware-updates/l-intro-1797872174.jpg",
+      "sourceId": "engadget",
+      "sourceName": "Engadget",
+      "sourceHomepage": "https://www.engadget.com/",
+      "url": "https://www.engadget.com/2352744/playstation-5-firmware-updates-reason-why-so-many/",
+      "publishedAt": "2026-12-26T21:30:00+00:00",
+      "alsoReportedBy": [],
+      "featured": true
+    },
+    {
+      "id": "tech-here-s-how-much-siriusxm-cost-in-2020-vs-2-b78734fe",
+      "channel": "tech",
+      "category": "gadgets",
+      "categoryFa": "گجت و موبایل",
+      "titleFa": "در اینجا هزینه SiriusXM در سال 2020 در مقابل 2026 آمده است",
+      "titleEn": "Here's how much SiriusXM cost in 2020 vs. 2026",
+      "isPersianSource": false,
+      "summaryFa": "قیمت SiriusXM از سال 2020 افزایش یافته است، اما همچنان می‌توانید با استفاده از آزمایش‌ها، دست زدن به تبلیغات و انجام چند مذاکره ساده، پس‌انداز کنید. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر Engadget منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
+        "منبع اصلی انتشار: Engadget"
+      ],
+      "image": "https://www.engadget.com/img/gallery/heres-how-much-siriusxm-cost-in-2020-vs-2026/l-intro-1797267100.jpg",
+      "sourceId": "engadget",
+      "sourceName": "Engadget",
+      "sourceHomepage": "https://www.engadget.com/",
+      "url": "https://www.engadget.com/2352886/how-much-siriusxm-cost-2020-vs-2026/",
+      "publishedAt": "2026-12-26T21:15:00+00:00",
+      "alsoReportedBy": [],
+      "featured": true
+    },
+    {
+      "id": "tech-5-of-the-most-valuable-vintage-gadgets-eve-5f734eb3",
+      "channel": "tech",
+      "category": "gadgets",
+      "categoryFa": "گجت و موبایل",
+      "titleFa": "5 تا از با ارزش ترین گجت های قدیمی که تا به حال فروخته شده است",
+      "titleEn": "5 of the most valuable vintage gadgets ever sold",
+      "isPersianSource": false,
+      "summaryFa": "برخی از فناوری‌های قدیمی فراموش می‌شوند، اما اقلام برجسته می‌توانند هزاران دلار از طرف علاقه‌مندان و کلکسیونرها به دست آورند. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر Engadget منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
+        "منبع اصلی انتشار: Engadget"
+      ],
+      "image": "https://www.engadget.com/img/gallery/5-of-the-most-valuable-vintage-gadgets-ever-sold/l-intro-1797610780.jpg",
+      "sourceId": "engadget",
+      "sourceName": "Engadget",
+      "sourceHomepage": "https://www.engadget.com/",
+      "url": "https://www.engadget.com/2354316/most-valuable-vintage-gadgets/",
+      "publishedAt": "2026-12-26T21:15:00+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-ai-written-windows-11-rgb-app-refused-to-p-9de631b1",
+      "channel": "tech",
+      "category": "software",
+      "categoryFa": "نرم‌افزار و امنیت",
+      "titleFa": "برنامه RGB ویندوز 11 با هوش مصنوعی از خاموش کردن چراغ‌ها خودداری کرد، و ثابت کرد که Vibe-Coding هنوز به تعداد زیادی مداخله انسانی و اشکال زدایی برای خاموش کردن نیاز دارد.",
+      "titleEn": "AI-Written Windows 11 RGB App Refused To Power Off The Lights, Proving That Vibe-Coding Still Needs A Ton Of Human Intervention And Debugging To Take Off",
+      "isPersianSource": false,
+      "summaryFa": "هوش مصنوعی ممکن است خطوط بین توسعه‌دهندگان و کسانی که مشتاق ایجاد نوعی نرم‌افزار هستند را محو کرده باشد، اما آخرین رویداد ثابت می‌کند که Vibe-coding به چندین سال نیاز دارد تا بالغ شود. فردی اخیراً «Orlum» را به اشتراک گذاشته است، یک برنامه رایگان و منبع باز (GPL-3.0) Windows 11 که برای یکسان کردن نور رایانه در صفحه کلید، ماوس، فن، حافظه، GPU و چراغ اتاق طراحی شده است. متأسفانه، در حالی که این یک رویکرد جاه طلبانه است، به نظر می رسد برنامه کدگذاری شده با vibe چراغ ها را روشن نگه می دارد، علیرغم اینکه نرم افزار ادعا می کند که آنها خاموش شده اند. یکی از اشکالاتی که در برنامه RGB کشف شد این بود که درایور دستوری را نادیده می گرفت اگر. این گزارش در حوزهٔ نرم‌افزار و امنیت توسط رسانهٔ معتبر Wccftech منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: نرم‌افزار و امنیت (نرم‌افزار و امنیت)",
+        "منبع اصلی انتشار: Wccftech"
+      ],
+      "image": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Gaming-PC-with-RGB-lights-1456x819.jpg",
+      "sourceId": "wccftech",
+      "sourceName": "Wccftech",
+      "sourceHomepage": "https://wccftech.com/",
+      "url": "https://wccftech.com/ai-written-windows-11-rgb-app-vibe-coding-bugs/",
+      "publishedAt": "2026-12-26T21:12:09+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-how-fitbits-have-changed-from-2009-vs-2026-a8ffc6a2",
+      "channel": "tech",
+      "category": "gadgets",
+      "categoryFa": "گجت و موبایل",
+      "titleFa": "چگونه Fitbits از سال 2009 در مقابل 2026 تغییر کرده است",
+      "titleEn": "How Fitbits Have Changed From 2009 Vs 2026",
+      "isPersianSource": false,
+      "summaryFa": "از زمان راه‌اندازی در سال 2009، دستگاه‌های Fitbit به طور فزاینده‌ای پیشرفته‌تر شده‌اند و راه‌های جدید و مؤثرتری برای ردیابی فعالیت‌ها و موارد حیاتی در اختیار کاربران قرار می‌دهند. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر Engadget منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
+        "منبع اصلی انتشار: Engadget"
+      ],
+      "image": "https://www.engadget.com/img/gallery/how-fitbits-have-changed-from-2009-vs-2026/l-intro-1796835968.jpg",
+      "sourceId": "engadget",
+      "sourceName": "Engadget",
+      "sourceHomepage": "https://www.engadget.com/",
+      "url": "https://www.engadget.com/2352880/how-fitbit-changed-2007-vs-2026/",
+      "publishedAt": "2026-12-26T21:00:00+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-it-s-a-tough-time-for-influencers-0b45e358",
+      "channel": "tech",
+      "category": "ai",
+      "categoryFa": "هوش مصنوعی",
+      "titleFa": "زمان سختی برای اینفلوئنسرها است",
+      "titleEn": "It’s a tough time for influencers",
+      "isPersianSource": false,
+      "summaryFa": "رکود شدیدی در چشم انداز مالی برای اکثر اینفلوئنسرها وجود داشته است. این گزارش در حوزهٔ هوش مصنوعی توسط رسانهٔ معتبر TechCrunch منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: هوش مصنوعی (هوش مصنوعی)",
+        "منبع اصلی انتشار: TechCrunch"
+      ],
+      "image": "https://techcrunch.com/wp-content/uploads/2024/05/GettyImages-1502799666.jpg?resize=1200,633",
+      "sourceId": "techcrunch",
+      "sourceName": "TechCrunch",
+      "sourceHomepage": "https://techcrunch.com/",
+      "url": "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/",
+      "publishedAt": "2026-12-26T20:56:38+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-sony-s-flagship-wh-1000xm6-noise-cancellin-802cdbe1",
+      "channel": "tech",
+      "category": "gadgets",
+      "categoryFa": "گجت و موبایل",
+      "titleFa": "هدفون حذف نویز پرچمدار WH-1000XM6 سونی حتی به 338 دلار در آمازون کاهش می یابد، 122 دلار صرفه جویی می کند و کیفیت صدای برتر را با یک باتری 30 ساعته به دست می آورد.",
+      "titleEn": "Sony’s Flagship WH-1000XM6 Noise Cancelling Headphones Drop Even Lower To $338 On Amazon, Save $122 And Gain Superior Audio Quality Paired With A 30-Hour Battery",
+      "isPersianSource": false,
+      "summaryFa": "پس از مدت‌ها، این اولین بار است که WH-1000XM6 سونی با بیش از یک چهارم MSRP اصلی خود تخفیف داده می‌شود و آن را به انتخابی آسان برای علاقه‌مندان به صدا و مسافران مکرر تبدیل می‌کند. رنگ‌های مشکی و نقره‌ای فهرست‌شده در آمازون در حال حاضر 27 درصد مقرون به صرفه‌تر هستند و می‌توانند با قیمت 338 دلار متعلق به شما باشند و 121.99 دلار برای خریداران صرفه‌جویی کنند. از نظر ویژگی ها، شما کاملاً عاشق فن آوری حذف نویز و استقامت هر جفت خواهید شد. مدل‌های WH-1000XM6 پرچم‌دار مشکی و نقره‌ای سونی با استفاده از پردازنده HD NC QN3، 12 میکروفون و بهینه‌ساز NC تطبیقی، ارزش دیوانه‌کننده‌ای در قلب […] خواندن کامل. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر Wccftech منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
+        "منبع اصلی انتشار: Wccftech"
+      ],
+      "image": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Sonys-WH-1000XM6-wireless-headphones-2-1456x819.jpg",
+      "sourceId": "wccftech",
+      "sourceName": "Wccftech",
+      "sourceHomepage": "https://wccftech.com/",
+      "url": "https://wccftech.com/sony-wh-1000xm6-338-amazon-deal-122-off/",
+      "publishedAt": "2026-12-26T20:54:54+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-indie-app-spotlight-viaduct-ports-your-chr-043e36b2",
+      "channel": "tech",
+      "category": "software",
+      "categoryFa": "نرم‌افزار و امنیت",
+      "titleFa": "Indie App Spotlight: «Viaduct» افزونه‌های Chrome شما را به راحتی به سافاری پورت می‌کند",
+      "titleEn": "Indie App Spotlight: ‘Viaduct’ ports your Chrome extensions into Safari with ease",
+      "isPersianSource": false,
+      "summaryFa": "به برنامه Indie Spotlight خوش آمدید. این یک سری هفتگی 9to5Mac است که در آن ما آخرین برنامه‌ها را در دنیای برنامه‌های مستقل به نمایش می‌گذاریم. اگر برنامه‌نویس هستید و می‌خواهید برنامه‌تان برجسته شود، با ما تماس بگیرید. اگر فعالانه از Safari استفاده می کنید، می دانید که هر افزونه مرورگر به طور بومی از مرورگر پشتیبانی نمی کند. این تا حد زیادی به این دلیل است که یک حساب توسعه دهنده اپل زمانی که اکثر افزونه های مرورگر رایگان هستند، 99 دلار در سال هزینه دارد، بنابراین بسیاری از توسعه دهندگان به سادگی زحمت نمی کشند. Viaduct برنامه ای است که به شما کمک می کند افزونه های کروم را به سافاری بیاورید و نسبتاً خوب کار می کند. بیشتر…. این گزارش در حوزهٔ نرم‌افزار و امنیت توسط رسانهٔ معتبر 9to5Mac منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: نرم‌افزار و امنیت (نرم‌افزار و امنیت)",
+        "منبع اصلی انتشار: 9to5Mac"
+      ],
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/20ab2c762d7bbda9721ced62570fc167587be321b89ba0badd5828b287258a34.png?w=1600",
+      "sourceId": "9to5mac",
+      "sourceName": "9to5Mac",
+      "sourceHomepage": "https://9to5mac.com/",
+      "url": "https://9to5mac.com/2026/12/26/indie-app-spotlight-viaduct-ports-your-chrome-extensions-into-safari-with-ease/",
+      "publishedAt": "2026-12-26T20:30:00+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-tech-e91eb08d",
+      "channel": "tech",
+      "category": "gadgets",
+      "categoryFa": "گجت و موبایل",
+      "titleFa": "دردسر در مدار عطارد؛ سپر خورشیدی فضاپیمای دو میلیارد دلاری بپی‌کلمبو جدا نشده است",
+      "titleEn": "",
+      "isPersianSource": true,
+      "summaryFa": "سپر خورشیدی فضاپیمای بپی‌کلمبو پس از رسیدن به مدار عطارد از مدارگرد اروپایی جدا نشده است؛ مشکلی که می‌تواند بخشی از عملیات علمی را مختل کند. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر زومیت منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
+        "منبع اصلی انتشار: زومیت"
+      ],
+      "image": "https://api2.zoomit.ir/media/a-white-spacecraft-with-black-solar-panels-flies-against-the-backdrop-of-the-gray-6b302476c8622b6cbc3f992e?w=1920&q=75",
+      "sourceId": "zoomit",
+      "sourceName": "زومیت",
+      "sourceHomepage": "https://www.zoomit.ir/",
+      "url": "https://www.zoomit.ir/space/473874-bepicolombo-sunshield-deployment-failure/",
+      "publishedAt": "2026-12-26T20:29:00+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-save-400-on-an-rtx-5060-ti-16gb-prebuilt-g-0b1581dc",
+      "channel": "tech",
+      "category": "hardware",
+      "categoryFa": "سخت‌افزار و تراشه",
+      "titleFa": "صرفه جویی 400 دلاری برای رایانه بازی پیش ساخته RTX 5060 Ti 16 گیگابایتی - دستگاه Micro-ATX کامل خنک کننده مایع با 32 گیگابایت DDR5، 1 ترابایت SSD و 20 هسته Intel Core Ultra 7 260K",
+      "titleEn": "Save $400 on an RTX 5060 Ti 16GB prebuilt gaming PC – complete liquid-cooled Micro-ATX rig with 32GB DDR5, 1TB SSD and 20-Core Intel Core Ultra 7 260K",
+      "isPersianSource": false,
+      "summaryFa": "قبل از پایان سال به دنبال یک رایانه شخصی جدید هستید؟ Newegg شما را با رایانه بازی پیش ساخته ABS Kaze II Mini Aqua پوشش می دهد. با تخفیف 400 دلاری (17%)، این رایانه بازی کاملاً مشکی Micro-ATX را با کارت گرافیک قدرتمند Nvidia RTX 5060 Ti 16 گیگابایتی و پردازنده انحصاری Intel Core Ultra 7 260K تنها با قیمت 1899 دلار دریافت می‌کنید. این سیستم همچنین با 32 گیگابایت رم GSKill DDR5-6000، یک SSD 1 ترابایتی PCIe 4.0 Patriot، یک منبع تغذیه 850 وات و یک AIO 240 میلی‌متری با نمایشگر ارائه می‌شود. این گزارش در حوزهٔ سخت‌افزار توسط رسانهٔ معتبر Tom's Hardware منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: سخت‌افزار و تراشه (سخت‌افزار)",
+        "منبع اصلی انتشار: Tom's Hardware"
+      ],
+      "image": "https://cdn.mos.cms.futurecdn.net/GYAcPWhzEjfRLnYhm63MFT-1920-80.png",
+      "sourceId": "toms-hardware",
+      "sourceName": "Tom's Hardware",
+      "sourceHomepage": "https://www.tomshardware.com/",
+      "url": "https://www.tomshardware.com/pc-components/save-usd400-on-an-rtx-5060-ti-16gb-prebuilt-gaming-pc-complete-liquid-cooled-micro-atx-rig-with-32gb-ddr5-1tb-ssd-and-20-core-intel-core-ultra-7-260k",
+      "publishedAt": "2026-12-26T20:00:00+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-xmg-neo-16-m26-laptop-review-enthusiast-mo-eb060404",
+      "channel": "tech",
+      "category": "hardware",
+      "categoryFa": "سخت‌افزار و تراشه",
+      "titleFa": "بررسی لپ‌تاپ XMG NEO 16 (M26): پلت‌فرم موبایل علاقه‌مند با پردازنده کاملاً قابل تنظیم Ultra 9 290HX Plus، پردازنده گرافیکی RTX 5080، و خنک‌کننده مایع «Oasis» Goodness",
+      "titleEn": "XMG NEO 16 (M26) Laptop Review: Enthusiast Mobile Platform With Fully Tunable Ultra 9 290HX Plus CPU, RTX 5080 GPU, & Liquid-Cooled “Oasis” Goodness",
+      "isPersianSource": false,
+      "summaryFa": "امسال، اینتل مجموعه ارتقا یافته Arrow Lake-HX Plus خود را با پردازنده پرچمدار 290HX Plus معرفی کرد. این تراشه یک پیشنهاد ممتاز است که بر اساس مجموعه‌های موجود ساخته شده است، و سازندگان لپ‌تاپ‌های جدید دیوانه‌واری را با محوریت این تراشه ساخته‌اند. اینتل با استفاده از برند \"HX\" برای پردازنده‌های موبایل پیشرفته خود کارها را ساده می‌کند، در حالی که نام تجاری \"HX\" AMD توسط تراشه‌های اصلی مانند Strix Halo و ارائه‌های واقعی کلاس دسکتاپ، سری Dragon Range و Fire Range استفاده می‌شود. هر دو شرکت این پلتفرم‌های غول‌پیکر را به سمت بازی‌ها، ایستگاه‌های کاری و موارد استفاده از مشتریان هدف قرار می‌دهند. این گزارش در حوزهٔ سخت‌افزار توسط رسانهٔ معتبر Wccftech منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: سخت‌افزار و تراشه (سخت‌افزار)",
+        "منبع اصلی انتشار: Wccftech"
+      ],
+      "image": "https://cdn.wccftech.com/wp-content/uploads/2026/12/DSC_1292-Custom-1456x971.jpg",
+      "sourceId": "wccftech",
+      "sourceName": "Wccftech",
+      "sourceHomepage": "https://wccftech.com/",
+      "url": "https://wccftech.com/review/xmg-neo-16-m26-laptop-review/",
+      "publishedAt": "2026-12-26T19:55:21+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-radeon-rx-570-gets-resizable-bar-enabled-o-0246027f",
+      "channel": "tech",
+      "category": "hardware",
+      "categoryFa": "سخت‌افزار و تراشه",
+      "titleFa": "Radeon RX 570 بر روی پلتفرم 15 ساله اینتل بدون فلش بایوس دارای نوار قابل تغییر اندازه است",
+      "titleEn": "Radeon RX 570 gets Resizable BAR enabled on 15-year-old Intel platform without BIOS flashing",
+      "isPersianSource": false,
+      "summaryFa": "ReBarLab نوار قابل تغییر اندازه را مستقیماً از درایو USB فعال می کند یک توسعه دهنده ReBarLab 1.3 را منتشر کرده است، یک برنامه منبع باز UEFI که نوار قابل تغییر اندازه را روی سخت افزارهای قدیمی بدون تغییر مادربرد فعال می کند... به خواندن ادامه دهید: Radeon RX 570 دارای بار قابل تغییر اندازه است که بر روی پلتفرم BIOS 15 ساله اینتل فعال می شود. این گزارش در حوزهٔ سخت‌افزار توسط رسانهٔ معتبر VideoCardz منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: سخت‌افزار و تراشه (سخت‌افزار)",
+        "منبع اصلی انتشار: VideoCardz"
+      ],
+      "image": "https://cdn.videocardz.com/1/2026/12/REBAR-RADEON-RX-570-HERO.webp",
+      "sourceId": "videocardz",
+      "sourceName": "VideoCardz",
+      "sourceHomepage": "https://videocardz.com/",
+      "url": "https://videocardz.com/newz/radeon-rx-570-gets-resizable-bar-enabled-on-15-year-old-intel-platform-without-bios-flashing",
+      "publishedAt": "2026-12-26T19:55:08+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-ntfs-driver-lands-o-tmpfile-support-many-f-4f049571",
+      "channel": "tech",
+      "category": "software",
+      "categoryFa": "نرم‌افزار و امنیت",
+      "titleFa": "درایور NTFS پشتیبانی O_TMPFILE و بسیاری از اصلاحات را برای لینوکس 7.5 ارائه می کند",
+      "titleEn": "NTFS Driver Lands O_TMPFILE Support & Many Fixes For Linux 7.5",
+      "isPersianSource": false,
+      "summaryFa": "درایور سیستم فایل NTFS مدرن برای لینوکس پشتیبانی O_TMPFILE را با هسته در حال توسعه لینوکس 7.5 دریافت کرد و در عین حال تعدادی از اشکالات را نیز رفع کرد. این گزارش در حوزهٔ نرم‌افزار و امنیت توسط رسانهٔ معتبر Phoronix منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: نرم‌افزار و امنیت (نرم‌افزار و امنیت)",
+        "منبع اصلی انتشار: Phoronix"
+      ],
+      "image": "",
+      "sourceId": "phoronix",
+      "sourceName": "Phoronix",
+      "sourceHomepage": "https://www.phoronix.com/",
+      "url": "https://www.phoronix.com/news/Linux-7.5-NTFS",
+      "publishedAt": "2026-12-26T19:55:00+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-tech-b69d1e79",
+      "channel": "tech",
+      "category": "ai",
+      "categoryFa": "هوش مصنوعی",
+      "titleFa": "شرکتی چینی که به‌دنبال متحول‌کردن دنیا بود، حالا برای بقا تلاش می‌کند",
+      "titleEn": "",
+      "isPersianSource": true,
+      "summaryFa": "دریم، غول چینی جاروبرقی‌های رباتیک، پس از ماه‌ها بحران مالی، اخراج هزاران کارمند و تعطیلی پروژه‌های بلندپروازانه، کمک مالی دریافت می‌کند. این گزارش در حوزهٔ هوش مصنوعی توسط رسانهٔ معتبر زومیت منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: هوش مصنوعی (هوش مصنوعی)",
+        "منبع اصلی انتشار: زومیت"
+      ],
+      "image": "https://api2.zoomit.ir/media/dreame-store-china-retail-6b2e26148459ffbfb3b1aec8?w=1920&q=75",
+      "sourceId": "zoomit",
+      "sourceName": "زومیت",
+      "sourceHomepage": "https://www.zoomit.ir/",
+      "url": "https://www.zoomit.ir/business/473784-dreame-financial-crisis-failed-ambitions/",
+      "publishedAt": "2026-12-26T19:50:00+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-tech-a1c86811",
+      "channel": "tech",
+      "category": "ai",
+      "categoryFa": "هوش مصنوعی",
+      "titleFa": "موفقیت چشمگیر واکسن سرطان معده در موش‌ها؛ گام بعدی آزمایش روی انسان است",
+      "titleEn": "",
+      "isPersianSource": true,
+      "summaryFa": "این واکسن با تحریک تولید پادتن‌های محافظ، مانع اتصال باکتری هلیکوباکتر پیلوری به دیواره معده می‌شود. The post موفقیت چشمگیر واکسن سرطان معده در موش‌ها؛ گام بعدی آزمایش روی انسان است appeared first on دیجیاتو. این گزارش در حوزهٔ هوش مصنوعی توسط رسانهٔ معتبر دیجیاتو منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: هوش مصنوعی (هوش مصنوعی)",
+        "منبع اصلی انتشار: دیجیاتو"
+      ],
+      "image": "https://static.digiato.com/digiato/2025/06/alibaba-touts-worlds-first-ai-model-to-detect-stomach-cancer-3.jpeg.webp",
+      "sourceId": "digiato",
+      "sourceName": "دیجیاتو",
+      "sourceHomepage": "https://digiato.com/",
+      "url": "https://digiato.com/health/experimental-vaccine-may-protect-against-stomach-cancer",
+      "publishedAt": "2026-12-26T19:30:00+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-tech-85791e9a",
+      "channel": "tech",
+      "category": "software",
+      "categoryFa": "نرم‌افزار و امنیت",
+      "titleFa": "هکرهای کره شمالی چگونه با هوش مصنوعی آمریکایی چهره‌ی آدم‌ها، اطلاعات و رمزارز می‌دزدیدند ؟",
+      "titleEn": "",
+      "isPersianSource": true,
+      "summaryFa": "هکرهای کره شمالی تقریباً در تمام مراحل عملیاتی که ۱۴۰۰ نفر را قربانی کرد و به سرقت ۴۰۰ میلیون دلار انجامید، از چت‌بات‌های هوش مصنوعی کمک گرفتند. این گزارش در حوزهٔ نرم‌افزار و امنیت توسط رسانهٔ معتبر زومیت منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: نرم‌افزار و امنیت (نرم‌افزار و امنیت)",
+        "منبع اصلی انتشار: زومیت"
+      ],
+      "image": "https://api2.zoomit.ir/media/north-korea-hackers-ai-face-theft-6b300c9ec8622b6cbc3f98f5?w=1920&q=75",
+      "sourceId": "zoomit",
+      "sourceName": "زومیت",
+      "sourceHomepage": "https://www.zoomit.ir/",
+      "url": "https://www.zoomit.ir/ai-articles/473868-north-koreas-hackers-ai-crypto/",
+      "publishedAt": "2026-12-26T19:30:00+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-tech-8647cfe8",
+      "channel": "tech",
+      "category": "gadgets",
+      "categoryFa": "گجت و موبایل",
+      "titleFa": "۶ کشف جالب دنیای حیات‌وحش در سال ۲۰۲۶؛ از گربه‌سان مینیاتوری تا اختاپوس آبی",
+      "titleEn": "",
+      "isPersianSource": true,
+      "summaryFa": "با وجود پیشرفت چشمگیر علم زیست‌شناسی، هنوز گونه‌های ناشناخته بسیاری در جنگل‌ها، اقیانوس‌ها و زیستگاه‌های طبیعی زمین زندگی می‌کنند. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر زومیت منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
+        "منبع اصلی انتشار: زومیت"
+      ],
+      "image": "https://api2.zoomit.ir/media/wildlife-discoveries-2016-6b2fd41cc8622b6cbc3f98a4?w=1920&q=75",
+      "sourceId": "zoomit",
+      "sourceName": "زومیت",
+      "sourceHomepage": "https://www.zoomit.ir/",
+      "url": "https://www.zoomit.ir/biology/473862-new-wildlife-species-discovered-2026/",
+      "publishedAt": "2026-12-26T19:00:00+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-remembering-project-bongo-could-solid-stat-69d71052",
+      "channel": "tech",
+      "category": "gadgets",
+      "categoryFa": "گجت و موبایل",
+      "titleFa": "به یاد آوردن «Project Bongo»: آیا دکمه های حالت جامد در نهایت در آیفون 20 پرو ظاهر می شوند؟",
+      "titleEn": "Remembering ‘Project Bongo’: Could solid-state buttons finally debut on iPhone 20 Pro?",
+      "isPersianSource": false,
+      "summaryFa": "تقریباً چهار سال پیش در این مرحله، شایعات زیادی وجود داشت مبنی بر اینکه اپل دکمه‌های فیزیکی صدا و پاور آیفون 15 پرو را به نفع دکمه‌های لمسی حالت جامد کنار می‌گذارد. این پروژه در نهایت به دلیل پیچیدگی به کنسرو پایان یافت. با این حال، مدت زیادی گذشته است: آیا پروژه Bongo ممکن است با بیستمین سالگرد آیفون بازگردد؟ بیشتر…. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر 9to5Mac منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
+        "منبع اصلی انتشار: 9to5Mac"
+      ],
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2025/06/iPhone-20th-anniversary-mockup-ios26-03.jpg?quality=82&strip=all&w=1600",
+      "sourceId": "9to5mac",
+      "sourceName": "9to5Mac",
+      "sourceHomepage": "https://9to5mac.com/",
+      "url": "https://9to5mac.com/2026/12/26/iphone-20-pro-solid-state-buttons-possibility/",
+      "publishedAt": "2026-12-26T18:53:27+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-mechrevo-teases-next-gen-gaming-laptop-wit-aee4a7e4",
+      "channel": "tech",
+      "category": "gadgets",
+      "categoryFa": "گجت و موبایل",
+      "titleFa": "MECHREVO لپ‌تاپ گیمینگ نسل بعدی با چراغ‌های عقب RGB را برای CES 2027 معرفی کرد",
+      "titleEn": "MECHREVO teases next-gen gaming laptop with RGB taillights for CES 2027",
+      "isPersianSource": false,
+      "summaryFa": "MECHREVO به لپ تاپ گیمینگ خود چراغ های عقب RGB می دهد MECHREVO یک تیزر برای لپ تاپ گیمینگ آینده خود قبل از CES 2027 به اشتراک گذاشته است. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر VideoCardz منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
+        "منبع اصلی انتشار: VideoCardz"
+      ],
+      "image": "https://cdn.videocardz.com/1/2026/12/MECHREVO-NEXT-GEN-LAPTOP-2027-1.jpg",
+      "sourceId": "videocardz",
+      "sourceName": "VideoCardz",
+      "sourceHomepage": "https://videocardz.com/",
+      "url": "https://videocardz.com/newz/mechrevo-teases-next-gen-gaming-laptop-with-rgb-taillights-for-ces-2027",
+      "publishedAt": "2026-12-26T18:49:00+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-tech-37b065dc",
+      "channel": "tech",
+      "category": "ai",
+      "categoryFa": "هوش مصنوعی",
+      "titleFa": "قرص درمان مسمومیت رادیواکتیو نخستین مرحله آزمایش انسانی را با موفقیت پشت سر گذاشت",
+      "titleEn": "",
+      "isPersianSource": true,
+      "summaryFa": "اثبات ایمنی و اثربخشی این دارو هنوز به پژوهش‌های بیشتری نیاز دارد. The post قرص درمان مسمومیت رادیواکتیو نخستین مرحله آزمایش انسانی را با موفقیت پشت سر گذاشت appeared first on دیجیاتو. این گزارش در حوزهٔ هوش مصنوعی توسط رسانهٔ معتبر دیجیاتو منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: هوش مصنوعی (هوش مصنوعی)",
+        "منبع اصلی انتشار: دیجیاتو"
+      ],
+      "image": "https://static.digiato.com/digiato/2025/07/world-first-obesity-pill-burn-calories-with-zero-effort-۱.jpeg.webp",
+      "sourceId": "digiato",
+      "sourceName": "دیجیاتو",
+      "sourceHomepage": "https://digiato.com/",
+      "url": "https://digiato.com/health/pill-to-treat-radioactive-poisoning-human-trial",
+      "publishedAt": "2026-12-26T18:30:00+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-study-finds-ai-chatbots-abandon-safe-medic-fc0b80cb",
+      "channel": "tech",
+      "category": "ai",
+      "categoryFa": "هوش مصنوعی",
+      "titleFa": "مطالعه نشان می‌دهد که چت ربات‌های هوش مصنوعی توصیه‌های پزشکی ایمن را هنگامی که کاربران عقب‌نشینی می‌کنند کنار می‌گذارند",
+      "titleEn": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "isPersianSource": false,
+      "summaryFa": "طبق یک مطالعه جدید، در حالی که چت ربات‌های هوش مصنوعی می‌توانند در ابتدا توصیه‌های پزشکی محکمی را ارائه دهند، اما اغلب در مواجهه با مقاومت کاربر، این توصیه‌ها را رها می‌کنند. این گزارش در حوزهٔ هوش مصنوعی توسط رسانهٔ معتبر TechCrunch منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: هوش مصنوعی (هوش مصنوعی)",
+        "منبع اصلی انتشار: TechCrunch"
+      ],
+      "image": "https://techcrunch.com/wp-content/uploads/2026/03/medical-records-2163383907.jpg?resize=1200,859",
+      "sourceId": "techcrunch",
+      "sourceName": "TechCrunch",
+      "sourceHomepage": "https://techcrunch.com/",
+      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "publishedAt": "2026-12-26T18:25:12+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-npus-prove-to-be-crucial-additions-when-pa-7aa33654",
+      "channel": "tech",
+      "category": "ai",
+      "categoryFa": "هوش مصنوعی",
+      "titleFa": "NPU ها هنگام جفت شدن با SoC های اسنپدراگون و اجرای مدل های هوش مصنوعی محلی، افزوده های مهمی هستند. کاهش استفاده از CPU از 100٪ به 21٪ با حفظ سرعت توکن",
+      "titleEn": "NPUs Prove To Be Crucial Additions When Paired With Snapdragon SoCs And Running Local AI Models; CPU Usage Reduced From 100% To 21% While Maintaining Token Speeds",
+      "isPersianSource": false,
+      "summaryFa": "CPU و GPU همیشه در مورد سرعت های تولید توکن، اجزای ترجیحی خواهند بود، اما ما نباید جهش هایی را که واحدهای پردازش عصبی (NPU) روی میز آورده اند، نادیده بگیریم، به خصوص در مورد رسیدگی به حجم کاری LLM محلی. برای نشان دادن مزیت SoC با NPU، معیاری بر روی لپ‌تاپ‌هایی با اسنپدراگون X کوالکام انجام شد و در حالی که CPU عملکرد بهتری نسبت به واحد پردازش عصبی داشت، حضور آن به‌طور قابل‌توجهی منابع پردازش را آزاد کرد. اجرای یک مدل هوش مصنوعی 8B روی لپ‌تاپ مجهز به اسنپدراگون X سرعت‌های تقریباً مشابهی در نسل توکن‌ها به همراه دارد، اما. این گزارش در حوزهٔ هوش مصنوعی توسط رسانهٔ معتبر Wccftech منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: هوش مصنوعی (هوش مصنوعی)",
+        "منبع اصلی انتشار: Wccftech"
+      ],
+      "image": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Snapdragon-X-2-1-1456x910.jpg",
+      "sourceId": "wccftech",
+      "sourceName": "Wccftech",
+      "sourceHomepage": "https://wccftech.com/",
+      "url": "https://wccftech.com/snapdragon-npu-reduces-cpu-usage-local-ai/",
+      "publishedAt": "2026-12-26T18:05:54+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
     {
       "id": "tech-the-simple-reason-your-iphone-s-notificati-65ba25a4",
       "channel": "tech",
@@ -291,7 +796,7 @@
       "url": "https://www.engadget.com/2352636/iphone-notification-swipe-simple-reason-not-working/",
       "publishedAt": "2026-12-26T17:45:00+00:00",
       "alsoReportedBy": [],
-      "featured": true
+      "featured": false
     },
     {
       "id": "tech-tech-52cccbbd",
@@ -313,7 +818,7 @@
       "url": "https://www.zoomit.ir/business/473781-china-chipmaking-equipment-imports-record/",
       "publishedAt": "2026-12-26T17:40:00+00:00",
       "alsoReportedBy": [],
-      "featured": true
+      "featured": false
     },
     {
       "id": "tech-tech-eee926b1",
@@ -335,7 +840,7 @@
       "url": "https://digiato.com/articles/toranj-foreign-currency-investment-fund-vs-bank-deposit",
       "publishedAt": "2026-12-26T17:31:11+00:00",
       "alsoReportedBy": [],
-      "featured": true
+      "featured": false
     },
     {
       "id": "tech-thermalright-s-new-gpu-support-bracket-pac-0ad4f0e9",
@@ -846,6 +1351,28 @@
       "featured": false
     },
     {
+      "id": "tech-doom-the-dark-ages-64-gtx-1080-ti-16c2bc45",
+      "channel": "tech",
+      "category": "hardware",
+      "categoryFa": "سخت‌افزار و تراشه",
+      "titleFa": "اجرای بازی DOOM: The Dark Ages با 64 فریم روی گرافیک GTX 1080 Ti بدون ری تریسینگ اجباری",
+      "titleEn": "",
+      "isPersianSource": true,
+      "summaryFa": "تقریباً یک دهه پس از عرضه کارت گرافیک افسانه‌ای GeForce GTX 1080 Ti انویدیا همچنان انتظارات را به چالش می‌کشد. مادسازی با نام MrKrut0y یک لایه سازگاری آزمایشی به نام DoomPascal توسعه داده که طبق گزارش‌ها امکان اجرای بازی DOOM: The Dark Ages را روی پرچم‌دار قدیمی معماری پاسکال با وجود نداشتن سخت‌افزار اختصاصی ری تریسینگ فراهم می‌کند. نکته جالب‌تر اینکه این پروژه با کمک هوش مصنوعی مولد توسعه یافته است. همچنین پث تریسینگ به پورت غیررسمی GTA 6 اضافه شده است. این گزارش در حوزهٔ سخت‌افزار توسط رسانهٔ معتبر سخت‌افزار مگ منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: سخت‌افزار و تراشه (سخت‌افزار)",
+        "منبع اصلی انتشار: سخت‌افزار مگ"
+      ],
+      "image": "https://sakhtafzarmag.com/wp-content/uploads/2026/12/gtx-1080-ti-doom-the-dark-ages-doompascal-576x324.jpg",
+      "sourceId": "sakhtafzarmag",
+      "sourceName": "سخت‌افزار مگ",
+      "sourceHomepage": "https://www.sakhtafzarmag.com/",
+      "url": "https://sakhtafzarmag.com/gtx-1080-ti-doom-the-dark-ages-doompascal/",
+      "publishedAt": "2026-12-26T15:30:00+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
       "id": "tech-playstation-portal-reportedly-runs-steam-l-9654aa4b",
       "channel": "tech",
       "category": "hardware",
@@ -956,6 +1483,28 @@
       "featured": false
     },
     {
+      "id": "tech-aorus-sleep-f9c8b4dc",
+      "channel": "tech",
+      "category": "hardware",
+      "categoryFa": "سخت‌افزار و تراشه",
+      "titleFa": "لپ‌ تاپ گیمینگ AORUS گیگابایت در حالت Sleep کیبورد خودش را ذوب کرد!",
+      "titleEn": "",
+      "isPersianSource": true,
+      "summaryFa": "مالک این لپ‌ تاپ می‌گوید آسیب‌های حرارتی عمدتاً در قسمت بالای لوله‌های انتقال حرارت پردازنده و گرافیک متمرکز شده‌اند. همچنین گیگابایت بازگشت RTX 3070 Ti با پردازنده گرافیکی قدرتمند GA102 را در بازار اروپا تایید کرده است. لپ‌ تاپ AORUS در طول شب دچار آسیب حرارتی گسترده شد یکی از دارندگان لپ‌ تاپ گیمینگ AORUS 15 XE4 گیگابایت از یک مورد غیرمعمول داغ شدن بیش از حد دستگاه خبر داده است. این کاربر ایتالیایی ردیت لپ‌ تاپ خود را در حالی که در آن بسته بود یک شب تا صبح بدون استفاده رها کرد و انتظار داشت دستگاه وارد حالت Sleep شود. این گزارش در حوزهٔ سخت‌افزار توسط رسانهٔ معتبر سخت‌افزار مگ منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: سخت‌افزار و تراشه (سخت‌افزار)",
+        "منبع اصلی انتشار: سخت‌افزار مگ"
+      ],
+      "image": "https://sakhtafzarmag.com/wp-content/uploads/2026/12/MELTED-AORUS-LAPTOP-Keyboard-576x324.jpg",
+      "sourceId": "sakhtafzarmag",
+      "sourceName": "سخت‌افزار مگ",
+      "sourceHomepage": "https://www.sakhtafzarmag.com/",
+      "url": "https://sakhtafzarmag.com/gigabyte-aorus-laptop-keyboard-melted/",
+      "publishedAt": "2026-12-26T14:30:00+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
       "id": "tech-apple-work-the-password-you-type-twice-a-w-79cf1acb",
       "channel": "tech",
       "category": "software",
@@ -1062,6 +1611,28 @@
       "sourceHomepage": "https://peivast.com/",
       "url": "https://peivast.com/p/273762",
       "publishedAt": "2026-12-26T13:53:04+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-end-to-end-nvme-dell-powerstore-aedfd40e",
+      "channel": "tech",
+      "category": "hardware",
+      "categoryFa": "سخت‌افزار و تراشه",
+      "titleFa": "تفاوت معماری End-to-End NVMe در Dell PowerStore با آرایه‌های هیبریدی؛ بررسی گلوگاه کنترلر و درایو",
+      "titleEn": "",
+      "isPersianSource": true,
+      "summaryFa": "معماری End-to-End NVMe در Dell PowerStore با حذف پروتکل‌های قدیمی و استفاده از ارتباط مستقیم میان میزبان، کنترلرهای فعال-فعال و درایوهای NVMe، گلوگاه‌های سنتی آرایه‌های هیبریدی را برطرف کرده و با کاهش چشمگیر تاخیر و افزایش IOPS، مسیر انتقال داده را برای پردازش‌های حساس سازمانی بهینه‌سازی می‌کند. تفاوت معماری End-to-End NVMe در Dell PowerStore با آرایه‌های هیبریدی در پلتفرم تمام‌فلش Dell PowerStore، هر دو نود در محفظه پایه به‌صورت فعال-فعال (Active/Active) وظیفه پردازش ورودی و خروجی میزبان‌ها را بر عهده دارند تا منابع سخت‌افزاری به‌طور کامل به کار گرفته شوند. این معماری با پشتیبانی از پروتکل‌های NVMe/FC و. این گزارش در حوزهٔ سخت‌افزار توسط رسانهٔ معتبر سخت‌افزار مگ منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: سخت‌افزار و تراشه (سخت‌افزار)",
+        "منبع اصلی انتشار: سخت‌افزار مگ"
+      ],
+      "image": "https://sakhtafzarmag.com/wp-content/uploads/2026/12/dell-powerstore-nvme-vs-hybrid-arrays-576x324.jpg",
+      "sourceId": "sakhtafzarmag",
+      "sourceName": "سخت‌افزار مگ",
+      "sourceHomepage": "https://www.sakhtafzarmag.com/",
+      "url": "https://sakhtafzarmag.com/dell-powerstore-nvme-vs-hybrid-arrays/",
+      "publishedAt": "2026-12-26T13:45:54+00:00",
       "alsoReportedBy": [],
       "featured": false
     },
@@ -1348,578 +1919,6 @@
       "sourceHomepage": "https://digiato.com/",
       "url": "https://digiato.com/artificial-intelligence/ai-can-not-save-you-from-bad-management",
       "publishedAt": "2026-12-26T12:02:14+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-do-you-need-the-apple-pencil-for-your-ipho-b8d05849",
-      "channel": "tech",
-      "category": "gadgets",
-      "categoryFa": "گجت و موبایل",
-      "titleFa": "آیا برای آیفون Duo خود به مداد اپل نیاز دارید؟",
-      "titleEn": "Do You Need the Apple Pencil for Your iPhone Duo?",
-      "isPersianSource": false,
-      "summaryFa": "اولین گوشی تاشو اپل از Apple Pencil USB-C ۷۹ دلاری پشتیبانی می‌کند، اما این بدان معنا نیست که شما باید یکی از آن‌ها را بخرید. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر Wired منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
-        "منبع اصلی انتشار: Wired"
-      ],
-      "image": "https://media.wired.com/photos/6b21d1bf5f2aae4509568f2d/master/pass/1DSC_0778.jpg",
-      "sourceId": "wired",
-      "sourceName": "Wired",
-      "sourceHomepage": "https://www.wired.com/",
-      "url": "https://www.wired.com/story/do-you-need-the-apple-pencil-for-your-iphone-duo/",
-      "publishedAt": "2026-12-26T12:00:00+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-tech-b31b2664",
-      "channel": "tech",
-      "category": "gadgets",
-      "categoryFa": "گجت و موبایل",
-      "titleFa": "در طرح‌های جدید ویپاد تا ۵ درصد از مبلغ خرید به حسابتان برمی‌گردد",
-      "titleEn": "",
-      "isPersianSource": true,
-      "summaryFa": "ویپاد از اول تا ۳۰ دی‌ماه ۱۴۰۵ با سه طرح زرین، سیمین و برنزین، بین یک تا ۵ درصد از مبلغ خریدها را پایان هر روز به حساب کاربران برمی‌گرداند. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر زومیت منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
-        "منبع اصلی انتشار: زومیت"
-      ],
-      "image": "https://api2.zoomit.ir/media/vipad-refund-payment-concept-6b2fa7f0c8622b6cbc3f9875?w=1920&q=75",
-      "sourceId": "zoomit",
-      "sourceName": "زومیت",
-      "sourceHomepage": "https://www.zoomit.ir/",
-      "url": "https://www.zoomit.ir/iran-news/473845-wepod-cashback-plans-dey-1405/",
-      "publishedAt": "2026-12-26T12:00:00+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-kaan-c6cd0eab",
-      "channel": "tech",
-      "category": "ai",
-      "categoryFa": "هوش مصنوعی",
-      "titleFa": "جنگنده نسل پنجم مافوق‌صوت KAAN ترکیه در شب کریسمس نخستین پرواز خود را انجام داد",
-      "titleEn": "",
-      "isPersianSource": true,
-      "summaryFa": "ترکیه امیدوار است KAAN در آینده جایگزین جنگنده‌های قدیمی F-16 این کشور شود. The post جنگنده نسل پنجم مافوق‌صوت KAAN ترکیه در شب کریسمس نخستین پرواز خود را انجام داد appeared first on دیجیاتو. این گزارش در حوزهٔ هوش مصنوعی توسط رسانهٔ معتبر دیجیاتو منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: هوش مصنوعی (هوش مصنوعی)",
-        "منبع اصلی انتشار: دیجیاتو"
-      ],
-      "image": "https://static.digiato.com/digiato/2024/03/kaan-turkish_aerospace_industries_promo.webp",
-      "sourceId": "digiato",
-      "sourceName": "دیجیاتو",
-      "sourceHomepage": "https://digiato.com/",
-      "url": "https://digiato.com/interdisciplinary/first-fighter-jet-kaan-conducts-maiden-test-flight",
-      "publishedAt": "2026-12-26T12:00:00+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-windows-11-gets-linux-inspired-verbose-boo-80e6ac43",
-      "channel": "tech",
-      "category": "software",
-      "categoryFa": "نرم‌افزار و امنیت",
-      "titleFa": "ویندوز 11 بوت پرمخاطب الهام گرفته از لینوکس و ثبت خاموش شدن از طریق مد جدید NTDEV را دریافت می‌کند – ابزار جایگزین لوگوی راه‌اندازی با تشخیص‌های بی‌درنگ عمیق‌تر از ویندوز استوک می‌شود.",
-      "titleEn": "Windows 11 gets Linux-inspired verbose boot and shutdown logging via new NTDEV mod — tool replaces startup logo with deeper real-time diagnostics than stock Windows",
-      "isPersianSource": false,
-      "summaryFa": "رئیس نهایی توزیع‌های فشرده ویندوز 11 ابزار جدیدی را به نمایش می‌گذارد که «نقشه ویندوز 11 واقعاً چگونه بوت می‌شود» را در زمان واقعی بر روی صفحه نمایش می‌دهد. برای فرآیند خاموش کردن نیز همین کار را انجام می دهد. این مد الهام گرفته از لینوکس، به جای ارائه یک لوگوی زیبا یا انیمیشنی که حواس‌تان را پرت می‌کند، «هر چیزی که پشت آن اتفاق می‌افتد، از دکمه روشن/خاموش تا دسک‌تاپ و دوباره، در یک بوت لاگ واقعی را نشان می‌دهد». این ابزار با استفاده از ابزارهای بوت logging خود NTDEV سازنده Tiny11، فراتر از استوک ویندوز است. ظاهراً این پروژه ای است که NTDEV برای مدت طولانی قصد کار روی آن را داشته است. این گزارش در حوزهٔ نرم‌افزار و امنیت توسط رسانهٔ معتبر Tom's Hardware منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: نرم‌افزار و امنیت (نرم‌افزار و امنیت)",
-        "منبع اصلی انتشار: Tom's Hardware"
-      ],
-      "image": "https://cdn.mos.cms.futurecdn.net/vGyjjvkU9BJ4SUZUzTmbVU-1920-80.jpg",
-      "sourceId": "toms-hardware",
-      "sourceName": "Tom's Hardware",
-      "sourceHomepage": "https://www.tomshardware.com/",
-      "url": "https://www.tomshardware.com/software/windows/windows-11-gets-linux-inspired-verbose-boot-and-shutdown-logging-via-new-ntdev-mod-tool-replaces-startup-logo-with-deeper-real-time-diagnostics-than-stock-windows",
-      "publishedAt": "2026-12-26T11:50:00+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-tech-ccb44368",
-      "channel": "tech",
-      "category": "hardware",
-      "categoryFa": "سخت‌افزار و تراشه",
-      "titleFa": "برخی از کنسول‌های دستی نو ظاهراً با تراشه‌های دست‌دوم به فروش می‌رسند",
-      "titleEn": "",
-      "isPersianSource": true,
-      "summaryFa": "بررسی‌های کاربران نشان می‌دهد برخی کنسول‌های دستی اندرویدی نو با رم‌های مستهلک و قدیمی به دست خریداران رسیده‌اند. این گزارش در حوزهٔ سخت‌افزار توسط رسانهٔ معتبر زومیت منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: سخت‌افزار و تراشه (سخت‌افزار)",
-        "منبع اصلی انتشار: زومیت"
-      ],
-      "image": "https://api2.zoomit.ir/media/mangmi-air-x-pro-handheld-console-6b165dd3806a21229ff38f58?w=1920&q=75",
-      "sourceId": "zoomit",
-      "sourceName": "زومیت",
-      "sourceHomepage": "https://www.zoomit.ir/",
-      "url": "https://www.zoomit.ir/hardware/473775-used-flash-in-android-handhelds/",
-      "publishedAt": "2026-12-26T11:50:00+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-gigabyte-aorus-gaming-laptop-reportedly-me-efbf2f98",
-      "channel": "tech",
-      "category": "gadgets",
-      "categoryFa": "گجت و موبایل",
-      "titleFa": "طبق گزارش ها، لپ تاپ گیمینگ AORUS گیگابایت صفحه کلید خود را در حالت خواب ذوب می کند",
-      "titleEn": "GIGABYTE AORUS gaming laptop reportedly melts its own keyboard while in sleep mode",
-      "isPersianSource": false,
-      "summaryFa": "لپ تاپ AORUS یک شبه آسیب حرارتی زیادی را متحمل می شود صاحب لپ تاپ گیمینگ AORUS 15 XE4 گیگابایت از یک مورد غیرعادی داغ شدن بیش از حد خبر داده است. Redditor ایتالیایی لپ تاپ را ترک کرد... به خواندن ادامه دهید: طبق گزارش ها، لپ تاپ گیمینگ AORUS گیگابایت صفحه کلید خود را در حالت خواب ذوب می کند. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر VideoCardz منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
-        "منبع اصلی انتشار: VideoCardz"
-      ],
-      "image": "https://cdn.videocardz.com/1/2026/12/MELTED-AORUS-LAPTOP.webp",
-      "sourceId": "videocardz",
-      "sourceName": "VideoCardz",
-      "sourceHomepage": "https://videocardz.com/",
-      "url": "https://videocardz.com/newz/gigabyte-aorus-gaming-laptop-reportedly-melts-its-own-keyboard-while-in-sleep-mode",
-      "publishedAt": "2026-12-26T11:45:42+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-best-puffer-jacket-2026-patagonia-arc-tery-4c83390f",
-      "channel": "tech",
-      "category": "software",
-      "categoryFa": "نرم‌افزار و امنیت",
-      "titleFa": "بهترین ژاکت پف دار (2026): پاتاگونیا، آرکتریکس، REI",
-      "titleEn": "Best Puffer Jacket (2026): Patagonia, Arc’teryx, REI",
-      "isPersianSource": false,
-      "summaryFa": "کاپشن های پف دار مورد علاقه ما شما را در مناطق خلوت و اطراف شهر گرم نگه می دارد. این گزارش در حوزهٔ نرم‌افزار و امنیت توسط رسانهٔ معتبر Wired منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: نرم‌افزار و امنیت (نرم‌افزار و امنیت)",
-        "منبع اصلی انتشار: Wired"
-      ],
-      "image": "https://media.wired.com/photos/6987b72673aa5764e1253930/master/pass/The%20Best%20Puffer%20Jackets%20to%20Survive%20the%20Cold.png",
-      "sourceId": "wired",
-      "sourceName": "Wired",
-      "sourceHomepage": "https://www.wired.com/",
-      "url": "https://www.wired.com/gallery/the-best-puffer-jacket/",
-      "publishedAt": "2026-12-26T11:31:00+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-tech-96e9a72e",
-      "channel": "tech",
-      "category": "software",
-      "categoryFa": "نرم‌افزار و امنیت",
-      "titleFa": "زیرساخت‌های پلتفرم «شاد» برای ارائه خدمات هم‌زمان به میلیون‌ها دانش‌آموز کافی نیست",
-      "titleEn": "",
-      "isPersianSource": true,
-      "summaryFa": "عضو هیئت‌رئیسه کمیسیون آموزش مجلس با انتقاد از کمبود زیرساخت‌های پلتفرم «شاد» اعلام کرد تجهیزات فعلی این سامانه همچنان توانایی پاسخ‌گویی به نیاز هم‌زمان 13 میلیون دانش‌آموز را ندارد. در میان جدیدترین اخبار داخلی، رمضان رحیمی دشتلویی، نماینده فلاورجان در مجلس، خواستار شفاف‌سازی هزینه‌های توسعه این پلتفرم آموزشی و ارائه راهکار برای رفع اختلال‌های ناشی از قطعی برق و اینترنت شد. این نماینده با اشاره به برنامه تحویل 200 سرور جدید به پلتفرم «شاد» گفت: «زیرساخت‌های فعلی این پلتفرم، حتی با وجود اقدامات انجام‌شده برای توسعه آن، همچنان پاسخ‌گوی نیاز کاربران نیست.» به گفته رحیمی دشتلویی، «شاد» باید امکان ارائه خدمات. این گزارش در حوزهٔ نرم‌افزار و امنیت توسط رسانهٔ معتبر سخت‌افزار مگ منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: نرم‌افزار و امنیت (نرم‌افزار و امنیت)",
-        "منبع اصلی انتشار: سخت‌افزار مگ"
-      ],
-      "image": "https://sakhtafzarmag.com/wp-content/uploads/2026/12/shad-app-icon-smartphone_11zon-576x324.jpg",
-      "sourceId": "sakhtafzarmag",
-      "sourceName": "سخت‌افزار مگ",
-      "sourceHomepage": "https://www.sakhtafzarmag.com/",
-      "url": "https://sakhtafzarmag.com/shad-platform-infrastructure-shortage-13-million-students/",
-      "publishedAt": "2026-12-26T11:30:00+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-tech-b4ed7dd6",
-      "channel": "tech",
-      "category": "gadgets",
-      "categoryFa": "گجت و موبایل",
-      "titleFa": "جزئیات افزایش ۳ میلیون تومانی حقوق اعلام شد/ احتمال بسته شدن بودجه‌ ۱۴۰۶ بدون نفت",
-      "titleEn": "",
-      "isPersianSource": true,
-      "summaryFa": "جعفر قادری از افزایش ۳ میلیون تومانی حقوق‌ها خبر داد و گفت محدودیت فروش نفت ممکن است دولت را ناچار به تدوین بودجه‌ی ۱۴۰۶ بدون نفت کند. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر زومیت منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
-        "منبع اصلی انتشار: زومیت"
-      ],
-      "image": "https://api2.zoomit.ir/media/economic-official-press-conference-6b2f9eb4c8622b6cbc3f9873?w=1920&q=75",
-      "sourceId": "zoomit",
-      "sourceName": "زومیت",
-      "sourceHomepage": "https://www.zoomit.ir/",
-      "url": "https://www.zoomit.ir/iran-news/473844-iran-salary-increase-oil-free-budget/",
-      "publishedAt": "2026-12-26T11:30:00+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-mesa-s-aco-compiler-begins-seeing-amd-gfx1-1ff676b6",
-      "channel": "tech",
-      "category": "hardware",
-      "categoryFa": "سخت‌افزار و تراشه",
-      "titleFa": "کامپایلر ACO Mesa شروع به دیدن AMD GFX13 / RDNA5 Enabled کرد",
-      "titleEn": "Mesa's ACO Compiler Begins Seeing AMD GFX13 / RDNA5 Enablement",
-      "isPersianSource": false,
-      "summaryFa": "ACO، کامپایلر سایه زن که ابتدا توسط توسعه دهندگان Valve به عنوان جایگزینی سریعتر برای AMDGPU LLVM back-end شروع شد و اکنون به طور پیش فرض برای درایورهای RADV و RadeonSI استفاده می شود، آخرین مؤلفه ای است که قابلیت GFX13 را برای پردازنده های گرافیکی نسل بعدی RDNA5 مشاهده می کند. این گزارش در حوزهٔ سخت‌افزار توسط رسانهٔ معتبر Phoronix منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: سخت‌افزار و تراشه (سخت‌افزار)",
-        "منبع اصلی انتشار: Phoronix"
-      ],
-      "image": "",
-      "sourceId": "phoronix",
-      "sourceName": "Phoronix",
-      "sourceHomepage": "https://www.phoronix.com/",
-      "url": "https://www.phoronix.com/news/ACO-AMD-GFX13-Enablement",
-      "publishedAt": "2026-12-26T11:28:09+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-gta-6-pc-mod-slashes-load-times-by-67-from-42c401a0",
-      "channel": "tech",
-      "category": "software",
-      "categoryFa": "نرم‌افزار و امنیت",
-      "titleFa": "مود GTA 6 PC زمان بارگذاری را 67 درصد از 38.3 به 12.5 ثانیه کاهش می دهد - به روز رسانی روی Vodka و لانچرهای larp بهتر کار می کند و به شما امکان می دهد در کمتر از 13 ثانیه وارد بازی شوید.",
-      "titleEn": "GTA 6 PC mod slashes load times by 67% from 38.3 to 12.5 seconds — update works on Vodka and larp-more-better launchers, allows you to jump into game in under 13 seconds",
-      "isPersianSource": false,
-      "summaryFa": "گیمرهای PC اکنون می توانند به صورت غیر رسمی GTA VI را از طریق پروژه های مختلف ساخته شده توسط طرفداران بازی کنند، حتی اگر Rockstar هنوز تاریخ عرضه رسمی رایانه شخصی را اعلام نکرده باشد. با این حال، به نظر می‌رسد که برخی از افرادی که نمی‌توانند منتظر انتشار رسمی باشند، در مورد زمان بارگذاری نیز بی‌صبر هستند، همانطور که در حالت Faster Startup نسخه 1.1.0 ایجاد شده توسط Zlizz3R مشاهده شد. به گفته سازنده، این ماد که با لانچرهای Vodka و larp-بیشتر-بهتر کار می کند، باید زمان بارگذاری بازی را از 38.3 ثانیه به تنها 12.5 ثانیه کاهش دهد و 67٪ پیشرفت را ارائه دهد و به گیمرها اجازه دهد در کسری از زمان به Leonida بپرند. در حالی که. این گزارش در حوزهٔ نرم‌افزار و امنیت توسط رسانهٔ معتبر Tom's Hardware منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: نرم‌افزار و امنیت (نرم‌افزار و امنیت)",
-        "منبع اصلی انتشار: Tom's Hardware"
-      ],
-      "image": "https://cdn.mos.cms.futurecdn.net/JBoMqFsHXVdepshijzND6G-1920-80.jpg",
-      "sourceId": "toms-hardware",
-      "sourceName": "Tom's Hardware",
-      "sourceHomepage": "https://www.tomshardware.com/",
-      "url": "https://www.tomshardware.com/video-games/pc-gaming/gta-6-pc-mod-slashes-load-times-by-67-percent-from-38-3-to-12-5-seconds-update-works-on-vodka-and-larp-more-better-launchers-allows-you-to-jump-into-game-in-under-13-seconds",
-      "publishedAt": "2026-12-26T11:25:00+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-claude-ai-adds-16-combat-shortcuts-to-fina-db8ad751",
-      "channel": "tech",
-      "category": "ai",
-      "categoryFa": "هوش مصنوعی",
-      "titleFa": "Claude AI 16 میانبر رزمی را به Final Fantasy VII Rebirth اضافه می کند، اما Shader Injector 3.0 ساخته شده توسط انسان واقعاً آن را بازسازی می کند.",
-      "titleEn": "Claude AI Adds 16 Combat Shortcuts to Final Fantasy VII Rebirth, But Human-Built Shader Injector 3.0 Is What Truly Remasters It",
-      "isPersianSource": false,
-      "summaryFa": "با استفاده از Claude Code، Moder Cait GPT یکی دیگر از ویژگی‌های بسیار درخواستی را به Final Fantasy VII Remake و Final Fantasy VII Rebirth اضافه کرده است، اما این مود Shader Injector 3.0 ساخته‌شده توسط انسان است که توسط David Matos ساخته شده است که واقعاً دومین نسخه از سری را توسط Square Enix قبل از عرضه Final Fantasy در آوریل 720 بازسازی می‌کند. در توضیح حالت Combat Shortcuts در Nexus Mods آمده است: «بیست میانبر رزمی برای هر کاراکتر به جای چهار، روی کنترل‌هایی که قبلاً استفاده می‌کنید». \"L1 (LB) را در یک نبرد نگه دارید و چهار میانبر خود بازی را دریافت می کنید، […] مقاله کامل را در. این گزارش در حوزهٔ هوش مصنوعی توسط رسانهٔ معتبر Wccftech منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: هوش مصنوعی (هوش مصنوعی)",
-        "منبع اصلی انتشار: Wccftech"
-      ],
-      "image": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Final-Fantasy-VII-Rebirth-Shader-Injector-3.0-Remaster-2-1456x819.jpg",
-      "sourceId": "wccftech",
-      "sourceName": "Wccftech",
-      "sourceHomepage": "https://wccftech.com/",
-      "url": "https://wccftech.com/claude-ai-16-combat-shortcuts-final-fantasy-vii-rebirth-shader-injector-3-0-remasters/",
-      "publishedAt": "2026-12-26T11:20:34+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-linux-7-5-introduces-new-drivers-for-logit-6844d949",
-      "channel": "tech",
-      "category": "software",
-      "categoryFa": "نرم‌افزار و امنیت",
-      "titleFa": "لینوکس 7.5 درایورهای جدیدی را برای هدست های لاجیتک و اچ پی HyperX معرفی می کند",
-      "titleEn": "Linux 7.5 Introduces New Drivers For Logitech & HP HyperX Headsets",
-      "isPersianSource": false,
-      "summaryFa": "تغییرات زیرسیستم HID این هفته برای لینوکس 7.5 ادغام شد و اصلاحات صفحه کلید، پشتیبانی از تبلت طراحی جدید، و همچنین کار بیشتر درایورها در مورد هدست های بی سیم را برای ارائه گزارش باتری و وضعیت اتصال تحت لینوکس به ارمغان آورد. این گزارش در حوزهٔ نرم‌افزار و امنیت توسط رسانهٔ معتبر Phoronix منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: نرم‌افزار و امنیت (نرم‌افزار و امنیت)",
-        "منبع اصلی انتشار: Phoronix"
-      ],
-      "image": "",
-      "sourceId": "phoronix",
-      "sourceName": "Phoronix",
-      "sourceHomepage": "https://www.phoronix.com/",
-      "url": "https://www.phoronix.com/news/Linux-7.5-HID",
-      "publishedAt": "2026-12-26T11:15:55+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-it-only-took-a-regular-b450-motherboard-fo-d13a91d4",
-      "channel": "tech",
-      "category": "hardware",
-      "categoryFa": "سخت‌افزار و تراشه",
-      "titleFa": "برای دستیابی به فرکانس 4.825 گیگاهرتز روی Ryzen 5 3500X با استفاده از خنک کننده AIO فقط یک مادربرد معمولی B450 برای اورکلاکر لازم است در حالی که سایرین هنوز به X570 پایبند هستند.",
-      "titleEn": "It Only Took A Regular B450 Motherboard For An Overclocker To Achieve 4.825 GHz On Ryzen 5 3500X Using AIO Cooling While Others Still Stick To X570",
-      "isPersianSource": false,
-      "summaryFa": "اورکلاکرهای قبلی نمی توانستند از 4.5 گیگاهرتز بر روی Ryzen 5 3500X مبتنی بر Zen 2 عبور کنند، اما این اورکلاکر ثابت کرد که AIO در کنار مادربرد B450 ASRock می تواند این کار را انجام دهد. اورکلاکر Ryzen 5 3500X را به 4825 مگاهرتز در ASRock B450 Pro4 فقط با استفاده از AIO هدایت می کند. به طور کلی جایگاه چهارم را ایمن می کند در صورتی که سری Zen 2 AMD را به طور کامل فراموش کرده باشید، علاقه مندان همچنان تراشه را فراتر از قابلیت های پیش فرض آن می برند. Ryzen 5 3500X 6 هسته ای و 6 رشته ای AMD که در ابتدا به طور خاص برای بازار چین عرضه شد، اخیرا توسط یک اورکلاکر آلمانی به نام AzYbel به فرکانس فوق العاده 4.825 گیگاهرتز رسیده است. با این حال، هر چه بیشتر. این گزارش در حوزهٔ سخت‌افزار توسط رسانهٔ معتبر Wccftech منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: سخت‌افزار و تراشه (سخت‌افزار)",
-        "منبع اصلی انتشار: Wccftech"
-      ],
-      "image": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Ryzen-5-3500X-4.825-GHz-featured-1456x819.jpg",
-      "sourceId": "wccftech",
-      "sourceName": "Wccftech",
-      "sourceHomepage": "https://wccftech.com/",
-      "url": "https://wccftech.com/overclocker-pushes-ryzen-5-3500x-to-4825-mhz-on-asrock-b450-pro4/",
-      "publishedAt": "2026-12-26T11:06:29+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-linux-7-5-merges-driver-override-restricti-dc0bf36e",
-      "channel": "tech",
-      "category": "software",
-      "categoryFa": "نرم‌افزار و امنیت",
-      "titleFa": "لینوکس 7.5 محدودیت های لغو درایور را ادغام می کند، توروالدز: \"من فقط یک میمون در کرک هستم\"",
-      "titleEn": "Linux 7.5 Merges Driver Override Restrictions, Torvalds: \"I'm Just A Monkey On Crack\"",
-      "isPersianSource": false,
-      "summaryFa": "این هفته برای لینوکس 7.5 ادغام شد، محدودیت‌های جدیدی در استفاده از عملکرد \"driver_override\" برای انتخاب آن به ازای هر درایور پس از تلاش قبلی برای آلوده کردن هسته هنگام استفاده از عملکرد driver_override. این عملکرد اجازه می دهد تا از قابلیت bind/unbind sysfs برای اتصال درایورها به دستگاه های دلخواه در زمان اجرا استفاده کنید. اما در دنیای مبتنی بر هوش مصنوعی، بسیاری از گزارش‌های باگ جعلی و نویزهای دیگر منجر به این محدودیت‌های جدید شده است. این گزارش در حوزهٔ نرم‌افزار و امنیت توسط رسانهٔ معتبر Phoronix منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: نرم‌افزار و امنیت (نرم‌افزار و امنیت)",
-        "منبع اصلی انتشار: Phoronix"
-      ],
-      "image": "",
-      "sourceId": "phoronix",
-      "sourceName": "Phoronix",
-      "sourceHomepage": "https://www.phoronix.com/",
-      "url": "https://www.phoronix.com/news/Linux-7.5-Driver-Core",
-      "publishedAt": "2026-12-26T11:00:51+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-uuna-tek-iauto-real-pen-handwriting-machin-b65ce98c",
-      "channel": "tech",
-      "category": "software",
-      "categoryFa": "نرم‌افزار و امنیت",
-      "titleFa": "بررسی دستگاه دست‌نویس Uuna Tek iAuto Real-Pen",
-      "titleEn": "Uuna Tek iAuto Real-Pen Handwriting Machine Review",
-      "isPersianSource": false,
-      "summaryFa": "دستگاه دست خط Uuna Tek iAuto از یک قلم واقعی و تصادفی قابل برنامه ریزی برای ایجاد دست خط کاملاً متقاعدکننده استفاده می کند. اگر فقط استفاده از آن دردناک نبود. این گزارش در حوزهٔ نرم‌افزار و امنیت توسط رسانهٔ معتبر Wired منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: نرم‌افزار و امنیت (نرم‌افزار و امنیت)",
-        "منبع اصلی انتشار: Wired"
-      ],
-      "image": "https://media.wired.com/photos/6b2b23b3f54d0ec61f6d1702/master/pass/Review--Uuna-Tek-iAuto-Real-Pen-Handwriting-Machine.jpg",
-      "sourceId": "wired",
-      "sourceName": "Wired",
-      "sourceHomepage": "https://www.wired.com/",
-      "url": "https://www.wired.com/review/uuna-tek-iauto-handwriting-machine/",
-      "publishedAt": "2026-12-26T11:00:00+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-3d-printer-running-doom-3-at-30-fps-is-a-d-ac0216a5",
-      "channel": "tech",
-      "category": "hardware",
-      "categoryFa": "سخت‌افزار و تراشه",
-      "titleFa": "چاپگر سه بعدی که Doom 3 را با سرعت 30 فریم در ثانیه اجرا می کند، نوع متفاوتی از 3DBenchy است - پردازنده گرافیکی Snapmaker's Arm Mali-G52 دارای صفحه نمایش داخلی 480 x 320، Quake III و Diablo همچنین از طریق کنترلر USB قابل پخش است.",
-      "titleEn": "3D printer running Doom 3 at 30 FPS is a different kind of 3DBenchy — Snapmaker’s Arm Mali-G52 GPU powers built-in 480 x 320 display, Quake III and Diablo also playable via USB controller",
-      "isPersianSource": false,
-      "summaryFa": "کاربران پرینترهای سه بعدی اغلب ماشین های خود را با استفاده از 3DBenchy محک می زنند تا بررسی کنند که چقدر سریع و دقیق می توانند یک یدک کش کوچک زیبا را با استفاده از مجموعه ای از پارامترهای استاندارد تولید کنند. با این حال، توسعه دهندگان Damian Borkowski و Paweł Jarczak پس از به اشتراک گذاشتن کد برای اجرای بازی های PC کلاسیک مانند Doom 3، Quake III و Diablo با Hellfire روی پردازنده و صفحه نمایش داخلی چاپگر سه بعدی خود، سطح کاملا جدیدی از محک زدن چاپگرهای سه بعدی را فعال کرده اند. Doom 3 در چاپگر سه بعدی Snapmaker U1 با استفاده از سفت‌افزار Fluid U1 دو با میانگین سرعت 30 فریم در ثانیه اجرا می‌شود. این سیستم عامل جدید دقیقاً برای بازی های رایانه شخصی کلاسیک طراحی نشده است. بلکه این است. این گزارش در حوزهٔ سخت‌افزار توسط رسانهٔ معتبر Tom's Hardware منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: سخت‌افزار و تراشه (سخت‌افزار)",
-        "منبع اصلی انتشار: Tom's Hardware"
-      ],
-      "image": "https://cdn.mos.cms.futurecdn.net/B34ZuQYoBjUCdeCxJc4qs4-1920-80.jpg",
-      "sourceId": "toms-hardware",
-      "sourceName": "Tom's Hardware",
-      "sourceHomepage": "https://www.tomshardware.com/",
-      "url": "https://www.tomshardware.com/3d-printing/3d-printer-running-doom-3-at-30-fps-is-a-different-kind-of-3dbenchy-snapmakers-arm-mali-g52-gpu-powers-built-in-480-x-320-display-quake-iii-and-diablo-also-playable-via-usb-controller",
-      "publishedAt": "2026-12-26T11:00:00+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-social-media-is-experiencing-its-big-tobac-040ed00a",
-      "channel": "tech",
-      "category": "software",
-      "categoryFa": "نرم‌افزار و امنیت",
-      "titleFa": "رسانه های اجتماعی لحظه بزرگ تنباکو خود را تجربه می کنند",
-      "titleEn": "Social Media Is Experiencing Its Big Tobacco Moment",
-      "isPersianSource": false,
-      "summaryFa": "پنج سال پس از سوت فرانسیس هاگن در متا، شرکت‌های رسانه‌های اجتماعی برای اولین بار مجبور شدند تغییرات عمده‌ای را برای محافظت بهتر از کودکان در پلتفرم‌های خود ایجاد کنند. این گزارش در حوزهٔ نرم‌افزار و امنیت توسط رسانهٔ معتبر Wired منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: نرم‌افزار و امنیت (نرم‌افزار و امنیت)",
-        "منبع اصلی انتشار: Wired"
-      ],
-      "image": "https://media.wired.com/photos/6b1c0177482bc7fa53c74707/master/pass/120826-ETW-Smoking%20Raccon.jpg",
-      "sourceId": "wired",
-      "sourceName": "Wired",
-      "sourceHomepage": "https://www.wired.com/",
-      "url": "https://www.wired.com/story/expired-tired-wired-social-media-tobacco-moment/",
-      "publishedAt": "2026-12-26T11:00:00+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-sony-s-latest-playstation-5-firmware-has-a-f8a707b5",
-      "channel": "tech",
-      "category": "software",
-      "categoryFa": "نرم‌افزار و امنیت",
-      "titleFa": "آخرین فریمور پلی استیشن 5 سونی قبلاً جیلبریک شده است",
-      "titleEn": "Sony’s latest PlayStation 5 firmware has already been jailbroken",
-      "isPersianSource": false,
-      "summaryFa": "جیلبریک PS5 اکنون از تمام نسخه‌های فریم‌ور 14.xx پشتیبانی می‌کند، از جمله آخرین به‌روزرسانی 14.42 سونی، مددرهای PS5 با به‌روزرسانی‌های میان‌افزار سونی پیش می‌روند. مددرهای پلی‌استیشن 5 پشتیبانی از جیلبریک عمومی را برای... ادامه دهید: جدیدترین سیستم‌افزار پلی‌استیشن 5 سونی قبلاً جیلبریک شده است. این گزارش در حوزهٔ نرم‌افزار و امنیت توسط رسانهٔ معتبر VideoCardz منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: نرم‌افزار و امنیت (نرم‌افزار و امنیت)",
-        "منبع اصلی انتشار: VideoCardz"
-      ],
-      "image": "https://cdn.videocardz.com/1/2026/12/PLAYSTATION-5_vcz.webp",
-      "sourceId": "videocardz",
-      "sourceName": "VideoCardz",
-      "sourceHomepage": "https://videocardz.com/",
-      "url": "https://videocardz.com/newz/sonys-latest-playstation-5-firmware-has-already-been-jailbroken",
-      "publishedAt": "2026-12-26T10:52:39+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-tech-a7bfd5b3",
-      "channel": "tech",
-      "category": "software",
-      "categoryFa": "نرم‌افزار و امنیت",
-      "titleFa": "پارک فاوا ۴۰ قطعه زمین در البرز عرضه می‌کند",
-      "titleEn": "",
-      "isPersianSource": true,
-      "summaryFa": "مصطفی مافی رئیس پارک فناوری اطلاعات و ارتباطات (فاوا) اعلام کرد: ۴۰ قطعه زمین در پردیس البرز آماده واگذاری است، اما شرکت‌هایی که سالانه کمتر از ۱۵ میلیارد تومان بفروشند، در اولویت گرفتن زمین‌‌های پارک فاوا نیستند. به گزارش پیوست، مصطفی مافی رئیس پارک فناوری اطلاعات و ارتباطات (فاوا) در نشست خبری فراخوان واگذاری حق انتفاع اراضی سایت البرز پارک فاوا اعلام کرد: ۴۰ قطعه زمین در پردیس البرز آماده واگذاری است. این قطعه‌ها در پردیس ۲۰ هکتاری البرز قرار دارد و ۹ قطعه از آنها در گام نخست به فراخوان می‌رود. طبق گفته او واگذاری دو مرحله دارد. این گزارش در حوزهٔ نرم‌افزار و امنیت توسط رسانهٔ معتبر پیوست منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: نرم‌افزار و امنیت (نرم‌افزار و امنیت)",
-        "منبع اصلی انتشار: پیوست"
-      ],
-      "image": "https://peivast.com/wp-content/uploads/2026/12/photo_2026-12-26_13-29-51.jpg",
-      "sourceId": "peivast",
-      "sourceName": "پیوست",
-      "sourceHomepage": "https://peivast.com/",
-      "url": "https://peivast.com/p/273706",
-      "publishedAt": "2026-12-26T10:47:52+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-tech-792b34a7",
-      "channel": "tech",
-      "category": "gadgets",
-      "categoryFa": "گجت و موبایل",
-      "titleFa": "ساخت اپل آیدی رایگان یا خرید آن؟ کدام روش برای کاربران ایرانی بهتر است؟",
-      "titleEn": "",
-      "isPersianSource": true,
-      "summaryFa": "بدون اپل آیدی، آیفون فقط نیمی از توانایی‌اش را نشان می‌دهد. دانلود برنامه از اپ استور، پشتیبان‌گیری در iCloud، یافتن دستگاه گم‌شده و سرویس‌هایی مانند iMessage و FaceTime همگی به یک حساب کاربری وابسته‌اند. اپل در مستندات جدید خود این حساب را «Apple Account» می‌نامد، اما بیشتر کاربران ایرانی هنوز با نام «اپل آیدی» آن را جست‌وجو می‌کنند؛ در این مقاله از هر دو نام استفاده می‌کنیم. ساخت حساب از طرف اپل رایگان است، اما برخی کاربران ایرانی هنگام ساخت با خطا یا درخواست‌های تأیید ناموفق روبه‌رو می‌شوند. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر سخت‌افزار مگ منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
-        "منبع اصلی انتشار: سخت‌افزار مگ"
-      ],
-      "image": "https://sakhtafzarmag.com/wp-content/uploads/2026/12/Is-it-better-to-buy-an-Apple-ID-or-create-a-free-one-576x324.jpeg",
-      "sourceId": "sakhtafzarmag",
-      "sourceName": "سخت‌افزار مگ",
-      "sourceHomepage": "https://www.sakhtafzarmag.com/",
-      "url": "https://sakhtafzarmag.com/creating-a-free-apple-id-or-buying-one/",
-      "publishedAt": "2026-12-26T10:30:00+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-tech-8f4ad997",
-      "channel": "tech",
-      "category": "software",
-      "categoryFa": "نرم‌افزار و امنیت",
-      "titleFa": "هزینه قانونی‌بودن؛ تشدید مجازات استخراج غیرمجاز در سایه موانع فعالیت رسمی",
-      "titleEn": "",
-      "isPersianSource": true,
-      "summaryFa": "۴۵ میلیون تومان؛ رقمی که علیرضا سلیمی، عضو هیات‌رئیسه مجلس، در دفاع از تشدید برخورد با استخراج غیرمجاز، به‌عنوان درآمد ماهانه یک دستگاه ماینر با انرژی یارانه‌ای اعلام کرد. بیش از دو برابر دریافتی یک کارگر. عددی که قرار بود ضرورت برخورد با استخراج غیرمجاز را توضیح دهد، از زاویه‌ای دیگر بخشی از جذابیت اقتصادی آن را هم منعکس می‌کند. حالا که ارزش درآمد ریالی مردم مدام آب می‌رود، مجلس در حال سنگین‌ترکردن هزینه تخلف است. این گزارش در حوزهٔ نرم‌افزار و امنیت توسط رسانهٔ معتبر پیوست منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: نرم‌افزار و امنیت (نرم‌افزار و امنیت)",
-        "منبع اصلی انتشار: پیوست"
-      ],
-      "image": "https://peivast.com/wp-content/uploads/2026/12/Gemini_Generated_Image_b2ca5f2402238971-1024x313.png",
-      "sourceId": "peivast",
-      "sourceName": "پیوست",
-      "sourceHomepage": "https://peivast.com/",
-      "url": "https://peivast.com/p/273607",
-      "publishedAt": "2026-12-26T10:21:26+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-tech-1448ff87",
-      "channel": "tech",
-      "category": "software",
-      "categoryFa": "نرم‌افزار و امنیت",
-      "titleFa": "ریسک فرد کلیدی؛ وقتی یک نفر معادل یک صرافی می‌شود",
-      "titleEn": "",
-      "isPersianSource": true,
-      "summaryFa": "یک میلیارد دلار برآورد تک‌راسا اینسایت از ارزش دارایی کاربران در صرافی‌های رمزارزی ایران در سال ۱۴۰۳ است. این دارایی در اختیار کسب‌وکارهایی قرار گرفته که طی چند سال از تیم‌های کوچک به پلتفرم‌هایی با میلیون‌ها کاربر تبدیل شده‌اند. اکنون در بازار ایران، دوره مدیریت بعضی از بنیان‌گذاران این صرافی‌ها هم به پایان رسیده است. اما تغییر مدیرعامل در یک صرافی به چه معناست؟ اگر فردی که اداره شرکت به او وابسته است فرصت انتقال مسئولیت‌هایش را نداشته باشد، آیا سازمان همچنان می‌تواند به تعهدات خود در قبال کاربران عمل کند؟ در مهر ۱۴۰۴، رضا مسعودی‌فر پس از هشت سال از مدیریت تترلند کناره‌گیری کرد. این گزارش در حوزهٔ نرم‌افزار و امنیت توسط رسانهٔ معتبر پیوست منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: نرم‌افزار و امنیت (نرم‌افزار و امنیت)",
-        "منبع اصلی انتشار: پیوست"
-      ],
-      "image": "https://peivast.com/wp-content/uploads/2026/12/Gemini_Generated_Image-1-1024x662.png",
-      "sourceId": "peivast",
-      "sourceName": "پیوست",
-      "sourceHomepage": "https://peivast.com/",
-      "url": "https://peivast.com/p/273620",
-      "publishedAt": "2026-12-26T10:21:08+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-tech-3a33e65b",
-      "channel": "tech",
-      "category": "software",
-      "categoryFa": "نرم‌افزار و امنیت",
-      "titleFa": "سقوط تتر؛ چه کسی قیمت و قواعد معامله را در ایران تعیین می‌کند؟",
-      "titleEn": "",
-      "isPersianSource": true,
-      "summaryFa": "شامگاه ۱۹ آبان ۱۴۰۵، قیمت تتر در چند صرافی ایرانی بیش از ۲۰ درصد سقوط کرد، بی‌آنکه ارزش دلاری آن تغییر محسوسی پیدا کند. کمتر از سه هفته بعد، این بار با افزایش نرخ ارز به نزدیکی ۳۰۰ هزار تومان، شماری از صرافی‌ها معاملات تتر را به‌صورت هماهنگ متوقف کردند. در بازاری که نمایش قیمت زنده و نمودار آن نیز محدود شده است، مساله ایرانیانی که تتر را جایگزین ریال کرده‌اند فقط حفظ ارزش دارایی نیست؛ مساله اختیار استفاده از آن است. ساعت ۱۹ شامگاه ۱۹ آبان، نرخ تتر در پنج بازار بررسی‌شده پیوست در محدوده ۲۵۸ تا ۲۵۹ هزار تومان بود. این گزارش در حوزهٔ نرم‌افزار و امنیت توسط رسانهٔ معتبر پیوست منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: نرم‌افزار و امنیت (نرم‌افزار و امنیت)",
-        "منبع اصلی انتشار: پیوست"
-      ],
-      "image": "https://peivast.com/wp-content/uploads/2026/12/Gemini_Generated_Image-1-1-1024x487.png",
-      "sourceId": "peivast",
-      "sourceName": "پیوست",
-      "sourceHomepage": "https://peivast.com/",
-      "url": "https://peivast.com/p/273627",
-      "publishedAt": "2026-12-26T10:20:29+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-today-s-nyt-wordle-hints-answer-and-help-f-038fc8ac",
-      "channel": "tech",
-      "category": "gadgets",
-      "categoryFa": "گجت و موبایل",
-      "titleFa": "نکات، پاسخ و راهنمایی وردل امروز NYT برای شنبه، 26 دسامبر، #2016",
-      "titleEn": "Today’s NYT Wordle Hints, Answer and Help for Saturday, Dec. 26, #2016",
-      "isPersianSource": false,
-      "summaryFa": "امروز به یک راهنمایی Wordle نیاز دارید؟ نکات بدون اسپویلر برای NYT Wordle #2016 در روز شنبه، 26 دسامبر، سپس پاسخ، به علاوه کلمه دیروز دریافت کنید. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر CNET منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
-        "منبع اصلی انتشار: CNET"
-      ],
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/20480816-214e-4fcc-a9b4-b02f0ac71e7c.jpg",
-      "sourceId": "cnet",
-      "sourceName": "CNET",
-      "sourceHomepage": "https://www.cnet.com/",
-      "url": "https://www.cnet.com/tech/gaming/todays-wordle-hints-answer-december-26-puzzle-2016/",
-      "publishedAt": "2026-12-26T10:03:09+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-new-skyrim-rtx-path-tracing-mod-reportedly-390c67d7",
-      "channel": "tech",
-      "category": "hardware",
-      "categoryFa": "سخت‌افزار و تراشه",
-      "titleFa": "Mod جدید Skyrim RTX Path Tracing با سرعت 45-65 FPS در Forests و 70-90 FPS در شهرها در RTX 5080 با کیفیت DLSS اجرا می شود.",
-      "titleEn": "New Skyrim RTX Path Tracing Mod Reportedly Runs at 45-65 FPS in Forests and 70-90 in Towns on an RTX 5080 With DLSS Quality",
-      "isPersianSource": false,
-      "summaryFa": "Modder Kim2091 که به سادگی به عنوان sparkles نیز شناخته می شود، کریسمس را نه یک بلکه با دو نسخه جدید مود ردیابی مسیر جشن گرفته است، و یکی از آنها Skyrim RTX است، نسخه مسیریابی یکی از پرفروش ترین بازی های تمام دوران: The Elder Scrolls V. یکی دیگر از مددرها، پاسکال گیلچر، نشان داده بود که مسیر ردیابی شده یک پروژه Skyrim را نشان داده است، اما او بیش از سه سال پیش ظاهر شد که پروژه Skyrim را ردیابی کرده است. Skyrim RTX از پایگاه کدهای در دست اجرا Fallout 4 RTX Kim2091 منتقل شده است، که کاملاً قابل درک است، زیرا هر دو بر روی موتور ایجاد Bethesda ساخته شده اند. این یک آلفای اولیه است، و به این ترتیب، تنها […] خواندن کامل. این گزارش در حوزهٔ سخت‌افزار توسط رسانهٔ معتبر Wccftech منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: سخت‌افزار و تراشه (سخت‌افزار)",
-        "منبع اصلی انتشار: Wccftech"
-      ],
-      "image": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Skyrim-PT-1-1456x609.jpg",
-      "sourceId": "wccftech",
-      "sourceName": "Wccftech",
-      "sourceHomepage": "https://wccftech.com/",
-      "url": "https://wccftech.com/skyrim-path-tracing-mod-rtx-5080-dlss-performance/",
-      "publishedAt": "2026-12-26T10:00:00+00:00",
       "alsoReportedBy": [],
       "featured": false
     }
