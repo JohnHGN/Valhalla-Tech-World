@@ -3,7 +3,7 @@ window.__VALHALLA_GAMING_NEWS__ = {
   "titleFa": "آخرین‌های ویدیوگیم",
   "titleEn": "Valhalla Gaming News",
   "subtitleFa": "پوشش زنده و گلچین‌شدهٔ اخبار بازی‌های PC، کنسول و استودیوهای بزرگ بازی‌سازی از رسانه‌های ایرانی، جهانی و مراجع رسمی",
-  "updatedAt": "2026-12-26T05:12:35.699218+00:00",
+  "updatedAt": "2026-12-26T12:40:39.059711+00:00",
   "maxAgeDays": 14,
   "categories": [
     {
@@ -28,10 +28,10 @@ window.__VALHALLA_GAMING_NEWS__ = {
     }
   ],
   "stats": {
-    "totalFetched": 651,
+    "totalFetched": 653,
     "duplicatesRemoved": 55,
     "published": 96,
-    "archiveTotal": 425,
+    "archiveTotal": 461,
     "sourcesOk": 29,
     "sourcesTotal": 30
   },
@@ -43,7 +43,7 @@ window.__VALHALLA_GAMING_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://www.zoomg.ir/feed/",
       "count": 35,
-      "latencyMs": 1541,
+      "latencyMs": 1849,
       "noteFa": "رسانهٔ فارسی اخبار بازی‌های ویدیویی، تریلرها و نقد و بررسی",
       "publishedCount": 10
     },
@@ -53,10 +53,10 @@ window.__VALHALLA_GAMING_NEWS__ = {
       "homepage": "https://vigiato.net/",
       "status": "ok",
       "feedUsed": "https://vigiato.net/feed",
-      "count": 10,
-      "latencyMs": 1568,
+      "count": 12,
+      "latencyMs": 1905,
       "noteFa": "پوشش فارسی دنیای گیمینگ، فرهنگ بازی و تحلیل‌های استودیویی",
-      "publishedCount": 7
+      "publishedCount": 8
     },
     {
       "id": "gamefa",
@@ -65,7 +65,7 @@ window.__VALHALLA_GAMING_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://gamefa.com/feed/",
       "count": 30,
-      "latencyMs": 100,
+      "latencyMs": 715,
       "noteFa": "پایگاه خبری فارسی بازی‌های ویدیویی و اخبار استودیوهای بزرگ",
       "publishedCount": 14
     },
@@ -76,9 +76,9 @@ window.__VALHALLA_GAMING_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://www.bazicenter.com/feed/",
       "count": 15,
-      "latencyMs": 1233,
+      "latencyMs": 1512,
       "noteFa": "رسانهٔ تخصصی فارسی اخبار گیم، کنسول و PC Gaming",
-      "publishedCount": 2
+      "publishedCount": 4
     },
     {
       "id": "rockstar-games",
@@ -87,9 +87,9 @@ window.__VALHALLA_GAMING_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://news.google.com/rss/search?q=%22Rockstar%20Games%22%20OR%20%22GTA%20VI%22%20OR%20%22GTA%206%22%20when:14d&hl=en-US&gl=US&ceid=US:en",
       "count": 35,
-      "latencyMs": 550,
+      "latencyMs": 637,
       "noteFa": "اخبار و گزارش‌های راک‌استار گیمز (GTA VI، Red Dead و به‌روزرسانی‌های رسمی)",
-      "publishedCount": 2
+      "publishedCount": 1
     },
     {
       "id": "ubisoft",
@@ -98,9 +98,9 @@ window.__VALHALLA_GAMING_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://news.google.com/rss/search?q=Ubisoft%20when:14d&hl=en-US&gl=US&ceid=US:en",
       "count": 35,
-      "latencyMs": 394,
+      "latencyMs": 450,
       "noteFa": "اخبار رسمی و استودیویی یوبی‌سافت (Assassin's Creed، Far Cry، Rainbow Six و پروژه‌های جدید)",
-      "publishedCount": 0
+      "publishedCount": 1
     },
     {
       "id": "playstation-blog",
@@ -109,7 +109,7 @@ window.__VALHALLA_GAMING_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://blog.playstation.com/feed/",
       "count": 10,
-      "latencyMs": 2729,
+      "latencyMs": 396,
       "noteFa": "وبلاگ رسمی سونی پلی‌استیشن؛ رونمایی‌های PS5، انحصاری‌ها و PS Plus",
       "publishedCount": 0
     },
@@ -120,7 +120,7 @@ window.__VALHALLA_GAMING_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://news.xbox.com/en-us/feed/",
       "count": 10,
-      "latencyMs": 167,
+      "latencyMs": 315,
       "noteFa": "اتاق خبر رسمی مایکروسافت ایکس‌باکس و Game Pass",
       "publishedCount": 0
     },
@@ -131,7 +131,7 @@ window.__VALHALLA_GAMING_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://store.steampowered.com/feeds/news.xml",
       "count": 2,
-      "latencyMs": 168,
+      "latencyMs": 115,
       "noteFa": "اعلانیه‌های رسمی استیم، ولو، رویدادها و به‌روزرسانی کلاینت PC",
       "publishedCount": 0
     },
@@ -142,7 +142,7 @@ window.__VALHALLA_GAMING_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://news.google.com/rss/search?q=%22CD%20Projekt%22%20OR%20%22Witcher%204%22%20OR%20%22Cyberpunk%22%20when:14d&hl=en-US&gl=US&ceid=US:en",
       "count": 35,
-      "latencyMs": 436,
+      "latencyMs": 529,
       "noteFa": "اخبار استودیو CD PROJEKT RED پیرامون The Witcher و Cyberpunk",
       "publishedCount": 1
     },
@@ -153,9 +153,9 @@ window.__VALHALLA_GAMING_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://news.google.com/rss/search?q=Blizzard%20(Warcraft%20OR%20Diablo%20OR%20Overwatch)%20when:14d&hl=en-US&gl=US&ceid=US:en",
       "count": 35,
-      "latencyMs": 405,
+      "latencyMs": 512,
       "noteFa": "اخبار رسمی بلیزارد (Diablo، World of Warcraft، Overwatch)",
-      "publishedCount": 3
+      "publishedCount": 4
     },
     {
       "id": "electronic-arts",
@@ -164,7 +164,7 @@ window.__VALHALLA_GAMING_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://news.google.com/rss/search?q=(%22Electronic%20Arts%22%20OR%20BioWare%20OR%20%22EA%20Sports%22%20OR%20%22Apex%20Legends%22)%20when:14d&hl=en-US&gl=US&ceid=US:en",
       "count": 35,
-      "latencyMs": 419,
+      "latencyMs": 592,
       "noteFa": "اخبار شرکت EA، استودیو BioWare، EA Sports و ریسپاون",
       "publishedCount": 2
     },
@@ -175,9 +175,9 @@ window.__VALHALLA_GAMING_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://news.google.com/rss/search?q=Capcom%20(%22Resident%20Evil%22%20OR%20%22Monster%20Hunter%22%20OR%20%22Pragmata%22)%20when:14d&hl=en-US&gl=US&ceid=US:en",
       "count": 35,
-      "latencyMs": 408,
+      "latencyMs": 502,
       "noteFa": "اخبار کمپانی کپکام (Resident Evil، Monster Hunter، Pragmata)",
-      "publishedCount": 1
+      "publishedCount": 0
     },
     {
       "id": "bandai-sega-sqex",
@@ -186,7 +186,7 @@ window.__VALHALLA_GAMING_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://news.google.com/rss/search?q=(%22Bandai%20Namco%22%20OR%20%22Square%20Enix%22%20OR%20Sega%20OR%20FromSoftware)%20game%20when:14d&hl=en-US&gl=US&ceid=US:en",
       "count": 35,
-      "latencyMs": 438,
+      "latencyMs": 518,
       "noteFa": "اخبار ناشران و استودیوهای بزرگ ژاپنی (سگا، اسکوئر انیکس، باندای نامکو، فرام‌سافتور)",
       "publishedCount": 2
     },
@@ -197,7 +197,7 @@ window.__VALHALLA_GAMING_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://feeds.ign.com/ign/games-all",
       "count": 20,
-      "latencyMs": 116,
+      "latencyMs": 289,
       "noteFa": "اخبار عمومی گیم، نقد و بررسی، تریلر و معرفی بازی",
       "publishedCount": 0
     },
@@ -208,7 +208,7 @@ window.__VALHALLA_GAMING_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://www.gamespot.com/feeds/game-news/",
       "count": 14,
-      "latencyMs": 85,
+      "latencyMs": 152,
       "noteFa": "اخبار بازی، بررسی، انتشار و آپدیت‌ها",
       "publishedCount": 0
     },
@@ -219,10 +219,10 @@ window.__VALHALLA_GAMING_NEWS__ = {
       "status": "error",
       "feedUsed": "https://www.pcgamer.com/feeds.xml",
       "count": 0,
-      "latencyMs": 173,
-      "error": "XML parse failed (https://www.pcgamer.com/rss/): unclosed CDATA section: line 19, column 1498560",
+      "latencyMs": 483,
+      "error": "XML parse failed (https://www.pcgamer.com/rss/): unclosed CDATA section: line 81, column 971260",
       "noteFa": "اخبار بازی‌های کامپیوتر، استیم و سخت‌افزار گیمینگ",
-      "publishedCount": 5
+      "publishedCount": 3
     },
     {
       "id": "eurogamer",
@@ -231,7 +231,7 @@ window.__VALHALLA_GAMING_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://www.eurogamer.net/feed/news",
       "count": 35,
-      "latencyMs": 224,
+      "latencyMs": 238,
       "noteFa": "اخبار تخصصی بازی، نقد و تحلیل صنعت گیم",
       "publishedCount": 0
     },
@@ -242,9 +242,9 @@ window.__VALHALLA_GAMING_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://www.videogameschronicle.com/feed/",
       "count": 10,
-      "latencyMs": 153,
+      "latencyMs": 216,
       "noteFa": "اخبار فوری صنعت بازی، استودیوها و کنسول‌ها",
-      "publishedCount": 1
+      "publishedCount": 0
     },
     {
       "id": "insider-gaming",
@@ -253,9 +253,9 @@ window.__VALHALLA_GAMING_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://insider-gaming.com/feed/",
       "count": 10,
-      "latencyMs": 81,
+      "latencyMs": 100,
       "noteFa": "گزارش‌های فوری و پشت‌پردهٔ استودیوها و پروژه‌های معرفی‌نشده",
-      "publishedCount": 7
+      "publishedCount": 8
     },
     {
       "id": "dsogaming",
@@ -264,9 +264,9 @@ window.__VALHALLA_GAMING_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://www.dsogaming.com/feed/",
       "count": 10,
-      "latencyMs": 90,
+      "latencyMs": 232,
       "noteFa": "اخبار تخصصی PC Gaming، بنچمارک‌ها، مادها و موتورهای گرافیکی",
-      "publishedCount": 5
+      "publishedCount": 6
     },
     {
       "id": "vg247",
@@ -275,7 +275,7 @@ window.__VALHALLA_GAMING_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://www.vg247.com/feed",
       "count": 0,
-      "latencyMs": 130,
+      "latencyMs": 152,
       "noteFa": "اخبار، راهنماها و معرفی جدیدترین بازی‌های روز",
       "publishedCount": 0
     },
@@ -286,7 +286,7 @@ window.__VALHALLA_GAMING_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://www.gematsu.com/feed",
       "count": 20,
-      "latencyMs": 159,
+      "latencyMs": 178,
       "noteFa": "اخبار انتشار بازی‌ها، ژاپن، پلی‌استیشن و نینتندو",
       "publishedCount": 2
     },
@@ -297,9 +297,9 @@ window.__VALHALLA_GAMING_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://www.nintendolife.com/feeds/latest",
       "count": 25,
-      "latencyMs": 245,
+      "latencyMs": 412,
       "noteFa": "اخبار تخصصی نینتندو، Switch 2 و عناوین فرست‌پارتی",
-      "publishedCount": 3
+      "publishedCount": 2
     },
     {
       "id": "pushsquare",
@@ -308,9 +308,9 @@ window.__VALHALLA_GAMING_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://www.pushsquare.com/feeds/latest",
       "count": 25,
-      "latencyMs": 224,
+      "latencyMs": 374,
       "noteFa": "مرجع تخصصی اخبار PS5، پلی‌استیشن پلاس و استودیوهای سونی",
-      "publishedCount": 4
+      "publishedCount": 3
     },
     {
       "id": "purexbox",
@@ -319,9 +319,9 @@ window.__VALHALLA_GAMING_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://www.purexbox.com/feeds/latest",
       "count": 25,
-      "latencyMs": 301,
+      "latencyMs": 363,
       "noteFa": "اخبار اختصاصی Xbox Series X|S و گیم‌پس",
-      "publishedCount": 2
+      "publishedCount": 1
     },
     {
       "id": "polygon",
@@ -330,7 +330,7 @@ window.__VALHALLA_GAMING_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://www.polygon.com/rss/index.xml",
       "count": 10,
-      "latencyMs": 172,
+      "latencyMs": 582,
       "noteFa": "اخبار بازی، فرهنگ گیمینگ و عناوین جدید",
       "publishedCount": 16
     },
@@ -341,9 +341,9 @@ window.__VALHALLA_GAMING_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://www.gamesradar.com/feeds/articletype/news/",
       "count": 35,
-      "latencyMs": 87,
+      "latencyMs": 404,
       "noteFa": "معرفی بازی‌ها، اخبار، تریلرها و راهنماها",
-      "publishedCount": 2
+      "publishedCount": 1
     },
     {
       "id": "kotaku",
@@ -352,7 +352,7 @@ window.__VALHALLA_GAMING_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://kotaku.com/rss",
       "count": 20,
-      "latencyMs": 226,
+      "latencyMs": 198,
       "noteFa": "گزارش‌ها و تحلیل‌های فرهنگی و صنعتی دنیای ویدیوگیم",
       "publishedCount": 2
     },
@@ -363,12 +363,806 @@ window.__VALHALLA_GAMING_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://www.rockpapershotgun.com/feed",
       "count": 35,
-      "latencyMs": 122,
+      "latencyMs": 235,
       "noteFa": "اخبار تخصصی PC Gaming، بازی‌های مستقل و استیم",
-      "publishedCount": 3
+      "publishedCount": 5
     }
   ],
   "articles": [
+    {
+      "id": "gaming-gaming-56949b17",
+      "channel": "gaming",
+      "category": "industry",
+      "categoryFa": "استودیوها و صنعت",
+      "titleFa": "سال سیاه صنعت گیم؛ نزدیک به ۱۴ هزار نفر اخراج و ۴۵ استودیو در سال ۲۰۲۶ تعطیل شدند",
+      "titleEn": "",
+      "isPersianSource": true,
+      "summaryFa": "این مطلب اولین بار در سایت گیمفا گیمفا: اخبار، نقد و بررسی بازی، سینما، فیلم و سریال در لینک سال سیاه صنعت گیم؛ نزدیک به ۱۴ هزار نفر اخراج و ۴۵ استودیو در سال ۲۰۲۶ تعطیل شدند نوشته شده است. با وجود انتشار آثار موفق متعدد و رشد درآمد جهانی بازار بازی‌های ویدیویی در سال ۲۰۲۶، بحران تعدیل نیرو همچنان گریبان‌گیر این صنعت است. تازه‌ترین آمارها نشان می‌دهد که تعداد کارکنان بیکارشده در این صنعت در سال جاری به حدود ۱۴ هزار نفر می‌رسد. همچنین از ابتدای سال ۲۰۲۲ تاکنون، بیش از ۲۱۰ استودیو بازی‌سازی […] The post سال سیاه صنعت گیم؛ نزدیک به ۱۴ هزار نفر اخراج و ۴۵ استودیو در سال ۲۰۲۶ تعطیل شدند first appeared on گیمفا:. این گزارش در حوزهٔ صنعت گیم و استودیوها توسط رسانهٔ معتبر گیمفا منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: استودیوها و صنعت (صنعت گیم و استودیوها)",
+        "منبع اصلی انتشار: گیمفا"
+      ],
+      "image": "https://gamefa.com/wp-content/uploads/2026/10/mass-effect-n7-armor-5k-1920x1080-15507-1.jpg",
+      "sourceId": "gamefa",
+      "sourceName": "گیمفا",
+      "sourceHomepage": "https://gamefa.com/",
+      "url": "https://gamefa.com/1649875/gaming-industry-layoffs-studio-closures-2026/",
+      "publishedAt": "2026-12-26T12:33:37+00:00",
+      "alsoReportedBy": [],
+      "featured": true
+    },
+    {
+      "id": "gaming-cd-dvd-fd638fcc",
+      "channel": "gaming",
+      "category": "industry",
+      "categoryFa": "استودیوها و صنعت",
+      "titleFa": "بازگشت محبوبیت رسانه‌های فیزیکی؛ فروش CD و DVD در فروشگاه‌های بریتانیا افزایش یافت",
+      "titleEn": "",
+      "isPersianSource": true,
+      "summaryFa": "این مطلب اولین بار در سایت گیمفا گیمفا: اخبار، نقد و بررسی بازی، سینما، فیلم و سریال در لینک بازگشت محبوبیت رسانه‌های فیزیکی؛ فروش CD و DVD در فروشگاه‌های بریتانیا افزایش یافت نوشته شده است. با وجود سلطه سرویس‌های استریم بر صنعت سرگرمی، آمار جدید فروشگاه‌های بریتانیا نشان می‌دهد تقاضا برای دیسک‌های CD و DVD رشد چشمگیری داشته است؛ روندی که با استقبال شرکت ژاپنی مکسل، از تولیدکنندگان باسابقه رسانه‌های ذخیره‌سازی فیزیکی، روبه‌رو شده است. براساس آمار مؤسسه خیریه آکسفام که بیش از ۵۰۰ شعبه در سراسر بریتانیا دارد، فروش […] The post بازگشت محبوبیت رسانه‌های فیزیکی؛ فروش CD و DVD در فروشگاه‌های بریتانیا افزایش یافت first. این گزارش در حوزهٔ صنعت گیم و استودیوها توسط رسانهٔ معتبر گیمفا منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: استودیوها و صنعت (صنعت گیم و استودیوها)",
+        "منبع اصلی انتشار: گیمفا"
+      ],
+      "image": "https://gamefa.com/wp-content/uploads/2026/12/physical-media.webp",
+      "sourceId": "gamefa",
+      "sourceName": "گیمفا",
+      "sourceHomepage": "https://gamefa.com/",
+      "url": "https://gamefa.com/1649872/cd-dvd-sales-surge-physical-media-comeback/",
+      "publishedAt": "2026-12-26T12:30:00+00:00",
+      "alsoReportedBy": [],
+      "featured": true
+    },
+    {
+      "id": "gaming-stardew-valley-c0d3ea4c",
+      "channel": "gaming",
+      "category": "pc",
+      "categoryFa": "PC و استیم",
+      "titleFa": "خون‌آشام‌ها به دنیای Stardew Valley راه پیدا کردند",
+      "titleEn": "",
+      "isPersianSource": true,
+      "summaryFa": "می‌توان ادعا کرد که Stardew Valley یکی از نمادین‌ترین بازی‌های مستقل تاریخ صنعت بازی‌های ویدیویی است. این عنوان بیش از یک دهه است که همواره ده‌ها هزار بازیکن هم‌زمان دارد و با وجود اینکه سازنده آن، اریک بارون (ConcernedApe)، روی بازی بعدی خود کار می‌کند، همچنان به انتشار به‌روزرسانی‌های جدید برای آن ادامه می‌دهد. طبق برنامه‌ریزی‌های انجام‌شده، به‌روزرسانی 1.7 نیز قرار است در مقطعی از سال آینده منتشر شود. محبوبیت فوق‌العاده این بازی را می‌توان در جامعه بزرگ مادسازان آن نیز مشاهده کرد. این گزارش در حوزهٔ بازی‌های PC و استیم توسط رسانهٔ معتبر بازی‌سنتر منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: PC و استیم (بازی‌های PC و استیم)",
+        "منبع اصلی انتشار: بازی‌سنتر"
+      ],
+      "image": "https://www.bazicenter.com/wp-content/uploads/2026/12/1920x1080-2026-12-15t145549-234-1024x576.png",
+      "sourceId": "bazicenter",
+      "sourceName": "بازی‌سنتر",
+      "sourceHomepage": "https://www.bazicenter.com/",
+      "url": "https://www.bazicenter.com/news/game-news/a-stardew-valley-player-has-turned-the-farming-sim-into-a-vampire-game/",
+      "publishedAt": "2026-12-26T12:11:12+00:00",
+      "alsoReportedBy": [],
+      "featured": true
+    },
+    {
+      "id": "gaming-20-years-later-doctor-who-director-explain-9c08a4f1",
+      "channel": "gaming",
+      "category": "releases",
+      "categoryFa": "معرفی و تریلر",
+      "titleFa": "20 سال بعد، کارگردان «Doctor Who» توضیح می دهد که ترسناک ترین هیولای سریال واقعاً چه چیزی را نشان می دهد",
+      "titleEn": "20 Years Later, ‘Doctor Who’ Director Explains What the Show’s Scariest Monster Really Represents",
+      "isPersianSource": false,
+      "summaryFa": "از یکی از طرفداران Doctor Who بپرسید که قسمت ترسناک مورد علاقه آنها چیست، و مطمئن هستید که حداقل نیمی از آنها \"Blink\" یا شاید \"Midnight\" را انتخاب خواهند کرد. آنها به هیچ وجه اپیزودهای بدی نیستند و مطمئناً وحشتناک هستند، اما به عنوان فردی که در خانواده ای بسیار مذهبی بزرگ شده ام، تنها یک قسمت مرا شب ها با کابوس بیدار نگه داشته است. این گزارش در حوزهٔ معرفی و تریلر بازی‌ها توسط رسانهٔ معتبر Polygon منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: معرفی و تریلر (معرفی و تریلر بازی‌ها)",
+        "منبع اصلی انتشار: Polygon"
+      ],
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/doctor-who-ood.jpg",
+      "sourceId": "polygon",
+      "sourceName": "Polygon",
+      "sourceHomepage": "https://www.polygon.com/",
+      "url": "https://www.polygon.com/doctor-who-satan-pit-beast-james-strong-interview/",
+      "publishedAt": "2026-12-26T12:00:17+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "gaming-feature-what-are-you-playing-this-weekend-c28d4321",
+      "channel": "gaming",
+      "category": "console",
+      "categoryFa": "کنسول و انحصاری‌ها",
+      "titleFa": "ویژگی: این آخر هفته چه بازی می کنید؟ (26-27 دسامبر)",
+      "titleEn": "Feature: What Are You Playing This Weekend? (December 26-27)",
+      "isPersianSource": false,
+      "summaryFa": "آیا هدیه کریسمس جدیدی از انواع Xbox وجود دارد؟ کریسمس به پایان رسید و اکنون زمان تعطیلات آخر هفته است! ما برای چند روز آینده اینجا در Pure Xbox همه چیز را بسیار آهسته پیش می‌بریم، و از این فرصت استفاده می‌کنیم تا به کارهای عقب مانده خود بپردازیم و در نهایت به انجام بازی‌های فراموش شده بپردازیم! کریگ در وسط یک استراحت شایسته است، بنابراین آنچه را که این آخر هفته بازی می کنم این است: مقاله کامل را در purexbox.com بخوانید. این گزارش در حوزهٔ کنسول‌ها و عناوین انحصاری توسط رسانهٔ معتبر Pure Xbox منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: کنسول و انحصاری‌ها (کنسول‌ها و عناوین انحصاری)",
+        "منبع اصلی انتشار: Pure Xbox"
+      ],
+      "image": "https://images.purexbox.com/18cdb52124467/large.jpg",
+      "sourceId": "purexbox",
+      "sourceName": "Pure Xbox",
+      "sourceHomepage": "https://www.purexbox.com/",
+      "url": "https://www.purexbox.com/features/what-are-you-playing-this-weekend-december-26-27",
+      "publishedAt": "2026-12-26T12:00:00+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "gaming-the-rps-100-reader-edition-2025-your-favou-589b1c4b",
+      "channel": "gaming",
+      "category": "pc",
+      "categoryFa": "PC و استیم",
+      "titleFa": "RPS 100: Reader Edition (2025) - بازی های مورد علاقه شما در تمام دوران",
+      "titleEn": "The RPS 100: Reader Edition (2025) - your favourite games of all time",
+      "isPersianSource": false,
+      "summaryFa": "به چهارمین RPS 100: Reader Edition خوش آمدید. این فرصت شماست تا به ما بگویید چه اشتباهی کردیم، چه چیزی را از دست دادیم و چرا Troubleshooter: Abandoned Children باید در واقع شماره 1 باشد. لیست زیر لیست شماست که خوانندگان همکار شما به آن رای داده اند. ادامه مطلب. این گزارش در حوزهٔ بازی‌های PC و استیم توسط رسانهٔ معتبر Rock Paper Shotgun منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: PC و استیم (بازی‌های PC و استیم)",
+        "منبع اصلی انتشار: Rock Paper Shotgun"
+      ],
+      "image": "https://assetsio.gnwcdn.com/RPS-100-Readers_Edition_Render_AW.png?width=690&quality=85&format=jpg&auto=webp",
+      "sourceId": "rock-paper-shotgun",
+      "sourceName": "Rock Paper Shotgun",
+      "sourceHomepage": "https://www.rockpapershotgun.com/",
+      "url": "https://www.rockpapershotgun.com/the-rps-100-reader-edition-2025-your-favourite-games-of-all-time-1",
+      "publishedAt": "2026-12-26T12:00:00+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "gaming-6-must-have-party-board-games-for-new-year-7c70ddd1",
+      "channel": "gaming",
+      "category": "releases",
+      "categoryFa": "معرفی و تریلر",
+      "titleFa": "6 بازی رومیزی مهمانی که باید برای جشن سال نو در سال 2027 با سبک اجرا شود",
+      "titleEn": "6 must-have party board games for New Year's Eve to ring in 2027 with style",
+      "isPersianSource": false,
+      "summaryFa": "اگر می خواهید در سال 2027 با سبکی زنگ بزنید، به بازی های رومیزی مهمانی برای شب سال نو نیاز دارید. مطمئناً، شمارش معکوس با یک لیوان شامپاین در دست یا تماشای جشن های NYE در تلویزیون راهی عالی برای دیدن در نیمه شب است... اما قبل از آن چه می شود؟ اگر با دوستان یا خانواده در حال معاشرت هستید، این بازی‌ها راه ایده‌آلی برای گذراندن این زمان تا زمانی است که به طور جمعی در سال 2026 خداحافظی کنیم. من تقریباً یک دهه است که این صنعت را پوشش می‌دهم و همیشه چند بازی رومیزی مهمانی را برای شب سال نو انجام می‌دهم. این گزارش در حوزهٔ معرفی و تریلر بازی‌ها توسط رسانهٔ معتبر GamesRadar+ منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: معرفی و تریلر (معرفی و تریلر بازی‌ها)",
+        "منبع اصلی انتشار: GamesRadar+"
+      ],
+      "image": "https://cdn.mos.cms.futurecdn.net/oTZyTpMZoWUANWMccAxJKf-1920-80.jpg",
+      "sourceId": "gamesradar",
+      "sourceName": "GamesRadar+",
+      "sourceHomepage": "https://www.gamesradar.com/",
+      "url": "https://www.gamesradar.com/games/board-games/6-must-have-party-board-games-for-new-years-eve-to-ring-in-2027-with-style/",
+      "publishedAt": "2026-12-26T12:00:00+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "gaming-esports-stars-who-won-titles-after-announc-d151f411",
+      "channel": "gaming",
+      "category": "industry",
+      "categoryFa": "استودیوها و صنعت",
+      "titleFa": "ستارگان Esports که پس از اعلام بازنشستگی عناوین خود را به دست آوردند",
+      "titleEn": "Esports Stars Who Won Titles After Announcing Their Retirement",
+      "isPersianSource": false,
+      "summaryFa": "Insider Gaming نگاهی به برخی از ستارگان ورزش های الکترونیکی دارد که تنها برای کسب عناوین بازنشستگی خود را اعلام کرده اند. The post ستارگان Esports که پس از اعلام بازنشستگی عناوین کسب کردند اولین بار در Insider Gaming ظاهر شد. این گزارش در حوزهٔ صنعت گیم و استودیوها توسط رسانهٔ معتبر Insider Gaming منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: استودیوها و صنعت (صنعت گیم و استودیوها)",
+        "منبع اصلی انتشار: Insider Gaming"
+      ],
+      "image": "https://insider-gaming.com/wp-content/uploads/2026/12/FalleN-PGL-Singapore-Major-Retirement-Piece.jpg",
+      "sourceId": "insider-gaming",
+      "sourceName": "Insider Gaming",
+      "sourceHomepage": "https://insider-gaming.com/",
+      "url": "https://insider-gaming.com/esports-stars-who-won-titles-after-announcing-their-retirement/",
+      "publishedAt": "2026-12-26T12:00:00+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "gaming-can-you-make-vicki-naked-in-gta-6-strip-cl-bc5a892d",
+      "channel": "gaming",
+      "category": "console",
+      "categoryFa": "کنسول و انحصاری‌ها",
+      "titleFa": "آیا می توانید ویکی را در GTA 6 برهنه کنید؟ جزئیات صحنه، عاشقانه و رابطه استریپ کلاب",
+      "titleEn": "Can You Make Vicki Naked in GTA 6? Strip Club Scene, Romance & Relationship Details",
+      "isPersianSource": false,
+      "summaryFa": "ویکی یکی از ستاره‌های GTA 6 Chapter 2 است، بنابراین دریابید که آیا او می‌تواند عاشقانه، برهنه یا هر چیز دیگری باشد. نوشته آیا می توانید ویکی را در GTA 6 برهنه کنید؟ جزئیات صحنه، عاشقانه و رابطه استریپ کلاب اولین بار در Insider Gaming ظاهر شد. این گزارش در حوزهٔ کنسول‌ها و عناوین انحصاری توسط رسانهٔ معتبر Insider Gaming منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: کنسول و انحصاری‌ها (کنسول‌ها و عناوین انحصاری)",
+        "منبع اصلی انتشار: Insider Gaming"
+      ],
+      "image": "https://insider-gaming.com/wp-content/uploads/2026/12/Can-You-Make-Vikki-Naked-in-GTA-6_-Romance-Relationship-Details-1.jpg",
+      "sourceId": "insider-gaming",
+      "sourceName": "Insider Gaming",
+      "sourceHomepage": "https://insider-gaming.com/",
+      "url": "https://insider-gaming.com/vicki-gta-6/",
+      "publishedAt": "2026-12-26T12:00:00+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "gaming-dark-souls-3-51c24b87",
+      "channel": "gaming",
+      "category": "pc",
+      "categoryFa": "PC و استیم",
+      "titleFa": "ماد جدید بازی Dark Souls 3 گرافیک آن را به شکل چشم‌گیری افزایش می‌دهد",
+      "titleEn": "",
+      "isPersianSource": true,
+      "summaryFa": "ماد گرافیکی جدیدی برای بازی Dark Souls III منتشر شد که فناوری‌های مدرنی نظیر رهگیری مسیر، DLSS و FSR را به این اثر اضافه می‌کند. این گزارش در حوزهٔ بازی‌های PC و استیم توسط رسانهٔ معتبر زومجی منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: PC و استیم (بازی‌های PC و استیم)",
+        "منبع اصلی انتشار: زومجی"
+      ],
+      "image": "https://api2.zoomg.ir/media/darksouls3theashenone-673ac933d05ca3d9f812856d?w=1920&q=75",
+      "sourceId": "zoomg",
+      "sourceName": "زومجی",
+      "sourceHomepage": "https://www.zoomg.ir/",
+      "url": "https://www.zoomg.ir/game-news/421585-dark-souls-3-graphics-mod/",
+      "publishedAt": "2026-12-26T11:33:00+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "gaming-off-the-grid-28432ab3",
+      "channel": "gaming",
+      "category": "console",
+      "categoryFa": "کنسول و انحصاری‌ها",
+      "titleFa": "تاریخ عرضه بازی بتل رویال سایبرپانکی Off The Grid مشخص شد",
+      "titleEn": "",
+      "isPersianSource": true,
+      "summaryFa": "این مطلب اولین بار در سایت گیمفا گیمفا: اخبار، نقد و بررسی بازی، سینما، فیلم و سریال در لینک تاریخ عرضه بازی بتل رویال سایبرپانکی Off The Grid مشخص شد نوشته شده است. بازی Off The Grid قصد دارد فراتر از رایانه‌های شخصی و کنسول‌ها گسترش پیدا کند. شرکت Gunzilla Games تأیید کرده است که این شوتر بتل رویال رایگان برای اندروید و iOS نیز منتشر خواهد شد. این استودیو پیش از عرضه بازی در ژانویه ۲۰۲۷، ثبت درخواست برای دریافت بسته دسترسی زودهنگام موسوم به Pioneer Mobile […] The post تاریخ عرضه بازی بتل رویال سایبرپانکی Off The Grid مشخص شد first appeared on گیمفا: اخبار، نقد و بررسی بازی، سینما، فیلم و سریال. این گزارش در حوزهٔ کنسول‌ها و عناوین انحصاری توسط رسانهٔ معتبر گیمفا منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: کنسول و انحصاری‌ها (کنسول‌ها و عناوین انحصاری)",
+        "منبع اصلی انتشار: گیمفا"
+      ],
+      "image": "https://gamefa.com/wp-content/uploads/2026/12/off-the-grid-1bo5l-1.jpg",
+      "sourceId": "gamefa",
+      "sourceName": "گیمفا",
+      "sourceHomepage": "https://gamefa.com/",
+      "url": "https://gamefa.com/1649814/off-the-grid-coming-to-android-ios/",
+      "publishedAt": "2026-12-26T11:29:57+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "gaming-avengers-doomsday-8164cb1c",
+      "channel": "gaming",
+      "category": "industry",
+      "categoryFa": "استودیوها و صنعت",
+      "titleFa": "تصاویر جدیدی از لباس و تجهیزات سربازان آزکورپ در فیلم Avengers: Doomsday منتشر شد",
+      "titleEn": "",
+      "isPersianSource": true,
+      "summaryFa": "این مطلب اولین بار در سایت گیمفا گیمفا: اخبار، نقد و بررسی بازی، سینما، فیلم و سریال در لینک تصاویر جدیدی از لباس و تجهیزات سربازان آزکورپ در فیلم Avengers: Doomsday منتشر شد نوشته شده است. تصاویر جدید منتشر شده از یکی از بازیگران فیلم Avengers: Doomsday، جزئیات بیشتری را درباره ظاهر سربازان آزکورپ و بخش‌های حذف‌ شده نبرد آن‌ها نشان می‌دهد. هشدار: این خبر حاوی اطلاعاتی از داستان فیلم Avengers: Doomsday است! در سکانس ابتدایی فیلم Avengers: Doomsday، نبرد بزرگی میان جهش‌یافتگان دنیای مردان ایکس و قهرمانان دنیای مرد عنکبوتی […] The post تصاویر جدیدی از لباس و تجهیزات سربازان آزکورپ در فیلم Avengers: Doomsday منتشر. این گزارش در حوزهٔ صنعت گیم و استودیوها توسط رسانهٔ معتبر گیمفا منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: استودیوها و صنعت (صنعت گیم و استودیوها)",
+        "منبع اصلی انتشار: گیمفا"
+      ],
+      "image": "https://gamefa.com/wp-content/uploads/2026/12/doomsday-reveals-best-look-at-the-oscorp-soldiers-from-spider-mans-earth-2-1.jpg",
+      "sourceId": "gamefa",
+      "sourceName": "گیمفا",
+      "sourceHomepage": "https://gamefa.com/",
+      "url": "https://gamefa.com/1649850/doomsday-reveals-best-look-oscorp-soldiers/",
+      "publishedAt": "2026-12-26T11:15:33+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "gaming-ubisoft-just-gave-gamers-the-best-christma-3467c282",
+      "channel": "gaming",
+      "category": "industry",
+      "categoryFa": "استودیوها و صنعت",
+      "titleFa": "یوبی سافت بهترین هدیه کریسمس را به گیمرها داد: بدون نیاز به اینترنت",
+      "titleEn": "Ubisoft Just Gave Gamers the Best Christmas Present: No Internet Required",
+      "isPersianSource": false,
+      "summaryFa": "Ubisoft بهترین هدیه کریسمس را به گیمرها داد: بدون نیاز به اینترنت Polygon.com. این گزارش در حوزهٔ صنعت گیم و استودیوها توسط رسانهٔ معتبر Ubisoft منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: استودیوها و صنعت (صنعت گیم و استودیوها)",
+        "منبع اصلی انتشار: Ubisoft"
+      ],
+      "image": "",
+      "sourceId": "ubisoft",
+      "sourceName": "Ubisoft",
+      "sourceHomepage": "https://news.ubisoft.com/",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQbXZnbVQybVFCVXpLZEczN1d1OTVxTGJrdXBlTDhpRHBJRWR6WThtU0FQQ1hkQ3ZYdnN0RFloNDFubmcxbUYtZjcwdTgwRHJYWnFXWGdVZy1ZYWlsSllDV29KQVdfc3lqUkFqSUNtLV8tMlM3VC1BR09nQ2lfbHl3RQ?oc=5",
+      "publishedAt": "2026-12-26T11:01:17+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "gaming-game-of-the-year-jenny-s-top-5-ps5-games-o-bc73e0ae",
+      "channel": "gaming",
+      "category": "console",
+      "categoryFa": "کنسول و انحصاری‌ها",
+      "titleFa": "بازی سال: 5 بازی برتر PS5 جنی در سال 2026",
+      "titleEn": "Game of the Year: Jenny's Top 5 PS5 Games of 2026",
+      "isPersianSource": false,
+      "summaryFa": "طنین انداز. مقاله‌های منفرد بازی سال ما به تیم دوست‌داشتنی نویسندگان و ویراستاران ما اجازه می‌دهد تا انتخاب‌های شخصی PS5 خود را برای سال 2026 به اشتراک بگذارند. امروز، نوبت به منتقد جنی جونز است. 5. Final Fantasy Resonance مقاله کامل را در pushsquare.com بخوانید. این گزارش در حوزهٔ کنسول‌ها و عناوین انحصاری توسط رسانهٔ معتبر Push Square منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: کنسول و انحصاری‌ها (کنسول‌ها و عناوین انحصاری)",
+        "منبع اصلی انتشار: Push Square"
+      ],
+      "image": "https://images.pushsquare.com/0d69389d09a7d/large.jpg",
+      "sourceId": "pushsquare",
+      "sourceName": "Push Square",
+      "sourceHomepage": "https://www.pushsquare.com/",
+      "url": "https://www.pushsquare.com/features/game-of-the-year-jennys-top-5-ps5-games-of-2026",
+      "publishedAt": "2026-12-26T11:00:00+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "gaming-10-classic-books-that-are-page-turners-fro-cb5d2057",
+      "channel": "gaming",
+      "category": "releases",
+      "categoryFa": "معرفی و تریلر",
+      "titleFa": "10 کتاب کلاسیک که از ابتدا تا انتها صفحه را تغییر می دهند",
+      "titleEn": "10 Classic Books That Are Page-Turners From Start to Finish",
+      "isPersianSource": false,
+      "summaryFa": "به همه ما یک کتاب قدیمی در کلاس انگلیسی اختصاص داده شده است که نتوانست توجه ما را جلب کند یا حتی ما را بیدار نگه دارد. با توجه به اینکه رسانه‌های مدرن داستان‌های پرانرژی و سریع را در اولویت قرار می‌دهند، گاهی اوقات رمان‌های کلاسیک گذشته کمی بیش از حد کند به نظر می‌رسند. این کتاب ها داستان متفاوتی هستند (به معنای واقعی کلمه). این گزارش در حوزهٔ معرفی و تریلر بازی‌ها توسط رسانهٔ معتبر Polygon منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: معرفی و تریلر (معرفی و تریلر بازی‌ها)",
+        "منبع اصلی انتشار: Polygon"
+      ],
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/pageturner-classic-covers.jpg",
+      "sourceId": "polygon",
+      "sourceName": "Polygon",
+      "sourceHomepage": "https://www.polygon.com/",
+      "url": "https://www.polygon.com/classic-books-page-turners-start-to-finish/",
+      "publishedAt": "2026-12-26T10:57:17+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "gaming-unofficial-pc-port-of-pikmin-4-available-n-43922c5b",
+      "channel": "gaming",
+      "category": "pc",
+      "categoryFa": "PC و استیم",
+      "titleFa": "پورت غیررسمی رایانه شخصی Pikmin 4 اکنون برای دانلود در دسترس است",
+      "titleEn": "Unofficial PC Port of Pikmin 4 Available Now for Download",
+      "isPersianSource": false,
+      "summaryFa": "Pikmin 4 در سال 2023 روی نینتندو سوییچ عرضه شد. و اکنون، گیمرهای رایانه شخصی می توانند بدون نیاز به استفاده از شبیه ساز از آن لذت ببرند، زیرا یک پورت غیر رسمی رایانه شخصی منتشر شده است. پورت PC از Vulkan برای مدیریت گرافیک بازی استفاده می کند و حافظه پنهان سایه زن را بین اجراها و به روز رسانی ها ذخیره می کند. این باید به کاهش … ادامه مطلب پورت غیر رسمی رایانه شخصی Pikmin 4 اکنون برای دانلود در دسترس است → پست پورت غیر رسمی رایانه شخصی Pikmin 4 اکنون برای دانلود در دسترس است اولین بار در DSOGaming ظاهر شد. این گزارش در حوزهٔ بازی‌های PC و استیم توسط رسانهٔ معتبر DSOGaming منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: PC و استیم (بازی‌های PC و استیم)",
+        "منبع اصلی انتشار: DSOGaming"
+      ],
+      "image": "",
+      "sourceId": "dsogaming",
+      "sourceName": "DSOGaming",
+      "sourceHomepage": "https://www.dsogaming.com/",
+      "url": "https://www.dsogaming.com/pc-ports/unofficial-pc-port-of-pikmin-4-available-now-for-download/",
+      "publishedAt": "2026-12-26T10:55:35+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "gaming-gaming-2c8a4118",
+      "channel": "gaming",
+      "category": "releases",
+      "categoryFa": "معرفی و تریلر",
+      "titleFa": "تمجید جی کی رولینگ از سریال جدید هری پاتر و بازیگر اسنیپ؛ نمره ۱۲ از ۱۰",
+      "titleEn": "",
+      "isPersianSource": true,
+      "summaryFa": "پخش سریال جدید هری پاتر از شبکه اچ‌بی‌او با واکنش پرشور جی‌کی رولینگ و رکوردشکنی نمرات در راتن تومیتوز آغاز شد. این گزارش در حوزهٔ معرفی و تریلر بازی‌ها توسط رسانهٔ معتبر زومجی منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: معرفی و تریلر (معرفی و تریلر بازی‌ها)",
+        "منبع اصلی انتشار: زومجی"
+      ],
+      "image": "https://api2.zoomg.ir/media/harry-potter-series-new-cast-6b0eed92993b9caf30e05f3d?w=1920&q=75",
+      "sourceId": "zoomg",
+      "sourceName": "زومجی",
+      "sourceHomepage": "https://www.zoomg.ir/",
+      "url": "https://www.zoomg.ir/cinema-news/421582-jk-rowling-new-harry-potter-series/",
+      "publishedAt": "2026-12-26T10:46:00+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "gaming-the-elder-scrolls-iii-morrowind-openmw-0-5-9ebd3e7b",
+      "channel": "gaming",
+      "category": "pc",
+      "categoryFa": "PC و استیم",
+      "titleFa": "The Elder Scrolls III: Morrowind – OpenMW 0.52.0 منتشر شد",
+      "titleEn": "The Elder Scrolls III: Morrowind – OpenMW 0.52.0 Released",
+      "isPersianSource": false,
+      "summaryFa": "تیم مودینگ پشت OpenMW نسخه جدیدی از آن را منتشر کرده است. برای کسانی که ممکن است ندانند، OpenMW یک موتور بازی رایگان و منبع باز است که می تواند RPG Morrowind کلاسیک را اجرا کند. بنابراین، بیایید نگاهی دقیق تر به آن بیندازیم. OpenMW 0.52.0 طیف وسیعی از تغییرات خوشامدگویی را در The Elder Scrolls III: Morrowind به ارمغان می آورد. … ادامه خواندن The Elder Scrolls III: Morrowind – OpenMW 0.52.0 Released → The post The Elder Scrolls III: Morrowind – OpenMW 0.52.0 Released اولین بار در DSOGaming ظاهر شد. این گزارش در حوزهٔ بازی‌های PC و استیم توسط رسانهٔ معتبر DSOGaming منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: PC و استیم (بازی‌های PC و استیم)",
+        "منبع اصلی انتشار: DSOGaming"
+      ],
+      "image": "",
+      "sourceId": "dsogaming",
+      "sourceName": "DSOGaming",
+      "sourceHomepage": "https://www.dsogaming.com/",
+      "url": "https://www.dsogaming.com/mods/the-elder-scrolls-iii-morrowind-openmw-0-52-0-released/",
+      "publishedAt": "2026-12-26T10:45:15+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "gaming-gaming-556b14de",
+      "channel": "gaming",
+      "category": "pc",
+      "categoryFa": "PC و استیم",
+      "titleFa": "۸ بازی شوتری که می‌توانید به صورت رایگان روی استیم تجربه کنید",
+      "titleEn": "",
+      "isPersianSource": true,
+      "summaryFa": "از کانتر تا ایکس لجندز!. این گزارش در حوزهٔ بازی‌های PC و استیم توسط رسانهٔ معتبر ویجیاتو منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: PC و استیم (بازی‌های PC و استیم)",
+        "منبع اصلی انتشار: ویجیاتو"
+      ],
+      "image": "https://vigiato.net/wp-content/uploads/2026/12/counter-strike2-67bb6f716a3eb07330448e43.webp",
+      "sourceId": "vigiato",
+      "sourceName": "ویجیاتو",
+      "sourceHomepage": "https://vigiato.net/",
+      "url": "https://vigiato.net/r/eight-free-to-play-shooters-on-steam-that-still-deserve-your-time",
+      "publishedAt": "2026-12-26T10:30:00+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "gaming-fallout-yesterday-version-0-7-is-now-avail-173d07b6",
+      "channel": "gaming",
+      "category": "pc",
+      "categoryFa": "PC و استیم",
+      "titleFa": "Fallout: Yesterday نسخه 0.7 اکنون برای دانلود در دسترس است",
+      "titleEn": "Fallout: Yesterday Version 0.7 Is Now Available for Download",
+      "isPersianSource": false,
+      "summaryFa": "Modder 'PJ Hexer' به تازگی نسخه 0.7.0 را برای Fallout: Yesterday منتشر کرده است. برای کسانی که نمی‌دانستند، Fallout: Yesterday بازسازی بازی لغو شده Fallout Van Buren در موتور Fallout 2 است. بنابراین، اگر از طرفداران بزرگ Fallout هستید، حتما باید آن را بررسی کنید. Fallout: Yesterday Version 0.7.0 حجم عظیمی را به ارمغان می آورد… ادامه خواندن Fallout: Yesterday Version 0.7 اکنون برای دانلود در دسترس است → پست Fallout: Yesterday نسخه 0.7 اکنون برای دانلود در دسترس است اولین بار در DSOGaming ظاهر شد. این گزارش در حوزهٔ بازی‌های PC و استیم توسط رسانهٔ معتبر DSOGaming منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: PC و استیم (بازی‌های PC و استیم)",
+        "منبع اصلی انتشار: DSOGaming"
+      ],
+      "image": "",
+      "sourceId": "dsogaming",
+      "sourceName": "DSOGaming",
+      "sourceHomepage": "https://www.dsogaming.com/",
+      "url": "https://www.dsogaming.com/mods/fallout-yesterday-version-0-7-is-now-available-for-download/",
+      "publishedAt": "2026-12-26T10:29:40+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "gaming-gta-6-b6b2bfbd",
+      "channel": "gaming",
+      "category": "console",
+      "categoryFa": "کنسول و انحصاری‌ها",
+      "titleFa": "چرا بیشتر بازیکنان هنوز GTA 6 را به پایان نرسانده‌اند؟",
+      "titleEn": "",
+      "isPersianSource": true,
+      "summaryFa": "با گذشت پنج هفته از انتشار رکوردشکنانه جی تی ای ۶ ، به نظر می‌رسد بسیاری از بازیکنان هنوز موفق نشده‌اند داستان بازی را به پایان برسانند. با وجود ساعت‌های بی‌شماری که بازیکنان در ایالت لئونیدا سپری کرده‌اند، تنها درصد کمی از آن‌ها توانسته‌اند ماجراجویی جیسون و لوسیا را تا آخرین مأموریت دنبال کنند. از زمان انتشار GTA 6 تاکنون، بسیاری از بازیکنان همچنان در فصل اول داستان مشغول گشت‌وگذار هستند، برخی تازه وارد فصل دوم شده‌اند و گروهی دیگر نیز ترجیح داده‌اند پیش از ترک فصل سوم، تمام جاذبه‌های وایس سیتی را تجربه کنند. آمار منتشرشده در وب‌سایت PSNProfiles نیز این موضوع را تأیید می‌کند. این گزارش در حوزهٔ کنسول‌ها و عناوین انحصاری توسط رسانهٔ معتبر بازی‌سنتر منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: کنسول و انحصاری‌ها (کنسول‌ها و عناوین انحصاری)",
+        "منبع اصلی انتشار: بازی‌سنتر"
+      ],
+      "image": "https://www.bazicenter.com/wp-content/uploads/2026/12/new-project-2026-12-23t144111-858-1024x576.jpg",
+      "sourceId": "bazicenter",
+      "sourceName": "بازی‌سنتر",
+      "sourceHomepage": "https://www.bazicenter.com/",
+      "url": "https://www.bazicenter.com/news/game-news/a-month-later-and-less-than-12-of-you-have-finished-gta-6/",
+      "publishedAt": "2026-12-26T10:05:14+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "gaming-gta-3-gta-v-d61c24af",
+      "channel": "gaming",
+      "category": "pc",
+      "categoryFa": "PC و استیم",
+      "titleFa": "سازنده‌های ماد بازی GTA 3 را با موتور GTA V بازسازی می‌کنند",
+      "titleEn": "",
+      "isPersianSource": true,
+      "summaryFa": "مادسازها با پورت کامل نقشه، ماموریت‌ها و صداهای GTA III به موتور GTA V، یک بازسازی غیررسمی منتشر کردند. این گزارش در حوزهٔ بازی‌های PC و استیم توسط رسانهٔ معتبر زومجی منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: PC و استیم (بازی‌های PC و استیم)",
+        "منبع اصلی انتشار: زومجی"
+      ],
+      "image": "https://api2.zoomg.ir/media/grand-theft-auto-3-676fd29309745cbaab12bd66?w=1920&q=75",
+      "sourceId": "zoomg",
+      "sourceName": "زومجی",
+      "sourceHomepage": "https://www.zoomg.ir/",
+      "url": "https://www.zoomg.ir/game-news/421581-gta-iii-remake-rage-engine/",
+      "publishedAt": "2026-12-26T10:02:00+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "gaming-gta-6-has-snow-but-there-s-a-catch-d196ff66",
+      "channel": "gaming",
+      "category": "releases",
+      "categoryFa": "معرفی و تریلر",
+      "titleFa": "'GTA 6' برف دارد، اما یک مشکل وجود دارد",
+      "titleEn": "'GTA 6' has snow, but there's a catch",
+      "isPersianSource": false,
+      "summaryFa": "'GTA 6' برف دارد، اما Mashable هم وجود دارد. این گزارش در حوزهٔ معرفی و تریلر بازی‌ها توسط رسانهٔ معتبر Rockstar Games منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: معرفی و تریلر (معرفی و تریلر بازی‌ها)",
+        "منبع اصلی انتشار: Rockstar Games"
+      ],
+      "image": "",
+      "sourceId": "rockstar-games",
+      "sourceName": "Rockstar Games",
+      "sourceHomepage": "https://www.rockstargames.com/newswire",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Ia3pkN2xtdkpWMmRwMkJNMEFQdWF5LUNya3RueVRPMkdUSnNvY2F4T2xBOTczS1hyTVcwc1JQZVA5X0lMQ05tOFBlZHg2UTgyU3FMdDIySkYtcXktNnhkS0VHVzlvVEtyUlhtbQ?oc=5",
+      "publishedAt": "2026-12-26T10:00:17+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "gaming-talking-point-what-are-you-playing-this-we-2307112d",
+      "channel": "gaming",
+      "category": "console",
+      "categoryFa": "کنسول و انحصاری‌ها",
+      "titleFa": "نقطه صحبت: این آخر هفته چه بازی می کنید؟ (26 دسامبر)",
+      "titleEn": "Talking Point: What Are You Playing This Weekend? (26th December)",
+      "isPersianSource": false,
+      "summaryFa": "باکسی ترین روزهای بوکس. سلام دوستان، امیدوارم همه شما کریسمس دلپذیر و آرامی را سپری کرده باشید - هر طور که جشن بگیرید! اینجا کمی ساکت بود، اما نینتندو با اولین تریلر فیلم The Legend of Zelda ما را شگفت زده کرد. ما همه چیزهایی را که ممکن است از دست داده باشید را شکستیم، و اگر هنوز پوستر رسمی را ندیده اید، حتما آن را نیز بررسی کنید. مقاله کامل را در nintendolife.com بخوانید. این گزارش در حوزهٔ کنسول‌ها و عناوین انحصاری توسط رسانهٔ معتبر Nintendo Life منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: کنسول و انحصاری‌ها (کنسول‌ها و عناوین انحصاری)",
+        "منبع اصلی انتشار: Nintendo Life · بازتاب هم‌زمان در Push Square"
+      ],
+      "image": "https://images.nintendolife.com/96bd604289449/large.jpg",
+      "sourceId": "nintendolife",
+      "sourceName": "Nintendo Life",
+      "sourceHomepage": "https://www.nintendolife.com/",
+      "url": "https://www.nintendolife.com/features/talking-point-what-are-you-playing-this-weekend-26th-december",
+      "publishedAt": "2026-12-26T10:00:00+00:00",
+      "alsoReportedBy": [
+        "Push Square"
+      ],
+      "featured": false
+    },
+    {
+      "id": "gaming-the-second-rps-christmas-cracker-2026-effb7908",
+      "channel": "gaming",
+      "category": "pc",
+      "categoryFa": "PC و استیم",
+      "titleFa": "دومین کرکر کریسمس RPS 2026",
+      "titleEn": "The second RPS Christmas Cracker 2026",
+      "isPersianSource": false,
+      "summaryFa": "در این گرگ و میش عجیب در تعطیلات جشن و سفر ستاره بعدی، خانه درختی RPS با عجله توطئه می کند. در حالی که ساکنان وحشت زده آن گامبیت های منفجره خود را به هم می ریزند: کراکرهای کریسمس، لحاف ها خراشیده می شوند و کاغذ پوست می ریزند. آخرین فرصت ناامیدکننده امسال برای خنده دار بودن. وقت آن است که از شوخی دوست داشتنی خود لذت ببرید! ادامه مطلب. این گزارش در حوزهٔ بازی‌های PC و استیم توسط رسانهٔ معتبر Rock Paper Shotgun منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: PC و استیم (بازی‌های PC و استیم)",
+        "منبع اصلی انتشار: Rock Paper Shotgun"
+      ],
+      "image": "https://assetsio.gnwcdn.com/2026-Advent-Calendar-header.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "sourceId": "rock-paper-shotgun",
+      "sourceName": "Rock Paper Shotgun",
+      "sourceHomepage": "https://www.rockpapershotgun.com/",
+      "url": "https://www.rockpapershotgun.com/the-second-rps-christmas-cracker-2026",
+      "publishedAt": "2026-12-26T10:00:00+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "gaming-gaming-23acd0ce",
+      "channel": "gaming",
+      "category": "releases",
+      "categoryFa": "معرفی و تریلر",
+      "titleFa": "ویدیو تبریک کریسمس کونامی به احتمال رونمایی از ریمیک سایلنت هیل اشاره می‌کند",
+      "titleEn": "",
+      "isPersianSource": true,
+      "summaryFa": "کونامی با انتشار یک ویدیوی تبلیغاتی کوتاه، احتمال معرفی رسمی نسخه‌ی بازسازی‌شده‌ی Silent Hill را تقویت کرد. این گزارش در حوزهٔ معرفی و تریلر بازی‌ها توسط رسانهٔ معتبر زومجی منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: معرفی و تریلر (معرفی و تریلر بازی‌ها)",
+        "منبع اصلی انتشار: زومجی"
+      ],
+      "image": "https://api2.zoomg.ir/media/2023-1-silent-hill-2-pyramid-head-66cc7d0f2b5676090d029dfd?w=1920&q=75",
+      "sourceId": "zoomg",
+      "sourceName": "زومجی",
+      "sourceHomepage": "https://www.zoomg.ir/",
+      "url": "https://www.zoomg.ir/game-news/421580-silent-hill-remake-tease-konami/",
+      "publishedAt": "2026-12-26T09:13:00+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "gaming-brandon-sanderson-s-10-best-books-ranked-f6514890",
+      "channel": "gaming",
+      "category": "releases",
+      "categoryFa": "معرفی و تریلر",
+      "titleFa": "10 کتاب برتر براندون ساندرسون، رتبه بندی شده",
+      "titleEn": "Brandon Sanderson’s 10 Best Books, Ranked",
+      "isPersianSource": false,
+      "summaryFa": "براندون ساندرسون به یکی از محبوب‌ترین نویسندگان فانتزی مدرن تبدیل شده است و خوانندگان زیادی را از طریق مجموعه‌های گسترده مانند Mistborn و The Stormlight Archive ایجاد کرده است. از زمانی که اولین بار با النتریس در سال 2005 شروع به کار کرد، او به خاطر نقشه های دقیقی که با پیچش های دراماتیک و بازده های احساسی به اوج می رسد، شهرت پیدا کرده است. شخصیت های او داستان های او را بسیار ماندگار می کنند. ساندرسون اغلب داستان‌های متعددی را با شخصیت‌های مختلف با موضوعاتی از جمله فداکاری، رستگاری، وظیفه و یافتن هدف در دنیایی نابخشوده درگیر می‌کند. این گزارش در حوزهٔ معرفی و تریلر بازی‌ها توسط رسانهٔ معتبر Polygon منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: معرفی و تریلر (معرفی و تریلر بازی‌ها)",
+        "منبع اصلی انتشار: Polygon"
+      ],
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/01/way-of-kings-clean-cover.jpeg",
+      "sourceId": "polygon",
+      "sourceName": "Polygon",
+      "sourceHomepage": "https://www.polygon.com/",
+      "url": "https://www.polygon.com/brandon-sanderson-best-books-ranked-goodreads/",
+      "publishedAt": "2026-12-26T09:05:17+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "gaming-avengers-doomsday-could-set-the-stage-for-ba69c03e",
+      "channel": "gaming",
+      "category": "releases",
+      "categoryFa": "معرفی و تریلر",
+      "titleFa": "«انتقام‌جویان: روز رستاخیز» می‌تواند صحنه را برای ران کینگ ثور در «جنگ‌های مخفی» بسازد.",
+      "titleEn": "‘Avengers: Doomsday’ Could Set the Stage for Rune King Thor in ‘Secret Wars’",
+      "isPersianSource": false,
+      "summaryFa": "یکی از سرگرمی‌های قدیمی در میان طرفداران کتاب‌های مصور، «Battle-boarding» است که در برخی محافل به عنوان مکالمه «بیا تو و او بجنگیم» نیز شناخته می‌شود. این یک بحث سرگرم کننده اما بیهوده در مورد اینکه آیا یک شخصیت می تواند دیگری را شکست دهد یا خیر. مطمئناً، هر دعوای کمیک در نهایت به آنچه نویسنده می‌خواهد اتفاق بیفتد بستگی دارد، اما گاهی اوقات آدم‌ها فقط می‌خواهند چهره‌های اکشن خود را به هم بزنند. این گزارش در حوزهٔ معرفی و تریلر بازی‌ها توسط رسانهٔ معتبر Polygon منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: معرفی و تریلر (معرفی و تریلر بازی‌ها)",
+        "منبع اصلی انتشار: Polygon"
+      ],
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/thor-odinforce.jpeg",
+      "sourceId": "polygon",
+      "sourceName": "Polygon",
+      "sourceHomepage": "https://www.polygon.com/",
+      "url": "https://www.polygon.com/avengers-doomsday-rune-king-thor-marvel/",
+      "publishedAt": "2026-12-26T09:00:17+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "gaming-sixm-gta-6-bcfb213f",
+      "channel": "gaming",
+      "category": "releases",
+      "categoryFa": "معرفی و تریلر",
+      "titleFa": "راکستار گیمز نام تجاری SixM را ثبت کرد؛ بخش آنلاین GTA 6 در راه است؟",
+      "titleEn": "",
+      "isPersianSource": true,
+      "summaryFa": "جلوگیری از استفاده دیگران یا اقدامی جدید برای توسعه بخش آنلاین جی‌تی‌ای؟. این گزارش در حوزهٔ معرفی و تریلر بازی‌ها توسط رسانهٔ معتبر ویجیاتو منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: معرفی و تریلر (معرفی و تریلر بازی‌ها)",
+        "منبع اصلی انتشار: ویجیاتو"
+      ],
+      "image": "https://vigiato.net/wp-content/uploads/2026/12/gtasixm-01.webp",
+      "sourceId": "vigiato",
+      "sourceName": "ویجیاتو",
+      "sourceHomepage": "https://vigiato.net/",
+      "url": "https://vigiato.net/r/take-two-sixm-gta-6-online-mode-trademark",
+      "publishedAt": "2026-12-26T08:16:53+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "gaming-what-are-we-all-playing-this-weekend-4ffa4165",
+      "channel": "gaming",
+      "category": "pc",
+      "categoryFa": "PC و استیم",
+      "titleFa": "این آخر هفته همه ما چه بازی می کنیم؟",
+      "titleEn": "What are we all playing this weekend?",
+      "isPersianSource": false,
+      "summaryFa": "آیا آب و هوا به عنوان یک روز خنک و سرد مناسب برای یک پیاده روی طولانی در جنگل و به دنبال آن فنجان های چای و شلاق زدن باقیمانده غذا خواهد بود یا بارانی خواهد بود که یک روز را مجبور به انجام فعالیت های داخل خانه، مانند پازل و شلاق زدن باقیمانده غذا می کند؟ این سوال ابدی روز باکس است. در حالی که هر دو نتیجه عالی است، امسال به سمت اولی متمایل شده ام. در ماه‌های اخیر روزهای زیادی روی میز بوده است و من می‌خواهم در میان چند درخت بیرون بیایم. باز هم بهتر است اگر در پنجره باشد که اشکالی ندارد به یک غریبه سلام کنید و کریسمس را به آنها تبریک بگویید. ادامه مطلب. این گزارش در حوزهٔ بازی‌های PC و استیم توسط رسانهٔ معتبر Rock Paper Shotgun منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: PC و استیم (بازی‌های PC و استیم)",
+        "منبع اصلی انتشار: Rock Paper Shotgun"
+      ],
+      "image": "https://assetsio.gnwcdn.com/weekend-ice-lake.jpg?width=690&quality=85&format=jpg&auto=webp",
+      "sourceId": "rock-paper-shotgun",
+      "sourceName": "Rock Paper Shotgun",
+      "sourceHomepage": "https://www.rockpapershotgun.com/",
+      "url": "https://www.rockpapershotgun.com/what-are-we-all-playing-this-weekend-414",
+      "publishedAt": "2026-12-26T08:00:00+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "gaming-gaming-5651530e",
+      "channel": "gaming",
+      "category": "industry",
+      "categoryFa": "استودیوها و صنعت",
+      "titleFa": "مکانیک‌های انقلابی بازی‌های ویدیویی",
+      "titleEn": "",
+      "isPersianSource": true,
+      "summaryFa": "در صنعت گیم به ایده‌های انقلابی بسیاری برمی‌خوریم که نام صاحبان آن، به اشتباه به یاد سپرده شده. گاهی اوقات بازی با عناصری مبتکرانه، به دلیل مشکلات‌اش، فراموش می‌شود. اما انقلابی که این آثار در قلب خود حمل می‌کردند به دست بازی دیگر به هدف می‌رسد. در مواقعی هم یک عنصر هیجان‌انگیز نتیجه چند آزمایش مختلف است که در یک بسته عرضه شده. این گزارش در حوزهٔ صنعت گیم و استودیوها توسط رسانهٔ معتبر بازی‌سنتر منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: استودیوها و صنعت (صنعت گیم و استودیوها)",
+        "منبع اصلی انتشار: بازی‌سنتر"
+      ],
+      "image": "https://www.bazicenter.com/wp-content/uploads/2023/09/gears-of-war6-1024x576.jpg",
+      "sourceId": "bazicenter",
+      "sourceName": "بازی‌سنتر",
+      "sourceHomepage": "https://www.bazicenter.com/",
+      "url": "https://www.bazicenter.com/articles/feature-article/revolutionary-video-game-mechanics/",
+      "publishedAt": "2026-12-26T07:42:56+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "gaming-gaming-1fa644eb",
+      "channel": "gaming",
+      "category": "releases",
+      "categoryFa": "معرفی و تریلر",
+      "titleFa": "نیک فراست از بازی در نقش هاگرید و بدل‌کار ۲۲۵ سانتی‌متری‌اش گفت",
+      "titleEn": "",
+      "isPersianSource": true,
+      "summaryFa": "هاگرید برای غول بودن، یک بدل غول‌پیکر هم دارد!. این گزارش در حوزهٔ معرفی و تریلر بازی‌ها توسط رسانهٔ معتبر ویجیاتو منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: معرفی و تریلر (معرفی و تریلر بازی‌ها)",
+        "منبع اصلی انتشار: ویجیاتو"
+      ],
+      "image": "https://vigiato.net/wp-content/uploads/2026/12/photo_2026-12-26_00-30-21.jpg",
+      "sourceId": "vigiato",
+      "sourceName": "ویجیاتو",
+      "sourceHomepage": "https://vigiato.net/",
+      "url": "https://vigiato.net/r/nick-frost-hagrid-body-double-harry-potter-series",
+      "publishedAt": "2026-12-26T07:38:14+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "gaming-get-a-head-start-on-tarkov-s-untar-control-7b2fef8e",
+      "channel": "gaming",
+      "category": "console",
+      "categoryFa": "کنسول و انحصاری‌ها",
+      "titleFa": "با کد تبلیغاتی ما، به‌روزرسانی کنترل UNTAR تارکوف را آغاز کنید",
+      "titleEn": "Get a Head Start on Tarkov’s UNTAR Control Update With Our Promo Code",
+      "isPersianSource": false,
+      "summaryFa": "ما یک کد تبلیغاتی انحصاری داریم که می‌توانید از آن در Escape from Tarkov استفاده کنید تا فصل دوم بازی را تقویت کنید! این پست با کد تبلیغاتی ما، به‌روزرسانی کنترل UNTAR تارکوف را شروع کنید، اولین بار در Insider Gaming ظاهر شد. این گزارش در حوزهٔ کنسول‌ها و عناوین انحصاری توسط رسانهٔ معتبر Insider Gaming منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: کنسول و انحصاری‌ها (کنسول‌ها و عناوین انحصاری)",
+        "منبع اصلی انتشار: Insider Gaming"
+      ],
+      "image": "https://insider-gaming.com/wp-content/uploads/2026/12/FAMAS_2-1024x576.png",
+      "sourceId": "insider-gaming",
+      "sourceName": "Insider Gaming",
+      "sourceHomepage": "https://insider-gaming.com/",
+      "url": "https://insider-gaming.com/head-start-tarkov-season-2-our-promo-code/",
+      "publishedAt": "2026-12-26T07:30:00+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "gaming-escape-from-tarkov-arena-s-huge-0-7-update-9721538d",
+      "channel": "gaming",
+      "category": "pc",
+      "categoryFa": "PC و استیم",
+      "titleFa": "Escape from Tarkov: Arena’s Huge 0.7 Update دو مکان جدید اضافه می کند",
+      "titleEn": "Escape from Tarkov: Arena’s Huge 0.7 Update Adds Two New Locations",
+      "isPersianSource": false,
+      "summaryFa": "بازی Battlestate پچ 0.7 را برای بازی Escape from Tarkov: Arena معرفی کرده است. این به‌روزرسانی بزرگ سالی جدید را برای تیرانداز به ارمغان می‌آورد، با معرفی دو مکان جدید، تعمیرات اساسی نور، و مجموعه‌ای از کارها و قفل‌های جدید برای ایمن کردن. این به روز رسانی […] The post Escape from Tarkov: Arena’s Huge 0.7 Update Adds Two New Locations first on Insider Gaming ظاهر شد. این گزارش در حوزهٔ بازی‌های PC و استیم توسط رسانهٔ معتبر Insider Gaming منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: PC و استیم (بازی‌های PC و استیم)",
+        "منبع اصلی انتشار: Insider Gaming"
+      ],
+      "image": "https://insider-gaming.com/wp-content/uploads/2026/12/ARENA_REGULAR_ART-1024x576.png",
+      "sourceId": "insider-gaming",
+      "sourceName": "Insider Gaming",
+      "sourceHomepage": "https://insider-gaming.com/",
+      "url": "https://insider-gaming.com/escape-from-tarkov-arenas-huge-0-7-update-adds-two-new-locations/",
+      "publishedAt": "2026-12-26T07:15:00+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "gaming-17-years-ago-electronic-arts-packaged-a-go-1e90b651",
+      "channel": "gaming",
+      "category": "industry",
+      "categoryFa": "استودیوها و صنعت",
+      "titleFa": "17 سال پیش، الکترونیک آرتز یک بازی ویدیویی «پدرخوانده» را با سلاح غیرقانونی بسته بندی کرد.",
+      "titleEn": "17 Years Ago, Electronic Arts Packaged a ‘Godfather’ Video Game With an Illegal Weapon",
+      "isPersianSource": false,
+      "summaryFa": "17 سال پیش، Electronic Arts یک بازی ویدیویی \"پدرخوانده\" را با یک سلاح غیرقانونی VICE بسته بندی کرد. این گزارش در حوزهٔ صنعت گیم و استودیوها توسط رسانهٔ معتبر Electronic Arts (EA) منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: استودیوها و صنعت (صنعت گیم و استودیوها)",
+        "منبع اصلی انتشار: Electronic Arts (EA)"
+      ],
+      "image": "",
+      "sourceId": "electronic-arts",
+      "sourceName": "Electronic Arts (EA)",
+      "sourceHomepage": "https://www.ea.com/news",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOc2V3emJXd2FXeEpIRFdDeF9xUkVNa2QzYlR2emszeDBaTnZKbjBUd0VZQXdzc2dZWEdnOGJmV2NJVnBTMnlkSkgzekZUeGtOLWVUSWVRb2dNN0FhRkhoOXZiVzhvVjR5a3E2RzdadUlZMlUzb1hia2xXQTVKTmhfLUVoLTY4X2doS3Fic0J6Vk9PNUJXSjRJaGYweWlnVUhwdmdJbDZQZ2ZSWTg4MEc0SGVrbVJBVDg?oc=5",
+      "publishedAt": "2026-12-26T07:00:00+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "gaming-gta-6-b7b8182a",
+      "channel": "gaming",
+      "category": "console",
+      "categoryFa": "کنسول و انحصاری‌ها",
+      "titleFa": "مدل موی محبوب لوسیا در GTA 6 برای همیشه از دسترس خارج می‌شود",
+      "titleEn": "",
+      "isPersianSource": true,
+      "summaryFa": "طرفداران بازی Grand Theft Auto 6 از راکستار درخواست کرده‌اند مدل موی طبیعی لوسیا در فصل دوم بازی را به گزینه‌های قابل انتخاب اضافه کند؛ چراکه پس از تغییر این مدل مو، دیگر هیچ راهی برای بازگرداندن آن وجود ندارد. یکی از ویژگی‌های برجسته جهان آزاد GTA 6، آزادی عمل گسترده بازیکنان در شخصی‌سازی جیسون و لوسیا است. از انتخاب لباس‌های هماهنگ برای گشت‌وگذار شبانه در خیابان‌های وایس سیتی گرفته تا مراجعه مشترک به سالن تتو و تماشای صحنه‌ای که ممکن است به‌راحتی از دست برود، امکان شخصی‌سازی این دو شخصیت یکی از تفاوت‌های مهم بازی با نسخه محدودتر GTA 5 به شمار می‌رود. با وجود تعداد بسیار زیاد گزینه‌های شخصی‌سازی در ایالت. این گزارش در حوزهٔ کنسول‌ها و عناوین انحصاری توسط رسانهٔ معتبر بازی‌سنتر منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: کنسول و انحصاری‌ها (کنسول‌ها و عناوین انحصاری)",
+        "منبع اصلی انتشار: بازی‌سنتر"
+      ],
+      "image": "https://www.bazicenter.com/wp-content/uploads/2026/12/gta6luciachapter2hair-1024x576.jpg",
+      "sourceId": "bazicenter",
+      "sourceName": "بازی‌سنتر",
+      "sourceHomepage": "https://www.bazicenter.com/",
+      "url": "https://www.bazicenter.com/news/game-news/gta-6-fans-are-desperate-to-get-lucias-chapter-2-hair-back/",
+      "publishedAt": "2026-12-26T06:47:12+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
     {
       "id": "gaming-melty-blood-type-lumina-shipments-and-digi-2c84f202",
       "channel": "gaming",
@@ -389,7 +1183,7 @@ window.__VALHALLA_GAMING_NEWS__ = {
       "url": "https://www.gematsu.com/2026/12/melty-blood-type-lumina-shipments-and-digital-sales-top-800000",
       "publishedAt": "2026-12-26T04:29:04+00:00",
       "alsoReportedBy": [],
-      "featured": true
+      "featured": false
     },
     {
       "id": "gaming-gaming-3c9e0f58",
@@ -411,7 +1205,7 @@ window.__VALHALLA_GAMING_NEWS__ = {
       "url": "https://gamefa.com/1649754/solo-painting-exhibition-by-shahrokh-foroutanian/",
       "publishedAt": "2026-12-26T04:16:21+00:00",
       "alsoReportedBy": [],
-      "featured": true
+      "featured": false
     },
     {
       "id": "gaming-10-perfect-square-enix-games-that-never-go-65b4c945",
@@ -433,7 +1227,7 @@ window.__VALHALLA_GAMING_NEWS__ = {
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1Ra2JqUzlnZHdlZWozcGZoT3laRnRRMTNvbTJZUm9zT29ZckZKR3E0c2l1aDU0bGxULUM0dmtudnhKT2JkaG1Nd0Y1Yk8wZEhIUDJVQ2psY3RoOEJuanZwTThKWThPTl9f?oc=5",
       "publishedAt": "2026-12-26T04:15:00+00:00",
       "alsoReportedBy": [],
-      "featured": true
+      "featured": false
     },
     {
       "id": "gaming-why-cd-projekt-red-wse-cdr-rose-even-thoug-419356ff",
@@ -1215,6 +2009,28 @@ window.__VALHALLA_GAMING_NEWS__ = {
       "featured": false
     },
     {
+      "id": "gaming-darkening-of-tristram-returns-to-diablo-ii-8b018dd2",
+      "channel": "gaming",
+      "category": "industry",
+      "categoryFa": "استودیوها و صنعت",
+      "titleFa": "Darkening of Tristram در 31 دسامبر به Diablo III باز می گردد",
+      "titleEn": "Darkening of Tristram returns to Diablo III on December 31",
+      "isPersianSource": false,
+      "summaryFa": "Darkening of Tristram در 31 دسامبر به Diablo III باز می گردد Gamereactor UK. این گزارش در حوزهٔ صنعت گیم و استودیوها توسط رسانهٔ معتبر Blizzard Entertainment منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: استودیوها و صنعت (صنعت گیم و استودیوها)",
+        "منبع اصلی انتشار: Blizzard Entertainment"
+      ],
+      "image": "",
+      "sourceId": "blizzard",
+      "sourceName": "Blizzard Entertainment",
+      "sourceHomepage": "https://news.blizzard.com/",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbW1ncDMzRXBGc04xajQ4UXRnR2duZjRJZFotN3hRdElwVEdiVktHMGdOU09maWM5VlJMaXRQNGdEdUlQdGlnT1BJZUp0dWdCTlRtaEFSTkFoNTJXYUVYRlZDTVU0Z2VKXzNlZXp1cjBsZDlTT1hhYUNzSFFWbDFWbl9Ca1M?oc=5",
+      "publishedAt": "2026-12-25T18:47:25+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
       "id": "gaming-stephen-chow-s-martial-arts-masterpiece-is-b6472eac",
       "channel": "gaming",
       "category": "releases",
@@ -1673,822 +2489,6 @@ window.__VALHALLA_GAMING_NEWS__ = {
       "sourceHomepage": "https://vigiato.net/",
       "url": "https://vigiato.net/r/fortnite-players-get-another-48-million-in-refunds-from-the-us-government",
       "publishedAt": "2026-12-25T16:00:00+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "gaming-in-2026-ai-reached-its-no-ethical-consumpt-06e13e92",
-      "channel": "gaming",
-      "category": "releases",
-      "categoryFa": "معرفی و تریلر",
-      "titleFa": "در سال 2026 هوش مصنوعی در دوران سرمایه داری به مصرف اخلاقی بی مصرف خود رسید",
-      "titleEn": "In 2026 AI reached its no ethical consumption under capitalism moment",
-      "isPersianSource": false,
-      "summaryFa": "چند سالی است که هوش مصنوعی مولد بر بازی - و تقریباً تمام جنبه های دیگر زندگی ما - مانند نشانه ای از عذاب ظاهر شده است. به خصوص امسال، سال سختی بود. هوش مصنوعی آنقدر در همه جا فراگیر می شود که ما آن را در همه جا می بینیم - از جمله جاهایی که نیست. من فقط از دو خط تیره بسیار زیاد در این پاراگراف استفاده کرده‌ام، و برای بسیاری از مردم این نشانه واضحی از متن ایجاد شده توسط هوش مصنوعی است. این گزارش در حوزهٔ معرفی و تریلر بازی‌ها توسط رسانهٔ معتبر PC Gamer منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: معرفی و تریلر (معرفی و تریلر بازی‌ها)",
-        "منبع اصلی انتشار: PC Gamer"
-      ],
-      "image": "https://cdn.mos.cms.futurecdn.net/9dodV2e5ccUenR7vaGRtN5-1920-80.jpg",
-      "sourceId": "pc-gamer",
-      "sourceName": "PC Gamer",
-      "sourceHomepage": "https://www.pcgamer.com/",
-      "url": "https://www.pcgamer.com/gaming-industry/in-2026-ai-reached-its-no-ethical-consumption-under-capitalism-moment/",
-      "publishedAt": "2026-12-25T16:00:00+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "gaming-gta-6-has-snow-but-there-s-a-catch-d196ff66",
-      "channel": "gaming",
-      "category": "releases",
-      "categoryFa": "معرفی و تریلر",
-      "titleFa": "'GTA 6' برف دارد، اما یک مشکل وجود دارد",
-      "titleEn": "'GTA 6' has snow, but there's a catch",
-      "isPersianSource": false,
-      "summaryFa": "'GTA 6' برف دارد، اما Mashable هم وجود دارد. این گزارش در حوزهٔ معرفی و تریلر بازی‌ها توسط رسانهٔ معتبر Rockstar Games منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: معرفی و تریلر (معرفی و تریلر بازی‌ها)",
-        "منبع اصلی انتشار: Rockstar Games"
-      ],
-      "image": "",
-      "sourceId": "rockstar-games",
-      "sourceName": "Rockstar Games",
-      "sourceHomepage": "https://www.rockstargames.com/newswire",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Ia3pkN2xtdkpWMmRwMkJNMEFQdWF5LUNya3RueVRPMkdUSnNvY2F4T2xBOTczS1hyTVcwc1JQZVA5X0lMQ05tOFBlZHg2UTgyU3FMdDIySkYtcXktNnhkS0VHVzlvVEtyUlhtbQ?oc=5",
-      "publishedAt": "2026-12-25T15:55:02+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "gaming-feature-25-more-of-the-best-discounted-gam-39c36c78",
-      "channel": "gaming",
-      "category": "console",
-      "categoryFa": "کنسول و انحصاری‌ها",
-      "titleFa": "ویژگی: 25+ بیشتر از بهترین بازی‌های تخفیف‌خورده از فروش شمارش معکوس Xbox 2026",
-      "titleEn": "Feature: 25+ More Of The Best Discounted Games From Xbox's Countdown Sale 2026",
-      "isPersianSource": false,
-      "summaryFa": "خود را با یک هدیه کریسمس پذیرایی کنید. فروش شمارش معکوس Xbox در هفته گذشته آغاز شده است، و با توجه به اینکه زمان زیادی تا پایان آن در اوایل ژانویه باقی مانده است، ما فکر کردیم که با یک سری معاملات دیگر بازگردیم! احتمالاً شما لیست 50 مورد از بهترین بازی‌های ما را در هفته گذشته مشاهده کرده‌اید، بنابراین از ذکر هر یک از آن‌ها در جمع‌بندی امروز خودداری می‌کنیم. اگر قبلاً این 50 عنوان را ندیده اید، بروید و با آن 50 عنوان آشنا شوید: مقاله کامل را در purexbox.com بخوانید. این گزارش در حوزهٔ کنسول‌ها و عناوین انحصاری توسط رسانهٔ معتبر Pure Xbox منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: کنسول و انحصاری‌ها (کنسول‌ها و عناوین انحصاری)",
-        "منبع اصلی انتشار: Pure Xbox"
-      ],
-      "image": "https://images.purexbox.com/976ed8be20277/large.jpg",
-      "sourceId": "purexbox",
-      "sourceName": "Pure Xbox",
-      "sourceHomepage": "https://www.purexbox.com/",
-      "url": "https://www.purexbox.com/features/25plus-more-of-the-best-discounted-games-from-xboxs-countdown-sale-2026",
-      "publishedAt": "2026-12-25T15:30:00+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "gaming-capcom-included-grace-in-resident-evil-req-7cdc0604",
-      "channel": "gaming",
-      "category": "releases",
-      "categoryFa": "معرفی و تریلر",
-      "titleFa": "کپکام گریس را در Resident Evil Requiem گنجاند زیرا فکر می‌کردند طرفداران نمی‌خواهند ترس لئون را ببینند.",
-      "titleEn": "Capcom included Grace in Resident Evil Requiem as they thought fans wouldn't want to see Leon being afraid",
-      "isPersianSource": false,
-      "summaryFa": "کپکام Grace را در Resident Evil Requiem گنجاند زیرا آنها فکر می کردند طرفداران نمی خواهند ببینند لئون از GoNintendo می ترسد. این گزارش در حوزهٔ معرفی و تریلر بازی‌ها توسط رسانهٔ معتبر Capcom منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: معرفی و تریلر (معرفی و تریلر بازی‌ها)",
-        "منبع اصلی انتشار: Capcom"
-      ],
-      "image": "",
-      "sourceId": "capcom",
-      "sourceName": "Capcom",
-      "sourceHomepage": "https://www.capcom-games.com/",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPemlMWVBxaHpQdHYwMFBycXNZWENBTS00Uk0zQ0VRRmczYzhyUUNUeUJkT215MzB4QjNITjFCOHVTazJJOW1qNEwxcl9LV19BZjA2VEhvalFiRHZIZGgyTFpaZTdjMGxGdEtUZ1FMRDduOGk2TTF5dHd1V05VMjBqQy02YnE2UFpxMDR6WHVFOUoxNjNsNlpKVkpYcGJla3F4NkZiMzBDTHp4Xzc2R2ZUMkNpUWhmVXR3NEszZDZ3WQ?oc=5",
-      "publishedAt": "2026-12-25T15:04:05+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "gaming-2026-gaming-industry-recap-gta-6-bioware-s-78d36dc2",
-      "channel": "gaming",
-      "category": "console",
-      "categoryFa": "کنسول و انحصاری‌ها",
-      "titleFa": "خلاصه صنعت بازی 2026: GTA 6، بسته شدن BioWare و تغییر دیجیتال سونی",
-      "titleEn": "2026 Gaming Industry Recap: GTA 6, BioWare's Closure & Sony's Digital Shift",
-      "isPersianSource": false,
-      "summaryFa": "خلاصه صنعت بازی 2026: GTA 6، بسته شدن BioWare و Digital Shift 80 Level Sony. این گزارش در حوزهٔ کنسول‌ها و عناوین انحصاری توسط رسانهٔ معتبر Electronic Arts (EA) منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: کنسول و انحصاری‌ها (کنسول‌ها و عناوین انحصاری)",
-        "منبع اصلی انتشار: Electronic Arts (EA)"
-      ],
-      "image": "",
-      "sourceId": "electronic-arts",
-      "sourceName": "Electronic Arts (EA)",
-      "sourceHomepage": "https://www.ea.com/news",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPT0Q5bTdSazlMRWs0VnNiY19yamlGUVU5bTZwakhxdTV0YmRROVZsR1ZGOE1qX1N1YVJKQUNwYV8wU3JtYVRJdGZfdXR0X3M4ckpWakg0bVFZbmlIcm9uZmtiVXZxZ2I0dFh6UGR4M2JxMEo2Z25PTldwbnN2ZktVT2IxSE4tWDFleGVQNnZIVHZjT2lqVkMxamR3?oc=5",
-      "publishedAt": "2026-12-25T15:01:51+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "gaming-we-ve-been-testing-switch-2-accessories-si-250c5216",
-      "channel": "gaming",
-      "category": "console",
-      "categoryFa": "کنسول و انحصاری‌ها",
-      "titleFa": "ما از زمان راه‌اندازی دستگاه دستی، لوازم جانبی سوییچ 2 را آزمایش کرده‌ایم، اینها 35 ابزاری هستند که 4/5 ستاره یا بیشتر دریافت کرده‌اند.",
-      "titleEn": "We've been testing Switch 2 accessories since the handheld's launch, these are the 35 gadgets awarded 4/5 stars or more",
-      "isPersianSource": false,
-      "summaryFa": "Nintendo Switch 2 اولین تولد خود را در سال 2026 جشن گرفت و ما حاضریم شرط ببندیم که کنسول در این فصل تعطیلات زیر بیش از چند درخت راه پیدا خواهد کرد. چه به تازگی اولین گوشی دستی خود را باز کرده باشید و چه بخواهید این هفته دستگاه موجود خود را بسته بندی کنید، چیزهای اضافی فراوانی در اطراف شما شناور است. از اسکله های مسافرتی که در جیب شما قرار می گیرند تا دستگیره های ارگونومیک Joy-Con که گیم پدهای نینتندو را بسیار راحت تر می کند، برندهای شخص ثالث در گجت های سوییچ 2 پخت و پز می کنند. ما بهترین لوازم جانبی Nintendo Switch 2 را در تمام طول سال آزمایش می‌کنیم، اما فقط چهار ستاره یا بیشتر به آن اهدا کرده‌ایم. این گزارش در حوزهٔ کنسول‌ها و عناوین انحصاری توسط رسانهٔ معتبر GamesRadar+ منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: کنسول و انحصاری‌ها (کنسول‌ها و عناوین انحصاری)",
-        "منبع اصلی انتشار: GamesRadar+"
-      ],
-      "image": "https://cdn.mos.cms.futurecdn.net/tc5YmEScA6Rj3GeCsWHdmc-1920-80.jpg",
-      "sourceId": "gamesradar",
-      "sourceName": "GamesRadar+",
-      "sourceHomepage": "https://www.gamesradar.com/",
-      "url": "https://www.gamesradar.com/hardware/weve-been-testing-switch-2-accessories-since-the-handhelds-launch-these-are-the-35-gadgets-we-awarded-4-5-stars-or-more/",
-      "publishedAt": "2026-12-25T15:00:00+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "gaming-the-witcher-3-songs-of-the-past-looks-set-71bae3df",
-      "channel": "gaming",
-      "category": "releases",
-      "categoryFa": "معرفی و تریلر",
-      "titleFa": "به نظر می رسد The Witcher 3 Songs of the Past یکی از تاثیرگذارترین DLC های حافظه اخیر باشد.",
-      "titleEn": "The Witcher 3 Songs of the Past looks set to be one of the most impressive DLCs in recent memory",
-      "isPersianSource": false,
-      "summaryFa": "پیش‌نمایش 2027: CD Projekt Red در حال توسعه همه جانبه خود است که برای طرفداران خوب است. این گزارش در حوزهٔ معرفی و تریلر بازی‌ها توسط رسانهٔ معتبر VGC منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: معرفی و تریلر (معرفی و تریلر بازی‌ها)",
-        "منبع اصلی انتشار: VGC"
-      ],
-      "image": "https://www.videogameschronicle.com/files/2026/09/the-witcher-3-songs-of-the-past.jpg",
-      "sourceId": "vgc",
-      "sourceName": "VGC",
-      "sourceHomepage": "https://www.videogameschronicle.com/",
-      "url": "https://www.videogameschronicle.com/features/the-witcher-3-songs-of-the-past-looks-set-to-be-one-of-the-most-impressive-dlcs-in-recent-memory/",
-      "publishedAt": "2026-12-25T14:00:07+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "gaming-insider-gaming-s-best-indie-game-of-the-ye-0f97f76d",
-      "channel": "gaming",
-      "category": "pc",
-      "categoryFa": "PC و استیم",
-      "titleFa": "Insider Gaming بهترین بازی مستقل سال 2026",
-      "titleEn": "Insider Gaming’s Best Indie Game of the Year 2026",
-      "isPersianSource": false,
-      "summaryFa": "زمان آن رسیده است که بازی هایی را بشناسیم که نمی توانند بودجه زیادی داشته باشند، اما همچنان ما را به باد می دهند، و Insider Gaming برنده Indie GOTY خود را انتخاب کرده است. پست بهترین بازی مستقل سال 2026 بازی Insider اولین بار در Insider Gaming ظاهر شد. این گزارش در حوزهٔ بازی‌های PC و استیم توسط رسانهٔ معتبر Insider Gaming منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: PC و استیم (بازی‌های PC و استیم)",
-        "منبع اصلی انتشار: Insider Gaming · بازتاب هم‌زمان در Push Square"
-      ],
-      "image": "https://images.pushsquare.com/ea4f49f482d05/large.jpg",
-      "sourceId": "insider-gaming",
-      "sourceName": "Insider Gaming",
-      "sourceHomepage": "https://insider-gaming.com/",
-      "url": "https://insider-gaming.com/insider-gaming-best-indie-game-of-the-year-2026/",
-      "publishedAt": "2026-12-25T14:00:00+00:00",
-      "alsoReportedBy": [
-        "Push Square"
-      ],
-      "featured": false
-    },
-    {
-      "id": "gaming-this-disturbing-ps5-horror-wants-to-make-y-1c3837a8",
-      "channel": "gaming",
-      "category": "console",
-      "categoryFa": "کنسول و انحصاری‌ها",
-      "titleFa": "این ترسناک نگران کننده PS5 می خواهد در تعطیلات شما را بیمار کند",
-      "titleEn": "This Disturbing PS5 Horror Wants to Make You Feel ILL for the Holidays",
-      "isPersianSource": false,
-      "summaryFa": "بدتر از آنفولانزای زمستانی. من کاملاً متقاعد نیستم که ترسناک اول شخص نگران کننده ILL هرگز منتشر شود، اما Team Clout مطمئناً می داند که چگونه یک تریلر شبه گیم پلی جذاب بسازد. این ویدیوی جدید - پر از تصاویر ناراحت کننده از مواد از نوع شاخک و احشاء مختلف - جدیدترین تریلر مفهومی است که به تاریخ ختم نمی شود. مقاله کامل را در pushsquare.com بخوانید. این گزارش در حوزهٔ کنسول‌ها و عناوین انحصاری توسط رسانهٔ معتبر Push Square منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: کنسول و انحصاری‌ها (کنسول‌ها و عناوین انحصاری)",
-        "منبع اصلی انتشار: Push Square"
-      ],
-      "image": "https://images.pushsquare.com/637eace3b7243/large.jpg",
-      "sourceId": "pushsquare",
-      "sourceName": "Push Square",
-      "sourceHomepage": "https://www.pushsquare.com/",
-      "url": "https://www.pushsquare.com/news/2026/12/this-disturbing-ps5-horror-wants-to-make-you-feel-ill-for-the-holidays",
-      "publishedAt": "2026-12-25T13:30:00+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "gaming-gaming-a9ddb69c",
-      "channel": "gaming",
-      "category": "industry",
-      "categoryFa": "استودیوها و صنعت",
-      "titleFa": "خاطره جالب بازیگر هرماینی از سریال هری پاتر؛ پرواز بتمن در کنار پنجره مدرسه",
-      "titleEn": "",
-      "isPersianSource": true,
-      "summaryFa": "بازیگر نقش هرماینی گرنجر در سریال جدید هری پاتر، از مشاهده بتمن حین برگزاری کلاس‌های درس در استودیو پرده برداشت. این گزارش در حوزهٔ صنعت گیم و استودیوها توسط رسانهٔ معتبر زومجی منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: استودیوها و صنعت (صنعت گیم و استودیوها)",
-        "منبع اصلی انتشار: زومجی"
-      ],
-      "image": "https://api2.zoomg.ir/media/hermione-actress-harry-potter-memory-6b2e518c694c9e35e89b5b83?w=1920&q=75",
-      "sourceId": "zoomg",
-      "sourceName": "زومجی",
-      "sourceHomepage": "https://www.zoomg.ir/",
-      "url": "https://www.zoomg.ir/cinema-news/421563-batman-spotted-near-hogwarts-set/",
-      "publishedAt": "2026-12-25T13:02:00+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "gaming-gaming-22edeb93",
-      "channel": "gaming",
-      "category": "industry",
-      "categoryFa": "استودیوها و صنعت",
-      "titleFa": "ایلان ماسک هشدار داد هوش مصنوعی ممکن است از کنترل خارج شود",
-      "titleEn": "",
-      "isPersianSource": true,
-      "summaryFa": "این مطلب اولین بار در سایت گیمفا گیمفا: اخبار، نقد و بررسی بازی، سینما، فیلم و سریال در لینک ایلان ماسک هشدار داد هوش مصنوعی ممکن است از کنترل خارج شود نوشته شده است. بحث درباره دشوارتر شدن کنترل سیستم‌های هوش مصنوعی توسط انسان‌ها، پس از اظهارنظر ایلان ماسک درباره پیشرفت قابلیت‌های هوش مصنوعی Claude متعلق به شرکت آنتروپیک دوباره مطرح شده است. مدیرعامل تسلا و اسپیس‌ایکس در واکنش به مطلبی در شبکه اجتماعی ایکس درباره نحوه همکاری سیستم‌های هوش مصنوعی این شرکت، نگرانی‌هایی درباره میزان کنترل انسان بر […] The post ایلان ماسک هشدار داد هوش مصنوعی ممکن است از کنترل خارج شود first appeared on گیمفا: اخبار، نقد و بررسی. این گزارش در حوزهٔ صنعت گیم و استودیوها توسط رسانهٔ معتبر گیمفا منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: استودیوها و صنعت (صنعت گیم و استودیوها)",
-        "منبع اصلی انتشار: گیمفا"
-      ],
-      "image": "https://gamefa.com/wp-content/uploads/2026/12/1000135682.webp",
-      "sourceId": "gamefa",
-      "sourceName": "گیمفا",
-      "sourceHomepage": "https://gamefa.com/",
-      "url": "https://gamefa.com/1649539/elon-musk-warns-ai-could-out-control/",
-      "publishedAt": "2026-12-25T13:00:50+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "gaming-forget-hbo-s-harry-potter-series-the-origi-91c70056",
-      "channel": "gaming",
-      "category": "releases",
-      "categoryFa": "معرفی و تریلر",
-      "titleFa": "سریال هری پاتر HBO را فراموش کنید، تکان دهنده ترین صحنه کریسمس فیلم اصلی هرگز در صدر نخواهد بود",
-      "titleEn": "Forget HBO’s ‘Harry Potter’ Series, the Original Movie’s Most Moving Christmas Scene Will Never Be Topped",
-      "isPersianSource": false,
-      "summaryFa": "آنچه را که می خواهید در مورد وزن احتمالی راه اندازی مجدد تلویزیونی آینده HBO بگویید، اما قلب تپنده هری پاتر همیشه ریشه در عشق داشته است. در میان جادو، جادوگران قدرتمند، جاروهای در حال پرواز و نقاشی های متحرک داستانی جاودانه نهفته است که عشق قوی ترین و قدیمی ترین نوع جادو است. در حالی که سری جدید HBO برای معرفی مجدد هاگوارتز آماده می‌شود، وظیفه مهمی در پیش دارد: نه تنها به تصویر کشیدن عمق کتاب‌ها، بلکه پیشی گرفتن از تماشای فیلم‌هایی که طرفداران عاشق آن شده‌اند. همین مضمون عشق چیزی است که باعث می‌شود این فیلم‌ها بیشترین ضربه را بزنند و در لحظاتی از احساسات عمیق انسانی تثبیت شوند. این گزارش در حوزهٔ معرفی و تریلر بازی‌ها توسط رسانهٔ معتبر Polygon منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: معرفی و تریلر (معرفی و تریلر بازی‌ها)",
-        "منبع اصلی انتشار: Polygon"
-      ],
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/harry-potter-and-the-sorcerer-s-stone.jpeg",
-      "sourceId": "polygon",
-      "sourceName": "Polygon",
-      "sourceHomepage": "https://www.polygon.com/",
-      "url": "https://www.polygon.com/hbo-harry-potter-reboot-already-has-an-impossible-christmas-scene-to-beat/",
-      "publishedAt": "2026-12-25T13:00:17+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "gaming-feature-jingle-all-the-wii-remembering-the-a28a486e",
-      "channel": "gaming",
-      "category": "console",
-      "categoryFa": "کنسول و انحصاری‌ها",
-      "titleFa": "ویژگی: Jingle All The Wii - یادآوری سالی که سانتا غیرممکن را بیرون کشید",
-      "titleEn": "Feature: Jingle All The Wii - Remembering The Year Santa Pulled Off The Impossible",
-      "isPersianSource": false,
-      "summaryFa": "معجزه کریسمس همه ما آن ویدیوی کودک هیجان زده را در صبح کریسمس دیده ایم که هدیه ای را باز می کند و فریاد می زند: \"این یک نینتندو 64 است!!!\" برای کریسمس 2007، من رویاهای مشابهی را داشتم. Nintendo Wii یک اسباب‌بازی داغ جدید در این بلوک بود، و من چیزی جز این نمی‌خواستم که به اوج‌های فریاد برخاسته از لیست Nice List بپردازم. تنها مسئله این بود که پس از یک سال راه اندازی سپر، همه کودکان دیگر در جهان همین کار را می کردند، و همانطور که مادر و بابای بیچاره من می توانند تأیید کنند، کریسمس پدر در مدیریت تقاضا با مشکل مواجه بود. این گزارش در حوزهٔ کنسول‌ها و عناوین انحصاری توسط رسانهٔ معتبر Nintendo Life منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: کنسول و انحصاری‌ها (کنسول‌ها و عناوین انحصاری)",
-        "منبع اصلی انتشار: Nintendo Life"
-      ],
-      "image": "https://images.nintendolife.com/371fc8bfb6c13/large.jpg",
-      "sourceId": "nintendolife",
-      "sourceName": "Nintendo Life",
-      "sourceHomepage": "https://www.nintendolife.com/",
-      "url": "https://www.nintendolife.com/features/jingle-all-the-wii-remembering-the-year-santa-pulled-off-the-impossible",
-      "publishedAt": "2026-12-25T13:00:00+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "gaming-feature-pure-xbox-game-of-the-year-2026-th-0def73c4",
-      "channel": "gaming",
-      "category": "console",
-      "categoryFa": "کنسول و انحصاری‌ها",
-      "titleFa": "ویژگی: بازی خالص ایکس باکس سال 2026: 10 بازی برتر بر اساس رای شما",
-      "titleEn": "Feature: Pure Xbox Game Of The Year 2026: The Top 10 Based On Your Votes",
-      "isPersianSource": false,
-      "summaryFa": "نظر شما در مورد بهترین نسخه های 12 ماه گذشته. در اینجا می رویم، زمان رسمی برای خلاصه بازی سال 2026 Pure Xbox است! در اواخر هفته گذشته، از انجمن Pure Xbox خواستیم که به نسخه‌های Xbox مورد علاقه‌تان در دوازده ماه گذشته رأی دهند، و شما تنها در چند روز با ۲۵۰۰ رأی پاسخ دادید. مقاله کامل را در purexbox.com بخوانید. این گزارش در حوزهٔ کنسول‌ها و عناوین انحصاری توسط رسانهٔ معتبر Pure Xbox منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: کنسول و انحصاری‌ها (کنسول‌ها و عناوین انحصاری)",
-        "منبع اصلی انتشار: Pure Xbox"
-      ],
-      "image": "https://images.purexbox.com/bb7c1973abf7e/large.jpg",
-      "sourceId": "purexbox",
-      "sourceName": "Pure Xbox",
-      "sourceHomepage": "https://www.purexbox.com/",
-      "url": "https://www.purexbox.com/features/pure-xbox-game-of-the-year-2026-the-top-10-based-on-your-votes",
-      "publishedAt": "2026-12-25T13:00:00+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "gaming-sea-of-stars-sunset-edition-3771cdb6",
-      "channel": "gaming",
-      "category": "releases",
-      "categoryFa": "معرفی و تریلر",
-      "titleFa": "بازی Sea of Stars: Sunset Edition در اپیک گیمز استور رایگان شد",
-      "titleEn": "",
-      "isPersianSource": true,
-      "summaryFa": "یکی از تحسین‌شده‌ترین بازی‌های نقش‌آفرینی چند سال اخیر. این گزارش در حوزهٔ معرفی و تریلر بازی‌ها توسط رسانهٔ معتبر ویجیاتو منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: معرفی و تریلر (معرفی و تریلر بازی‌ها)",
-        "منبع اصلی انتشار: ویجیاتو"
-      ],
-      "image": "https://vigiato.net/wp-content/uploads/2026/11/Sea-of-Stars.webp",
-      "sourceId": "vigiato",
-      "sourceName": "ویجیاتو",
-      "sourceHomepage": "https://vigiato.net/",
-      "url": "https://vigiato.net/r/sea-of-stars-sunset-edition-epic-games-free",
-      "publishedAt": "2026-12-25T12:44:14+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "gaming-star-trek-picard-showrunner-officially-adm-3221eca1",
-      "channel": "gaming",
-      "category": "releases",
-      "categoryFa": "معرفی و تریلر",
-      "titleFa": "Star Trek: Picard Showrunner رسما اعتراف کرد که Star Trek: Legacy ممکن است پنجره خود را از دست داده باشد",
-      "titleEn": "Star Trek: Picard Showrunner Officially Admits Star Trek: Legacy May Have Missed Its Window",
-      "isPersianSource": false,
-      "summaryFa": "چشم انداز Star Trek قرار است در سال 2027 به شدت تغییر کند. سال آینده شاهد پایان یافتن دو سریال اخیر خواهیم بود که در حال حاضر پخش می شود و HBO قرار است با یک سریال جدید مسئولیت را بر عهده بگیرد. همچنین اولین سالی است که الکس کورتزمن از این فرنچایز پشتیبانی نخواهد کرد. مرگ پاتریک استوارت، بازیگر افسانه‌ای که با بازی ژان لوک پیکارد در فیلم‌های Star Trek: The Next Generation و Star Trek: Picard شناخته می‌شود، این تغییرات را ترکیب می‌کند. این گزارش در حوزهٔ معرفی و تریلر بازی‌ها توسط رسانهٔ معتبر Polygon منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: معرفی و تریلر (معرفی و تریلر بازی‌ها)",
-        "منبع اصلی انتشار: Polygon"
-      ],
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/22836091/picard_season_2_evil_picard.jpg",
-      "sourceId": "polygon",
-      "sourceName": "Polygon",
-      "sourceHomepage": "https://www.polygon.com/",
-      "url": "https://www.polygon.com/star-trek-picard-terry-matalas-interview-patrcick-stewart-legacy-hbo/",
-      "publishedAt": "2026-12-25T12:30:17+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "gaming-s-box-25e019fb",
-      "channel": "gaming",
-      "category": "pc",
-      "categoryFa": "PC و استیم",
-      "titleFa": "آغاز دوران جدید s&box پس از حذف شخصیت‌های جنجالی",
-      "titleEn": "",
-      "isPersianSource": true,
-      "summaryFa": "بازی s&box هنگام عرضه با مشکلات متعددی روبه‌رو بود، اما شاید هیچ‌کدام به‌اندازه شخصیت‌های سوسیسی‌شکل این بازی (Sausage People) در ذهن بازیکنان باقی نماند. وجود بازی‌های بی‌کیفیت تولیدشده با هوش مصنوعی در فروشگاه، تجربه سندباکس نسبتاً خالی از محتوا و مشکلات عملکردی، همگی در کنار این شخصیت‌ها قرار گرفتند و آن‌ها را به نمادی از تمام مشکلات بازی تبدیل کردند. شرکت Facepunch و گری نیومن طی ماه‌های گذشته تلاش زیادی برای رسیدگی به انتقادهای بازیکنان انجام داده‌اند. این اقدامات شامل انتشار رندرر Borealis، مقابله با بازی‌های تولیدشده توسط هوش مصنوعی و بهبود تجربه سندباکس از طریق پشتیبانی از قابلیت Game Mount بوده است. این گزارش در حوزهٔ بازی‌های PC و استیم توسط رسانهٔ معتبر بازی‌سنتر منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: PC و استیم (بازی‌های PC و استیم)",
-        "منبع اصلی انتشار: بازی‌سنتر"
-      ],
-      "image": "https://www.bazicenter.com/wp-content/uploads/2026/12/s-box-guy-in-homemade-car-1024x576.jpg",
-      "sourceId": "bazicenter",
-      "sourceName": "بازی‌سنتر",
-      "sourceHomepage": "https://www.bazicenter.com/",
-      "url": "https://www.bazicenter.com/news/game-news/garry-newman-doesnt-mourn-sboxs-sausage-people-because-their-identity-was-this-game-is-sht/",
-      "publishedAt": "2026-12-25T12:23:40+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "gaming-tordam-2c98b755",
-      "channel": "gaming",
-      "category": "releases",
-      "categoryFa": "معرفی و تریلر",
-      "titleFa": "معرفی Tordam؛ شوتر بدون نیاز به نصب ساخته شده با هوش مصنوعی در ۳ ساعت",
-      "titleEn": "",
-      "isPersianSource": true,
-      "summaryFa": "یک تیم توسعه با بهره‌گیری از هوش مصنوعی موفق شد یک بازی شوتر ۳ به ۳ قابل بازی را در ۳ ساعت بسازد. این گزارش در حوزهٔ معرفی و تریلر بازی‌ها توسط رسانهٔ معتبر زومجی منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: معرفی و تریلر (معرفی و تریلر بازی‌ها)",
-        "منبع اصلی انتشار: زومجی"
-      ],
-      "image": "https://api2.zoomg.ir/media/tordam-ai-shooter-gameplay-6b2e4ce8694c9e35e89b5b81?w=1920&q=75",
-      "sourceId": "zoomg",
-      "sourceName": "زومجی",
-      "sourceHomepage": "https://www.zoomg.ir/",
-      "url": "https://www.zoomg.ir/game-news/421562-ai-built-shooter-three-hours/",
-      "publishedAt": "2026-12-25T12:23:00+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "gaming-visionquest-death-note-4944b225",
-      "channel": "gaming",
-      "category": "industry",
-      "categoryFa": "استودیوها و صنعت",
-      "titleFa": "سازنده سریال VisionQuest به دنبال ساخت اقتباسی جدید از Death Note است",
-      "titleEn": "",
-      "isPersianSource": true,
-      "summaryFa": "این مطلب اولین بار در سایت گیمفا گیمفا: اخبار، نقد و بررسی بازی، سینما، فیلم و سریال در لینک سازنده سریال VisionQuest به دنبال ساخت اقتباسی جدید از Death Note است نوشته شده است. تری ماتالاس، نویسنده و کارگردان سریال VisionQuest، به ساخت اقتباسی لایو اکشن از Death Note علاقه نشان داده و معتقد است این اثر به روایتی دقیق‌تر و ریتمی متناسب با فضای داستان نیاز دارد. اقتباس‌های لایو اکشن از انیمه‌ها و مانگاها سابقه چندان درخشانی ندارند. به‌جز سریال One Piece محصول نتفلیکس، فیلم خیال‌انگیز Speed Racer […] The post سازنده سریال VisionQuest به دنبال ساخت اقتباسی جدید از Death Note است first appeared on گیمفا: اخبار، نقد. این گزارش در حوزهٔ صنعت گیم و استودیوها توسط رسانهٔ معتبر گیمفا منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: استودیوها و صنعت (صنعت گیم و استودیوها)",
-        "منبع اصلی انتشار: گیمفا"
-      ],
-      "image": "https://gamefa.com/wp-content/uploads/2026/12/terry-matalas-death-note-2-1.jpg",
-      "sourceId": "gamefa",
-      "sourceName": "گیمفا",
-      "sourceHomepage": "https://gamefa.com/",
-      "url": "https://gamefa.com/1649519/terry-matalas-death-note-tv-adaptation/",
-      "publishedAt": "2026-12-25T12:18:26+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "gaming-13-best-video-game-remakes-and-remasters-o-c8ad50ae",
-      "channel": "gaming",
-      "category": "releases",
-      "categoryFa": "معرفی و تریلر",
-      "titleFa": "13 بهترین بازسازی و ریمستر بازی های ویدیویی در سال 2026",
-      "titleEn": "13 Best Video Game Remakes and Remasters of 2026",
-      "isPersianSource": false,
-      "summaryFa": "هر سال سهم خود را از بازسازی و بازسازی بازی های ویدیویی عالی دارد. فقط به سال 2025 نگاه کنید، که شامل Metal Gear Solid Delta: Snake Eater، Dragon Quest 1+2 HD-2D Remake، و Super Mario Galaxy 1+2 در میان مجموعه ای از بازسازی ها، ریمسترها و بازنشرهای عالی بود. این گزارش در حوزهٔ معرفی و تریلر بازی‌ها توسط رسانهٔ معتبر Polygon منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: معرفی و تریلر (معرفی و تریلر بازی‌ها)",
-        "منبع اصلی انتشار: Polygon"
-      ],
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/07/assassins-creed-black-flag-resynced-review.jpg",
-      "sourceId": "polygon",
-      "sourceName": "Polygon",
-      "sourceHomepage": "https://www.polygon.com/",
-      "url": "https://www.polygon.com/best-video-game-remakes-remasters-2026/",
-      "publishedAt": "2026-12-25T12:00:17+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "gaming-pc-gamer-hardware-awards-the-best-gaming-l-c21e2d92",
-      "channel": "gaming",
-      "category": "pc",
-      "categoryFa": "PC و استیم",
-      "titleFa": "جوایز سخت افزار PC Gamer: بهترین لپ تاپ گیمینگ سال 2026… Razer Blade 16 است.",
-      "titleEn": "PC Gamer Hardware Awards: The best gaming laptop of 2026 is… the Razer Blade 16",
-      "isPersianSource": false,
-      "summaryFa": "بهترین لپ تاپ گیمینگ 2026 Razer Blade 16 (2026) نسخه 2026 Razer Blade 16 یک پلتفرم CPU جدید را به منصه ظهور می رساند و پس از مدت کوتاهی با تراشه های Ryzen موبایل AMD، به اینتل بازگشته است. اما همچنان یک لپ تاپ با ظاهر خیره کننده، با عملکرد عالی، و صفحه نمایش کاملاً درخشان است. شاسی کوچک ممکن است تمام قطعات بازی RTX 5090 را محدود کند، اما آن را در حالت متعادل نگه دارید و هیچ دستگاهی وجود ندارد که بتواند در عملکرد بازی بی‌صدا رقابت کند. مشخصات کلیدی: Intel Core Ultra 9 386H | RTX 5090 | 32 گیگابایت LPDDR5x-9600 | SSD 2 ترابایتی | OLED 16 اینچی بررسی کامل ما را بعد از سال 2025 عالی برای جدید بخوانید. این گزارش در حوزهٔ بازی‌های PC و استیم توسط رسانهٔ معتبر PC Gamer منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: PC و استیم (بازی‌های PC و استیم)",
-        "منبع اصلی انتشار: PC Gamer"
-      ],
-      "image": "https://cdn.mos.cms.futurecdn.net/6vmtptbUDX3dUWZGDcb2da-1920-80.png",
-      "sourceId": "pc-gamer",
-      "sourceName": "PC Gamer",
-      "sourceHomepage": "https://www.pcgamer.com/",
-      "url": "https://www.pcgamer.com/hardware/gaming-laptops/pc-gamer-hardware-awards-the-best-gaming-laptop-of-2026-is-the-razer-blade-16/",
-      "publishedAt": "2026-12-25T12:00:00+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "gaming-feature-we-wish-you-a-very-merry-christmas-56476df0",
-      "channel": "gaming",
-      "category": "console",
-      "categoryFa": "کنسول و انحصاری‌ها",
-      "titleFa": "ویژگی: کریسمس بسیار مبارکی را برای شما آرزو می کنیم",
-      "titleEn": "Feature: We Wish You a Very Merry Christmas",
-      "isPersianSource": false,
-      "summaryFa": "تعارف فصل برای شما. کریسمس مبارک! چه آن را جشن بگیرید یا نه، امیدوارم امروز شما را با روحیه خوب بیابم – ترجیحاً با دهانی پر از کلم بروکسل. مقاله کامل را در pushsquare.com بخوانید. این گزارش در حوزهٔ کنسول‌ها و عناوین انحصاری توسط رسانهٔ معتبر Push Square منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: کنسول و انحصاری‌ها (کنسول‌ها و عناوین انحصاری)",
-        "منبع اصلی انتشار: Push Square"
-      ],
-      "image": "https://images.pushsquare.com/8550be8e7ec1d/large.jpg",
-      "sourceId": "pushsquare",
-      "sourceName": "Push Square",
-      "sourceHomepage": "https://www.pushsquare.com/",
-      "url": "https://www.pushsquare.com/features/we-wish-you-a-very-merry-christmas1",
-      "publishedAt": "2026-12-25T12:00:00+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "gaming-how-to-run-skill-challenges-in-dungeons-dr-ed481a01",
-      "channel": "gaming",
-      "category": "releases",
-      "categoryFa": "معرفی و تریلر",
-      "titleFa": "نحوه اجرای Skill Challenges در Dungeons & Dragons 5.5e",
-      "titleEn": "How to run Skill Challenges in Dungeons & Dragons 5.5e",
-      "isPersianSource": false,
-      "summaryFa": "چالش‌های مهارت در Dungeons & Dragons Fifth Edition، چه 5e باشد و چه قوانین 5.5e اصلاح‌شده در سال 2024، هنوز در هیچ سطح رسمی چیزی نیست. اما این برخوردهای ساختاریافته این فرصت را برای Dungeon Masters فراهم می کند تا مجموعه ای گسترده از چالش ها را ارائه کند که بازیکنان می توانند به عنوان یک مونتاژ طولانی یا سکانس منفرد، به اندازه هر نبردی هیجان انگیز یا استراتژیک تجربه کنند. اگر می‌خواهید بدانید که چگونه یک چالش مهارتی را در هر یک از نسخه‌های D&D Fifth Edition اجرا کنید، در اینجا مجموعه‌ای از قوانین خانگی از یک استاد Dungeon با تجربه است که به شما امکان می‌دهد آنها را با گروه بازیکنان خود در یکی از. این گزارش در حوزهٔ معرفی و تریلر بازی‌ها توسط رسانهٔ معتبر GamesRadar+ منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: معرفی و تریلر (معرفی و تریلر بازی‌ها)",
-        "منبع اصلی انتشار: GamesRadar+"
-      ],
-      "image": "https://cdn.mos.cms.futurecdn.net/bFMpNGiqnpXww3ZwU3FJ2S-1920-80.jpg",
-      "sourceId": "gamesradar",
-      "sourceName": "GamesRadar+",
-      "sourceHomepage": "https://www.gamesradar.com/",
-      "url": "https://www.gamesradar.com/tabletop-gaming/how-to-run-skill-challenges-in-dungeons-and-dragons-5-5e/",
-      "publishedAt": "2026-12-25T12:00:00+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "gaming-can-you-make-mandy-naked-in-gta-6-romance-bfebe507",
-      "channel": "gaming",
-      "category": "console",
-      "categoryFa": "کنسول و انحصاری‌ها",
-      "titleFa": "آیا می توانید مندی را در GTA 6 برهنه کنید؟ جزئیات عاشقانه و رابطه",
-      "titleEn": "Can You Make Mandy Naked in GTA 6? Romance & Relationship Details",
-      "isPersianSource": false,
-      "summaryFa": "اگر افکار شما در مسیر بدی سرگردان شده است و سؤالات برهنه خاصی در مورد مندی در GTA 6 دارید، ما پاسخ آن ها را داریم. نوشته آیا می توانی مندی را در GTA 6 برهنه کنی؟ جزئیات عاشقانه و رابطه اولین بار در Insider Gaming ظاهر شد. این گزارش در حوزهٔ کنسول‌ها و عناوین انحصاری توسط رسانهٔ معتبر Insider Gaming منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: کنسول و انحصاری‌ها (کنسول‌ها و عناوین انحصاری)",
-        "منبع اصلی انتشار: Insider Gaming"
-      ],
-      "image": "https://insider-gaming.com/wp-content/uploads/2026/12/Can-You-Make-Mandy-Naked-in-GTA-6_-Relationship-Romance-Details.jpg",
-      "sourceId": "insider-gaming",
-      "sourceName": "Insider Gaming",
-      "sourceHomepage": "https://insider-gaming.com/",
-      "url": "https://insider-gaming.com/mandy-naked-gta-6/",
-      "publishedAt": "2026-12-25T12:00:00+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "gaming-until-dawn-2-73aff43f",
-      "channel": "gaming",
-      "category": "console",
-      "categoryFa": "کنسول و انحصاری‌ها",
-      "titleFa": "جزییات داستان بازی Until Dawn 2؛ از مثلثی عشقی تا هیولای ترسناک",
-      "titleEn": "",
-      "isPersianSource": true,
-      "summaryFa": "بازیگران و کارگردان خلاق Until Dawn 2 از مثلث عشقی پرتنش میان شخصیت‌ها، چالش‌های موشن‌کپچر و معرفی شرور جدیدی با داستانی دلخراش پرده برداشتند. این گزارش در حوزهٔ کنسول‌ها و عناوین انحصاری توسط رسانهٔ معتبر زومجی منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: کنسول و انحصاری‌ها (کنسول‌ها و عناوین انحصاری)",
-        "منبع اصلی انتشار: زومجی"
-      ],
-      "image": "https://api2.zoomg.ir/media/until-dawn-2-concept-art-6b2a2a432d012f46b4b60984?w=1920&q=75",
-      "sourceId": "zoomg",
-      "sourceName": "زومجی",
-      "sourceHomepage": "https://www.zoomg.ir/",
-      "url": "https://www.zoomg.ir/game-articles/421485-until-dawn-2-cast-love-triangle-new-villain/",
-      "publishedAt": "2026-12-25T11:42:00+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "gaming-resident-evil-91601d95",
-      "channel": "gaming",
-      "category": "console",
-      "categoryFa": "کنسول و انحصاری‌ها",
-      "titleFa": "کپکام معتقد بود طرفداران Resident Evil دیگر نمی‌خواهند لیان را در حال ترسیدن ببینند",
-      "titleEn": "",
-      "isPersianSource": true,
-      "summaryFa": "این مطلب اولین بار در سایت گیمفا گیمفا: اخبار، نقد و بررسی بازی، سینما، فیلم و سریال در لینک کپکام معتقد بود طرفداران Resident Evil دیگر نمی‌خواهند لیان را در حال ترسیدن ببینند نوشته شده است. ماساتو کومازاوا، تهیه‌کننده بازی Resident Evil Requiem، فاش کرد که تجربه و توانایی‌های لیان اس. کندی به یکی از چالش‌های اصلی سازندگان در طراحی بخش‌های ترسناک تبدیل شده بود. کپکام باور داشت نمایش ترس این شخصیت با انتظارات طرفداران مجموعه هم‌خوانی ندارد. این گزارش در حوزهٔ کنسول‌ها و عناوین انحصاری توسط رسانهٔ معتبر گیمفا منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: کنسول و انحصاری‌ها (کنسول‌ها و عناوین انحصاری)",
-        "منبع اصلی انتشار: گیمفا"
-      ],
-      "image": "https://gamefa.com/wp-content/uploads/2026/06/resident-evil-requiem-1.webp",
-      "sourceId": "gamefa",
-      "sourceName": "گیمفا",
-      "sourceHomepage": "https://gamefa.com/",
-      "url": "https://gamefa.com/1649517/capcom-explains-leon-fearless-characterization-in-requiem/",
-      "publishedAt": "2026-12-25T11:28:18+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "gaming-hbo-680812d1",
-      "channel": "gaming",
-      "category": "industry",
-      "categoryFa": "استودیوها و صنعت",
-      "titleFa": "از ریچارد هریس تا جان لیسگو؛ دامبلدور جدید HBO را بیشتر بشناسید",
-      "titleEn": "",
-      "isPersianSource": true,
-      "summaryFa": "این مطلب اولین بار در سایت گیمفا گیمفا: اخبار، نقد و بررسی بازی، سینما، فیلم و سریال در لینک از ریچارد هریس تا جان لیسگو؛ دامبلدور جدید HBO را بیشتر بشناسید نوشته شده است. سریال Harry Potter شبکه HBO با گروهی از بازیگران جدید به دنیای جادوگری بازمی‌گردد و این بار جان لیسگو وظیفه ایفای نقش یکی از مهم‌ترین شخصیت‌های آن، یعنی آلبوس دامبلدور، را بر عهده دارد. پس از موفقیت فیلم‌های سینمایی Harry Potter که بر اساس رمان‌های جی. کی. رولینگ ساخته شدند، شبکه HBO تصمیم گرفت اقتباسی […] The post از ریچارد هریس تا جان لیسگو؛ دامبلدور جدید HBO را بیشتر بشناسید first appeared on گیمفا: اخبار، نقد و بررسی بازی، سینما، فیلم و سریال. این گزارش در حوزهٔ صنعت گیم و استودیوها توسط رسانهٔ معتبر گیمفا منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: استودیوها و صنعت (صنعت گیم و استودیوها)",
-        "منبع اصلی انتشار: گیمفا"
-      ],
-      "image": "https://gamefa.com/wp-content/uploads/2026/12/dumbledore-harry-potter.webp",
-      "sourceId": "gamefa",
-      "sourceName": "گیمفا",
-      "sourceHomepage": "https://gamefa.com/",
-      "url": "https://gamefa.com/1649503/john-lithgow-dumbledore-harry-potter/",
-      "publishedAt": "2026-12-25T11:24:03+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "gaming-gaming-4f9fbf9d",
-      "channel": "gaming",
-      "category": "console",
-      "categoryFa": "کنسول و انحصاری‌ها",
-      "titleFa": "یک گیمر خلاق ایکس باکس سری اس را تبدیل به کنسول دستی کرد",
-      "titleEn": "",
-      "isPersianSource": true,
-      "summaryFa": "یک گیمر خلاق توانست با تغییر برد ایکس باکس سری اس، دستگاهی دستی و پرتابل برای اجرای بازی‌های نسل نهم خلق کند. این گزارش در حوزهٔ کنسول‌ها و عناوین انحصاری توسط رسانهٔ معتبر زومجی منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: کنسول و انحصاری‌ها (کنسول‌ها و عناوین انحصاری)",
-        "منبع اصلی انتشار: زومجی"
-      ],
-      "image": "https://api2.zoomg.ir/media/xbox-series-s-handheld-console-6b2e3f96694c9e35e89b5b7a?w=1920&q=75",
-      "sourceId": "zoomg",
-      "sourceName": "زومجی",
-      "sourceHomepage": "https://www.zoomg.ir/",
-      "url": "https://www.zoomg.ir/game-news/421561-custom-portable-xbox-series-p/",
-      "publishedAt": "2026-12-25T11:03:00+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "gaming-10-avengers-doomsday-characters-who-alread-d8bd0639",
-      "channel": "gaming",
-      "category": "releases",
-      "categoryFa": "معرفی و تریلر",
-      "titleFa": "10 شخصیت «انتقام‌جویان: روز قیامت» که از قبل کارت‌های جادویی عالی دارند",
-      "titleEn": "10 'Avengers: Doomsday' Characters Who Already Have Perfect Magic Cards",
-      "isPersianSource": false,
-      "summaryFa": "با فیلم Avengers: Doomsday در سینماها، بزرگ‌ترین نام‌های مارول دوباره در کانون همه بحث‌های فرهنگ پاپ قرار گرفتند. بین رتبه‌بندی افرادی که فیلم را دزدیده‌اند و تئوری‌های جدید جدول زمانی، در پی تفرقه‌انگیزترین حرکت MCU تا کنون، چیزهای زیادی برای کالبدشکافی وجود دارد. اگر می‌خواهید برای هفتمین بار از تماشای مجدد صحنه‌های پس از پخش فیلم فاصله بگیرید، چرا برخی از قهرمانان و شروران محبوب روز قیامت را از طریق همتایان Magic: The Gathering خود در معرض آزمایش قرار ندهید؟. این گزارش در حوزهٔ معرفی و تریلر بازی‌ها توسط رسانهٔ معتبر Polygon منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: معرفی و تریلر (معرفی و تریلر بازی‌ها)",
-        "منبع اصلی انتشار: Polygon"
-      ],
-      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/doctor-doom-king-of-latveria-art-marvel-super-heroes-commander-880-ac011c2d-d4d9-4f17-a1fb-7e30d25ca249-art.jpg",
-      "sourceId": "polygon",
-      "sourceName": "Polygon",
-      "sourceHomepage": "https://www.polygon.com/",
-      "url": "https://www.polygon.com/mtg-avengers-doomsday-best-magic-the-gathering-cards/",
-      "publishedAt": "2026-12-25T11:00:17+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "gaming-mailbox-key-card-clamour-christmas-oomph-k-7653edff",
-      "channel": "gaming",
-      "category": "console",
-      "categoryFa": "کنسول و انحصاری‌ها",
-      "titleFa": "صندوق پست: صدای کارت کلید، کریسمس Oomph & Knuckles (Chaotix) - Nintendo Life Letters، Holiday Edition",
-      "titleEn": "Mailbox: Key Card Clamour, Christmas Oomph & Knuckles (Chaotix) - Nintendo Life Letters, Holiday Edition",
-      "isPersianSource": false,
-      "summaryFa": "شماره 43 - دسامبر 2026. هو هو هو، خوش آمدید، یکی و همه! همه اینجا در نینتندو لایف امیدوارند که روز فوق‌العاده‌ای داشته باشید و تعطیلات را با دوستان، خانواده و بازی‌های ویدیویی عالی سپری کنید. مقاله کامل را در nintendolife.com بخوانید. این گزارش در حوزهٔ کنسول‌ها و عناوین انحصاری توسط رسانهٔ معتبر Nintendo Life منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: کنسول و انحصاری‌ها (کنسول‌ها و عناوین انحصاری)",
-        "منبع اصلی انتشار: Nintendo Life"
-      ],
-      "image": "https://images.nintendolife.com/51971274f0395/large.jpg",
-      "sourceId": "nintendolife",
-      "sourceName": "Nintendo Life",
-      "sourceHomepage": "https://www.nintendolife.com/",
-      "url": "https://www.nintendolife.com/news/2026/12/mailbox-key-card-clamour-christmas-oomph-and-knuckles-chaotix-nintendo-life-letters-holiday-edition",
-      "publishedAt": "2026-12-25T11:00:00+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "gaming-gaming-bf889650",
-      "channel": "gaming",
-      "category": "pc",
-      "categoryFa": "PC و استیم",
-      "titleFa": "فورتزا هورایزن ۶ پردرآمدترین بازی جدید سال ۲۰۲۶ روی استیم شد",
-      "titleEn": "",
-      "isPersianSource": true,
-      "summaryFa": "نام کال آو دیوتی در بین پنج بازی برتر امسال استیم دیده نمی‌شود. این گزارش در حوزهٔ بازی‌های PC و استیم توسط رسانهٔ معتبر ویجیاتو منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: PC و استیم (بازی‌های PC و استیم)",
-        "منبع اصلی انتشار: ویجیاتو"
-      ],
-      "image": "https://vigiato.net/wp-content/uploads/2026/05/Forza-Horizon-6_2026_01-22-26_015-scaled-1-1.jpg",
-      "sourceId": "vigiato",
-      "sourceName": "ویجیاتو",
-      "sourceHomepage": "https://vigiato.net/",
-      "url": "https://vigiato.net/r/forza-horizon-6-highest-grossing-steam-game-2026",
-      "publishedAt": "2026-12-25T10:45:31+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "gaming-christmas-pc-deals-score-an-easy-pc-upgrad-19f0b8c4",
-      "channel": "gaming",
-      "category": "pc",
-      "categoryFa": "PC و استیم",
-      "titleFa": "تخفیف‌های کریسمس رایانه شخصی: با ویندوز 11 پرو با 14 دلار یک ارتقای آسان رایانه شخصی کسب کنید",
-      "titleEn": "Christmas PC Deals: Score an Easy PC Upgrade with Windows 11 Pro for $14",
-      "isPersianSource": false,
-      "summaryFa": "افشای کامل: این مقاله ای است که توسط VipKeysfan نوشته شده است. فروش تعطیلات VipKeysfan.com ویندوز 11 پرو را فقط با 14.09 دلار و مایکروسافت آفیس 2024 استاندارد را با قیمت 24.14 دلار ارائه می دهد، هر دو به عنوان … به خواندن تخفیف های کریسمس رایانه شخصی: امتیاز ارتقای آسان رایانه شخصی با Windows 11 Pro به قیمت 14 دلار → پست تخفیف های رایانه شخصی کریسمس: امتیاز ارتقاء رایانه آسان با Windows 14G اولین بار در DSOam ظاهر شد. این گزارش در حوزهٔ بازی‌های PC و استیم توسط رسانهٔ معتبر DSOGaming منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: PC و استیم (بازی‌های PC و استیم)",
-        "منبع اصلی انتشار: DSOGaming"
-      ],
-      "image": "",
-      "sourceId": "dsogaming",
-      "sourceName": "DSOGaming",
-      "sourceHomepage": "https://www.dsogaming.com/",
-      "url": "https://www.dsogaming.com/articles/christmas-pc-deals-score-an-easy-pc-upgrade-with-windows-11-pro-for-14/",
-      "publishedAt": "2026-12-25T10:28:10+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "gaming-dark-souls-3-path-tracing-mod-is-available-1a73eff8",
-      "channel": "gaming",
-      "category": "pc",
-      "categoryFa": "PC و استیم",
-      "titleFa": "Dark Souls 3 Path Tracing Mod برای دانلود در دسترس است",
-      "titleEn": "Dark Souls 3 Path Tracing Mod Is Available for Download",
-      "isPersianSource": false,
-      "summaryFa": "Modder ‘Ganaboy’ به تازگی بازی Path Tracing Mod خود را برای Dark Souls 3 منتشر کرده است. به منظور جشن گرفتن این انتشار، موددر تریلر جدیدی را نیز به اشتراک گذاشته است که در زیر می توانید مشاهده کنید. با پرداختن به جزئیات بیشتر، DS3LightingEngine جایگزینی برای Dark Souls 3 با Path Tracing است. این با پشتیبانی از DLSS/FSR، حجمی ارائه می‌شود… به خواندن Dark Souls 3 Path Tracing Mod برای دانلود در دسترس است → پست Dark Souls 3 Path Tracing Mod برای دانلود در دسترس است اولین بار در DSOGaming ظاهر شد. این گزارش در حوزهٔ بازی‌های PC و استیم توسط رسانهٔ معتبر DSOGaming منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: PC و استیم (بازی‌های PC و استیم)",
-        "منبع اصلی انتشار: DSOGaming"
-      ],
-      "image": "",
-      "sourceId": "dsogaming",
-      "sourceName": "DSOGaming",
-      "sourceHomepage": "https://www.dsogaming.com/",
-      "url": "https://www.dsogaming.com/mods/dark-souls-3-path-tracing-mod-is-available-for-download/",
-      "publishedAt": "2026-12-25T10:21:52+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "gaming-the-first-rps-christmas-cracker-2026-0b88fe43",
-      "channel": "gaming",
-      "category": "pc",
-      "categoryFa": "PC و استیم",
-      "titleFa": "اولین کرکر کریسمس RPS 2026",
-      "titleEn": "The first RPS Christmas Cracker 2026",
-      "isPersianSource": false,
-      "summaryFa": "در این گرگ و میش عجیب در تعطیلات جشن و سفر ستاره بعدی، خانه درختی RPS با عجله توطئه می کند. در حالی که ساکنان وحشت زده آن گامبیت های منفجره خود را به هم می ریزند: کراکرهای کریسمس، لحاف ها خراشیده می شوند و کاغذ پوست می ریزند. آخرین فرصت ناامیدکننده امسال برای خنده دار بودن. وقت آن است که از شوخی دوست داشتنی خود لذت ببرید! ادامه مطلب. این گزارش در حوزهٔ بازی‌های PC و استیم توسط رسانهٔ معتبر Rock Paper Shotgun منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: PC و استیم (بازی‌های PC و استیم)",
-        "منبع اصلی انتشار: Rock Paper Shotgun"
-      ],
-      "image": "https://assetsio.gnwcdn.com/2026-Advent-Calendar-header.jpg?width=690&quality=85&format=jpg&auto=webp",
-      "sourceId": "rock-paper-shotgun",
-      "sourceName": "Rock Paper Shotgun",
-      "sourceHomepage": "https://www.rockpapershotgun.com/",
-      "url": "https://www.rockpapershotgun.com/the-first-rps-christmas-cracker-2026",
-      "publishedAt": "2026-12-25T10:00:00+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "gaming-league-of-legends-new-dawn-five-updates-i-4a3e2385",
-      "channel": "gaming",
-      "category": "pc",
-      "categoryFa": "PC و استیم",
-      "titleFa": "League of Legends New Dawn: Five Updates I'm Hopes",
-      "titleEn": "League of Legends New Dawn: Five Updates I’m Hoping For",
-      "isPersianSource": false,
-      "summaryFa": "در سال 2027 استودیوی Riot Games League New Dawn را منتشر خواهد کرد که بزرگترین بروزرسانی لیگ افسانه ها در بیش از 10 سال گذشته است. این چیزی است که امیدوارم آن را به ارمغان بیاورد. پست League of Legends New Dawn: Five Updates I’m Hoping For اولین بار در Insider Gaming ظاهر شد. این گزارش در حوزهٔ بازی‌های PC و استیم توسط رسانهٔ معتبر Insider Gaming منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: PC و استیم (بازی‌های PC و استیم)",
-        "منبع اصلی انتشار: Insider Gaming"
-      ],
-      "image": "https://insider-gaming.com/wp-content/uploads/2026/12/HXHqVMQXwAABeZ3-scaled.jpeg",
-      "sourceId": "insider-gaming",
-      "sourceName": "Insider Gaming",
-      "sourceHomepage": "https://insider-gaming.com/",
-      "url": "https://insider-gaming.com/league-of-legends-new-dawn-five-hopes/",
-      "publishedAt": "2026-12-25T10:00:00+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "gaming-the-real-estate-divide-that-inspired-gta-v-476348ce",
-      "channel": "gaming",
-      "category": "releases",
-      "categoryFa": "معرفی و تریلر",
-      "titleFa": "تقسیم املاک و مستغلات که الهام بخش GTA VI: از ساحل میامی تا فقیرترین شهرهای فلوریدا",
-      "titleEn": "The Real Estate Divide That Inspired GTA VI: From Miami Beach to Florida’s Poorest Towns",
-      "isPersianSource": false,
-      "summaryFa": "تقسیم املاک و مستغلات که الهام بخش GTA VI شد: از ساحل میامی تا فقیرترین شهرهای فلوریدا Realtor.com. این گزارش در حوزهٔ معرفی و تریلر بازی‌ها توسط رسانهٔ معتبر Rockstar Games منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: معرفی و تریلر (معرفی و تریلر بازی‌ها)",
-        "منبع اصلی انتشار: Rockstar Games"
-      ],
-      "image": "",
-      "sourceId": "rockstar-games",
-      "sourceName": "Rockstar Games",
-      "sourceHomepage": "https://www.rockstargames.com/newswire",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQ0dVZm52VGMyalBSQXlJQ19vMkNHWFhaR1hYQkQxaHV5TXJmeDRKVndERGx3M3BhcHpMTEgyUFVzaTV1NDc5ZzZxYXl2aVJlNVFnbXQ1WTc2UGpYYVZBT2h0OVA0dF9fakRGMWFQcm5MWTNZbkhrYkNfMmhRWk95M1ZIWnJwOUo1Ny13?oc=5",
-      "publishedAt": "2026-12-25T10:00:00+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "gaming-kingdom-hearts-3-0f47975e",
-      "channel": "gaming",
-      "category": "pc",
-      "categoryFa": "PC و استیم",
-      "titleFa": "جای خالی سفیروث در Kingdom Hearts 3 سرانجام پر شد",
-      "titleEn": "",
-      "isPersianSource": true,
-      "summaryFa": "یکی از مادسازان بسیار خلاق و توانمند بازی Kingdom Hearts 3 با انتشار ماد جدیدی، یکی از بزرگ‌ترین کمبودهای این نسخه را برطرف کرده است. این ماد که توجه بسیاری از طرفداران را به خود جلب کرده، امکان مبارزه با شخصیت محبوب سفیروث (Sephiroth) را به بازی اضافه می‌کند. همان‌طور که بارها به آن اشاره شده، جامعه طرفداران Kingdom Hearts از مادسازان بسیار خلاق و متعهدی برخوردار است که همواره با ساخت آثار جدید، سطح انتظارات را بالاتر می‌برند. در این میان، Kingdom Hearts 3 بهترین نمونه از این موضوع محسوب می‌شود؛ چراکه صدها ماد ساخته‌شده توسط طرفداران برای این بازی منتشر شده‌اند که هرکدام به شکلی تجربه آن را گسترش می‌دهند. این گزارش در حوزهٔ بازی‌های PC و استیم توسط رسانهٔ معتبر بازی‌سنتر منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: PC و استیم (بازی‌های PC و استیم)",
-        "منبع اصلی انتشار: بازی‌سنتر"
-      ],
-      "image": "https://www.bazicenter.com/wp-content/uploads/2026/12/kingdomhearts3sephirothfightmod.jpg",
-      "sourceId": "bazicenter",
-      "sourceName": "بازی‌سنتر",
-      "sourceHomepage": "https://www.bazicenter.com/",
-      "url": "https://www.bazicenter.com/news/game-news/kingdom-hearts-3-finally-has-a-sephiroth-boss-fight-thanks-to-fans/",
-      "publishedAt": "2026-12-25T09:05:55+00:00",
       "alsoReportedBy": [],
       "featured": false
     }
