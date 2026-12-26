@@ -1,6 +1,6 @@
 window.__VALHALLA_AVAMOVIE__ = {
   "source": "https://avamovie.shop/",
-  "updatedAt": "2026-12-26T05:44:15.595294+00:00",
+  "updatedAt": "2026-12-26T12:52:58.832323+00:00",
   "total": 8,
   "slides": [
     {
@@ -56,6 +56,19 @@ window.__VALHALLA_AVAMOVIE__ = {
       "link": "https://avamovie.shop/ray-gunn-2026/"
     },
     {
+      "title": "The Cat in the Hat",
+      "year": "",
+      "imdb": "6.3",
+      "genres": [
+        "انیمیشن",
+        "کمدی",
+        "ماجراجویی"
+      ],
+      "image": "https://avamovie.shop/wp-content/uploads/2026/12/1f29e4dc9de7e6b8752f7606de865f4d-1024x576.jpg",
+      "fallback": "assets/avamovie/slide-drama.jpg",
+      "link": "https://avamovie.shop/the-cat-in-the-hat-2026/"
+    },
+    {
       "title": "Runner",
       "year": "",
       "imdb": "6.2",
@@ -65,7 +78,7 @@ window.__VALHALLA_AVAMOVIE__ = {
         "هیجان انگیز"
       ],
       "image": "https://avamovie.shop/wp-content/uploads/2026/12/71FfOJaPZV3TKemtgm8A38DMUJf-1024x576.webp",
-      "fallback": "assets/avamovie/slide-drama.jpg",
+      "fallback": "assets/avamovie/slide-thriller.jpg",
       "link": "https://avamovie.shop/runner-2026/"
     },
     {
@@ -78,7 +91,7 @@ window.__VALHALLA_AVAMOVIE__ = {
         "درام"
       ],
       "image": "https://avamovie.shop/wp-content/uploads/2026/11/12.12.12.AvaMovie-1024x575.jpg",
-      "fallback": "assets/avamovie/slide-thriller.jpg",
+      "fallback": "assets/avamovie/slide-action.jpg",
       "link": "https://avamovie.shop/series/12-12-12/"
     },
     {
@@ -91,21 +104,8 @@ window.__VALHALLA_AVAMOVIE__ = {
         "رازآلود"
       ],
       "image": "https://avamovie.shop/wp-content/uploads/2026/10/Nocturne.AvaMovie-1024x576.jpg",
-      "fallback": "assets/avamovie/slide-action.jpg",
-      "link": "https://avamovie.shop/series/nocturne/"
-    },
-    {
-      "title": "The Further Mis-Adventures of Cliff Booth",
-      "year": "",
-      "imdb": "7.5",
-      "genres": [
-        "اکشن",
-        "جنایی",
-        "کمدی"
-      ],
-      "image": "https://avamovie.shop/wp-content/uploads/2026/12/ce39a57613935d7f24eb56f2c7b5c4e3-1024x576.jpg",
       "fallback": "assets/avamovie/slide-scifi.jpg",
-      "link": "https://avamovie.shop/the-further-mis-adventures-of-cliff-booth-2026/"
+      "link": "https://avamovie.shop/series/nocturne/"
     }
   ]
 };
