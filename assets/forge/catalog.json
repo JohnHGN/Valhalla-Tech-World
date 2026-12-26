@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-26T00:18:39.574990+00:00",
-  "usdToToman": 291020,
+  "updatedAt": "2026-12-26T06:17:09.621369+00:00",
+  "usdToToman": 291010,
   "totalItems": 197,
   "liveAverageItems": 120,
   "fxEstimateItems": 77,
@@ -10,18 +10,13 @@
       "id": "cpu_7600x",
       "query": "Ryzen 5 7600X",
       "usdPrice": 199,
-      "price": 44.1,
-      "minPrice": 41.0,
-      "maxPrice": 56.9,
-      "sampleCount": 25,
+      "price": 46.0,
+      "minPrice": 46.0,
+      "maxPrice": 46.0,
+      "sampleCount": 1,
       "sourceMode": "live_avg",
       "storesPreview": [
-        "پی سی مانستر",
-        "پورومیکس",
-        "آی تی اس کالا",
-        "آپانا آی تی",
-        "پارس گستر استور",
-        "لپ مال"
+        "تکتا تکنولوژی"
       ]
     },
     "cpu_14600k": {
@@ -35,29 +30,24 @@
       "sourceMode": "live_avg",
       "storesPreview": [
         "رهاورد تک",
-        "لامرد سیستم",
         "لند تکنولوژی",
         "پی سی ماد",
         "توس آراکس",
-        "آپانا آی تی"
+        "آپانا آی تی",
+        "گلکسی پیکسل"
       ]
     },
     "cpu_7800x3d": {
       "id": "cpu_7800x3d",
       "query": "Ryzen 7 7800X3D",
       "usdPrice": 419,
-      "price": 80.0,
-      "minPrice": 77.0,
-      "maxPrice": 96.8,
-      "sampleCount": 35,
+      "price": 79.0,
+      "minPrice": 79.0,
+      "maxPrice": 79.0,
+      "sampleCount": 1,
       "sourceMode": "live_avg",
       "storesPreview": [
-        "پی سی مانستر",
-        "کامپیوتر کوثر",
-        "توس آراکس",
-        "ماهسوتک",
-        "گسترش سیستم ایران",
-        "آی تی اس کالا"
+        "فناوری ومینو"
       ]
     },
     "cpu_9800x3d": {
@@ -127,7 +117,7 @@
         "آیرا شاپ",
         "ماهسوتک",
         "فیض کامپیوتر",
-        "فناوری ومینو",
+        "معدن کامپیوتر",
         "باب دل",
         "لپ مال"
       ]
@@ -316,9 +306,9 @@
       "id": "gpu_5090_rog",
       "query": "RTX 5090",
       "usdPrice": 2499,
-      "price": 1418.2,
-      "minPrice": 1333.1,
-      "maxPrice": 1531.7,
+      "price": 1418.1,
+      "minPrice": 1333.0,
+      "maxPrice": 1531.5,
       "sampleCount": 0,
       "sourceMode": "fx_est",
       "storesPreview": []
@@ -381,12 +371,12 @@
       "sampleCount": 36,
       "sourceMode": "live_avg",
       "storesPreview": [
+        "ویونا آی تی",
         "گلکسی پیکسل",
         "سامانه پرداز",
         "کامپیوتر پارسیان",
         "ماهسوتک",
-        "سحر رایانه",
-        "ویونا آی تی"
+        "سحر رایانه"
       ]
     },
     "ssd_2tb": {
@@ -569,21 +559,21 @@
       "sourceMode": "live_avg",
       "storesPreview": [
         "میلاد نور",
-        "آیرا شاپ",
         "گلکسی پیکسل",
         "فناوری ومینو",
+        "آیرا شاپ",
         "گیک ها",
-        "حراج کامپیوتر"
+        "لاجی لند"
       ]
     },
     "case_hyperion": {
       "id": "case_hyperion",
       "query": "ROG Hyperion GR701",
       "usdPrice": 429,
-      "price": 115.1,
+      "price": 114.9,
       "minPrice": 110.0,
       "maxPrice": 122.5,
-      "sampleCount": 16,
+      "sampleCount": 15,
       "sourceMode": "live_avg",
       "storesPreview": [
         "توس آراکس",
@@ -749,9 +739,9 @@
       "id": "mon_msi_oled",
       "query": "MSI MPG 321URX",
       "usdPrice": 949,
-      "price": 342.5,
+      "price": 342.4,
       "minPrice": 321.9,
-      "maxPrice": 369.9,
+      "maxPrice": 369.8,
       "sampleCount": 0,
       "sourceMode": "fx_est",
       "storesPreview": []
@@ -1596,9 +1586,9 @@
       "id": "gpu_5090_msi",
       "query": "MSI RTX 5090 SUPRIM",
       "usdPrice": 3790,
-      "price": 1367.7,
-      "minPrice": 1285.6,
-      "maxPrice": 1477.1,
+      "price": 1367.6,
+      "minPrice": 1285.5,
+      "maxPrice": 1477.0,
       "sampleCount": 0,
       "sourceMode": "fx_est",
       "storesPreview": []
@@ -2303,9 +2293,9 @@
       "id": "mon_giga_fo32u2",
       "query": "AORUS FO32U2P",
       "usdPrice": 1169,
-      "price": 421.9,
-      "minPrice": 396.6,
-      "maxPrice": 455.7,
+      "price": 421.8,
+      "minPrice": 396.5,
+      "maxPrice": 455.5,
       "sampleCount": 0,
       "sourceMode": "fx_est",
       "storesPreview": []
