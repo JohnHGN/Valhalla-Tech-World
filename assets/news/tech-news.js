@@ -3,7 +3,7 @@ window.__VALHALLA_TECH_NEWS__ = {
   "titleFa": "تازه‌های تکنولوژی",
   "titleEn": "Valhalla Tech News",
   "subtitleFa": "پوشش زنده و گلچین‌شدهٔ اخبار هوش مصنوعی، سخت‌افزار، موبایل و امنیت سایبری از معتبرترین رسانه‌های ایرانی و جهانی",
-  "updatedAt": "2026-12-25T23:46:53.418174+00:00",
+  "updatedAt": "2026-12-26T05:12:35.699218+00:00",
   "maxAgeDays": 10,
   "categories": [
     {
@@ -28,10 +28,10 @@ window.__VALHALLA_TECH_NEWS__ = {
     }
   ],
   "stats": {
-    "totalFetched": 445,
-    "duplicatesRemoved": 25,
+    "totalFetched": 424,
+    "duplicatesRemoved": 24,
     "published": 75,
-    "archiveTotal": 367,
+    "archiveTotal": 374,
     "sourcesOk": 20,
     "sourcesTotal": 21
   },
@@ -42,10 +42,10 @@ window.__VALHALLA_TECH_NEWS__ = {
       "homepage": "https://www.zoomit.ir/",
       "status": "ok",
       "feedUsed": "https://www.zoomit.ir/feed/",
-      "count": 27,
-      "latencyMs": 854,
+      "count": 26,
+      "latencyMs": 758,
       "noteFa": "مرجع فارسی اخبار فناوری، موبایل، سخت‌افزار و هوش مصنوعی",
-      "publishedCount": 9
+      "publishedCount": 10
     },
     {
       "id": "digiato",
@@ -54,21 +54,20 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://digiato.com/feed",
       "count": 10,
-      "latencyMs": 607,
+      "latencyMs": 666,
       "noteFa": "رسانهٔ فارسی علم، فناوری، هوش مصنوعی و اکوسیستم دیجیتال",
-      "publishedCount": 8
+      "publishedCount": 7
     },
     {
       "id": "sakhtafzarmag",
       "name": "سخت‌افزار مگ",
       "homepage": "https://www.sakhtafzarmag.com/",
-      "status": "error",
+      "status": "ok",
       "feedUsed": "https://www.sakhtafzarmag.com/feed/",
-      "count": 0,
-      "latencyMs": 1383,
-      "error": "HTTP Error 502: Bad Gateway | curl: Command '['curl', '-fsSL', '--compressed', '--connect-timeout', '5', '--max-time', '16', '-A', 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) ",
+      "count": 15,
+      "latencyMs": 2095,
       "noteFa": "رسانهٔ تخصصی فارسی سخت‌افزار، پردازنده، کارت گرافیک و PC",
-      "publishedCount": 1
+      "publishedCount": 0
     },
     {
       "id": "gadgetnews",
@@ -77,7 +76,7 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://gadgetnews.net/category/technology/feed/",
       "count": 1,
-      "latencyMs": 2669,
+      "latencyMs": 2831,
       "noteFa": "پوشش فارسی اخبار گجت‌ها، موبایل و فناوری‌های روز",
       "publishedCount": 0
     },
@@ -88,7 +87,7 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://peivast.com/feed/",
       "count": 10,
-      "latencyMs": 2615,
+      "latencyMs": 2740,
       "noteFa": "رسانهٔ تحلیلی حوزهٔ فناوری اطلاعات، اینترنت و امنیت شبکه",
       "publishedCount": 0
     },
@@ -99,7 +98,7 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://www.theverge.com/rss/index.xml",
       "count": 10,
-      "latencyMs": 44,
+      "latencyMs": 94,
       "noteFa": "اخبار فناوری، گجت، هوش مصنوعی و محصولات جدید",
       "publishedCount": 1
     },
@@ -110,7 +109,7 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://techcrunch.com/feed/",
       "count": 20,
-      "latencyMs": 80,
+      "latencyMs": 54,
       "noteFa": "استارتاپ‌ها، هوش مصنوعی و شرکت‌های فناوری",
       "publishedCount": 2
     },
@@ -121,9 +120,9 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://videocardz.com/rss-feed",
       "count": 30,
-      "latencyMs": 357,
+      "latencyMs": 489,
       "noteFa": "اخبار تخصصی کارت گرافیک انویدیا، AMD، اینتل و قطعات PC",
-      "publishedCount": 6
+      "publishedCount": 5
     },
     {
       "id": "wccftech",
@@ -132,9 +131,9 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://wccftech.com/feed/",
       "count": 20,
-      "latencyMs": 91,
+      "latencyMs": 97,
       "noteFa": "تحلیل و اخبار سریع سخت‌افزار، نیمه‌هادی‌ها و پردازنده‌ها",
-      "publishedCount": 7
+      "publishedCount": 8
     },
     {
       "id": "toms-hardware",
@@ -143,9 +142,9 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://www.tomshardware.com/feeds/all",
       "count": 35,
-      "latencyMs": 224,
+      "latencyMs": 178,
       "noteFa": "سخت‌افزار، پردازنده، کارت گرافیک و قطعات PC",
-      "publishedCount": 8
+      "publishedCount": 7
     },
     {
       "id": "ars-technica",
@@ -154,7 +153,7 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://feeds.arstechnica.com/arstechnica/index",
       "count": 20,
-      "latencyMs": 128,
+      "latencyMs": 127,
       "noteFa": "تحلیل تخصصی سخت‌افزار و نرم‌افزار",
       "publishedCount": 0
     },
@@ -165,9 +164,9 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://9to5mac.com/feed/",
       "count": 35,
-      "latencyMs": 63,
+      "latencyMs": 62,
       "noteFa": "اخبار فوری محصولات اپل، آیفون، مک‌بوک و iOS",
-      "publishedCount": 2
+      "publishedCount": 3
     },
     {
       "id": "9to5google",
@@ -176,7 +175,7 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://9to5google.com/feed/",
       "count": 35,
-      "latencyMs": 66,
+      "latencyMs": 34,
       "noteFa": "اخبار گوگل، اندروید، پیکسل و هوش مصنوعی جمینای",
       "publishedCount": 3
     },
@@ -187,9 +186,9 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://feeds.macrumors.com/MacRumors-All",
       "count": 20,
-      "latencyMs": 63,
+      "latencyMs": 120,
       "noteFa": "شایعات و اخبار رسمی سخت‌افزار و سیستم‌عامل‌های اپل",
-      "publishedCount": 2
+      "publishedCount": 3
     },
     {
       "id": "bleepingcomputer",
@@ -198,7 +197,7 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://www.bleepingcomputer.com/feed/",
       "count": 15,
-      "latencyMs": 85,
+      "latencyMs": 101,
       "noteFa": "مرجع امنیت سایبری، باج‌افزارها و آپدیت‌های امنیتی",
       "publishedCount": 1
     },
@@ -209,9 +208,9 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://www.wired.com/feed/rss",
       "count": 35,
-      "latencyMs": 64,
+      "latencyMs": 94,
       "noteFa": "فناوری‌های نوظهور، امنیت و علم",
-      "publishedCount": 1
+      "publishedCount": 0
     },
     {
       "id": "engadget",
@@ -220,7 +219,7 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://www.engadget.com/rss.xml",
       "count": 20,
-      "latencyMs": 40,
+      "latencyMs": 92,
       "noteFa": "گجت‌ها، لپ‌تاپ، موبایل و تکنولوژی مصرفی",
       "publishedCount": 4
     },
@@ -231,20 +230,21 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://www.cnet.com/rss/news/",
       "count": 25,
-      "latencyMs": 36,
+      "latencyMs": 68,
       "noteFa": "محصولات دیجیتال، تکنولوژی و بررسی تجهیزات",
-      "publishedCount": 3
+      "publishedCount": 4
     },
     {
       "id": "techradar",
       "name": "TechRadar",
       "homepage": "https://www.techradar.com/",
-      "status": "ok",
+      "status": "error",
       "feedUsed": "https://www.techradar.com/feeds/all",
-      "count": 35,
-      "latencyMs": 256,
+      "count": 0,
+      "latencyMs": 105,
+      "error": "XML parse failed (https://www.techradar.com/feeds/all): unclosed CDATA section: line 1503, column 3902",
       "noteFa": "کامپیوتر، لپ‌تاپ، موبایل و فناوری‌های جدید",
-      "publishedCount": 11
+      "publishedCount": 10
     },
     {
       "id": "mit-tech-review",
@@ -253,7 +253,7 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://www.technologyreview.com/feed/",
       "count": 10,
-      "latencyMs": 112,
+      "latencyMs": 59,
       "noteFa": "هوش مصنوعی، فناوری‌های آینده و تحقیقات علمی",
       "publishedCount": 0
     },
@@ -264,12 +264,188 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://www.phoronix.com/rss.php",
       "count": 32,
-      "latencyMs": 112,
+      "latencyMs": 102,
       "noteFa": "لینوکس، کرنل، درایورهای گرافیکی و بنچمارک‌های متن‌باز",
-      "publishedCount": 6
+      "publishedCount": 7
     }
   ],
   "articles": [
+    {
+      "id": "tech-tech-aded2d8e",
+      "channel": "tech",
+      "category": "gadgets",
+      "categoryFa": "گجت و موبایل",
+      "titleFa": "وزن کم، سرعت زیاد و قیمت رقابتی؛ ماوس گیمینگ جدید لنوو معرفی شد",
+      "titleEn": "",
+      "isPersianSource": true,
+      "summaryFa": "لنوو با رونمایی از ماوس گیمینگ Legion Y5 Pro مجهز به حسگر ۴۲۰۰۰ دی‌پی‌آی، محصولی سبک و دقیق به بازار چین عرضه کرد. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر زومیت منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
+        "منبع اصلی انتشار: زومیت"
+      ],
+      "image": "https://api2.zoomit.ir/media/lenovo-legion-y5-pro-gaming-mouse-6b2e0c598459ffbfb3b1aea1?w=1920&q=75",
+      "sourceId": "zoomit",
+      "sourceName": "زومیت",
+      "sourceHomepage": "https://www.zoomit.ir/",
+      "url": "https://www.zoomit.ir/accessories/473770-lenovo-legion-y5-pro-mouse-launch/",
+      "publishedAt": "2026-12-26T04:15:00+00:00",
+      "alsoReportedBy": [],
+      "featured": true
+    },
+    {
+      "id": "tech-tech-8530b211",
+      "channel": "tech",
+      "category": "gadgets",
+      "categoryFa": "گجت و موبایل",
+      "titleFa": "قیمت گوشی امروز ۵ دی؛ آیفون ۱۷ پرو مکس به بالای ۶۰۰ میلیون تومان رسید",
+      "titleEn": "",
+      "isPersianSource": true,
+      "summaryFa": "گوشی‌های پرچمدار در بازار روند افزایش قیمت خود را حفظ کرده‌اند و با مبالغی سرسام‌آور معامله می‌شوند. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر زومیت منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
+        "منبع اصلی انتشار: زومیت"
+      ],
+      "image": "https://api2.zoomit.ir/media/iphone-17-pro-max-zoomit-photos32-68e2dd025e7ae55a120eb57e?w=1920&q=75",
+      "sourceId": "zoomit",
+      "sourceName": "زومیت",
+      "sourceHomepage": "https://www.zoomit.ir/",
+      "url": "https://www.zoomit.ir/mobile/473765-mobile-phone-price-1405-10-04/",
+      "publishedAt": "2026-12-26T03:50:57+00:00",
+      "alsoReportedBy": [],
+      "featured": true
+    },
+    {
+      "id": "tech-today-s-nyt-mini-crossword-answers-for-sat-d1454e43",
+      "channel": "tech",
+      "category": "gadgets",
+      "categoryFa": "گجت و موبایل",
+      "titleFa": "پاسخ های جدول کلمات متقاطع کوتاه امروز NYT برای شنبه، 26 دسامبر",
+      "titleEn": "Today’s NYT Mini Crossword Answers for Saturday, Dec. 26",
+      "isPersianSource": false,
+      "summaryFa": "امروز به یک پاسخ کوتاه جدول کلمات متقاطع NYT نیاز دارید؟ ما همه پاسخ ها را برای جدول کلمات متقاطع در روز شنبه، 26 دسامبر دریافت کرده ایم. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر CNET منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
+        "منبع اصلی انتشار: CNET"
+      ],
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/50d61b9b-1c76-4678-9a92-f6eca531f4a8.jpg",
+      "sourceId": "cnet",
+      "sourceName": "CNET",
+      "sourceHomepage": "https://www.cnet.com/",
+      "url": "https://www.cnet.com/tech/gaming/todays-nyt-mini-crossword-answers-december-26-2026/",
+      "publishedAt": "2026-12-26T03:36:48+00:00",
+      "alsoReportedBy": [],
+      "featured": true
+    },
+    {
+      "id": "tech-don-t-want-that-apple-gift-you-have-until-6f6a60fb",
+      "channel": "tech",
+      "category": "gadgets",
+      "categoryFa": "گجت و موبایل",
+      "titleFa": "آن هدیه اپل را نمی‌خواهید؟ تا 8 ژانویه فرصت دارید آن را برگردانید",
+      "titleEn": "Don't Want That Apple Gift? You Have Until January 8 to Return It",
+      "isPersianSource": false,
+      "summaryFa": "اگر یک محصول اپل به شما هدیه داده شده است که نیازی به آن ندارید، می توانید آن را برای کارت هدیه پس بگیرید بدون اینکه از هدیه دهنده بخواهید آن را پس دهد. اپل یک صفحه اختصاصی استرداد هدیه در ایالات متحده دارد که در آن می توانید یک شماره سریال یا یک شماره سفارش و UPC را از جعبه وارد کنید تا برای اکثر محصولات خریداری شده از طریق فروشگاه آنلاین اپل بازگردانده شود. هنگامی که اطلاعات خود را وارد کردید، اپل یک برچسب حمل و نقل پیش پرداخت را برای چاپ به شما می دهد. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر MacRumors منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
+        "منبع اصلی انتشار: MacRumors"
+      ],
+      "image": "https://images.macrumors.com/article-new/2026/11/product-red-homepod-mini-2.jpg",
+      "sourceId": "macrumors",
+      "sourceName": "MacRumors",
+      "sourceHomepage": "https://www.macrumors.com/",
+      "url": "https://www.macrumors.com/2026/12/25/apple-gift-return-january-8/",
+      "publishedAt": "2026-12-26T03:22:10+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-what-the-app-store-reveals-about-how-peopl-ae679248",
+      "channel": "tech",
+      "category": "software",
+      "categoryFa": "نرم‌افزار و امنیت",
+      "titleFa": "آنچه اپ استور در مورد نحوه گذراندن روز کریسمس توسط مردم فاش می کند",
+      "titleEn": "What the App Store reveals about how people spent Christmas Day",
+      "isPersianSource": false,
+      "summaryFa": "یکی از چیزهای جالب تر در مورد نمودارهای فروشگاه App iPhone در روز کریسمس این است که چقدر می توانید در مورد آنچه مردم برای کریسمس دریافت کرده اند یاد بگیرید. بسیاری از لوازم الکترونیکی مصرفی این روزها فقط برای شروع نیاز به دانلود یک برنامه دارند. امسال، اپ استور همچنین نشان می دهد که چگونه خانواده ها پس از باز کردن هدایا با هم وقت می گذرانند. بیشتر…. این گزارش در حوزهٔ نرم‌افزار و امنیت توسط رسانهٔ معتبر 9to5Mac منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: نرم‌افزار و امنیت (نرم‌افزار و امنیت)",
+        "منبع اصلی انتشار: 9to5Mac"
+      ],
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/06/app-store-app-icon-ios-27.jpg?quality=82&strip=all&w=1600",
+      "sourceId": "9to5mac",
+      "sourceName": "9to5Mac",
+      "sourceHomepage": "https://9to5mac.com/",
+      "url": "https://9to5mac.com/2026/12/25/christmas-day-app-store-charts-2026/",
+      "publishedAt": "2026-12-26T03:14:29+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-jensen-huang-and-the-dark-side-of-the-foun-55db88c8",
+      "channel": "tech",
+      "category": "ai",
+      "categoryFa": "هوش مصنوعی",
+      "titleFa": "جنسن هوانگ و سمت تاریک اسطوره بنیانگذار",
+      "titleEn": "Jensen Huang and the dark side of the founder myth",
+      "isPersianSource": false,
+      "summaryFa": "بازگرداندن جنسن هوانگ به سمت مدیریت انویدیا به قدری ایده بدی بود که از اینکه کسی از آن دفاع می‌کند خوشحال شدم و هیئت مدیره واقعاً این کار را انجام داد. اما خود هوانگ این را می خواست - پست او در مورد تمایل به بازگشت نشان دهنده پشیمانی او از استعفا بود و او در اولین روز بازگشتش با استقبال قهرمانانه در میان کارمندان روبرو شد. سپس، چند روز بعد، همه ما شاهد حفر چاله عمیق تری برای خود در شهادتش در کنگره بودیم. در این مرحله، من معتقدم که ما با مردی روبرو هستیم که چنان در توهم فرو رفته است که کاملاً از واقعیت جدا شده است. این گزارش در حوزهٔ هوش مصنوعی توسط رسانهٔ معتبر The Verge منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: هوش مصنوعی (هوش مصنوعی)",
+        "منبع اصلی انتشار: The Verge"
+      ],
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/JENSEN.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "sourceId": "the-verge",
+      "sourceName": "The Verge",
+      "sourceHomepage": "https://www.theverge.com/",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+      "publishedAt": "2026-12-26T02:00:37+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-linux-7-5-hears-a-lot-of-sound-driver-acti-296f2fe0",
+      "channel": "tech",
+      "category": "ai",
+      "categoryFa": "هوش مصنوعی",
+      "titleFa": "لینوکس 7.5 بسیاری از فعالیت های درایور صدا را از AI/LLM می شنود",
+      "titleEn": "Linux 7.5 Hears A Lot Of Sound Driver Activity From AI/LLMs",
+      "isPersianSource": false,
+      "summaryFa": "تغییرات زیرسیستم صدای لینوکس این هفته برای هسته نسخه 7.5 در حال انجام ادغام شد. همانند نسخه‌های اخیر هسته، زیرسیستم صدا همچنان شاهد تغییر کدهای زیادی در نتیجه فعالیت AI/LLM در سال ۲۰۲۶ است. این گزارش در حوزهٔ هوش مصنوعی توسط رسانهٔ معتبر Phoronix منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: هوش مصنوعی (هوش مصنوعی)",
+        "منبع اصلی انتشار: Phoronix"
+      ],
+      "image": "",
+      "sourceId": "phoronix",
+      "sourceName": "Phoronix",
+      "sourceHomepage": "https://www.phoronix.com/",
+      "url": "https://www.phoronix.com/news/Linux-7.5-Sound",
+      "publishedAt": "2026-12-26T01:38:36+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-grand-theft-auto-vi-s-unofficial-pc-port-v-99efff53",
+      "channel": "tech",
+      "category": "hardware",
+      "categoryFa": "سخت‌افزار و تراشه",
+      "titleFa": "پورت VIPT غیررسمی PC Grand Theft Auto VI با بازسازی اشعه مسیریابی می‌کند، نورپردازی را در شهر از قبل خیره‌کننده Vice City بهبود می‌بخشد (اما عملکرد 40 درصد کاهش می‌یابد)",
+      "titleEn": "Grand Theft Auto VI’s Unofficial PC Port VIPT Gets Path Tracing with Ray Reconstruction, Improving Lighting in the Already Stunning Vice City (But Dropping 40% Performance)",
+      "isPersianSource": false,
+      "summaryFa": "VIPT، انشعابی از پورت غیررسمی رایانه شخصی VODKA Grand Theft Auto VI، ردیابی مسیر را به جدیدترین شاهکار جهان باز Rockstar اضافه کرده است که پیشرفت‌های بصری قابل توجهی را در برخی عکس‌ها نشان می‌دهد، اگرچه برخی دیگر تفاوت چندانی با هم ندارند. Modder noasden از ReSTIR، راهنمای مسیر، حافظه پنهان نور و بازسازی اشعه DLSS NVIDIA برای ردیابی جلوه‌های زیر استفاده کرد: چراغ‌های خودرو، دود، مو، ابرها، مه، و فاصله دور همچنان موارد پیش‌فرض هستند. با این حال، به نظر می‌رسد فعال کردن ردیابی مسیر در VIPT از نورهای شطرنجی/پخت صاف و رنگی به سمت روشنایی جهانی چند پرش فیزیکی زمین‌دار تغییر می‌کند. این گزارش در حوزهٔ سخت‌افزار توسط رسانهٔ معتبر Wccftech منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: سخت‌افزار و تراشه (سخت‌افزار)",
+        "منبع اصلی انتشار: Wccftech"
+      ],
+      "image": "https://cdn.wccftech.com/wp-content/uploads/2026/12/HaZ0hkaXgAAVaye-1456x819.jpg",
+      "sourceId": "wccftech",
+      "sourceName": "Wccftech",
+      "sourceHomepage": "https://wccftech.com/",
+      "url": "https://wccftech.com/grand-theft-auto-vi-vipt-unofficial-pc-port-path-tracing/",
+      "publishedAt": "2026-12-26T00:30:00+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
     {
       "id": "tech-a-look-back-at-the-european-unicorns-of-20-9511fc15",
       "channel": "tech",
@@ -290,7 +466,7 @@ window.__VALHALLA_TECH_NEWS__ = {
       "url": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
       "publishedAt": "2026-12-25T23:45:00+00:00",
       "alsoReportedBy": [],
-      "featured": true
+      "featured": false
     },
     {
       "id": "tech-i-paid-full-price-for-this-shark-fan-and-i-0bd00cf4",
@@ -312,7 +488,7 @@ window.__VALHALLA_TECH_NEWS__ = {
       "url": "https://www.techradar.com/home/air-quality/i-paid-full-price-for-this-shark-fan-and-its-so-good-that-im-not-even-mad-you-can-get-it-for-48-percent-off-right-now",
       "publishedAt": "2026-12-25T23:28:38+00:00",
       "alsoReportedBy": [],
-      "featured": true
+      "featured": false
     },
     {
       "id": "tech-2026-was-the-year-ai-pace-quitting-became-c29ce0ef",
@@ -334,7 +510,7 @@ window.__VALHALLA_TECH_NEWS__ = {
       "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
       "publishedAt": "2026-12-25T23:25:29+00:00",
       "alsoReportedBy": [],
-      "featured": true
+      "featured": false
     },
     {
       "id": "tech-tech-5aab5ea9",
@@ -1417,28 +1593,6 @@ window.__VALHALLA_TECH_NEWS__ = {
       "featured": false
     },
     {
-      "id": "tech-jensen-huang-and-the-dark-side-of-the-foun-55db88c8",
-      "channel": "tech",
-      "category": "ai",
-      "categoryFa": "هوش مصنوعی",
-      "titleFa": "جنسن هوانگ و سمت تاریک اسطوره بنیانگذار",
-      "titleEn": "Jensen Huang and the dark side of the founder myth",
-      "isPersianSource": false,
-      "summaryFa": "بازگرداندن جنسن هوانگ به سمت مدیریت انویدیا به قدری ایده بدی بود که از اینکه کسی از آن دفاع می‌کند خوشحال شدم و هیئت مدیره واقعاً این کار را انجام داد. اما خود هوانگ این را می خواست - پست او در مورد تمایل به بازگشت نشان دهنده پشیمانی او از استعفا بود و او در اولین روز بازگشتش با استقبال قهرمانانه در میان کارمندان روبرو شد. سپس، چند روز بعد، همه ما شاهد حفر چاله عمیق تری برای خود در شهادتش در کنگره بودیم. در این مرحله، من معتقدم که ما با مردی روبرو هستیم که چنان در توهم فرو رفته است که کاملاً از واقعیت جدا شده است. این گزارش در حوزهٔ هوش مصنوعی توسط رسانهٔ معتبر The Verge منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: هوش مصنوعی (هوش مصنوعی)",
-        "منبع اصلی انتشار: The Verge"
-      ],
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/JENSEN.jpg?quality=90&strip=all&crop=0,0,100,100",
-      "sourceId": "the-verge",
-      "sourceName": "The Verge",
-      "sourceHomepage": "https://www.theverge.com/",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
-      "publishedAt": "2026-12-25T13:19:01+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
       "id": "tech-several-amd-ryzen-generations-receive-free-7b94c8f8",
       "channel": "tech",
       "category": "hardware",
@@ -1767,160 +1921,6 @@ window.__VALHALLA_TECH_NEWS__ = {
       "sourceHomepage": "https://digiato.com/",
       "url": "https://digiato.com/computers-hardware/how-nvidias-ai-chips-are-being-smuggled-into-china",
       "publishedAt": "2026-12-25T12:16:45+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-tech-b1dfb43c",
-      "channel": "tech",
-      "category": "gadgets",
-      "categoryFa": "گجت و موبایل",
-      "titleFa": "لپ‌تاپ ۱۷ اینچی ال‌جی گرم پرو ۲۰۲۷ با شارژدهی ۲۶.۵ ساعته معرفی شد",
-      "titleEn": "",
-      "isPersianSource": true,
-      "summaryFa": "ال‌جی لپ‌تاپ گرم پرو ۱۷ اینچی ۲۰۲۷ را با پردازنده ۱۶ هسته‌ای اینتل، نمایشگر ۱۴۴ هرتزی و قیمت ۲۶۹۹ دلار معرفی کرد. The post لپ‌تاپ ۱۷ اینچی ال‌جی گرم پرو ۲۰۲۷ با شارژدهی ۲۶.۵ ساعته معرفی شد appeared first on دیجیاتو. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر دیجیاتو منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
-        "منبع اصلی انتشار: دیجیاتو"
-      ],
-      "image": "https://static.digiato.com/digiato/2026/12/Contract-Agreement-in-a-Modern-Office.jpg",
-      "sourceId": "digiato",
-      "sourceName": "دیجیاتو",
-      "sourceHomepage": "https://digiato.com/",
-      "url": "https://digiato.com/laptop/lg-unveils-2027-gram-pro-17-inch-laptop",
-      "publishedAt": "2026-12-25T12:00:29+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-4-tips-to-get-the-most-out-of-your-new-ole-3806abbf",
-      "channel": "tech",
-      "category": "gadgets",
-      "categoryFa": "گجت و موبایل",
-      "titleFa": "4 نکته برای استفاده حداکثری از مک بوک پرو جدید با صفحه لمسی OLED",
-      "titleEn": "4 Tips to Get the Most Out of Your New OLED Touchscreen MacBook Pro",
-      "isPersianSource": false,
-      "summaryFa": "اولین لپ‌تاپ صفحه لمسی اپل را می‌توان طوری سفارشی کرد که همانطور که می‌خواهید کار کند. حتی می توانید درخشش لوگوی اپل را روی درب مک بوک پرو تغییر دهید. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر Wired منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
-        "منبع اصلی انتشار: Wired"
-      ],
-      "image": "https://media.wired.com/photos/6b21c8a015c134591680d428/master/pass/02-display.jpg",
-      "sourceId": "wired",
-      "sourceName": "Wired",
-      "sourceHomepage": "https://www.wired.com/",
-      "url": "https://www.wired.com/story/4-tips-to-get-the-most-out-of-your-new-oled-touchscreen-macbook-pro/",
-      "publishedAt": "2026-12-25T12:00:00+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-i-asked-display-experts-what-s-next-for-ol-0096bd63",
-      "channel": "tech",
-      "category": "gadgets",
-      "categoryFa": "گجت و موبایل",
-      "titleFa": "از کارشناسان صفحه نمایش پرسیدم که در آینده تلویزیون‌های OLED چه خواهد شد - در اینجا تغییراتی وجود دارد که باید مراقب آنها باشید",
-      "titleEn": "I asked display experts what's next for OLED TVs — here are the changes to watch out for",
-      "isPersianSource": false,
-      "summaryFa": "صفحه‌نمایش‌های OLED امروزی روشن‌تر، توانمندتر و پیچیده‌تر هستند، به گونه‌ای که آنها را به استانداردی برای کیفیت تصویر برتر، تقریباً در همه موقعیت‌ها تبدیل کرده است. این به این دلیل است که سازندگان مشغول توسعه مواد جدید و معماری پانل برای غلبه بر محدودیت‌های قبلی در مورد روشنایی هستند. اما اگر نمایشگرهای OLED امروزی در حال حاضر بسیار خوب به نظر می رسند، واقعاً چقدر می توانند بهتر شوند؟ و آیا محدودیت‌هایی برای آنچه این فناوری می‌تواند به دست آورد وجود دارد، یا برخی از پیشرفت‌های بزرگ در گوشه و کنار هستند؟. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر TechRadar منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
-        "منبع اصلی انتشار: TechRadar"
-      ],
-      "image": "https://cdn.mos.cms.futurecdn.net/R9pPCg26vMqxUX4VE2QSj5-1920-80.jpg",
-      "sourceId": "techradar",
-      "sourceName": "TechRadar",
-      "sourceHomepage": "https://www.techradar.com/",
-      "url": "https://www.techradar.com/televisions/i-asked-display-experts-whats-next-for-oled-tvs",
-      "publishedAt": "2026-12-25T12:00:00+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-seven-year-old-radeon-vii-still-had-remove-51e42f5f",
-      "channel": "tech",
-      "category": "hardware",
-      "categoryFa": "سخت‌افزار و تراشه",
-      "titleFa": "Radeon VII هفت ساله هنوز پلاستیک \"REMOVE\" را به پدهای حرارتی VRM خود چسبانده بود.",
-      "titleEn": "Seven-year-old Radeon VII still had 'REMOVE' plastic stuck to its VRM thermal pads",
-      "isPersianSource": false,
-      "summaryFa": "یکی از کاربران Reddit ادعا می کند که یک Radeon VII دست دوم را در eBay خریداری کرده است که به عنوان \"مشکلات\" فهرست شده است. پس از جدا کردن آن، پلاستیک محافظی را پیدا کردند که با «REMOVE» هنوز روی پدهای حرارتی چاپ شده بود. خریدار نوشت: «کارت را باز کردم و در کمال تعجب روی همه پدهای حرارتی این پلاستیک آبی رنگ بود. برچسب AMD \"بدون ضمانت در صورت برداشتن\" هنوز روی یکی از پیچ‌های خنک‌کننده قرار داشت، بنابراین احتمالاً زمانی که کارت گرافیک بیش از هفت سال پیش ساخته شد، فیلم باقی مانده بود. پدهای حرارتی معمولاً با یک لایه پلاستیکی نازک عرضه می شوند تا از سطح چسبنده تا زمان مونتاژ محافظت کنند. این گزارش در حوزهٔ سخت‌افزار توسط رسانهٔ معتبر Tom's Hardware منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: سخت‌افزار و تراشه (سخت‌افزار)",
-        "منبع اصلی انتشار: Tom's Hardware"
-      ],
-      "image": "https://cdn.mos.cms.futurecdn.net/647JyWQmcf8XicFXN9oVcM-1920-80.jpg",
-      "sourceId": "toms-hardware",
-      "sourceName": "Tom's Hardware",
-      "sourceHomepage": "https://www.tomshardware.com/",
-      "url": "https://www.tomshardware.com/pc-components/gpus/apparent-factory-blunder-left-plastic-on-radeon-viis-thermal-pads-for-seven-years-film-printed-with-remove-was-behind-an-intact-amd-warranty-sticker",
-      "publishedAt": "2026-12-25T12:00:00+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-tech-f9df22c0",
-      "channel": "tech",
-      "category": "ai",
-      "categoryFa": "هوش مصنوعی",
-      "titleFa": "هدیه غول‌های هوش مصنوعی به مناسبت آغاز سال ۲۰۲۷؛ محدودیت‌های کلاد و جمنای کاهش یافت",
-      "titleEn": "",
-      "isPersianSource": true,
-      "summaryFa": "آنتروپیک با دو برابر کردن ظرفیت مصرف کلاد برای مشترکان پولی و گوگل با بازنشانی سهمیه‌ی مدل‌های جمنای در محیط Antigravity به استقبال سال ۲۰۲۷ رفتند. این گزارش در حوزهٔ هوش مصنوعی توسط رسانهٔ معتبر زومیت منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: هوش مصنوعی (هوش مصنوعی)",
-        "منبع اصلی انتشار: زومیت"
-      ],
-      "image": "https://api2.zoomit.ir/media/cover-6a61f649d755c293cec03372?w=1920&q=75",
-      "sourceId": "zoomit",
-      "sourceName": "زومیت",
-      "sourceHomepage": "https://www.zoomit.ir/",
-      "url": "https://www.zoomit.ir/ai-articles/473793-google-anthropic-christmas-ai-quota-gifts/",
-      "publishedAt": "2026-12-25T11:47:22+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-nvme-11-ssd-f034ab66",
-      "channel": "tech",
-      "category": "hardware",
-      "categoryFa": "سخت‌افزار و تراشه",
-      "titleFa": "مایکروسافت با پشتیبانی بومی از NVMe در ویندوز 11 سرعت SSD را افزایش می‌دهد",
-      "titleEn": "",
-      "isPersianSource": true,
-      "summaryFa": "مایکروسافت در حال آماده‌سازی یک بازطراحی اساسی برای زیرساخت ذخیره‌سازی ویندوز 11 است؛ تغییری که می‌تواند به دارندگان کامپیوتر اجازه دهد بدون ارتقای سخت‌افزار، عملکرد بیشتری از SSDهای مبتنی بر NVMe خود دریافت کنند. این شرکت همچنین روی بهینه‌سازی‌های مربوط به کش NAND کار می‌کند که می‌توانند به‌ویژه برای SSDهای مبتنی بر فناوری Quad-Level Cell (QLC) که روزبه‌روز رواج بیشتری پیدا می‌کنند مفید باشند. همچنین ChatGPT قابلیت Skydive را در دسترس کامپیوترهای ویندوزی قرار داده است که کاربران می‌توانند توسط آن دسکتاپ را کنترل کنند. پشتیبانی بومی از NVMe سرانجام به ویندوز 11 می‌آید؛ مایکروسافت بیلدهای بالاتر از 29500 را هدف. این گزارش در حوزهٔ سخت‌افزار توسط رسانهٔ معتبر سخت‌افزار مگ منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: سخت‌افزار و تراشه (سخت‌افزار)",
-        "منبع اصلی انتشار: سخت‌افزار مگ"
-      ],
-      "image": "https://sakhtafzarmag.com/wp-content/uploads/2026/12/WINDOWS-11-NVME-SSD-576x324.jpg",
-      "sourceId": "sakhtafzarmag",
-      "sourceName": "سخت‌افزار مگ",
-      "sourceHomepage": "https://www.sakhtafzarmag.com/",
-      "url": "https://sakhtafzarmag.com/windows-11-native-nvme-support-ssd/",
-      "publishedAt": "2026-12-25T11:30:00+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-onexplayer-3-gets-evangelion-eva-01-limite-785ccc83",
-      "channel": "tech",
-      "category": "hardware",
-      "categoryFa": "سخت‌افزار و تراشه",
-      "titleFa": "ONEXPLAYER 3 نسخه محدود Evangelion EVA-01 را با Intel Arc G3 Extreme دریافت می کند",
-      "titleEn": "ONEXPLAYER 3 gets Evangelion EVA-01 limited edition with Intel Arc G3 Extreme",
-      "isPersianSource": false,
-      "summaryFa": "One-Netbook یک بازی دستی دیگر Evangelion را آماده می کند One Netbook از نسخه محدود بازی ONEXPLAYER 3 بر اساس انیمه Neon Genesis Evangelion رونمایی کرده است. مدل جدید دارای طراحی الهام گرفته از... به خواندن ادامه دهید: ONEXPLAYER 3 نسخه محدود Evangelion EVA-01 را با Intel Arc G3 Extreme دریافت می کند. این گزارش در حوزهٔ سخت‌افزار توسط رسانهٔ معتبر VideoCardz منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: سخت‌افزار و تراشه (سخت‌افزار)",
-        "منبع اصلی انتشار: VideoCardz"
-      ],
-      "image": "https://cdn.videocardz.com/1/2026/12/ONEXPLAYER-3-EVANGELTION-EVA01-EDITION-6.webp",
-      "sourceId": "videocardz",
-      "sourceName": "VideoCardz",
-      "sourceHomepage": "https://videocardz.com/",
-      "url": "https://videocardz.com/newz/onexplayer-3-gets-evangelion-eva-01-limited-edition-with-intel-arc-g3-extreme",
-      "publishedAt": "2026-12-25T11:23:44+00:00",
       "alsoReportedBy": [],
       "featured": false
     }

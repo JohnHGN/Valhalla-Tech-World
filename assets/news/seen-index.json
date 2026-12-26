@@ -12294,6 +12294,41 @@
       "id": "tech-samsung-980-pro-s-ssd-health-dropped-to-0-91211075",
       "firstSeenAt": "2026-12-25T23:46:53.418174+00:00",
       "publishedAt": "2026-12-25T19:56:41+00:00"
+    },
+    "https://zoomit.ir/accessories/473770-lenovo-legion-y5-pro-mouse-launch": {
+      "id": "tech-tech-aded2d8e",
+      "firstSeenAt": "2026-12-26T05:12:35.699218+00:00",
+      "publishedAt": "2026-12-26T04:15:00+00:00"
+    },
+    "https://zoomit.ir/mobile/473765-mobile-phone-price-1405-10-04": {
+      "id": "tech-tech-8530b211",
+      "firstSeenAt": "2026-12-26T05:12:35.699218+00:00",
+      "publishedAt": "2026-12-26T03:50:57+00:00"
+    },
+    "https://cnet.com/tech/gaming/todays-nyt-mini-crossword-answers-december-26-2026": {
+      "id": "tech-today-s-nyt-mini-crossword-answers-for-sat-d1454e43",
+      "firstSeenAt": "2026-12-26T05:12:35.699218+00:00",
+      "publishedAt": "2026-12-26T03:36:48+00:00"
+    },
+    "https://macrumors.com/2026/12/25/apple-gift-return-january-8": {
+      "id": "tech-don-t-want-that-apple-gift-you-have-until-6f6a60fb",
+      "firstSeenAt": "2026-12-26T05:12:35.699218+00:00",
+      "publishedAt": "2026-12-26T03:22:10+00:00"
+    },
+    "https://9to5mac.com/2026/12/25/christmas-day-app-store-charts-2026": {
+      "id": "tech-what-the-app-store-reveals-about-how-peopl-ae679248",
+      "firstSeenAt": "2026-12-26T05:12:35.699218+00:00",
+      "publishedAt": "2026-12-26T03:14:29+00:00"
+    },
+    "https://phoronix.com/news/Linux-7.5-Sound": {
+      "id": "tech-linux-7-5-hears-a-lot-of-sound-driver-acti-296f2fe0",
+      "firstSeenAt": "2026-12-26T05:12:35.699218+00:00",
+      "publishedAt": "2026-12-26T01:38:36+00:00"
+    },
+    "https://wccftech.com/grand-theft-auto-vi-vipt-unofficial-pc-port-path-tracing": {
+      "id": "tech-grand-theft-auto-vi-s-unofficial-pc-port-v-99efff53",
+      "firstSeenAt": "2026-12-26T05:12:35.699218+00:00",
+      "publishedAt": "2026-12-26T00:30:00+00:00"
     }
   },
   "gaming": {
@@ -13366,11 +13401,6 @@
       "id": "gaming-world-of-warcraft-forever-raids-go-live-de-ec7687f0",
       "firstSeenAt": "2026-12-07T06:56:09.887625+00:00",
       "publishedAt": "2026-12-03T20:00:00+00:00"
-    },
-    "https://store.steampowered.com/news/295560": {
-      "id": "gaming-team-fortress-2-update-released-3370d5aa",
-      "firstSeenAt": "2026-12-07T06:56:09.887625+00:00",
-      "publishedAt": "2026-11-26T02:57:00+00:00"
     },
     "https://polygon.com/gta-6-clothing-store-locations-stock": {
       "id": "gaming-clothing-store-locations-and-options-in-gt-4807a473",
@@ -25471,6 +25501,81 @@
       "id": "gaming-exclusive-is-greatfather-winter-from-world-5c0c6516",
       "firstSeenAt": "2026-12-25T23:46:53.418174+00:00",
       "publishedAt": "2026-12-25T17:30:18+00:00"
+    },
+    "https://gematsu.com/2026/12/melty-blood-type-lumina-shipments-and-digital-sales-top-800000": {
+      "id": "gaming-melty-blood-type-lumina-shipments-and-digi-2c84f202",
+      "firstSeenAt": "2026-12-26T05:12:35.699218+00:00",
+      "publishedAt": "2026-12-26T04:29:04+00:00"
+    },
+    "https://gamefa.com/1649754/solo-painting-exhibition-by-shahrokh-foroutanian": {
+      "id": "gaming-gaming-3c9e0f58",
+      "firstSeenAt": "2026-12-26T05:12:35.699218+00:00",
+      "publishedAt": "2026-12-26T04:16:21+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1Ra2JqUzlnZHdlZWozcGZoT3laRnRRMTNvbTJZUm9zT29ZckZKR3E0c2l1aDU0bGxULUM0dmtudnhKT2JkaG1Nd0Y1Yk8wZEhIUDJVQ2psY3RoOEJuanZwTThKWThPTl9f?oc=5": {
+      "id": "gaming-10-perfect-square-enix-games-that-never-go-65b4c945",
+      "firstSeenAt": "2026-12-26T05:12:35.699218+00:00",
+      "publishedAt": "2026-12-26T04:15:00+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMikAFBVV95cUxQX0FUYU9rUm5IMktUalo1LWNEdXBFYmtTTHdJN3UwTzhvMlByYWlQbDkyTkRVY1F0YmZ6eksxcHRESVAwdUNBU2pFekoyMHRvb2tBQnlCT3k0QUU4b3BpVkIxN2FGanRNZlpjM2NQZFBHQ081UzY0dUNzMzYwcmJMY0VhOUtCOFM0OXVqb3dZRXI?oc=5": {
+      "id": "gaming-why-cd-projekt-red-wse-cdr-rose-even-thoug-419356ff",
+      "firstSeenAt": "2026-12-26T05:12:35.699218+00:00",
+      "publishedAt": "2026-12-26T04:09:00+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTjBJeFlaU0pTSy13enBROW1IZnBJcXEyWGUxbWNHTDFPbC1neW4zTllTLXdRV2FiWlZ5TVVZLUZTRjVJU1dGQW5KNTAzV2NRbmpVQWYtNFlHTklVMmkzaXRvUkxoNm4xRC1BaURrVEIzdnNoTDNKLWpIb2VOeGhwUEtjaTEzR1lVMkRj?oc=5": {
+      "id": "gaming-bioware-s-legendary-sci-fi-rpg-trilogy-is-92d2bfcb",
+      "firstSeenAt": "2026-12-26T05:12:35.699218+00:00",
+      "publishedAt": "2026-12-26T03:20:00+00:00"
+    },
+    "https://gamefa.com/1649752/take-two-sixm-trademark-gta-6-roleplay": {
+      "id": "gaming-sixm-gta-6-407a09e0",
+      "firstSeenAt": "2026-12-26T05:12:35.699218+00:00",
+      "publishedAt": "2026-12-26T01:42:58+00:00"
+    },
+    "https://polygon.com/the-fifth-element-leaving-tubi-december-2026": {
+      "id": "gaming-bruce-willis-action-sci-fi-cult-classic-is-bbadbf19",
+      "firstSeenAt": "2026-12-26T05:12:35.699218+00:00",
+      "publishedAt": "2026-12-26T01:35:17+00:00"
+    },
+    "https://gamefa.com/1649750/gta-6-last-major-human-developed-game": {
+      "id": "gaming-gta-6-8ce3bfee",
+      "firstSeenAt": "2026-12-26T05:12:35.699218+00:00",
+      "publishedAt": "2026-12-26T01:31:55+00:00"
+    },
+    "https://gematsu.com/2026/12/japanese-game-creators-discuss-2027-ambitions": {
+      "id": "gaming-japanese-game-creators-discuss-2027-ambiti-d5b81425",
+      "firstSeenAt": "2026-12-26T05:12:35.699218+00:00",
+      "publishedAt": "2026-12-26T01:27:49+00:00"
+    },
+    "https://gamefa.com/1649748/sony-new-dualsense-controller-stick-drift-fix": {
+      "id": "gaming-gaming-e7dcb351",
+      "firstSeenAt": "2026-12-26T05:12:35.699218+00:00",
+      "publishedAt": "2026-12-26T01:20:07+00:00"
+    },
+    "https://polygon.com/low-commitment-open-world-rpgs": {
+      "id": "gaming-8-must-play-open-world-rpgs-for-people-wit-cf581a8b",
+      "firstSeenAt": "2026-12-26T05:12:35.699218+00:00",
+      "publishedAt": "2026-12-26T01:01:17+00:00"
+    },
+    "https://polygon.com/wishlister-dec-25": {
+      "id": "gaming-6-upcoming-steam-games-to-wishlist-after-c-82b565f3",
+      "firstSeenAt": "2026-12-26T05:12:35.699218+00:00",
+      "publishedAt": "2026-12-26T00:30:16+00:00"
+    },
+    "https://polygon.com/best-switch-2-games-december-2026": {
+      "id": "gaming-the-25-best-switch-2-games-c38e7478",
+      "firstSeenAt": "2026-12-26T05:12:35.699218+00:00",
+      "publishedAt": "2026-12-26T00:24:56+00:00"
+    },
+    "https://pushsquare.com/features/talking-point-what-are-you-playing-this-weekend-issue-664": {
+      "id": "gaming-talking-point-what-are-you-playing-this-we-d533af40",
+      "firstSeenAt": "2026-12-26T05:12:35.699218+00:00",
+      "publishedAt": "2026-12-26T00:00:00+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1TZWFJYzQ3SGQ4V010R2JLb2VwYTRLQ0R3MVFlQTJIUjFaLVdvb2lxSzZBMUxKQmNleEF4dkQ4ODZLbm16ZVZaa3BpbGxQQnZ4Rm1xMkRndWF6WWYxZzloMDdFcw?oc=5": {
+      "id": "gaming-overwatch-6v6-10-new-heroes-and-balance-bl-08f4fe20",
+      "firstSeenAt": "2026-12-26T05:12:35.699218+00:00",
+      "publishedAt": "2026-12-25T21:33:25+00:00"
     }
   }
 }
