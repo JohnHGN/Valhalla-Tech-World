@@ -1,6 +1,6 @@
 window.__VALHALLA_AVAMOVIE__ = {
   "source": "https://avamovie.shop/",
-  "updatedAt": "2026-12-26T23:37:58.195255+00:00",
+  "updatedAt": "2026-12-27T05:34:42.236158+00:00",
   "total": 8,
   "slides": [
     {
@@ -43,19 +43,6 @@ window.__VALHALLA_AVAMOVIE__ = {
       "link": "https://avamovie.shop/avengers-doomsday-2026/"
     },
     {
-      "title": "Ray Gunn",
-      "year": "",
-      "imdb": "7.4",
-      "genres": [
-        "اکشن",
-        "انیمیشن",
-        "ماجراجویی"
-      ],
-      "image": "https://avamovie.shop/wp-content/uploads/2026/12/8bfa7d285b434d1655e7a8b7d6d0991f-1024x576.jpg",
-      "fallback": "assets/avamovie/slide-epic.jpg",
-      "link": "https://avamovie.shop/ray-gunn-2026/"
-    },
-    {
       "title": "The Cat in the Hat",
       "year": "",
       "imdb": "6.3",
@@ -65,8 +52,21 @@ window.__VALHALLA_AVAMOVIE__ = {
         "ماجراجویی"
       ],
       "image": "https://avamovie.shop/wp-content/uploads/2026/12/1f29e4dc9de7e6b8752f7606de865f4d-1024x576.jpg",
-      "fallback": "assets/avamovie/slide-drama.jpg",
+      "fallback": "assets/avamovie/slide-epic.jpg",
       "link": "https://avamovie.shop/the-cat-in-the-hat-2026/"
+    },
+    {
+      "title": "Ray Gunn",
+      "year": "",
+      "imdb": "7.4",
+      "genres": [
+        "اکشن",
+        "انیمیشن",
+        "ماجراجویی"
+      ],
+      "image": "https://avamovie.shop/wp-content/uploads/2026/12/8bfa7d285b434d1655e7a8b7d6d0991f-1024x576.jpg",
+      "fallback": "assets/avamovie/slide-drama.jpg",
+      "link": "https://avamovie.shop/ray-gunn-2026/"
     },
     {
       "title": "Runner",
