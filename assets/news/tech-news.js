@@ -3,7 +3,7 @@ window.__VALHALLA_TECH_NEWS__ = {
   "titleFa": "تازه‌های تکنولوژی",
   "titleEn": "Valhalla Tech News",
   "subtitleFa": "پوشش زنده و گلچین‌شدهٔ اخبار هوش مصنوعی، سخت‌افزار، موبایل و امنیت سایبری از معتبرترین رسانه‌های ایرانی و جهانی",
-  "updatedAt": "2026-12-27T01:17:27.950028+00:00",
+  "updatedAt": "2026-12-27T08:28:58.238905+00:00",
   "maxAgeDays": 10,
   "categories": [
     {
@@ -28,11 +28,11 @@ window.__VALHALLA_TECH_NEWS__ = {
     }
   ],
   "stats": {
-    "totalFetched": 401,
-    "duplicatesRemoved": 19,
+    "totalFetched": 429,
+    "duplicatesRemoved": 26,
     "published": 75,
-    "archiveTotal": 489,
-    "sourcesOk": 19,
+    "archiveTotal": 509,
+    "sourcesOk": 20,
     "sourcesTotal": 21
   },
   "sourceReports": [
@@ -42,10 +42,10 @@ window.__VALHALLA_TECH_NEWS__ = {
       "homepage": "https://www.zoomit.ir/",
       "status": "ok",
       "feedUsed": "https://www.zoomit.ir/feed/",
-      "count": 33,
-      "latencyMs": 1920,
+      "count": 31,
+      "latencyMs": 788,
       "noteFa": "مرجع فارسی اخبار فناوری، موبایل، سخت‌افزار و هوش مصنوعی",
-      "publishedCount": 9
+      "publishedCount": 13
     },
     {
       "id": "digiato",
@@ -54,9 +54,9 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://digiato.com/feed",
       "count": 10,
-      "latencyMs": 3963,
+      "latencyMs": 4332,
       "noteFa": "رسانهٔ فارسی علم، فناوری، هوش مصنوعی و اکوسیستم دیجیتال",
-      "publishedCount": 6
+      "publishedCount": 8
     },
     {
       "id": "sakhtafzarmag",
@@ -65,9 +65,9 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://www.sakhtafzarmag.com/feed/",
       "count": 15,
-      "latencyMs": 2286,
+      "latencyMs": 1872,
       "noteFa": "رسانهٔ تخصصی فارسی سخت‌افزار، پردازنده، کارت گرافیک و PC",
-      "publishedCount": 3
+      "publishedCount": 1
     },
     {
       "id": "gadgetnews",
@@ -76,7 +76,7 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://gadgetnews.net/category/technology/feed/",
       "count": 1,
-      "latencyMs": 3795,
+      "latencyMs": 3425,
       "noteFa": "پوشش فارسی اخبار گجت‌ها، موبایل و فناوری‌های روز",
       "publishedCount": 0
     },
@@ -87,7 +87,7 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://peivast.com/feed/",
       "count": 10,
-      "latencyMs": 2991,
+      "latencyMs": 3004,
       "noteFa": "رسانهٔ تحلیلی حوزهٔ فناوری اطلاعات، اینترنت و امنیت شبکه",
       "publishedCount": 4
     },
@@ -98,7 +98,7 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://www.theverge.com/rss/index.xml",
       "count": 10,
-      "latencyMs": 119,
+      "latencyMs": 61,
       "noteFa": "اخبار فناوری، گجت، هوش مصنوعی و محصولات جدید",
       "publishedCount": 0
     },
@@ -109,21 +109,20 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://techcrunch.com/feed/",
       "count": 20,
-      "latencyMs": 115,
+      "latencyMs": 58,
       "noteFa": "استارتاپ‌ها، هوش مصنوعی و شرکت‌های فناوری",
-      "publishedCount": 4
+      "publishedCount": 3
     },
     {
       "id": "videocardz",
       "name": "VideoCardz",
       "homepage": "https://videocardz.com/",
-      "status": "error",
+      "status": "ok",
       "feedUsed": "https://videocardz.com/rss-feed",
-      "count": 0,
-      "latencyMs": 271,
-      "error": "HTTP Error 403: Forbidden | curl: Command '['curl', '-fsSL', '--compressed', '--connect-timeout', '5', '--max-time', '16', '-A', 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) Ap",
+      "count": 30,
+      "latencyMs": 625,
       "noteFa": "اخبار تخصصی کارت گرافیک انویدیا، AMD، اینتل و قطعات PC",
-      "publishedCount": 6
+      "publishedCount": 4
     },
     {
       "id": "wccftech",
@@ -132,7 +131,7 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://wccftech.com/feed/",
       "count": 20,
-      "latencyMs": 206,
+      "latencyMs": 116,
       "noteFa": "تحلیل و اخبار سریع سخت‌افزار، نیمه‌هادی‌ها و پردازنده‌ها",
       "publishedCount": 7
     },
@@ -143,9 +142,9 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://www.tomshardware.com/feeds/all",
       "count": 35,
-      "latencyMs": 242,
+      "latencyMs": 110,
       "noteFa": "سخت‌افزار، پردازنده، کارت گرافیک و قطعات PC",
-      "publishedCount": 5
+      "publishedCount": 4
     },
     {
       "id": "ars-technica",
@@ -154,7 +153,7 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://feeds.arstechnica.com/arstechnica/index",
       "count": 20,
-      "latencyMs": 127,
+      "latencyMs": 146,
       "noteFa": "تحلیل تخصصی سخت‌افزار و نرم‌افزار",
       "publishedCount": 0
     },
@@ -165,7 +164,7 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://9to5mac.com/feed/",
       "count": 35,
-      "latencyMs": 148,
+      "latencyMs": 51,
       "noteFa": "اخبار فوری محصولات اپل، آیفون، مک‌بوک و iOS",
       "publishedCount": 5
     },
@@ -176,9 +175,9 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://9to5google.com/feed/",
       "count": 35,
-      "latencyMs": 147,
+      "latencyMs": 78,
       "noteFa": "اخبار گوگل، اندروید، پیکسل و هوش مصنوعی جمینای",
-      "publishedCount": 2
+      "publishedCount": 3
     },
     {
       "id": "macrumors",
@@ -187,9 +186,9 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://feeds.macrumors.com/MacRumors-All",
       "count": 20,
-      "latencyMs": 62,
+      "latencyMs": 84,
       "noteFa": "شایعات و اخبار رسمی سخت‌افزار و سیستم‌عامل‌های اپل",
-      "publishedCount": 2
+      "publishedCount": 1
     },
     {
       "id": "bleepingcomputer",
@@ -198,9 +197,9 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://www.bleepingcomputer.com/feed/",
       "count": 15,
-      "latencyMs": 38,
+      "latencyMs": 104,
       "noteFa": "مرجع امنیت سایبری، باج‌افزارها و آپدیت‌های امنیتی",
-      "publishedCount": 3
+      "publishedCount": 1
     },
     {
       "id": "wired",
@@ -209,7 +208,7 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://www.wired.com/feed/rss",
       "count": 35,
-      "latencyMs": 50,
+      "latencyMs": 64,
       "noteFa": "فناوری‌های نوظهور، امنیت و علم",
       "publishedCount": 0
     },
@@ -220,9 +219,9 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://www.engadget.com/rss.xml",
       "count": 20,
-      "latencyMs": 79,
+      "latencyMs": 93,
       "noteFa": "گجت‌ها، لپ‌تاپ، موبایل و تکنولوژی مصرفی",
-      "publishedCount": 16
+      "publishedCount": 17
     },
     {
       "id": "cnet",
@@ -231,9 +230,9 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://www.cnet.com/rss/news/",
       "count": 25,
-      "latencyMs": 69,
+      "latencyMs": 126,
       "noteFa": "محصولات دیجیتال، تکنولوژی و بررسی تجهیزات",
-      "publishedCount": 0
+      "publishedCount": 1
     },
     {
       "id": "techradar",
@@ -242,7 +241,7 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "error",
       "feedUsed": "https://www.techradar.com/feeds/all",
       "count": 0,
-      "latencyMs": 294,
+      "latencyMs": 108,
       "error": "XML parse failed (https://www.techradar.com/feeds/all): unclosed CDATA section: line 1208, column 486",
       "noteFa": "کامپیوتر، لپ‌تاپ، موبایل و فناوری‌های جدید",
       "publishedCount": 0
@@ -254,7 +253,7 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://www.technologyreview.com/feed/",
       "count": 10,
-      "latencyMs": 85,
+      "latencyMs": 47,
       "noteFa": "هوش مصنوعی، فناوری‌های آینده و تحقیقات علمی",
       "publishedCount": 0
     },
@@ -265,21 +264,461 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://www.phoronix.com/rss.php",
       "count": 32,
-      "latencyMs": 64,
+      "latencyMs": 62,
       "noteFa": "لینوکس، کرنل، درایورهای گرافیکی و بنچمارک‌های متن‌باز",
       "publishedCount": 3
     }
   ],
   "articles": [
     {
+      "id": "tech-claude-6e2d0642",
+      "channel": "tech",
+      "category": "ai",
+      "categoryFa": "هوش مصنوعی",
+      "titleFa": "فرضیه‌های علمی Claude زیر سؤال رفت؛ پژوهشگران مدعی کشف خطاهای فاحش شدند",
+      "titleEn": "",
+      "isPersianSource": true,
+      "summaryFa": "پژوهشگران هاروارد و استنفورد می‌گویند یکی از فرضیه‌های زیست‌شناسی Claude محدودیت‌های بنیادی بیوشیمیایی را نادیده گرفته است. The post فرضیه‌های علمی Claude زیر سؤال رفت؛ پژوهشگران مدعی کشف خطاهای فاحش شدند appeared first on دیجیاتو. این گزارش در حوزهٔ هوش مصنوعی توسط رسانهٔ معتبر دیجیاتو منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: هوش مصنوعی (هوش مصنوعی)",
+        "منبع اصلی انتشار: دیجیاتو"
+      ],
+      "image": "https://static.digiato.com/digiato/2026/12/AI-Biology-Hypotheses-Lab-Desk.webp",
+      "sourceId": "digiato",
+      "sourceName": "دیجیاتو",
+      "sourceHomepage": "https://digiato.com/",
+      "url": "https://digiato.com/artificial-intelligence/harvard-researcher-criticizes-anthropic-claude-conjectures",
+      "publishedAt": "2026-12-27T08:17:00+00:00",
+      "alsoReportedBy": [],
+      "featured": true
+    },
+    {
+      "id": "tech-tech-151e1b95",
+      "channel": "tech",
+      "category": "software",
+      "categoryFa": "نرم‌افزار و امنیت",
+      "titleFa": "بازگشت تا پنج درصد مبلغ خرید با طرح‌های جدید ویپاد",
+      "titleEn": "",
+      "isPersianSource": true,
+      "summaryFa": "کاربران با فعال‌سازی آن‌ها می‌توانند تا ۵ درصد مبلغ خریدهای حضوری و اینترنتی خود را پس بگیرند The post بازگشت تا پنج درصد مبلغ خرید با طرح‌های جدید ویپاد appeared first on دیجیاتو. این گزارش در حوزهٔ نرم‌افزار و امنیت توسط رسانهٔ معتبر دیجیاتو منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: نرم‌افزار و امنیت (نرم‌افزار و امنیت)",
+        "منبع اصلی انتشار: دیجیاتو"
+      ],
+      "image": "https://static.digiato.com/digiato/2026/12/کش‌بک-ویپاد_3.jpg",
+      "sourceId": "digiato",
+      "sourceName": "دیجیاتو",
+      "sourceHomepage": "https://digiato.com/",
+      "url": "https://digiato.com/iran-technology-news/wepod-cashback-plan",
+      "publishedAt": "2026-12-27T08:10:13+00:00",
+      "alsoReportedBy": [],
+      "featured": true
+    },
+    {
+      "id": "tech-tech-47b5bc75",
+      "channel": "tech",
+      "category": "ai",
+      "categoryFa": "هوش مصنوعی",
+      "titleFa": "پیش‌نویس مصوبه پروانه میزبانی داده و خدمات ابری منتشر شد",
+      "titleEn": "",
+      "isPersianSource": true,
+      "summaryFa": "بر اساس این پیش‌نویس ۳ درصد از درآمد دارندگان پروانه میزبانی داده و خدمات ابری به دولت می‌رسد. The post پیش‌نویس مصوبه پروانه میزبانی داده و خدمات ابری منتشر شد appeared first on دیجیاتو. این گزارش در حوزهٔ هوش مصنوعی توسط رسانهٔ معتبر دیجیاتو منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: هوش مصنوعی (هوش مصنوعی)",
+        "منبع اصلی انتشار: دیجیاتو"
+      ],
+      "image": "https://static.digiato.com/digiato/2026/12/data-hosting-cloud-operators.jpg",
+      "sourceId": "digiato",
+      "sourceName": "دیجیاتو",
+      "sourceHomepage": "https://digiato.com/",
+      "url": "https://digiato.com/iran-technology-news/iran-draft-data-hosting-cloud-services-license",
+      "publishedAt": "2026-12-27T08:09:10+00:00",
+      "alsoReportedBy": [],
+      "featured": true
+    },
+    {
+      "id": "tech-tech-01b6d042",
+      "channel": "tech",
+      "category": "software",
+      "categoryFa": "نرم‌افزار و امنیت",
+      "titleFa": "نماینده مجلس: در سال ۱۴۰۶ حتی یک دهک هم از یارانه حذف نخواهد شد",
+      "titleEn": "",
+      "isPersianSource": true,
+      "summaryFa": "جعفر قادری از کاهش بیش از ۵۰ درصدی قدرت خرید نسبت به سال ۱۳۹۰ و دشواری تامین منابع یارانه، کالابرگ، دارو و گندم خبر داد. این گزارش در حوزهٔ نرم‌افزار و امنیت توسط رسانهٔ معتبر زومیت منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: نرم‌افزار و امنیت (نرم‌افزار و امنیت)",
+        "منبع اصلی انتشار: زومیت"
+      ],
+      "image": "https://api2.zoomit.ir/media/man-speaking-at-conference-6b30bb9ec8622b6cbc3f999e?w=1920&q=75",
+      "sourceId": "zoomit",
+      "sourceName": "زومیت",
+      "sourceHomepage": "https://www.zoomit.ir/",
+      "url": "https://www.zoomit.ir/iran-news/473902-iran-nine-deciles-need-subsidies/",
+      "publishedAt": "2026-12-27T08:06:41+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-tech-cacab146",
+      "channel": "tech",
+      "category": "gadgets",
+      "categoryFa": "گجت و موبایل",
+      "titleFa": "تعرفه ثبت گوشی در سامانه همتا دو برابر می‌شود",
+      "titleEn": "",
+      "isPersianSource": true,
+      "summaryFa": "دولت در لایحه بودجه سال ۱۴۰۶ پیشنهاد کرده است تعرفه ثبت گوشی تلفن همراه و سایر تجهیزات هوشمند سیم‌کارت‌خور وارداتی در سامانه همتا دو برابر شود. به گزارش پیوست، در لایحه بودجه ۱۴۰۶ همچنین میانگین نرخ ارز در بهمن‌ماه ۱۴۰۵ در بازار مورد تایید بانک مرکزی، مبنای محاسبه حقوق ورودی کالاهای وارداتی در سال آینده قرار خواهد گرفت؛ تصمیمی که می‌تواند هزینه واردات گوشی تلفن همراه، تجهیزات رایانه‌ای، مخابراتی و زیرساختی کشور را افزایش دهد. براساس لایحه بودجه ۱۴۰۶ که امروز تقدیم مجلس شد، تعرفه ثبت تجهیزات هوشمند سیم‌کارت‌خور وارداتی و تجهیزات خودرویی در شبکه‌های ارتباطی کشور از طریق سامانه همتا ۴۰۰ هزار ریال تعیین شده است. این. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر پیوست منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
+        "منبع اصلی انتشار: پیوست"
+      ],
+      "image": "https://peivast.com/wp-content/uploads/2026/12/hamta-1024x262.jpg",
+      "sourceId": "peivast",
+      "sourceName": "پیوست",
+      "sourceHomepage": "https://peivast.com/",
+      "url": "https://peivast.com/p/273795",
+      "publishedAt": "2026-12-27T08:00:26+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-tech-a8561b66",
+      "channel": "tech",
+      "category": "software",
+      "categoryFa": "نرم‌افزار و امنیت",
+      "titleFa": "سایت محبوب دانلود سریال هک شد؛ تبدیل لینک‌های دانلود به دام امنیتی",
+      "titleEn": "",
+      "isPersianSource": true,
+      "summaryFa": "وب‌سایت مطرح دانلود تورنت هدف نفوذ سایبری قرار گرفته است و لینک‌های دانلود فیلم و سریال را با بدافزارهای ویندوزی جایگزین می‌کند. این گزارش در حوزهٔ نرم‌افزار و امنیت توسط رسانهٔ معتبر زومیت منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: نرم‌افزار و امنیت (نرم‌افزار و امنیت)",
+        "منبع اصلی انتشار: زومیت"
+      ],
+      "image": "https://api2.zoomit.ir/media/photo2025-10-2514-13-40-68fcb419d829d3e43f045a07?w=1920&q=75",
+      "sourceId": "zoomit",
+      "sourceName": "زومیت",
+      "sourceHomepage": "https://www.zoomit.ir/",
+      "url": "https://www.zoomit.ir/security/473887-eztv-hacked-malware-replaces-torrents/",
+      "publishedAt": "2026-12-27T08:00:00+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-career-ir-367af507",
+      "channel": "tech",
+      "category": "ai",
+      "categoryFa": "هوش مصنوعی",
+      "titleFa": "چرا با وجود ارسال ده‌ها رزومه هنوز کار پیدا نمی‌کنیم؟ معرفی Career.ir، رزومه‌ساز و پلتفرم کاریابی ایرانی مجهز به هوش مصنوعی",
+      "titleEn": "",
+      "isPersianSource": true,
+      "summaryFa": "یکی از امکانات ساخت رزومه با هوش مصنوعی در Career.ir، مقایسه متن رزومه با یک آگهی دلخواه و مشخص کردن کلیدواژه‌های جاافتاده است. The post چرا با وجود ارسال ده‌ها رزومه هنوز کار پیدا نمی‌کنیم؟ معرفی Career.ir، رزومه‌ساز و پلتفرم کاریابی ایرانی مجهز به هوش مصنوعی appeared first on دیجیاتو. این گزارش در حوزهٔ هوش مصنوعی توسط رسانهٔ معتبر دیجیاتو منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: هوش مصنوعی (هوش مصنوعی)",
+        "منبع اصلی انتشار: دیجیاتو"
+      ],
+      "image": "https://static.digiato.com/digiato/2026/12/01-career.jpg",
+      "sourceId": "digiato",
+      "sourceName": "دیجیاتو",
+      "sourceHomepage": "https://digiato.com/",
+      "url": "https://digiato.com/promoted/why-you-do-not-find-job-after-sending-so-many-resume",
+      "publishedAt": "2026-12-27T08:00:00+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-tech-bbaa39a9",
+      "channel": "tech",
+      "category": "ai",
+      "categoryFa": "هوش مصنوعی",
+      "titleFa": "دسترسی عادلانه به زیرساخت هوش مصنوعی در انتظار آزمون عملی است",
+      "titleEn": "",
+      "isPersianSource": true,
+      "summaryFa": "محمدمحسن صدر در مجمع حکمرانی اینترنت خواستار دسترسی عادلانه کشورها و جوامع محلی به توان پردازشی، داده و دانش شد. مهم‌ترین آزمون اعتبار این مطالبه بین‌المللی، وجود نمونه‌ای عملی از آن در داخل کشور است. یک گروه دانشگاهی یا شرکت نوپا در یک استان کم‌برخوردار باید بتواند بداند از کجا، با چه هزینه‌ای و در چه زمانی به این منابع دسترسی پیدا می‌کند. در یادداشت ۱۵ آذر «پروانه هوش مصنوعی در ایران؛ از دامنه مجوز تا خرید خدمات دولتی» در پیوست، به مرز پروانه، خرید دولتی و شرایط دسترسی شرکت‌های کوچک پرداختم. این گزارش در حوزهٔ هوش مصنوعی توسط رسانهٔ معتبر پیوست منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: هوش مصنوعی (هوش مصنوعی)",
+        "منبع اصلی انتشار: پیوست"
+      ],
+      "image": "https://peivast.com/wp-content/uploads/2026/12/ABR.jpg",
+      "sourceId": "peivast",
+      "sourceName": "پیوست",
+      "sourceHomepage": "https://peivast.com/",
+      "url": "https://peivast.com/p/273802",
+      "publishedAt": "2026-12-27T07:57:25+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-tech-037ff6f0",
+      "channel": "tech",
+      "category": "software",
+      "categoryFa": "نرم‌افزار و امنیت",
+      "titleFa": "سرخط اخبار/ ۶ دی ۱۴۰۵",
+      "titleEn": "",
+      "isPersianSource": true,
+      "summaryFa": "گزارش جدید پیوست دربارهٔ «سرخط اخبار/ ۶ دی ۱۴۰۵» در بخش نرم‌افزار و امنیت منتشر شد که جنبه‌های فنی و تازه‌ترین جزئیات این رویداد را بررسی می‌کند. برای مطالعهٔ متن کامل، تحلیل‌ها و جزئیات اصلی می‌توانید از طریق لینک مرجع اقدام کنید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: نرم‌افزار و امنیت (نرم‌افزار و امنیت)",
+        "منبع اصلی انتشار: پیوست"
+      ],
+      "image": "",
+      "sourceId": "peivast",
+      "sourceName": "پیوست",
+      "sourceHomepage": "https://peivast.com/",
+      "url": "https://peivast.com/p/273796",
+      "publishedAt": "2026-12-27T07:32:43+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-alienware-gaming-laptop-replacement-arrive-1b2bd8a3",
+      "channel": "tech",
+      "category": "gadgets",
+      "categoryFa": "گجت و موبایل",
+      "titleFa": "تعویض لپ‌تاپ گیمینگ Alienware با گوشه عقب خمیده و شاسی تقسیم شده، علیرغم برخورداری مشتری از «بالاترین سطح ضمانت پرمیوم دل» وارد شد.",
+      "titleEn": "Alienware Gaming Laptop Replacement Arrived With A Bent Rear Corner And Split Chassis, Despite Customer Having “Dell’s Highest-Tier Premium Warranty”",
+      "isPersianSource": false,
+      "summaryFa": "لپ‌تاپ‌های بازی Alienware Dell، ماشین‌هایی با قیمت رقابتی نیستند که ما عادت داشتیم از طریق رقبا ببینیم، یعنی تا زمانی که بحران DRAM شروع شد و بازار مصرف را خراب کرد. این بدان معنی است که اگر مشتریان برای حق بیمه پرداخت کنند، می توانند آسوده خاطر باشند، بدون هیچ مراقبتی در دنیا، اما در اینجا اینطور نیست. یکی از صاحبان لپ‌تاپ بازی Alienware ادعا می‌کند که «بالاترین ضمانت‌نامه حق بیمه دل» را انتخاب کرده است و علی‌رغم پرداخت هزینه اضافی، جایگزینی به او رسیده که بدون تعمیر آسیب دیده است. لپ تاپ قبلی بازی Alienware با مشکلات عملکردی و نقص سخت افزاری مواجه بود، تا جایی که تبدیل به. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر Wccftech منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
+        "منبع اصلی انتشار: Wccftech"
+      ],
+      "image": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Broken-Alienware-gaming-laptop-1456x819.jpg",
+      "sourceId": "wccftech",
+      "sourceName": "Wccftech",
+      "sourceHomepage": "https://wccftech.com/",
+      "url": "https://wccftech.com/alienware-gaming-laptop-replacement-arrived-bent-chassis/",
+      "publishedAt": "2026-12-27T07:31:50+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-tech-69c9f257",
+      "channel": "tech",
+      "category": "gadgets",
+      "categoryFa": "گجت و موبایل",
+      "titleFa": "چراغ سبز ارزی به واردات آیفون ۱۷ فقط از مناطق آزاد؛ ثبت سفارش برای سایر واردکنندگان ممنوع است",
+      "titleEn": "",
+      "isPersianSource": true,
+      "summaryFa": "تسنیم گزارش داده است که با وجود ممنوعیت ثبت سفارش آیفون ۱۷ در سرزمین اصلی، واردات این گوشی از مسیر مناطق آزاد تاییدیه تخصیص ارز گرفته است. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر زومیت منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
+        "منبع اصلی انتشار: زومیت"
+      ],
+      "image": "https://api2.zoomit.ir/media/iphone-17-pro-max-zoomit-photos37-68e2dd0d5e7ae55a120eb5e0?w=1920&q=75",
+      "sourceId": "zoomit",
+      "sourceName": "زومیت",
+      "sourceHomepage": "https://www.zoomit.ir/",
+      "url": "https://www.zoomit.ir/iran-news/473898-iphone-17-free-zone-import/",
+      "publishedAt": "2026-12-27T07:25:24+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-tech-63124775",
+      "channel": "tech",
+      "category": "ai",
+      "categoryFa": "هوش مصنوعی",
+      "titleFa": "چگونه تخت جمشید ۲۵۰۰ ساله و چهار بنای تاریخی ایران را روی مرورگر بازسازی کردیم؟",
+      "titleEn": "",
+      "isPersianSource": true,
+      "summaryFa": "روایت فنی بازسازی سه‌بعدی تخت جمشید و چهار بنای تاریخی ایران روی مرورگر؛ از ابزارها و بهبود مدل‌ها تا سخت‌افزار، آمار گیت و بهینه‌سازی. این گزارش در حوزهٔ هوش مصنوعی توسط رسانهٔ معتبر زومیت منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: هوش مصنوعی (هوش مصنوعی)",
+        "منبع اصلی انتشار: زومیت"
+      ],
+      "image": "https://api2.zoomit.ir/media/persepolis-digital-reconstruction-3d-6b30aa52c8622b6cbc3f995a?w=1920&q=75",
+      "sourceId": "zoomit",
+      "sourceName": "زومیت",
+      "sourceHomepage": "https://www.zoomit.ir/",
+      "url": "https://www.zoomit.ir/op-ed/473891-how-we-built-kojaro-3d/",
+      "publishedAt": "2026-12-27T07:15:00+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-tech-5f75109c",
+      "channel": "tech",
+      "category": "gadgets",
+      "categoryFa": "گجت و موبایل",
+      "titleFa": "دست دوم‌ها به ویترین بازارهای موبایل آمده‌اند",
+      "titleEn": "",
+      "isPersianSource": true,
+      "summaryFa": "گوشی‌های کارکرده بخش بیشتری از ویترین فروشگاه‌های چارسو و علاالدین را به خود اختصاص داده‌اند، تبلیغات فروش اقساطی روی سردر مغازه‌ها بیشتر دیده می‌شود و تعمیرگاه‌های موبایل پذیرای مشتریان بیشتری نسبت به فروشگاه‌های خرید و فروش موبایل هستند. این تغییرات در کنار کاهش حضور مشتریان در فروشگاه‌های عرضه‌کننده گوشی نو، تغییر الگوی خرید و فروش در بازاری را نشان می‌دهد که قیمت کالاها در آن به‌شدت تحت تاثیر نرخ ارز، تحریم‌ها و هزینه‌های واردات قرار گرفته است. در تقاطع جمهوری و راهروهای مراکز خرید چارسو و علاالدین، بازار موبایل ایران بیش از آنکه محل رقابت برندها و عرضه مدل‌های جدید باشد، به بازتابی از کاهش قدرت خرید. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر پیوست منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
+        "منبع اصلی انتشار: پیوست"
+      ],
+      "image": "https://peivast.com/wp-content/uploads/2026/12/BAZAR.jpg",
+      "sourceId": "peivast",
+      "sourceName": "پیوست",
+      "sourceHomepage": "https://peivast.com/",
+      "url": "https://peivast.com/p/273759",
+      "publishedAt": "2026-12-27T06:50:36+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-tech-42656954",
+      "channel": "tech",
+      "category": "software",
+      "categoryFa": "نرم‌افزار و امنیت",
+      "titleFa": "نتایج نظرسنجی مجلس: قطعی اینترنت درآمد نیمی از شاغلان وابسته را کاهش داد",
+      "titleEn": "",
+      "isPersianSource": true,
+      "summaryFa": "یافته‌های جدید پیمایش مرکز افکارسنجی ملت نشان می‌دهد که درآمد 58 درصد از ایرانیان با سرپرست خانوارهای آن به اینترنت وابسته است. بر اساس این نظرسنجی، بیش از نیمی از افرادی که فعالیت شغلی‌شان به اینترنت وابسته بوده، پس از قطعی اینترنت با کاهش درآمد مواجه شده‌اند. تجربه‌ قطعی‌های اخیر اینترنت در ایران، تصویری روشن از چالش‌های اقتصادی ناشی از ناپایداری زیرساخت‌های دیجیتال ارائه داد. گزارش جدید «مرکز افکارسنجی ملت» نشان می‌دهد که مرز میان «سرگرمی» و «معیشت» در فضای مجازی ایران به‌شدت کمرنگ شده و اتصال به اینترنت، به‌طور مستقیم با امنیت درآمدی خانواده‌ها گره خورده است. این گزارش در حوزهٔ نرم‌افزار و امنیت توسط رسانهٔ معتبر سخت‌افزار مگ منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: نرم‌افزار و امنیت (نرم‌افزار و امنیت)",
+        "منبع اصلی انتشار: سخت‌افزار مگ"
+      ],
+      "image": "https://sakhtafzarmag.com/wp-content/uploads/2026/12/two-men-using-smartphones-6ae61be8e6715dc94d9f99a6_11zon-576x324.jpg",
+      "sourceId": "sakhtafzarmag",
+      "sourceName": "سخت‌افزار مگ",
+      "sourceHomepage": "https://www.sakhtafzarmag.com/",
+      "url": "https://sakhtafzarmag.com/internet-outages-cut-self-employed-income-iran/",
+      "publishedAt": "2026-12-27T05:28:47+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-apple-brings-blind-boxes-to-japan-s-new-ye-23ef6229",
+      "channel": "tech",
+      "category": "gadgets",
+      "categoryFa": "گجت و موبایل",
+      "titleFa": "اپل جعبه‌های کور را با شش کیس AirTag به فروش سال نو ژاپن می‌آورد",
+      "titleEn": "Apple brings blind boxes to Japan’s New Year sale with six AirTag cases",
+      "isPersianSource": false,
+      "summaryFa": "اپل جعبه های کور را به فروش سال نو خود در ژاپن می آورد. از 2 ژانویه، اپل یک کیس Daruma AirTag با نسخه محدود از Native Union را به قیمت 3800 ین (حدود 23.50 دلار) به فروش می رساند. تا زمانی که جعبه را باز نکنید، متوجه نمی شوید که کدام یک از شش طرحی را که خریداری کرده اید. بیشتر…. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر 9to5Mac منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
+        "منبع اصلی انتشار: 9to5Mac"
+      ],
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/daruma-airtag-cases-japan-wide.png?w=1600",
+      "sourceId": "9to5mac",
+      "sourceName": "9to5Mac",
+      "sourceHomepage": "https://9to5mac.com/",
+      "url": "https://9to5mac.com/2026/12/26/daruma-airtag-case-japan-blind-box/",
+      "publishedAt": "2026-12-27T04:47:59+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-today-s-nyt-connections-sports-edition-hin-ab020e47",
+      "channel": "tech",
+      "category": "gadgets",
+      "categoryFa": "گجت و موبایل",
+      "titleFa": "اتصالات امروز NYT: نکات و پاسخ های نسخه ورزشی برای یکشنبه، 27 دسامبر، #825",
+      "titleEn": "Today’s NYT Connections: Sports Edition Hints and Answers for Sunday, Dec. 27, #825",
+      "isPersianSource": false,
+      "summaryFa": "امروز به یک راهنمایی برای اتصالات ورزشی نیاز دارید؟ برای هر گروه رنگ در NYT Connections: Sports Edition #825 در یکشنبه، 27 دسامبر، راهنمایی دریافت کنید، سپس هر چهار پاسخ را دریافت کنید. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر CNET منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
+        "منبع اصلی انتشار: CNET"
+      ],
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/Sports-Connections-main-art.webp",
+      "sourceId": "cnet",
+      "sourceName": "CNET",
+      "sourceHomepage": "https://www.cnet.com/",
+      "url": "https://www.cnet.com/tech/gaming/todays-nyt-sports-connections-hints-answers-december-27-puzzle-825/",
+      "publishedAt": "2026-12-27T03:32:52+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-hands-on-belkin-s-new-semi-solid-state-bat-45d6d724",
+      "channel": "tech",
+      "category": "gadgets",
+      "categoryFa": "گجت و موبایل",
+      "titleFa": "عملی: باتری‌های نیمه جامد جدید بلکین، حمل بسیار سبک‌تری را ایجاد می‌کنند",
+      "titleEn": "Hands-on: Belkin’s new semi solid state batteries make for a much lighter carry",
+      "isPersianSource": false,
+      "summaryFa": "بلکین اکنون دو باتری نیمه جامد جدید برای آیفون شما ارائه می دهد. یک پیشنهاد 10000 میلی آمپر ساعتی با درگاه USB-C برای شارژ وجود دارد. مدل دوم MagSafe 5000 میلی آمپر ساعتی است که شارژ Qi2 15 واتی را ارائه می دهد. هر دو بسیار سبک‌تر از آنچه انتظار دارید عرضه می‌شوند و هر دو ساختار آلومینیومی درجه یک را ارائه می‌دهند که در لمس سرد هستند. بیشتر…. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر 9to5Mac منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
+        "منبع اصلی انتشار: 9to5Mac"
+      ],
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/DSC03234.jpg?quality=82&strip=all&w=1600",
+      "sourceId": "9to5mac",
+      "sourceName": "9to5Mac",
+      "sourceHomepage": "https://9to5mac.com/",
+      "url": "https://9to5mac.com/2026/12/26/belkin-semi-state-batteries-for-iphone-hands-on/",
+      "publishedAt": "2026-12-27T02:12:34+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-galaxy-s27-ultra-leak-hints-at-iphone-18-p-bc633c3d",
+      "channel": "tech",
+      "category": "gadgets",
+      "categoryFa": "گجت و موبایل",
+      "titleFa": "نشت گلکسی اس 27 اولترا به رنگ‌های مشابه آیفون 18 پرو، عرضه در ماه فوریه اشاره می‌کند [گالری]",
+      "titleEn": "Galaxy S27 Ultra leak hints at iPhone 18 Pro-like colors, February launch [Gallery]",
+      "isPersianSource": false,
+      "summaryFa": "یک افشای جدید، انتخاب رنگ سامسونگ برای گلکسی اس 27 اولترا را به همراه پتانسیل یک پنجره دیگر برای عرضه در ماه فوریه نشان می دهد. بیشتر…. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر 9to5Google منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
+        "منبع اصلی انتشار: 9to5Google"
+      ],
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/08/galaxy-s27-pro-leak-size-comparison-onl-1.webp?w=1600",
+      "sourceId": "9to5google",
+      "sourceName": "9to5Google",
+      "sourceHomepage": "https://9to5google.com/",
+      "url": "https://9to5google.com/2026/12/26/samsung-galaxy-s27-ultra-colors-leak/",
+      "publishedAt": "2026-12-27T02:05:00+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-don-t-waste-your-money-by-making-the-wrong-f051eead",
+      "channel": "tech",
+      "category": "gadgets",
+      "categoryFa": "گجت و موبایل",
+      "titleFa": "پول خود را با ارتقاء اشتباه رایانه شخصی هدر ندهید",
+      "titleEn": "Don't waste your money by making the wrong PC upgrades",
+      "isPersianSource": false,
+      "summaryFa": "برخی از ارتقاء سخت افزار رایانه شخصی ارزش آن را ندارند زیرا لزوماً مزایا و پیشرفت های معنی داری را که شما انتظار دارید ارائه نمی دهند. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر Engadget منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
+        "منبع اصلی انتشار: Engadget"
+      ],
+      "image": "https://www.engadget.com/img/gallery/dont-waste-your-money-by-making-the-wrong-pc-upgrades/l-intro-1797616414.jpg",
+      "sourceId": "engadget",
+      "sourceName": "Engadget",
+      "sourceHomepage": "https://www.engadget.com/",
+      "url": "https://www.engadget.com/2353278/wrong-pc-upgrades-dont-waste-money/",
+      "publishedAt": "2026-12-27T01:30:00+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-shotcut-27-1-alpha-introduces-new-vulkan-g-e50ca19d",
+      "channel": "tech",
+      "category": "ai",
+      "categoryFa": "هوش مصنوعی",
+      "titleFa": "Shotcut 27.1 Alpha خط لوله جدید Vulkan GPU، ویژگی‌های اختیاری جدید هوش مصنوعی را معرفی کرد",
+      "titleEn": "Shotcut 27.1 Alpha Introduces New Vulkan GPU Pipeline, New Optional AI Features",
+      "isPersianSource": false,
+      "summaryFa": "پس از انتشار اخیر ویرایشگر ویدیوی OpenShot 4.3 با خط لوله کامل ویدیوی Vulkan، یکی دیگر از ویرایشگرهای ویدیوی منبع باز Shotcut یک خط لوله آزمایشی جدید ویدیوی Vulkan را معرفی می کند. Shotcut 27.1 Alpha امروز با این ویژگی و موارد دیگر منتشر شد. این گزارش در حوزهٔ هوش مصنوعی توسط رسانهٔ معتبر Phoronix منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: هوش مصنوعی (هوش مصنوعی)",
+        "منبع اصلی انتشار: Phoronix"
+      ],
+      "image": "",
+      "sourceId": "phoronix",
+      "sourceName": "Phoronix",
+      "sourceHomepage": "https://www.phoronix.com/",
+      "url": "https://www.phoronix.com/news/Shotcut-27.1-Alpha",
+      "publishedAt": "2026-12-27T01:28:20+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
       "id": "tech-how-to-block-apps-from-using-mobile-data-o-eeeb44d4",
       "channel": "tech",
       "category": "gadgets",
       "categoryFa": "گجت و موبایل",
-      "titleFa": "How to block apps from using mobile data on your Android phone",
+      "titleFa": "چگونه برنامه ها را از استفاده از داده های تلفن همراه در تلفن اندروید خود مسدود کنیم",
       "titleEn": "How to block apps from using mobile data on your Android phone",
       "isPersianSource": false,
-      "summaryFa": "گزارش جدید Engadget دربارهٔ «How to block apps from using mobile data on your Android phone» در بخش گجت و محصولات دیجیتال منتشر شد که جنبه‌های فنی و تازه‌ترین جزئیات این رویداد را بررسی می‌کند. برای مطالعهٔ متن کامل، تحلیل‌ها و جزئیات اصلی می‌توانید از طریق لینک مرجع اقدام کنید.",
+      "summaryFa": "اگر برنامه‌های موجود در تلفن Android شما قبض داده تلفن همراه شما را افزایش می‌دهند، گزینه‌هایی برای محدود کردن آن دارید. گاهی اوقات، می توانید مصرف داده را به طور کامل خاموش کنید. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر Engadget منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
       "highlightsFa": [
         "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
         "منبع اصلی انتشار: Engadget"
@@ -291,17 +730,17 @@ window.__VALHALLA_TECH_NEWS__ = {
       "url": "https://www.engadget.com/2353198/how-to-block-apps-from-mobile-data-use-android-phone/",
       "publishedAt": "2026-12-27T01:00:00+00:00",
       "alsoReportedBy": [],
-      "featured": true
+      "featured": false
     },
     {
       "id": "tech-stop-using-your-cheap-smart-plugs-they-cou-afd28536",
       "channel": "tech",
       "category": "software",
       "categoryFa": "نرم‌افزار و امنیت",
-      "titleFa": "Stop using your cheap smart plugs — they could be a security risk",
+      "titleFa": "استفاده از دوشاخه های هوشمند ارزان خود را متوقف کنید - آنها می توانند یک خطر امنیتی باشند",
       "titleEn": "Stop using your cheap smart plugs — they could be a security risk",
       "isPersianSource": false,
-      "summaryFa": "گزارش جدید Engadget دربارهٔ «Stop using your cheap smart plugs — they could be a security risk» در بخش نرم‌افزار و امنیت منتشر شد که جنبه‌های فنی و تازه‌ترین جزئیات این رویداد را بررسی می‌کند. برای مطالعهٔ متن کامل، تحلیل‌ها و جزئیات اصلی می‌توانید از طریق لینک مرجع اقدام کنید.",
+      "summaryFa": "دوشاخه‌های هوشمند ارزان اغلب دارای آسیب‌پذیری‌هایی هستند که درب‌های پشتی شبکه خانگی شما را ایجاد می‌کنند. در اینجا مواردی وجود دارد که باید بررسی شوند. این گزارش در حوزهٔ نرم‌افزار و امنیت توسط رسانهٔ معتبر Engadget منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
       "highlightsFa": [
         "دسته‌بندی موضوعی: نرم‌افزار و امنیت (نرم‌افزار و امنیت)",
         "منبع اصلی انتشار: Engadget"
@@ -313,17 +752,17 @@ window.__VALHALLA_TECH_NEWS__ = {
       "url": "https://www.engadget.com/2353169/stop-using-cheap-smart-plugs-security-risk/",
       "publishedAt": "2026-12-27T00:30:00+00:00",
       "alsoReportedBy": [],
-      "featured": true
+      "featured": false
     },
     {
       "id": "tech-10-devices-that-can-be-powered-by-an-ether-a56814c5",
       "channel": "tech",
       "category": "gadgets",
       "categoryFa": "گجت و موبایل",
-      "titleFa": "10 devices that can be powered by an Ethernet cable",
+      "titleFa": "10 دستگاهی که می توانند با کابل اترنت تغذیه شوند",
       "titleEn": "10 devices that can be powered by an Ethernet cable",
       "isPersianSource": false,
-      "summaryFa": "گزارش جدید Engadget دربارهٔ «10 devices that can be powered by an Ethernet cable» در بخش گجت و محصولات دیجیتال منتشر شد که جنبه‌های فنی و تازه‌ترین جزئیات این رویداد را بررسی می‌کند. برای مطالعهٔ متن کامل، تحلیل‌ها و جزئیات اصلی می‌توانید از طریق لینک مرجع اقدام کنید.",
+      "summaryFa": "اگر هیچ پریز برق در نقطه ای از خانه شما در دسترس نیست، استفاده از دستگاه Power over Ethernet می تواند راه حل آسان تری باشد. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر Engadget منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
       "highlightsFa": [
         "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
         "منبع اصلی انتشار: Engadget"
@@ -335,7 +774,7 @@ window.__VALHALLA_TECH_NEWS__ = {
       "url": "https://www.engadget.com/2352438/devices-you-can-power-with-ethernet/",
       "publishedAt": "2026-12-27T00:15:00+00:00",
       "alsoReportedBy": [],
-      "featured": true
+      "featured": false
     },
     {
       "id": "tech-is-it-safe-to-leave-led-lights-on-24-7-5ec6d011",
@@ -386,10 +825,10 @@ window.__VALHALLA_TECH_NEWS__ = {
       "channel": "tech",
       "category": "software",
       "categoryFa": "نرم‌افزار و امنیت",
-      "titleFa": "Microsoft Helps Optimize Linux Boot Process For Many-Core Systems",
+      "titleFa": "مایکروسافت به بهینه سازی فرآیند بوت لینوکس برای سیستم های چند هسته ای کمک می کند",
       "titleEn": "Microsoft Helps Optimize Linux Boot Process For Many-Core Systems",
       "isPersianSource": false,
-      "summaryFa": "گزارش جدید Phoronix دربارهٔ «Microsoft Helps Optimize Linux Boot Process For Many-Core Systems» در بخش نرم‌افزار و امنیت منتشر شد که جنبه‌های فنی و تازه‌ترین جزئیات این رویداد را بررسی می‌کند. برای مطالعهٔ متن کامل، تحلیل‌ها و جزئیات اصلی می‌توانید از طریق لینک مرجع اقدام کنید.",
+      "summaryFa": "از مایکروسافت برای آخرین بهینه سازی میکرو در فرآیند بوت هسته لینوکس در هنگام راه اندازی سرورهای چند هسته ای یا ماشین های مجازی تشکر می کنیم. این گزارش در حوزهٔ نرم‌افزار و امنیت توسط رسانهٔ معتبر Phoronix منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
       "highlightsFa": [
         "دسته‌بندی موضوعی: نرم‌افزار و امنیت (نرم‌افزار و امنیت)",
         "منبع اصلی انتشار: Phoronix"
@@ -430,10 +869,10 @@ window.__VALHALLA_TECH_NEWS__ = {
       "channel": "tech",
       "category": "gadgets",
       "categoryFa": "گجت و موبایل",
-      "titleFa": "Google Store sets final Pixel 11 & Pixel Watch 5 holiday sale [Ends Sunday]",
+      "titleFa": "Google Store آخرین فروش تعطیلات Pixel 11 و Pixel Watch 5 را تنظیم کرد [یکشنبه پایان می‌یابد]",
       "titleEn": "Google Store sets final Pixel 11 & Pixel Watch 5 holiday sale [Ends Sunday]",
       "isPersianSource": false,
-      "summaryFa": "گزارش جدید 9to5Google دربارهٔ «Google Store sets final Pixel 11 & Pixel Watch 5 holiday sale [Ends Sunday]» در بخش گجت و محصولات دیجیتال منتشر شد که جنبه‌های فنی و تازه‌ترین جزئیات این رویداد را بررسی می‌کند. برای مطالعهٔ متن کامل، تحلیل‌ها و جزئیات اصلی می‌توانید از طریق لینک مرجع اقدام کنید.",
+      "summaryFa": "پس از جمعه سیاه و دوشنبه سایبری، فروشگاه Google ایالات متحده در روز یکشنبه آخرین تخفیف های تعطیلات را برای سری پیکسل 11 و پیکسل واچ 5 ارائه کرد. بیشتر…. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر 9to5Google منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
       "highlightsFa": [
         "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
         "منبع اصلی انتشار: 9to5Google"
@@ -474,10 +913,10 @@ window.__VALHALLA_TECH_NEWS__ = {
       "channel": "tech",
       "category": "gadgets",
       "categoryFa": "گجت و موبایل",
-      "titleFa": "Upgrade to Apple Watch Series 12 or Ultra 4? Here’s how to get the most out of it",
+      "titleFa": "به اپل واچ سری 12 یا اولترا 4 ارتقا دهید؟ در اینجا نحوه استفاده حداکثری از آن آورده شده است",
       "titleEn": "Upgrade to Apple Watch Series 12 or Ultra 4? Here’s how to get the most out of it",
       "isPersianSource": false,
-      "summaryFa": "گزارش جدید 9to5Mac دربارهٔ «Upgrade to Apple Watch Series 12 or Ultra 4? Here’s how to get the most out of it» در بخش گجت و محصولات دیجیتال منتشر شد که جنبه‌های فنی و تازه‌ترین جزئیات این رویداد را بررسی می‌کند. برای مطالعهٔ متن کامل، تحلیل‌ها و جزئیات اصلی می‌توانید از طریق لینک مرجع اقدام کنید.",
+      "summaryFa": "اگر برای کریسمس یک اپل واچ سری 12 یا اولترا 4 دارید، می‌توانید فوراً ضربان قلب زنده و تعداد قدم‌هایتان را روی صفحه ساعت خود قرار دهید. عدد سوم، امتیاز آمادگی شما، کمی بیشتر طول می کشد. آمادگی حداقل به داده های هفت شب خواب نیاز دارد. اگر ردیابی خواب را در شب کریسمس شروع کرده باشید، می توانید با اولین امتیاز خود در روز سال نو بیدار شوید. این چیزی است که من امروز تنظیم کردم. بیشتر…. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر 9to5Mac منتشر شده است.",
       "highlightsFa": [
         "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
         "منبع اصلی انتشار: 9to5Mac"
@@ -496,10 +935,10 @@ window.__VALHALLA_TECH_NEWS__ = {
       "channel": "tech",
       "category": "hardware",
       "categoryFa": "سخت‌افزار و تراشه",
-      "titleFa": "NVIDIA’s RTX 3090 Runs Alibaba’s Qwen4 35B AI at Over 300 Tokens per Second Without Windows, Linux, or CUDA, 2.6x Faster Than llama.cpp",
+      "titleFa": "RTX 3090 NVIDIA با هوش مصنوعی Qwen4 35B Alibaba با بیش از 300 توکن در ثانیه بدون ویندوز، لینوکس یا CUDA، 2.6 برابر سریعتر از llama.cpp اجرا می کند.",
       "titleEn": "NVIDIA’s RTX 3090 Runs Alibaba’s Qwen4 35B AI at Over 300 Tokens per Second Without Windows, Linux, or CUDA, 2.6x Faster Than llama.cpp",
       "isPersianSource": false,
-      "summaryFa": "گزارش جدید Wccftech دربارهٔ «NVIDIA’s RTX 3090 Runs Alibaba’s Qwen4 35B AI at Over 300 Tokens per Second Without Windows, Linux, or CUDA, 2.6x Faster Than llama.cpp» در بخش سخت‌افزار منتشر شد که جنبه‌های فنی و تازه‌ترین جزئیات این رویداد را بررسی می‌کند. برای مطالعهٔ متن کامل، تحلیل‌ها و جزئیات اصلی می‌توانید از طریق لینک مرجع اقدام کنید.",
+      "summaryFa": "شش سال پس از معرفی، GeForce RTX 3090 NVIDIA همچنان به توانایی قابل توجهی در اجرای مدل‌های پیشرفته هوش مصنوعی محلی ثابت می‌کند. الکسی فاتیو، توسعه‌دهنده، اکنون بدون تکیه بر سیستم عامل معمولی یا پلتفرم نرم‌افزار CUDA NVIDIA، توانسته است Qwen4-35B-A3B علی‌بابا را با استفاده از موتور استنتاج مبتنی بر مونتاژ به بیش از 300 توکن در ثانیه در یک RTX 3090 برساند. گزارش شده است که موتور استنتاج منبع باز llm.asm عملکرد قبلی خود را در RTX 3090 قدیمی انویدیا دو برابر کرده است هفته گذشته، آزمایش جالب Fateev را شامل یک درایو فلش USB قابل بوت 16 گیگابایتی پوشش دادیم که به یک رایانه معمولی اجازه می داد. این گزارش در حوزهٔ سخت‌افزار توسط رسانهٔ معتبر Wccftech منتشر شده است.",
       "highlightsFa": [
         "دسته‌بندی موضوعی: سخت‌افزار و تراشه (سخت‌افزار)",
         "منبع اصلی انتشار: Wccftech"
@@ -1481,446 +1920,6 @@ window.__VALHALLA_TECH_NEWS__ = {
       "alsoReportedBy": [
         "Tom's Hardware"
       ],
-      "featured": false
-    },
-    {
-      "id": "tech-the-17-top-automotive-transportation-space-55f67c03",
-      "channel": "tech",
-      "category": "ai",
-      "categoryFa": "هوش مصنوعی",
-      "titleFa": "17 استارتاپ برتر فناوری خودرو، حمل‌ونقل، فضا و دفاعی از Disrupt Startup Battlefield",
-      "titleEn": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
-      "isPersianSource": false,
-      "summaryFa": "هر ساله، مسابقه ارائه ایده Startup Battlefield شرکت TechCrunch هزاران متقاضی را جذب می‌کند. در اینجا لیست کامل شرکت‌های منتخب Startup Battlefield 200 در بخش خودرو/حمل‌ونقل و فضا، همراه با توضیحی درباره ویژگی‌های خاص آنها ارائه شده است. این گزارش در حوزهٔ هوش مصنوعی توسط رسانهٔ معتبر TechCrunch منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: هوش مصنوعی (هوش مصنوعی)",
-        "منبع اصلی انتشار: TechCrunch"
-      ],
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/startup-ideas.png?resize=1200,600",
-      "sourceId": "techcrunch",
-      "sourceName": "TechCrunch",
-      "sourceHomepage": "https://techcrunch.com/",
-      "url": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/",
-      "publishedAt": "2026-12-26T16:00:00+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-morpho-uv-desktop-3d-printer-review-bigger-c69f936f",
-      "channel": "tech",
-      "category": "hardware",
-      "categoryFa": "سخت‌افزار و تراشه",
-      "titleFa": "بررسی پرینتر رومیزی سه‌بعدی Morpho UV: چاپ‌های بزرگ‌تر و پررنگ‌تر با بوی کمتر",
-      "titleEn": "Morpho UV desktop 3D printer review: Bigger, vibrant prints with less odor",
-      "isPersianSource": false,
-      "summaryFa": "چاپ «بافت‌دار» UV یک فناوری فوق‌العاده جذاب است که بالاخره در حال ورود به خانه‌های کاربران است. ما برای اولین بار در Open Sauce با چاپگر UV Morpho آشنا شدیم و از آن زمان تاکنون من آن را (و چند نمونه از رقبای آن را) در نمایشگاه‌های چاپ سه‌بعدی و لیزر در طول سال دیده‌ام که مورد توجه عموم قرار می‌گیرند. پرینتر UV Morpho برای چاپ بافت صاف و برجسته روی بستر انتخابی شما تنظیم شده است. از نظر فنی قادر به تولید یک چاپ سه‌بعدی مستقل (تا ارتفاع 60 میلی‌متر) است، اما مورفو. این گزارش در حوزهٔ سخت‌افزار توسط رسانهٔ معتبر Tom's Hardware منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: سخت‌افزار و تراشه (سخت‌افزار)",
-        "منبع اصلی انتشار: Tom's Hardware"
-      ],
-      "image": "https://cdn.mos.cms.futurecdn.net/9WeeofiUmkquXeSAe3aiog-1920-80.jpg",
-      "sourceId": "toms-hardware",
-      "sourceName": "Tom's Hardware",
-      "sourceHomepage": "https://www.tomshardware.com/",
-      "url": "https://www.tomshardware.com/3d-printing/morpho-uv-desktop-3d-printer-review-bigger-vibrant-prints-with-less-odor",
-      "publishedAt": "2026-12-26T16:00:00+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-apple-finally-made-a-touchscreen-macbook-h-e99150f4",
-      "channel": "tech",
-      "category": "gadgets",
-      "categoryFa": "گجت و موبایل",
-      "titleFa": "اپل بالاخره یک مک‌بوک با صفحه نمایش لمسی ساخت: در اینجا می‌توانید ببینید که چه زمانی سایر مدل‌های این سری ممکن است به آن بپیوندند.",
-      "titleEn": "Apple finally made a touchscreen MacBook: Here’s when the rest of the lineup may follow",
-      "isPersianSource": false,
-      "summaryFa": "اپل در پاییز امسال اولین MacBook Pro لمسی خود را عرضه کرد. خود صفحه نمایش لمسی با استقبال نسبتاً سردی مواجه شد و برخی معتقد بودند که اپل کار چندانی برای اثبات ارزش صفحه نمایش لمسی در لپ‌تاپ انجام نداده است. شخصاً فکر می‌کنم این یک ویژگی خوب است که داشته باشیم – حتی اگر پس از دهه‌ها اصرار اپل مبنی بر اینکه هرگز چنین کاری نخواهد کرد، عرضه شده باشد. چه طرفدار صفحه لمسی باشید و چه نباشید، اکنون این ویژگی بخشی از سری مک‌بوک است، به این معنی که احتمالاً در نهایت در سایر مدل‌های مک‌بوک نیز عرضه خواهد شد. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر 9to5Mac منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
-        "منبع اصلی انتشار: 9to5Mac"
-      ],
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/macbook-pro-proled-xdr-touch-hand.jpg?quality=82&strip=all&w=1600",
-      "sourceId": "9to5mac",
-      "sourceName": "9to5Mac",
-      "sourceHomepage": "https://9to5mac.com/",
-      "url": "https://9to5mac.com/2026/12/26/apple-macbook-heres-when-the-rest-of-the-lineup-will-switch-to-touch/",
-      "publishedAt": "2026-12-26T15:50:20+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-coinbase-confirms-christmas-day-exploit-af-9b2c4d7d",
-      "channel": "tech",
-      "category": "software",
-      "categoryFa": "نرم‌افزار و امنیت",
-      "titleFa": "کوین‌بیس (Coinbase) پس از برداشت 80 میلیون دلار ارز دیجیتال، سوءاستفاده در روز کریسمس را تأیید می‌کند",
-      "titleEn": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
-      "isPersianSource": false,
-      "summaryFa": "صرافی ارز دیجیتال Coinbase تأیید کرده است که عوامل تهدید در روز کریسمس از یک آسیب‌پذیری در پلتفرم این صرافی برای سرقت وجوه شرکتی سوءاستفاده کرده‌اند. این خبر پس از گزارش‌هایی مبنی بر برداشت مشکوک بیش از 86 میلیون دلار ارز دیجیتال منتشر شد. [...]. این گزارش در حوزهٔ نرم‌افزار و امنیت توسط رسانهٔ معتبر BleepingComputer منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: نرم‌افزار و امنیت (نرم‌افزار و امنیت)",
-        "منبع اصلی انتشار: BleepingComputer"
-      ],
-      "image": "https://www.bleepstatic.com/content/hl-images/2025/03/14/coinbase-header-bright.jpg",
-      "sourceId": "bleepingcomputer",
-      "sourceName": "BleepingComputer",
-      "sourceHomepage": "https://www.bleepingcomputer.com/",
-      "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
-      "publishedAt": "2026-12-26T15:32:34+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-tech-8eca85eb",
-      "channel": "tech",
-      "category": "ai",
-      "categoryFa": "هوش مصنوعی",
-      "titleFa": "اخترشناسان نخستین سیگنال رادیویی منتسب به یک سیاره فراخورشیدی را شناسایی کردند",
-      "titleEn": "",
-      "isPersianSource": true,
-      "summaryFa": "اخترشناسان برای نخستین‌بار سیگنال‌های رادیویی منتسب به یک سیاره فراخورشیدی را شناسایی کردند؛ کشفی که از میدان مغناطیسی آن خبر می‌دهد. The post اخترشناسان نخستین سیگنال رادیویی منتسب به یک سیاره فراخورشیدی را شناسایی کردند appeared first on دیجیاتو. این گزارش در حوزهٔ هوش مصنوعی توسط رسانهٔ معتبر دیجیاتو منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: هوش مصنوعی (هوش مصنوعی)",
-        "منبع اصلی انتشار: دیجیاتو"
-      ],
-      "image": "https://static.digiato.com/digiato/2023/09/exoplanet.jpg.webp",
-      "sourceId": "digiato",
-      "sourceName": "دیجیاتو",
-      "sourceHomepage": "https://digiato.com/",
-      "url": "https://digiato.com/astronomy/astronomers-detect-first-radio-signal-directly-from-an-exoplanet",
-      "publishedAt": "2026-12-26T15:30:00+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-doom-the-dark-ages-64-gtx-1080-ti-16c2bc45",
-      "channel": "tech",
-      "category": "hardware",
-      "categoryFa": "سخت‌افزار و تراشه",
-      "titleFa": "اجرای بازی DOOM: The Dark Ages با 64 فریم روی گرافیک GTX 1080 Ti بدون ری تریسینگ اجباری",
-      "titleEn": "",
-      "isPersianSource": true,
-      "summaryFa": "تقریباً یک دهه پس از عرضه کارت گرافیک افسانه‌ای GeForce GTX 1080 Ti انویدیا همچنان انتظارات را به چالش می‌کشد. مادسازی با نام MrKrut0y یک لایه سازگاری آزمایشی به نام DoomPascal توسعه داده که طبق گزارش‌ها امکان اجرای بازی DOOM: The Dark Ages را روی پرچم‌دار قدیمی معماری پاسکال با وجود نداشتن سخت‌افزار اختصاصی ری تریسینگ فراهم می‌کند. نکته جالب‌تر اینکه این پروژه با کمک هوش مصنوعی مولد توسعه یافته است. همچنین پث تریسینگ به پورت غیررسمی GTA 6 اضافه شده است. این گزارش در حوزهٔ سخت‌افزار توسط رسانهٔ معتبر سخت‌افزار مگ منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: سخت‌افزار و تراشه (سخت‌افزار)",
-        "منبع اصلی انتشار: سخت‌افزار مگ"
-      ],
-      "image": "https://sakhtafzarmag.com/wp-content/uploads/2026/12/gtx-1080-ti-doom-the-dark-ages-doompascal-576x324.jpg",
-      "sourceId": "sakhtafzarmag",
-      "sourceName": "سخت‌افزار مگ",
-      "sourceHomepage": "https://www.sakhtafzarmag.com/",
-      "url": "https://sakhtafzarmag.com/gtx-1080-ti-doom-the-dark-ages-doompascal/",
-      "publishedAt": "2026-12-26T15:30:00+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-playstation-portal-reportedly-runs-steam-l-9654aa4b",
-      "channel": "tech",
-      "category": "hardware",
-      "categoryFa": "سخت‌افزار و تراشه",
-      "titleFa": "طبق گزارش‌ها، PlayStation Portal روی جدیدترین فریم‌ور جیل‌بریک‌شده، Steam Link را اجرا می‌کند",
-      "titleEn": "PlayStation Portal reportedly runs Steam Link on latest jailbroken firmware",
-      "isPersianSource": false,
-      "summaryFa": "طبق گزارش‌ها، PlayStation Portal با آخرین فریمور 8.0.0 جیل‌بریک شده است و Steam Link اکنون روی آن کار می‌کند. کنسول دستی سونی می‌تواند از استریم بازی‌های رایانه‌های شخصی پشتیبانی کند. دیروز در مورد انتشار qLiteOut، یک... ادامه مطلب: طبق گزارش‌ها، PlayStation Portal روی جدیدترین فریم‌ور جیل‌بریک‌شده، Steam Link را اجرا می‌کند. این گزارش در حوزهٔ سخت‌افزار توسط رسانهٔ معتبر VideoCardz منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: سخت‌افزار و تراشه (سخت‌افزار)",
-        "منبع اصلی انتشار: VideoCardz"
-      ],
-      "image": "https://cdn.videocardz.com/1/2026/12/PLAYSTATION-PORTAL-STEAM-LINK.webp",
-      "sourceId": "videocardz",
-      "sourceName": "VideoCardz",
-      "sourceHomepage": "https://videocardz.com/",
-      "url": "https://videocardz.com/newz/playstation-portal-reportedly-runs-steam-link-on-latest-jailbroken-firmware",
-      "publishedAt": "2026-12-26T15:18:11+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-tech-464b6006",
-      "channel": "tech",
-      "category": "software",
-      "categoryFa": "نرم‌افزار و امنیت",
-      "titleFa": "مرکز پژوهش‌های مجلس: مشارکت بخش خصوصی در تنظیم‌گری نباید تشریفاتی باشد",
-      "titleEn": "",
-      "isPersianSource": true,
-      "summaryFa": "مشارکت بخش خصوصی در تنظیم‌گری نباید به حضور در جلسات مشورتی و اظهارنظر درباره پیش‌نویس مقررات محدود شود، بلکه فعالان اقتصادی باید در تعیین اولویت‌های سیاست‌گذار و تدوین مقررات نیز نقش ایفا کنند. مرکز پژوهش‌های مجلس در گزارشی با بررسی تجربه هفت کشور، تشریفاتی شدن مشارکت، نبود ضمانت اجرایی پیشنهادها و ضعف اعتماد میان دولت و بخش خصوصی را از مهم‌ترین موانع مشارکت موثر فعالان اقتصادی در مقررات‌گذاری دانسته است. به گزارش پیوست، مرکز پژوهش‌های مجلس در گزارش «مشارکت بخش خصوصی در مقررات‌گذاری؛ چارچوب مفهومی و مطالعه تطبیقی»، بر ضرورت تغییر رویکرد دولت‌ها در مقررات‌گذاری تاکید کرده است. بر اساس این گزارش، پیچیده‌تر شدن. این گزارش در حوزهٔ نرم‌افزار و امنیت توسط رسانهٔ معتبر پیوست منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: نرم‌افزار و امنیت (نرم‌افزار و امنیت)",
-        "منبع اصلی انتشار: پیوست"
-      ],
-      "image": "https://peivast.com/wp-content/uploads/2026/12/Golden-Scales-of-Civic-Balance.png",
-      "sourceId": "peivast",
-      "sourceName": "پیوست",
-      "sourceHomepage": "https://peivast.com/",
-      "url": "https://peivast.com/p/273779",
-      "publishedAt": "2026-12-26T14:51:56+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-omarchy-s-easy-install-process-on-qualcomm-928bbcc4",
-      "channel": "tech",
-      "category": "hardware",
-      "categoryFa": "سخت‌افزار و تراشه",
-      "titleFa": "فرآیند نصب آسان Omarchy بر روی سخت‌افزار Qualcomm Snapdragon X2",
-      "titleEn": "Omarchy's Easy Install Process On Qualcomm Snapdragon X2 Hardware",
-      "isPersianSource": false,
-      "summaryFa": "یکی از مشکلات نصب اوبونتو لینوکس یا سایر توزیع‌ها روی اکثر لپ‌تاپ‌های فعلی مجهز به Qualcomm Snapdragon X، نیاز به حفظ پارتیشن Microsoft Windows 11 ARM دستگاه است تا بتوان پس از نصب، ابزار qcom-firmware-extract را نصب و اجرا کرد و فریم‌ور مورد نیاز دستگاه را استخراج نمود تا قابلیت‌هایی مانند وای‌فای، گرافیک و صدا فعال شوند. تعداد کمی از فروشندگان لپ‌تاپ‌های Snapdragon X مشخصات سیستم خود را به بالادست منتقل کرده‌اند. این گزارش در حوزهٔ سخت‌افزار توسط رسانهٔ معتبر Phoronix منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: سخت‌افزار و تراشه (سخت‌افزار)",
-        "منبع اصلی انتشار: Phoronix"
-      ],
-      "image": "",
-      "sourceId": "phoronix",
-      "sourceName": "Phoronix",
-      "sourceHomepage": "https://www.phoronix.com/",
-      "url": "https://www.phoronix.com/review/omarchy-snapdragon-x2",
-      "publishedAt": "2026-12-26T14:39:09+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-japannext-launches-a-49-inch-monitor-so-wi-859776f7",
-      "channel": "tech",
-      "category": "gadgets",
-      "categoryFa": "گجت و موبایل",
-      "titleFa": "JAPANNEXT یک مانیتور 49 اینچی عرضه می‌کند که آنقدر عریض است که حتی این عنوان بی‌جهت طولانی هم روی آن جا می‌شود",
-      "titleEn": "JAPANNEXT launches a 49-inch monitor so wide that even this unnecessarily long title fits on it",
-      "isPersianSource": false,
-      "summaryFa": "JAPANNEXT مانیتور فوق‌العریض 49 اینچی 32:9 با قیمت 678 دلار و وضوح 5120×1440 را عرضه می‌کند JAPANNEXT مانیتور فوق‌العریض 49 اینچی JN-49V120DQ-HSC9 را که مبتنی بر یک پنل VA خمیده است، عرضه کرده است. این نمایشگر دارای... ادامه مطلب: JAPANNEXT مانیتور 49 اینچی را عرضه می‌کند که آنقدر عریض است که حتی این عنوان بی‌جهت طولانی هم روی آن جا می‌شود. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر VideoCardz منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
-        "منبع اصلی انتشار: VideoCardz"
-      ],
-      "image": "https://cdn.videocardz.com/1/2026/12/JAPANNEXT-32-9-SUPER-ULTRAWIDE-MONITOR.jpg",
-      "sourceId": "videocardz",
-      "sourceName": "VideoCardz",
-      "sourceHomepage": "https://videocardz.com/",
-      "url": "https://videocardz.com/newz/japannext-launches-a-49-inch-monitor-so-wide-that-even-this-unnecessarily-long-title-fits-on-it",
-      "publishedAt": "2026-12-26T14:32:51+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-kali-linux-2026-4-released-with-5-new-tool-a9693e80",
-      "channel": "tech",
-      "category": "software",
-      "categoryFa": "نرم‌افزار و امنیت",
-      "titleFa": "Kali Linux 2026.4 با 5 ابزار جدید و GNOME 51 منتشر شد",
-      "titleEn": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
-      "isPersianSource": false,
-      "summaryFa": "نسخه 2026.4 کالی لینوکس، آخرین به‌روزرسانی این سیستم‌عامل در سال جاری، منتشر شد. این نسخه شامل پنج ابزار هک جدید، محیط دسکتاپ GNOME 51، به‌روزرسانی‌های امنیتی متعدد و بهبود پشتیبانی Kali NetHunter از ساعت‌های هوشمند است. [...]. این گزارش در حوزهٔ نرم‌افزار و امنیت توسط رسانهٔ معتبر BleepingComputer منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: نرم‌افزار و امنیت (نرم‌افزار و امنیت)",
-        "منبع اصلی انتشار: BleepingComputer"
-      ],
-      "image": "https://www.bleepstatic.com/content/hl-images/2025/09/24/Kali.jpg",
-      "sourceId": "bleepingcomputer",
-      "sourceName": "BleepingComputer",
-      "sourceHomepage": "https://www.bleepingcomputer.com/",
-      "url": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
-      "publishedAt": "2026-12-26T14:31:40+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-aorus-sleep-f9c8b4dc",
-      "channel": "tech",
-      "category": "hardware",
-      "categoryFa": "سخت‌افزار و تراشه",
-      "titleFa": "لپ‌ تاپ گیمینگ AORUS گیگابایت در حالت Sleep کیبورد خودش را ذوب کرد!",
-      "titleEn": "",
-      "isPersianSource": true,
-      "summaryFa": "مالک این لپ‌ تاپ می‌گوید آسیب‌های حرارتی عمدتاً در قسمت بالای لوله‌های انتقال حرارت پردازنده و گرافیک متمرکز شده‌اند. همچنین گیگابایت بازگشت RTX 3070 Ti با پردازنده گرافیکی قدرتمند GA102 را در بازار اروپا تایید کرده است. لپ‌ تاپ AORUS در طول شب دچار آسیب حرارتی گسترده شد یکی از دارندگان لپ‌ تاپ گیمینگ AORUS 15 XE4 گیگابایت از یک مورد غیرمعمول داغ شدن بیش از حد دستگاه خبر داده است. این کاربر ایتالیایی ردیت لپ‌ تاپ خود را در حالی که در آن بسته بود یک شب تا صبح بدون استفاده رها کرد و انتظار داشت دستگاه وارد حالت Sleep شود. این گزارش در حوزهٔ سخت‌افزار توسط رسانهٔ معتبر سخت‌افزار مگ منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: سخت‌افزار و تراشه (سخت‌افزار)",
-        "منبع اصلی انتشار: سخت‌افزار مگ"
-      ],
-      "image": "https://sakhtafzarmag.com/wp-content/uploads/2026/12/MELTED-AORUS-LAPTOP-Keyboard-576x324.jpg",
-      "sourceId": "sakhtafzarmag",
-      "sourceName": "سخت‌افزار مگ",
-      "sourceHomepage": "https://www.sakhtafzarmag.com/",
-      "url": "https://sakhtafzarmag.com/gigabyte-aorus-laptop-keyboard-melted/",
-      "publishedAt": "2026-12-26T14:30:00+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-apple-work-the-password-you-type-twice-a-w-79cf1acb",
-      "channel": "tech",
-      "category": "software",
-      "categoryFa": "نرم‌افزار و امنیت",
-      "titleFa": "Apple @ Work: رمز عبوری که دو بار در هفته تایپ می‌کنید ضعیف‌ترین حلقه امنیتی در مک شماست",
-      "titleEn": "Apple @ Work: The password you type twice a week is the weakest security link on your Mac",
-      "isPersianSource": false,
-      "summaryFa": "Apple @ Work منحصراً توسط Mosyle، تنها پلتفرم یکپارچه Apple، در اختیار شما قرار می‌گیرد. Mosyle تنها راه‌حلی است که تمام راه‌حل‌های لازم برای پیاده‌سازی، مدیریت و محافظت یکپارچه و خودکار از دستگاه‌های Apple در محل کار را در یک پلتفرم حرفه‌ای واحد ادغام می‌کند. بیش از 45,000 سازمان به Mosyle اعتماد دارند تا میلیون‌ها دستگاه Apple را بدون هیچ زحمتی و با هزینه‌ای مقرون‌به‌صرفه آماده کار کند. همین امروز درخواست دوره آزمایشی تمدید شده خود را بدهید و متوجه شوید که چرا Mosyle همه چیز است. این گزارش در حوزهٔ نرم‌افزار و امنیت توسط رسانهٔ معتبر 9to5Mac منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: نرم‌افزار و امنیت (نرم‌افزار و امنیت)",
-        "منبع اصلی انتشار: 9to5Mac"
-      ],
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/06/apple-at-work-27.jpg?quality=82&strip=all&w=1600",
-      "sourceId": "9to5mac",
-      "sourceName": "9to5Mac",
-      "sourceHomepage": "https://9to5mac.com/",
-      "url": "https://9to5mac.com/2026/12/26/the-password-you-type-twice-a-week-is-the-weakest-link-on-your-mac/",
-      "publishedAt": "2026-12-26T14:26:00+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-qr-65656d04",
-      "channel": "tech",
-      "category": "ai",
-      "categoryFa": "هوش مصنوعی",
-      "titleFa": "محققان یک مدل هوش مصنوعی را در کد QR با حجم فقط ۲٫۸ کیلوبایت فشرده کردند",
-      "titleEn": "",
-      "isPersianSource": true,
-      "summaryFa": "این مدل ۸۹۷۹ پارامتر دارد و پس از اسکن کد، بدون نیاز به دانلود اجرا می‌شود. The post محققان یک مدل هوش مصنوعی را در کد QR با حجم فقط ۲٫۸ کیلوبایت فشرده کردند appeared first on دیجیاتو. این گزارش در حوزهٔ هوش مصنوعی توسط رسانهٔ معتبر دیجیاتو منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: هوش مصنوعی (هوش مصنوعی)",
-        "منبع اصلی انتشار: دیجیاتو"
-      ],
-      "image": "https://static.digiato.com/digiato/2026/12/QR-to-Voice-AI-Connection1-4.webp",
-      "sourceId": "digiato",
-      "sourceName": "دیجیاتو",
-      "sourceHomepage": "https://digiato.com/",
-      "url": "https://digiato.com/artificial-intelligence/ai-lab-crams-text-to-speech-ai-into-a-qr-code",
-      "publishedAt": "2026-12-26T14:12:00+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-tech-9ff724bd",
-      "channel": "tech",
-      "category": "software",
-      "categoryFa": "نرم‌افزار و امنیت",
-      "titleFa": "مهلت یک‌ماهه برای تعیین مرجع صدور مجوز انواع رمزدارایی‌ها",
-      "titleEn": "",
-      "isPersianSource": true,
-      "summaryFa": "هیات مقررات‌زدایی و بهبود محیط کسب‌وکار، کارگروه ویژه اقتصاد دیجیتال را مکلف کرد ظرف یک ماه مصادیق انواع رمزدارایی‌ها و مرجع صدور مجوز هر یک از آنها را مشخص کند. دستگاه‌های متولی صدور مجوز نیز موظف شده‌اند ظرف یک ماه پس از ابلاغ مصوبه کارگروه ویژه اقتصاد دیجیتال، کاربرگ صدور مجوز فعالیت در این حوزه را برای تصویب به دبیرخانه هیات مقررات‌زدایی ارسال کنند. به گزارش پیوست، طبق مصوبه هیات مقررات زدایی که اول دی ماه ابلاغ شده است،کارگروه ویژه اقتصاد دیجیتال موظف شده ظرف یک ماه مصادیق انواع رمزدارایی‌ها، اعم از رمزپول‌ها و رمزارزها، و دستگاه مرجع صدور مجوز هر یک از آنها را مشخص کند. پس از آن، تصویب کاربرگ مجوز انواع. این گزارش در حوزهٔ نرم‌افزار و امنیت توسط رسانهٔ معتبر پیوست منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: نرم‌افزار و امنیت (نرم‌افزار و امنیت)",
-        "منبع اصلی انتشار: پیوست"
-      ],
-      "image": "https://peivast.com/wp-content/uploads/2026/12/moghararatzodaee-724x1024.jpg",
-      "sourceId": "peivast",
-      "sourceName": "پیوست",
-      "sourceHomepage": "https://peivast.com/",
-      "url": "https://peivast.com/p/273767",
-      "publishedAt": "2026-12-26T14:09:39+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-top-stories-new-things-in-ios-27-3-apple-s-dfa4fb2b",
-      "channel": "tech",
-      "category": "software",
-      "categoryFa": "نرم‌افزار و امنیت",
-      "titleFa": "مهم‌ترین اخبار: موارد جدید در iOS 27.3، محصول سال 2026 اپل و موارد دیگر",
-      "titleEn": "Top Stories: New Things in iOS 27.3, Apple's 2026 Product of the Year, and More",
-      "isPersianSource": false,
-      "summaryFa": "سال 2026 رو به پایان است و در دنیای اپل، این هفته شاهد بررسی دیگری از به‌روزرسانی اخیر iOS 27.3 و دور جدیدی از به‌روزرسانی‌های امنیتی 27.3.1 بودیم، در حالی که ایرپادهای نمادین اپل به یک نقطه عطف رسیدند. ما همچنین انتخاب‌های خود را برای محصول سال اپل انجام دادیم و در مورد برخی شایعات درباره آیفون 18 آینده، یک تغییر بالقوه مهم در برنامه Photos و موارد دیگر صحبت کردیم، بنابراین برای اطلاع از تمام جزئیات، ادامه مطلب را در زیر بخوانید! سرفصل‌های برتر 10 قابلیت جدیدی که آیفون شما در iOS 27.3 می‌تواند انجام دهد نسخه منتشرشده توسط اپل. این گزارش در حوزهٔ نرم‌افزار و امنیت توسط رسانهٔ معتبر MacRumors منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: نرم‌افزار و امنیت (نرم‌افزار و امنیت)",
-        "منبع اصلی انتشار: MacRumors"
-      ],
-      "image": "https://images.macrumors.com/article-new/2026/12/top-stories-2026-12-26.jpg",
-      "sourceId": "macrumors",
-      "sourceName": "MacRumors",
-      "sourceHomepage": "https://www.macrumors.com/",
-      "url": "https://www.macrumors.com/2026/12/26/top-stories-new-things-ios-27-3/",
-      "publishedAt": "2026-12-26T14:00:13+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-tech-556c29e2",
-      "channel": "tech",
-      "category": "software",
-      "categoryFa": "نرم‌افزار و امنیت",
-      "titleFa": "پذیره‌نویسی صندوق ارزی ترنج سامان با بازده پیش‌بینی‌شده ۵ درصد آغاز شد",
-      "titleEn": "",
-      "isPersianSource": true,
-      "summaryFa": "پذیره‌نویسی صندوق ارزی ترنج سامان با بازده پیش‌بینی‌شده سالانه ۵ درصد آغاز شد. حداقل و حداکثر سرمایه‌گذاری هر شخص در این صندوق به‌ترتیب ۱۰۰ دلار و ۵۰۰ هزار دلار تعیین شده است. به‌گزاشر پیوست، معاون مدیریت دارایی هلدینگ ترنج، هدف از تاسیس این صندوق را علاوه بر حفظ ارزش دارایی‌های ارزی سرمایه‌گذاران و ایجاد امکان کسب سود دلاری، مولدسازی ارزهای نگهداری‌شده و استفاده از این منابع برای تامین مالی فعالیت‌های اقتصادی عنوان کرد. بهادر برهان، معاون مدیریت دارایی هلدینگ ترنج حفظ قدرت خرید را یکی از مهم‌ترین دلایل سرمایه‌گذاری افراد در اقتصاد تورمی دانست. این گزارش در حوزهٔ نرم‌افزار و امنیت توسط رسانهٔ معتبر پیوست منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: نرم‌افزار و امنیت (نرم‌افزار و امنیت)",
-        "منبع اصلی انتشار: پیوست"
-      ],
-      "image": "https://peivast.com/wp-content/uploads/2026/12/photo_2026-12-26_17-09-58-1024x768.jpg",
-      "sourceId": "peivast",
-      "sourceName": "پیوست",
-      "sourceHomepage": "https://peivast.com/",
-      "url": "https://peivast.com/p/273762",
-      "publishedAt": "2026-12-26T13:53:04+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-end-to-end-nvme-dell-powerstore-aedfd40e",
-      "channel": "tech",
-      "category": "hardware",
-      "categoryFa": "سخت‌افزار و تراشه",
-      "titleFa": "تفاوت معماری End-to-End NVMe در Dell PowerStore با آرایه‌های هیبریدی؛ بررسی گلوگاه کنترلر و درایو",
-      "titleEn": "",
-      "isPersianSource": true,
-      "summaryFa": "معماری End-to-End NVMe در Dell PowerStore با حذف پروتکل‌های قدیمی و استفاده از ارتباط مستقیم میان میزبان، کنترلرهای فعال-فعال و درایوهای NVMe، گلوگاه‌های سنتی آرایه‌های هیبریدی را برطرف کرده و با کاهش چشمگیر تاخیر و افزایش IOPS، مسیر انتقال داده را برای پردازش‌های حساس سازمانی بهینه‌سازی می‌کند. تفاوت معماری End-to-End NVMe در Dell PowerStore با آرایه‌های هیبریدی در پلتفرم تمام‌فلش Dell PowerStore، هر دو نود در محفظه پایه به‌صورت فعال-فعال (Active/Active) وظیفه پردازش ورودی و خروجی میزبان‌ها را بر عهده دارند تا منابع سخت‌افزاری به‌طور کامل به کار گرفته شوند. این معماری با پشتیبانی از پروتکل‌های NVMe/FC و. این گزارش در حوزهٔ سخت‌افزار توسط رسانهٔ معتبر سخت‌افزار مگ منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: سخت‌افزار و تراشه (سخت‌افزار)",
-        "منبع اصلی انتشار: سخت‌افزار مگ"
-      ],
-      "image": "https://sakhtafzarmag.com/wp-content/uploads/2026/12/dell-powerstore-nvme-vs-hybrid-arrays-576x324.jpg",
-      "sourceId": "sakhtafzarmag",
-      "sourceName": "سخت‌افزار مگ",
-      "sourceHomepage": "https://www.sakhtafzarmag.com/",
-      "url": "https://sakhtafzarmag.com/dell-powerstore-nvme-vs-hybrid-arrays/",
-      "publishedAt": "2026-12-26T13:45:54+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-price-hikes-cause-steam-deck-sales-to-plum-57a8d654",
-      "channel": "tech",
-      "category": "hardware",
-      "categoryFa": "سخت‌افزار و تراشه",
-      "titleFa": "افزایش قیمت‌ها باعث کاهش ۷۵ درصدی فروش Steam Deck شده است و تخمین زده می‌شود که تعداد دستگاه‌های ارسال‌شده در سال ۲۰۲۶ به تنها ۲۷۰,۰۰۰ دستگاه برسد.",
-      "titleEn": "Price Hikes Cause Steam Deck Sales To Plummet By 75%, With Estimated Shipments Falling To Just 270,000 Units In 2026",
-      "isPersianSource": false,
-      "summaryFa": "افزایش قابل‌توجه قیمت‌ها تأثیر زیادی بر فروش کنسول‌های دستی گیمینگ ارزان‌قیمت و محبوب گذاشت، به‌طوری‌که داده‌های جدید نشان می‌دهد امسال کمتر از 300 هزار دستگاه از این کنسول‌ها فروخته شده است. داده‌های Boiling Steam نشان می‌دهد که تعداد کنسول‌های دستی Steam Deck در سال 2026 بین 200,000 تا 340,000 دستگاه بوده است، در حالی که این رقم در سال گذشته بین 900,000 تا 1.4 میلیون دستگاه بوده است. امسال برای بخش مصرف‌کننده سال دشواری بوده است، زیرا افزایش شدید قیمت قطعات، قیمت رایانه‌های شخصی را به سطحی فراتر از توان خرید مصرف‌کنندگان رسانده است. کنسول‌های دستی بازی نیز از این قاعده مستثنی نیستند، زیرا قیمت‌های RAM و SSD همچنان. این گزارش در حوزهٔ سخت‌افزار توسط رسانهٔ معتبر Wccftech منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: سخت‌افزار و تراشه (سخت‌افزار)",
-        "منبع اصلی انتشار: Wccftech"
-      ],
-      "image": "https://cdn.wccftech.com/wp-content/uploads/2024/11/Steam-Deck-OLED-Limited-Edition-White.jpg",
-      "sourceId": "wccftech",
-      "sourceName": "Wccftech",
-      "sourceHomepage": "https://wccftech.com/",
-      "url": "https://wccftech.com/price-hikes-cause-steam-deck-sales-to-plummet-by-75/",
-      "publishedAt": "2026-12-26T13:44:06+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-tech-93c9dae4",
-      "channel": "tech",
-      "category": "software",
-      "categoryFa": "نرم‌افزار و امنیت",
-      "titleFa": "سرمایکس؛ واریز فعال است، اما زمان برداشت و تسویه نامشخص",
-      "titleEn": "",
-      "isPersianSource": true,
-      "summaryFa": "کاربران صرافی رمزارزی سرمایکس از تاخیر چند هفته‌ای در برداشت دارایی‌های ریالی و رمزارزی به پیوست خبر داده‌اند. برخی از این کاربران بیش از یک ماه است که در انتظار دریافت دارایی خود هستند و پیگیری‌هایشان از پشتیبانی این صرافی نیز بی‌نتیجه مانده است. پشتیبانی سرمایکس در پاسخ به پیگیری پیوست، دلیل تاخیر در برداشت‌ها را به‌روزرسانی زیرساخت‌ها اعلام کرده و گفته است امکان تعیین بازه زمانی مشخصی برای تسویه وجود ندارد. به گزارش پیوست، اعتراض کاربران سرمایکس به وضعیت برداشت دارایی‌هایشان محدود به هفته‌های اخیر نیست. این گزارش در حوزهٔ نرم‌افزار و امنیت توسط رسانهٔ معتبر پیوست منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: نرم‌افزار و امنیت (نرم‌افزار و امنیت)",
-        "منبع اصلی انتشار: پیوست"
-      ],
-      "image": "https://peivast.com/wp-content/uploads/2026/12/Crypto-Trading-Withdrawal-Delay.png",
-      "sourceId": "peivast",
-      "sourceName": "پیوست",
-      "sourceHomepage": "https://peivast.com/",
-      "url": "https://peivast.com/p/273751",
-      "publishedAt": "2026-12-26T13:33:01+00:00",
-      "alsoReportedBy": [],
       "featured": false
     }
   ]

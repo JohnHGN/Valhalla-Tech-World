@@ -12904,6 +12904,106 @@
       "id": "tech-nvidia-s-rtx-3090-runs-alibaba-s-qwen4-35b-8b5d1a04",
       "firstSeenAt": "2026-12-27T01:17:27.950028+00:00",
       "publishedAt": "2026-12-26T21:45:40+00:00"
+    },
+    "https://digiato.com/artificial-intelligence/harvard-researcher-criticizes-anthropic-claude-conjectures": {
+      "id": "tech-claude-6e2d0642",
+      "firstSeenAt": "2026-12-27T08:28:58.238905+00:00",
+      "publishedAt": "2026-12-27T08:17:00+00:00"
+    },
+    "https://digiato.com/iran-technology-news/wepod-cashback-plan": {
+      "id": "tech-tech-151e1b95",
+      "firstSeenAt": "2026-12-27T08:28:58.238905+00:00",
+      "publishedAt": "2026-12-27T08:10:13+00:00"
+    },
+    "https://digiato.com/iran-technology-news/iran-draft-data-hosting-cloud-services-license": {
+      "id": "tech-tech-47b5bc75",
+      "firstSeenAt": "2026-12-27T08:28:58.238905+00:00",
+      "publishedAt": "2026-12-27T08:09:10+00:00"
+    },
+    "https://zoomit.ir/iran-news/473902-iran-nine-deciles-need-subsidies": {
+      "id": "tech-tech-01b6d042",
+      "firstSeenAt": "2026-12-27T08:28:58.238905+00:00",
+      "publishedAt": "2026-12-27T08:06:41+00:00"
+    },
+    "https://peivast.com/p/273795": {
+      "id": "tech-tech-cacab146",
+      "firstSeenAt": "2026-12-27T08:28:58.238905+00:00",
+      "publishedAt": "2026-12-27T08:00:26+00:00"
+    },
+    "https://zoomit.ir/security/473887-eztv-hacked-malware-replaces-torrents": {
+      "id": "tech-tech-a8561b66",
+      "firstSeenAt": "2026-12-27T08:28:58.238905+00:00",
+      "publishedAt": "2026-12-27T08:00:00+00:00"
+    },
+    "https://digiato.com/promoted/why-you-do-not-find-job-after-sending-so-many-resume": {
+      "id": "tech-career-ir-367af507",
+      "firstSeenAt": "2026-12-27T08:28:58.238905+00:00",
+      "publishedAt": "2026-12-27T08:00:00+00:00"
+    },
+    "https://peivast.com/p/273802": {
+      "id": "tech-tech-bbaa39a9",
+      "firstSeenAt": "2026-12-27T08:28:58.238905+00:00",
+      "publishedAt": "2026-12-27T07:57:25+00:00"
+    },
+    "https://peivast.com/p/273796": {
+      "id": "tech-tech-037ff6f0",
+      "firstSeenAt": "2026-12-27T08:28:58.238905+00:00",
+      "publishedAt": "2026-12-27T07:32:43+00:00"
+    },
+    "https://wccftech.com/alienware-gaming-laptop-replacement-arrived-bent-chassis": {
+      "id": "tech-alienware-gaming-laptop-replacement-arrive-1b2bd8a3",
+      "firstSeenAt": "2026-12-27T08:28:58.238905+00:00",
+      "publishedAt": "2026-12-27T07:31:50+00:00"
+    },
+    "https://zoomit.ir/iran-news/473898-iphone-17-free-zone-import": {
+      "id": "tech-tech-69c9f257",
+      "firstSeenAt": "2026-12-27T08:28:58.238905+00:00",
+      "publishedAt": "2026-12-27T07:25:24+00:00"
+    },
+    "https://zoomit.ir/op-ed/473891-how-we-built-kojaro-3d": {
+      "id": "tech-tech-63124775",
+      "firstSeenAt": "2026-12-27T08:28:58.238905+00:00",
+      "publishedAt": "2026-12-27T07:15:00+00:00"
+    },
+    "https://peivast.com/p/273759": {
+      "id": "tech-tech-5f75109c",
+      "firstSeenAt": "2026-12-27T08:28:58.238905+00:00",
+      "publishedAt": "2026-12-27T06:50:36+00:00"
+    },
+    "https://sakhtafzarmag.com/internet-outages-cut-self-employed-income-iran": {
+      "id": "tech-tech-42656954",
+      "firstSeenAt": "2026-12-27T08:28:58.238905+00:00",
+      "publishedAt": "2026-12-27T05:28:47+00:00"
+    },
+    "https://9to5mac.com/2026/12/26/daruma-airtag-case-japan-blind-box": {
+      "id": "tech-apple-brings-blind-boxes-to-japan-s-new-ye-23ef6229",
+      "firstSeenAt": "2026-12-27T08:28:58.238905+00:00",
+      "publishedAt": "2026-12-27T04:47:59+00:00"
+    },
+    "https://cnet.com/tech/gaming/todays-nyt-sports-connections-hints-answers-december-27-puzzle-825": {
+      "id": "tech-today-s-nyt-connections-sports-edition-hin-ab020e47",
+      "firstSeenAt": "2026-12-27T08:28:58.238905+00:00",
+      "publishedAt": "2026-12-27T03:32:52+00:00"
+    },
+    "https://9to5mac.com/2026/12/26/belkin-semi-state-batteries-for-iphone-hands-on": {
+      "id": "tech-hands-on-belkin-s-new-semi-solid-state-bat-45d6d724",
+      "firstSeenAt": "2026-12-27T08:28:58.238905+00:00",
+      "publishedAt": "2026-12-27T02:12:34+00:00"
+    },
+    "https://9to5google.com/2026/12/26/samsung-galaxy-s27-ultra-colors-leak": {
+      "id": "tech-galaxy-s27-ultra-leak-hints-at-iphone-18-p-bc633c3d",
+      "firstSeenAt": "2026-12-27T08:28:58.238905+00:00",
+      "publishedAt": "2026-12-27T02:05:00+00:00"
+    },
+    "https://engadget.com/2353278/wrong-pc-upgrades-dont-waste-money": {
+      "id": "tech-don-t-waste-your-money-by-making-the-wrong-f051eead",
+      "firstSeenAt": "2026-12-27T08:28:58.238905+00:00",
+      "publishedAt": "2026-12-27T01:30:00+00:00"
+    },
+    "https://phoronix.com/news/Shotcut-27.1-Alpha": {
+      "id": "tech-shotcut-27-1-alpha-introduces-new-vulkan-g-e50ca19d",
+      "firstSeenAt": "2026-12-27T08:28:58.238905+00:00",
+      "publishedAt": "2026-12-27T01:28:20+00:00"
     }
   },
   "gaming": {
@@ -26716,6 +26816,121 @@
       "id": "gaming-newly-uncovered-design-documents-reveal-th-42ed19be",
       "firstSeenAt": "2026-12-27T01:17:27.950028+00:00",
       "publishedAt": "2026-12-26T21:54:12+00:00"
+    },
+    "https://vigiato.net/r/analyst-says-xbox-game-pass-doesnt-cannibalize-sales-calling-argument-flawed": {
+      "id": "gaming-gaming-1d405914",
+      "firstSeenAt": "2026-12-27T08:28:58.238905+00:00",
+      "publishedAt": "2026-12-27T08:29:05+00:00"
+    },
+    "https://insider-gaming.com/nyt-connections-hints-solutions-december-25-1293-2": {
+      "id": "gaming-nyt-connections-hints-today-1295-answers-f-c22b52d2",
+      "firstSeenAt": "2026-12-27T08:28:58.238905+00:00",
+      "publishedAt": "2026-12-27T08:25:54+00:00"
+    },
+    "https://vigiato.net/r/resident-evil-requiem-echoes-of-spencer-dlc-story-spoilers": {
+      "id": "gaming-resident-evil-requiem-5e5ad21b",
+      "firstSeenAt": "2026-12-27T08:28:58.238905+00:00",
+      "publishedAt": "2026-12-27T08:09:33+00:00"
+    },
+    "https://zoomg.ir/game-news/421603-ps5-windows-11-rtx-4060": {
+      "id": "gaming-rtx-4060-6885ac83",
+      "firstSeenAt": "2026-12-27T08:28:58.238905+00:00",
+      "publishedAt": "2026-12-27T08:05:00+00:00"
+    },
+    "https://vigiato.net/r/intergalactic-the-heretic-prophet-fall-2027-release-rumor": {
+      "id": "gaming-intergalactic-a64d9726",
+      "firstSeenAt": "2026-12-27T08:28:58.238905+00:00",
+      "publishedAt": "2026-12-27T08:00:59+00:00"
+    },
+    "https://zoomg.ir/game-news/421602-gta-6-billion-spotify-streams": {
+      "id": "gaming-gta-6-a7c5f170",
+      "firstSeenAt": "2026-12-27T08:28:58.238905+00:00",
+      "publishedAt": "2026-12-27T07:30:00+00:00"
+    },
+    "https://bazicenter.com/news/game-news/virtua-fighter-crossroads-looks-like-the-fighting-game-to-watch-in-2027": {
+      "id": "gaming-virtua-fighter-e96f4fdd",
+      "firstSeenAt": "2026-12-27T08:28:58.238905+00:00",
+      "publishedAt": "2026-12-27T07:23:47+00:00"
+    },
+    "https://nintendolife.com/news/2026/12/marvel-rivals-switch-2-accessory-pack-supposedly-spotted-in-stores": {
+      "id": "gaming-marvel-rivals-switch-2-accessory-pack-supp-c0a150b8",
+      "firstSeenAt": "2026-12-27T08:28:58.238905+00:00",
+      "publishedAt": "2026-12-27T07:00:00+00:00"
+    },
+    "https://zoomg.ir/game-news/421601-helldivers-2-pc-crack": {
+      "id": "gaming-helldivers-2-7ec8c993",
+      "firstSeenAt": "2026-12-27T08:28:58.238905+00:00",
+      "publishedAt": "2026-12-27T06:50:00+00:00"
+    },
+    "https://zoomg.ir/game-news/421600-intergalactic-release-date": {
+      "id": "gaming-intergalactic-52586106",
+      "firstSeenAt": "2026-12-27T08:28:58.238905+00:00",
+      "publishedAt": "2026-12-27T06:05:00+00:00"
+    },
+    "https://nintendolife.com/news/2026/12/zelda-producer-eiji-aonuma-says-switch-2-still-has-a-lot-of-untapped-potential": {
+      "id": "gaming-zelda-producer-eiji-aonuma-says-switch-2-s-ec7717ca",
+      "firstSeenAt": "2026-12-27T08:28:58.238905+00:00",
+      "publishedAt": "2026-12-27T06:00:00+00:00"
+    },
+    "https://gamefa.com/1650221/%d9%be%d8%a7%d8%b3%d8%ae-%da%a9%d9%86%d8%a7%db%8c%d9%87%d8%a2%d9%85%db%8c%d8%b2-%d9%be%d8%b1%d8%af%db%8c%d8%b3-%d9%be%d9%88%d8%b1%d8%b9%d8%a7%d8%a8%d8%af%db%8c%d9%86%db%8c": {
+      "id": "gaming-gaming-313bbb1a",
+      "firstSeenAt": "2026-12-27T08:28:58.238905+00:00",
+      "publishedAt": "2026-12-27T05:30:15+00:00"
+    },
+    "https://gamefa.com/1650214/alejandro-monteverde-cs-lewis-great-divorce": {
+      "id": "gaming-sound-of-freedom-aa12c58a",
+      "firstSeenAt": "2026-12-27T08:28:58.238905+00:00",
+      "publishedAt": "2026-12-27T04:56:12+00:00"
+    },
+    "https://gamefa.com/1650148/haikyu-vs-the-little-giant-trailer": {
+      "id": "gaming-haikyu-vs-the-little-giant-457eebb2",
+      "firstSeenAt": "2026-12-27T08:28:58.238905+00:00",
+      "publishedAt": "2026-12-27T04:50:57+00:00"
+    },
+    "https://gamefa.com/1650197/jumanji-open-world-breaks-christmas-record": {
+      "id": "gaming-jumanji-open-world-cd5f7fe8",
+      "firstSeenAt": "2026-12-27T08:28:58.238905+00:00",
+      "publishedAt": "2026-12-27T04:37:03+00:00"
+    },
+    "https://polygon.com/elite-movies-watch-netflix-weekend": {
+      "id": "gaming-3-elite-movies-to-watch-on-netflix-this-we-2a01246d",
+      "firstSeenAt": "2026-12-27T08:28:58.238905+00:00",
+      "publishedAt": "2026-12-27T04:13:17+00:00"
+    },
+    "https://nintendolife.com/news/2026/12/psa-sonics-first-live-action-movie-is-apparently-leaving-paramountplus-us": {
+      "id": "gaming-psa-sonic-s-first-live-action-movie-is-app-60adf5f7",
+      "firstSeenAt": "2026-12-27T08:28:58.238905+00:00",
+      "publishedAt": "2026-12-27T03:00:00+00:00"
+    },
+    "https://polygon.com/twilight-netflix-new-series-midnight-sun": {
+      "id": "gaming-netflix-officially-confirms-new-twilight-s-09ef968a",
+      "firstSeenAt": "2026-12-27T08:28:58.238905+00:00",
+      "publishedAt": "2026-12-27T02:45:17+00:00"
+    },
+    "https://dsogaming.com/videotrailer-news/stalker-will-get-a-new-path-tracing-mod-with-ray-traced-3d-rain": {
+      "id": "gaming-stalker-will-get-a-new-path-tracing-mod-wi-25f818e3",
+      "firstSeenAt": "2026-12-27T08:28:58.238905+00:00",
+      "publishedAt": "2026-12-27T02:00:06+00:00"
+    },
+    "https://nintendolife.com/news/2026/12/mega-man-team-hopes-to-celebrate-series-40th-anniversary-with-lots-of-good-news": {
+      "id": "gaming-mega-man-team-hopes-to-celebrate-series-40-1077567d",
+      "firstSeenAt": "2026-12-27T08:28:58.238905+00:00",
+      "publishedAt": "2026-12-27T02:00:00+00:00"
+    },
+    "https://dsogaming.com/pc-ports/final-fantasy-x-has-been-remastered-on-pc-with-hd-assets": {
+      "id": "gaming-final-fantasy-x-has-been-remastered-on-pc-73f3497f",
+      "firstSeenAt": "2026-12-27T08:28:58.238905+00:00",
+      "publishedAt": "2026-12-27T01:42:09+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5vbnBCLUdvcEREYUFCX3k0VkEzVVFLRG1zZFVFbzhVS1JLeVJJVm5rLXliMGRtNjR0X2tRbHVkaXEwVXFELVoxQ2QxRmFLTFNySHV4ZUpQYnB0eURHcGptVm9tenI?oc=5": {
+      "id": "gaming-iran-bans-gta-vi-over-drug-use-sexual-cont-7b1139da",
+      "firstSeenAt": "2026-12-27T08:28:58.238905+00:00",
+      "publishedAt": "2026-12-26T23:10:00+00:00"
+    },
+    "https://news.google.com/rss/articles/CBMitAFBVV95cUxNaHFoYTNLX1dESHdfNXlrdjRzTTZScEt4aVBPUmgzcjlueXdNcm1YN2VUOGxMOUN0M0FFOElmWm1sQ29oaDJDcTdWNmZZZTJxLWJQV1o3X2hEZlNHb1dzWVd3ajdsREViUXo2bk9xMlJMN1dseXEyVkF4bXJqNG13cS1kZzNQMmN0Nlo0Y3B6VUVxTEd1ZVdOczgwU08zSGp6cm1HX3JLSkp5NWQ4eUdQSkFNUHg?oc=5": {
+      "id": "gaming-three-beloved-sega-mega-drive-classics-get-8457e61c",
+      "firstSeenAt": "2026-12-27T08:28:58.238905+00:00",
+      "publishedAt": "2026-12-25T10:00:00+00:00"
     }
   }
 }
