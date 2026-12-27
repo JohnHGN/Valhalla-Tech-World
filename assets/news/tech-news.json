@@ -3,7 +3,7 @@
   "titleFa": "تازه‌های تکنولوژی",
   "titleEn": "Valhalla Tech News",
   "subtitleFa": "پوشش زنده و گلچین‌شدهٔ اخبار هوش مصنوعی، سخت‌افزار، موبایل و امنیت سایبری از معتبرترین رسانه‌های ایرانی و جهانی",
-  "updatedAt": "2026-12-26T21:39:22.102635+00:00",
+  "updatedAt": "2026-12-27T01:17:27.950028+00:00",
   "maxAgeDays": 10,
   "categories": [
     {
@@ -28,11 +28,11 @@
     }
   ],
   "stats": {
-    "totalFetched": 431,
-    "duplicatesRemoved": 23,
+    "totalFetched": 401,
+    "duplicatesRemoved": 19,
     "published": 75,
-    "archiveTotal": 478,
-    "sourcesOk": 20,
+    "archiveTotal": 489,
+    "sourcesOk": 19,
     "sourcesTotal": 21
   },
   "sourceReports": [
@@ -43,7 +43,7 @@
       "status": "ok",
       "feedUsed": "https://www.zoomit.ir/feed/",
       "count": 33,
-      "latencyMs": 1245,
+      "latencyMs": 1920,
       "noteFa": "مرجع فارسی اخبار فناوری، موبایل، سخت‌افزار و هوش مصنوعی",
       "publishedCount": 9
     },
@@ -54,9 +54,9 @@
       "status": "ok",
       "feedUsed": "https://digiato.com/feed",
       "count": 10,
-      "latencyMs": 1275,
+      "latencyMs": 3963,
       "noteFa": "رسانهٔ فارسی علم، فناوری، هوش مصنوعی و اکوسیستم دیجیتال",
-      "publishedCount": 9
+      "publishedCount": 6
     },
     {
       "id": "sakhtafzarmag",
@@ -65,9 +65,9 @@
       "status": "ok",
       "feedUsed": "https://www.sakhtafzarmag.com/feed/",
       "count": 15,
-      "latencyMs": 3265,
+      "latencyMs": 2286,
       "noteFa": "رسانهٔ تخصصی فارسی سخت‌افزار، پردازنده، کارت گرافیک و PC",
-      "publishedCount": 4
+      "publishedCount": 3
     },
     {
       "id": "gadgetnews",
@@ -76,7 +76,7 @@
       "status": "ok",
       "feedUsed": "https://gadgetnews.net/category/technology/feed/",
       "count": 1,
-      "latencyMs": 3612,
+      "latencyMs": 3795,
       "noteFa": "پوشش فارسی اخبار گجت‌ها، موبایل و فناوری‌های روز",
       "publishedCount": 0
     },
@@ -87,7 +87,7 @@
       "status": "ok",
       "feedUsed": "https://peivast.com/feed/",
       "count": 10,
-      "latencyMs": 3443,
+      "latencyMs": 2991,
       "noteFa": "رسانهٔ تحلیلی حوزهٔ فناوری اطلاعات، اینترنت و امنیت شبکه",
       "publishedCount": 4
     },
@@ -98,7 +98,7 @@
       "status": "ok",
       "feedUsed": "https://www.theverge.com/rss/index.xml",
       "count": 10,
-      "latencyMs": 68,
+      "latencyMs": 119,
       "noteFa": "اخبار فناوری، گجت، هوش مصنوعی و محصولات جدید",
       "publishedCount": 0
     },
@@ -109,7 +109,7 @@
       "status": "ok",
       "feedUsed": "https://techcrunch.com/feed/",
       "count": 20,
-      "latencyMs": 87,
+      "latencyMs": 115,
       "noteFa": "استارتاپ‌ها، هوش مصنوعی و شرکت‌های فناوری",
       "publishedCount": 4
     },
@@ -117,12 +117,13 @@
       "id": "videocardz",
       "name": "VideoCardz",
       "homepage": "https://videocardz.com/",
-      "status": "ok",
+      "status": "error",
       "feedUsed": "https://videocardz.com/rss-feed",
-      "count": 30,
-      "latencyMs": 812,
+      "count": 0,
+      "latencyMs": 271,
+      "error": "HTTP Error 403: Forbidden | curl: Command '['curl', '-fsSL', '--compressed', '--connect-timeout', '5', '--max-time', '16', '-A', 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) Ap",
       "noteFa": "اخبار تخصصی کارت گرافیک انویدیا، AMD، اینتل و قطعات PC",
-      "publishedCount": 7
+      "publishedCount": 6
     },
     {
       "id": "wccftech",
@@ -131,7 +132,7 @@
       "status": "ok",
       "feedUsed": "https://wccftech.com/feed/",
       "count": 20,
-      "latencyMs": 356,
+      "latencyMs": 206,
       "noteFa": "تحلیل و اخبار سریع سخت‌افزار، نیمه‌هادی‌ها و پردازنده‌ها",
       "publishedCount": 7
     },
@@ -142,9 +143,9 @@
       "status": "ok",
       "feedUsed": "https://www.tomshardware.com/feeds/all",
       "count": 35,
-      "latencyMs": 130,
+      "latencyMs": 242,
       "noteFa": "سخت‌افزار، پردازنده، کارت گرافیک و قطعات PC",
-      "publishedCount": 6
+      "publishedCount": 5
     },
     {
       "id": "ars-technica",
@@ -153,7 +154,7 @@
       "status": "ok",
       "feedUsed": "https://feeds.arstechnica.com/arstechnica/index",
       "count": 20,
-      "latencyMs": 90,
+      "latencyMs": 127,
       "noteFa": "تحلیل تخصصی سخت‌افزار و نرم‌افزار",
       "publishedCount": 0
     },
@@ -164,9 +165,9 @@
       "status": "ok",
       "feedUsed": "https://9to5mac.com/feed/",
       "count": 35,
-      "latencyMs": 133,
+      "latencyMs": 148,
       "noteFa": "اخبار فوری محصولات اپل، آیفون، مک‌بوک و iOS",
-      "publishedCount": 4
+      "publishedCount": 5
     },
     {
       "id": "9to5google",
@@ -175,9 +176,9 @@
       "status": "ok",
       "feedUsed": "https://9to5google.com/feed/",
       "count": 35,
-      "latencyMs": 151,
+      "latencyMs": 147,
       "noteFa": "اخبار گوگل، اندروید، پیکسل و هوش مصنوعی جمینای",
-      "publishedCount": 1
+      "publishedCount": 2
     },
     {
       "id": "macrumors",
@@ -186,7 +187,7 @@
       "status": "ok",
       "feedUsed": "https://feeds.macrumors.com/MacRumors-All",
       "count": 20,
-      "latencyMs": 63,
+      "latencyMs": 62,
       "noteFa": "شایعات و اخبار رسمی سخت‌افزار و سیستم‌عامل‌های اپل",
       "publishedCount": 2
     },
@@ -197,7 +198,7 @@
       "status": "ok",
       "feedUsed": "https://www.bleepingcomputer.com/feed/",
       "count": 15,
-      "latencyMs": 118,
+      "latencyMs": 38,
       "noteFa": "مرجع امنیت سایبری، باج‌افزارها و آپدیت‌های امنیتی",
       "publishedCount": 3
     },
@@ -219,9 +220,9 @@
       "status": "ok",
       "feedUsed": "https://www.engadget.com/rss.xml",
       "count": 20,
-      "latencyMs": 76,
+      "latencyMs": 79,
       "noteFa": "گجت‌ها، لپ‌تاپ، موبایل و تکنولوژی مصرفی",
-      "publishedCount": 10
+      "publishedCount": 16
     },
     {
       "id": "cnet",
@@ -230,9 +231,9 @@
       "status": "ok",
       "feedUsed": "https://www.cnet.com/rss/news/",
       "count": 25,
-      "latencyMs": 136,
+      "latencyMs": 69,
       "noteFa": "محصولات دیجیتال، تکنولوژی و بررسی تجهیزات",
-      "publishedCount": 2
+      "publishedCount": 0
     },
     {
       "id": "techradar",
@@ -241,8 +242,8 @@
       "status": "error",
       "feedUsed": "https://www.techradar.com/feeds/all",
       "count": 0,
-      "latencyMs": 224,
-      "error": "XML parse failed (https://www.techradar.com/feeds/all): unclosed CDATA section: line 1201, column 175",
+      "latencyMs": 294,
+      "error": "XML parse failed (https://www.techradar.com/feeds/all): unclosed CDATA section: line 1208, column 486",
       "noteFa": "کامپیوتر، لپ‌تاپ، موبایل و فناوری‌های جدید",
       "publishedCount": 0
     },
@@ -253,7 +254,7 @@
       "status": "ok",
       "feedUsed": "https://www.technologyreview.com/feed/",
       "count": 10,
-      "latencyMs": 91,
+      "latencyMs": 85,
       "noteFa": "هوش مصنوعی، فناوری‌های آینده و تحقیقات علمی",
       "publishedCount": 0
     },
@@ -264,12 +265,254 @@
       "status": "ok",
       "feedUsed": "https://www.phoronix.com/rss.php",
       "count": 32,
-      "latencyMs": 92,
+      "latencyMs": 64,
       "noteFa": "لینوکس، کرنل، درایورهای گرافیکی و بنچمارک‌های متن‌باز",
       "publishedCount": 3
     }
   ],
   "articles": [
+    {
+      "id": "tech-how-to-block-apps-from-using-mobile-data-o-eeeb44d4",
+      "channel": "tech",
+      "category": "gadgets",
+      "categoryFa": "گجت و موبایل",
+      "titleFa": "How to block apps from using mobile data on your Android phone",
+      "titleEn": "How to block apps from using mobile data on your Android phone",
+      "isPersianSource": false,
+      "summaryFa": "گزارش جدید Engadget دربارهٔ «How to block apps from using mobile data on your Android phone» در بخش گجت و محصولات دیجیتال منتشر شد که جنبه‌های فنی و تازه‌ترین جزئیات این رویداد را بررسی می‌کند. برای مطالعهٔ متن کامل، تحلیل‌ها و جزئیات اصلی می‌توانید از طریق لینک مرجع اقدام کنید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
+        "منبع اصلی انتشار: Engadget"
+      ],
+      "image": "https://www.engadget.com/img/gallery/how-to-block-apps-from-using-mobile-data-on-your-android-phone/l-intro-1797635585.jpg",
+      "sourceId": "engadget",
+      "sourceName": "Engadget",
+      "sourceHomepage": "https://www.engadget.com/",
+      "url": "https://www.engadget.com/2353198/how-to-block-apps-from-mobile-data-use-android-phone/",
+      "publishedAt": "2026-12-27T01:00:00+00:00",
+      "alsoReportedBy": [],
+      "featured": true
+    },
+    {
+      "id": "tech-stop-using-your-cheap-smart-plugs-they-cou-afd28536",
+      "channel": "tech",
+      "category": "software",
+      "categoryFa": "نرم‌افزار و امنیت",
+      "titleFa": "Stop using your cheap smart plugs — they could be a security risk",
+      "titleEn": "Stop using your cheap smart plugs — they could be a security risk",
+      "isPersianSource": false,
+      "summaryFa": "گزارش جدید Engadget دربارهٔ «Stop using your cheap smart plugs — they could be a security risk» در بخش نرم‌افزار و امنیت منتشر شد که جنبه‌های فنی و تازه‌ترین جزئیات این رویداد را بررسی می‌کند. برای مطالعهٔ متن کامل، تحلیل‌ها و جزئیات اصلی می‌توانید از طریق لینک مرجع اقدام کنید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: نرم‌افزار و امنیت (نرم‌افزار و امنیت)",
+        "منبع اصلی انتشار: Engadget"
+      ],
+      "image": "https://www.engadget.com/img/gallery/stop-using-your-cheap-smart-plugs-they-could-be-a-security-risk/l-intro-1797883452.jpg",
+      "sourceId": "engadget",
+      "sourceName": "Engadget",
+      "sourceHomepage": "https://www.engadget.com/",
+      "url": "https://www.engadget.com/2353169/stop-using-cheap-smart-plugs-security-risk/",
+      "publishedAt": "2026-12-27T00:30:00+00:00",
+      "alsoReportedBy": [],
+      "featured": true
+    },
+    {
+      "id": "tech-10-devices-that-can-be-powered-by-an-ether-a56814c5",
+      "channel": "tech",
+      "category": "gadgets",
+      "categoryFa": "گجت و موبایل",
+      "titleFa": "10 devices that can be powered by an Ethernet cable",
+      "titleEn": "10 devices that can be powered by an Ethernet cable",
+      "isPersianSource": false,
+      "summaryFa": "گزارش جدید Engadget دربارهٔ «10 devices that can be powered by an Ethernet cable» در بخش گجت و محصولات دیجیتال منتشر شد که جنبه‌های فنی و تازه‌ترین جزئیات این رویداد را بررسی می‌کند. برای مطالعهٔ متن کامل، تحلیل‌ها و جزئیات اصلی می‌توانید از طریق لینک مرجع اقدام کنید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
+        "منبع اصلی انتشار: Engadget"
+      ],
+      "image": "https://www.engadget.com/img/gallery/10-devices-that-can-be-powered-by-an-ethernet-cable/l-intro-1797278431.jpg",
+      "sourceId": "engadget",
+      "sourceName": "Engadget",
+      "sourceHomepage": "https://www.engadget.com/",
+      "url": "https://www.engadget.com/2352438/devices-you-can-power-with-ethernet/",
+      "publishedAt": "2026-12-27T00:15:00+00:00",
+      "alsoReportedBy": [],
+      "featured": true
+    },
+    {
+      "id": "tech-is-it-safe-to-leave-led-lights-on-24-7-5ec6d011",
+      "channel": "tech",
+      "category": "gadgets",
+      "categoryFa": "گجت و موبایل",
+      "titleFa": "Is it safe to leave LED lights on 24/7?",
+      "titleEn": "Is it safe to leave LED lights on 24/7?",
+      "isPersianSource": false,
+      "summaryFa": "گزارش جدید Engadget دربارهٔ «Is it safe to leave LED lights on 24/7?» در بخش گجت و محصولات دیجیتال منتشر شد که جنبه‌های فنی و تازه‌ترین جزئیات این رویداد را بررسی می‌کند. برای مطالعهٔ متن کامل، تحلیل‌ها و جزئیات اصلی می‌توانید از طریق لینک مرجع اقدام کنید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
+        "منبع اصلی انتشار: Engadget"
+      ],
+      "image": "https://www.engadget.com/img/gallery/is-it-safe-to-leave-led-lights-on-247/l-intro-1797880882.jpg",
+      "sourceId": "engadget",
+      "sourceName": "Engadget",
+      "sourceHomepage": "https://www.engadget.com/",
+      "url": "https://www.engadget.com/2353087/is-it-safe-leave-led-lights-on-24-7/",
+      "publishedAt": "2026-12-27T00:00:00+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-the-qr-code-iphone-and-android-feature-mos-2575c609",
+      "channel": "tech",
+      "category": "gadgets",
+      "categoryFa": "گجت و موبایل",
+      "titleFa": "The QR code iPhone and Android feature most people probably overlook",
+      "titleEn": "The QR code iPhone and Android feature most people probably overlook",
+      "isPersianSource": false,
+      "summaryFa": "گزارش جدید Engadget دربارهٔ «The QR code iPhone and Android feature most people probably overlook» در بخش گجت و محصولات دیجیتال منتشر شد که جنبه‌های فنی و تازه‌ترین جزئیات این رویداد را بررسی می‌کند. برای مطالعهٔ متن کامل، تحلیل‌ها و جزئیات اصلی می‌توانید از طریق لینک مرجع اقدام کنید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
+        "منبع اصلی انتشار: Engadget"
+      ],
+      "image": "https://www.engadget.com/img/gallery/the-qr-code-iphone-and-android-feature-most-people-probably-overlook/l-intro-1797881989.jpg",
+      "sourceId": "engadget",
+      "sourceName": "Engadget",
+      "sourceHomepage": "https://www.engadget.com/",
+      "url": "https://www.engadget.com/2353159/wifi-sharing-qr-code-feature-android-iphone/",
+      "publishedAt": "2026-12-26T23:30:00+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-microsoft-helps-optimize-linux-boot-proces-23256008",
+      "channel": "tech",
+      "category": "software",
+      "categoryFa": "نرم‌افزار و امنیت",
+      "titleFa": "Microsoft Helps Optimize Linux Boot Process For Many-Core Systems",
+      "titleEn": "Microsoft Helps Optimize Linux Boot Process For Many-Core Systems",
+      "isPersianSource": false,
+      "summaryFa": "گزارش جدید Phoronix دربارهٔ «Microsoft Helps Optimize Linux Boot Process For Many-Core Systems» در بخش نرم‌افزار و امنیت منتشر شد که جنبه‌های فنی و تازه‌ترین جزئیات این رویداد را بررسی می‌کند. برای مطالعهٔ متن کامل، تحلیل‌ها و جزئیات اصلی می‌توانید از طریق لینک مرجع اقدام کنید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: نرم‌افزار و امنیت (نرم‌افزار و امنیت)",
+        "منبع اصلی انتشار: Phoronix"
+      ],
+      "image": "",
+      "sourceId": "phoronix",
+      "sourceName": "Phoronix",
+      "sourceHomepage": "https://www.phoronix.com/",
+      "url": "https://www.phoronix.com/news/Linux-7.5-Workqueue",
+      "publishedAt": "2026-12-26T23:11:06+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-tech-5b63455f",
+      "channel": "tech",
+      "category": "software",
+      "categoryFa": "نرم‌افزار و امنیت",
+      "titleFa": "بیش‌از هزار اعتبارسنج اتریوم پس از رخنه‌ای امنیتی از فعالیت بازماندند",
+      "titleEn": "",
+      "isPersianSource": true,
+      "summaryFa": "اپراتور لانچ‌نودز در پی رخنه‌ی امنیتی، روند خروج تمامی اعتبارسنج‌های فعال خود در پروتکل لیدو را آغاز کرد. این گزارش در حوزهٔ نرم‌افزار و امنیت توسط رسانهٔ معتبر زومیت منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: نرم‌افزار و امنیت (نرم‌افزار و امنیت)",
+        "منبع اصلی انتشار: زومیت"
+      ],
+      "image": "https://api2.zoomit.ir/media/ethereum-6933d4d32017c0b719e181bc?w=1920&q=75",
+      "sourceId": "zoomit",
+      "sourceName": "زومیت",
+      "sourceHomepage": "https://www.zoomit.ir/",
+      "url": "https://www.zoomit.ir/cryptocurrency/473804-launchnodes-lido-validators-exit-breach/",
+      "publishedAt": "2026-12-26T23:00:00+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-google-store-sets-final-pixel-11-pixel-wat-bd8ab6fa",
+      "channel": "tech",
+      "category": "gadgets",
+      "categoryFa": "گجت و موبایل",
+      "titleFa": "Google Store sets final Pixel 11 & Pixel Watch 5 holiday sale [Ends Sunday]",
+      "titleEn": "Google Store sets final Pixel 11 & Pixel Watch 5 holiday sale [Ends Sunday]",
+      "isPersianSource": false,
+      "summaryFa": "گزارش جدید 9to5Google دربارهٔ «Google Store sets final Pixel 11 & Pixel Watch 5 holiday sale [Ends Sunday]» در بخش گجت و محصولات دیجیتال منتشر شد که جنبه‌های فنی و تازه‌ترین جزئیات این رویداد را بررسی می‌کند. برای مطالعهٔ متن کامل، تحلیل‌ها و جزئیات اصلی می‌توانید از طریق لینک مرجع اقدام کنید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
+        "منبع اصلی انتشار: 9to5Google"
+      ],
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/08/pixel-11-pro-xl-watch-5-canyon-.jpg?quality=82&strip=all&w=1600",
+      "sourceId": "9to5google",
+      "sourceName": "9to5Google",
+      "sourceHomepage": "https://9to5google.com/",
+      "url": "https://9to5google.com/2026/12/26/google-store-pixel-11-holiday/",
+      "publishedAt": "2026-12-26T22:52:00+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-3-things-to-consider-when-buying-a-new-sam-5a121fb9",
+      "channel": "tech",
+      "category": "gadgets",
+      "categoryFa": "گجت و موبایل",
+      "titleFa": "3 things to consider when buying a new Samsung phone",
+      "titleEn": "3 things to consider when buying a new Samsung phone",
+      "isPersianSource": false,
+      "summaryFa": "گزارش جدید Engadget دربارهٔ «3 things to consider when buying a new Samsung phone» در بخش گجت و محصولات دیجیتال منتشر شد که جنبه‌های فنی و تازه‌ترین جزئیات این رویداد را بررسی می‌کند. برای مطالعهٔ متن کامل، تحلیل‌ها و جزئیات اصلی می‌توانید از طریق لینک مرجع اقدام کنید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
+        "منبع اصلی انتشار: Engadget"
+      ],
+      "image": "https://www.engadget.com/img/gallery/3-things-to-consider-when-buying-a-new-samsung-phone/l-intro-1797877408.jpg",
+      "sourceId": "engadget",
+      "sourceName": "Engadget",
+      "sourceHomepage": "https://www.engadget.com/",
+      "url": "https://www.engadget.com/2352901/new-samsung-phone-things-to-consider-when-buying/",
+      "publishedAt": "2026-12-26T22:30:00+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-upgrade-to-apple-watch-series-12-or-ultra-a68a2491",
+      "channel": "tech",
+      "category": "gadgets",
+      "categoryFa": "گجت و موبایل",
+      "titleFa": "Upgrade to Apple Watch Series 12 or Ultra 4? Here’s how to get the most out of it",
+      "titleEn": "Upgrade to Apple Watch Series 12 or Ultra 4? Here’s how to get the most out of it",
+      "isPersianSource": false,
+      "summaryFa": "گزارش جدید 9to5Mac دربارهٔ «Upgrade to Apple Watch Series 12 or Ultra 4? Here’s how to get the most out of it» در بخش گجت و محصولات دیجیتال منتشر شد که جنبه‌های فنی و تازه‌ترین جزئیات این رویداد را بررسی می‌کند. برای مطالعهٔ متن کامل، تحلیل‌ها و جزئیات اصلی می‌توانید از طریق لینک مرجع اقدام کنید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
+        "منبع اصلی انتشار: 9to5Mac"
+      ],
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/ultra-4-siri-modular-apple-watch.webp?w=1600",
+      "sourceId": "9to5mac",
+      "sourceName": "9to5Mac",
+      "sourceHomepage": "https://9to5mac.com/",
+      "url": "https://9to5mac.com/2026/12/26/upgrade-to-apple-watch-series-12-or-ultra-4-heres-how-to-get-the-most-out-of-it/",
+      "publishedAt": "2026-12-26T21:45:50+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-nvidia-s-rtx-3090-runs-alibaba-s-qwen4-35b-8b5d1a04",
+      "channel": "tech",
+      "category": "hardware",
+      "categoryFa": "سخت‌افزار و تراشه",
+      "titleFa": "NVIDIA’s RTX 3090 Runs Alibaba’s Qwen4 35B AI at Over 300 Tokens per Second Without Windows, Linux, or CUDA, 2.6x Faster Than llama.cpp",
+      "titleEn": "NVIDIA’s RTX 3090 Runs Alibaba’s Qwen4 35B AI at Over 300 Tokens per Second Without Windows, Linux, or CUDA, 2.6x Faster Than llama.cpp",
+      "isPersianSource": false,
+      "summaryFa": "گزارش جدید Wccftech دربارهٔ «NVIDIA’s RTX 3090 Runs Alibaba’s Qwen4 35B AI at Over 300 Tokens per Second Without Windows, Linux, or CUDA, 2.6x Faster Than llama.cpp» در بخش سخت‌افزار منتشر شد که جنبه‌های فنی و تازه‌ترین جزئیات این رویداد را بررسی می‌کند. برای مطالعهٔ متن کامل، تحلیل‌ها و جزئیات اصلی می‌توانید از طریق لینک مرجع اقدام کنید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: سخت‌افزار و تراشه (سخت‌افزار)",
+        "منبع اصلی انتشار: Wccftech"
+      ],
+      "image": "https://cdn.wccftech.com/wp-content/uploads/2026/12/llm-asm-qwen4-cyberpunk-feature.jpg",
+      "sourceId": "wccftech",
+      "sourceName": "Wccftech",
+      "sourceHomepage": "https://wccftech.com/",
+      "url": "https://wccftech.com/nvidias-rtx-3090-runs-alibabas-qwen4-35b-ai-at-over-300-tokens-per-second-without-windows-linux-or-cuda-2-6x-faster-than-llama-cpp/",
+      "publishedAt": "2026-12-26T21:45:40+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
     {
       "id": "tech-north-korean-crypto-hacks-are-reportedly-p-91b43cc4",
       "channel": "tech",
@@ -290,7 +533,7 @@
       "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
       "publishedAt": "2026-12-26T21:30:32+00:00",
       "alsoReportedBy": [],
-      "featured": true
+      "featured": false
     },
     {
       "id": "tech-the-reason-why-your-playstation-5-has-so-m-91cff2b3",
@@ -312,7 +555,7 @@
       "url": "https://www.engadget.com/2352744/playstation-5-firmware-updates-reason-why-so-many/",
       "publishedAt": "2026-12-26T21:30:00+00:00",
       "alsoReportedBy": [],
-      "featured": true
+      "featured": false
     },
     {
       "id": "tech-here-s-how-much-siriusxm-cost-in-2020-vs-2-b78734fe",
@@ -334,7 +577,7 @@
       "url": "https://www.engadget.com/2352886/how-much-siriusxm-cost-2020-vs-2026/",
       "publishedAt": "2026-12-26T21:15:00+00:00",
       "alsoReportedBy": [],
-      "featured": true
+      "featured": false
     },
     {
       "id": "tech-5-of-the-most-valuable-vintage-gadgets-eve-5f734eb3",
@@ -1677,248 +1920,6 @@
       "sourceHomepage": "https://peivast.com/",
       "url": "https://peivast.com/p/273751",
       "publishedAt": "2026-12-26T13:33:01+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-i-touched-the-future-with-robotic-hands-at-20bf0f32",
-      "channel": "tech",
-      "category": "ai",
-      "categoryFa": "هوش مصنوعی",
-      "titleFa": "با دستان رباتیک در اجلاس انسان‌نماها، آینده را لمس کردم",
-      "titleEn": "I Touched the Future With Robotic Hands at the Humanoids Summit",
-      "isPersianSource": false,
-      "summaryFa": "من با پوشیدن دستکش‌های لمسی، دستان ربات را کنترل می‌کردم و در این فکر بودم که این فناوری‌ها چه تأثیری بر آینده کار خواهند داشت. این گزارش در حوزهٔ هوش مصنوعی توسط رسانهٔ معتبر CNET منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: هوش مصنوعی (هوش مصنوعی)",
-        "منبع اصلی انتشار: CNET"
-      ],
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/hero_hondaRobotics_humanoids_summit.jpg",
-      "sourceId": "cnet",
-      "sourceName": "CNET",
-      "sourceHomepage": "https://www.cnet.com/",
-      "url": "https://www.cnet.com/tech/computing/humanoid-robotics-physical-ai-haptic-capture-honda-hand/",
-      "publishedAt": "2026-12-26T13:32:07+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-linux-7-5-crypto-improvements-for-modern-i-edadf422",
-      "channel": "tech",
-      "category": "hardware",
-      "categoryFa": "سخت‌افزار و تراشه",
-      "titleFa": "بهبودهای رمزنگاری لینوکس 7.5 برای پردازنده‌های مدرن اینتل و AMD",
-      "titleEn": "Linux 7.5 Crypto Improvements For Modern Intel & AMD CPUs",
-      "isPersianSource": false,
-      "summaryFa": "به‌روزرسانی‌های زیرسیستم رمزنگاری و کد libcrypto برخی بهبودهای عملکردی مطلوب را در لینوکس 7.5 برای پردازنده‌های مدرن اینتل و AMD با جدیدترین قابلیت‌های ISA به ارمغان می‌آورند. این گزارش در حوزهٔ سخت‌افزار توسط رسانهٔ معتبر Phoronix منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: سخت‌افزار و تراشه (سخت‌افزار)",
-        "منبع اصلی انتشار: Phoronix"
-      ],
-      "image": "",
-      "sourceId": "phoronix",
-      "sourceName": "Phoronix",
-      "sourceHomepage": "https://www.phoronix.com/",
-      "url": "https://www.phoronix.com/news/Linux-7.5-Crypto",
-      "publishedAt": "2026-12-26T13:16:51+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-your-next-phone-upgrade-might-look-differe-fda3d0ac",
-      "channel": "tech",
-      "category": "gadgets",
-      "categoryFa": "گجت و موبایل",
-      "titleFa": "با ادامه یافتن RAMageddon تا سال 2027، ممکن است گوشی بعدی که می‌خرید متفاوت باشد",
-      "titleEn": "Your Next Phone Upgrade Might Look Different as RAMageddon Continues Into 2027",
-      "isPersianSource": false,
-      "summaryFa": "ممکن است قیمت تلفن‌های جدید گران‌تر شود، اما عمر طولانی‌تر تلفن‌های فعلی شما می‌تواند به روشی متفاوت باعث صرفه‌جویی در هزینه‌ها شود. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر CNET منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
-        "منبع اصلی انتشار: CNET"
-      ],
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/a3a3e053-751c-4823-908a-4249649b72c8.jpg",
-      "sourceId": "cnet",
-      "sourceName": "CNET",
-      "sourceHomepage": "https://www.cnet.com/",
-      "url": "https://www.cnet.com/tech/mobile/your-next-phone-upgrade-might-look-different-as-ramageddon-continues-into-2027/",
-      "publishedAt": "2026-12-26T13:00:13+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-nvidia-s-gtx-1080-ti-refuses-to-die-ai-ass-9d505c4c",
-      "channel": "tech",
-      "category": "hardware",
-      "categoryFa": "سخت‌افزار و تراشه",
-      "titleFa": "NVIDIA's GTX 1080 Ti از مرگ امتناع می کند: DOOM با کمک هوش مصنوعی: مد عصر تاریکی ردیابی پرتو اجباری را دور می زند، به 64 فریم در ثانیه در 1080p بومی می رسد",
-      "titleEn": "NVIDIA’s GTX 1080 Ti Refuses to Die: AI-Assisted DOOM: The Dark Ages Mod Bypasses Mandatory Ray Tracing, Achieves 64 FPS at Native 1080p",
-      "isPersianSource": false,
-      "summaryFa": "نزدیک به یک دهه پس از عرضه، GeForce GTX 1080 Ti افسانه ای NVIDIA همچنان انتظارات را زیر پا می گذارد. یک مددر به نام MrKrut0y یک لایه سازگاری آزمایشی با نام DoomPascal ایجاد کرده است که طبق گزارش‌ها به DOOM: The Dark Ages اجازه می‌دهد تا علی‌رغم کمبود سخت‌افزار اختصاصی ردیابی پرتو، روی پرچم‌دار قدیمی پاسکال اجرا شود. شاید جالب‌تر این باشد که این پروژه با کمک هوش مصنوعی مولد توسعه یافته است. DoomPascal دور می‌زند DOOM: نیاز اجباری سخت‌افزار ردیابی پرتوی دوران تاریک، ارائه حدود 64 فریم در ثانیه بدون ارتقاء یا تولید فریم همانطور که پیش از انتشار گزارش دادیم. این گزارش در حوزهٔ سخت‌افزار توسط رسانهٔ معتبر Wccftech منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: سخت‌افزار و تراشه (سخت‌افزار)",
-        "منبع اصلی انتشار: Wccftech"
-      ],
-      "image": "https://cdn.wccftech.com/wp-content/uploads/2026/12/DOOM-TDA-Feature-1456x819.jpg",
-      "sourceId": "wccftech",
-      "sourceName": "Wccftech",
-      "sourceHomepage": "https://wccftech.com/",
-      "url": "https://wccftech.com/nvidias-gtx-1080-ti-refuses-to-die-ai-assisted-doom-the-dark-ages-mod-bypasses-mandatory-ray-tracing-achieves-64-fps-at-native-1080p/",
-      "publishedAt": "2026-12-26T12:39:40+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-5-1405-200ab254",
-      "channel": "tech",
-      "category": "gadgets",
-      "categoryFa": "گجت و موبایل",
-      "titleFa": "قیمت روز آیفون و آیپد [5 دی 1405]",
-      "titleEn": "",
-      "isPersianSource": true,
-      "summaryFa": "قیمت روز آیفون در بازار ایران با افزایش هفتگی؛ جدول کامل قیمت و تغییرات مدل‌ها. The post قیمت روز آیفون و آیپد [5 دی 1405] appeared first on دیجیاتو. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر دیجیاتو منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
-        "منبع اصلی انتشار: دیجیاتو"
-      ],
-      "image": "https://static.digiato.com/digiato/2026/09/iphone-ipad-pricing.jpg",
-      "sourceId": "digiato",
-      "sourceName": "دیجیاتو",
-      "sourceHomepage": "https://digiato.com/",
-      "url": "https://digiato.com/mobile/iphone-prices-weekly-iran",
-      "publishedAt": "2026-12-26T12:35:00+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-gamer-pulls-an-unexpected-christmas-surpri-8dd81b22",
-      "channel": "tech",
-      "category": "hardware",
-      "categoryFa": "سخت‌افزار و تراشه",
-      "titleFa": "گیمر یک سورپرایز غیرمنتظره کریسمس را از PSU Thermalright خود می کشد",
-      "titleEn": "Gamer pulls an unexpected Christmas surprise from his Thermalright PSU",
-      "isPersianSource": false,
-      "summaryFa": "گیمر سطح جدیدی از ماژولار بودن را با منبع تغذیه Thermalright کشف می‌کند. ما موارد زیادی را پوشش داده‌ایم که مربوط به کانکتورهای برق ۱۶ پین آسیب‌دیده است، اما این یکی کمی متفاوت است. پاسخ... به خواندن ادامه دهید: گیمر یک سورپرایز غیرمنتظره کریسمس را از PSU Thermalright خود می کشد. این گزارش در حوزهٔ سخت‌افزار توسط رسانهٔ معتبر VideoCardz منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: سخت‌افزار و تراشه (سخت‌افزار)",
-        "منبع اصلی انتشار: VideoCardz"
-      ],
-      "image": "https://cdn.videocardz.com/1/2026/12/PSU-FAIL-GPU-CABLE.jpg",
-      "sourceId": "videocardz",
-      "sourceName": "VideoCardz",
-      "sourceHomepage": "https://videocardz.com/",
-      "url": "https://videocardz.com/newz/gamer-pulls-an-unexpected-christmas-surprise-from-his-thermalright-psu",
-      "publishedAt": "2026-12-26T12:32:41+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-tech-728dc295",
-      "channel": "tech",
-      "category": "gadgets",
-      "categoryFa": "گجت و موبایل",
-      "titleFa": "عضو شورای شهر تهران از به‌کارگیری پنل‌های خورشیدی در ساختمان‌های شهرداری خبر داد",
-      "titleEn": "",
-      "isPersianSource": true,
-      "summaryFa": "آقامیری می‌گوید منظور از صرفه‌جویی، ایجاد شرایط سخت برای خانواده‌ها یا قطع کامل وسایل گرمایشی نیست بلکه ۱۰ تا ۲۰ درصد کاهش مصرف کافی است. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر زومیت منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
-        "منبع اصلی انتشار: زومیت"
-      ],
-      "image": "https://api2.zoomit.ir/media/tehran-city-council-member-6b2f73e6717528192f53d6f7?w=1920&q=75",
-      "sourceId": "zoomit",
-      "sourceName": "زومیت",
-      "sourceHomepage": "https://www.zoomit.ir/",
-      "url": "https://www.zoomit.ir/iran-news/473828-tehran-council-energy-saving-call/",
-      "publishedAt": "2026-12-26T12:30:00+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-tech-b3961028",
-      "channel": "tech",
-      "category": "software",
-      "categoryFa": "نرم‌افزار و امنیت",
-      "titleFa": "کدام صرافی‌های رمزارز ایرانی در ارزیابی امنیت سایبری پلیس فتا رتبه مطلوب گرفتند؟",
-      "titleEn": "",
-      "isPersianSource": true,
-      "summaryFa": "سخنگوی مرکز ملی فضای مجازی از نتایج اولین ارزیابی امنیت سایبری پلتفرم‌های تبادل رمزارز خبر داد. بر اساس این ارزیابی، 6 صرافی رمزارز در سطح مطلوب، 8 صرافی در سطح قابل‌قبول و یک پلتفرم در سطح نامطلوب قرار گرفته‌اند. اولین رتبه‌بندی امنیت سایبری پلتفرم‌های تبادل رمزارز با همکاری پلیس فتا منتشر شده است. در ارزیابی، 15 پلتفرم منتخب در چهار سطح امنیتی A تا D دسته‌بندی شده‌اند که هیچ‌کدام از آن‌ها در سطح بحرانی قرار نگرفته‌اند. این گزارش در حوزهٔ نرم‌افزار و امنیت توسط رسانهٔ معتبر سخت‌افزار مگ منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: نرم‌افزار و امنیت (نرم‌افزار و امنیت)",
-        "منبع اصلی انتشار: سخت‌افزار مگ"
-      ],
-      "image": "https://sakhtafzarmag.com/wp-content/uploads/2026/12/80301084-fb6d-4fe2-b945-a5a9b125056f-576x324.jpg",
-      "sourceId": "sakhtafzarmag",
-      "sourceName": "سخت‌افزار مگ",
-      "sourceHomepage": "https://www.sakhtafzarmag.com/",
-      "url": "https://sakhtafzarmag.com/iran-crypto-platforms-security-ranking-by-fata/",
-      "publishedAt": "2026-12-26T12:30:00+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-amd-ryzen-ai-500-s16-983371a5",
-      "channel": "tech",
-      "category": "hardware",
-      "categoryFa": "سخت‌افزار و تراشه",
-      "titleFa": "اولین لپ‌تاپ با AMD Ryzen AI 500 فهرست شد؛ ذن‌بوک S16 مدل ۲۰۲۷ با قیمت ۳۵۰۰ دلار",
-      "titleEn": "",
-      "isPersianSource": true,
-      "summaryFa": "ذن‌بوک S16 جدید ایسوس نمایشگر OLED، رم ۳۲ گیگابایتی و قیمت ۳۵۰۰ دلاری دارد. The post اولین لپ‌تاپ با AMD Ryzen AI 500 فهرست شد؛ ذن‌بوک S16 مدل ۲۰۲۷ با قیمت ۳۵۰۰ دلار appeared first on دیجیاتو. این گزارش در حوزهٔ سخت‌افزار توسط رسانهٔ معتبر دیجیاتو منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: سخت‌افزار و تراشه (سخت‌افزار)",
-        "منبع اصلی انتشار: دیجیاتو"
-      ],
-      "image": "https://static.digiato.com/digiato/2026/12/ASUS-Zenbook-S16-2027-AMD-Medusa-Point-Ryzen-AI-500-Laptop-_F.jpeg",
-      "sourceId": "digiato",
-      "sourceName": "دیجیاتو",
-      "sourceHomepage": "https://digiato.com/",
-      "url": "https://digiato.com/laptop/asus-zenbook-s16-2027-ryzen-ai-500",
-      "publishedAt": "2026-12-26T12:20:00+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-nvidia-engineer-rejects-free-geforce-gpu-s-ce4efc22",
-      "channel": "tech",
-      "category": "hardware",
-      "categoryFa": "سخت‌افزار و تراشه",
-      "titleFa": "مهندس انویدیا درایور رایگان اشتراک‌گذاری GPU GeForce را برای هسته لینوکس رد می‌کند، ایمیل توسعه‌دهنده‌اش را «سالاد کلمه LLM بی‌معنی» می‌نامد – توسعه‌دهنده Open-IOV ادعا می‌کند که تضاد منافع وجود دارد، به او گفته می‌شود «آزار این پروژه را متوقف کند».",
-      "titleEn": "Nvidia engineer rejects free GeForce GPU-sharing driver for the Linux kernel, calls its developer’s email ‘nonsensical LLM word salad’ — Open-IOV dev alleges conflict of interest, is told to ‘stop harassing this project’",
-      "isPersianSource": false,
-      "summaryFa": "الکساندر کوربات، مهندس انویدیا که از Nova، درایور گرافیکی منبع باز جدید هسته لینوکس انویدیا پشتیبانی می کند، پیشنهاد اضافه کردن Open-IOV به هسته را در لیست پستی رد کرد. درایور آرتور راسموسون به چندین ماشین مجازی (VM) اجازه می‌دهد یک GPU GeForce را به اشتراک بگذارند، یک ویژگی دارای مجوز که معمولاً به کارت‌های سازمانی واگذار می‌شود. کوربات ایمیل راسموسون را «سالاد کلمه LLM بی معنی» نامید، و دومی با گفتن اینکه تضاد منافع برای این ویژگی پولی وجود دارد، پاسخ داد. جان هابارد، همچنین از انویدیا، به او گفت که \"آزار و اذیت\" پروژه Nova را متوقف کند. کارت های اخیر انویدیا، از. این گزارش در حوزهٔ سخت‌افزار توسط رسانهٔ معتبر Tom's Hardware منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: سخت‌افزار و تراشه (سخت‌افزار)",
-        "منبع اصلی انتشار: Tom's Hardware"
-      ],
-      "image": "https://cdn.mos.cms.futurecdn.net/tGCdojtNuwPvq8mpFLx6rG-1920-80.jpg",
-      "sourceId": "toms-hardware",
-      "sourceName": "Tom's Hardware",
-      "sourceHomepage": "https://www.tomshardware.com/",
-      "url": "https://www.tomshardware.com/pc-components/gpu-drivers/nvidia-engineer-rejects-free-geforce-gpu-sharing-driver-for-the-linux-kernel-calls-its-developers-email-nonsensical-llm-word-salad-open-iov-dev-alleges-conflict-of-interest-is-told-to-stop-harassing-this-project",
-      "publishedAt": "2026-12-26T12:15:00+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-tech-d8427f37",
-      "channel": "tech",
-      "category": "ai",
-      "categoryFa": "هوش مصنوعی",
-      "titleFa": "هوش مصنوعی، مدیریت بد را نجات نمی‌دهد",
-      "titleEn": "",
-      "isPersianSource": true,
-      "summaryFa": "هوش مصنوعی می‌تواند یک کسب‌وکار خوب را بسیار بهتر کند، اما نمی‌تواند مشکلات ساختاری و تصمیمات مدیریتی بد را جبران کند. The post هوش مصنوعی، مدیریت بد را نجات نمی‌دهد appeared first on دیجیاتو. این گزارش در حوزهٔ هوش مصنوعی توسط رسانهٔ معتبر دیجیاتو منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: هوش مصنوعی (هوش مصنوعی)",
-        "منبع اصلی انتشار: دیجیاتو"
-      ],
-      "image": "https://static.digiato.com/digiato/2026/12/Neon-Brainchip-Future-Office.jpg",
-      "sourceId": "digiato",
-      "sourceName": "دیجیاتو",
-      "sourceHomepage": "https://digiato.com/",
-      "url": "https://digiato.com/artificial-intelligence/ai-can-not-save-you-from-bad-management",
-      "publishedAt": "2026-12-26T12:02:14+00:00",
       "alsoReportedBy": [],
       "featured": false
     }
