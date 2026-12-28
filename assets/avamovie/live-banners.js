@@ -1,8 +1,33 @@
 window.__VALHALLA_AVAMOVIE__ = {
   "source": "https://avamovie.shop/",
-  "updatedAt": "2026-12-28T06:10:11.548278+00:00",
+  "updatedAt": "2026-12-28T16:40:01.372108+00:00",
   "total": 8,
   "slides": [
+    {
+      "title": "Digger",
+      "year": "",
+      "imdb": "7.5",
+      "genres": [
+        "درام",
+        "کمدی"
+      ],
+      "image": "https://avamovie.shop/wp-content/uploads/2026/10/6824de064519d36eb74d6ffaf77f48e2-1024x576.jpg",
+      "fallback": "assets/avamovie/slide-thriller.jpg",
+      "link": "https://avamovie.shop/digger-2026/"
+    },
+    {
+      "title": "The Hunger Games: Sunrise on the Reaping",
+      "year": "",
+      "imdb": "7.4",
+      "genres": [
+        "اکشن",
+        "فانتزی",
+        "ماجراجویی"
+      ],
+      "image": "https://avamovie.shop/wp-content/uploads/2026/12/42afd3d6d49f84ae9bbdd8896c9bae20-1024x576.jpg",
+      "fallback": "assets/avamovie/slide-action.jpg",
+      "link": "https://avamovie.shop/the-hunger-games-sunrise-on-the-reaping-2026/"
+    },
     {
       "title": "The Further Mis-Adventures of Cliff Booth",
       "year": "",
@@ -13,7 +38,7 @@ window.__VALHALLA_AVAMOVIE__ = {
         "کمدی"
       ],
       "image": "https://avamovie.shop/wp-content/uploads/2026/12/ce39a57613935d7f24eb56f2c7b5c4e3-1024x576.jpg",
-      "fallback": "assets/avamovie/slide-thriller.jpg",
+      "fallback": "assets/avamovie/slide-scifi.jpg",
       "link": "https://avamovie.shop/the-further-mis-adventures-of-cliff-booth-2026/"
     },
     {
@@ -26,8 +51,20 @@ window.__VALHALLA_AVAMOVIE__ = {
         "ماجراجویی"
       ],
       "image": "https://avamovie.shop/wp-content/uploads/2026/12/a562c48f60a87e850e6bec39438a32d0-1024x576.jpg",
-      "fallback": "assets/avamovie/slide-action.jpg",
+      "fallback": "assets/avamovie/slide-epic.jpg",
       "link": "https://avamovie.shop/dune-part-three-2026/"
+    },
+    {
+      "title": "Ghost Soldier",
+      "year": "",
+      "imdb": "6.5",
+      "genres": [
+        "اکشن",
+        "هیجان انگیز"
+      ],
+      "image": "https://avamovie.shop/wp-content/uploads/2026/12/a701e2fcc4faf794fd08b0005aa50afb-1024x576.jpg",
+      "fallback": "assets/avamovie/slide-drama.jpg",
+      "link": "https://avamovie.shop/ghost-soldier-2026/"
     },
     {
       "title": "Ebenezer",
@@ -39,7 +76,7 @@ window.__VALHALLA_AVAMOVIE__ = {
         "ماجراجویی"
       ],
       "image": "https://avamovie.shop/wp-content/uploads/2026/11/2f3709f8e98a8e3084835804c1b0e8b8-1024x576.jpg",
-      "fallback": "assets/avamovie/slide-scifi.jpg",
+      "fallback": "assets/avamovie/slide-thriller.jpg",
       "link": "https://avamovie.shop/ebenezer-2026/"
     },
     {
@@ -52,7 +89,7 @@ window.__VALHALLA_AVAMOVIE__ = {
         "فانتزی"
       ],
       "image": "https://avamovie.shop/wp-content/uploads/2026/12/photo10028jpg-1024x576.jpg",
-      "fallback": "assets/avamovie/slide-epic.jpg",
+      "fallback": "assets/avamovie/slide-action.jpg",
       "link": "https://avamovie.shop/eternal-return-2025/"
     },
     {
@@ -65,47 +102,8 @@ window.__VALHALLA_AVAMOVIE__ = {
         "درام"
       ],
       "image": "https://avamovie.shop/wp-content/uploads/2026/12/IMG_205-1024x576.jpg",
-      "fallback": "assets/avamovie/slide-drama.jpg",
-      "link": "https://avamovie.shop/hershey-2026/"
-    },
-    {
-      "title": "Proxies",
-      "year": "",
-      "imdb": "7.5",
-      "genres": [
-        "جنایی",
-        "درام",
-        "رازآلود"
-      ],
-      "image": "https://avamovie.shop/wp-content/uploads/2026/12/795b94df9f9699a0df37f1fd93f34412-1024x575.jpg",
-      "fallback": "assets/avamovie/slide-thriller.jpg",
-      "link": "https://avamovie.shop/proxies-2026/"
-    },
-    {
-      "title": "Harry Potter",
-      "year": "",
-      "imdb": "8.1",
-      "genres": [
-        "خانوادگی",
-        "درام",
-        "ماجراجویی"
-      ],
-      "image": "https://avamovie.shop/wp-content/uploads/2026/12/Harry.Potter.AvaMovie-1024x576.jpg",
-      "fallback": "assets/avamovie/slide-action.jpg",
-      "link": "https://avamovie.shop/series/harry-potter/"
-    },
-    {
-      "title": "Dexter: Resurrection",
-      "year": "",
-      "imdb": "9.0",
-      "genres": [
-        "جنایی",
-        "درام",
-        "رازآلود"
-      ],
-      "image": "https://avamovie.shop/wp-content/uploads/2026/10/Dexter.Resurrection.AvaMovie-1024x576.jpg",
       "fallback": "assets/avamovie/slide-scifi.jpg",
-      "link": "https://avamovie.shop/series/dexter-resurrection/"
+      "link": "https://avamovie.shop/hershey-2026/"
     }
   ]
 };
