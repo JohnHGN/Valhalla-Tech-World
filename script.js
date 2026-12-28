@@ -469,6 +469,14 @@ function buildSearchIndex() {
   });
 
   searchIndex.push({
+    id: "sortdesk",
+    title: "SortDesk — مرتب‌سازی هوشمند فایل‌های ویندوز (رایگان)",
+    desc: "نسخه 1.0.0 نصبی و پرتابل · حذف فایل‌های تکراری SHA-256، رنگ و ایموجی پوشه‌ها، تحلیلگر فضا",
+    haystack: "sortdesk سورت دسک مرتب سازی فایل ویندوز رایگان downloads تکراری sha-256 پرتابل نصبی رنگ ایموجی پوشه windows storage analyzer auto-watch undo redo",
+    inVpnView: false
+  });
+
+  searchIndex.push({
     id: "partners",
     title: "فارسیساز · زیرنویس و فارسی‌ساز بازی‌ها (پارتنر گیمینگ)",
     desc: "تهیه زیرنویس فارسی بازی‌های PC و پلی‌استیشن با راهنمای نصب",
@@ -3460,6 +3468,117 @@ function initForgeBuildGallery() {
   }
 }
 
+let closeSortDeskModalFn = () => {};
+
+function initSortDeskShowcase() {
+  const modal = document.getElementById("sortdesk-modal");
+  if (!modal) return;
+
+  const closeBtn = document.getElementById("sd-modal-close");
+  const card = modal.querySelector(".sortdesk-modal-card");
+  let lastTrigger = null;
+  let closeTimer = null;
+
+  function openModal(triggerEl) {
+    if (closeTimer) {
+      clearTimeout(closeTimer);
+      closeTimer = null;
+    }
+    lastTrigger = triggerEl || document.activeElement;
+    modal.hidden = false;
+    document.body.classList.add("sd-modal-open");
+    // Reset scroll to top on every fresh open
+    if (card) card.scrollTop = 0;
+    requestAnimationFrame(() => {
+      void modal.offsetWidth;
+      modal.classList.add("is-open");
+      closeBtn?.focus({ preventScroll: true });
+    });
+  }
+
+  function closeModal() {
+    if (modal.hidden) return;
+    modal.classList.remove("is-open");
+    document.body.classList.remove("sd-modal-open");
+    const finalize = () => {
+      modal.hidden = true;
+      closeTimer = null;
+      if (lastTrigger && typeof lastTrigger.focus === "function") {
+        lastTrigger.focus({ preventScroll: true });
+      }
+      lastTrigger = null;
+    };
+    if (window.matchMedia?.("(prefers-reduced-motion: reduce)")?.matches) {
+      finalize();
+    } else {
+      closeTimer = setTimeout(finalize, 260);
+    }
+  }
+
+  closeSortDeskModalFn = closeModal;
+
+  document.querySelectorAll("[data-open-sortdesk-modal]").forEach((btn) => {
+    btn.addEventListener("click", (e) => {
+      e.preventDefault();
+      openModal(btn);
+    });
+  });
+
+  modal.querySelectorAll("[data-close-sortdesk-modal]").forEach((el) => {
+    el.addEventListener("click", closeModal);
+  });
+
+  closeBtn?.addEventListener("click", closeModal);
+
+  modal.querySelectorAll("[data-sd-copy-sha]").forEach((btn) => {
+    btn.addEventListener("click", async () => {
+      const hash = btn.dataset.sdCopySha || "";
+      const editionLabel = btn.dataset.sdCopyLabel || "";
+      if (!hash) return;
+
+      let copied = false;
+      if (navigator.clipboard && window.isSecureContext) {
+        try {
+          await navigator.clipboard.writeText(hash);
+          copied = true;
+        } catch {
+          copied = false;
+        }
+      }
+      if (!copied) {
+        const ta = document.createElement("textarea");
+        ta.value = hash;
+        ta.setAttribute("readonly", "");
+        ta.style.cssText = "position:fixed;left:-9999px;top:-9999px;opacity:0;";
+        document.body.appendChild(ta);
+        ta.select();
+        try {
+          copied = document.execCommand("copy");
+        } catch {
+          copied = false;
+        }
+        ta.remove();
+      }
+
+      if (copied) {
+        const labelSpan = btn.querySelector("span");
+        const prevText = labelSpan ? labelSpan.textContent : btn.textContent;
+        btn.classList.add("is-copied");
+        if (labelSpan) labelSpan.textContent = "کپی شد ✓";
+        else btn.textContent = "کپی شد ✓";
+        showToast(`هش SHA-256 ${editionLabel} کپی شد ✓`, "success");
+        setTimeout(() => {
+          btn.classList.remove("is-copied");
+          if (labelSpan) labelSpan.textContent = prevText;
+          else btn.textContent = prevText;
+        }, 2200);
+      } else {
+        showToast("کپی خودکار انجام نشد؛ لطفاً متن هش را دستی کپی کنید.", "error");
+      }
+    });
+  });
+}
+
 /* ---------- راه‌اندازی اولیه ---------- */
 function initValhallaApp() {
   initNightSkyCanvas();
@@ -3470,6 +3589,7 @@ function initValhallaApp() {
   syncPodcastPlayerTheme();
   initArtbooksGallery();
   initValhallaPetShowcase();
+  initSortDeskShowcase();
   initFarsisazShowcase();
   initAvaMovieBillboard();
   updateAcademyDisplay();
@@ -3513,6 +3633,7 @@ function initValhallaApp() {
   document.addEventListener("keydown", (e) => {
     if (e.key === "Escape") {
       toggleQuickSearch(false);
+      closeSortDeskModalFn();
       closeArtbookModal();
       closeCartDrawer();
       const modal = document.getElementById("valhalla-3d-modal");
@@ -4150,11 +4271,11 @@ function showToast(message, type = "info") {
   if (!container) {
     container = document.createElement("div");
     container.id = "toast-container";
-    container.style.cssText = "position:fixed;bottom:24px;left:24px;z-index:10001;display:flex;flex-direction:column;gap:8px;pointer-events:none;";
+    container.style.cssText = "position:fixed;bottom:24px;left:24px;z-index:10100;display:flex;flex-direction:column;gap:8px;pointer-events:none;";
     document.body.appendChild(container);
   }
   const toast = document.createElement("div");
-  toast.style.cssText = `pointer-events:auto;min-width:240px;max-width:360px;padding:14px 18px;border-radius:12px;font-size:.85rem;font-weight:500;background:linear-gradient(145deg,rgba(22,26,27,.96),rgba(16,22,27,.98));border:1px solid ${type === "success" ? "rgba(22,208,186,.4)" : type === "error" ? "rgba(255,68,68,.4)" : "var(--border)"};color:var(--text);box-shadow:0 12px 32px rgba(0,0,0,.4);animation:toast-in .3s cubic-bezier(.22,1,.36,1);`;
+  toast.style.cssText = `pointer-events:auto;min-width:240px;max-width:360px;padding:14px 18px;border-radius:12px;font-size:.85rem;font-weight:600;background:linear-gradient(145deg,rgba(18,24,27,.97),rgba(12,17,20,.99));border:1px solid ${type === "success" ? "rgba(22,208,186,.55)" : type === "error" ? "rgba(255,90,90,.55)" : "rgba(253,254,254,.2)"};color:#fdfefe;box-shadow:0 14px 36px rgba(0,0,0,.48);animation:toast-in .3s cubic-bezier(.22,1,.36,1);`;
   toast.textContent = message;
   container.appendChild(toast);
   setTimeout(() => { toast.style.animation = "toast-out .3s ease forwards"; setTimeout(() => toast.remove(), 300); }, 4000);
