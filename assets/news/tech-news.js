@@ -3,7 +3,7 @@ window.__VALHALLA_TECH_NEWS__ = {
   "titleFa": "تازه‌های تکنولوژی",
   "titleEn": "Valhalla Tech News",
   "subtitleFa": "پوشش زنده و گلچین‌شدهٔ اخبار هوش مصنوعی، سخت‌افزار، موبایل و امنیت سایبری از معتبرترین رسانه‌های ایرانی و جهانی",
-  "updatedAt": "2026-12-28T00:46:35.788977+00:00",
+  "updatedAt": "2026-12-28T07:52:28.959026+00:00",
   "maxAgeDays": 10,
   "categories": [
     {
@@ -28,10 +28,10 @@ window.__VALHALLA_TECH_NEWS__ = {
     }
   ],
   "stats": {
-    "totalFetched": 460,
+    "totalFetched": 464,
     "duplicatesRemoved": 29,
     "published": 75,
-    "archiveTotal": 616,
+    "archiveTotal": 635,
     "sourcesOk": 21,
     "sourcesTotal": 21
   },
@@ -42,10 +42,10 @@ window.__VALHALLA_TECH_NEWS__ = {
       "homepage": "https://www.zoomit.ir/",
       "status": "ok",
       "feedUsed": "https://www.zoomit.ir/feed/",
-      "count": 27,
-      "latencyMs": 818,
+      "count": 31,
+      "latencyMs": 1075,
       "noteFa": "مرجع فارسی اخبار فناوری، موبایل، سخت‌افزار و هوش مصنوعی",
-      "publishedCount": 9
+      "publishedCount": 11
     },
     {
       "id": "digiato",
@@ -54,9 +54,9 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://digiato.com/feed",
       "count": 10,
-      "latencyMs": 3507,
+      "latencyMs": 1119,
       "noteFa": "رسانهٔ فارسی علم، فناوری، هوش مصنوعی و اکوسیستم دیجیتال",
-      "publishedCount": 6
+      "publishedCount": 8
     },
     {
       "id": "sakhtafzarmag",
@@ -65,9 +65,9 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://www.sakhtafzarmag.com/feed/",
       "count": 15,
-      "latencyMs": 2949,
+      "latencyMs": 2560,
       "noteFa": "رسانهٔ تخصصی فارسی سخت‌افزار، پردازنده، کارت گرافیک و PC",
-      "publishedCount": 1
+      "publishedCount": 2
     },
     {
       "id": "gadgetnews",
@@ -76,7 +76,7 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://gadgetnews.net/category/technology/feed/",
       "count": 1,
-      "latencyMs": 3327,
+      "latencyMs": 3220,
       "noteFa": "پوشش فارسی اخبار گجت‌ها، موبایل و فناوری‌های روز",
       "publishedCount": 0
     },
@@ -87,9 +87,9 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://peivast.com/feed/",
       "count": 10,
-      "latencyMs": 2965,
+      "latencyMs": 3581,
       "noteFa": "رسانهٔ تحلیلی حوزهٔ فناوری اطلاعات، اینترنت و امنیت شبکه",
-      "publishedCount": 0
+      "publishedCount": 2
     },
     {
       "id": "the-verge",
@@ -98,7 +98,7 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://www.theverge.com/rss/index.xml",
       "count": 10,
-      "latencyMs": 168,
+      "latencyMs": 74,
       "noteFa": "اخبار فناوری، گجت، هوش مصنوعی و محصولات جدید",
       "publishedCount": 0
     },
@@ -109,9 +109,9 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://techcrunch.com/feed/",
       "count": 20,
-      "latencyMs": 83,
+      "latencyMs": 48,
       "noteFa": "استارتاپ‌ها، هوش مصنوعی و شرکت‌های فناوری",
-      "publishedCount": 8
+      "publishedCount": 6
     },
     {
       "id": "videocardz",
@@ -120,9 +120,9 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://videocardz.com/rss-feed",
       "count": 30,
-      "latencyMs": 421,
+      "latencyMs": 818,
       "noteFa": "اخبار تخصصی کارت گرافیک انویدیا، AMD، اینتل و قطعات PC",
-      "publishedCount": 5
+      "publishedCount": 4
     },
     {
       "id": "wccftech",
@@ -131,9 +131,9 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://wccftech.com/feed/",
       "count": 20,
-      "latencyMs": 178,
+      "latencyMs": 165,
       "noteFa": "تحلیل و اخبار سریع سخت‌افزار، نیمه‌هادی‌ها و پردازنده‌ها",
-      "publishedCount": 5
+      "publishedCount": 6
     },
     {
       "id": "toms-hardware",
@@ -142,9 +142,9 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://www.tomshardware.com/feeds/all",
       "count": 35,
-      "latencyMs": 273,
+      "latencyMs": 219,
       "noteFa": "سخت‌افزار، پردازنده، کارت گرافیک و قطعات PC",
-      "publishedCount": 8
+      "publishedCount": 5
     },
     {
       "id": "ars-technica",
@@ -153,7 +153,7 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://feeds.arstechnica.com/arstechnica/index",
       "count": 20,
-      "latencyMs": 125,
+      "latencyMs": 52,
       "noteFa": "تحلیل تخصصی سخت‌افزار و نرم‌افزار",
       "publishedCount": 0
     },
@@ -164,9 +164,9 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://9to5mac.com/feed/",
       "count": 35,
-      "latencyMs": 79,
+      "latencyMs": 119,
       "noteFa": "اخبار فوری محصولات اپل، آیفون، مک‌بوک و iOS",
-      "publishedCount": 3
+      "publishedCount": 4
     },
     {
       "id": "9to5google",
@@ -175,7 +175,7 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://9to5google.com/feed/",
       "count": 35,
-      "latencyMs": 162,
+      "latencyMs": 98,
       "noteFa": "اخبار گوگل، اندروید، پیکسل و هوش مصنوعی جمینای",
       "publishedCount": 1
     },
@@ -186,7 +186,7 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://feeds.macrumors.com/MacRumors-All",
       "count": 20,
-      "latencyMs": 116,
+      "latencyMs": 88,
       "noteFa": "شایعات و اخبار رسمی سخت‌افزار و سیستم‌عامل‌های اپل",
       "publishedCount": 4
     },
@@ -197,9 +197,9 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://www.bleepingcomputer.com/feed/",
       "count": 15,
-      "latencyMs": 53,
+      "latencyMs": 110,
       "noteFa": "مرجع امنیت سایبری، باج‌افزارها و آپدیت‌های امنیتی",
-      "publishedCount": 2
+      "publishedCount": 1
     },
     {
       "id": "wired",
@@ -208,7 +208,7 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://www.wired.com/feed/rss",
       "count": 35,
-      "latencyMs": 122,
+      "latencyMs": 43,
       "noteFa": "فناوری‌های نوظهور، امنیت و علم",
       "publishedCount": 0
     },
@@ -219,9 +219,9 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://www.engadget.com/rss.xml",
       "count": 20,
-      "latencyMs": 111,
+      "latencyMs": 46,
       "noteFa": "گجت‌ها، لپ‌تاپ، موبایل و تکنولوژی مصرفی",
-      "publishedCount": 12
+      "publishedCount": 11
     },
     {
       "id": "cnet",
@@ -230,9 +230,9 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://www.cnet.com/rss/news/",
       "count": 25,
-      "latencyMs": 167,
+      "latencyMs": 58,
       "noteFa": "محصولات دیجیتال، تکنولوژی و بررسی تجهیزات",
-      "publishedCount": 3
+      "publishedCount": 1
     },
     {
       "id": "techradar",
@@ -241,9 +241,9 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://www.techradar.com/feeds/all",
       "count": 35,
-      "latencyMs": 414,
+      "latencyMs": 173,
       "noteFa": "کامپیوتر، لپ‌تاپ، موبایل و فناوری‌های جدید",
-      "publishedCount": 7
+      "publishedCount": 8
     },
     {
       "id": "mit-tech-review",
@@ -252,7 +252,7 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://www.technologyreview.com/feed/",
       "count": 10,
-      "latencyMs": 154,
+      "latencyMs": 84,
       "noteFa": "هوش مصنوعی، فناوری‌های آینده و تحقیقات علمی",
       "publishedCount": 0
     },
@@ -263,12 +263,432 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://www.phoronix.com/rss.php",
       "count": 32,
-      "latencyMs": 78,
+      "latencyMs": 62,
       "noteFa": "لینوکس، کرنل، درایورهای گرافیکی و بنچمارک‌های متن‌باز",
       "publishedCount": 1
     }
   ],
   "articles": [
+    {
+      "id": "tech-tech-35bc80b4",
+      "channel": "tech",
+      "category": "gadgets",
+      "categoryFa": "گجت و موبایل",
+      "titleFa": "تعیین شروط سخت مجوز خدمات ابری؛ سهم ۳ درصدی دولت از درآمد و تضمین‌های میلیاردی",
+      "titleEn": "",
+      "isPersianSource": true,
+      "summaryFa": "مصوبه جدیدی صدور پروانه خدمات ابری را به یک میلیون کاربر، ۱۰ میلیارد تومان وثیقه، سهم ۳ درصدی دولت از درآمد و تاییدیه وزارت اطلاعات مشروط کرده است. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر زومیت منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
+        "منبع اصلی انتشار: زومیت"
+      ],
+      "image": "https://api2.zoomit.ir/media/ai-server-data-center-room-6b1d4b1916559cb2dd920227?w=1920&q=75",
+      "sourceId": "zoomit",
+      "sourceName": "زومیت",
+      "sourceHomepage": "https://www.zoomit.ir/",
+      "url": "https://www.zoomit.ir/tech-iran/473972-iran-cloud-hosting-license-draft/",
+      "publishedAt": "2026-12-28T07:35:00+00:00",
+      "alsoReportedBy": [],
+      "featured": true
+    },
+    {
+      "id": "tech-chatgpt-bd3cc619",
+      "channel": "tech",
+      "category": "ai",
+      "categoryFa": "هوش مصنوعی",
+      "titleFa": "سازنده ChatGPT برای آخرالزمان هوش مصنوعی آماده می‌شود؛ ادعای سناتور آمریکایی",
+      "titleEn": "",
+      "isPersianSource": true,
+      "summaryFa": "برنی سندرز با اشاره به هزینه‌های سنگین سم آلتمن برای تجهیزات بقا، آمادگی میلیاردرها برای آخرالزمان را زیر سؤال برد. این گزارش در حوزهٔ هوش مصنوعی توسط رسانهٔ معتبر زومیت منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: هوش مصنوعی (هوش مصنوعی)",
+        "منبع اصلی انتشار: زومیت"
+      ],
+      "image": "https://api2.zoomit.ir/media/sam-altman-openai-conference-6ac5d8800b38b9fce6b51985?w=1920&q=75",
+      "sourceId": "zoomit",
+      "sourceName": "زومیت",
+      "sourceHomepage": "https://www.zoomit.ir/",
+      "url": "https://www.zoomit.ir/ai-articles/473973-bernie-sanders-sam-altman-doomsday/",
+      "publishedAt": "2026-12-28T07:21:32+00:00",
+      "alsoReportedBy": [],
+      "featured": true
+    },
+    {
+      "id": "tech-tech-6432875e",
+      "channel": "tech",
+      "category": "ai",
+      "categoryFa": "هوش مصنوعی",
+      "titleFa": "پیش‌بینی پژوهشگر سابق اوپن‌ای‌آی: ۲۰۲۷ آخرین سال عادی زندگی بشر خواهد بود",
+      "titleEn": "",
+      "isPersianSource": true,
+      "summaryFa": "این پژوهشگر معتقد است با تداوم خودبهبودی بازگشتی هوش مصنوعی، نیروی کار یقه سفید و شرکت‌ها به‌زودی با بحران روبه‌رو می‌شوند. The post پیش‌بینی پژوهشگر سابق اوپن‌ای‌آی: ۲۰۲۷ آخرین سال عادی زندگی بشر خواهد بود appeared first on دیجیاتو. این گزارش در حوزهٔ هوش مصنوعی توسط رسانهٔ معتبر دیجیاتو منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: هوش مصنوعی (هوش مصنوعی)",
+        "منبع اصلی انتشار: دیجیاتو"
+      ],
+      "image": "https://static.digiato.com/digiato/2026/12/Dystopian-2027–2028-AI-Warning.webp",
+      "sourceId": "digiato",
+      "sourceName": "دیجیاتو",
+      "sourceHomepage": "https://digiato.com/",
+      "url": "https://digiato.com/artificial-intelligence/leopold-aschenbrenner-2027-last-normal-year-superintelligence",
+      "publishedAt": "2026-12-28T07:19:00+00:00",
+      "alsoReportedBy": [],
+      "featured": true
+    },
+    {
+      "id": "tech-tech-99e8e063",
+      "channel": "tech",
+      "category": "software",
+      "categoryFa": "نرم‌افزار و امنیت",
+      "titleFa": "مدیرعامل شرکت ارتباطات زیرساخت: یکی از مسیرهای جنوبی اینترنت برای بهبود اتصال گیمرها بازیابی شد",
+      "titleEn": "",
+      "isPersianSource": true,
+      "summaryFa": "بهزاد اکبری از بازیابی یکی از مسیرهای جنوبی و آغاز اتصال به دیتاسنترها و پیرینگ با بازی‌های مهم خبر داد. این گزارش در حوزهٔ نرم‌افزار و امنیت توسط رسانهٔ معتبر زومیت منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: نرم‌افزار و امنیت (نرم‌افزار و امنیت)",
+        "منبع اصلی انتشار: زومیت"
+      ],
+      "image": "https://api2.zoomit.ir/media/ceo-infrastructure-company-press-conference-6aa7da26420fe43083955968?w=1920&q=75",
+      "sourceId": "zoomit",
+      "sourceName": "زومیت",
+      "sourceHomepage": "https://www.zoomit.ir/",
+      "url": "https://www.zoomit.ir/tech-iran/473969-iran-southern-internet-route-restored-gamers/",
+      "publishedAt": "2026-12-28T07:05:00+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-tech-4891d815",
+      "channel": "tech",
+      "category": "software",
+      "categoryFa": "نرم‌افزار و امنیت",
+      "titleFa": "سرخط اخبار/",
+      "titleEn": "",
+      "isPersianSource": true,
+      "summaryFa": "گزارش جدید پیوست دربارهٔ «سرخط اخبار/» در بخش نرم‌افزار و امنیت منتشر شد که جنبه‌های فنی و تازه‌ترین جزئیات این رویداد را بررسی می‌کند. برای مطالعهٔ متن کامل، تحلیل‌ها و جزئیات اصلی می‌توانید از طریق لینک مرجع اقدام کنید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: نرم‌افزار و امنیت (نرم‌افزار و امنیت)",
+        "منبع اصلی انتشار: پیوست"
+      ],
+      "image": "",
+      "sourceId": "peivast",
+      "sourceName": "پیوست",
+      "sourceHomepage": "https://peivast.com/",
+      "url": "https://peivast.com/p/273898",
+      "publishedAt": "2026-12-28T07:03:28+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-tech-361dd782",
+      "channel": "tech",
+      "category": "software",
+      "categoryFa": "نرم‌افزار و امنیت",
+      "titleFa": "اتحادیه کسب‌وکارهای مجازی: قیمت‌گذاری در تاکسی‌های اینترنتی برعهده خود پلتفرم‌ها است",
+      "titleEn": "",
+      "isPersianSource": true,
+      "summaryFa": "فرزانه امامی، یکی از اعضای هیئت‌مدیره اتحادیه کسب‌وکارهای مجازی و مسئول کارگروه‌های تاکسی‌های اینترنتی این اتحادیه، به‌تازگی اطلاعاتی درباره افزایش قیمت سفرهای اینترنتی و احتمال تغییر در تعرفه‌های این حوزه به اشتراک گذاشته است. او تأکید کرد که پس از شب یلدا، هیچ‌گونه تغییر در ساختار قیمت‌گذاری خدمات تاکسی‌های اینترنتی صورت نگرفته است. امامی با اشاره به جایگاه اتحادیه در این میان افزود که اتحادیه کسب‌وکارهای مجازی امکان مداخله مستقیم در روند قیمت‌گذاری این شرکت‌ها را ندارد. به گفته او، اتحادیه نمی‌تواند پلتفرم‌ها را به رعایت سقف یا کف قیمتی خاصی ملزم کند یا نرخ مشخصی برای آن‌ها تعیین کند؛ چراکه این اختیارات. این گزارش در حوزهٔ نرم‌افزار و امنیت توسط رسانهٔ معتبر سخت‌افزار مگ منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: نرم‌افزار و امنیت (نرم‌افزار و امنیت)",
+        "منبع اصلی انتشار: سخت‌افزار مگ"
+      ],
+      "image": "https://sakhtafzarmag.com/wp-content/uploads/2026/12/IMG_3818-576x324.png",
+      "sourceId": "sakhtafzarmag",
+      "sourceName": "سخت‌افزار مگ",
+      "sourceHomepage": "https://www.sakhtafzarmag.com/",
+      "url": "https://sakhtafzarmag.com/online-taxi-platforms-set-own-prices-iran/",
+      "publishedAt": "2026-12-28T07:00:00+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-api-117dc133",
+      "channel": "tech",
+      "category": "ai",
+      "categoryFa": "هوش مصنوعی",
+      "titleFa": "API هوش مصنوعی چیست؟ کاربردها، ابزارها و بهترین مدل ها",
+      "titleEn": "",
+      "isPersianSource": true,
+      "summaryFa": "با API هوش مصنوعی می‌توان نرم‌افزارها را مستقیم به مدل‌هایی مثل GPT و Claude وصل کرد و بدون خرید سخت‌افزار، فقط به اندازه‌ی مصرف توکن هزینه داد. این گزارش در حوزهٔ هوش مصنوعی توسط رسانهٔ معتبر زومیت منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: هوش مصنوعی (هوش مصنوعی)",
+        "منبع اصلی انتشار: زومیت"
+      ],
+      "image": "https://api2.zoomit.ir/media/ai-models-api-comparison-table-6b300607c8622b6cbc3f98e7?w=1920&q=75",
+      "sourceId": "zoomit",
+      "sourceName": "زومیت",
+      "sourceHomepage": "https://www.zoomit.ir/",
+      "url": "https://www.zoomit.ir/pr/473873-ai-api-use-cases-tools/",
+      "publishedAt": "2026-12-28T07:00:00+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-tech-c8c85f3c",
+      "channel": "tech",
+      "category": "ai",
+      "categoryFa": "هوش مصنوعی",
+      "titleFa": "حمله سایبری علیه میسترال؛ محیط‌های آزمایش هوش مصنوعی هدف قرار گرفتند",
+      "titleEn": "",
+      "isPersianSource": true,
+      "summaryFa": "میسترال پس از این نفوذ محدود، تمام اعتبارنامه‌های مسروقه را باطل و محیط‌های آزمایشی آسیب‌دیده را از دسترس خارج کرد. The post حمله سایبری علیه میسترال؛ محیط‌های آزمایش هوش مصنوعی هدف قرار گرفتند appeared first on دیجیاتو. این گزارش در حوزهٔ هوش مصنوعی توسط رسانهٔ معتبر دیجیاتو منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: هوش مصنوعی (هوش مصنوعی)",
+        "منبع اصلی انتشار: دیجیاتو"
+      ],
+      "image": "https://static.digiato.com/digiato/2026/12/Mistral-Cybersecurity_-From-Threat-to-Shield.webp",
+      "sourceId": "digiato",
+      "sourceName": "دیجیاتو",
+      "sourceHomepage": "https://digiato.com/",
+      "url": "https://digiato.com/security/mistral-ai-security-incident-sandboxes",
+      "publishedAt": "2026-12-28T06:53:00+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-tech-ca5cf752",
+      "channel": "tech",
+      "category": "software",
+      "categoryFa": "نرم‌افزار و امنیت",
+      "titleFa": "لایحه بودجه ۱۴۰۶ نشان می‌دهد: سرمایه‌گذاری در پهنای باند داخلی ۲۵ برابر پهنای باند بین‌الملل",
+      "titleEn": "",
+      "isPersianSource": true,
+      "summaryFa": "شرکت ارتباطات زیرساخت در سال ۱۴۰۶ برای توسعه پهنای باند شبکه دیتای داخلی ۲ هزار و ۵۲ میلیارد تومان و برای توسعه پهنای باند شبکه دیتای بین‌الملل ۸۱ میلیارد تومان سرمایه‌گذاری خواهد کرد. بر اساس ارقام پیشنهادی در لایحه بودجه سال آینده، هزینه سرمایه‌ای توسعه پهنای باند داخلی حدود ۲۵ برابر هزینه سرمایه‌ای توسعه پهنای باند بین‌الملل پیش‌بینی شده است. همچنین درآمد شرکت ارتباطات زیرساخت در ردیف توسعه پهنای باند داخلی حدود ۳.۷ برابر ردیف توسعه پهنای باند بین‌الملل خواهد بود. به گزارش پیوست، طبق پیوست شماره سه لایحه بودجه سال ۱۴۰۶، مجموع هزینه‌های سرمایه‌ای شرکت ارتباطات زیرساخت در سال آینده ۹ هزار و ۴۱۹ میلیارد تومان. این گزارش در حوزهٔ نرم‌افزار و امنیت توسط رسانهٔ معتبر پیوست منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: نرم‌افزار و امنیت (نرم‌افزار و امنیت)",
+        "منبع اصلی انتشار: پیوست"
+      ],
+      "image": "https://peivast.com/wp-content/uploads/2026/12/Budget-Zirsakht.jpg",
+      "sourceId": "peivast",
+      "sourceName": "پیوست",
+      "sourceHomepage": "https://peivast.com/",
+      "url": "https://peivast.com/p/273893",
+      "publishedAt": "2026-12-28T06:49:12+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-intel-nova-lake-core-ultra-9-4970k-bfc-28-53d5e12c",
+      "channel": "tech",
+      "category": "hardware",
+      "categoryFa": "سخت‌افزار و تراشه",
+      "titleFa": "پردازنده Intel Nova Lake Core Ultra 9 4970K BFC \"28 Core & 144 MB\" با قیمتی در حدود 550 پوند درج شده است، در حالی که Core Ultra 7 4870K BFC \"24 Core & 144 MB\" CPU حدود 390 پوند فهرست شده است.",
+      "titleEn": "Intel Nova Lake Core Ultra 9 4970K BFC “28 Core & 144 MB” CPU Listed For Around £550 While Core Ultra 7 4870K BFC “24 Core & 144 MB” CPU Listed Around £390",
+      "isPersianSource": false,
+      "summaryFa": "اولین CPUهای Nova Lake \"Core Ultra Series 4\" اینتل به صورت آنلاین لیست شده اند که شامل Core Ultra 9 4970K BFC و Core Ultra 7 4870K BFC می شود. CPUهای Nova Lake \"144 MB\" BFC اینتل به صورت آنلاین فهرست شده اند: 28 Core \"Core Ultra 9 4970K\" با قیمت 548 پوند و 24 Core \"Core Ultra 7 4870K\" با قیمت 390 پوند خوب، ما حتی وارد لیست 2027 نشده ایم و اولین \"Core Nova Sere CPU\"های 2027 آنلاین شده اند. خانواده اینتل Nova Lake اولین رونمایی رسمی خود را در CES 2027، با برنامه ریزی برای عرضه برای فوریه تا مارس 2027 خواهند دید. بنابراین قطعاً دیدن [...] مقاله کامل را در. این گزارش در حوزهٔ سخت‌افزار توسط رسانهٔ معتبر Wccftech منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: سخت‌افزار و تراشه (سخت‌افزار)",
+        "منبع اصلی انتشار: Wccftech"
+      ],
+      "image": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Intel-Nova-Lake_F-1456x819.jpg",
+      "sourceId": "wccftech",
+      "sourceName": "Wccftech",
+      "sourceHomepage": "https://wccftech.com/",
+      "url": "https://wccftech.com/intel-nova-lake-core-ultra-9-4970k-bfc-28-core-core-ultra-7-4870k-bfc-24-core-listed/",
+      "publishedAt": "2026-12-28T06:41:54+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-claude-626ba67d",
+      "channel": "tech",
+      "category": "ai",
+      "categoryFa": "هوش مصنوعی",
+      "titleFa": "مهندس آنتروپیک: Claude در برخی شرایط باید اجازه کشتن انسان‌ها را داشته باشد",
+      "titleEn": "",
+      "isPersianSource": true,
+      "summaryFa": "اظهارات جنجالی مهندس آنتروپیک در واکنش به نگرانی یک استاد ریاضیات درباره ابهامات موجود در متن «قانون اساسی» مدل Claude مطرح شد. The post مهندس آنتروپیک: Claude در برخی شرایط باید اجازه کشتن انسان‌ها را داشته باشد appeared first on دیجیاتو. این گزارش در حوزهٔ هوش مصنوعی توسط رسانهٔ معتبر دیجیاتو منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: هوش مصنوعی (هوش مصنوعی)",
+        "منبع اصلی انتشار: دیجیاتو"
+      ],
+      "image": "https://static.digiato.com/digiato/2026/12/AI-Law-and-Policy-at-Dusk.webp",
+      "sourceId": "digiato",
+      "sourceName": "دیجیاتو",
+      "sourceHomepage": "https://digiato.com/",
+      "url": "https://digiato.com/artificial-intelligence/anthropic-engineer-says-claude-allowed-kill",
+      "publishedAt": "2026-12-28T06:33:00+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-tech-7ac6f85d",
+      "channel": "tech",
+      "category": "ai",
+      "categoryFa": "هوش مصنوعی",
+      "titleFa": "گوگل برای جلوگیری از شکستن رمزنگاری، محدودیت‌های جدیدی به جمینای اضافه کرد",
+      "titleEn": "",
+      "isPersianSource": true,
+      "summaryFa": "گوگل مدل‌های Carbon و Neon جمینای را به محدودیت‌های جدیدی مجهز کرده تا از سوءاستفاده برای تضعیف الگوریتم‌های رمزنگاری رایج جلوگیری کند. The post گوگل برای جلوگیری از شکستن رمزنگاری، محدودیت‌های جدیدی به جمینای اضافه کرد appeared first on دیجیاتو. این گزارش در حوزهٔ هوش مصنوعی توسط رسانهٔ معتبر دیجیاتو منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: هوش مصنوعی (هوش مصنوعی)",
+        "منبع اصلی انتشار: دیجیاتو"
+      ],
+      "image": "https://static.digiato.com/digiato/2026/12/Gemini-Cybersecurity-Shield.webp",
+      "sourceId": "digiato",
+      "sourceName": "دیجیاتو",
+      "sourceHomepage": "https://digiato.com/",
+      "url": "https://digiato.com/artificial-intelligence/google-gemini-cryptography-safeguards-carbon-neon",
+      "publishedAt": "2026-12-28T06:13:00+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-how-to-watch-four-hills-tournament-2026-27-9ee8f463",
+      "channel": "tech",
+      "category": "gadgets",
+      "categoryFa": "گجت و موبایل",
+      "titleFa": "نحوه تماشای مسابقات Four Hills 2026/27 به صورت رایگان: پخش جریانی زنده و برنامه برای Oberstdorf",
+      "titleEn": "How to watch Four Hills Tournament 2026/27 for FREE: Live streams & schedule for Oberstdorf",
+      "isPersianSource": false,
+      "summaryFa": "نحوه تماشای جریان‌های زنده مسابقات چهار تپه ۲۰۲۶/۲۷ را از هر کجای دنیا بیابید، نسخه هفتاد و پنجمین سالگرد جشنواره پرش اسکی Vierschanzentournee آلمان-اتریش، که برای اولین بار یک رویداد زنانه را در خود جای داده است. این فوق‌العاده است که این همه طول کشیده است، اما بهتر است سه ربع قرن دیر شود تا هرگز. در حالی که Oberstdorf و Garmisch-Partenkirchen سه سال پیش با تاخیر تور دو شبه را معرفی کردند، Innsbruck و Bischofshofen تا کنون به سنت‌های سخت پایبند بوده‌اند. Nika Prevc برنده هر سه دوره تور دو شب شد و 21 ساله. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر TechRadar منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
+        "منبع اصلی انتشار: TechRadar"
+      ],
+      "image": "https://cdn.mos.cms.futurecdn.net/q4ocZBwkckJvqXegFKnpe7-1920-80.jpg",
+      "sourceId": "techradar",
+      "sourceName": "TechRadar",
+      "sourceHomepage": "https://www.techradar.com/",
+      "url": "https://www.techradar.com/entertainment/sport/watch-four-hills-tournament-2026-27",
+      "publishedAt": "2026-12-28T05:00:00+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-today-s-nyt-connections-hints-and-answers-14c168d8",
+      "channel": "tech",
+      "category": "gadgets",
+      "categoryFa": "گجت و موبایل",
+      "titleFa": "نکات و پاسخ های امروز NYT Connections برای دوشنبه، 28 دسامبر، #1296",
+      "titleEn": "Today’s NYT Connections Hints and Answers for Monday, Dec. 28, #1296",
+      "isPersianSource": false,
+      "summaryFa": "امروز به راهنمایی اتصال نیاز دارید؟ برای هر گروه رنگی در NYT Connections #1296 در روز دوشنبه، 28 دسامبر، راهنمایی دریافت کنید، سپس هر چهار پاسخ را دریافت کنید. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر CNET منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
+        "منبع اصلی انتشار: CNET · بازتاب هم‌زمان در TechRadar"
+      ],
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/Main-Connections-art.webp",
+      "sourceId": "cnet",
+      "sourceName": "CNET",
+      "sourceHomepage": "https://www.cnet.com/",
+      "url": "https://www.cnet.com/tech/gaming/todays-nyt-connections-hints-answers-december-28-puzzle-1296/",
+      "publishedAt": "2026-12-28T04:58:15+00:00",
+      "alsoReportedBy": [
+        "TechRadar"
+      ],
+      "featured": false
+    },
+    {
+      "id": "tech-is-there-room-in-the-mac-desktop-lineup-fo-50b896db",
+      "channel": "tech",
+      "category": "ai",
+      "categoryFa": "هوش مصنوعی",
+      "titleFa": "آیا در صف دسکتاپ مک برای مدلی حتی ارزانتر جا وجود دارد؟",
+      "titleEn": "Is there room in the Mac desktop lineup for an even cheaper model?",
+      "isPersianSource": false,
+      "summaryFa": "هنگامی که اپل M4 Mac mini بازطراحی شده را در اواخر سال 2024 معرفی کرد، با قیمت فوق العاده ای عرضه شد: 499 دلار برای آموزش و 599 دلار برای بقیه. این با 16 گیگابایت حافظه یکپارچه و 256 گیگابایت فضای ذخیره سازی بود. این یک معامله باورنکردنی برای هر کامپیوتر اپل بود. اکنون، به دلیل بحران حافظه، M6 Mac mini با همان مقدار فضای ذخیره سازی و حافظه از 899 دلار شروع می شود. متأسفانه دیگر ارزش زیادی ندارد. آیا اپل می تواند آن را برطرف کند؟ بیشتر…. این گزارش در حوزهٔ هوش مصنوعی توسط رسانهٔ معتبر 9to5Mac منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: هوش مصنوعی (هوش مصنوعی)",
+        "منبع اصلی انتشار: 9to5Mac"
+      ],
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2025/11/Mac-mini-FI.jpg?quality=82&strip=all&w=1600",
+      "sourceId": "9to5mac",
+      "sourceName": "9to5Mac",
+      "sourceHomepage": "https://9to5mac.com/",
+      "url": "https://9to5mac.com/2026/12/27/should-apple-consider-making-an-even-cheaper-mac-desktop-mac-neo/",
+      "publishedAt": "2026-12-28T02:39:52+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-apple-music-club-will-air-12-exclusive-dj-66147e04",
+      "channel": "tech",
+      "category": "gadgets",
+      "categoryFa": "گجت و موبایل",
+      "titleFa": "Apple Music Club در شب سال نو 12 میکس اختصاصی دی جی را به صورت رایگان پخش خواهد کرد",
+      "titleEn": "Apple Music Club will air 12 exclusive DJ mixes for free on New Year’s Eve",
+      "isPersianSource": false,
+      "summaryFa": "Apple Music Club 12 میکس اختصاصی دی جی را در شب سال نو پخش خواهد کرد. حتی اگر مشترک Apple Music نباشید، می‌توانید به صورت زنده به صورت رایگان گوش دهید. بیشتر…. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر 9to5Mac منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
+        "منبع اصلی انتشار: 9to5Mac"
+      ],
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/apple-music-03.jpg?quality=82&strip=all&w=1600",
+      "sourceId": "9to5mac",
+      "sourceName": "9to5Mac",
+      "sourceHomepage": "https://9to5mac.com/",
+      "url": "https://9to5mac.com/2026/12/27/apple-music-club-free-new-years-eve-dj-mixes/",
+      "publishedAt": "2026-12-28T02:25:44+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-the-purpose-of-the-four-colored-dots-butto-d7fa645f",
+      "channel": "tech",
+      "category": "gadgets",
+      "categoryFa": "گجت و موبایل",
+      "titleFa": "هدف از دکمه چهار نقطه رنگی روی کنترل از راه دور سامسونگ شما",
+      "titleEn": "The purpose of the four colored dots button on your Samsung remote",
+      "isPersianSource": false,
+      "summaryFa": "ریموت تلویزیون سامسونگ دارای دکمه ای با چهار نقطه رنگی و بدون توضیح است. در اینجا توضیح داده شده است که هر رنگ چه کاری انجام می دهد و آیا این دکمه روی تلویزیون شما کار می کند یا خیر. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر Engadget منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
+        "منبع اصلی انتشار: Engadget"
+      ],
+      "image": "https://www.engadget.com/img/gallery/the-purpose-of-the-four-colored-dots-button-on-your-samsung-remote/l-intro-1797590025.jpg",
+      "sourceId": "engadget",
+      "sourceName": "Engadget",
+      "sourceHomepage": "https://www.engadget.com/",
+      "url": "https://www.engadget.com/2353332/samsung-remote-four-colored-dots-button-purpose/",
+      "publishedAt": "2026-12-28T02:15:00+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-the-one-ui-9-features-missing-from-the-sam-0b37c63c",
+      "channel": "tech",
+      "category": "gadgets",
+      "categoryFa": "گجت و موبایل",
+      "titleFa": "ویژگی های One UI 9 که در Samsung Galaxy S24 Ultra وجود ندارد",
+      "titleEn": "The One UI 9 features missing from the Samsung Galaxy S24 Ultra",
+      "isPersianSource": false,
+      "summaryFa": "با وجود داشتن قابلیت های سخت افزاری، S24 چندین ویژگی جدید را دریافت نمی کند. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر Engadget منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
+        "منبع اصلی انتشار: Engadget"
+      ],
+      "image": "https://www.engadget.com/img/gallery/the-one-ui-9-features-missing-from-the-samsung-galaxy-s24-ultra/l-intro-1797089613.jpg",
+      "sourceId": "engadget",
+      "sourceName": "Engadget",
+      "sourceHomepage": "https://www.engadget.com/",
+      "url": "https://www.engadget.com/2354146/one-ui-9-features-missing-samsung-galaxy-s24-ultra/",
+      "publishedAt": "2026-12-28T01:30:00+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-the-sound-system-setup-mistakes-you-do-not-d1752999",
+      "channel": "tech",
+      "category": "gadgets",
+      "categoryFa": "گجت و موبایل",
+      "titleFa": "اشتباهات راه اندازی سیستم صوتی که نمی خواهید مرتکب شوید",
+      "titleEn": "The sound system setup mistakes you do not want to make",
+      "isPersianSource": false,
+      "summaryFa": "صرف هزینه بیشتر برای تجهیزات، تنظیمات ضعیف را برطرف نمی کند. دریابید که کدام اشتباهات رایج سیستم صوتی می تواند به موسیقی شما آسیب برساند و چگونه آنها را اصلاح کنید. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر Engadget منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
+        "منبع اصلی انتشار: Engadget"
+      ],
+      "image": "https://www.engadget.com/img/gallery/the-sound-system-setup-mistakes-you-do-not-want-to-make/l-intro-1796932013.jpg",
+      "sourceId": "engadget",
+      "sourceName": "Engadget",
+      "sourceHomepage": "https://www.engadget.com/",
+      "url": "https://www.engadget.com/2354144/sound-system-setup-mistakes/",
+      "publishedAt": "2026-12-28T01:00:00+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
     {
       "id": "tech-5-creative-ways-to-use-ios-shortcuts-on-yo-008bd8fc",
       "channel": "tech",
@@ -289,7 +709,7 @@ window.__VALHALLA_TECH_NEWS__ = {
       "url": "https://www.engadget.com/2354141/creative-ways-to-use-ios-shortcuts-iphone/",
       "publishedAt": "2026-12-28T00:30:00+00:00",
       "alsoReportedBy": [],
-      "featured": true
+      "featured": false
     },
     {
       "id": "tech-the-best-small-ereaders-that-aren-t-a-kind-072b1630",
@@ -311,7 +731,7 @@ window.__VALHALLA_TECH_NEWS__ = {
       "url": "https://www.engadget.com/2352447/best-small-ereaders/",
       "publishedAt": "2026-12-28T00:15:00+00:00",
       "alsoReportedBy": [],
-      "featured": true
+      "featured": false
     },
     {
       "id": "tech-nyt-connections-hints-and-answers-for-mond-067fcbbc",
@@ -335,7 +755,7 @@ window.__VALHALLA_TECH_NEWS__ = {
       "alsoReportedBy": [
         "CNET"
       ],
-      "featured": true
+      "featured": false
     },
     {
       "id": "tech-your-apple-airpods-can-warn-you-when-you-l-dd2baa95",
@@ -1496,7 +1916,7 @@ window.__VALHALLA_TECH_NEWS__ = {
       "summaryFa": "رئیس سازمان توسعه و تجارت اظهار داشت که واردات رسمی گوشی‌های آیفون 18 مجاز نیست و برنامه‌ای برای رجیستری این گونه گوشی‌ها در دستور کار قرار نگرفته است. محمد صادق مفتح، رئیس سازمان توسعه تجارت، در پاسخ به پرسشی پیرامون امکان رجیستری گوشی‌های آیفون سری 18 ، تصریح کرد که در حال حاضر واردات این دستگاه‌ها از مبادی رسمی مجاز شناخته نمی‌شود. او در گفت‌وگو با خبرگزاری تسنیم درباره احتمال فراهم شدن امکان رجیستری این مدل گوشی‌ها گفت: «به‌‌هیچ‌عنوان برنامه‌ای برای بازگشایی فرایند رجیستری آیفون‌های سری 18 در دستور کار وجود ندارد. به‌صورت کلی، واردات موبایل در شرایط فعلی از اولویت‌های وزارت صمت به شمار نمی‌رود.» وضعیت ورود. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر سخت‌افزار مگ منتشر شده است.",
       "highlightsFa": [
         "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
-        "منبع اصلی انتشار: سخت‌افزار مگ · بازتاب هم‌زمان در زومیت"
+        "منبع اصلی انتشار: سخت‌افزار مگ"
       ],
       "image": "https://sakhtafzarmag.com/wp-content/uploads/2026/12/b25c74b8-7c8f-4453-86f9-1a51c2e70d61-576x324.jpg",
       "sourceId": "sakhtafzarmag",
@@ -1507,428 +1927,6 @@ window.__VALHALLA_TECH_NEWS__ = {
       "alsoReportedBy": [
         "زومیت"
       ],
-      "featured": false
-    },
-    {
-      "id": "tech-the-21-top-consumer-edtech-and-social-impa-0e3736fd",
-      "channel": "tech",
-      "category": "ai",
-      "categoryFa": "هوش مصنوعی",
-      "titleFa": "۲۱ استارت‌آپ برتر مصرف‌کننده، edtech و تاثیر اجتماعی از Disrupt Startup Battlefield",
-      "titleEn": "The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield",
-      "isPersianSource": false,
-      "summaryFa": "هر سال، مسابقه استارتاپ بتلفیلد TechCrunch هزاران متقاضی را جذب می کند. در اینجا لیست کاملی از برگزیدگان Startup Battlefield 200 مصرف‌کننده، edtech و تأثیر اجتماعی، همراه با یادداشتی در مورد ویژگی‌های خاص آنها آمده است. این گزارش در حوزهٔ هوش مصنوعی توسط رسانهٔ معتبر TechCrunch منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: هوش مصنوعی (هوش مصنوعی)",
-        "منبع اصلی انتشار: TechCrunch"
-      ],
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/startup-ideas.png?resize=1200,600",
-      "sourceId": "techcrunch",
-      "sourceName": "TechCrunch",
-      "sourceHomepage": "https://techcrunch.com/",
-      "url": "https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield/",
-      "publishedAt": "2026-12-27T16:00:00+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-why-your-phone-s-camera-picks-up-the-flick-e9480a6b",
-      "channel": "tech",
-      "category": "gadgets",
-      "categoryFa": "گجت و موبایل",
-      "titleFa": "چرا دوربین تلفن شما سوسو زدن چراغ‌های LED را ثبت می‌کند؟",
-      "titleEn": "Why your phone's camera picks up the flicker of LED lights",
-      "isPersianSource": false,
-      "summaryFa": "فیلمبرداری از تلویزیون، مانیتور یا چراغ‌های مهمانی می‌تواند فیلم را خراب کند و برای برخی افراد، همین نور باعث سردرد می‌شود، خیلی قبل از اینکه کسی دکمه ضبط را فشار دهد. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر Engadget منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
-        "منبع اصلی انتشار: Engadget"
-      ],
-      "image": "https://www.engadget.com/img/gallery/why-your-phones-camera-picks-up-the-flicker-of-led-lights/l-intro-1797521607.jpg",
-      "sourceId": "engadget",
-      "sourceName": "Engadget",
-      "sourceHomepage": "https://www.engadget.com/",
-      "url": "https://www.engadget.com/2353356/why-phone-camera-sees-led-flicker/",
-      "publishedAt": "2026-12-27T15:45:00+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-ps5-homebrew-unlocks-displayport-output-on-fc381c03",
-      "channel": "tech",
-      "category": "gadgets",
-      "categoryFa": "گجت و موبایل",
-      "titleFa": "هوم‌برو PS5 خروجی DisplayPort را در پورت USB-C جلویی فعال می‌کند — قابلیت بومی آن به کاربران اجازه می‌دهد آداپتورهای سفارشی را علاوه بر هدست‌های واقعیت مجازی اضافه کنند",
-      "titleEn": "PS5 homebrew unlocks DisplayPort output on the front USB-C port — native payload lets users add custom adapters beyond VR headsets",
-      "isPersianSource": false,
-      "summaryFa": "یک پی‌لود هوم‌برو PS5 خروجی DisplayPort را از طریق پورت USB-C جلوی کنسول فعال می‌کند. پروژه GitHub به کاربران امکان می‌دهد بدون دسترسی به پورت HDMI پشتی، نمایشگرهای خارجی را متصل کنند. این پروژه بر اساس مستندات هوم‌برو لینوکس PS5 برای فیلتر دستگاه کنترل‌کننده USB-C کنسول ایجاد شده است و به توسعه‌دهنده، coldreactor64، امکان می‌دهد تا دستگاه‌هایی را که پورت برای مذاکره DisplayPort می‌پذیرد، تغییر دهد. درگاه USB-C کنسول PS5 از قبل قابلیت خروجی تصویر را دارد؛ هدست واقعیت مجازی USB-C. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر Tom's Hardware منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
-        "منبع اصلی انتشار: Tom's Hardware"
-      ],
-      "image": "https://cdn.mos.cms.futurecdn.net/b6bf77raxzp6Ys5M8p6LTh-1920-80.jpg",
-      "sourceId": "toms-hardware",
-      "sourceName": "Tom's Hardware",
-      "sourceHomepage": "https://www.tomshardware.com/",
-      "url": "https://www.tomshardware.com/video-games/playstation/ps5-homebrew-unlocks-displayport-output-on-the-front-usb-c-port-native-payload-lets-users-add-custom-adapters-beyond-vr-headsets",
-      "publishedAt": "2026-12-27T15:40:00+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-rogers-warns-of-data-breach-impacting-inte-4668cf3b",
-      "channel": "tech",
-      "category": "software",
-      "categoryFa": "نرم‌افزار و امنیت",
-      "titleFa": "Rogers در مورد نقض اطلاعات که بر مشتریان اینترنت و تلویزیون تأثیر می‌گذارد هشدار می‌دهد",
-      "titleEn": "Rogers warns of data breach impacting internet and TV customers",
-      "isPersianSource": false,
-      "summaryFa": "شرکت بزرگ مخابراتی کانادایی راجرز کامونیکیشنز پس از اینکه مهاجمان به یک سیستم داخلی حاوی اطلاعات مشتریان دسترسی پیدا کردند، به مشتریان خود در مورد نقض داده‌ها هشدار می‌دهد. [...]. این گزارش در حوزهٔ نرم‌افزار و امنیت توسط رسانهٔ معتبر BleepingComputer منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: نرم‌افزار و امنیت (نرم‌افزار و امنیت)",
-        "منبع اصلی انتشار: BleepingComputer"
-      ],
-      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/27/rogers-header.jpg",
-      "sourceId": "bleepingcomputer",
-      "sourceName": "BleepingComputer",
-      "sourceHomepage": "https://www.bleepingcomputer.com/",
-      "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
-      "publishedAt": "2026-12-27T15:37:46+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-download-apple-s-fun-new-daruma-wallpapers-645efdd6",
-      "channel": "tech",
-      "category": "gadgets",
-      "categoryFa": "گجت و موبایل",
-      "titleFa": "والپیپرهای جدید و سرگرم‌کننده داروما (Daruma) اپل را برای آیفون، آیپد، مک و اپل واچ دانلود کنید",
-      "titleEn": "Download Apple’s fun new Daruma wallpapers for iPhone, iPad, Mac, and Apple Watch",
-      "isPersianSource": false,
-      "summaryFa": "حراج سال نو اپل در ژاپن از ۲ ژانویه آغاز می‌شود، اما همین حالا می‌توانید پنج تصویر زمینه رایگان داروما برای سال ۲۰۲۷ را دانلود کنید. لازم نیست در ژاپن باشید، چیزی بخرید یا حتی وارد حساب کاربری شوید. بیشتر…. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر 9to5Mac منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
-        "منبع اصلی انتشار: 9to5Mac"
-      ],
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/apple-daruma-wallpapers-iphone-macbook.png?w=1600",
-      "sourceId": "9to5mac",
-      "sourceName": "9to5Mac",
-      "sourceHomepage": "https://9to5mac.com/",
-      "url": "https://9to5mac.com/2026/12/27/apple-daruma-wallpapers-2027/",
-      "publishedAt": "2026-12-27T15:30:32+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-gpt-6-3-astra-9709bc27",
-      "channel": "tech",
-      "category": "ai",
-      "categoryFa": "هوش مصنوعی",
-      "titleFa": "هوش مصنوعی GPT-6.3 Astra به کشف احتمالی یک سیاره فراخورشیدی زیست‌پذیر کمک کرد",
-      "titleEn": "",
-      "isPersianSource": true,
-      "summaryFa": "این سیاره فراخورشیدی احتمالی در صورت فلکی تور قرار دارد، هر ۱۴۲.۷۹ روز به دور یک کوتوله نارنجی می‌چرخد و احتمالاً زیست‌پذیر است. The post هوش مصنوعی GPT-6.3 Astra به کشف احتمالی یک سیاره فراخورشیدی زیست‌پذیر کمک کرد appeared first on دیجیاتو. این گزارش در حوزهٔ هوش مصنوعی توسط رسانهٔ معتبر دیجیاتو منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: هوش مصنوعی (هوش مصنوعی)",
-        "منبع اصلی انتشار: دیجیاتو"
-      ],
-      "image": "https://static.digiato.com/digiato/2026/12/exoplanet.webp",
-      "sourceId": "digiato",
-      "sourceName": "دیجیاتو",
-      "sourceHomepage": "https://digiato.com/",
-      "url": "https://digiato.com/artificial-intelligence/gpt-6-3-astra-helps-discover-potential-exoplanet-reticulum",
-      "publishedAt": "2026-12-27T15:30:00+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-how-to-block-your-android-from-always-scan-f51522f4",
-      "channel": "tech",
-      "category": "software",
-      "categoryFa": "نرم‌افزار و امنیت",
-      "titleFa": "نحوه جلوگیری از جستجوی دائمی Wi-Fi و بلوتوث توسط اندروید شما",
-      "titleEn": "How to block your Android from always scanning for Wi-Fi and Bluetooth",
-      "isPersianSource": false,
-      "summaryFa": "گوشی‌های اندرویدی در حالت آماده‌به‌کار، مدام سیگنال‌های اطراف را بررسی می‌کنند، که می‌تواند باعث تخلیه باتری و تضعیف حریم خصوصی شود. دلیل این اتفاق و اینکه کدام منوهای دستگاه شما آن را کنترل می‌کنند را بیابید. این گزارش در حوزهٔ نرم‌افزار و امنیت توسط رسانهٔ معتبر Engadget منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: نرم‌افزار و امنیت (نرم‌افزار و امنیت)",
-        "منبع اصلی انتشار: Engadget"
-      ],
-      "image": "https://www.engadget.com/img/gallery/how-to-block-your-android-from-always-scanning-for-wi-fi-and-bluetooth/l-intro-1797526620.jpg",
-      "sourceId": "engadget",
-      "sourceName": "Engadget",
-      "sourceHomepage": "https://www.engadget.com/",
-      "url": "https://www.engadget.com/2353353/how-to-block-wifi-and-bluetooth-scanning-on-android/",
-      "publishedAt": "2026-12-27T15:30:00+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-steam-deck-sales-reportedly-fell-by-76-in-afa343e6",
-      "channel": "tech",
-      "category": "hardware",
-      "categoryFa": "سخت‌افزار و تراشه",
-      "titleFa": "طبق گزارش‌ها، فروش Steam Deck در سال ۲۰۲۶ به دلیل افزایش قیمت‌ها ۷۶٪ کاهش یافته است",
-      "titleEn": "Steam Deck sales reportedly fell by 76% in 2026 amid price hikes",
-      "isPersianSource": false,
-      "summaryFa": "طبق گزارش‌ها، Valve امسال فقط 270,000 دستگاه کنسول دستی Steam Deck فروخته است. یک تحلیل جدید از Boiling Steam تخمین می‌زند که Valve تا 8 دسامبر 2026 حدود 270,000 دستگاه کنسول دستی Steam Deck فروخته است.... به خواندن ادامه دهید: طبق گزارش‌ها، فروش Steam Deck در سال 2026 در پی افزایش قیمت‌ها 76% کاهش یافته است. این گزارش در حوزهٔ سخت‌افزار توسط رسانهٔ معتبر VideoCardz منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: سخت‌افزار و تراشه (سخت‌افزار)",
-        "منبع اصلی انتشار: VideoCardz"
-      ],
-      "image": "https://cdn.videocardz.com/1/2026/06/STEAM-DECK-STEAMOS-HERO.jpg",
-      "sourceId": "videocardz",
-      "sourceName": "VideoCardz",
-      "sourceHomepage": "https://videocardz.com/",
-      "url": "https://videocardz.com/newz/steam-deck-sales-reportedly-fell-by-76-in-2026-amid-price-hikes",
-      "publishedAt": "2026-12-27T15:24:07+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-asus-server-motherboard-ditches-onboard-pc-1ea7c4e3",
-      "channel": "tech",
-      "category": "hardware",
-      "categoryFa": "سخت‌افزار و تراشه",
-      "titleFa": "مادربرد سرور ایسوس به‌طور کامل اسلات‌های PCIe روی برد را کنار گذاشته و از کابل‌های مسی استفاده می‌کند — سرور AMD EPYC «ونیس» به‌جای آن از MCIO و MXIO برای هدایت 192 لاین PCIe 6.0 استفاده می‌کند.",
-      "titleEn": "Asus server motherboard ditches onboard PCIe slots entirely for copper cables — AMD EPYC 'Venice' server uses MCIO and MXIO to route 192 PCIe 6.0 lanes instead",
-      "isPersianSource": false,
-      "summaryFa": "در دنیایی که گاهی اوقات قابلیت‌های ورودی/خروجی یک سرور اهمیت بیشتری نسبت به عملکرد نهایی تک‌رشته‌ای آن دارد، ایسوس یکی از اولین سازندگان سرور است که از هر دو نوع کانکتور MCIO و MXIO برای توزیع خطوط PCIe 6.0 در یک دستگاه تجاری استفاده می‌کند، اما همه این کارها بدون هیچ‌گونه اسلات PCIe انجام می‌شود. سرور RS720A-E14B-R32U این شرکت که مبتنی بر پردازنده‌های «ونیز» سری EPYC 9006 شرکت AMD است، از کابل‌های مسی داخلی برای اتصال مستقیم 32 SSD پرسرعت به پردازنده‌های خود استفاده می‌کند، اما همچنان خطوط PCIe کافی را حفظ می‌کند. این گزارش در حوزهٔ سخت‌افزار توسط رسانهٔ معتبر Tom's Hardware منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: سخت‌افزار و تراشه (سخت‌افزار)",
-        "منبع اصلی انتشار: Tom's Hardware"
-      ],
-      "image": "https://cdn.mos.cms.futurecdn.net/j39nDAiDP2KXree97qb6JE-1920-80.jpg",
-      "sourceId": "toms-hardware",
-      "sourceName": "Tom's Hardware",
-      "sourceHomepage": "https://www.tomshardware.com/",
-      "url": "https://www.tomshardware.com/pc-components/motherboards/asus-server-motherboard-ditches-onboard-pcie-slots-entirely-for-copper-cables-amd-epyc-venice-server-uses-mcio-and-mxio-to-route-192-pcie-6-0-lanes-instead",
-      "publishedAt": "2026-12-27T15:20:00+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-what-you-need-to-know-about-selling-solar-ef4ac2a9",
-      "channel": "tech",
-      "category": "gadgets",
-      "categoryFa": "گجت و موبایل",
-      "titleFa": "آنچه باید در مورد فروش برق خورشیدی به شبکه بدانید",
-      "titleEn": "What you need to know about selling solar power back to the grid",
-      "isPersianSource": false,
-      "summaryFa": "به نصب پنل‌های خورشیدی روی پشت‌بام فکر می‌کنید؟ قبل از اینکه روی چک‌های شرکت برق حساب کنید، بررسی کنید که هزینه اتصال به شبکه چقدر است و قیمت برق در شب چگونه محاسبه می‌شود. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر Engadget منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
-        "منبع اصلی انتشار: Engadget"
-      ],
-      "image": "https://www.engadget.com/img/gallery/what-you-need-to-know-about-selling-solar-power-back-to-the-grid/l-intro-1797530255.jpg",
-      "sourceId": "engadget",
-      "sourceName": "Engadget",
-      "sourceHomepage": "https://www.engadget.com/",
-      "url": "https://www.engadget.com/2353351/selling-solar-power-back-to-grid-explained/",
-      "publishedAt": "2026-12-27T15:15:00+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-5-iphone-calendar-pro-tips-to-truly-organi-c684af08",
-      "channel": "tech",
-      "category": "gadgets",
-      "categoryFa": "گجت و موبایل",
-      "titleFa": "5 نکته حرفه‌ای درباره تقویم آیفون برای سازماندهی واقعی زندگی شما",
-      "titleEn": "5 iPhone Calendar pro tips to truly organize your life",
-      "isPersianSource": false,
-      "summaryFa": "Apple Calendar به طور پیش‌فرض عالی است، اما وقتی شروع به استفاده از Siri و افزودن اطلاعات بیشتر به رویدادها می‌کنید، واقعاً می‌درخشد. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر Engadget منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
-        "منبع اصلی انتشار: Engadget"
-      ],
-      "image": "https://www.engadget.com/img/gallery/5-iphone-calendar-pro-tips-to-truly-organize-your-life/l-intro-1797001980.jpg",
-      "sourceId": "engadget",
-      "sourceName": "Engadget",
-      "sourceHomepage": "https://www.engadget.com/",
-      "url": "https://www.engadget.com/2352441/iphone-calendar-pro-tips-organize-life/",
-      "publishedAt": "2026-12-27T15:15:00+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-today-s-nyt-connections-sports-edition-hin-ab020e47",
-      "channel": "tech",
-      "category": "gadgets",
-      "categoryFa": "گجت و موبایل",
-      "titleFa": "اتصالات امروز NYT: نکات و پاسخ های نسخه ورزشی برای یکشنبه، 27 دسامبر، #825",
-      "titleEn": "Today’s NYT Connections: Sports Edition Hints and Answers for Sunday, Dec. 27, #825",
-      "isPersianSource": false,
-      "summaryFa": "امروز به یک راهنمایی برای اتصالات ورزشی نیاز دارید؟ برای هر گروه رنگ در NYT Connections: Sports Edition #825 در یکشنبه، 27 دسامبر، راهنمایی دریافت کنید، سپس هر چهار پاسخ را دریافت کنید. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر CNET منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
-        "منبع اصلی انتشار: CNET · بازتاب هم‌زمان در TechRadar"
-      ],
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/Sports-Connections-main-art.webp",
-      "sourceId": "cnet",
-      "sourceName": "CNET",
-      "sourceHomepage": "https://www.cnet.com/",
-      "url": "https://www.cnet.com/tech/gaming/todays-nyt-sports-connections-hints-answers-december-27-puzzle-825/",
-      "publishedAt": "2026-12-27T15:14:40+00:00",
-      "alsoReportedBy": [
-        "TechRadar"
-      ],
-      "featured": false
-    },
-    {
-      "id": "tech-today-s-nyt-strands-hints-spangram-and-ans-3e1d2865",
-      "channel": "tech",
-      "category": "gadgets",
-      "categoryFa": "گجت و موبایل",
-      "titleFa": "نکات، اسپانگرام و پاسخ های امروز NYT Strands برای یکشنبه، 27 دسامبر، #1029",
-      "titleEn": "Today’s NYT Strands Hints, Spangram and Answers for Sunday, Dec. 27, #1029",
-      "isPersianSource": false,
-      "summaryFa": "امروز به راهنمایی Strands نیاز دارید؟ در روز یکشنبه، 27 دسامبر، راهنمایی موضوع، اسپنگرام و هر پاسخی را برای NYT Strands #1029 دریافت کنید. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر CNET منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
-        "منبع اصلی انتشار: CNET"
-      ],
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/859c9110-e596-432b-8690-95e6102759c9.jpg",
-      "sourceId": "cnet",
-      "sourceName": "CNET",
-      "sourceHomepage": "https://www.cnet.com/",
-      "url": "https://www.cnet.com/tech/gaming/todays-nyt-strands-hints-answers-spangram-december-27-puzzle-1029/",
-      "publishedAt": "2026-12-27T15:11:15+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-tech-2d2c5b34",
-      "channel": "tech",
-      "category": "ai",
-      "categoryFa": "هوش مصنوعی",
-      "titleFa": "از سرقت چهره تا کیف پول؛ پشت‌پرده عملیات سایبری ۴۰۰ میلیون دلاری کره شمالی",
-      "titleEn": "",
-      "isPersianSource": true,
-      "summaryFa": "تحقیقات وال‌استریت ژورنال نشان می‌دهد هکرهای کره‌ شمالی از چت‌جی‌پی‌تی، جمنای، کلاد و گراک در عملیات گسترده‌ی سرقت اطلاعات و رمزارز استفاده کرده‌اند. این گزارش در حوزهٔ هوش مصنوعی توسط رسانهٔ معتبر زومیت منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: هوش مصنوعی (هوش مصنوعی)",
-        "منبع اصلی انتشار: زومیت"
-      ],
-      "image": "https://api2.zoomit.ir/media/2021-1-north-korean-hacker-with-black-hoodie-typing-on-keyboard-side-638bb34ab90c494dc77f3c15?w=1920&q=75",
-      "sourceId": "zoomit",
-      "sourceName": "زومیت",
-      "sourceHomepage": "https://www.zoomit.ir/",
-      "url": "https://www.zoomit.ir/security/473829-north-korean-hackers-ai-crypto-theft/",
-      "publishedAt": "2026-12-27T15:10:00+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-tech-f39a0ad9",
-      "channel": "tech",
-      "category": "ai",
-      "categoryFa": "هوش مصنوعی",
-      "titleFa": "از رشد غیرتورمی تا اقتصاد توجه؛ نگاه مدیرعامل تپسل به آینده تبلیغات دیجیتال ایران",
-      "titleEn": "",
-      "isPersianSource": true,
-      "summaryFa": "مدیرعامل تپسل عدم قطعیت را یکی از چالش‌های اساسی رشد صنعت تبلیغات دیجیتال دانست. The post از رشد غیرتورمی تا اقتصاد توجه؛ نگاه مدیرعامل تپسل به آینده تبلیغات دیجیتال ایران appeared first on دیجیاتو. این گزارش در حوزهٔ هوش مصنوعی توسط رسانهٔ معتبر دیجیاتو منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: هوش مصنوعی (هوش مصنوعی)",
-        "منبع اصلی انتشار: دیجیاتو"
-      ],
-      "image": "https://static.digiato.com/digiato/2026/12/download.webp",
-      "sourceId": "digiato",
-      "sourceName": "دیجیاتو",
-      "sourceHomepage": "https://digiato.com/",
-      "url": "https://digiato.com/promoted/tapsell-take-of-iran-future-digital-ads",
-      "publishedAt": "2026-12-27T15:03:00+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-the-38-top-biotech-pharma-health-and-welln-0047e2b1",
-      "channel": "tech",
-      "category": "ai",
-      "categoryFa": "هوش مصنوعی",
-      "titleFa": "38 استارتاپ برتر بیوتکنولوژی، داروسازی، سلامت و تندرستی از Disrupt Startup Battlefield",
-      "titleEn": "The 38 top biotech, pharma, health, and wellness startups from Disrupt Startup Battlefield",
-      "isPersianSource": false,
-      "summaryFa": "هر ساله، مسابقه ارائه ایده Startup Battlefield شرکت TechCrunch هزاران متقاضی را جذب می‌کند. در اینجا لیست کامل شرکت‌های منتخب Startup Battlefield 200 در زمینه‌های بیوتکنولوژی و سلامت، همراه با توضیحی درباره ویژگی‌های خاص آنها ارائه شده است. این گزارش در حوزهٔ هوش مصنوعی توسط رسانهٔ معتبر TechCrunch منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: هوش مصنوعی (هوش مصنوعی)",
-        "منبع اصلی انتشار: TechCrunch"
-      ],
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/startup-ideas.png?resize=1200,600",
-      "sourceId": "techcrunch",
-      "sourceName": "TechCrunch",
-      "sourceHomepage": "https://techcrunch.com/",
-      "url": "https://techcrunch.com/2026/12/27/the-38-top-biotech-pharma-health-and-wellness-startups-from-disrupt-startup-battlefield/",
-      "publishedAt": "2026-12-27T15:00:00+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-these-5-common-robot-vacuum-mistakes-are-s-cf715845",
-      "channel": "tech",
-      "category": "ai",
-      "categoryFa": "هوش مصنوعی",
-      "titleFa": "این 5 اشتباه رایج در استفاده از ربات جاروبرقی، دستیار گران‌قیمت شما در خانه را مختل می‌کند",
-      "titleEn": "These 5 Common Robot Vacuum Mistakes Are Sabotaging Your Pricey Home Helper",
-      "isPersianSource": false,
-      "summaryFa": "اگر ربات جاروبر شما کند است، احتمالاً خراب نیست — فقط به کمی تعمیر و نگهداری نیاز دارد. این گزارش در حوزهٔ هوش مصنوعی توسط رسانهٔ معتبر CNET منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: هوش مصنوعی (هوش مصنوعی)",
-        "منبع اصلی انتشار: CNET"
-      ],
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/GettyImages-1513702422.jpg",
-      "sourceId": "cnet",
-      "sourceName": "CNET",
-      "sourceHomepage": "https://www.cnet.com/",
-      "url": "https://www.cnet.com/home/kitchen-and-household/5-common-robot-vacuum-mistakes-sabotaging-home-helper/",
-      "publishedAt": "2026-12-27T15:00:00+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-modder-shrinks-xbox-series-s-into-a-coat-p-5d3a3cdf",
-      "channel": "tech",
-      "category": "hardware",
-      "categoryFa": "سخت‌افزار و تراشه",
-      "titleFa": "یک مادِر Xbox Series S را به یک کنسول دستی جیبی تبدیل کرده که GTA VI را اجرا می‌کند — این کنسول دارای یک صفحه نمایش 7 اینچی AMOLED با کیفیت 1080p و دو SSD NVMe است",
-      "titleEn": "Modder shrinks Xbox Series S into a coat-pocket handheld that runs GTA VI — packs a 7-inch 1080p AMOLED screen and dual NVMe SSDs",
-      "isPersianSource": false,
-      "summaryFa": "GTA VI در حال حاضر همچنان منحصراً برای پلی‌استیشن 5 و ایکس‌باکس سری X|S عرضه می‌شود، به این معنی که گیمرها نمی‌توانند در حین سفر به طور بومی این بازی را اجرا کنند، مگر اینکه پورت غیررسمی آن را روی یک کنسول دستی لینوکسی نصب کنند. با این حال، کاربر ردیت u/wewillmakeitnow ممکن است راه‌حلی برای این مشکل داشته باشد، زیرا او یک Xbox Series S را به یک کنسول دستی واقعی تبدیل کرده است که می‌توانید آن را در کیف خود بگذارید. برای اینکه کنسول به یک دستگاه دستی قابل استفاده تبدیل شود، مادربرد آن تغییر داده شده و کوچک شده است تا بتواند در یک محفظه کوچک‌تر جا شود. این گزارش در حوزهٔ سخت‌افزار توسط رسانهٔ معتبر Tom's Hardware منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: سخت‌افزار و تراشه (سخت‌افزار)",
-        "منبع اصلی انتشار: Tom's Hardware · بازتاب هم‌زمان در VideoCardz"
-      ],
-      "image": "https://cdn.mos.cms.futurecdn.net/NH9vt3byedvbvRk3g4s97e-1920-80.png",
-      "sourceId": "toms-hardware",
-      "sourceName": "Tom's Hardware",
-      "sourceHomepage": "https://www.tomshardware.com/",
-      "url": "https://www.tomshardware.com/video-games/handheld-gaming/modder-shrinks-xbox-series-s-into-a-coat-pocket-handheld-that-runs-gta-vi-packs-a-7-inch-1080p-amoled-screen-and-dual-nvme-ssds",
-      "publishedAt": "2026-12-27T15:00:00+00:00",
-      "alsoReportedBy": [
-        "VideoCardz"
-      ],
-      "featured": false
-    },
-    {
-      "id": "tech-tech-79fefe9c",
-      "channel": "tech",
-      "category": "gadgets",
-      "categoryFa": "گجت و موبایل",
-      "titleFa": "از افزایش هزینه رجیستری تا مالیات شرکت‌ها؛ سهم فناوری از بودجه ۱۴۰۶ چیست؟",
-      "titleEn": "",
-      "isPersianSource": true,
-      "summaryFa": "دولت در لایحه بودجه ۱۴۰۶، هم‌زمان با افزایش معافیت مالیات حقوق، درآمدهای تازه‌ای از خدمات دیجیتال و تغییر برخی تعرفه‌ها پیش‌بینی کرده است. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر زومیت منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
-        "منبع اصلی انتشار: زومیت"
-      ],
-      "image": "https://api2.zoomit.ir/media/budget-bill-1406-iran-6b311920dc4f89c5243e3ded?w=1920&q=75",
-      "sourceId": "zoomit",
-      "sourceName": "زومیت",
-      "sourceHomepage": "https://www.zoomit.ir/",
-      "url": "https://www.zoomit.ir/report/473925-iran-budget-1406-digital-economy/",
-      "publishedAt": "2026-12-27T14:45:00+00:00",
-      "alsoReportedBy": [],
       "featured": false
     }
   ]
