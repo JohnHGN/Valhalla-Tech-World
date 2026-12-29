@@ -5900,7 +5900,7 @@ a.ava-genre-badge:hover {
 }
 
 /* =========================================================
-   بخش معرفی نرم‌افزار رایگان ویندوز — SortDesk v1.0.0
+   بخش معرفی نرم‌افزار رایگان ویندوز — SortDesk v1.0.1
    ========================================================= */
 .sortdesk-section {
   --sd-coral: #ff4526;
@@ -6341,6 +6341,21 @@ html[data-theme="light"] .hc-more-link {
 
 .sd-modal-intro strong {
   color: var(--text);
+}
+
+.sd-update-note {
+  padding: 11px 16px;
+  border-radius: 12px;
+  background: rgba(var(--accent-rgb), 0.1);
+  border: 1px solid rgba(var(--accent-rgb), 0.34);
+}
+
+.sd-update-note p {
+  margin: 0;
+  font-size: 0.85rem;
+  font-weight: 600;
+  line-height: 1.7;
+  color: var(--accent-bright);
 }
 
 .sd-modal-section {
@@ -7570,6 +7585,15 @@ html[data-theme="light"] .sd-dl-card,
 html[data-theme="light"] .sd-specs-strip div {
   background: rgba(255, 255, 255, 0.86);
   border-color: rgba(17, 24, 28, 0.11);
+}
+
+html[data-theme="light"] .sd-update-note {
+  background: rgba(var(--accent-rgb), 0.09);
+  border-color: rgba(var(--accent-rgb), 0.34);
+}
+
+html[data-theme="light"] .sd-update-note p {
+  color: var(--accent);
 }
 
 html[data-theme="light"] .sd-dl-card-recommended {

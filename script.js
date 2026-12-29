@@ -471,7 +471,7 @@ function buildSearchIndex() {
   searchIndex.push({
     id: "sortdesk",
     title: "SortDesk — مرتب‌سازی هوشمند فایل‌های ویندوز (رایگان)",
-    desc: "نسخه 1.0.0 نصبی و پرتابل · حذف فایل‌های تکراری SHA-256، رنگ و ایموجی پوشه‌ها، تحلیلگر فضا",
+    desc: "نسخه 1.0.1 نصبی و پرتابل · حذف فایل‌های تکراری SHA-256، رنگ و ایموجی پوشه‌ها، تحلیلگر فضا",
     haystack: "sortdesk سورت دسک مرتب سازی فایل ویندوز رایگان downloads تکراری sha-256 پرتابل نصبی رنگ ایموجی پوشه windows storage analyzer auto-watch undo redo",
     inVpnView: false
   });

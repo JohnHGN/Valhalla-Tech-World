@@ -44,7 +44,7 @@
 ### [Valhalla Pet — دستیار هوشمند دسکتاپ](https://valhallahq.ir/#valhalla-pet)
 برنامه بومی macOS و Windows (Tauri + Rust + WebGL) با دو اسکین ۳D زنده، رابط Liquid Glass، کنترل کامل سیستم‌عامل، تحلیل صفحه (Vision + OCR)، صدا (WAV Voice)، گوی‌های Drag & Drop، انیمیشن‌های تکمیلی. لایسنس اختصاصی.
 
-### [SortDesk v1.0.0 — مرتب‌سازی هوشمند فایل‌های ویندوز](https://valhallahq.ir/#sortdesk)
+### [SortDesk v1.0.1 — مرتب‌سازی هوشمند فایل‌های ویندوز](https://valhallahq.ir/#sortdesk)
 نرم‌افزار رایگان و بومی ویندوز ۱۰ و ۱۱ (۶۴ بیتی، Self-Contained) توسعه‌یافته توسط AstroMHGN: مرتب‌سازی خودکار چندمرحله‌ای، حذف فایل‌های تکراری (SHA-256)، تحلیلگر فضای هارد، رنگ و ایموجی پوشه‌ها، پایش خودکار Downloads، تغییر نام گروهی (F2)، Undo/Redo و منوی کلیک‌راست. نسخه نصبی و پرتابل در GitHub Releases.
 
 ### [HaptiCore v1.0.0 — مدیریت حرفه‌ای کنترلرهای PS5، PS4 و Xbox در ویندوز](https://valhallahq.ir/#hapticore)
