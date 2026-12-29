@@ -47,6 +47,9 @@
 ### [SortDesk v1.0.0 — مرتب‌سازی هوشمند فایل‌های ویندوز](https://valhallahq.ir/#sortdesk)
 نرم‌افزار رایگان و بومی ویندوز ۱۰ و ۱۱ (۶۴ بیتی، Self-Contained) توسعه‌یافته توسط AstroMHGN: مرتب‌سازی خودکار چندمرحله‌ای، حذف فایل‌های تکراری (SHA-256)، تحلیلگر فضای هارد، رنگ و ایموجی پوشه‌ها، پایش خودکار Downloads، تغییر نام گروهی (F2)، Undo/Redo و منوی کلیک‌راست. نسخه نصبی و پرتابل در GitHub Releases.
 
+### [HaptiCore v1.0.0 — مدیریت حرفه‌ای کنترلرهای PS5، PS4 و Xbox در ویندوز](https://valhallahq.ir/#hapticore)
+نرم‌افزار رایگان و ۱۰۰٪ آفلاین ویندوز ۱۰ و ۱۱ (۶۴ بیتی، بدون نیاز به استیم) توسعه‌یافته توسط AstroMHGN / Valhalla: پشتیبانی از PS5 DualSense & Edge، PS4 و Xbox (USB و بلوتوث)، تریگر تطبیقی، هپتیک ۴ کاناله HD، ژیروسکوپ دقیق Quaternion AHRS، تاچ‌پد به ماوس، ریمپ، ماکرو، ددزون، پروفایل، ViGEmBus و HidHide، تم تیره/روشن و اجرای بی‌صدا در System Tray. نسخه نصبی (12.34 MB) و پرتابل (76.00 MB) در GitHub Releases.
+
 ### [پادکست‌های والهالا (Valhalla Audio)](https://valhallahq.ir/#podcasts)
 پخش‌کننده صوتی با پلی‌لست، یکولایزر بصری، کنترل سرعت، دانلود، اشتراک‌گذاری. دسترسی از منوی سایت یا مستقیم: https://valhallahq.ir/audio-player/
 

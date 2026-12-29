@@ -477,6 +477,14 @@ function buildSearchIndex() {
   });
 
   searchIndex.push({
+    id: "hapticore",
+    title: "HaptiCore — مدیریت حرفه‌ای کنترلرهای PS5، PS4 و Xbox (رایگان)",
+    desc: "نسخه 1.0.0 نصبی و پرتابل · ۱۰۰٪ آفلاین، تریگر تطبیقی، هپتیک ۴ کاناله HD، ژیروسکوپ AHRS، ریمپ، ماکرو، ViGEmBus و HidHide",
+    haystack: "hapticore هپتی کور کنترلر دسته بازی ps5 dualsense edge ps4 dualshock xbox usb بلوتوث آفلاین رایگان استیم adaptive trigger تریگر تطبیقی هپتیک hd ژیروسکوپ gyro quaternion ahrs تاچ پد ریمپ ماکرو ددزون vigembus hidhide system tray astromhgn",
+    inVpnView: false
+  });
+
+  searchIndex.push({
     id: "partners",
     title: "فارسیساز · زیرنویس و فارسی‌ساز بازی‌ها (پارتنر گیمینگ)",
     desc: "تهیه زیرنویس فارسی بازی‌های PC و پلی‌استیشن با راهنمای نصب",
@@ -3469,6 +3477,115 @@ function initForgeBuildGallery() {
 }
 
 let closeSortDeskModalFn = () => {};
+let closeHaptiCoreModalFn = () => {};
+
+function initHaptiCoreShowcase() {
+  const modal = document.getElementById("hapticore-modal");
+  if (!modal) return;
+
+  const closeBtn = document.getElementById("hc-modal-close");
+  const card = modal.querySelector(".sortdesk-modal-card");
+  let lastTrigger = null;
+  let closeTimer = null;
+
+  function openModal(triggerEl) {
+    if (closeTimer) {
+      clearTimeout(closeTimer);
+      closeTimer = null;
+    }
+    lastTrigger = triggerEl || document.activeElement;
+    modal.hidden = false;
+    document.body.classList.add("sd-modal-open");
+    if (card) card.scrollTop = 0;
+    requestAnimationFrame(() => {
+      void modal.offsetWidth;
+      modal.classList.add("is-open");
+      closeBtn?.focus({ preventScroll: true });
+    });
+  }
+
+  function closeModal() {
+    if (modal.hidden) return;
+    modal.classList.remove("is-open");
+    document.body.classList.remove("sd-modal-open");
+    const finalize = () => {
+      modal.hidden = true;
+      closeTimer = null;
+      if (lastTrigger && typeof lastTrigger.focus === "function") {
+        lastTrigger.focus({ preventScroll: true });
+      }
+      lastTrigger = null;
+    };
+    if (window.matchMedia?.("(prefers-reduced-motion: reduce)")?.matches) {
+      finalize();
+    } else {
+      closeTimer = setTimeout(finalize, 260);
+    }
+  }
+
+  closeHaptiCoreModalFn = closeModal;
+
+  document.querySelectorAll("[data-open-hapticore-modal]").forEach((btn) => {
+    btn.addEventListener("click", (e) => {
+      e.preventDefault();
+      openModal(btn);
+    });
+  });
+
+  modal.querySelectorAll("[data-close-hapticore-modal]").forEach((el) => {
+    el.addEventListener("click", closeModal);
+  });
+
+  closeBtn?.addEventListener("click", closeModal);
+
+  modal.querySelectorAll("[data-hc-copy-sha]").forEach((btn) => {
+    btn.addEventListener("click", async () => {
+      const hash = btn.dataset.hcCopySha || "";
+      const editionLabel = btn.dataset.hcCopyLabel || "";
+      if (!hash) return;
+
+      let copied = false;
+      if (navigator.clipboard && window.isSecureContext) {
+        try {
+          await navigator.clipboard.writeText(hash);
+          copied = true;
+        } catch {
+          copied = false;
+        }
+      }
+      if (!copied) {
+        const ta = document.createElement("textarea");
+        ta.value = hash;
+        ta.setAttribute("readonly", "");
+        ta.style.cssText = "position:fixed;left:-9999px;top:-9999px;opacity:0;";
+        document.body.appendChild(ta);
+        ta.select();
+        try {
+          copied = document.execCommand("copy");
+        } catch {
+          copied = false;
+        }
+        ta.remove();
+      }
+
+      if (copied) {
+        const labelSpan = btn.querySelector("span");
+        const prevText = labelSpan ? labelSpan.textContent : btn.textContent;
+        btn.classList.add("is-copied");
+        if (labelSpan) labelSpan.textContent = "کپی شد ✓";
+        else btn.textContent = "کپی شد ✓";
+        showToast(`هش SHA-256 ${editionLabel} کپی شد ✓`, "success");
+        setTimeout(() => {
+          btn.classList.remove("is-copied");
+          if (labelSpan) labelSpan.textContent = prevText;
+          else btn.textContent = prevText;
+        }, 2200);
+      } else {
+        showToast("کپی خودکار انجام نشد؛ لطفاً متن هش را دستی کپی کنید.", "error");
+      }
+    });
+  });
+}
 
 function initSortDeskShowcase() {
   const modal = document.getElementById("sortdesk-modal");
@@ -3590,6 +3707,7 @@ function initValhallaApp() {
   initArtbooksGallery();
   initValhallaPetShowcase();
   initSortDeskShowcase();
+  initHaptiCoreShowcase();
   initFarsisazShowcase();
   initAvaMovieBillboard();
   updateAcademyDisplay();
@@ -3634,6 +3752,7 @@ function initValhallaApp() {
     if (e.key === "Escape") {
       toggleQuickSearch(false);
       closeSortDeskModalFn();
+      closeHaptiCoreModalFn();
       closeArtbookModal();
       closeCartDrawer();
       const modal = document.getElementById("valhalla-3d-modal");

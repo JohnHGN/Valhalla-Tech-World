@@ -6048,6 +6048,39 @@ a.ava-genre-badge:hover {
   white-space: nowrap;
 }
 
+.hc-more-row {
+  margin-top: 2px;
+}
+
+.hc-more-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 2px 0;
+  border: 0;
+  background: transparent;
+  color: var(--accent-bright);
+  font-family: inherit;
+  font-size: 0.84rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.hc-more-link:hover {
+  opacity: 0.86;
+  transform: translateX(-2px);
+}
+
+html[data-theme="light"] .hc-more-link {
+  color: var(--accent);
+}
+
+.sortdesk-copy h3.hc-showcase-title {
+  font-size: clamp(1.12rem, 1.55vw, 1.36rem);
+  line-height: 1.4;
+}
+
 .sd-btn-size {
   font-family: var(--font-en);
   font-size: 0.72rem;
@@ -6725,7 +6758,14 @@ body.sd-modal-open {
 
   .sd-cta-row .btn-hud {
     width: 100%;
+    height: auto;
+    min-height: 46px;
+    padding: 10px 14px;
     justify-content: center;
+    flex-wrap: wrap;
+    white-space: normal;
+    text-align: center;
+    line-height: 1.45;
   }
 
   .sortdesk-modal {
