@@ -1,6 +1,6 @@
 window.__VALHALLA_FARSISAZ__ = {
   "source": "https://farsisaz.com/",
-  "updatedAt": "2026-12-28T16:15:51.512534+00:00",
+  "updatedAt": "2026-12-29T01:45:01.244243+00:00",
   "total": 5,
   "games": [
     {
@@ -40,28 +40,28 @@ window.__VALHALLA_FARSISAZ__ = {
       "fa": "«تنها راهی که از این وضعیت بیرون بیاییم این است که پشت هم بایستیم.»"
     },
     {
+      "key": "nier-replicant",
+      "tabLabel": "NieR Replicant ver",
+      "titleFa": "نیئر: رپلیکنت",
+      "speaker": "NIER REPLICANT VER · نیئر: رپلیکنت",
+      "platform": "PC",
+      "img": "https://farsisaz.com/wp-content/uploads/2026/11/nier-replicant-cover.jpg",
+      "fallback": "assets/artbooks/03-elden-ring.jpg",
+      "link": "https://farsisaz.com/product/nier-replicant/",
+      "en": "\"NieR Replicant ver — Full Persian Story Experience.\"",
+      "fa": "«گاهی برای نجات دادن کسی که دوستش دارید، باید وارد سفری شوید که حقیقت جهان را زیر سؤال می‌برد؛ سفری که شاید…»"
+    },
+    {
       "key": "zero-parades-for-dead-spies",
       "tabLabel": "Zero Parades",
       "titleFa": "نمایش های صفر: برای جاسوسان مرده",
       "speaker": "HERSHEL · ZERO PARADES",
       "platform": "PC",
       "img": "https://farsisaz.com/wp-content/uploads/2026/10/zero-parades-cover.jpg",
-      "fallback": "assets/artbooks/03-elden-ring.jpg",
+      "fallback": "assets/artbooks/07-ac-valhalla.jpg",
       "link": "https://farsisaz.com/product/zero-parades-for-dead-spies/",
       "en": "\"The hardest mission is facing the past that never lets you go.\"",
       "fa": "«سخت‌ترین مأموریت، روبه‌رو شدن با گذشته‌ای است که هنوز رهایت نمی‌کند.»"
-    },
-    {
-      "key": "metro-exodus",
-      "tabLabel": "Metro Exodus",
-      "titleFa": "مترو: مهاجرت",
-      "speaker": "ARTYOM · METRO EXODUS",
-      "platform": "PC",
-      "img": "https://farsisaz.com/wp-content/uploads/2026/10/metro-exodus-cover.jpg",
-      "fallback": "assets/artbooks/07-ac-valhalla.jpg",
-      "link": "https://farsisaz.com/product/metro-exodus/",
-      "en": "\"If not us, then who?\"",
-      "fa": "«اگر ما برای آینده نجنگیم، پس چه کسی می‌جنگد؟»"
     }
   ]
 };
