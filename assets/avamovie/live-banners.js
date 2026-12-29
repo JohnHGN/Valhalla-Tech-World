@@ -1,8 +1,21 @@
 window.__VALHALLA_AVAMOVIE__ = {
   "source": "https://avamovie.shop/",
-  "updatedAt": "2026-12-29T17:55:59.910964+00:00",
+  "updatedAt": "2026-12-29T23:29:49.568449+00:00",
   "total": 8,
   "slides": [
+    {
+      "title": "The Hunger Games: Sunrise on the Reaping",
+      "year": "",
+      "imdb": "7.3",
+      "genres": [
+        "اکشن",
+        "فانتزی",
+        "ماجراجویی"
+      ],
+      "image": "https://avamovie.shop/wp-content/uploads/2026/12/42afd3d6d49f84ae9bbdd8896c9bae20-1024x576.jpg",
+      "fallback": "assets/avamovie/slide-thriller.jpg",
+      "link": "https://avamovie.shop/the-hunger-games-sunrise-on-the-reaping-2026/"
+    },
     {
       "title": "Only Murders in the Building",
       "year": "",
@@ -13,7 +26,7 @@ window.__VALHALLA_AVAMOVIE__ = {
         "کمدی"
       ],
       "image": "https://avamovie.shop/wp-content/uploads/2026/12/Only.Murders.in_.the_.Building.AvaMovie-1024x576.jpg",
-      "fallback": "assets/avamovie/slide-thriller.jpg",
+      "fallback": "assets/avamovie/slide-action.jpg",
       "link": "https://avamovie.shop/series/only-murders-in-the-building/"
     },
     {
@@ -25,7 +38,7 @@ window.__VALHALLA_AVAMOVIE__ = {
         "کمدی"
       ],
       "image": "https://avamovie.shop/wp-content/uploads/2026/10/6824de064519d36eb74d6ffaf77f48e2-1024x576.jpg",
-      "fallback": "assets/avamovie/slide-action.jpg",
+      "fallback": "assets/avamovie/slide-scifi.jpg",
       "link": "https://avamovie.shop/digger-2026/"
     },
     {
@@ -38,21 +51,8 @@ window.__VALHALLA_AVAMOVIE__ = {
         "ماجراجویی"
       ],
       "image": "https://avamovie.shop/wp-content/uploads/2026/11/2f3709f8e98a8e3084835804c1b0e8b8-1024x576.jpg",
-      "fallback": "assets/avamovie/slide-scifi.jpg",
-      "link": "https://avamovie.shop/ebenezer-2026/"
-    },
-    {
-      "title": "The Hunger Games: Sunrise on the Reaping",
-      "year": "",
-      "imdb": "7.4",
-      "genres": [
-        "اکشن",
-        "فانتزی",
-        "ماجراجویی"
-      ],
-      "image": "https://avamovie.shop/wp-content/uploads/2026/12/42afd3d6d49f84ae9bbdd8896c9bae20-1024x576.jpg",
       "fallback": "assets/avamovie/slide-epic.jpg",
-      "link": "https://avamovie.shop/the-hunger-games-sunrise-on-the-reaping-2026/"
+      "link": "https://avamovie.shop/ebenezer-2026/"
     },
     {
       "title": "The Further Mis-Adventures of Cliff Booth",
