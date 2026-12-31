@@ -6081,6 +6081,106 @@ html[data-theme="light"] .hc-more-link {
   line-height: 1.4;
 }
 
+.hc-update-badge {
+  background: linear-gradient(135deg, rgba(56, 189, 248, 0.24), rgba(167, 139, 250, 0.24));
+  border-color: rgba(165, 243, 252, 0.55);
+  color: #e0f2fe;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+html[data-theme="light"] .hc-update-badge {
+  background: linear-gradient(135deg, rgba(14, 165, 233, 0.14), rgba(139, 92, 246, 0.14));
+  border-color: rgba(14, 165, 233, 0.42);
+  color: #0c4a6e;
+}
+
+.hc-nowrap,
+.hc-btn-sub {
+  white-space: nowrap;
+}
+
+.hc-btn-sub {
+  display: inline-block;
+}
+
+.hc-banner-media {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.hc-banner-media .sortdesk-media-frame {
+  position: relative;
+}
+
+.hc-banner-ribbon {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 12px;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  white-space: nowrap;
+  color: #f8fafc;
+  background: rgba(8, 13, 27, 0.82);
+  border: 1px solid rgba(165, 243, 252, 0.55);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.35);
+}
+
+html[data-theme="light"] .hc-banner-ribbon {
+  background: rgba(14, 165, 233, 0.12);
+  border-color: rgba(14, 165, 233, 0.42);
+  color: #0c4a6e;
+  box-shadow: 0 4px 14px rgba(14, 165, 233, 0.14);
+}
+
+@media (max-width: 640px) {
+  .hc-banner-media {
+    align-items: center;
+  }
+}
+
+.hc-ribbon-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #38bdf8;
+  box-shadow: 0 0 10px rgba(56, 189, 248, 0.9);
+  flex-shrink: 0;
+}
+
+.hc-changelog-box {
+  padding: 16px 18px;
+  border-radius: 14px;
+  background: rgba(56, 189, 248, 0.06);
+  border: 1px solid rgba(165, 243, 252, 0.25);
+}
+
+html[data-theme="light"] .hc-changelog-box {
+  background: rgba(14, 165, 233, 0.06);
+  border-color: rgba(14, 165, 233, 0.25);
+}
+
+.hc-changelog-list {
+  margin: 8px 0 0;
+  padding: 0 18px 0 0;
+  display: grid;
+  gap: 8px;
+  color: var(--text-secondary);
+  font-size: 0.87rem;
+  line-height: 1.7;
+}
+
+.hc-changelog-list strong {
+  color: var(--text);
+}
+
 .sd-btn-size {
   font-family: var(--font-en);
   font-size: 0.72rem;

@@ -478,9 +478,9 @@ function buildSearchIndex() {
 
   searchIndex.push({
     id: "hapticore",
-    title: "HaptiCore — مدیریت حرفه‌ای کنترلرهای PS5، PS4 و Xbox (رایگان)",
-    desc: "نسخه 1.0.0 نصبی و پرتابل · ۱۰۰٪ آفلاین، تریگر تطبیقی، هپتیک ۴ کاناله HD، ژیروسکوپ AHRS، ریمپ، ماکرو، ViGEmBus و HidHide",
-    haystack: "hapticore هپتی کور کنترلر دسته بازی ps5 dualsense edge ps4 dualshock xbox usb بلوتوث آفلاین رایگان استیم adaptive trigger تریگر تطبیقی هپتیک hd ژیروسکوپ gyro quaternion ahrs تاچ پد ریمپ ماکرو ددزون vigembus hidhide system tray astromhgn",
+    title: "HaptiCore v1.1.0 — تم Prism Liquid Glass، کنترلرهای PS5، PS4 و Xbox (رایگان)",
+    desc: "نسخه 1.1.0 نصبی و پرتابل · تم جدید Prism با ۷ والپیپر اختصاصی + تصویر دلخواه، آپدیت خودکار، ۱۰۰٪ آفلاین، تریگر تطبیقی، هپتیک HD و ژیروسکوپ AHRS",
+    haystack: "hapticore هپتی کور کنترلر دسته بازی ps5 dualsense edge ps4 dualshock xbox usb بلوتوث آفلاین رایگان استیم prism پریزم لیکوئید گلس liquid glass والپیپر پس زمینه آپدیت خودکار updater adaptive trigger تریگر تطبیقی هپتیک hd ژیروسکوپ gyro quaternion ahrs تاچ پد ریمپ ماکرو ددزون vigembus hidhide system tray astromhgn 1.1.0",
     inVpnView: false
   });
 
