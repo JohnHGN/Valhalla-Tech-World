@@ -9798,3 +9798,222 @@ html[data-theme="light"] .btn-danger {
     letter-spacing: 0.12em;
   }
 }
+
+/* ==================== TITAN v1.0.0 PROMOTIONAL SHOWCASE (VALHALLA LIQUID GLASS) ==================== */
+
+.titan-section {
+  --titan-deep: #060f15;
+  --titan-panel: #0c1b24;
+  --titan-teal: #12d6b8;
+  --titan-teal-rgb: 18, 214, 184;
+  --titan-cyan: #5ffbf1;
+  position: relative;
+  overflow: hidden;
+}
+
+.titan-text-gradient {
+  background: linear-gradient(120deg, #e0fff9 0%, #5ffbf1 42%, #12d6b8 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.titan-showcase {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1.08fr) minmax(0, 1fr);
+  gap: 28px;
+  align-items: center;
+  padding: 28px;
+  border-radius: 22px;
+  border: 1px solid rgba(var(--titan-teal-rgb), 0.34);
+  background:
+    radial-gradient(circle at 12% 18%, rgba(var(--titan-teal-rgb), 0.16), transparent 48%),
+    radial-gradient(circle at 88% 82%, rgba(45, 226, 230, 0.10), transparent 50%),
+    linear-gradient(145deg, rgba(12, 27, 36, 0.96) 0%, rgba(6, 15, 21, 0.98) 100%);
+  box-shadow:
+    0 26px 64px rgba(0, 0, 0, 0.52),
+    0 0 46px rgba(var(--titan-teal-rgb), 0.10),
+    inset 0 1px 0 rgba(255, 255, 255, 0.14);
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.titan-showcase:hover {
+  border-color: rgba(var(--titan-teal-rgb), 0.58);
+  box-shadow:
+    0 30px 72px rgba(0, 0, 0, 0.58),
+    0 0 58px rgba(var(--titan-teal-rgb), 0.18),
+    inset 0 1px 0 rgba(255, 255, 255, 0.18);
+}
+
+.titan-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  min-width: 0;
+}
+
+.titan-badge-free {
+  border-color: rgba(var(--titan-teal-rgb), 0.48);
+  background: rgba(var(--titan-teal-rgb), 0.12);
+  color: #8ffff0;
+}
+
+.titan-dot {
+  background: var(--titan-teal);
+  box-shadow: 0 0 8px rgba(var(--titan-teal-rgb), 0.9);
+}
+
+.titan-badge-ver {
+  border-color: rgba(var(--titan-teal-rgb), 0.40);
+  background: rgba(var(--titan-teal-rgb), 0.14);
+  color: var(--titan-cyan);
+  font-family: var(--font-en);
+}
+
+.titan-copy h3 {
+  margin: 0;
+  font-size: clamp(1.26rem, 2.25vw, 1.68rem);
+  font-weight: 800;
+  line-height: 1.45;
+  color: #f3fcfb;
+}
+
+.titan-feature-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.titan-feature-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  font-size: 0.87rem;
+  line-height: 1.65;
+  color: var(--text-secondary);
+}
+
+.titan-feature-list svg {
+  width: 17px;
+  height: 17px;
+  margin-top: 3px;
+  color: var(--titan-teal);
+  flex-shrink: 0;
+}
+
+.titan-feature-list strong {
+  color: #effbf9;
+}
+
+.titan-primary-cta {
+  background: linear-gradient(135deg, rgba(18, 214, 184, 0.28), rgba(12, 27, 36, 0.92));
+  border-color: rgba(var(--titan-teal-rgb), 0.58) !important;
+  color: #f1fffc !important;
+  box-shadow: 0 10px 28px rgba(var(--titan-teal-rgb), 0.22);
+}
+
+.titan-primary-cta:hover {
+  background: linear-gradient(135deg, rgba(18, 214, 184, 0.42), rgba(12, 27, 36, 0.95));
+  border-color: rgba(95, 251, 241, 0.82) !important;
+  box-shadow: 0 14px 36px rgba(var(--titan-teal-rgb), 0.34);
+}
+
+.titan-secondary-cta {
+  background: rgba(12, 27, 36, 0.72);
+  border-color: rgba(255, 255, 255, 0.18) !important;
+  color: #e2f5f2 !important;
+}
+
+.titan-secondary-cta:hover {
+  border-color: rgba(var(--titan-teal-rgb), 0.52) !important;
+  background: rgba(var(--titan-teal-rgb), 0.14);
+}
+
+.titan-links-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 2px;
+}
+
+.titan-meta-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 0.81rem;
+  font-weight: 600;
+  color: #9beee2;
+  text-decoration: none;
+  opacity: 0.9;
+  transition: opacity 0.2s ease, color 0.2s ease;
+}
+
+.titan-meta-link:hover {
+  opacity: 1;
+  color: #ffffff;
+}
+
+.titan-media {
+  position: relative;
+  display: block;
+  text-decoration: none;
+  border-radius: 16px;
+}
+
+.titan-banner-ribbon {
+  position: absolute;
+  top: 12px;
+  inset-inline-start: 12px;
+  z-index: 2;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 5px 12px;
+  border-radius: 999px;
+  font-size: 0.74rem;
+  font-weight: 700;
+  color: #e8fffb;
+  background: rgba(6, 15, 21, 0.82);
+  border: 1px solid rgba(var(--titan-teal-rgb), 0.48);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.44);
+}
+
+.titan-media-frame {
+  display: block;
+  overflow: hidden;
+  border-radius: 16px;
+  border: 1px solid rgba(var(--titan-teal-rgb), 0.36);
+  box-shadow:
+    0 20px 50px rgba(0, 0, 0, 0.56),
+    0 0 38px rgba(var(--titan-teal-rgb), 0.14);
+  background: var(--titan-deep);
+}
+
+.titan-media-frame img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.titan-media:hover .titan-media-frame img {
+  transform: scale(1.028);
+}
+
+@media (max-width: 960px) {
+  .titan-showcase {
+    grid-template-columns: 1fr;
+    padding: 20px;
+    gap: 20px;
+  }
+
+  .titan-media {
+    order: -1;
+  }
+}
