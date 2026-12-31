@@ -470,9 +470,9 @@ function buildSearchIndex() {
 
   searchIndex.push({
     id: "sortdesk",
-    title: "SortDesk — مرتب‌سازی هوشمند فایل‌های ویندوز (رایگان)",
-    desc: "نسخه 1.0.1 نصبی و پرتابل · حذف فایل‌های تکراری SHA-256، رنگ و ایموجی پوشه‌ها، تحلیلگر فضا",
-    haystack: "sortdesk سورت دسک مرتب سازی فایل ویندوز رایگان downloads تکراری sha-256 پرتابل نصبی رنگ ایموجی پوشه windows storage analyzer auto-watch undo redo",
+    title: "SortDesk v1.1.0 — تم Prism Liquid Glass، مرتب‌سازی هوشمند فایل‌های ویندوز (رایگان)",
+    desc: "نسخه 1.1.0 نصبی و پرتابل · تم شیشه مایع Prism با ۵ والپیپر + پس‌زمینه دلخواه، آپدیت خودکار، حذف تکراری‌ها SHA-256، رنگ و ایموجی پوشه‌ها",
+    haystack: "sortdesk سورت دسک مرتب سازی فایل ویندوز رایگان downloads تکراری sha-256 پرتابل نصبی رنگ ایموجی پوشه windows storage analyzer auto-watch undo redo prism پریزم liquid glass لیکوئید گلس والپیپر پس زمینه آپدیت خودکار updater system tray 1.1.0",
     inVpnView: false
   });
 
