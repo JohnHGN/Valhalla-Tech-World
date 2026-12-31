@@ -1,14 +1,14 @@
 window.__VALHALLA_BAZAAR__ = {
-  "updatedAt": "2026-12-31T02:34:59.022935+00:00",
+  "updatedAt": "2026-12-31T12:13:12.127670+00:00",
   "disclaimerFa": "مجموعهٔ والهالا هیچ‌گونه مسئولیتی در قبال محصولات، نوسانات قیمت، موجودی و شرایط فروشندگان موجود در بازار ندارد و این بخش تنها برای راحتی، شفافیت نرخ ارز و مقایسهٔ سریع‌تر شما فراهم شده است.",
   "fx": {
-    "usdToToman": 302300,
-    "aedToToman": 82314,
+    "usdToToman": 303628,
+    "aedToToman": 82676,
     "usdToAed": 3.6725,
     "noteFa": "نرخ زنده بازار تتر/دلار + نرخ جهانی درهم"
   },
   "liveRetailMatches": 40,
-  "totalDirectSellers": 815,
+  "totalDirectSellers": 719,
   "categories": [
     {
       "id": "all",
@@ -141,7 +141,7 @@ window.__VALHALLA_BAZAAR__ = {
           "360W · کانکتور 16-Pin"
         ]
       ],
-      "syncedUsdRate": 302300,
+      "syncedUsdRate": 303628,
       "minPriceToman": 629000000,
       "maxPriceToman": 1139000000,
       "usdPrice": 1199,
@@ -1245,7 +1245,7 @@ window.__VALHALLA_BAZAAR__ = {
           "750W ATX 3.1"
         ]
       ],
-      "syncedUsdRate": 302300,
+      "syncedUsdRate": 303628,
       "minPriceToman": 327000000,
       "maxPriceToman": 718500000,
       "usdPrice": 849,
@@ -1253,9 +1253,9 @@ window.__VALHALLA_BAZAAR__ = {
       "bestBuyUrl": "https://loadingpc.com/product/%da%a9%d8%a7%d8%b1%d8%aa-%da%af%d8%b1%d8%a7%d9%81%db%8c%da%a9-%d8%a7%db%8c%d8%b3%d9%88%d8%b3-%d9%85%d8%af%d9%84-geforce-dual-rtx-5070-12gb-gddr7-oc-edition/",
       "bestStoreName": "لودینگ پی‌سی",
       "torobUrl": "https://torob.com/search/?query=RTX%205070%20Ti%2016GB",
-      "torobMinPriceToman": 530000000,
-      "torobMaxPriceToman": 663200000,
-      "torobSellerCount": 48,
+      "torobMinPriceToman": 327000000,
+      "torobMaxPriceToman": 718500000,
+      "torobSellerCount": 70,
       "stores": [
         {
           "storeName": "لودینگ پی‌سی",
@@ -1266,7 +1266,7 @@ window.__VALHALLA_BAZAAR__ = {
         },
         {
           "storeName": "سامان پیسی",
-          "priceToman": 330000000,
+          "priceToman": 328000000,
           "warranty": "کارت گرافیک ایسوس مدل Dual GeForce RTX 5070 12GB GDDR7 OC  · تخصصی سخت‌افزار سامان پی‌سی",
           "inStock": true,
           "url": "https://samanpc.com/product/asus-dual-geforce-rtx-5070-12gb-gddr7-oc-edition/"
@@ -2699,7 +2699,7 @@ window.__VALHALLA_BAZAAR__ = {
           "AM5 · DDR5"
         ]
       ],
-      "syncedUsdRate": 302300,
+      "syncedUsdRate": 303628,
       "minPriceToman": 104500000,
       "maxPriceToman": 245432000,
       "usdPrice": 479,
@@ -2707,9 +2707,9 @@ window.__VALHALLA_BAZAAR__ = {
       "bestBuyUrl": "https://rinokala.com/amd-ryzen-7-9800x3d-tray-desktop-processor-without-cooler-100-000001084",
       "bestStoreName": "رینوکالا",
       "torobUrl": "https://torob.com/search/?query=Ryzen%207%209800X3D",
-      "torobMinPriceToman": 126772800,
-      "torobMaxPriceToman": 129150000,
-      "torobSellerCount": 2,
+      "torobMinPriceToman": 104500000,
+      "torobMaxPriceToman": 245432000,
+      "torobSellerCount": 53,
       "stores": [
         {
           "storeName": "رینوکالا",
@@ -4034,7 +4034,7 @@ window.__VALHALLA_BAZAAR__ = {
           "PC · Laptop · PS5"
         ]
       ],
-      "syncedUsdRate": 302300,
+      "syncedUsdRate": 303628,
       "minPriceToman": 72900000,
       "maxPriceToman": 153700000,
       "usdPrice": 169,
@@ -4042,9 +4042,9 @@ window.__VALHALLA_BAZAAR__ = {
       "bestBuyUrl": "https://mahanshabake.com/product/ssd-samsung-990-pro-2tb-internal-drive/",
       "bestStoreName": "ماهان شبکه ایرانیان",
       "torobUrl": "https://torob.com/search/?query=Samsung%20990%20PRO%202TB",
-      "torobMinPriceToman": 92900000,
-      "torobMaxPriceToman": 140844000,
-      "torobSellerCount": 4,
+      "torobMinPriceToman": 72900000,
+      "torobMaxPriceToman": 153700000,
+      "torobSellerCount": 72,
       "stores": [
         {
           "storeName": "ماهان شبکه ایرانیان",
@@ -5502,7 +5502,7 @@ window.__VALHALLA_BAZAAR__ = {
           "3x Thunderbolt 5 · HDMI · MagSafe 3"
         ]
       ],
-      "syncedUsdRate": 302300,
+      "syncedUsdRate": 303628,
       "minPriceToman": 612000000,
       "maxPriceToman": 700100000,
       "usdPrice": 1999,
@@ -5510,9 +5510,9 @@ window.__VALHALLA_BAZAAR__ = {
       "bestBuyUrl": "https://call2tech.com/product/لپ-تاپ-اپل-14-اینچی-مدل-مک-بوک-پرو-mx2h3-2024-m4-pro-24gb-512gb/",
       "bestStoreName": "کال تو تک",
       "torobUrl": "https://torob.com/search/?query=MacBook%20Pro%2014%20M4%20Pro",
-      "torobMinPriceToman": 708950000,
-      "torobMaxPriceToman": 708950000,
-      "torobSellerCount": 1,
+      "torobMinPriceToman": 612000000,
+      "torobMaxPriceToman": 700100000,
+      "torobSellerCount": 3,
       "stores": [
         {
           "storeName": "کال تو تک",
@@ -6487,17 +6487,17 @@ window.__VALHALLA_BAZAAR__ = {
           "1.24 کیلوگرم · بدون فن"
         ]
       ],
-      "syncedUsdRate": 302300,
+      "syncedUsdRate": 303628,
       "minPriceToman": 310000000,
-      "maxPriceToman": 375000000,
+      "maxPriceToman": 365000000,
       "usdPrice": 999,
       "aedPrice": 3899,
       "bestBuyUrl": "https://texirstore.com/مک-بوک-ایر-13-اینچ-mw0w3-m4-16-256-2025-silver83/",
       "bestStoreName": "تکسیر",
       "torobUrl": "https://torob.com/search/?query=MacBook%20Air%2013%20M4",
-      "torobMinPriceToman": 375000000,
-      "torobMaxPriceToman": 375000000,
-      "torobSellerCount": 2,
+      "torobMinPriceToman": 310000000,
+      "torobMaxPriceToman": 365000000,
+      "torobSellerCount": 3,
       "stores": [
         {
           "storeName": "تکسیر",
@@ -6519,13 +6519,6 @@ window.__VALHALLA_BAZAAR__ = {
           "warranty": "مک‌بوک ایر ۱۳ اینچی اپل مدل MacBook Air M4 MW123 - رنگ مید",
           "inStock": true,
           "url": "https://iphonechi.com/macbook-air/13781-apple-13-macbook-air-m4-midnight-MW123.html"
-        },
-        {
-          "storeName": "اپل سنتر",
-          "priceToman": 375000000,
-          "warranty": "مک بوک ایر 13.6 اینچی میدنایت اپل مدل 2025 MC6C4 LLA-M4-24",
-          "inStock": true,
-          "url": "https://applecenter.ir/product/details/macbook-air-mc6c4-2025-lla-m4-24gb-ram-512gb-ssd"
         }
       ],
       "globalStores": [
@@ -7479,7 +7472,7 @@ window.__VALHALLA_BAZAAR__ = {
           "Tri-Fan + Liquid Metal Conductonaut"
         ]
       ],
-      "syncedUsdRate": 302300,
+      "syncedUsdRate": 303628,
       "minPriceToman": 459976000,
       "maxPriceToman": 1533000000,
       "usdPrice": 1699,
@@ -7487,9 +7480,9 @@ window.__VALHALLA_BAZAAR__ = {
       "bestBuyUrl": "https://technoyas.com/لپ-تاپ-16-اینچی-ایسوس-مدل-ROG-Strix-G16-2025-G614-G614PR-RV057-R9-8940HX-32GB-DDR5-5600MHz-1TB-SSD-RTX5070Ti",
       "bestStoreName": "لوازم دیجیتال تکنویاس",
       "torobUrl": "https://torob.com/search/?query=ASUS%20ROG%20Strix%20G16",
-      "torobMinPriceToman": 539970000,
-      "torobMaxPriceToman": 856870000,
-      "torobSellerCount": 4,
+      "torobMinPriceToman": 459976000,
+      "torobMaxPriceToman": 1533000000,
+      "torobSellerCount": 23,
       "stores": [
         {
           "storeName": "لوازم دیجیتال تکنویاس",
@@ -7535,7 +7528,7 @@ window.__VALHALLA_BAZAAR__ = {
         },
         {
           "storeName": "نگارسیستم لامرد",
-          "priceToman": 480199000,
+          "priceToman": 478199000,
           "warranty": "ASUS ROG Strix G16 G615JMR – Core i7 14650HX – 16GB DDR5 5 · فروشگاه تخصصی کامپیوتر",
           "inStock": true,
           "url": "https://negar-system.com/asus-rog-strix-g16-g615jmr-i7-14650hx-rtx5060-8gb-16gb-ddr5-5600mhz-1tb-ssd-wuxga-165hz-w-16-inch-laptop/"
@@ -8604,7 +8597,7 @@ window.__VALHALLA_BAZAAR__ = {
           "TrueStrike 4-Zone RGB"
         ]
       ],
-      "syncedUsdRate": 302300,
+      "syncedUsdRate": 303628,
       "minPriceToman": 294000000,
       "maxPriceToman": 1076700000,
       "usdPrice": 1499,
@@ -8612,9 +8605,9 @@ window.__VALHALLA_BAZAAR__ = {
       "bestBuyUrl": "https://basalam.com/moghankala/product/47100412",
       "bestStoreName": "مغانکالا",
       "torobUrl": "https://torob.com/search/?query=Lenovo%20Legion%20Pro%205%20RTX",
-      "torobMinPriceToman": 390347000,
-      "torobMaxPriceToman": 661970000,
-      "torobSellerCount": 2,
+      "torobMinPriceToman": 294000000,
+      "torobMaxPriceToman": 1076700000,
+      "torobSellerCount": 22,
       "stores": [
         {
           "storeName": "مغانکالا",
@@ -9722,7 +9715,7 @@ window.__VALHALLA_BAZAAR__ = {
           "کنسول + یک دسته DualSense"
         ]
       ],
-      "syncedUsdRate": 302300,
+      "syncedUsdRate": 303628,
       "minPriceToman": 175642000,
       "maxPriceToman": 448000000,
       "usdPrice": 499,
@@ -9730,9 +9723,9 @@ window.__VALHALLA_BAZAAR__ = {
       "bestBuyUrl": "https://call2tech.com/?s=%D9%BE%D9%84%DB%8C%20%D8%A7%D8%B3%D8%AA%DB%8C%D8%B4%D9%86%205",
       "bestStoreName": "کال تو تک",
       "torobUrl": "https://torob.com/search/?query=%D9%BE%D9%84%DB%8C%20%D8%A7%D8%B3%D8%AA%DB%8C%D8%B4%D9%86%205%20%D8%A7%D8%B3%D9%84%DB%8C%D9%85%20%D8%A7%D8%B3%D8%AA%D8%A7%D9%86%D8%AF%D8%A7%D8%B1%D8%AF",
-      "torobMinPriceToman": 209000000,
-      "torobMaxPriceToman": 345000000,
-      "torobSellerCount": 150,
+      "torobMinPriceToman": 175642000,
+      "torobMaxPriceToman": 448000000,
+      "torobSellerCount": 74,
       "stores": [
         {
           "storeName": "کال تو تک",
@@ -9784,13 +9777,6 @@ window.__VALHALLA_BAZAAR__ = {
           "url": "https://doctorgamestore.ir/?s=%D9%BE%D9%84%DB%8C%20%D8%A7%D8%B3%D8%AA%DB%8C%D8%B4%D9%86%205"
         },
         {
-          "storeName": "دیموتک",
-          "priceToman": 239000000,
-          "warranty": "کنسول بازی سونی مدل PlayStation 5 Slim ظرفیت 1 ترابایت ریج",
-          "inStock": true,
-          "url": "https://dimotech.ir/product/127/کنسول-بازی-سونی-مدل-playstation-5-slim-ظرفیت-1-ترابایت-ریجن-cfi-2116-اروپا/"
-        },
-        {
           "storeName": "دیجی پویا",
           "priceToman": 240000000,
           "warranty": "کنسول بازی سونی مدل PS5 Slim 1TB دیسک خور (CFI2116) ا Play",
@@ -9817,20 +9803,6 @@ window.__VALHALLA_BAZAAR__ = {
           "warranty": "کنسول بازی سونی PS5 Slim استاندارد",
           "inStock": true,
           "url": "https://danyalmobile.com/?s=%D9%BE%D9%84%DB%8C%20%D8%A7%D8%B3%D8%AA%DB%8C%D8%B4%D9%86%205"
-        },
-        {
-          "storeName": "الف شاپ",
-          "priceToman": 243999000,
-          "warranty": "کنسول بازی سونی مدل PlayStation 5 Drive Slim ظرفیت 1 ترابا",
-          "inStock": true,
-          "url": "https://alefshop.ir/product/playstation-5-slim-cfi-2116-drive-1tb/"
-        },
-        {
-          "storeName": "امگا رایان",
-          "priceToman": 244000000,
-          "warranty": "پلی استیشن 5 اسلیم استاندارد مدل CFI-2116A",
-          "inStock": true,
-          "url": "https://omegarayan.com/product/پلی-استیشن-5-اسلیم-استاندارد-مدل-cfi-2116a/"
         },
         {
           "storeName": "آپانا آی تی",
@@ -9889,39 +9861,11 @@ window.__VALHALLA_BAZAAR__ = {
           "url": "https://iphonechi.com/?s=%D9%BE%D9%84%DB%8C%20%D8%A7%D8%B3%D8%AA%DB%8C%D8%B4%D9%86%205"
         },
         {
-          "storeName": "یقرون",
-          "priceToman": 247000000,
-          "warranty": "پلی استیشن 5 اسلیم استاندارد دیسک خور ا playstation 5 slim",
-          "inStock": true,
-          "url": "https://api.torob.com/v4/product-page/redirect/?source=torob_search&uid=&discover_method=search&_bt__experiment=ags10__a&search_id=01a2c9f53ae27673ab1e9cddb3d0a034&suid=01a2c9f53ae27673ab1e9cddb3d0a034&bvid=01a2c9f53fb67320bc6646a403326b58&session_id=oaedrmpvnvcycjejsoeoudkupgcwqsmn&device_id=&algorithm=agentic_search&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034&prk=e4519b04-bc87-4015-9bd5-d826ed10773d&btn=buy&shop_rank=18&user_delivery_city=0&pdp_display=seller_card&view=&app_ver=&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034"
-        },
-        {
-          "storeName": "آرتل",
-          "priceToman": 247000000,
-          "warranty": "کنسول بازی سونی مدل PlayStation 5 Slim Drive ظرفیت 1 ترابا",
-          "inStock": true,
-          "url": "https://api.torob.com/v4/product-page/redirect/?source=torob_search&uid=&discover_method=search&_bt__experiment=ags10__a&search_id=01a2c9f53ae27673ab1e9cddb3d0a034&suid=01a2c9f53ae27673ab1e9cddb3d0a034&bvid=01a2c9f53fb67320bc6646a403326b58&session_id=oaedrmpvnvcycjejsoeoudkupgcwqsmn&device_id=&algorithm=agentic_search&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034&prk=6d7d28ad-7464-49dc-8496-bdd0475ec6eb&btn=buy&shop_rank=19&user_delivery_city=0&pdp_display=seller_card&view=&app_ver=&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034"
-        },
-        {
-          "storeName": "سی تی مهر",
-          "priceToman": 247079000,
-          "warranty": "کنسول بازی سونی Slim مدل Playstation 5 Standard Disk کد (ا",
-          "inStock": true,
-          "url": "https://api.torob.com/v4/product-page/redirect/?source=torob_search&uid=&discover_method=search&_bt__experiment=ags10__a&search_id=01a2c9f53ae27673ab1e9cddb3d0a034&suid=01a2c9f53ae27673ab1e9cddb3d0a034&bvid=01a2c9f53fb67320bc6646a403326b58&session_id=oaedrmpvnvcycjejsoeoudkupgcwqsmn&device_id=&algorithm=agentic_search&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034&prk=0c19553d-0f4d-43db-baf7-ba7cb2a0fbe7&btn=buy&shop_rank=21&user_delivery_city=0&pdp_display=seller_card&view=&app_ver=&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034"
-        },
-        {
           "storeName": "نیک رایان",
           "priceToman": 247500000,
           "warranty": "کنسول بازی سونی مدل PlayStation 5 Slim ظرفیت 1 ترابایت ریج",
           "inStock": true,
           "url": "https://nik-rayan.ir/shop/game-console/sony-playstation-5-slim-game-console-1tb-european-region-cfi-2116/"
-        },
-        {
-          "storeName": "ودومو",
-          "priceToman": 247990000,
-          "warranty": "کنسول بازی سونی مدل disk PlayStation 5 Slim ظرفیت 1 ترابای",
-          "inStock": true,
-          "url": "https://api.torob.com/v4/product-page/redirect/?source=torob_search&uid=&discover_method=search&_bt__experiment=ags10__a&search_id=01a2c9f53ae27673ab1e9cddb3d0a034&suid=01a2c9f53ae27673ab1e9cddb3d0a034&bvid=01a2c9f53fb67320bc6646a403326b58&session_id=oaedrmpvnvcycjejsoeoudkupgcwqsmn&device_id=&algorithm=agentic_search&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034&prk=708a8fb2-00bc-4347-9f6e-ab6556d835a9&btn=buy&shop_rank=23&user_delivery_city=0&pdp_display=seller_card&view=&app_ver=&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034"
         },
         {
           "storeName": "کنسول بازی پژواک",
@@ -9931,13 +9875,6 @@ window.__VALHALLA_BAZAAR__ = {
           "url": "https://pejvak.shop/shop/console-game/playstation-consoles/ps5/ps5-اسلیم-2116-با-درایو-اروپا/"
         },
         {
-          "storeName": "هرمز پلی",
-          "priceToman": 248000000,
-          "warranty": "کنسول PlayStation 5 Slim Standard مدل CFI-2116",
-          "inStock": true,
-          "url": "https://api.torob.com/v4/product-page/redirect/?source=torob_search&uid=&discover_method=search&_bt__experiment=ags10__a&search_id=01a2c9f53ae27673ab1e9cddb3d0a034&suid=01a2c9f53ae27673ab1e9cddb3d0a034&bvid=01a2c9f53fb67320bc6646a403326b58&session_id=oaedrmpvnvcycjejsoeoudkupgcwqsmn&device_id=&algorithm=agentic_search&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034&prk=055598b8-14cb-4bdb-a386-62a4b8250afd&btn=buy&shop_rank=24&user_delivery_city=0&pdp_display=seller_card&view=&app_ver=&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034"
-        },
-        {
           "storeName": "پژ استور",
           "priceToman": 248900000,
           "warranty": "کنسول بازی سونی استاندارد PS5 Slim | PlayStation 5 Slim Dr",
@@ -9945,46 +9882,11 @@ window.__VALHALLA_BAZAAR__ = {
           "url": "https://pezhstore.com/?s=%D9%BE%D9%84%DB%8C%20%D8%A7%D8%B3%D8%AA%DB%8C%D8%B4%D9%86%205"
         },
         {
-          "storeName": "هالکو",
-          "priceToman": 249000000,
-          "warranty": "پلی استیشن 5 سونی سری اسلیم استاندارد مدل CFI-2116A سفارش ",
-          "inStock": true,
-          "url": "https://api.torob.com/v4/product-page/redirect/?source=torob_search&uid=&discover_method=search&_bt__experiment=ags10__a&search_id=01a2c9f53ae27673ab1e9cddb3d0a034&suid=01a2c9f53ae27673ab1e9cddb3d0a034&bvid=01a2c9f53fb67320bc6646a403326b58&session_id=oaedrmpvnvcycjejsoeoudkupgcwqsmn&device_id=&algorithm=agentic_search&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034&prk=35ba5de8-a07e-46bc-84a4-608ef59cd308&btn=buy&shop_rank=26&user_delivery_city=0&pdp_display=seller_card&view=&app_ver=&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034"
-        },
-        {
-          "storeName": "هفتیک",
-          "priceToman": 249000000,
-          "warranty": "کنسول بازی سونی مدل پلی استیشن 5 اسلیم (PS5 Slim) دیسک خور",
-          "inStock": true,
-          "url": "https://api.torob.com/v4/product-page/redirect/?source=torob_search&uid=&discover_method=search&_bt__experiment=ags10__a&search_id=01a2c9f53ae27673ab1e9cddb3d0a034&suid=01a2c9f53ae27673ab1e9cddb3d0a034&bvid=01a2c9f53fb67320bc6646a403326b58&session_id=oaedrmpvnvcycjejsoeoudkupgcwqsmn&device_id=&algorithm=agentic_search&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034&prk=63b3a067-94ba-4f80-a48a-46a2ce2381c9&btn=buy&shop_rank=27&user_delivery_city=0&pdp_display=seller_card&view=&app_ver=&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034"
-        },
-        {
           "storeName": "کالامی شاپ",
           "priceToman": 249495000,
           "warranty": "پلی استیشن 5 اسلیم ( PS5 Slim ) دیسک خور ریجن اروپا CFI-21",
           "inStock": true,
           "url": "https://kalame.shop/?s=%D9%BE%D9%84%DB%8C%20%D8%A7%D8%B3%D8%AA%DB%8C%D8%B4%D9%86%205"
-        },
-        {
-          "storeName": "موبایل۱۲۰",
-          "priceToman": 249500000,
-          "warranty": "کنسول بازی سونی مدل PlayStation 5 Slim ظرفیت 1 ترابایت 211",
-          "inStock": true,
-          "url": "https://api.torob.com/v4/product-page/redirect/?source=torob_search&uid=&discover_method=search&_bt__experiment=ags10__a&search_id=01a2c9f53ae27673ab1e9cddb3d0a034&suid=01a2c9f53ae27673ab1e9cddb3d0a034&bvid=01a2c9f53fb67320bc6646a403326b58&session_id=oaedrmpvnvcycjejsoeoudkupgcwqsmn&device_id=&algorithm=agentic_search&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034&prk=83047016-7065-49fa-a618-9ff008bbe2b4&btn=buy&shop_rank=30&user_delivery_city=0&pdp_display=seller_card&view=&app_ver=&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034"
-        },
-        {
-          "storeName": "دیجیران آن شاپ",
-          "priceToman": 249770000,
-          "warranty": "کنسول بازی سونی Slim مدل Playstation 5 Standard Disk کد (ا",
-          "inStock": true,
-          "url": "https://api.torob.com/v4/product-page/redirect/?source=torob_search&uid=&discover_method=search&_bt__experiment=ags10__a&search_id=01a2c9f53ae27673ab1e9cddb3d0a034&suid=01a2c9f53ae27673ab1e9cddb3d0a034&bvid=01a2c9f53fb67320bc6646a403326b58&session_id=oaedrmpvnvcycjejsoeoudkupgcwqsmn&device_id=&algorithm=agentic_search&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034&prk=1a7b862e-7e43-4275-a87d-a3d832fab2ad&btn=buy&shop_rank=31&user_delivery_city=0&pdp_display=seller_card&view=&app_ver=&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034"
-        },
-        {
-          "storeName": "پرشین کنسول",
-          "priceToman": 249900000,
-          "warranty": "پلی استیشن 5 اسلیم استاندارد",
-          "inStock": true,
-          "url": "https://api.torob.com/v4/product-page/redirect/?source=torob_search&uid=&discover_method=search&_bt__experiment=ags10__a&search_id=01a2c9f53ae27673ab1e9cddb3d0a034&suid=01a2c9f53ae27673ab1e9cddb3d0a034&bvid=01a2c9f53fb67320bc6646a403326b58&session_id=oaedrmpvnvcycjejsoeoudkupgcwqsmn&device_id=&algorithm=agentic_search&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034&prk=345cb9de-7bd2-44ca-bb20-eee4563b7129&btn=buy&shop_rank=32&user_delivery_city=0&pdp_display=seller_card&view=&app_ver=&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034"
         },
         {
           "storeName": "نگین مارک",
@@ -10015,25 +9917,11 @@ window.__VALHALLA_BAZAAR__ = {
           "url": "https://dreamkala.com/?s=%D9%BE%D9%84%DB%8C%20%D8%A7%D8%B3%D8%AA%DB%8C%D8%B4%D9%86%205"
         },
         {
-          "storeName": "آریان دیجیتال",
-          "priceToman": 250000000,
-          "warranty": "کنسول بازی سونی مدل PlayStation 5 Slim ظرفیت یک ترابایت ری",
-          "inStock": true,
-          "url": "https://ariyandigital.ir/?s=%D9%BE%D9%84%DB%8C%20%D8%A7%D8%B3%D8%AA%DB%8C%D8%B4%D9%86%205"
-        },
-        {
           "storeName": "اینتکنو",
           "priceToman": 252000000,
           "warranty": "کنسول بازی سونی مدل PlayStation 5 Slim Standard ظرفیت 1 تر",
           "inStock": true,
           "url": "https://intecno.ir/?s=%D9%BE%D9%84%DB%8C%20%D8%A7%D8%B3%D8%AA%DB%8C%D8%B4%D9%86%205"
-        },
-        {
-          "storeName": "لندورا",
-          "priceToman": 252250000,
-          "warranty": "کنسول بازی سونی Slim مدل Playstation 5 Standard Disk کد (ا",
-          "inStock": true,
-          "url": "https://api.torob.com/v4/product-page/redirect/?source=torob_search&uid=&discover_method=search&_bt__experiment=ags10__a&search_id=01a2c9f53ae27673ab1e9cddb3d0a034&suid=01a2c9f53ae27673ab1e9cddb3d0a034&bvid=01a2c9f53fb67320bc6646a403326b58&session_id=oaedrmpvnvcycjejsoeoudkupgcwqsmn&device_id=&algorithm=agentic_search&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034&prk=a5342a84-35af-47f5-945c-b2e28d4dff37&btn=buy&shop_rank=38&user_delivery_city=0&pdp_display=seller_card&view=&app_ver=&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034"
         },
         {
           "storeName": "کیوب",
@@ -10043,67 +9931,11 @@ window.__VALHALLA_BAZAAR__ = {
           "url": "https://cubekala.com/?s=%D9%BE%D9%84%DB%8C%20%D8%A7%D8%B3%D8%AA%DB%8C%D8%B4%D9%86%205"
         },
         {
-          "storeName": "تهران پی اس",
-          "priceToman": 253700000,
-          "warranty": "کنسول بازی PlayStation 5 slim standard 2016 با بازی نو و آ",
-          "inStock": true,
-          "url": "https://api.torob.com/v4/product-page/redirect/?source=torob_search&uid=&discover_method=search&_bt__experiment=ags10__a&search_id=01a2c9f53ae27673ab1e9cddb3d0a034&suid=01a2c9f53ae27673ab1e9cddb3d0a034&bvid=01a2c9f53fb67320bc6646a403326b58&session_id=oaedrmpvnvcycjejsoeoudkupgcwqsmn&device_id=&algorithm=agentic_search&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034&prk=4897ceab-9135-4476-ac6e-64a716a3bb98&btn=buy&shop_rank=41&user_delivery_city=0&pdp_display=seller_card&view=&app_ver=&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034"
-        },
-        {
-          "storeName": "برتر دیجیتال",
-          "priceToman": 253999000,
-          "warranty": "کنسول بازی سونی مدل PlayStation 5 Slim ریجن 2116 اروپا و خ",
-          "inStock": true,
-          "url": "https://api.torob.com/v4/product-page/redirect/?source=torob_search&uid=&discover_method=search&_bt__experiment=ags10__a&search_id=01a2c9f53ae27673ab1e9cddb3d0a034&suid=01a2c9f53ae27673ab1e9cddb3d0a034&bvid=01a2c9f53fb67320bc6646a403326b58&session_id=oaedrmpvnvcycjejsoeoudkupgcwqsmn&device_id=&algorithm=agentic_search&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034&prk=25530793-463c-415e-a9a1-6866c5352172&btn=buy&shop_rank=42&user_delivery_city=0&pdp_display=seller_card&view=&app_ver=&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034"
-        },
-        {
           "storeName": "موبوآباد",
           "priceToman": 254000000,
           "warranty": "خرید PS5 اسلیم استاندارد 1 ترابایت (دیسک خور) ریجن اروپا 2",
           "inStock": true,
           "url": "https://moboabad.com/?s=%D9%BE%D9%84%DB%8C%20%D8%A7%D8%B3%D8%AA%DB%8C%D8%B4%D9%86%205"
-        },
-        {
-          "storeName": "ایران اسپیکر استور",
-          "priceToman": 254000000,
-          "warranty": "کنسول بازی سونی مدل PlayStation 5 Slim ظرفیت 1 ترابایت ریج",
-          "inStock": true,
-          "url": "https://api.torob.com/v4/product-page/redirect/?source=torob_search&uid=&discover_method=search&_bt__experiment=ags10__a&search_id=01a2c9f53ae27673ab1e9cddb3d0a034&suid=01a2c9f53ae27673ab1e9cddb3d0a034&bvid=01a2c9f53fb67320bc6646a403326b58&session_id=oaedrmpvnvcycjejsoeoudkupgcwqsmn&device_id=&algorithm=agentic_search&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034&prk=c4158b68-5c5b-48c2-8e1d-a59ecaff94ac&btn=buy&shop_rank=43&user_delivery_city=0&pdp_display=seller_card&view=&app_ver=&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034"
-        },
-        {
-          "storeName": "ویوا تک شاپ",
-          "priceToman": 254000000,
-          "warranty": "کنسول بازی پلی استیشن 5 Slim ظرفیت 1 ترابایت دیسک خور ا So",
-          "inStock": true,
-          "url": "https://api.torob.com/v4/product-page/redirect/?source=torob_search&uid=&discover_method=search&_bt__experiment=ags10__a&search_id=01a2c9f53ae27673ab1e9cddb3d0a034&suid=01a2c9f53ae27673ab1e9cddb3d0a034&bvid=01a2c9f53fb67320bc6646a403326b58&session_id=oaedrmpvnvcycjejsoeoudkupgcwqsmn&device_id=&algorithm=agentic_search&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034&prk=6a897b5e-dfde-4559-9f34-4bc2926c2b55&btn=buy&shop_rank=45&user_delivery_city=0&pdp_display=seller_card&view=&app_ver=&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034"
-        },
-        {
-          "storeName": "آل موبایل",
-          "priceToman": 254000000,
-          "warranty": "کنسول بازی سونی مدل Playstation 5 Slim 2116 استاندارد حافظ",
-          "inStock": true,
-          "url": "https://api.torob.com/v4/product-page/redirect/?source=torob_search&uid=&discover_method=search&_bt__experiment=ags10__a&search_id=01a2c9f53ae27673ab1e9cddb3d0a034&suid=01a2c9f53ae27673ab1e9cddb3d0a034&bvid=01a2c9f53fb67320bc6646a403326b58&session_id=oaedrmpvnvcycjejsoeoudkupgcwqsmn&device_id=&algorithm=agentic_search&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034&prk=956887dc-4a89-4136-9dd1-c1e0bfe5a82b&btn=buy&shop_rank=46&user_delivery_city=0&pdp_display=seller_card&view=&app_ver=&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034"
-        },
-        {
-          "storeName": "پلی استیشن ایران | PSIR",
-          "priceToman": 254000000,
-          "warranty": "پلی استیشن 5 اسلیم درایور دار یک ترابایت ۲۱۱۶ ریجن اروپا",
-          "inStock": true,
-          "url": "https://api.torob.com/v4/product-page/redirect/?source=torob_search&uid=&discover_method=search&_bt__experiment=ags10__a&search_id=01a2c9f53ae27673ab1e9cddb3d0a034&suid=01a2c9f53ae27673ab1e9cddb3d0a034&bvid=01a2c9f53fb67320bc6646a403326b58&session_id=oaedrmpvnvcycjejsoeoudkupgcwqsmn&device_id=&algorithm=agentic_search&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034&prk=74930c6d-9e22-461d-b159-a02052b6203a&btn=buy&shop_rank=47&user_delivery_city=0&pdp_display=seller_card&view=&app_ver=&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034"
-        },
-        {
-          "storeName": "فلای فون",
-          "priceToman": 254500000,
-          "warranty": "کنسول بازی سونی مدل PS5 Slim استاندارد ظرفیت یک ترابایت CF",
-          "inStock": true,
-          "url": "https://api.torob.com/v4/product-page/redirect/?source=torob_search&uid=&discover_method=search&_bt__experiment=ags10__a&search_id=01a2c9f53ae27673ab1e9cddb3d0a034&suid=01a2c9f53ae27673ab1e9cddb3d0a034&bvid=01a2c9f53fb67320bc6646a403326b58&session_id=oaedrmpvnvcycjejsoeoudkupgcwqsmn&device_id=&algorithm=agentic_search&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034&prk=9cb48fae-2b36-4735-919b-5bc254ab017f&btn=buy&shop_rank=48&user_delivery_city=0&pdp_display=seller_card&view=&app_ver=&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034"
-        },
-        {
-          "storeName": "آت کالا",
-          "priceToman": 254500000,
-          "warranty": "کنسول بازی سونی مدل PlayStation 5 Slim Drive ظرفیت 1 ترابا",
-          "inStock": true,
-          "url": "https://api.torob.com/v4/product-page/redirect/?source=torob_search&uid=&discover_method=search&_bt__experiment=ags10__a&search_id=01a2c9f53ae27673ab1e9cddb3d0a034&suid=01a2c9f53ae27673ab1e9cddb3d0a034&bvid=01a2c9f53fb67320bc6646a403326b58&session_id=oaedrmpvnvcycjejsoeoudkupgcwqsmn&device_id=&algorithm=agentic_search&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034&prk=c7d0198f-34be-471f-870f-8d6c546f7e80&btn=buy&shop_rank=49&user_delivery_city=0&pdp_display=seller_card&view=&app_ver=&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034"
         },
         {
           "storeName": "افراشاپ",
@@ -10134,48 +9966,6 @@ window.__VALHALLA_BAZAAR__ = {
           "url": "https://solobox.ir/?s=%D9%BE%D9%84%DB%8C%20%D8%A7%D8%B3%D8%AA%DB%8C%D8%B4%D9%86%205"
         },
         {
-          "storeName": "پی اس پرو",
-          "priceToman": 255000000,
-          "warranty": "خرید پلی استیشن 5 اسلیم - دیسک خور CFI-2116",
-          "inStock": true,
-          "url": "https://www.pspro.ir/?s=%D9%BE%D9%84%DB%8C%20%D8%A7%D8%B3%D8%AA%DB%8C%D8%B4%D9%86%205"
-        },
-        {
-          "storeName": "یاشیل دیجیتال",
-          "priceToman": 255000000,
-          "warranty": "کنسول بازی سونی PlayStation 5 Slim استاندارد اروپا (ریجن 2",
-          "inStock": true,
-          "url": "https://yashildigital.com/?s=%D9%BE%D9%84%DB%8C%20%D8%A7%D8%B3%D8%AA%DB%8C%D8%B4%D9%86%205"
-        },
-        {
-          "storeName": "فرا20",
-          "priceToman": 255000000,
-          "warranty": "کنسول بازی سونی (Sony PlayStation 5 Slim Standard 1TB SSD ",
-          "inStock": true,
-          "url": "https://api.torob.com/v4/product-page/redirect/?source=torob_search&uid=&discover_method=search&_bt__experiment=ags10__a&search_id=01a2c9f53ae27673ab1e9cddb3d0a034&suid=01a2c9f53ae27673ab1e9cddb3d0a034&bvid=01a2c9f53fb67320bc6646a403326b58&session_id=oaedrmpvnvcycjejsoeoudkupgcwqsmn&device_id=&algorithm=agentic_search&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034&prk=b3a22eec-d19e-456e-bbc9-e7040f92f32e&btn=buy&shop_rank=54&user_delivery_city=0&pdp_display=seller_card&view=&app_ver=&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034"
-        },
-        {
-          "storeName": "گیم باکس ایران",
-          "priceToman": 255000000,
-          "warranty": "ps5 slim Drive CFI-2116",
-          "inStock": true,
-          "url": "https://api.torob.com/v4/product-page/redirect/?source=torob_search&uid=&discover_method=search&_bt__experiment=ags10__a&search_id=01a2c9f53ae27673ab1e9cddb3d0a034&suid=01a2c9f53ae27673ab1e9cddb3d0a034&bvid=01a2c9f53fb67320bc6646a403326b58&session_id=oaedrmpvnvcycjejsoeoudkupgcwqsmn&device_id=&algorithm=agentic_search&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034&prk=72aaa8e4-1663-47fa-b0b0-94c64ca3aa8c&btn=buy&shop_rank=55&user_delivery_city=0&pdp_display=seller_card&view=&app_ver=&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034"
-        },
-        {
-          "storeName": "شبکه روز",
-          "priceToman": 255000000,
-          "warranty": "کنسول بازی سونی PlayStation 5 Slim ظرفیت 1 ترابایت ریجن ار",
-          "inStock": true,
-          "url": "https://api.torob.com/v4/product-page/redirect/?source=torob_search&uid=&discover_method=search&_bt__experiment=ags10__a&search_id=01a2c9f53ae27673ab1e9cddb3d0a034&suid=01a2c9f53ae27673ab1e9cddb3d0a034&bvid=01a2c9f547bb72cb97595213d808889e&session_id=kpltmgcuauqxxswqjgyvwvmsrbvbmbcu&device_id=&algorithm=agentic_search&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034&prk=20999f14-35bf-44b2-8edf-c22cc478c93c&btn=buy&shop_rank=1&user_delivery_city=0&pdp_display=seller_card&view=&app_ver=&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034"
-        },
-        {
-          "storeName": "پی سی بای",
-          "priceToman": 255200000,
-          "warranty": "سری اروپا2116/2115/2000/(japan-usa-uk) اSony Playstation 5",
-          "inStock": true,
-          "url": "https://api.torob.com/v4/product-page/redirect/?source=torob_search&uid=&discover_method=search&_bt__experiment=ags10__a&search_id=01a2c9f53ae27673ab1e9cddb3d0a034&suid=01a2c9f53ae27673ab1e9cddb3d0a034&bvid=01a2c9f53fb67320bc6646a403326b58&session_id=oaedrmpvnvcycjejsoeoudkupgcwqsmn&device_id=&algorithm=agentic_search&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034&prk=c0750fc6-5da8-47f1-bf47-037e32824426&btn=buy&shop_rank=58&user_delivery_city=0&pdp_display=seller_card&view=&app_ver=&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034"
-        },
-        {
           "storeName": "ویکو گیم",
           "priceToman": 255940000,
           "warranty": "کنسول بازی سونی مدل PlayStation 5 Slim Standard ریجن CFI-2",
@@ -10190,27 +9980,6 @@ window.__VALHALLA_BAZAAR__ = {
           "url": "https://psnex.ir/?s=%D9%BE%D9%84%DB%8C%20%D8%A7%D8%B3%D8%AA%DB%8C%D8%B4%D9%86%205"
         },
         {
-          "storeName": "کالا‌گجت",
-          "priceToman": 256000000,
-          "warranty": "کنسول بازی سونی مدل PlayStation 5 Slim ظرفیت یک ترابایت Dr",
-          "inStock": true,
-          "url": "https://api.torob.com/v4/product-page/redirect/?source=torob_search&uid=&discover_method=search&_bt__experiment=ags10__a&search_id=01a2c9f53ae27673ab1e9cddb3d0a034&suid=01a2c9f53ae27673ab1e9cddb3d0a034&bvid=01a2c9f53fb67320bc6646a403326b58&session_id=oaedrmpvnvcycjejsoeoudkupgcwqsmn&device_id=&algorithm=agentic_search&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034&prk=ca51b561-e704-4616-9a90-6f628e6eb137&btn=buy&shop_rank=62&user_delivery_city=0&pdp_display=seller_card&view=&app_ver=&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034"
-        },
-        {
-          "storeName": "بالون آی تی",
-          "priceToman": 256000000,
-          "warranty": "کنسول بازی سونی مدل PlayStation 5 Slim ظرفیت 1 ترابایت ریج",
-          "inStock": true,
-          "url": "https://api.torob.com/v4/product-page/redirect/?source=torob_search&uid=&discover_method=search&_bt__experiment=ags10__a&search_id=01a2c9f53ae27673ab1e9cddb3d0a034&suid=01a2c9f53ae27673ab1e9cddb3d0a034&bvid=01a2c9f54b16776399dee08af0eab6ac&session_id=rgegrjbzvoypbhmkjkuvdonoqjkvckng&device_id=&algorithm=agentic_search&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034&prk=6c949373-de95-4c15-9cda-64f22f5e5968&btn=buy&shop_rank=1&user_delivery_city=0&pdp_display=seller_card&view=&app_ver=&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034"
-        },
-        {
-          "storeName": "فرنا",
-          "priceToman": 256900000,
-          "warranty": "کنسول بازی سونی پلی استیشن ۵ اسلیم دیسک‌ خور مدل CFI-2116 ",
-          "inStock": true,
-          "url": "https://api.torob.com/v4/product-page/redirect/?source=torob_search&uid=&discover_method=search&_bt__experiment=ags10__a&search_id=01a2c9f53ae27673ab1e9cddb3d0a034&suid=01a2c9f53ae27673ab1e9cddb3d0a034&bvid=01a2c9f53fb67320bc6646a403326b58&session_id=oaedrmpvnvcycjejsoeoudkupgcwqsmn&device_id=&algorithm=agentic_search&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034&prk=f1fd4d59-fea6-4bfd-87c2-3fef00c3c1e1&btn=buy&shop_rank=64&user_delivery_city=0&pdp_display=seller_card&view=&app_ver=&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034"
-        },
-        {
           "storeName": "تک سیرو",
           "priceToman": 257000000,
           "warranty": "کنسول بازی پلی استیشن 5 اسلیم (PS5 Slim Standard Edition) ",
@@ -10218,32 +9987,11 @@ window.__VALHALLA_BAZAAR__ = {
           "url": "https://techsiro.com/?s=%D9%BE%D9%84%DB%8C%20%D8%A7%D8%B3%D8%AA%DB%8C%D8%B4%D9%86%205"
         },
         {
-          "storeName": "خانه سونی مرکزی",
-          "priceToman": 257000000,
-          "warranty": "کنسول بازی دیسک خور PS5 SLIM CFI-2116A",
-          "inStock": true,
-          "url": "https://api.torob.com/v4/product-page/redirect/?source=torob_search&uid=&discover_method=search&_bt__experiment=ags10__a&search_id=01a2c9f53ae27673ab1e9cddb3d0a034&suid=01a2c9f53ae27673ab1e9cddb3d0a034&bvid=01a2c9f53fb67320bc6646a403326b58&session_id=oaedrmpvnvcycjejsoeoudkupgcwqsmn&device_id=&algorithm=agentic_search&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034&prk=40c79c39-e416-4f77-85c2-55f236312a36&btn=buy&shop_rank=66&user_delivery_city=0&pdp_display=seller_card&view=&app_ver=&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034"
-        },
-        {
-          "storeName": "داپی گیم",
-          "priceToman": 257400000,
-          "warranty": "پلی استیشن 5 اسلیم (2116)- دیسک خور",
-          "inStock": true,
-          "url": "https://api.torob.com/v4/product-page/redirect/?source=torob_search&uid=&discover_method=search&_bt__experiment=ags10__a&search_id=01a2c9f53ae27673ab1e9cddb3d0a034&suid=01a2c9f53ae27673ab1e9cddb3d0a034&bvid=01a2c9f53fb67320bc6646a403326b58&session_id=oaedrmpvnvcycjejsoeoudkupgcwqsmn&device_id=&algorithm=agentic_search&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034&prk=ddeebea0-1a91-4552-a41f-fcc5b2e9e23e&btn=buy&shop_rank=67&user_delivery_city=0&pdp_display=seller_card&view=&app_ver=&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034"
-        },
-        {
           "storeName": "گوشی آنلاین",
           "priceToman": 257977700,
           "warranty": "پلی استیشن 5 اسلیم استاندارد دیسک خور ریجن اروپا ظرفیت 1 ت",
           "inStock": true,
           "url": "https://gooshi.online/sony-playstation-5-825gb-slim-standard-edition-console"
-        },
-        {
-          "storeName": "پی بی 360",
-          "priceToman": 257985000,
-          "warranty": "کنسول پلی استیشن 5 سونی دیسک خور اسلیم ریجن اروپا مدل Sony",
-          "inStock": true,
-          "url": "https://api.torob.com/v4/product-page/redirect/?source=torob_search&uid=&discover_method=search&_bt__experiment=ags10__a&search_id=01a2c9f53ae27673ab1e9cddb3d0a034&suid=01a2c9f53ae27673ab1e9cddb3d0a034&bvid=01a2c9f53fb67320bc6646a403326b58&session_id=oaedrmpvnvcycjejsoeoudkupgcwqsmn&device_id=&algorithm=agentic_search&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034&prk=3bf12dc4-722f-4c2e-be65-eeba81e96ae6&btn=buy&shop_rank=68&user_delivery_city=0&pdp_display=seller_card&view=&app_ver=&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034"
         },
         {
           "storeName": "تکنولایف",
@@ -10281,25 +10029,11 @@ window.__VALHALLA_BAZAAR__ = {
           "url": "https://rook-mobile.com/?s=%D9%BE%D9%84%DB%8C%20%D8%A7%D8%B3%D8%AA%DB%8C%D8%B4%D9%86%205"
         },
         {
-          "storeName": "نزدیکه",
-          "priceToman": 258900000,
-          "warranty": "کنسول بازی سونی استاندارد مدل PlayStation 5 Slim حافظه 1TB",
-          "inStock": true,
-          "url": "https://api.torob.com/v4/product-page/redirect/?source=torob_search&uid=&discover_method=search&_bt__experiment=ags10__a&search_id=01a2c9f53ae27673ab1e9cddb3d0a034&suid=01a2c9f53ae27673ab1e9cddb3d0a034&bvid=01a2c9f53fb67320bc6646a403326b58&session_id=oaedrmpvnvcycjejsoeoudkupgcwqsmn&device_id=&algorithm=agentic_search&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034&prk=b4c7bff2-94d5-4fa7-89ec-5a13807bf649&btn=buy&shop_rank=72&user_delivery_city=0&pdp_display=seller_card&view=&app_ver=&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034"
-        },
-        {
           "storeName": "ورتکس گیم",
           "priceToman": 258999000,
           "warranty": "کنسول بازی سونی مدل PlayStation 5 Slim ظرفیت 1 ترابایت ریج",
           "inStock": true,
           "url": "https://vortex.ir/?s=%D9%BE%D9%84%DB%8C%20%D8%A7%D8%B3%D8%AA%DB%8C%D8%B4%D9%86%205"
-        },
-        {
-          "storeName": "کالاتیک",
-          "priceToman": 258999000,
-          "warranty": "کنسول بازی سونی مدل PlayStation 5 Slim کد CFI-2116 ریجن 2 ",
-          "inStock": true,
-          "url": "https://api.torob.com/v4/product-page/redirect/?source=torob_search&uid=&discover_method=search&_bt__experiment=ags10__a&search_id=01a2c9f53ae27673ab1e9cddb3d0a034&suid=01a2c9f53ae27673ab1e9cddb3d0a034&bvid=01a2c9f53fb67320bc6646a403326b58&session_id=oaedrmpvnvcycjejsoeoudkupgcwqsmn&device_id=&algorithm=agentic_search&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034&prk=35995894-54ba-491a-9afc-32116ca8ef96&btn=buy&shop_rank=75&user_delivery_city=0&pdp_display=seller_card&view=&app_ver=&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034"
         },
         {
           "storeName": "پی اس پارسی",
@@ -10314,13 +10048,6 @@ window.__VALHALLA_BAZAAR__ = {
           "warranty": "کنسول بازی پلی استیشن 5 اسلیم دیسک خور سونی مدل CFI-2116 ظ",
           "inStock": true,
           "url": "https://dobitkala.com/?s=%D9%BE%D9%84%DB%8C%20%D8%A7%D8%B3%D8%AA%DB%8C%D8%B4%D9%86%205"
-        },
-        {
-          "storeName": "موبایل گاندی",
-          "priceToman": 259999000,
-          "warranty": "پلی استیشن 5 اسلیم ظرفیت 1 ترابایت دیسک خور ریجن اروپا CFI",
-          "inStock": true,
-          "url": "https://api.torob.com/v4/product-page/redirect/?source=torob_search&uid=&discover_method=search&_bt__experiment=ags10__a&search_id=01a2c9f53ae27673ab1e9cddb3d0a034&suid=01a2c9f53ae27673ab1e9cddb3d0a034&bvid=01a2c9f53fb67320bc6646a403326b58&session_id=oaedrmpvnvcycjejsoeoudkupgcwqsmn&device_id=&algorithm=agentic_search&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034&prk=a31fc21d-c915-4fbb-8f00-e5ebb68c9b16&btn=buy&shop_rank=77&user_delivery_city=0&pdp_display=seller_card&view=&app_ver=&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034"
         },
         {
           "storeName": "گیم شاپ آی آر",
@@ -10344,46 +10071,11 @@ window.__VALHALLA_BAZAAR__ = {
           "url": "https://mrgametehran.ir/?s=%D9%BE%D9%84%DB%8C%20%D8%A7%D8%B3%D8%AA%DB%8C%D8%B4%D9%86%205"
         },
         {
-          "storeName": "دیجی شادمان 2",
-          "priceToman": 260000000,
-          "warranty": "کنسول بازی سونی PS5 Slim Standard 1TB 2016A ریجن اروپا",
-          "inStock": true,
-          "url": "https://api.torob.com/v4/product-page/redirect/?source=torob_search&uid=&discover_method=search&_bt__experiment=ags10__a&search_id=01a2c9f53ae27673ab1e9cddb3d0a034&suid=01a2c9f53ae27673ab1e9cddb3d0a034&bvid=01a2c9f53fb67320bc6646a403326b58&session_id=oaedrmpvnvcycjejsoeoudkupgcwqsmn&device_id=&algorithm=agentic_search&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034&prk=dafdf835-7b64-4308-b986-be05bd9bc7ad&btn=buy&shop_rank=78&user_delivery_city=0&pdp_display=seller_card&view=&app_ver=&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034"
-        },
-        {
           "storeName": "زودسود",
           "priceToman": 260199000,
           "warranty": "کنسول بازی سونی استاندارد PS5 Slim PlayStation 5 Slim Driv",
           "inStock": true,
           "url": "https://www.zoodsood.com/?s=%D9%BE%D9%84%DB%8C%20%D8%A7%D8%B3%D8%AA%DB%8C%D8%B4%D9%86%205"
-        },
-        {
-          "storeName": "تداکس",
-          "priceToman": 260499000,
-          "warranty": "کنسول بازی سونی PlayStation 5 Slim - ظرفیت 1 ترابایت - ریج",
-          "inStock": true,
-          "url": "https://api.torob.com/v4/product-page/redirect/?source=torob_search&uid=&discover_method=search&_bt__experiment=ags10__a&search_id=01a2c9f53ae27673ab1e9cddb3d0a034&suid=01a2c9f53ae27673ab1e9cddb3d0a034&bvid=01a2c9f53fb67320bc6646a403326b58&session_id=oaedrmpvnvcycjejsoeoudkupgcwqsmn&device_id=&algorithm=agentic_search&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034&prk=1ec9af5a-0f0b-4e69-9350-2d2e9acfea43&btn=buy&shop_rank=80&user_delivery_city=0&pdp_display=seller_card&view=&app_ver=&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034"
-        },
-        {
-          "storeName": "شاپ بازی",
-          "priceToman": 260500000,
-          "warranty": "خرید پلی استیشن 5 اسلیم استاندارد ۱ ترابایت",
-          "inStock": true,
-          "url": "https://api.torob.com/v4/product-page/redirect/?source=torob_search&uid=&discover_method=search&_bt__experiment=ags10__a&search_id=01a2c9f53ae27673ab1e9cddb3d0a034&suid=01a2c9f53ae27673ab1e9cddb3d0a034&bvid=01a2c9f53fb67320bc6646a403326b58&session_id=oaedrmpvnvcycjejsoeoudkupgcwqsmn&device_id=&algorithm=agentic_search&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034&prk=1462e301-648a-4ffc-b561-b0ba50a3787a&btn=buy&shop_rank=81&user_delivery_city=0&pdp_display=seller_card&view=&app_ver=&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034"
-        },
-        {
-          "storeName": "پی سی سنتر آمل",
-          "priceToman": 262000000,
-          "warranty": "کنسول بازی دیسک خور سونی مدل PlayStation 5 Slim ظرفیت 1 تر",
-          "inStock": true,
-          "url": "https://api.torob.com/v4/product-page/redirect/?source=torob_search&uid=&discover_method=search&_bt__experiment=ags10__a&search_id=01a2c9f53ae27673ab1e9cddb3d0a034&suid=01a2c9f53ae27673ab1e9cddb3d0a034&bvid=01a2c9f53fb67320bc6646a403326b58&session_id=oaedrmpvnvcycjejsoeoudkupgcwqsmn&device_id=&algorithm=agentic_search&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034&prk=21c18201-1cf7-4cd4-b0d8-ef1c263734e0&btn=buy&shop_rank=82&user_delivery_city=0&pdp_display=seller_card&view=&app_ver=&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034"
-        },
-        {
-          "storeName": "ناب ترین",
-          "priceToman": 262000000,
-          "warranty": "کنسول بازی سونی مدل PlayStation 5 Slim Standard ظرفیت 1 تر",
-          "inStock": true,
-          "url": "https://api.torob.com/v4/product-page/redirect/?source=torob_search&uid=&discover_method=search&_bt__experiment=ags10__a&search_id=01a2c9f53ae27673ab1e9cddb3d0a034&suid=01a2c9f53ae27673ab1e9cddb3d0a034&bvid=01a2c9f53fb67320bc6646a403326b58&session_id=oaedrmpvnvcycjejsoeoudkupgcwqsmn&device_id=&algorithm=agentic_search&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034&prk=5e48f43e-b4c7-45af-9967-40e4f718cead&btn=buy&shop_rank=83&user_delivery_city=0&pdp_display=seller_card&view=&app_ver=&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034"
         },
         {
           "storeName": "تکسیر",
@@ -10393,46 +10085,11 @@ window.__VALHALLA_BAZAAR__ = {
           "url": "https://texirstore.com/?s=%D9%BE%D9%84%DB%8C%20%D8%A7%D8%B3%D8%AA%DB%8C%D8%B4%D9%86%205"
         },
         {
-          "storeName": "رستا دیجیتال",
-          "priceToman": 263000000,
-          "warranty": "پلی استیشن 5 اسلیم دیسک خور اروپا PS5 Slim Drive CFI-2116",
-          "inStock": true,
-          "url": "https://rastadigital.com/?s=%D9%BE%D9%84%DB%8C%20%D8%A7%D8%B3%D8%AA%DB%8C%D8%B4%D9%86%205"
-        },
-        {
           "storeName": "دیجیلپ",
           "priceToman": 263110000,
           "warranty": "پلی استیشن 5 اسلیم استاندارد ظرفیت 1 ترابایت اروپا 211 · ارسال مستقیم از تهران",
           "inStock": true,
           "url": "https://basalam.com/digilaap/product/64662968"
-        },
-        {
-          "storeName": "365 کلیک",
-          "priceToman": 264290000,
-          "warranty": "کنسول بازی سونی Slim مدل Playstation 5 Standard Disk کد (ا",
-          "inStock": true,
-          "url": "https://api.torob.com/v4/product-page/redirect/?source=torob_search&uid=&discover_method=search&_bt__experiment=ags10__a&search_id=01a2c9f53ae27673ab1e9cddb3d0a034&suid=01a2c9f53ae27673ab1e9cddb3d0a034&bvid=01a2c9f53fb67320bc6646a403326b58&session_id=oaedrmpvnvcycjejsoeoudkupgcwqsmn&device_id=&algorithm=agentic_search&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034&prk=7a30ca35-def7-4719-8295-4d5874d57c5a&btn=buy&shop_rank=90&user_delivery_city=0&pdp_display=seller_card&view=&app_ver=&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034"
-        },
-        {
-          "storeName": "نورنگار",
-          "priceToman": 264710000,
-          "warranty": "کنسول بازی سونی یک ترابایت Sony PlayStation 5 Slim Console",
-          "inStock": true,
-          "url": "https://api.torob.com/v4/product-page/redirect/?source=torob_search&uid=&discover_method=search&_bt__experiment=ags10__a&search_id=01a2c9f53ae27673ab1e9cddb3d0a034&suid=01a2c9f53ae27673ab1e9cddb3d0a034&bvid=01a2c9f53fb67320bc6646a403326b58&session_id=oaedrmpvnvcycjejsoeoudkupgcwqsmn&device_id=&algorithm=agentic_search&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034&prk=fd41c9e4-aaa1-4f08-882f-ff94866a2225&btn=buy&shop_rank=91&user_delivery_city=0&pdp_display=seller_card&view=&app_ver=&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034"
-        },
-        {
-          "storeName": "شهر سونی",
-          "priceToman": 264990000,
-          "warranty": "کنسول پلی استیشن 5 اسلیم استاندارد (با درایو) ریجن اروپا 2",
-          "inStock": true,
-          "url": "https://api.torob.com/v4/product-page/redirect/?source=torob_search&uid=&discover_method=search&_bt__experiment=ags10__a&search_id=01a2c9f53ae27673ab1e9cddb3d0a034&suid=01a2c9f53ae27673ab1e9cddb3d0a034&bvid=01a2c9f53fb67320bc6646a403326b58&session_id=oaedrmpvnvcycjejsoeoudkupgcwqsmn&device_id=&algorithm=agentic_search&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034&prk=3e2d80f9-ae9c-41e3-9fba-6f669879d99f&btn=buy&shop_rank=93&user_delivery_city=0&pdp_display=seller_card&view=&app_ver=&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034"
-        },
-        {
-          "storeName": "آل دیجیتال",
-          "priceToman": 264999000,
-          "warranty": "کنسول بازی سونی PlayStation 5 Slim Standard Edition ظرفیت ",
-          "inStock": true,
-          "url": "https://api.torob.com/v4/product-page/redirect/?source=torob_search&uid=&discover_method=search&_bt__experiment=ags10__a&search_id=01a2c9f53ae27673ab1e9cddb3d0a034&suid=01a2c9f53ae27673ab1e9cddb3d0a034&bvid=01a2c9f53fb67320bc6646a403326b58&session_id=oaedrmpvnvcycjejsoeoudkupgcwqsmn&device_id=&algorithm=agentic_search&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034&prk=7fbd2ad1-0f16-47eb-919b-77fa7f2fdef0&btn=buy&shop_rank=94&user_delivery_city=0&pdp_display=seller_card&view=&app_ver=&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034"
         },
         {
           "storeName": "اورگیم",
@@ -10454,41 +10111,6 @@ window.__VALHALLA_BAZAAR__ = {
           "warranty": "کنسول PS5 اسلیم PlayStation5 Slim 1TB ریجن 2116 اروپا",
           "inStock": true,
           "url": "https://dragon-shop.ir/?s=%D9%BE%D9%84%DB%8C%20%D8%A7%D8%B3%D8%AA%DB%8C%D8%B4%D9%86%205"
-        },
-        {
-          "storeName": "دیجی پد",
-          "priceToman": 265000000,
-          "warranty": "خرید پلی استیشن 5 اسلیم دیسک خور اروپا با گارانتی شرکتی CF",
-          "inStock": true,
-          "url": "https://api.torob.com/v4/product-page/redirect/?source=torob_search&uid=&discover_method=search&_bt__experiment=ags10__a&search_id=01a2c9f53ae27673ab1e9cddb3d0a034&suid=01a2c9f53ae27673ab1e9cddb3d0a034&bvid=01a2c9f53fb67320bc6646a403326b58&session_id=oaedrmpvnvcycjejsoeoudkupgcwqsmn&device_id=&algorithm=agentic_search&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034&prk=ba60e838-ffd8-49c0-b359-15462f44437a&btn=buy&shop_rank=95&user_delivery_city=0&pdp_display=seller_card&view=&app_ver=&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034"
-        },
-        {
-          "storeName": "رز گیمرز",
-          "priceToman": 265000000,
-          "warranty": "Sony PlayStation 5 Slim Standard Edition - 2116 - White",
-          "inStock": true,
-          "url": "https://api.torob.com/v4/product-page/redirect/?source=torob_search&uid=&discover_method=search&_bt__experiment=ags10__a&search_id=01a2c9f53ae27673ab1e9cddb3d0a034&suid=01a2c9f53ae27673ab1e9cddb3d0a034&bvid=01a2c9f53fb67320bc6646a403326b58&session_id=oaedrmpvnvcycjejsoeoudkupgcwqsmn&device_id=&algorithm=agentic_search&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034&prk=e357fc38-7f0b-493d-b602-134a4d18f9cc&btn=buy&shop_rank=96&user_delivery_city=0&pdp_display=seller_card&view=&app_ver=&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034"
-        },
-        {
-          "storeName": "ابری تک",
-          "priceToman": 265000000,
-          "warranty": "کنسول بازی پلی استیشن 5 اسلیم (PS5 Slim Standard Edition) ",
-          "inStock": true,
-          "url": "https://api.torob.com/v4/product-page/redirect/?source=torob_search&uid=&discover_method=search&_bt__experiment=ags10__a&search_id=01a2c9f53ae27673ab1e9cddb3d0a034&suid=01a2c9f53ae27673ab1e9cddb3d0a034&bvid=01a2c9f53fb67320bc6646a403326b58&session_id=oaedrmpvnvcycjejsoeoudkupgcwqsmn&device_id=&algorithm=agentic_search&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034&prk=b75e8790-e6fc-4fa7-9841-4def66662669&btn=buy&shop_rank=100&user_delivery_city=0&pdp_display=seller_card&view=&app_ver=&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034"
-        },
-        {
-          "storeName": "ارما استور",
-          "priceToman": 265000000,
-          "warranty": "خرید پلی استیشن 5 اسلیم سفارش اروپا 2016 - دیسک خور",
-          "inStock": true,
-          "url": "https://api.torob.com/v4/product-page/redirect/?source=torob_search&uid=&discover_method=search&_bt__experiment=ags10__a&search_id=01a2c9f53ae27673ab1e9cddb3d0a034&suid=01a2c9f53ae27673ab1e9cddb3d0a034&bvid=01a2c9f53fb67320bc6646a403326b58&session_id=oaedrmpvnvcycjejsoeoudkupgcwqsmn&device_id=&algorithm=agentic_search&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034&prk=2ad87360-3cf1-4b55-8f87-ecf564edac47&btn=buy&shop_rank=101&user_delivery_city=0&pdp_display=seller_card&view=&app_ver=&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034"
-        },
-        {
-          "storeName": "زیتو مارکت",
-          "priceToman": 265499000,
-          "warranty": "کنسول بازی سونی مدل PlayStation 5 Slim ظرفیت 1 ترابایت ریج",
-          "inStock": true,
-          "url": "https://api.torob.com/v4/product-page/redirect/?source=torob_search&uid=&discover_method=search&_bt__experiment=ags10__a&search_id=01a2c9f53ae27673ab1e9cddb3d0a034&suid=01a2c9f53ae27673ab1e9cddb3d0a034&bvid=01a2c9f53fb67320bc6646a403326b58&session_id=oaedrmpvnvcycjejsoeoudkupgcwqsmn&device_id=&algorithm=agentic_search&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034&prk=8ef832b4-f1e6-49bd-a837-ca6d499fbdc3&btn=buy&shop_rank=103&user_delivery_city=0&pdp_display=seller_card&view=&app_ver=&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034"
         },
         {
           "storeName": "گارانتی آرتل",
@@ -10519,46 +10141,11 @@ window.__VALHALLA_BAZAAR__ = {
           "url": "https://jahanbazar.com/?s=%D9%BE%D9%84%DB%8C%20%D8%A7%D8%B3%D8%AA%DB%8C%D8%B4%D9%86%205"
         },
         {
-          "storeName": "بانه پی اس",
-          "priceToman": 267614054,
-          "warranty": "کنسول بازی سونی استاندارد PS5 Slim-1TB",
-          "inStock": true,
-          "url": "https://api.torob.com/v4/product-page/redirect/?source=torob_search&uid=&discover_method=search&_bt__experiment=ags10__a&search_id=01a2c9f53ae27673ab1e9cddb3d0a034&suid=01a2c9f53ae27673ab1e9cddb3d0a034&bvid=01a2c9f53fb67320bc6646a403326b58&session_id=oaedrmpvnvcycjejsoeoudkupgcwqsmn&device_id=&algorithm=agentic_search&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034&prk=9b5e0ee6-7255-446c-a8b1-044486fb148f&btn=buy&shop_rank=111&user_delivery_city=0&pdp_display=seller_card&view=&app_ver=&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034"
-        },
-        {
           "storeName": "پی اس لوپ",
           "priceToman": 268000000,
           "warranty": "کنسول PS5 Slim Standard Edition ظرفیت 1TB مدل CFI-2116A ا ",
           "inStock": true,
           "url": "https://psloop.ir/?s=%D9%BE%D9%84%DB%8C%20%D8%A7%D8%B3%D8%AA%DB%8C%D8%B4%D9%86%205"
-        },
-        {
-          "storeName": "راستین رایان دات کام",
-          "priceToman": 268499000,
-          "warranty": "پلی استیشن 5 اسلیم دیسک خور اروپا CFI-2116",
-          "inStock": true,
-          "url": "https://api.torob.com/v4/product-page/redirect/?source=torob_search&uid=&discover_method=search&_bt__experiment=ags10__a&search_id=01a2c9f53ae27673ab1e9cddb3d0a034&suid=01a2c9f53ae27673ab1e9cddb3d0a034&bvid=01a2c9f53fb67320bc6646a403326b58&session_id=oaedrmpvnvcycjejsoeoudkupgcwqsmn&device_id=&algorithm=agentic_search&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034&prk=6547be9f-f36f-4625-b58f-d0b9962a9f21&btn=buy&shop_rank=115&user_delivery_city=0&pdp_display=seller_card&view=&app_ver=&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034"
-        },
-        {
-          "storeName": "اسنپ شاپ",
-          "priceToman": 268500000,
-          "warranty": "کنسول بازی سونی مدل PlayStation 5 Slim Standard Edition حا",
-          "inStock": true,
-          "url": "https://api.torob.com/v4/product-page/redirect/?source=torob_search&uid=&discover_method=search&_bt__experiment=ags10__a&search_id=01a2c9f53ae27673ab1e9cddb3d0a034&suid=01a2c9f53ae27673ab1e9cddb3d0a034&bvid=01a2c9f53fb67320bc6646a403326b58&session_id=oaedrmpvnvcycjejsoeoudkupgcwqsmn&device_id=&algorithm=agentic_search&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034&prk=803e1268-79c5-4150-bc45-68c244bb8da6&btn=buy&shop_rank=116&user_delivery_city=0&pdp_display=seller_card&view=&app_ver=&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034"
-        },
-        {
-          "storeName": "آی تی مارکت",
-          "priceToman": 269000000,
-          "warranty": "کنسول بازی سونی Ps5 Slim استاندارد (دیسک خور) حافظه 1ترابا",
-          "inStock": true,
-          "url": "https://api.torob.com/v4/product-page/redirect/?source=torob_search&uid=&discover_method=search&_bt__experiment=ags10__a&search_id=01a2c9f53ae27673ab1e9cddb3d0a034&suid=01a2c9f53ae27673ab1e9cddb3d0a034&bvid=01a2c9f53fb67320bc6646a403326b58&session_id=oaedrmpvnvcycjejsoeoudkupgcwqsmn&device_id=&algorithm=agentic_search&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034&prk=694c873e-307b-464e-a831-70c9b362e3ca&btn=buy&shop_rank=119&user_delivery_city=0&pdp_display=seller_card&view=&app_ver=&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034"
-        },
-        {
-          "storeName": "سیگماتل یزد",
-          "priceToman": 269000000,
-          "warranty": "پلی استیشن 5 اسلیم دیسک خور اروپا CFI-2116",
-          "inStock": true,
-          "url": "https://api.torob.com/v4/product-page/redirect/?source=torob_search&uid=&discover_method=search&_bt__experiment=ags10__a&search_id=01a2c9f53ae27673ab1e9cddb3d0a034&suid=01a2c9f53ae27673ab1e9cddb3d0a034&bvid=01a2c9f53fb67320bc6646a403326b58&session_id=oaedrmpvnvcycjejsoeoudkupgcwqsmn&device_id=&algorithm=agentic_search&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034&prk=cc183a73-f13d-4117-bdef-14ed49cb1e37&btn=buy&shop_rank=120&user_delivery_city=0&pdp_display=seller_card&view=&app_ver=&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034"
         },
         {
           "storeName": "دیجیت مارکت",
@@ -10575,46 +10162,11 @@ window.__VALHALLA_BAZAAR__ = {
           "url": "https://barafa.ir/?s=%D9%BE%D9%84%DB%8C%20%D8%A7%D8%B3%D8%AA%DB%8C%D8%B4%D9%86%205"
         },
         {
-          "storeName": "دیجی1024",
-          "priceToman": 270000000,
-          "warranty": "پلی استیشن 5 اسلیم Playstation 5 Standard Slim CFI-2116",
-          "inStock": true,
-          "url": "https://api.torob.com/v4/product-page/redirect/?source=torob_search&uid=&discover_method=search&_bt__experiment=ags10__a&search_id=01a2c9f53ae27673ab1e9cddb3d0a034&suid=01a2c9f53ae27673ab1e9cddb3d0a034&bvid=01a2c9f53fb67320bc6646a403326b58&session_id=oaedrmpvnvcycjejsoeoudkupgcwqsmn&device_id=&algorithm=agentic_search&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034&prk=e0e039d8-7f08-4144-8c40-8eae469f0eb6&btn=buy&shop_rank=126&user_delivery_city=0&pdp_display=seller_card&view=&app_ver=&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034"
-        },
-        {
-          "storeName": "ایران موبایل شاپ استور",
-          "priceToman": 270000000,
-          "warranty": "کنسول بازی سونی مدل PlayStation 5 Slim ظرفیت 1 ترابایت ریج",
-          "inStock": true,
-          "url": "https://api.torob.com/v4/product-page/redirect/?source=torob_search&uid=&discover_method=search&_bt__experiment=ags10__a&search_id=01a2c9f53ae27673ab1e9cddb3d0a034&suid=01a2c9f53ae27673ab1e9cddb3d0a034&bvid=01a2c9f54b16776399dee08af0eab6ac&session_id=rgegrjbzvoypbhmkjkuvdonoqjkvckng&device_id=&algorithm=agentic_search&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034&prk=ed36b523-f510-4533-9b50-c8295f3721e6&btn=buy&shop_rank=3&user_delivery_city=0&pdp_display=seller_card&view=&app_ver=&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034"
-        },
-        {
-          "storeName": "دیجی سکندز",
-          "priceToman": 270640000,
-          "warranty": "کنسول بازی سونی مدل PlayStation 5 Slim Drive ظرفیت 1 ترابا",
-          "inStock": true,
-          "url": "https://api.torob.com/v4/product-page/redirect/?source=torob_search&uid=&discover_method=search&_bt__experiment=ags10__a&search_id=01a2c9f53ae27673ab1e9cddb3d0a034&suid=01a2c9f53ae27673ab1e9cddb3d0a034&bvid=01a2c9f53fb67320bc6646a403326b58&session_id=oaedrmpvnvcycjejsoeoudkupgcwqsmn&device_id=&algorithm=agentic_search&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034&prk=c9acba59-80c3-4431-8690-9b32f43312da&btn=buy&shop_rank=128&user_delivery_city=0&pdp_display=seller_card&view=&app_ver=&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034"
-        },
-        {
           "storeName": "امیران اکسپرس",
           "priceToman": 270877000,
           "warranty": "پلی استیشن 5 مدل اسلیم – دیسک خور – سری 2116 · تهران · موبایل و تبلت",
           "inStock": true,
           "url": "https://amiranexp.com/shop/%d9%be%d9%84%db%8c-%d8%a7%d8%b3%d8%aa%db%8c%d8%b4%d9%86-5-%d9%85%d8%af%d9%84-%d8%a7%d8%b3%d9%84%db%8c%d9%85-%d8%af%db%8c%d8%b3%da%a9-%d8%ae%d9%88%d8%b1-%d8%b3%d8%b1%db%8c-2116/"
-        },
-        {
-          "storeName": "جاست گیم",
-          "priceToman": 272000000,
-          "warranty": "کنسول بازی PS5 اسلیم استاندارد 2116 | Ps5 slim Standard 1T",
-          "inStock": true,
-          "url": "https://api.torob.com/v4/product-page/redirect/?source=torob_search&uid=&discover_method=search&_bt__experiment=ags10__a&search_id=01a2c9f53ae27673ab1e9cddb3d0a034&suid=01a2c9f53ae27673ab1e9cddb3d0a034&bvid=01a2c9f53fb67320bc6646a403326b58&session_id=oaedrmpvnvcycjejsoeoudkupgcwqsmn&device_id=&algorithm=agentic_search&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034&prk=ad380946-a163-4c67-bf21-2f5eeba4a7ce&btn=buy&shop_rank=132&user_delivery_city=0&pdp_display=seller_card&view=&app_ver=&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034"
-        },
-        {
-          "storeName": "گیمیک",
-          "priceToman": 272000000,
-          "warranty": "کنسول بازی پلی استیشن 5 اسلیم (PS5 Slim Standard Edition)-",
-          "inStock": true,
-          "url": "https://api.torob.com/v4/product-page/redirect/?source=torob_search&uid=&discover_method=search&_bt__experiment=ags10__a&search_id=01a2c9f53ae27673ab1e9cddb3d0a034&suid=01a2c9f53ae27673ab1e9cddb3d0a034&bvid=01a2c9f53fb67320bc6646a403326b58&session_id=oaedrmpvnvcycjejsoeoudkupgcwqsmn&device_id=&algorithm=agentic_search&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034&prk=2011c1e3-c244-48f5-bb67-c05e0c76764c&btn=buy&shop_rank=134&user_delivery_city=0&pdp_display=seller_card&view=&app_ver=&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034"
         },
         {
           "storeName": "تجارت آریا",
@@ -10631,41 +10183,6 @@ window.__VALHALLA_BAZAAR__ = {
           "url": "https://iraniancomputer.net/?s=%D9%BE%D9%84%DB%8C%20%D8%A7%D8%B3%D8%AA%DB%8C%D8%B4%D9%86%205"
         },
         {
-          "storeName": "کامپیوتر و کنسول اُپرا",
-          "priceToman": 273000000,
-          "warranty": "PS5 اسلیم استاندارد Standard Edition",
-          "inStock": true,
-          "url": "https://api.torob.com/v4/product-page/redirect/?source=torob_search&uid=&discover_method=search&_bt__experiment=ags10__a&search_id=01a2c9f53ae27673ab1e9cddb3d0a034&suid=01a2c9f53ae27673ab1e9cddb3d0a034&bvid=01a2c9f53fb67320bc6646a403326b58&session_id=oaedrmpvnvcycjejsoeoudkupgcwqsmn&device_id=&algorithm=agentic_search&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034&prk=6b80f7e1-ee19-4c71-a49a-0608fb9c209a&btn=buy&shop_rank=135&user_delivery_city=0&pdp_display=seller_card&view=&app_ver=&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034"
-        },
-        {
-          "storeName": "ایستگاه تک",
-          "priceToman": 273000000,
-          "warranty": "PlayStation 5 Slim دیسک خور سری CFI-2116 - ظرفیت 1 ترابایت",
-          "inStock": true,
-          "url": "https://api.torob.com/v4/product-page/redirect/?source=torob_search&uid=&discover_method=search&_bt__experiment=ags10__a&search_id=01a2c9f53ae27673ab1e9cddb3d0a034&suid=01a2c9f53ae27673ab1e9cddb3d0a034&bvid=01a2c9f53fb67320bc6646a403326b58&session_id=oaedrmpvnvcycjejsoeoudkupgcwqsmn&device_id=&algorithm=agentic_search&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034&prk=a15da69d-2b60-4611-a086-1c92eda074c2&btn=buy&shop_rank=137&user_delivery_city=0&pdp_display=seller_card&view=&app_ver=&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034"
-        },
-        {
-          "storeName": "تکنولایز",
-          "priceToman": 273000000,
-          "warranty": "کنسول PS5 Slim دیسک‌خور ۱ ترابایت (CFI-2116)",
-          "inStock": true,
-          "url": "https://api.torob.com/v4/product-page/redirect/?source=torob_search&uid=&discover_method=search&_bt__experiment=ags10__a&search_id=01a2c9f53ae27673ab1e9cddb3d0a034&suid=01a2c9f53ae27673ab1e9cddb3d0a034&bvid=01a2c9f547bb72cb97595213d808889e&session_id=kpltmgcuauqxxswqjgyvwvmsrbvbmbcu&device_id=&algorithm=agentic_search&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034&prk=4eae2984-f9a3-452f-856a-e29552e48afa&btn=buy&shop_rank=2&user_delivery_city=0&pdp_display=seller_card&view=&app_ver=&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034"
-        },
-        {
-          "storeName": "پایتخت کمپانی",
-          "priceToman": 273200000,
-          "warranty": "کنسول بازی خانگی سونی PlayStation 5 Slim drive مدل 2116 ظر",
-          "inStock": true,
-          "url": "https://api.torob.com/v4/product-page/redirect/?source=torob_search&uid=&discover_method=search&_bt__experiment=ags10__a&search_id=01a2c9f53ae27673ab1e9cddb3d0a034&suid=01a2c9f53ae27673ab1e9cddb3d0a034&bvid=01a2c9f53fb67320bc6646a403326b58&session_id=oaedrmpvnvcycjejsoeoudkupgcwqsmn&device_id=&algorithm=agentic_search&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034&prk=7984fdf8-6174-4be7-9f2b-3e96a75158c0&btn=buy&shop_rank=138&user_delivery_city=0&pdp_display=seller_card&view=&app_ver=&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034"
-        },
-        {
-          "storeName": "پیشآهنگی",
-          "priceToman": 273590000,
-          "warranty": "کنسول بازی سونی مدل PlayStation 5 Slim Standard ظرفیت 1 تر",
-          "inStock": true,
-          "url": "https://api.torob.com/v4/product-page/redirect/?source=torob_search&uid=&discover_method=search&_bt__experiment=ags10__a&search_id=01a2c9f53ae27673ab1e9cddb3d0a034&suid=01a2c9f53ae27673ab1e9cddb3d0a034&bvid=01a2c9f54b16776399dee08af0eab6ac&session_id=rgegrjbzvoypbhmkjkuvdonoqjkvckng&device_id=&algorithm=agentic_search&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034&prk=b3fe249e-9207-4d56-b4e4-a7c87e06172f&btn=buy&shop_rank=4&user_delivery_city=0&pdp_display=seller_card&view=&app_ver=&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034"
-        },
-        {
           "storeName": "شیک مارکت شوش",
           "priceToman": 275000000,
           "warranty": "کنسول بازی سونی مدل PlayStation 5 Slim ریجن اروپا سری 2016",
@@ -10678,62 +10195,6 @@ window.__VALHALLA_BAZAAR__ = {
           "warranty": "پلی استیشن 5 اسلیم دیسک خور 1T _ CFI-2116 · ارسال مستقیم از اصفهان",
           "inStock": true,
           "url": "https://basalam.com/ariokadeh/product/70146082"
-        },
-        {
-          "storeName": "گیم باس",
-          "priceToman": 275000000,
-          "warranty": "کنسول بازی Playstation 5 Slim نسخه استاندارد (CFI-2116 سفا",
-          "inStock": true,
-          "url": "https://api.torob.com/v4/product-page/redirect/?source=torob_search&uid=&discover_method=search&_bt__experiment=ags10__a&search_id=01a2c9f53ae27673ab1e9cddb3d0a034&suid=01a2c9f53ae27673ab1e9cddb3d0a034&bvid=01a2c9f53fb67320bc6646a403326b58&session_id=oaedrmpvnvcycjejsoeoudkupgcwqsmn&device_id=&algorithm=agentic_search&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034&prk=446b8a8d-6ef1-40df-9000-bceca8a97764&btn=buy&shop_rank=143&user_delivery_city=0&pdp_display=seller_card&view=&app_ver=&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034"
-        },
-        {
-          "storeName": "فونیو",
-          "priceToman": 275000000,
-          "warranty": "کنسول بازی پلی استیشن 5 اسلیم دیسک خور اروپا مدل CFI-2116 ",
-          "inStock": true,
-          "url": "https://api.torob.com/v4/product-page/redirect/?source=torob_search&uid=&discover_method=search&_bt__experiment=ags10__a&search_id=01a2c9f53ae27673ab1e9cddb3d0a034&suid=01a2c9f53ae27673ab1e9cddb3d0a034&bvid=01a2c9f53fb67320bc6646a403326b58&session_id=oaedrmpvnvcycjejsoeoudkupgcwqsmn&device_id=&algorithm=agentic_search&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034&prk=c678e3ec-a222-4c5d-81e7-c26ccf6ddbb4&btn=buy&shop_rank=144&user_delivery_city=0&pdp_display=seller_card&view=&app_ver=&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034"
-        },
-        {
-          "storeName": "دانیال استور",
-          "priceToman": 275000000,
-          "warranty": "کنسول.اروپا Playstation 5 slim STANDARD -CFI 2116",
-          "inStock": true,
-          "url": "https://api.torob.com/v4/product-page/redirect/?source=torob_search&uid=&discover_method=search&_bt__experiment=ags10__a&search_id=01a2c9f53ae27673ab1e9cddb3d0a034&suid=01a2c9f53ae27673ab1e9cddb3d0a034&bvid=01a2c9f53fb67320bc6646a403326b58&session_id=oaedrmpvnvcycjejsoeoudkupgcwqsmn&device_id=&algorithm=agentic_search&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034&prk=c95518e2-3481-4ec9-b749-a2d02af408d8&btn=buy&shop_rank=146&user_delivery_city=0&pdp_display=seller_card&view=&app_ver=&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034"
-        },
-        {
-          "storeName": "سیبنت استور",
-          "priceToman": 275000000,
-          "warranty": "کنسول پلی‌استیشن 5 اسلیم CFI-2116 دیسک‌خور ظرفیت 1 ترابایت",
-          "inStock": true,
-          "url": "https://api.torob.com/v4/product-page/redirect/?source=torob_search&uid=&discover_method=search&_bt__experiment=ags10__a&search_id=01a2c9f53ae27673ab1e9cddb3d0a034&suid=01a2c9f53ae27673ab1e9cddb3d0a034&bvid=01a2c9f53fb67320bc6646a403326b58&session_id=oaedrmpvnvcycjejsoeoudkupgcwqsmn&device_id=&algorithm=agentic_search&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034&prk=6005927e-cd0c-4016-90f6-c13f06a46a97&btn=buy&shop_rank=147&user_delivery_city=0&pdp_display=seller_card&view=&app_ver=&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034"
-        },
-        {
-          "storeName": "مبیت",
-          "priceToman": 275000000,
-          "warranty": "پلی استیشن 5 استاندارد ریجن اروپا 2116-EU ظرفیت 1 ترابایت ",
-          "inStock": true,
-          "url": "https://api.torob.com/v4/product-page/redirect/?source=torob_search&uid=&discover_method=search&_bt__experiment=ags10__a&search_id=01a2c9f53ae27673ab1e9cddb3d0a034&suid=01a2c9f53ae27673ab1e9cddb3d0a034&bvid=01a2c9f53fb67320bc6646a403326b58&session_id=oaedrmpvnvcycjejsoeoudkupgcwqsmn&device_id=&algorithm=agentic_search&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034&prk=bd1bc58a-669c-4de2-8381-e1a57cc02fe8&btn=buy&shop_rank=149&user_delivery_city=0&pdp_display=seller_card&view=&app_ver=&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034"
-        },
-        {
-          "storeName": "سافتپل",
-          "priceToman": 275500000,
-          "warranty": "کنسول بازی سونی مدل PlayStation 5 Slim Disc 2116 ریجن اروپ",
-          "inStock": true,
-          "url": "https://api.torob.com/v4/product-page/redirect/?source=torob_search&uid=&discover_method=search&_bt__experiment=ags10__a&search_id=01a2c9f53ae27673ab1e9cddb3d0a034&suid=01a2c9f53ae27673ab1e9cddb3d0a034&bvid=01a2c9f53fb67320bc6646a403326b58&session_id=oaedrmpvnvcycjejsoeoudkupgcwqsmn&device_id=&algorithm=agentic_search&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034&prk=f0097926-feac-4310-a054-ebabc261cb0d&btn=buy&shop_rank=150&user_delivery_city=0&pdp_display=seller_card&view=&app_ver=&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034"
-        },
-        {
-          "storeName": "جو استور",
-          "priceToman": 276000000,
-          "warranty": "کنسول بازی سونی مدل PlayStation 5 Slim ریجن اروپا سری 2016",
-          "inStock": true,
-          "url": "https://api.torob.com/v4/product-page/redirect/?source=torob_search&uid=&discover_method=search&_bt__experiment=ags10__a&search_id=01a2c9f53ae27673ab1e9cddb3d0a034&suid=01a2c9f53ae27673ab1e9cddb3d0a034&bvid=01a2c9f53fb67320bc6646a403326b58&session_id=oaedrmpvnvcycjejsoeoudkupgcwqsmn&device_id=&algorithm=agentic_search&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034&prk=8ac69a0b-86dc-4748-9f7e-b89f869f9710&btn=buy&shop_rank=151&user_delivery_city=0&pdp_display=seller_card&view=&app_ver=&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034"
-        },
-        {
-          "storeName": "مهراد گیم استور",
-          "priceToman": 277000000,
-          "warranty": "کنسول پلی استیشن 5 اسلیم - نسخه استاندارد (دیسک خور)",
-          "inStock": true,
-          "url": "https://api.torob.com/v4/product-page/redirect/?source=torob_search&uid=&discover_method=search&_bt__experiment=ags10__a&search_id=01a2c9f53ae27673ab1e9cddb3d0a034&suid=01a2c9f53ae27673ab1e9cddb3d0a034&bvid=01a2c9f53fb67320bc6646a403326b58&session_id=oaedrmpvnvcycjejsoeoudkupgcwqsmn&device_id=&algorithm=agentic_search&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034&prk=b785acf0-f433-4b71-8150-af9c32065da9&btn=buy&shop_rank=152&user_delivery_city=0&pdp_display=seller_card&view=&app_ver=&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034"
         },
         {
           "storeName": "اعتبار ما",
@@ -10757,109 +10218,11 @@ window.__VALHALLA_BAZAAR__ = {
           "url": "https://clickopal.ir/?s=%D9%BE%D9%84%DB%8C%20%D8%A7%D8%B3%D8%AA%DB%8C%D8%B4%D9%86%205"
         },
         {
-          "storeName": "جی تی زون",
-          "priceToman": 280000000,
-          "warranty": "پلی استیشن 5 اسلیم - دیسک خور CFI-2116 ا PlayStation 5 Sli",
-          "inStock": true,
-          "url": "https://api.torob.com/v4/product-page/redirect/?source=torob_search&uid=&discover_method=search&_bt__experiment=ags10__a&search_id=01a2c9f53ae27673ab1e9cddb3d0a034&suid=01a2c9f53ae27673ab1e9cddb3d0a034&bvid=01a2c9f53fb67320bc6646a403326b58&session_id=oaedrmpvnvcycjejsoeoudkupgcwqsmn&device_id=&algorithm=agentic_search&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034&prk=81431aa9-02ac-4f58-92cc-17048e5fdf38&btn=buy&shop_rank=155&user_delivery_city=0&pdp_display=seller_card&view=&app_ver=&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034"
-        },
-        {
-          "storeName": "ایجیتال",
-          "priceToman": 281000000,
-          "warranty": "کنسول بازی PlayStation 5 Slim استاندارد ریجن اروپا 2016",
-          "inStock": true,
-          "url": "https://api.torob.com/v4/product-page/redirect/?source=torob_search&uid=&discover_method=search&_bt__experiment=ags10__a&search_id=01a2c9f53ae27673ab1e9cddb3d0a034&suid=01a2c9f53ae27673ab1e9cddb3d0a034&bvid=01a2c9f53fb67320bc6646a403326b58&session_id=oaedrmpvnvcycjejsoeoudkupgcwqsmn&device_id=&algorithm=agentic_search&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034&prk=7ad0462e-392a-4aa2-be07-78eceda0d54c&btn=buy&shop_rank=&user_delivery_city=0&pdp_display=seller_card&view=&app_ver=&ad=01a2c9f5402a7150aa6d1c1e0dda9208&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034"
-        },
-        {
-          "storeName": "بلوسیستم",
-          "priceToman": 282000000,
-          "warranty": "کنسول بازی Ps5 اسلیم استاندارد ۲۱۱۶ اروپا پلمپ",
-          "inStock": true,
-          "url": "https://api.torob.com/v4/product-page/redirect/?source=torob_search&uid=&discover_method=search&_bt__experiment=ags10__a&search_id=01a2c9f53ae27673ab1e9cddb3d0a034&suid=01a2c9f53ae27673ab1e9cddb3d0a034&bvid=01a2c9f53fb67320bc6646a403326b58&session_id=oaedrmpvnvcycjejsoeoudkupgcwqsmn&device_id=&algorithm=agentic_search&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034&prk=ad2b5e09-3d8c-4aee-afa3-b64543ffe778&btn=buy&shop_rank=159&user_delivery_city=0&pdp_display=seller_card&view=&app_ver=&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034"
-        },
-        {
-          "storeName": "سیب سبز",
-          "priceToman": 283050000,
-          "warranty": "کنسول بازی سونی استاندارد PlayStation 5 Slim ظرفیت یک تراب",
-          "inStock": true,
-          "url": "https://api.torob.com/v4/product-page/redirect/?source=torob_search&uid=&discover_method=search&_bt__experiment=ags10__a&search_id=01a2c9f53ae27673ab1e9cddb3d0a034&suid=01a2c9f53ae27673ab1e9cddb3d0a034&bvid=01a2c9f53fb67320bc6646a403326b58&session_id=oaedrmpvnvcycjejsoeoudkupgcwqsmn&device_id=&algorithm=agentic_search&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034&prk=6876139f-1289-459b-963a-84254289885d&btn=buy&shop_rank=160&user_delivery_city=0&pdp_display=seller_card&view=&app_ver=&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034"
-        },
-        {
           "storeName": "آیتکو شاپ",
           "priceToman": 285000000,
           "warranty": "خرید پلی استیشن 5 اسلیم - دیسک خور CFI-2116",
           "inStock": true,
           "url": "https://itecho.ir/?s=%D9%BE%D9%84%DB%8C%20%D8%A7%D8%B3%D8%AA%DB%8C%D8%B4%D9%86%205"
-        },
-        {
-          "storeName": "دکان پلاس بازار",
-          "priceToman": 285449000,
-          "warranty": "کنسول بازی سونی مدل PlayStation 5 Slim ظرفیت 1 ترابایت ریج",
-          "inStock": true,
-          "url": "https://api.torob.com/v4/product-page/redirect/?source=torob_search&uid=&discover_method=search&_bt__experiment=ags10__a&search_id=01a2c9f53ae27673ab1e9cddb3d0a034&suid=01a2c9f53ae27673ab1e9cddb3d0a034&bvid=01a2c9f53fb67320bc6646a403326b58&session_id=oaedrmpvnvcycjejsoeoudkupgcwqsmn&device_id=&algorithm=agentic_search&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034&prk=5422e4be-c86c-419a-ae3a-09b8250a708d&btn=buy&shop_rank=163&user_delivery_city=0&pdp_display=seller_card&view=&app_ver=&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034"
-        },
-        {
-          "storeName": "پی اس مالی",
-          "priceToman": 285700000,
-          "warranty": "کنسول بازی پلی استیشن 5 اسلیم دیسک خور 1 ترابایت سری CFI-2",
-          "inStock": true,
-          "url": "https://api.torob.com/v4/product-page/redirect/?source=torob_search&uid=&discover_method=search&_bt__experiment=ags10__a&search_id=01a2c9f53ae27673ab1e9cddb3d0a034&suid=01a2c9f53ae27673ab1e9cddb3d0a034&bvid=01a2c9f53fb67320bc6646a403326b58&session_id=oaedrmpvnvcycjejsoeoudkupgcwqsmn&device_id=&algorithm=agentic_search&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034&prk=b45fb3a9-09d6-4969-8bc6-4131a3a7a3a4&btn=buy&shop_rank=164&user_delivery_city=0&pdp_display=seller_card&view=&app_ver=&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034"
-        },
-        {
-          "storeName": "پیکونل استور",
-          "priceToman": 287000000,
-          "warranty": "کنسول بازی پلی استیشن ۵ اسلیم استاندارد حافظه ۱ ترابایت PS",
-          "inStock": true,
-          "url": "https://api.torob.com/v4/product-page/redirect/?source=torob_search&uid=&discover_method=search&_bt__experiment=ags10__a&search_id=01a2c9f53ae27673ab1e9cddb3d0a034&suid=01a2c9f53ae27673ab1e9cddb3d0a034&bvid=01a2c9f53fb67320bc6646a403326b58&session_id=oaedrmpvnvcycjejsoeoudkupgcwqsmn&device_id=&algorithm=agentic_search&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034&prk=f0dc4483-2c06-494c-8a16-ba0107591c29&btn=buy&shop_rank=165&user_delivery_city=0&pdp_display=seller_card&view=&app_ver=&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034"
-        },
-        {
-          "storeName": "سامسونگ تل",
-          "priceToman": 289000000,
-          "warranty": "پلی استیشن 5 اسلیم دیسک خور CFI-2116 اروپا ظرفیت یک ترابای",
-          "inStock": true,
-          "url": "https://api.torob.com/v4/product-page/redirect/?source=torob_search&uid=&discover_method=search&_bt__experiment=ags10__a&search_id=01a2c9f53ae27673ab1e9cddb3d0a034&suid=01a2c9f53ae27673ab1e9cddb3d0a034&bvid=01a2c9f53fb67320bc6646a403326b58&session_id=oaedrmpvnvcycjejsoeoudkupgcwqsmn&device_id=&algorithm=agentic_search&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034&prk=1e14be3b-2769-45b6-aa52-6c65d21044b5&btn=buy&shop_rank=166&user_delivery_city=0&pdp_display=seller_card&view=&app_ver=&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034"
-        },
-        {
-          "storeName": "موبو بی سیم",
-          "priceToman": 289299000,
-          "warranty": "کنسول بازی سونی Slim مدل Playstation 5 Standard Disk کد (ا",
-          "inStock": true,
-          "url": "https://api.torob.com/v4/product-page/redirect/?source=torob_search&uid=&discover_method=search&_bt__experiment=ags10__a&search_id=01a2c9f53ae27673ab1e9cddb3d0a034&suid=01a2c9f53ae27673ab1e9cddb3d0a034&bvid=01a2c9f53fb67320bc6646a403326b58&session_id=oaedrmpvnvcycjejsoeoudkupgcwqsmn&device_id=&algorithm=agentic_search&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034&prk=2fab085c-4b33-45af-afbc-c35f0a3d9482&btn=buy&shop_rank=167&user_delivery_city=0&pdp_display=seller_card&view=&app_ver=&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034"
-        },
-        {
-          "storeName": "اداری لند",
-          "priceToman": 290000000,
-          "warranty": "پلی استیشن ps5 اسلیم درایو اروپا 2116 ا PS5 SLIM DRIVE 825",
-          "inStock": true,
-          "url": "https://api.torob.com/v4/product-page/redirect/?source=torob_search&uid=&discover_method=search&_bt__experiment=ags10__a&search_id=01a2c9f53ae27673ab1e9cddb3d0a034&suid=01a2c9f53ae27673ab1e9cddb3d0a034&bvid=01a2c9f53fb67320bc6646a403326b58&session_id=oaedrmpvnvcycjejsoeoudkupgcwqsmn&device_id=&algorithm=agentic_search&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034&prk=8d496465-8cd4-49be-9af8-d797300acbfa&btn=buy&shop_rank=168&user_delivery_city=0&pdp_display=seller_card&view=&app_ver=&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034"
-        },
-        {
-          "storeName": "موبوسلمان",
-          "priceToman": 291000000,
-          "warranty": "کنسول بازی سونی Ps5 Slim استاندارد PlayStation ۵ Slim Driv",
-          "inStock": true,
-          "url": "https://api.torob.com/v4/product-page/redirect/?source=torob_search&uid=&discover_method=search&_bt__experiment=ags10__a&search_id=01a2c9f53ae27673ab1e9cddb3d0a034&suid=01a2c9f53ae27673ab1e9cddb3d0a034&bvid=01a2c9f53fb67320bc6646a403326b58&session_id=oaedrmpvnvcycjejsoeoudkupgcwqsmn&device_id=&algorithm=agentic_search&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034&prk=401794c8-2771-4a68-bc05-6ed823c09b13&btn=buy&shop_rank=169&user_delivery_city=0&pdp_display=seller_card&view=&app_ver=&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034"
-        },
-        {
-          "storeName": "جین کو شاپینگ",
-          "priceToman": 293700000,
-          "warranty": "PlayStation 5 Slim Standard ظرفیت 1 ترابایت ریجن CFI-2116 ",
-          "inStock": true,
-          "url": "https://api.torob.com/v4/product-page/redirect/?source=torob_search&uid=&discover_method=search&_bt__experiment=ags10__a&search_id=01a2c9f53ae27673ab1e9cddb3d0a034&suid=01a2c9f53ae27673ab1e9cddb3d0a034&bvid=01a2c9f53fb67320bc6646a403326b58&session_id=oaedrmpvnvcycjejsoeoudkupgcwqsmn&device_id=&algorithm=agentic_search&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034&prk=72a67284-c5cd-4861-ab97-7eed98f6b21e&btn=buy&shop_rank=170&user_delivery_city=0&pdp_display=seller_card&view=&app_ver=&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034"
-        },
-        {
-          "storeName": "صدا استور",
-          "priceToman": 294876000,
-          "warranty": "کنسول بازی سونی پلی استیشن 5 اسلیم (PS5 Slim Standard Edit",
-          "inStock": true,
-          "url": "https://api.torob.com/v4/product-page/redirect/?source=torob_search&uid=&discover_method=search&_bt__experiment=ags10__a&search_id=01a2c9f53ae27673ab1e9cddb3d0a034&suid=01a2c9f53ae27673ab1e9cddb3d0a034&bvid=01a2c9f53fb67320bc6646a403326b58&session_id=oaedrmpvnvcycjejsoeoudkupgcwqsmn&device_id=&algorithm=agentic_search&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034&prk=09cf04f2-cf85-4e41-8076-38dc4ee6dc6e&btn=buy&shop_rank=171&user_delivery_city=0&pdp_display=seller_card&view=&app_ver=&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034"
-        },
-        {
-          "storeName": "زودجانبی",
-          "priceToman": 295000000,
-          "warranty": "کنسول بازی سونی مدل PlayStation 5 Slim ظرفیت 1 ترابایت ریج",
-          "inStock": true,
-          "url": "https://api.torob.com/v4/product-page/redirect/?source=torob_search&uid=&discover_method=search&_bt__experiment=ags10__a&search_id=01a2c9f53ae27673ab1e9cddb3d0a034&suid=01a2c9f53ae27673ab1e9cddb3d0a034&bvid=01a2c9f53fb67320bc6646a403326b58&session_id=oaedrmpvnvcycjejsoeoudkupgcwqsmn&device_id=&algorithm=agentic_search&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034&prk=1588cbfe-2780-44c8-adc4-48001b034d44&btn=buy&shop_rank=172&user_delivery_city=0&pdp_display=seller_card&view=&app_ver=&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034"
         },
         {
           "storeName": "پخش کالای مرکزی",
@@ -10874,27 +10237,6 @@ window.__VALHALLA_BAZAAR__ = {
           "warranty": "کنسول بازی سونی مدل PlayStation 5 Slim ظرفیت یک ترابایت ری",
           "inStock": true,
           "url": "https://amirstore.co/?s=%D9%BE%D9%84%DB%8C%20%D8%A7%D8%B3%D8%AA%DB%8C%D8%B4%D9%86%205"
-        },
-        {
-          "storeName": "گیمیها",
-          "priceToman": 309160000,
-          "warranty": "کنسول بازی سونی مدل پلی استیشن 5 اسلیم درایو 2116 اروپا PS",
-          "inStock": true,
-          "url": "https://api.torob.com/v4/product-page/redirect/?source=torob_search&uid=&discover_method=search&_bt__experiment=ags10__a&search_id=01a2c9f53ae27673ab1e9cddb3d0a034&suid=01a2c9f53ae27673ab1e9cddb3d0a034&bvid=01a2c9f53fb67320bc6646a403326b58&session_id=oaedrmpvnvcycjejsoeoudkupgcwqsmn&device_id=&algorithm=agentic_search&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034&prk=4e8e6d2e-121f-4d1d-92a6-4f812e1ee803&btn=buy&shop_rank=176&user_delivery_city=0&pdp_display=seller_card&view=&app_ver=&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034"
-        },
-        {
-          "storeName": "رایا پوینت",
-          "priceToman": 318000000,
-          "warranty": "کنسول بازی سونی مدل PlayStation 5 Slim ظرفیت 1 ترابایت ریج",
-          "inStock": true,
-          "url": "https://api.torob.com/v4/product-page/redirect/?source=torob_search&uid=&discover_method=search&_bt__experiment=ags10__a&search_id=01a2c9f53ae27673ab1e9cddb3d0a034&suid=01a2c9f53ae27673ab1e9cddb3d0a034&bvid=01a2c9f53fb67320bc6646a403326b58&session_id=oaedrmpvnvcycjejsoeoudkupgcwqsmn&device_id=&algorithm=agentic_search&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034&prk=c5be0d48-f2ef-4416-8c71-705f316a71e9&btn=buy&shop_rank=177&user_delivery_city=0&pdp_display=seller_card&view=&app_ver=&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034"
-        },
-        {
-          "storeName": "حاجي گيم",
-          "priceToman": 345000000,
-          "warranty": "پلی استیشن 5 اسلیم - دیسک خور CFI-2116",
-          "inStock": true,
-          "url": "https://api.torob.com/v4/product-page/redirect/?source=torob_search&uid=&discover_method=search&_bt__experiment=ags10__a&search_id=01a2c9f53ae27673ab1e9cddb3d0a034&suid=01a2c9f53ae27673ab1e9cddb3d0a034&bvid=01a2c9f53fb67320bc6646a403326b58&session_id=oaedrmpvnvcycjejsoeoudkupgcwqsmn&device_id=&algorithm=agentic_search&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034&prk=65e34144-d3ac-4d0e-a310-af5657b43e8a&btn=buy&shop_rank=178&user_delivery_city=0&pdp_display=seller_card&view=&app_ver=&init_suid=01a2c9f53ae27673ab1e9cddb3d0a034"
         },
         {
           "storeName": "استاویتا",
@@ -11855,7 +11197,7 @@ window.__VALHALLA_BAZAAR__ = {
           "کلیه بازی‌های PS5 و PS4"
         ]
       ],
-      "syncedUsdRate": 302300,
+      "syncedUsdRate": 303628,
       "minPriceToman": 355000000,
       "maxPriceToman": 557508100,
       "usdPrice": 699,
@@ -13554,7 +12896,7 @@ window.__VALHALLA_BAZAAR__ = {
           "SteamOS (پشتیبانی کامل ویندوز/پروتون)"
         ]
       ],
-      "syncedUsdRate": 302300,
+      "syncedUsdRate": 303628,
       "minPriceToman": 265000000,
       "maxPriceToman": 325130000,
       "usdPrice": 549,
@@ -14546,7 +13888,7 @@ window.__VALHALLA_BAZAAR__ = {
           "4K 60fps روی تلویزیون"
         ]
       ],
-      "syncedUsdRate": 302300,
+      "syncedUsdRate": 303628,
       "minPriceToman": 149000000,
       "maxPriceToman": 180000000,
       "usdPrice": 449,
@@ -15559,7 +14901,7 @@ window.__VALHALLA_BAZAAR__ = {
           "میکروفون داخلی + جک 3.5mm"
         ]
       ],
-      "syncedUsdRate": 302300,
+      "syncedUsdRate": 303628,
       "minPriceToman": 14379000,
       "maxPriceToman": 52205400,
       "usdPrice": 74,
@@ -16999,7 +16341,7 @@ window.__VALHALLA_BAZAAR__ = {
           "G-SYNC Compatible · FreeSync Premium"
         ]
       ],
-      "syncedUsdRate": 302300,
+      "syncedUsdRate": 303628,
       "minPriceToman": 156995000,
       "maxPriceToman": 455707186,
       "usdPrice": 749,
@@ -18068,7 +17410,7 @@ window.__VALHALLA_BAZAAR__ = {
           "تا ۹۵ ساعت شارژدهی · USB-C"
         ]
       ],
-      "syncedUsdRate": 302300,
+      "syncedUsdRate": 303628,
       "minPriceToman": 41000000,
       "maxPriceToman": 51800000,
       "usdPrice": 159,
@@ -19130,7 +18472,7 @@ window.__VALHALLA_BAZAAR__ = {
           "استراحتگاه مچ چرمی مغناطیسی · بدنه آلومینیومی 5052"
         ]
       ],
-      "syncedUsdRate": 302300,
+      "syncedUsdRate": 303628,
       "minPriceToman": 38000000,
       "maxPriceToman": 94400000,
       "usdPrice": 169,
@@ -20150,7 +19492,7 @@ window.__VALHALLA_BAZAAR__ = {
           "ZAA / CHA دو سیم‌کارت · تیتانیوم"
         ]
       ],
-      "syncedUsdRate": 302300,
+      "syncedUsdRate": 303628,
       "minPriceToman": 310000000,
       "maxPriceToman": 538964200,
       "usdPrice": 1199,
@@ -21170,7 +20512,7 @@ window.__VALHALLA_BAZAAR__ = {
           "Galaxy AI · ۷ سال آپدیت اندروید"
         ]
       ],
-      "syncedUsdRate": 302300,
+      "syncedUsdRate": 303628,
       "minPriceToman": 231479500,
       "maxPriceToman": 414089000,
       "usdPrice": 1149,
@@ -22204,7 +21546,7 @@ window.__VALHALLA_BAZAAR__ = {
           "650W ATX 3.1"
         ]
       ],
-      "syncedUsdRate": 302300,
+      "syncedUsdRate": 303628,
       "minPriceToman": 168500000,
       "maxPriceToman": 505000000,
       "usdPrice": 599,
@@ -23266,7 +22608,7 @@ window.__VALHALLA_BAZAAR__ = {
           "AM5 · DDR5 + PCIe 5.0"
         ]
       ],
-      "syncedUsdRate": 302300,
+      "syncedUsdRate": 303628,
       "minPriceToman": 123300000,
       "maxPriceToman": 141800000,
       "usdPrice": 649,
@@ -24300,7 +23642,7 @@ window.__VALHALLA_BAZAAR__ = {
           "۲۵۰ گرم فوق‌راحت"
         ]
       ],
-      "syncedUsdRate": 302300,
+      "syncedUsdRate": 303628,
       "minPriceToman": 64999000,
       "maxPriceToman": 90907590,
       "usdPrice": 299,
@@ -25334,7 +24676,7 @@ window.__VALHALLA_BAZAAR__ = {
           "تا ۶ ساعت گوش دادن + ۳۰ ساعت با کیس"
         ]
       ],
-      "syncedUsdRate": 302300,
+      "syncedUsdRate": 303628,
       "minPriceToman": 55000000,
       "maxPriceToman": 55000000,
       "usdPrice": 249,
@@ -26305,7 +25647,7 @@ window.__VALHALLA_BAZAAR__ = {
           "80Wh · دو پورت USB4 / Type-C"
         ]
       ],
-      "syncedUsdRate": 302300,
+      "syncedUsdRate": 303628,
       "minPriceToman": 256220000,
       "maxPriceToman": 421863702,
       "usdPrice": 799,
@@ -27297,7 +26639,7 @@ window.__VALHALLA_BAZAAR__ = {
           "Touch Plus بدون حلقه + ردیابی دست"
         ]
       ],
-      "syncedUsdRate": 302300,
+      "syncedUsdRate": 303628,
       "minPriceToman": 171300000,
       "maxPriceToman": 241255300,
       "usdPrice": 499,
@@ -28324,7 +27666,7 @@ window.__VALHALLA_BAZAAR__ = {
           "550W 80+ Bronze"
         ]
       ],
-      "syncedUsdRate": 302300,
+      "syncedUsdRate": 303628,
       "minPriceToman": 94000000,
       "maxPriceToman": 198900000,
       "usdPrice": 299,
@@ -28334,7 +27676,7 @@ window.__VALHALLA_BAZAAR__ = {
       "torobUrl": "https://torob.com/search/?query=%DA%A9%D8%A7%D8%B1%D8%AA%20%DA%AF%D8%B1%D8%A7%D9%81%DB%8C%DA%A9%20RTX%203060",
       "torobMinPriceToman": 94000000,
       "torobMaxPriceToman": 198900000,
-      "torobSellerCount": 10,
+      "torobSellerCount": 9,
       "stores": [
         {
           "storeName": "زمان آی تی",
@@ -28349,13 +27691,6 @@ window.__VALHALLA_BAZAAR__ = {
           "warranty": "کارت گرافیک زوتک مدل GAMING GeForce RTX 3060 8GB Twin  · ارسال مستقیم از شیراز",
           "inStock": true,
           "url": "https://basalam.com/mitostar/product/73871531"
-        },
-        {
-          "storeName": "سنتر کامپیوتر",
-          "priceToman": 130000000,
-          "warranty": "کارت گرافیک ایسوس مدل Dual GeForce RTX 3060 V2 OC با ظرفیت · تهران · قطعات کامپیوتر",
-          "inStock": true,
-          "url": "https://www.centercomputer.ir/product/%da%a9%d8%a7%d8%b1%d8%aa-%da%af%d8%b1%d8%a7%d9%81%db%8c%da%a9-%d8%a7%db%8c%d8%b3%d9%88%d8%b3-%d9%85%d8%af%d9%84-dual-geforce-rtx-3060-v2-oc-edition/"
         },
         {
           "storeName": "سامان پیسی",
@@ -29358,7 +28693,7 @@ window.__VALHALLA_BAZAAR__ = {
           "650W - 750W ATX 3.0"
         ]
       ],
-      "syncedUsdRate": 302300,
+      "syncedUsdRate": 303628,
       "minPriceToman": 230000000,
       "maxPriceToman": 356500000,
       "usdPrice": 599,
@@ -30336,7 +29671,7 @@ window.__VALHALLA_BAZAAR__ = {
           "Intel UHD Graphics 770"
         ]
       ],
-      "syncedUsdRate": 302300,
+      "syncedUsdRate": 303628,
       "minPriceToman": 108000000,
       "maxPriceToman": 135000000,
       "usdPrice": 349,
@@ -31356,7 +30691,7 @@ window.__VALHALLA_BAZAAR__ = {
           "هیت‌سینک آلومینیومی Vengeance / RGB"
         ]
       ],
-      "syncedUsdRate": 302300,
+      "syncedUsdRate": 303628,
       "minPriceToman": 132000000,
       "maxPriceToman": 174000000,
       "usdPrice": 149,
@@ -32369,16 +31704,16 @@ window.__VALHALLA_BAZAAR__ = {
           "128GB · USB-C + MagSafe"
         ]
       ],
-      "syncedUsdRate": 302300,
+      "syncedUsdRate": 303628,
       "minPriceToman": 216999000,
-      "maxPriceToman": 379125700,
+      "maxPriceToman": 382290500,
       "usdPrice": 799,
       "aedPrice": 3199,
       "bestBuyUrl": "https://mrapplew.ir/product/%da%af%d9%88%d8%b4%db%8c-%d9%85%d9%88%d8%a8%d8%a7%db%8c%d9%84-%d8%a7%d9%be%d9%84-%d9%85%d8%af%d9%84-iphone-16-ch-%d8%af%d9%88-%d8%b3%db%8c%d9%85-%da%a9%d8%a7%d8%b1%d8%aa-%d8%b8%d8%b1%d9%81%db%8c%d8%aa/",
       "bestStoreName": "مستر اپل دات آی آر",
       "torobUrl": "https://torob.com/search/?query=%D8%A2%DB%8C%D9%81%D9%88%D9%86%2016%20128%20CH",
       "torobMinPriceToman": 216999000,
-      "torobMaxPriceToman": 379125700,
+      "torobMaxPriceToman": 382290500,
       "torobSellerCount": 4,
       "stores": [
         {
@@ -32404,7 +31739,7 @@ window.__VALHALLA_BAZAAR__ = {
         },
         {
           "storeName": "زون تل شاپ",
-          "priceToman": 379125700,
+          "priceToman": 382290500,
           "warranty": "گوشی موبایل مدل Iphone 16 Normal 128G CH/A-ریجستری شرکتی · موبایل و گجت زون‌تل",
           "inStock": true,
           "url": "https://www.zonetel.co/product/%da%af%d9%88%d8%b4%db%8c-%d9%85%d9%88%d8%a8%d8%a7%db%8c%d9%84-%d9%85%d8%af%d9%84-iphone-16-normal-128g-ch-a-active-%d8%b1%db%8c%d8%ac%d8%b3%d8%aa%d8%b1%db%8c-%d8%b4%d8%b1%da%a9%d8%aa%db%8c/"
@@ -33361,7 +32696,7 @@ window.__VALHALLA_BAZAAR__ = {
           "256GB / 8GB RAM · 4700mAh"
         ]
       ],
-      "syncedUsdRate": 302300,
+      "syncedUsdRate": 303628,
       "minPriceToman": 177997000,
       "maxPriceToman": 260000000,
       "usdPrice": 649,
@@ -34353,7 +33688,7 @@ window.__VALHALLA_BAZAAR__ = {
           "5000mAh · 120W HyperCharge + 50W Wireless"
         ]
       ],
-      "syncedUsdRate": 302300,
+      "syncedUsdRate": 303628,
       "minPriceToman": 273741500,
       "maxPriceToman": 273741500,
       "usdPrice": 699,
@@ -35324,7 +34659,7 @@ window.__VALHALLA_BAZAAR__ = {
           "15.6\" FHD IPS 144Hz G-SYNC"
         ]
       ],
-      "syncedUsdRate": 302300,
+      "syncedUsdRate": 303628,
       "minPriceToman": 408000000,
       "maxPriceToman": 408000000,
       "usdPrice": 1099,
@@ -36295,25 +35630,18 @@ window.__VALHALLA_BAZAAR__ = {
           "کنسول + یک دسته DualSense"
         ]
       ],
-      "syncedUsdRate": 302300,
-      "minPriceToman": 180000000,
+      "syncedUsdRate": 303628,
+      "minPriceToman": 217300000,
       "maxPriceToman": 349170000,
       "usdPrice": 449,
       "aedPrice": 1649,
-      "bestBuyUrl": "https://console.pixo6.com/product/ps5-slim-digital-825/",
-      "bestStoreName": "پیکسو شیش کنسول",
+      "bestBuyUrl": "https://call2tech.com/product/%d9%be%d9%84%db%8c-%d8%a7%d8%b3%d8%aa%db%8c%d8%b4%d9%86-5-%d8%a7%d8%b3%d9%84%db%8c%d9%85-%d8%af%db%8c%d8%ac%db%8c%d8%aa%d8%a7%d9%84-1tb-%d8%b1%db%8c%d8%ac%d9%86-%d8%a7%d9%85%d8%b1%db%8c%da%a9%d8%a7/",
+      "bestStoreName": "کال تو تک",
       "torobUrl": "https://torob.com/search/?query=%D9%BE%D9%84%DB%8C%20%D8%A7%D8%B3%D8%AA%DB%8C%D8%B4%D9%86%205%20%D8%A7%D8%B3%D9%84%DB%8C%D9%85%20%D8%AF%DB%8C%D8%AC%DB%8C%D8%AA%D8%A7%D9%84",
-      "torobMinPriceToman": 180000000,
+      "torobMinPriceToman": 217300000,
       "torobMaxPriceToman": 349170000,
-      "torobSellerCount": 8,
+      "torobSellerCount": 7,
       "stores": [
-        {
-          "storeName": "پیکسو شیش کنسول",
-          "priceToman": 180000000,
-          "warranty": "پلی استیشن 5 اسلیم دیجیتال 825 گیگ (ps5-slim) پلمپ اصلی (1 · تخصصی کنسول و گیمینگ",
-          "inStock": true,
-          "url": "https://console.pixo6.com/product/ps5-slim-digital-825/"
-        },
         {
           "storeName": "کال تو تک",
           "priceToman": 217300000,
@@ -37282,7 +36610,7 @@ window.__VALHALLA_BAZAAR__ = {
         },
         {
           "date": "2026-12-31",
-          "toman": 180000000,
+          "toman": 217300000,
           "usd": 449
         }
       ]
@@ -37315,7 +36643,7 @@ window.__VALHALLA_BAZAAR__ = {
           "LAN سیمی + HDMI"
         ]
       ],
-      "syncedUsdRate": 302300,
+      "syncedUsdRate": 303628,
       "minPriceToman": 73094000,
       "maxPriceToman": 124936000,
       "usdPrice": 349,
@@ -38335,7 +37663,7 @@ window.__VALHALLA_BAZAAR__ = {
           "تا ۷۰ روز با شارژ USB-C"
         ]
       ],
-      "syncedUsdRate": 302300,
+      "syncedUsdRate": 303628,
       "minPriceToman": 25200000,
       "maxPriceToman": 41000000,
       "usdPrice": 119,
@@ -39348,7 +38676,7 @@ window.__VALHALLA_BAZAAR__ = {
           "MIL-STD-810H · رم DDR5 + NVMe"
         ]
       ],
-      "syncedUsdRate": 302300,
+      "syncedUsdRate": 303628,
       "minPriceToman": 264000000,
       "maxPriceToman": 420000000,
       "usdPrice": 1149,
@@ -40375,7 +39703,7 @@ window.__VALHALLA_BAZAAR__ = {
           "1000W+ ATX 3.1 PCIe 5.1"
         ]
       ],
-      "syncedUsdRate": 302300,
+      "syncedUsdRate": 303628,
       "minPriceToman": 2700000000,
       "maxPriceToman": 3425000000,
       "usdPrice": 1999,
@@ -41395,7 +40723,7 @@ window.__VALHALLA_BAZAAR__ = {
           "آکبند پلمپ نات‌اکتیو"
         ]
       ],
-      "syncedUsdRate": 302300,
+      "syncedUsdRate": 303628,
       "minPriceToman": 390150000,
       "maxPriceToman": 505620142,
       "usdPrice": 1299,
@@ -42408,16 +41736,16 @@ window.__VALHALLA_BAZAAR__ = {
           "Wi-Fi 7 · USB-C · MagSafe"
         ]
       ],
-      "syncedUsdRate": 302300,
+      "syncedUsdRate": 303628,
       "minPriceToman": 340000000,
-      "maxPriceToman": 776305000,
+      "maxPriceToman": 791861000,
       "usdPrice": 1199,
       "aedPrice": 4699,
       "bestBuyUrl": "https://sibkala.com/product/17pro-max-256-zaa-not/",
       "bestStoreName": "سیب کالا دیجیتال",
       "torobUrl": "https://torob.com/search/?query=%D8%A2%DB%8C%D9%81%D9%88%D9%86%2017%20%D9%BE%D8%B1%D9%88%20%D9%85%DA%A9%D8%B3",
       "torobMinPriceToman": 340000000,
-      "torobMaxPriceToman": 776305000,
+      "torobMaxPriceToman": 791861000,
       "torobSellerCount": 7,
       "stores": [
         {
@@ -42464,7 +41792,7 @@ window.__VALHALLA_BAZAAR__ = {
         },
         {
           "storeName": "الوهمراه",
-          "priceToman": 776305000,
+          "priceToman": 791861000,
           "warranty": "گوشی موبایل آیفون 17 پرو مکس با ظرفیت 256 گیگابایت (پا · ارسال مستقیم از مشهد",
           "inStock": true,
           "url": "https://basalam.com/aloohamrah/product/73164504"
@@ -43421,7 +42749,7 @@ window.__VALHALLA_BAZAAR__ = {
           "550W 80+ Bronze"
         ]
       ],
-      "syncedUsdRate": 302300,
+      "syncedUsdRate": 303628,
       "minPriceToman": 164990000,
       "maxPriceToman": 232900000,
       "usdPrice": 299,
