@@ -3,7 +3,7 @@
   "titleFa": "تازه‌های تکنولوژی",
   "titleEn": "Valhalla Tech News",
   "subtitleFa": "پوشش زنده و گلچین‌شدهٔ اخبار هوش مصنوعی، سخت‌افزار، موبایل و امنیت سایبری از معتبرترین رسانه‌های ایرانی و جهانی",
-  "updatedAt": "2027-01-01T16:32:52.102101+00:00",
+  "updatedAt": "2027-01-01T22:37:08.738945+00:00",
   "maxAgeDays": 10,
   "categories": [
     {
@@ -28,11 +28,11 @@
     }
   ],
   "stats": {
-    "totalFetched": 456,
-    "duplicatesRemoved": 32,
+    "totalFetched": 405,
+    "duplicatesRemoved": 28,
     "published": 75,
-    "archiveTotal": 1242,
-    "sourcesOk": 20,
+    "archiveTotal": 1281,
+    "sourcesOk": 18,
     "sourcesTotal": 21
   },
   "sourceReports": [
@@ -42,10 +42,10 @@
       "homepage": "https://www.zoomit.ir/",
       "status": "ok",
       "feedUsed": "https://www.zoomit.ir/feed/",
-      "count": 31,
-      "latencyMs": 750,
+      "count": 30,
+      "latencyMs": 1095,
       "noteFa": "مرجع فارسی اخبار فناوری، موبایل، سخت‌افزار و هوش مصنوعی",
-      "publishedCount": 9
+      "publishedCount": 11
     },
     {
       "id": "digiato",
@@ -54,20 +54,21 @@
       "status": "ok",
       "feedUsed": "https://digiato.com/feed",
       "count": 10,
-      "latencyMs": 3760,
+      "latencyMs": 1134,
       "noteFa": "رسانهٔ فارسی علم، فناوری، هوش مصنوعی و اکوسیستم دیجیتال",
-      "publishedCount": 8
+      "publishedCount": 7
     },
     {
       "id": "sakhtafzarmag",
       "name": "سخت‌افزار مگ",
       "homepage": "https://www.sakhtafzarmag.com/",
-      "status": "ok",
+      "status": "error",
       "feedUsed": "https://www.sakhtafzarmag.com/feed/",
-      "count": 15,
-      "latencyMs": 2110,
+      "count": 0,
+      "latencyMs": 1671,
+      "error": "HTTP Error 502: Bad Gateway | curl: Command '['curl', '-fsSL', '--compressed', '--connect-timeout', '5', '--max-time', '16', '-A', 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) ",
       "noteFa": "رسانهٔ تخصصی فارسی سخت‌افزار، پردازنده، کارت گرافیک و PC",
-      "publishedCount": 5
+      "publishedCount": 3
     },
     {
       "id": "gadgetnews",
@@ -76,7 +77,7 @@
       "status": "ok",
       "feedUsed": "https://gadgetnews.net/category/technology/feed/",
       "count": 3,
-      "latencyMs": 3157,
+      "latencyMs": 3367,
       "noteFa": "پوشش فارسی اخبار گجت‌ها، موبایل و فناوری‌های روز",
       "publishedCount": 1
     },
@@ -87,9 +88,9 @@
       "status": "ok",
       "feedUsed": "https://peivast.com/feed/",
       "count": 10,
-      "latencyMs": 3733,
+      "latencyMs": 3424,
       "noteFa": "رسانهٔ تحلیلی حوزهٔ فناوری اطلاعات، اینترنت و امنیت شبکه",
-      "publishedCount": 1
+      "publishedCount": 0
     },
     {
       "id": "the-verge",
@@ -98,9 +99,9 @@
       "status": "ok",
       "feedUsed": "https://www.theverge.com/rss/index.xml",
       "count": 10,
-      "latencyMs": 132,
+      "latencyMs": 177,
       "noteFa": "اخبار فناوری، گجت، هوش مصنوعی و محصولات جدید",
-      "publishedCount": 1
+      "publishedCount": 4
     },
     {
       "id": "techcrunch",
@@ -109,9 +110,9 @@
       "status": "ok",
       "feedUsed": "https://techcrunch.com/feed/",
       "count": 20,
-      "latencyMs": 82,
+      "latencyMs": 122,
       "noteFa": "استارتاپ‌ها، هوش مصنوعی و شرکت‌های فناوری",
-      "publishedCount": 1
+      "publishedCount": 2
     },
     {
       "id": "videocardz",
@@ -120,9 +121,9 @@
       "status": "ok",
       "feedUsed": "https://videocardz.com/rss-feed",
       "count": 30,
-      "latencyMs": 698,
+      "latencyMs": 719,
       "noteFa": "اخبار تخصصی کارت گرافیک انویدیا، AMD، اینتل و قطعات PC",
-      "publishedCount": 4
+      "publishedCount": 6
     },
     {
       "id": "wccftech",
@@ -131,9 +132,9 @@
       "status": "ok",
       "feedUsed": "https://wccftech.com/feed/",
       "count": 20,
-      "latencyMs": 141,
+      "latencyMs": 238,
       "noteFa": "تحلیل و اخبار سریع سخت‌افزار، نیمه‌هادی‌ها و پردازنده‌ها",
-      "publishedCount": 4
+      "publishedCount": 9
     },
     {
       "id": "toms-hardware",
@@ -142,9 +143,9 @@
       "status": "ok",
       "feedUsed": "https://www.tomshardware.com/feeds/all",
       "count": 35,
-      "latencyMs": 322,
+      "latencyMs": 360,
       "noteFa": "سخت‌افزار، پردازنده، کارت گرافیک و قطعات PC",
-      "publishedCount": 4
+      "publishedCount": 8
     },
     {
       "id": "ars-technica",
@@ -153,9 +154,9 @@
       "status": "ok",
       "feedUsed": "https://feeds.arstechnica.com/arstechnica/index",
       "count": 20,
-      "latencyMs": 177,
+      "latencyMs": 133,
       "noteFa": "تحلیل تخصصی سخت‌افزار و نرم‌افزار",
-      "publishedCount": 4
+      "publishedCount": 5
     },
     {
       "id": "9to5mac",
@@ -164,9 +165,9 @@
       "status": "ok",
       "feedUsed": "https://9to5mac.com/feed/",
       "count": 35,
-      "latencyMs": 160,
+      "latencyMs": 149,
       "noteFa": "اخبار فوری محصولات اپل، آیفون، مک‌بوک و iOS",
-      "publishedCount": 2
+      "publishedCount": 3
     },
     {
       "id": "9to5google",
@@ -175,7 +176,7 @@
       "status": "ok",
       "feedUsed": "https://9to5google.com/feed/",
       "count": 35,
-      "latencyMs": 124,
+      "latencyMs": 126,
       "noteFa": "اخبار گوگل، اندروید، پیکسل و هوش مصنوعی جمینای",
       "publishedCount": 1
     },
@@ -197,7 +198,7 @@
       "status": "ok",
       "feedUsed": "https://www.bleepingcomputer.com/feed/",
       "count": 15,
-      "latencyMs": 83,
+      "latencyMs": 148,
       "noteFa": "مرجع امنیت سایبری، باج‌افزارها و آپدیت‌های امنیتی",
       "publishedCount": 1
     },
@@ -208,9 +209,9 @@
       "status": "ok",
       "feedUsed": "https://www.wired.com/feed/rss",
       "count": 35,
-      "latencyMs": 98,
+      "latencyMs": 143,
       "noteFa": "فناوری‌های نوظهور، امنیت و علم",
-      "publishedCount": 7
+      "publishedCount": 0
     },
     {
       "id": "engadget",
@@ -219,7 +220,7 @@
       "status": "ok",
       "feedUsed": "https://www.engadget.com/rss.xml",
       "count": 20,
-      "latencyMs": 125,
+      "latencyMs": 144,
       "noteFa": "گجت‌ها، لپ‌تاپ، موبایل و تکنولوژی مصرفی",
       "publishedCount": 1
     },
@@ -230,7 +231,7 @@
       "status": "ok",
       "feedUsed": "https://www.cnet.com/rss/news/",
       "count": 25,
-      "latencyMs": 97,
+      "latencyMs": 117,
       "noteFa": "محصولات دیجیتال، تکنولوژی و بررسی تجهیزات",
       "publishedCount": 1
     },
@@ -238,12 +239,13 @@
       "id": "techradar",
       "name": "TechRadar",
       "homepage": "https://www.techradar.com/",
-      "status": "ok",
+      "status": "error",
       "feedUsed": "https://www.techradar.com/feeds/all",
-      "count": 35,
-      "latencyMs": 353,
+      "count": 0,
+      "latencyMs": 417,
+      "error": "XML parse failed (https://www.techradar.com/feeds/all): unclosed CDATA section: line 1477, column 85093",
       "noteFa": "کامپیوتر، لپ‌تاپ، موبایل و فناوری‌های جدید",
-      "publishedCount": 10
+      "publishedCount": 4
     },
     {
       "id": "mit-tech-review",
@@ -252,7 +254,7 @@
       "status": "error",
       "feedUsed": "https://www.technologyreview.com/feed/",
       "count": 0,
-      "latencyMs": 160,
+      "latencyMs": 126,
       "error": "XML parse failed (https://www.technologyreview.com/feed/): not well-formed (invalid token): line 262, column 245",
       "noteFa": "هوش مصنوعی، فناوری‌های آینده و تحقیقات علمی",
       "publishedCount": 0
@@ -264,12 +266,852 @@
       "status": "ok",
       "feedUsed": "https://www.phoronix.com/rss.php",
       "count": 32,
-      "latencyMs": 80,
+      "latencyMs": 143,
       "noteFa": "لینوکس، کرنل، درایورهای گرافیکی و بنچمارک‌های متن‌باز",
-      "publishedCount": 5
+      "publishedCount": 3
     }
   ],
   "articles": [
+    {
+      "id": "tech-today-s-nyt-wordle-hints-answer-and-help-f-f220a5e3",
+      "channel": "tech",
+      "category": "gadgets",
+      "categoryFa": "گجت و موبایل",
+      "titleFa": "سرنخ‌ها، پاسخ و راهنمای امروز وردل نیویورک تایمز برای شنبه ۲ ژانویه ۲۰۲۳، شماره ۲۰۲۳",
+      "titleEn": "Today’s NYT Wordle Hints, Answer and Help for Saturday, Jan. 2, #2023",
+      "isPersianSource": false,
+      "summaryFa": "امروز به راهنمایی Wordle نیاز دارید؟ راهنمایی‌های بدون لو دادن برای NYT Wordle #2023 در روز شنبه، 2 ژانویه، سپس پاسخ و همچنین کلمه دیروز را دریافت کنید. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر CNET منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
+        "منبع اصلی انتشار: CNET"
+      ],
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/20480816-214e-4fcc-a9b4-b02f0ac71e7c.jpg",
+      "sourceId": "cnet",
+      "sourceName": "CNET",
+      "sourceHomepage": "https://www.cnet.com/",
+      "url": "https://www.cnet.com/tech/gaming/todays-wordle-hints-answer-january-2-puzzle-2023/",
+      "publishedAt": "2027-01-01T22:00:14+00:00",
+      "alsoReportedBy": [],
+      "featured": true
+    },
+    {
+      "id": "tech-plaud-says-a-hacker-may-have-accessed-your-8091b7a6",
+      "channel": "tech",
+      "category": "software",
+      "categoryFa": "نرم‌افزار و امنیت",
+      "titleFa": "Plaud می‌گوید ممکن است یک هکر به ضبط‌ها و مکالمات خصوصی شما دسترسی پیدا کرده باشد",
+      "titleEn": "Plaud says a hacker may have accessed your private recordings and conversations",
+      "isPersianSource": false,
+      "summaryFa": "آیا تا به حال کسی شما را با دستگاه ضبط صدای هوش مصنوعی Plaud ضبط کرده است؟ این احتمال وجود دارد که یک هکر اکنون به ضبط کامل، متن‌برداری و / یا خلاصه هوش مصنوعی از آنچه شما گفته‌اید دسترسی داشته باشد. Plaud به تازگی از یک نقض داده خبر داده است، نقضی که در آن یک هکر واقعاً به داده‌ها دسترسی پیدا کرده است. Plaud یکی از محبوب‌ترین برندهای ضبط‌کننده صدای مستقل مبتنی بر هوش مصنوعی و یادداشت‌بردار است که اخیراً ممکن است از مرز نیم میلیارد دلار فروش کل عبور کرده باشد. این گزارش در حوزهٔ نرم‌افزار و امنیت توسط رسانهٔ معتبر The Verge منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: نرم‌افزار و امنیت (نرم‌افزار و امنیت)",
+        "منبع اصلی انتشار: The Verge"
+      ],
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/plaud-note-pro.png?quality=90&strip=all&crop=0,0,100,100",
+      "sourceId": "the-verge",
+      "sourceName": "The Verge",
+      "sourceHomepage": "https://www.theverge.com/",
+      "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "publishedAt": "2027-01-01T21:55:18+00:00",
+      "alsoReportedBy": [],
+      "featured": true
+    },
+    {
+      "id": "tech-three-apple-stores-temporarily-closing-lat-aa901a35",
+      "channel": "tech",
+      "category": "gadgets",
+      "categoryFa": "گجت و موبایل",
+      "titleFa": "سه فروشگاه اپل در اواخر این ماه به طور موقت تعطیل می‌شوند",
+      "titleEn": "Three Apple Stores Temporarily Closing Later This Month",
+      "isPersianSource": false,
+      "summaryFa": "سه مورد از فروشگاه‌های خرده‌فروشی اپل در اواخر این ماه به طور موقت برای بازسازی بسته خواهند شد: Apple King of Prussia (منطقه فیلادلفیا) از ۱۰ ژانویه، Apple Manchester Arndale (منچستر) از ۱۷ ژانویه و Apple Southdale (منطقه مینیاپولیس) از ۲۴ ژانویه. احتمالاً این فروشگاه‌ها برای چند ماه بسته خواهند ماند. برچسب: Apple Store این مقاله با عنوان «سه فروشگاه اپل اواخر این ماه به طور موقت تعطیل می‌شوند» ابتدا در MacRumors.com منتشر شد. در مورد این مقاله در [بخش نظرات] بحث کنید. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر MacRumors منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
+        "منبع اصلی انتشار: MacRumors"
+      ],
+      "image": "https://images.macrumors.com/article-new/2026/11/Wooden-Apple-Logo-Feature.jpg",
+      "sourceId": "macrumors",
+      "sourceName": "MacRumors",
+      "sourceHomepage": "https://www.macrumors.com/",
+      "url": "https://www.macrumors.com/2027/01/01/three-apple-stores-temporarily-closing/",
+      "publishedAt": "2027-01-01T21:49:50+00:00",
+      "alsoReportedBy": [],
+      "featured": true
+    },
+    {
+      "id": "tech-samsung-s-massive-49-inch-odyssey-oled-g9-480e8840",
+      "channel": "tech",
+      "category": "gadgets",
+      "categoryFa": "گجت و موبایل",
+      "titleFa": "قیمت مانیتور عظیم 49 اینچی Odyssey OLED G9 سامسونگ در آمازون به پایین‌ترین حد خود یعنی 745 دلار کاهش یافته است",
+      "titleEn": "Samsung's massive 49-inch Odyssey OLED G9 drops to an all-time low of $745 at Amazon",
+      "isPersianSource": false,
+      "summaryFa": "قیمت 49 اینچی Odyssey OLED G9 (G91SD) سامسونگ در آمازون به پایین‌ترین حد خود رسیده است: اکنون می‌توانید آن را با قیمت 746 دلار، که قبلاً 1300 دلار بود، خریداری کنید. این یعنی 554 دلار یا 43 درصد تخفیف برای این مانیتور باشکوه. سامسونگ Odyssey OLED G9 که مجهز به پنل QD-OLED دو QHD است، می‌تواند جایگزین دو مانیتور 27 اینچی 1440p برای بازی و کار شود. این تخفیف را در آمازون بررسی کنید این مدل خاص از مانیتور Samsung Odyssey OLED G9 دارای پنل 49 اینچی با وضوح 5,120 در 1,440 و نسبت تصویر 32:9 است. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر Tom's Hardware منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
+        "منبع اصلی انتشار: Tom's Hardware"
+      ],
+      "image": "https://cdn.mos.cms.futurecdn.net/F8gayzzghBibksvkgULepY-1920-80.png",
+      "sourceId": "toms-hardware",
+      "sourceName": "Tom's Hardware",
+      "sourceHomepage": "https://www.tomshardware.com/",
+      "url": "https://www.tomshardware.com/monitors/gaming-monitors/samsungs-massive-49-inch-odyssey-oled-g9-drops-to-an-all-time-low-of-usd745-at-amazon-save-usd554-on-this-qd-oled-ultrawide",
+      "publishedAt": "2027-01-01T21:43:18+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-tech-88657c21",
+      "channel": "tech",
+      "category": "gadgets",
+      "categoryFa": "گجت و موبایل",
+      "titleFa": "یک کشور آسیایی پیشگام گردشگری با تاکسی‌های پرنده بدون خلبان می‌شود",
+      "titleEn": "",
+      "isPersianSource": true,
+      "summaryFa": "سری‌لانکا با صدور مجوز برای شرکت ئی‌هنگ، به نخستین کشور جهان تبدیل می‌شود که پروازهای گردشگری با تاکسی‌های هوایی خودران را راه‌اندازی می‌کند. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر زومیت منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
+        "منبع اصلی انتشار: زومیت"
+      ],
+      "image": "https://api2.zoomit.ir/media/sample-image-upscaled-6b35fac109397b16aa3de9fa?w=1920&q=75",
+      "sourceId": "zoomit",
+      "sourceName": "زومیت",
+      "sourceHomepage": "https://www.zoomit.ir/",
+      "url": "https://www.zoomit.ir/aviation-aerospace/474177-sri-lanka-autonomous-air-taxis/",
+      "publishedAt": "2027-01-01T21:40:00+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-samsung-is-phasing-out-its-p-die-ddr5-memo-1b08eafd",
+      "channel": "tech",
+      "category": "hardware",
+      "categoryFa": "سخت‌افزار و تراشه",
+      "titleFa": "طبق یادداشت Apacer، سامسونگ در حال کنار گذاشتن حافظه‌های DDR5 P-Die خود به نفع ماژول‌های جدیدتر Q-Die است و آخرین محموله‌ها در مارس 2027 ارسال خواهند شد.",
+      "titleEn": "Samsung Is Phasing Out Its P-Die DDR5 Memory In Favor Of Newer Q-Die Modules, With Final Shipments Set For March 2027, Per Apacer Memo",
+      "isPersianSource": false,
+      "summaryFa": "طبق یادداشتی از شرکت ذخیره‌سازی دیجیتال Apacer که در شبکه‌های اجتماعی منتشر شده است، غول حافظه، سامسونگ، در حال کنار گذاشتن ماژول حافظه قدیمی‌تر P-Die DDR5 خود به نفع ماژول‌های جدیدتر Q-Die است. در این یادداشت آمده است که آخرین محموله‌های P-Die در مارس ۲۰۲۷ ارسال خواهند شد و به جای آن ماژول‌های حافظه Q-Die سامسونگ با ظرفیت‌های ۱۶ گیگابایت، ۳۲ گیگابایت و ۶۴ گیگابایت برای سفارش در دسترس خواهند بود. این دای‌های حافظه به یک جزء واحد از ماژول حافظه اشاره دارند و در کنار هم محصولاتی مانند DIMMها و SODIMMهای DDR5 را تشکیل می‌دهند. این گزارش در حوزهٔ سخت‌افزار توسط رسانهٔ معتبر Wccftech منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: سخت‌افزار و تراشه (سخت‌افزار)",
+        "منبع اصلی انتشار: Wccftech"
+      ],
+      "image": "https://cdn.wccftech.com/wp-content/uploads/2026/12/DRAM-Shortage.jpg",
+      "sourceId": "wccftech",
+      "sourceName": "Wccftech",
+      "sourceHomepage": "https://wccftech.com/",
+      "url": "https://wccftech.com/samsung-is-phasing-out-its-p-die-ddr5-memory-in-favor-of-newer-q-die-modules-with-final-shipments-set-for-march-2027-per-apacer-memo/",
+      "publishedAt": "2027-01-01T21:16:59+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-microsoft-triples-the-size-of-their-hyper-6438dcae",
+      "channel": "tech",
+      "category": "software",
+      "categoryFa": "نرم‌افزار و امنیت",
+      "titleFa": "مایکروسافت اندازه تیم پشتیبانی Hyper-V / Azure Linux خود را سه برابر کرد",
+      "titleEn": "Microsoft Triples The Size Of Their Hyper-V / Azure Linux Maintainer Team",
+      "isPersianSource": false,
+      "summaryFa": "انتظار نداشته باشید که مایکروسافت در سال 2027 مشارکت‌های خود در زمینه متن‌باز/لینوکس را کاهش دهد، به‌ویژه در مورد Hyper-V و در نتیجه زیرساخت Azure که در آن لینوکس همچنان در میان مشتریان مایکروسافت غالب است. در تغییرات به‌تازگی ادغام‌شده برای لینوکس 7.5، تیم پشتیبانی Hyper-V/Azure مایکروسافت تقریباً سه برابر شده است. این گزارش در حوزهٔ نرم‌افزار و امنیت توسط رسانهٔ معتبر Phoronix منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: نرم‌افزار و امنیت (نرم‌افزار و امنیت)",
+        "منبع اصلی انتشار: Phoronix"
+      ],
+      "image": "",
+      "sourceId": "phoronix",
+      "sourceName": "Phoronix",
+      "sourceHomepage": "https://www.phoronix.com/",
+      "url": "https://www.phoronix.com/news/Microsoft-More-Hyper-V-Linux",
+      "publishedAt": "2027-01-01T20:48:16+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-tech-49b555ec",
+      "channel": "tech",
+      "category": "gadgets",
+      "categoryFa": "گجت و موبایل",
+      "titleFa": "برای نخستین‌بار سیگنال رادیویی به‌طور مستقیم از سیاره‌ای بیگانه شناسایی شد",
+      "titleEn": "",
+      "isPersianSource": true,
+      "summaryFa": "اخترشناسان احتمالاً برای نخستین بار سیگنالی رادیویی را به‌طور مستقیم از شفق قطبی یک سیاره فراخورشیدی در فاصله ۶۳ سال نوری شناسایی کرده‌اند. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر زومیت منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
+        "منبع اصلی انتشار: زومیت"
+      ],
+      "image": "https://api2.zoomit.ir/media/artistic-view-of-beta-pictoris-b-planet-6b380be72340613346cb2186?w=1920&q=75",
+      "sourceId": "zoomit",
+      "sourceName": "زومیت",
+      "sourceHomepage": "https://www.zoomit.ir/",
+      "url": "https://www.zoomit.ir/space/474252-exoplanet-aurora-radio-signal-detection/",
+      "publishedAt": "2027-01-01T20:29:00+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-20-years-ago-apple-teased-the-biggest-prod-8a2adb42",
+      "channel": "tech",
+      "category": "gadgets",
+      "categoryFa": "گجت و موبایل",
+      "titleFa": "20 سال پیش، اپل از بزرگترین رونمایی محصول در تاریخ خود خبر داد",
+      "titleEn": "20 Years Ago, Apple Teased the Biggest Product Launch in Its History",
+      "isPersianSource": false,
+      "summaryFa": "بیست سال پیش، اپل تنها هشت روز قبل از رونمایی استیو جابز از آیفون اصلی، از بازدیدکنندگان وب‌سایت خود با پیامی 11 کلمه‌ای استقبال کرد. «30 سال اول فقط آغاز کار بود. به سال 2007 خوش آمدید.» این پیام در تاریخ 1 ژانویه 2007 بالای لوگوی اپل با نور پس‌زمینه نمایش داده شد. همانطور که در آن زمان اشاره کردیم، اپل پنج سال قبل نیز کار مشابهی انجام داده بود. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر MacRumors منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
+        "منبع اصلی انتشار: MacRumors"
+      ],
+      "image": "https://images.macrumors.com/article-new/2026/12/welcome-to-2007.png",
+      "sourceId": "macrumors",
+      "sourceName": "MacRumors",
+      "sourceHomepage": "https://www.macrumors.com/",
+      "url": "https://www.macrumors.com/2027/01/01/20-years-ago-apple-teased-iphone-launch/",
+      "publishedAt": "2027-01-01T20:00:12+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-c8-8afaa8d2",
+      "channel": "tech",
+      "category": "gadgets",
+      "categoryFa": "گجت و موبایل",
+      "titleFa": "شورولت هنوز با کوروت C8 کار دارد؛ غافلگیری دیگری در راه است؟",
+      "titleEn": "",
+      "isPersianSource": true,
+      "summaryFa": "مهندس ارشد شورولت اعلام کرد کار با نسل فعلی شورولت کوروت C8 هنوز به پایان نرسیده است. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر زومیت منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
+        "منبع اصلی انتشار: زومیت"
+      ],
+      "image": "https://api2.zoomit.ir/media/chevrolet-corvette-c8-red-sports-car-6b35f8db09397b16aa3de9f8?w=1920&q=75",
+      "sourceId": "zoomit",
+      "sourceName": "زومیت",
+      "sourceHomepage": "https://www.zoomit.ir/",
+      "url": "https://www.zoomit.ir/car/474176-chevy-c8-corvette-future-plans/",
+      "publishedAt": "2027-01-01T19:55:00+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-ray-ban-meta-wayfarer-ai-smart-glasses-dro-50cc05f8",
+      "channel": "tech",
+      "category": "ai",
+      "categoryFa": "هوش مصنوعی",
+      "titleFa": "قیمت عینک هوشمند Ray-Ban Meta Wayfarer AI در آمازون ۲۵٪ کاهش یافته و به ۲۸۴ دلار رسیده است، که ۹۵ دلار صرفه‌جویی برای خریداران به همراه دارد و در عین حال امکاناتی مانند ضبط ویدئو UHD، باتری با عمر ۸ ساعت و موارد دیگر را ارائه می‌دهد.",
+      "titleEn": "Ray-Ban Meta Wayfarer AI Smart Glasses Drop 25% To $284 On Amazon, Saving Buyers $95 While Offering Them UHD Video Recording, 8-Hour Battery & More",
+      "isPersianSource": false,
+      "summaryFa": "مسیر رسیدن به تجربه محاسباتی بدون استفاده از دست با عینک‌های AR آغاز می‌شود و در آمازون، عینک‌های Ray-Ban Meta Wayfarer انتخابی عالی برای کسانی هستند که به دنبال انبوهی از ویژگی‌ها و عمر باتری طولانی هستند. عینک‌های هوشمند سایز بزرگ (نسل 2) در حال حاضر با 25 درصد تخفیف از قیمت فهرست‌شده 379 دلاری خود به 284 دلار کاهش یافته‌اند و خریداران 95 دلار صرفه‌جویی می‌کنند. این عینک که مجهز به دوربین 12 مگاپیکسلی، قابلیت ضبط ویدئوی 3K UHD، آرایه‌ای متشکل از 5 میکروفون و عمر باتری تا 8 ساعت است، در مدل Shiny Black عرضه می‌شود و امکان بازگشت رایگان کالا تا 30 روز را نیز شامل می‌شود. این گزارش در حوزهٔ هوش مصنوعی توسط رسانهٔ معتبر Wccftech منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: هوش مصنوعی (هوش مصنوعی)",
+        "منبع اصلی انتشار: Wccftech"
+      ],
+      "image": "https://cdn.wccftech.com/wp-content/uploads/2027/01/Ray-Ban-Meta-Wayfarer-1456x819.jpg",
+      "sourceId": "wccftech",
+      "sourceName": "Wccftech",
+      "sourceHomepage": "https://wccftech.com/",
+      "url": "https://wccftech.com/ray-ban-meta-wayfarer-284-amazon-deal/",
+      "publishedAt": "2027-01-01T19:32:50+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-modder-builds-his-own-kfconsole-with-gefor-8b046bda",
+      "channel": "tech",
+      "category": "hardware",
+      "categoryFa": "سخت‌افزار و تراشه",
+      "titleFa": "یک ماد‌ساز KFConsole مخصوص به خود را با GeForce RTX 5050 و یک محفظه مرغ فعال ساخته است",
+      "titleEn": "Modder builds his own KFConsole with GeForce RTX 5050 and a working chicken chamber",
+      "isPersianSource": false,
+      "summaryFa": "یک مادِر از انتظار برای KFConsole خسته شد و یکی را داخل یک سرخ‌کن بدون روغن ساخت در دسامبر 2020، ما درباره KFConsole، یک رایانه شخصی مخصوص بازی که توسط KFC و کولر... ساخته شده بود، خبر دادیم. ادامه مطلب: یک مادِر KFConsole مخصوص خودش را با GeForce RTX 5050 و یک محفظه پخت مرغ فعال ساخت. این گزارش در حوزهٔ سخت‌افزار توسط رسانهٔ معتبر VideoCardz منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: سخت‌افزار و تراشه (سخت‌افزار)",
+        "منبع اصلی انتشار: VideoCardz"
+      ],
+      "image": "https://cdn.videocardz.com/1/2027/01/KFC-CONSOLE-GAMING-2.webp",
+      "sourceId": "videocardz",
+      "sourceName": "VideoCardz",
+      "sourceHomepage": "https://videocardz.com/",
+      "url": "https://videocardz.com/newz/modder-builds-his-own-kfconsole-with-geforce-rtx-5050-and-a-working-chicken-chamber",
+      "publishedAt": "2027-01-01T19:30:35+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-tech-14a0a2dd",
+      "channel": "tech",
+      "category": "ai",
+      "categoryFa": "هوش مصنوعی",
+      "titleFa": "مطالعه جدید: بیش از ۲ هزار گونه حشره و عنکبوت با ما زیر یک سقف زندگی می‌کنند",
+      "titleEn": "",
+      "isPersianSource": true,
+      "summaryFa": "پژوهشی ۳۰ ساله نشان می‌دهد بیش از ۲ هزار گونه جانوری از جمله حشرات و عنکبوت‌ها در خانه‌ها و محیط‌های کاری انسان حضور دارند. The post مطالعه جدید: بیش از ۲ هزار گونه حشره و عنکبوت با ما زیر یک سقف زندگی می‌کنند appeared first on دیجیاتو. این گزارش در حوزهٔ هوش مصنوعی توسط رسانهٔ معتبر دیجیاتو منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: هوش مصنوعی (هوش مصنوعی)",
+        "منبع اصلی انتشار: دیجیاتو"
+      ],
+      "image": "https://static.digiato.com/digiato/2027/01/housebugs.jpg.webp",
+      "sourceId": "digiato",
+      "sourceName": "دیجیاتو",
+      "sourceHomepage": "https://digiato.com/",
+      "url": "https://digiato.com/environment/scientists-discover-thousands-of-hidden-species-in-human-homes",
+      "publishedAt": "2027-01-01T19:30:00+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-amazon-canada-customer-pays-72-higher-prem-afc74662",
+      "channel": "tech",
+      "category": "hardware",
+      "categoryFa": "سخت‌افزار و تراشه",
+      "titleFa": "مشتری آمازون کانادا 72% حق بیمه بیشتری برای سفارش RTX 5070 پرداخت می‌کند و به جای آن یک کارت گرافیک ساختگی با برچسب RTX 5090 دریافت می‌کند",
+      "titleEn": "Amazon Canada Customer Pays 72% Higher Premium For An RTX 5070 Order, Receives A Dummy GPU With An RTX 5090 Label In Its Place",
+      "isPersianSource": false,
+      "summaryFa": "کمبود DRAM و ماهیت ذاتی کسب‌و‌کار کارت‌های گرافیک به این معنی است که خریداران احتمالاً هرگز نمی‌توانند کارت گرافیک مورد نظر خود را با قیمت خرده‌فروشی پیشنهادی شرکت خریداری کنند، اما این موضوع مانع از این نشد که یک مشتری مبلغ 1,369.99 دلار کانادا (حدود 948.10 دلار آمریکا) را برای خرید یک RTX 5070 از طریق سفارش در آمازون کانادا پرداخت کند. متأسفانه، با وجود اینکه یک جعبه خرده‌فروشی GPU مناسب از سوی خرده‌فروش آنلاین و بدون دخالت هیچ فروشنده شخص ثالثی در بازار ارسال شده بود، مشتری همچنان یک کارت گرافیک تقلبی در داخل جعبه پیدا کرد. این گزارش در حوزهٔ سخت‌افزار توسط رسانهٔ معتبر Wccftech منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: سخت‌افزار و تراشه (سخت‌افزار)",
+        "منبع اصلی انتشار: Wccftech"
+      ],
+      "image": "https://cdn.wccftech.com/wp-content/uploads/2027/01/RTX-5070-order-delivers-a-dummy-RTX-5090-6-1456x819.jpeg",
+      "sourceId": "wccftech",
+      "sourceName": "Wccftech",
+      "sourceHomepage": "https://wccftech.com/",
+      "url": "https://wccftech.com/amazon-ca-rtx-5070-dummy-card-rtx-5090/",
+      "publishedAt": "2027-01-01T19:14:25+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-amd-s-next-gen-rdna-5-gpus-could-pack-3x-t-5b8fe554",
+      "channel": "tech",
+      "category": "hardware",
+      "categoryFa": "سخت‌افزار و تراشه",
+      "titleFa": "پردازنده‌های گرافیکی RDNA 5 نسل بعدی AMD می‌توانند 3 برابر واحدهای محاسباتی کارت گرافیک پرچم‌دار RX 9070 XT را در خود جای دهند — طبق گزارش‌ها، جدیدترین درایور Adrenalin امکان استفاده از حداکثر 192 واحد محاسباتی را فراهم می‌کند.",
+      "titleEn": "AMD’s next-gen RDNA 5 GPUs could pack 3X the compute units of the flagship RX 9070 XT — latest Adrenalin driver reportedly leaves room for up to 192",
+      "isPersianSource": false,
+      "summaryFa": "توماش گاورونسکی، کارشناس سخت‌افزار، در درایور کرنل بسته Adrenalin 26.12.1 شرکت AMD کشف کرد که RDNA 5 می‌تواند تا 12 موتور شیدر داشته باشد که 2 برابر حد مجاز برای RDNA 4، یعنی معماری مورد استفاده در سری فعلی Radeon RX 9000، است. در طرح فعلی، 12 موتور شیدر معادل 192 واحد محاسباتی هستند که نشان‌دهنده افزایش 3 برابری نسبت به Radeon RX 9070 XT است. AMD از برچسب GFX12 برای RDNA 4 استفاده می‌کند، بنابراین اشاره درایور به GFX13 باید با RDNA 5 مطابقت داشته باشد. طراحی. این گزارش در حوزهٔ سخت‌افزار توسط رسانهٔ معتبر Tom's Hardware منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: سخت‌افزار و تراشه (سخت‌افزار)",
+        "منبع اصلی انتشار: Tom's Hardware"
+      ],
+      "image": "https://cdn.mos.cms.futurecdn.net/qRpN28d55xmqtKEL8PXaES-1920-80.jpg",
+      "sourceId": "toms-hardware",
+      "sourceName": "Tom's Hardware",
+      "sourceHomepage": "https://www.tomshardware.com/",
+      "url": "https://www.tomshardware.com/pc-components/gpus/amds-next-gen-rdna-5-gpus-could-pack-3x-the-compute-units-of-the-flagship-rx-9070-xt-latest-adrenalin-driver-reportedly-leaves-room-for-up-to-192",
+      "publishedAt": "2027-01-01T19:10:18+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-exotic-quantum-vortexes-can-be-modeled-wit-1fdbdad8",
+      "channel": "tech",
+      "category": "hardware",
+      "categoryFa": "سخت‌افزار و تراشه",
+      "titleFa": "گرداب‌های کوانتومی عجیب را می‌توان با حباب‌های صابون مدل‌سازی کرد",
+      "titleEn": "Exotic quantum vortexes can be modeled with soap bubbles",
+      "isPersianSource": false,
+      "summaryFa": "در سیالات کوانتومی، تعداد بسیار زیادی از ذرات یک حالت کوانتومی واحد را به اشتراک می‌گذارند و مانند یک ذره واحد رفتار می‌کنند، که به آنها اجازه می‌دهد بدون هیچ اصطکاکی جریان داشته باشند. بیشتر این سیالات فقط در دماهای نزدیک به صفر مطلق وجود دارند و امواجی که در آنها تشکیل می‌شوند معمولاً فقط چند میکرومتر وسعت دارند. در یک مطالعه جدید Science Advances از پکن، محققان دانشگاه Tsinghua، یو ژائو و هایتائو شو، امواج مشابهی را در چیزی کمی عادی‌تر بازسازی کردند: لایه‌ای از آب و مایع ظرفشویی که بین t جریان دارد. این گزارش در حوزهٔ سخت‌افزار توسط رسانهٔ معتبر Ars Technica منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: سخت‌افزار و تراشه (سخت‌افزار)",
+        "منبع اصلی انتشار: Ars Technica"
+      ],
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1287697251-1152x648.jpg",
+      "sourceId": "ars-technica",
+      "sourceName": "Ars Technica",
+      "sourceHomepage": "https://arstechnica.com/",
+      "url": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/",
+      "publishedAt": "2027-01-01T19:01:50+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-tech-cdcfe1b9",
+      "channel": "tech",
+      "category": "software",
+      "categoryFa": "نرم‌افزار و امنیت",
+      "titleFa": "وزیر از ارتقای کیفیت اینترنت می‌گوید، کاربران حتی به وی‌پی‌ان هم دسترسی ندارند",
+      "titleEn": "",
+      "isPersianSource": true,
+      "summaryFa": "اختلال‌های تازه در اینترنت بین‌الملل، پروتکل UDP و ابزارهای عبور از فیلترینگ، هم‌زمان با وعده‌های وزارت ارتباطات برای بهبود کیفیت شبکه ادامه دارد. The post وزیر از ارتقای کیفیت اینترنت می‌گوید، کاربران حتی به وی‌پی‌ان هم دسترسی ندارند appeared first on دیجیاتو. این گزارش در حوزهٔ نرم‌افزار و امنیت توسط رسانهٔ معتبر دیجیاتو منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: نرم‌افزار و امنیت (نرم‌افزار و امنیت)",
+        "منبع اصلی انتشار: دیجیاتو"
+      ],
+      "image": "https://static.digiato.com/digiato/2027/01/Internet-Outage-Alert_-Tech-News-Composite.jpg",
+      "sourceId": "digiato",
+      "sourceName": "دیجیاتو",
+      "sourceHomepage": "https://digiato.com/",
+      "url": "https://digiato.com/iran-technology-news/internet-disruptions-in-iran-the-ministers-promise",
+      "publishedAt": "2027-01-01T19:01:44+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-tech-d0101afe",
+      "channel": "tech",
+      "category": "gadgets",
+      "categoryFa": "گجت و موبایل",
+      "titleFa": "از فرودگاه فضایی تا موزه ماه؛ ۱۰ پروژه معماری عجیب و آینده‌نگرانه جهان در سال ۲۰۲۶",
+      "titleEn": "",
+      "isPersianSource": true,
+      "summaryFa": "اگر تصور می‌کنید ساختمان‌ها باید شکل‌های متعارف داشته باشند، این ۱۰ پروژه معماری نظرتان را تغییر می‌دهند. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر زومیت منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
+        "منبع اصلی انتشار: زومیت"
+      ],
+      "image": "https://api2.zoomit.ir/media/futuristic-architecture-ocean-structure-6b37cd962340613346cb217d?w=1920&q=75",
+      "sourceId": "zoomit",
+      "sourceName": "زومیت",
+      "sourceHomepage": "https://www.zoomit.ir/",
+      "url": "https://www.zoomit.ir/architecture/474250-futuristic-architecture-projects-2026/",
+      "publishedAt": "2027-01-01T19:00:00+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-tech-853bc4b5",
+      "channel": "tech",
+      "category": "gadgets",
+      "categoryFa": "گجت و موبایل",
+      "titleFa": "ترکیب سادگی و ظرافت در ساعت‌های زنانه جدید کاسیو",
+      "titleEn": "",
+      "isPersianSource": true,
+      "summaryFa": "کاسیو ساعت‌های مچی زنانه جدید سری LTP-B172 را با موتور کوارتز ژاپنی و قیمت پایه ۹۵ دلار روانه بازار می‌کند. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر زومیت منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
+        "منبع اصلی انتشار: زومیت"
+      ],
+      "image": "https://api2.zoomit.ir/media/casio-women-watches-collection-6b374645c560169f81bc1f2d?w=1920&q=75",
+      "sourceId": "zoomit",
+      "sourceName": "زومیت",
+      "sourceHomepage": "https://www.zoomit.ir/",
+      "url": "https://www.zoomit.ir/wearables/474215-casio-ltp-b172-watch-launch/",
+      "publishedAt": "2027-01-01T18:50:00+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-tech-31c4c764",
+      "channel": "tech",
+      "category": "gadgets",
+      "categoryFa": "گجت و موبایل",
+      "titleFa": "از عینک هوشمند تا آیفون ۲۰ پرو؛ اپل در سال ۲۰۲۷ چه محصولاتی معرفی می‌کند؟",
+      "titleEn": "",
+      "isPersianSource": true,
+      "summaryFa": "عرضه محصولات جدید اپل از اوایل سال جدید میلادی و با معرفی آیفون 18 آغاز خواهد شد. The post از عینک هوشمند تا آیفون ۲۰ پرو؛ اپل در سال ۲۰۲۷ چه محصولاتی معرفی می‌کند؟ appeared first on دیجیاتو. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر دیجیاتو منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
+        "منبع اصلی انتشار: دیجیاتو"
+      ],
+      "image": "https://static.digiato.com/digiato/2027/01/What-to-Expect-From-Apple-in-2027-Feature.jpg.webp",
+      "sourceId": "digiato",
+      "sourceName": "دیجیاتو",
+      "sourceHomepage": "https://digiato.com/",
+      "url": "https://digiato.com/mobile/every-product-apple-releases-in-2026",
+      "publishedAt": "2027-01-01T18:30:00+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-spacex-says-grok-5-0-saturated-its-rocket-283b518e",
+      "channel": "tech",
+      "category": "ai",
+      "categoryFa": "هوش مصنوعی",
+      "titleFa": "SpaceX می‌گوید Grok 5.0 پس از آموزش روی 220,000 واحد پردازش گرافیکی NVIDIA تنها در 11 روز، مجموعه تست هدایت موشک خود را اشباع کرد",
+      "titleEn": "SpaceX Says Grok 5.0 Saturated Its Rocket Guidance Test Suite After Training On 220,000 NVIDIA GPUs In Just 11 Days",
+      "isPersianSource": false,
+      "summaryFa": "بخش هوش مصنوعی اسپیس‌اکس، SpaceXSI، اعلام کرده است که مدل هوش مصنوعی Grok 5 این شرکت توانسته است در حل مشکلات ناوبری موشک استارشیپ، به طور قابل توجهی از مدل‌های پیشرفته بهتر عمل کند. به گفته SpaceXSI، مدل جدید هوش مصنوعی به‌طور خاص برای انجام وظایف دشوار در حوزه‌های علم و مهندسی ساخته شده است، اما وقتی نوبت به معیارهای ناوبری موشک رسید، تنها داده‌های معیاری که ارائه کرد، Grok 5 بتا را در مقایسه با Grok 4.7 ارزیابی کرد. این گزارش در حوزهٔ هوش مصنوعی توسط رسانهٔ معتبر Wccftech منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: هوش مصنوعی (هوش مصنوعی)",
+        "منبع اصلی انتشار: Wccftech"
+      ],
+      "image": "https://cdn.wccftech.com/wp-content/uploads/2027/01/Screenshot-2027-01-01-at-11.19.10-PM-1456x796.jpg",
+      "sourceId": "wccftech",
+      "sourceName": "Wccftech",
+      "sourceHomepage": "https://wccftech.com/",
+      "url": "https://wccftech.com/spacex-says-grok-5-0-saturated-its-rocket-guidance-test-suite-after-training-on-220000-nvidia-gpus-in-just-11-days/",
+      "publishedAt": "2027-01-01T18:22:59+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-amd-s-ryzen-7-7800x3d-drops-to-329-at-amaz-35244f66",
+      "channel": "tech",
+      "category": "hardware",
+      "categoryFa": "سخت‌افزار و تراشه",
+      "titleFa": "قیمت پردازنده Ryzen 7 7800X3D شرکت AMD در آمازون به 329 دلار کاهش یافته و به پایین‌ترین قیمت خود از ماه نوامبر رسیده است.",
+      "titleEn": "AMD's Ryzen 7 7800X3D drops to $329 at Amazon, hitting the lowest price since November",
+      "isPersianSource": false,
+      "summaryFa": "AMD Ryzen 7 7800X3D اکنون با 120 دلار تخفیف در آمازون عرضه می‌شود و به پایین‌ترین قیمت خود از ماه می 2026 رسیده است. این پردازنده که زمانی بهترین پردازنده گیمینگ بود، هنوز هم جایگزین عالی برای Ryzen 7 9800X3D است که قیمت بسیار بالاتری دارد. در بررسی Ryzen 7 7800X3D، شاهد بودیم که این تراشه کاملاً رقبای خود را از میدان به در کرد و در مجموعه تست‌های ما، جایگزین‌های بسیار گران‌تر اینتل را شکست داد. این پردازنده حتی از پرچمدار نسل خود، یعنی Ryzen 7 7950X3D، هم بهتر عمل کرد. این گزارش در حوزهٔ سخت‌افزار توسط رسانهٔ معتبر Tom's Hardware منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: سخت‌افزار و تراشه (سخت‌افزار)",
+        "منبع اصلی انتشار: Tom's Hardware"
+      ],
+      "image": "https://cdn.mos.cms.futurecdn.net/VgMpKiffak4ZFUWVBNXTcD-1920-80.jpg",
+      "sourceId": "toms-hardware",
+      "sourceName": "Tom's Hardware",
+      "sourceHomepage": "https://www.tomshardware.com/",
+      "url": "https://www.tomshardware.com/pc-components/amds-ryzen-7-7800x3d-drops-to-usd329-at-amazon-hitting-the-lowest-price-since-november-get-usd120-off-one-of-the-best-gaming-cpus-on-am5",
+      "publishedAt": "2027-01-01T18:20:41+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-tech-cf82531b",
+      "channel": "tech",
+      "category": "gadgets",
+      "categoryFa": "گجت و موبایل",
+      "titleFa": "سگ‌های آبی احتمالاً در گسترش برخی زبان‌های اروپایی نقش داشته‌اند",
+      "titleEn": "",
+      "isPersianSource": true,
+      "summaryFa": "فرضیه علمی جدیدی، تغییرات اقلیمی و نابودی زیستگاه سگ‌های آبی را به مهاجرت انسان‌ها در ۴۲۰۰ سال پیش مرتبط می‌داند. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر زومیت منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
+        "منبع اصلی انتشار: زومیت"
+      ],
+      "image": "https://api2.zoomit.ir/media/two-beavers-in-water-6b3770ddc560169f81bc1f6e?w=1920&q=75",
+      "sourceId": "zoomit",
+      "sourceName": "زومیت",
+      "sourceHomepage": "https://www.zoomit.ir/",
+      "url": "https://www.zoomit.ir/human-science/474234-beavers-climate-uralic-languages-europe/",
+      "publishedAt": "2027-01-01T18:20:00+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-pc-modders-make-gta-vi-playable-inside-gta-ac898373",
+      "channel": "tech",
+      "category": "gadgets",
+      "categoryFa": "گجت و موبایل",
+      "titleFa": "مادرهای کامپیوتر، GTA VI را در داخل GTA VI قابل بازی می‌کنند",
+      "titleEn": "PC modders make GTA VI playable inside GTA VI",
+      "isPersianSource": false,
+      "summaryFa": "مود GTA VI به بازیکنان اجازه می‌دهد GTA VI را روی تلویزیون درون بازی جیسون بازی کنند. مود ViceBox گیم‌پلی PS5 را به‌صورت زنده به تلویزیون جیسون می‌آورد. قبلاً شاهد بودیم که ماد‌سازها Grand Theft Auto را اجرا کردند:... به خواندن ادامه دهید: ماد‌سازهای کامپیوتر GTA VI را در داخل GTA VI قابل بازی می‌کنند. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر VideoCardz منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
+        "منبع اصلی انتشار: VideoCardz"
+      ],
+      "image": "https://cdn.videocardz.com/1/2027/01/GTA6-INSIDE-GTA6-1.webp",
+      "sourceId": "videocardz",
+      "sourceName": "VideoCardz",
+      "sourceHomepage": "https://videocardz.com/",
+      "url": "https://videocardz.com/newz/pc-modders-make-gta-vi-playable-inside-gta-vi",
+      "publishedAt": "2027-01-01T18:19:33+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-tech-68611521",
+      "channel": "tech",
+      "category": "gadgets",
+      "categoryFa": "گجت و موبایل",
+      "titleFa": "گوشی‌های پرچمدار جدید سامسونگ؛ تغییرات محدود، قیمت بالاتر؟",
+      "titleEn": "",
+      "isPersianSource": true,
+      "summaryFa": "گزارش‌های جدید از کره جنوبی نشان می‌دهند سامسونگ قیمت تمام مدل‌های خانواده گلکسی S27 را حدود ۱۰ درصد افزایش خواهد داد. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر زومیت منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
+        "منبع اصلی انتشار: زومیت"
+      ],
+      "image": "https://api2.zoomit.ir/media/galaxy-s26-s26-plus-2-69fdf6426501626d3e106e72?w=1920&q=75",
+      "sourceId": "zoomit",
+      "sourceName": "زومیت",
+      "sourceHomepage": "https://www.zoomit.ir/",
+      "url": "https://www.zoomit.ir/mobile/474214-samsung-galaxy-s27-price-hike/",
+      "publishedAt": "2027-01-01T18:15:00+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-four-nvidia-gpus-from-2017-run-deepseek-v4-cc1dd58d",
+      "channel": "tech",
+      "category": "ai",
+      "categoryFa": "هوش مصنوعی",
+      "titleFa": "چهار پردازنده گرافیکی NVIDIA مدل 2017، DeepSeek V4.1 Flash را با سرعت حداکثر 284 توکن در ثانیه بدون CUDA اجرا می‌کنند و از زمینه 10.5 میلیون توکنی پشتیبانی می‌کنند.",
+      "titleEn": "Four NVIDIA GPUs From 2017 Run DeepSeek V4.1 Flash At Up To 284 Tokens Per Second Without CUDA, Support 10.5 Million-Token Context",
+      "isPersianSource": false,
+      "summaryFa": "تقریباً یک دهه پس از معرفی معماری پردازنده گرافیکی ولتا توسط انویدیا، یک پروژه جدید جاه‌طلبانه به نام دایلیت، جان تازه‌ای به شتاب‌دهنده‌های هوش مصنوعی قدیمی این شرکت می‌بخشد. این توسعه‌دهنده ادعا می‌کند که با DeepSeek V4.1 Flash، بدون تکیه بر پلتفرم نرم‌افزاری CUDA انویدیا، به سرعت استنباط تا 284.1 توکن در ثانیه دست یافته است. Dyalith از پشته نرم‌افزاری CUDA انویدیا عبور می‌کند و قابلیت‌های استنتاج هوش مصنوعی مدرن را در پردازنده‌های گرافیکی قدیمی Volta فعال می‌کند. Dyalith به‌طور کامل با زبان Rust نوشته شده است. این گزارش در حوزهٔ هوش مصنوعی توسط رسانهٔ معتبر Wccftech منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: هوش مصنوعی (هوش مصنوعی)",
+        "منبع اصلی انتشار: Wccftech"
+      ],
+      "image": "https://cdn.wccftech.com/wp-content/uploads/2027/01/Feature-Tesla-5080-DeepSeek-1456x819.jpg",
+      "sourceId": "wccftech",
+      "sourceName": "Wccftech",
+      "sourceHomepage": "https://wccftech.com/",
+      "url": "https://wccftech.com/four-nvidia-gpus-from-2017-run-deepseek-v4-1-flash-at-up-to-284-tokens-per-second-without-cuda-support-10-5-million-token-context/",
+      "publishedAt": "2027-01-01T18:07:41+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-google-raises-pixel-11-prices-by-up-to-350-5b8532d4",
+      "channel": "tech",
+      "category": "ai",
+      "categoryFa": "هوش مصنوعی",
+      "titleFa": "گوگل قیمت پیکسل 11 را تا 350 دلار افزایش می‌دهد",
+      "titleEn": "Google raises Pixel 11 prices by up to $350",
+      "isPersianSource": false,
+      "summaryFa": "همانطور که قبلاً توسط Tom's Guide و Droid Life مشاهده شد، گوگل قیمت‌های کل سری پیکسل 11 خود را افزایش داده است و قیمت مدل 512 گیگابایتی از 1,019 دلار به 1,099 دلار رسیده است. افزایش قیمت‌ها بیشترین تأثیر را بر مدل‌های پیکسل 11 پرو دارد، زیرا قیمت پیکسل 11 پرو پایه با 256 گیگابایت حافظه از 1,099 دلار به 1,199 دلار افزایش یافته است، در حالی که نسخه 1 ترابایتی اکنون 350 دلار بیشتر هزینه دارد و از 1,449 دلار به 1,799 دلار رسیده است. این مورد، افزایش قیمت دیگری در موج افزایش قیمت‌ها در سراسر صنعت فناوری طی سال گذشته است. این گزارش در حوزهٔ هوش مصنوعی توسط رسانهٔ معتبر The Verge منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: هوش مصنوعی (هوش مصنوعی)",
+        "منبع اصلی انتشار: The Verge · بازتاب هم‌زمان در 9to5Google"
+      ],
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/08/Google-Pixel-11-Pro-review-photos-5.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "sourceId": "the-verge",
+      "sourceName": "The Verge",
+      "sourceHomepage": "https://www.theverge.com/",
+      "url": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike",
+      "publishedAt": "2027-01-01T18:03:32+00:00",
+      "alsoReportedBy": [
+        "9to5Google"
+      ],
+      "featured": false
+    },
+    {
+      "id": "tech-china-releases-full-ai-law-draft-enables-r-7162990c",
+      "channel": "tech",
+      "category": "ai",
+      "categoryFa": "هوش مصنوعی",
+      "titleFa": "چین پیش‌نویس کامل قانون هوش مصنوعی را منتشر می‌کند و امکان تلافی محدودیت‌های خارجی را فراهم می‌کند — قوانین پیشنهادی به پکن و ادارات دولتی اجازه می‌دهد تا محدودیت‌های مدل‌های زبانی بزرگ (LLM) را تشدید کنند و ارائه‌دهندگان خارجی را تحت نظارت قرار دهند.",
+      "titleEn": "China releases full AI law draft, enables retaliation against foreign restrictions — proposed rules allow Beijing and State departments to tighten LLM guardrails, regulate offshore providers",
+      "isPersianSource": false,
+      "summaryFa": "پکن به‌تازگی پیش‌نویس کامل قانون هوش مصنوعی خود را منتشر کرده است که تقریباً به تمام جنبه‌های فناوری هوش مصنوعی می‌پردازد. طبق پیش‌نویس قانون [ PDF، ترجمه ماشینی]، و به‌طور خاص ماده 71، نهادهای دولتی ذیربط می‌توانند علیه «ممنوعیت‌ها، محدودیت‌ها یا سایر اقدامات مشابه تبعیض‌آمیز علیه جمهوری خلق چین... که حاکمیت، امنیت یا منافع توسعه چین را به خطر می‌اندازد یا به حقوق و منافع قانونی آسیب می‌رساند» اقدام کنند. این گزارش در حوزهٔ هوش مصنوعی توسط رسانهٔ معتبر Tom's Hardware منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: هوش مصنوعی (هوش مصنوعی)",
+        "منبع اصلی انتشار: Tom's Hardware"
+      ],
+      "image": "https://cdn.mos.cms.futurecdn.net/WuSZMtPVTHfT5VWcHyNwhC-1920-80.png",
+      "sourceId": "toms-hardware",
+      "sourceName": "Tom's Hardware",
+      "sourceHomepage": "https://www.tomshardware.com/",
+      "url": "https://www.tomshardware.com/tech-industry/policy/china-releases-full-ai-law-draft-enables-retaliation-against-foreign-restrictions-proposed-rules-allow-beijing-and-state-departments-to-tighten-llm-guardrails-regulate-offshore-providers",
+      "publishedAt": "2027-01-01T18:02:37+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-how-to-regain-control-of-your-feed-if-you-ade22c93",
+      "channel": "tech",
+      "category": "ai",
+      "categoryFa": "هوش مصنوعی",
+      "titleFa": "اگر می‌خواهید به استفاده از رسانه‌های اجتماعی ادامه دهید، چگونه می‌توانید کنترل فید خود را دوباره به دست آورید؟",
+      "titleEn": "How to regain control of your feed if you’re sticking with social media",
+      "isPersianSource": false,
+      "summaryFa": "ترک شبکه‌های اجتماعی گفتنش آسان‌تر از انجام دادنش است. اما، اگر از فیدهای خود خسته شده‌اید و آمادگی ندارید که رسانه‌های اجتماعی را به‌طور کامل کنار بگذارید، می‌توانید اقداماتی انجام دهید تا فید خود را بازپس بگیرید و دوباره آن را به نفع خود درآورید. این گزارش در حوزهٔ هوش مصنوعی توسط رسانهٔ معتبر TechCrunch منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: هوش مصنوعی (هوش مصنوعی)",
+        "منبع اصلی انتشار: TechCrunch"
+      ],
+      "image": "https://techcrunch.com/wp-content/uploads/2024/06/social-media-icons.jpg?resize=1200,798",
+      "sourceId": "techcrunch",
+      "sourceName": "TechCrunch",
+      "sourceHomepage": "https://techcrunch.com/",
+      "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+      "publishedAt": "2027-01-01T18:00:00+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-my-apple-watch-tips-for-new-year-s-day-fro-733448e7",
+      "channel": "tech",
+      "category": "gadgets",
+      "categoryFa": "گجت و موبایل",
+      "titleFa": "نکات مربوط به اپل واچ من برای روز سال نو، از راه‌اندازی گرفته تا بستن حلقه‌ها",
+      "titleEn": "My Apple Watch tips for New Year’s Day, from setup to closing your rings",
+      "isPersianSource": false,
+      "summaryFa": "اگر یکی از تصمیمات سال نو شما برای سال 2027 فعال‌تر شدن است، Apple Watch ( از 199 دلار، قیمت عادی 249 دلار ) می‌تواند یک انگیزه عالی باشد. چه در حال راه‌اندازی اولین Apple Watch خود باشید و چه بخواهید به Apple Watchی که از قبل دارید فرصتی دیگر بدهید، در اینجا برخی از نکات مورد علاقه من برای شروع کار و شخصی‌سازی آن آورده شده است. بیشتر…. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر 9to5Mac منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
+        "منبع اصلی انتشار: 9to5Mac"
+      ],
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2027/01/apple-watch-modular-ultra-new-years-day-2027.webp.png?w=1600",
+      "sourceId": "9to5mac",
+      "sourceName": "9to5Mac",
+      "sourceHomepage": "https://9to5mac.com/",
+      "url": "https://9to5mac.com/2027/01/01/apple-watch-tips-new-years-day-2027/",
+      "publishedAt": "2027-01-01T17:38:59+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-tech-127c8ac3",
+      "channel": "tech",
+      "category": "ai",
+      "categoryFa": "هوش مصنوعی",
+      "titleFa": "تحقیق جدید: میکروب‌های باستانی شاید چند میلی‌متر زیر سطح مریخ زنده مانده باشند",
+      "titleEn": "",
+      "isPersianSource": true,
+      "summaryFa": "پژوهشگران احتمال می‌دهند میکروب‌های باستانی مریخ با پناه‌گرفتن زیر سطح سیاره و جذب رطوبت اتمسفر هنوز زنده باشند. The post تحقیق جدید: میکروب‌های باستانی شاید چند میلی‌متر زیر سطح مریخ زنده مانده باشند appeared first on دیجیاتو. این گزارش در حوزهٔ هوش مصنوعی توسط رسانهٔ معتبر دیجیاتو منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: هوش مصنوعی (هوش مصنوعی)",
+        "منبع اصلی انتشار: دیجیاتو"
+      ],
+      "image": "https://static.digiato.com/digiato/2027/01/de-mars-astronomie-GettyImages-1167009385.jpg.webp",
+      "sourceId": "digiato",
+      "sourceName": "دیجیاتو",
+      "sourceHomepage": "https://digiato.com/",
+      "url": "https://digiato.com/astronomy/ancient-microbes-may-have-survived-beneath-mars-harsh-surface",
+      "publishedAt": "2027-01-01T17:30:00+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-asus-no-longer-advises-users-to-retire-old-d0b01578",
+      "channel": "tech",
+      "category": "software",
+      "categoryFa": "نرم‌افزار و امنیت",
+      "titleFa": "ASUS پس از افشای آسیب‌پذیری امنیتی رفع‌نشده، دیگر به کاربران توصیه نمی‌کند که لپ‌تاپ‌های قدیمی‌تر را «کنار بگذارند».",
+      "titleEn": "ASUS no longer advises users to “retire” older laptops after disclosing unpatched security vulnerability",
+      "isPersianSource": false,
+      "summaryFa": "ASUS توصیه‌های امنیتی مربوط به لپ‌تاپ‌های قدیمی‌تر را تغییر می‌دهد، اما پشتیبانی از درایورها همچنان متوقف است. ASUS دستورالعمل‌های خود را برای ۲۳۹ مدل لپ‌تاپ بازنگری می‌کند. ASUS توصیه خود را در مورد 239 مدل لپ‌تاپ قدیمی‌تر تغییر داده است... به خواندن ادامه دهید: ASUS دیگر به کاربران توصیه نمی‌کند که پس از افشای آسیب‌پذیری امنیتی بدون وصله، لپ‌تاپ‌های قدیمی‌تر را «کنار بگذارند». این گزارش در حوزهٔ نرم‌افزار و امنیت توسط رسانهٔ معتبر VideoCardz منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: نرم‌افزار و امنیت (نرم‌افزار و امنیت)",
+        "منبع اصلی انتشار: VideoCardz"
+      ],
+      "image": "https://cdn.videocardz.com/1/2027/01/ASUS-ROG-LAPTOP.webp",
+      "sourceId": "videocardz",
+      "sourceName": "VideoCardz",
+      "sourceHomepage": "https://videocardz.com/",
+      "url": "https://videocardz.com/newz/asus-no-longer-advises-users-to-retire-older-laptops-after-disclosing-unpatched-security-vulnerability",
+      "publishedAt": "2027-01-01T17:28:07+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-bacterial-debris-can-reset-cells-internal-8f7b5a16",
+      "channel": "tech",
+      "category": "hardware",
+      "categoryFa": "سخت‌افزار و تراشه",
+      "titleFa": "بقایای باکتری‌ها می‌تواند ساعت‌های داخلی سلول‌ها را تنظیم مجدد کند",
+      "titleEn": "Bacterial debris can reset cells' internal clocks",
+      "isPersianSource": false,
+      "summaryFa": "تقریباً در هر سلول بدن انسان، تعداد کمی پروتئین در یک چرخه که حدود ۲۴ ساعت طول می‌کشد، افزایش و کاهش می‌یابند و مانند یک ساعت داخلی عمل می‌کنند. این ساعت‌های سلولی با دریافت نشانه‌هایی از مواردی مانند نور، دما و زمان غذا خوردن، با دنیای بیرون هماهنگ می‌مانند. اکنون، تیمی به سرپرستی زیست‌شناسان، پریا کراسبی و ژاکلین کیمی در دانشگاه ادینبورگ و دانشگاه کالیفرنیا، سانتا کروز، دریافتند که باکتری‌ها نیز می‌توانند این ساعت‌های سلولی را تنظیم کنند. در ظروف آزمایشگاهی. این گزارش در حوزهٔ سخت‌افزار توسط رسانهٔ معتبر Ars Technica منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: سخت‌افزار و تراشه (سخت‌افزار)",
+        "منبع اصلی انتشار: Ars Technica"
+      ],
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2189065780-1152x648.jpg",
+      "sourceId": "ars-technica",
+      "sourceName": "Ars Technica",
+      "sourceHomepage": "https://arstechnica.com/",
+      "url": "https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks/",
+      "publishedAt": "2027-01-01T17:01:02+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-spacs-are-back-and-robot-makers-are-lining-6e41c9fc",
+      "channel": "tech",
+      "category": "ai",
+      "categoryFa": "هوش مصنوعی",
+      "titleFa": "SPACها بازگشته‌اند و سازندگان ربات‌ها در صف استفاده از آنها هستند",
+      "titleEn": "SPACs are back, and robot makers are lining up to use them",
+      "isPersianSource": false,
+      "summaryFa": "ادغام با شرکت‌های تملک با هدف خاص، مسیر ترجیحی برای ورود به بازارهای عمومی در سال 2026 بود. این گزارش در حوزهٔ هوش مصنوعی توسط رسانهٔ معتبر TechCrunch منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: هوش مصنوعی (هوش مصنوعی)",
+        "منبع اصلی انتشار: TechCrunch"
+      ],
+      "image": "https://techcrunch.com/wp-content/uploads/2018/02/tc-backlight-e1689786273147.png?w=1200",
+      "sourceId": "techcrunch",
+      "sourceName": "TechCrunch",
+      "sourceHomepage": "https://techcrunch.com/",
+      "url": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/",
+      "publishedAt": "2027-01-01T17:00:00+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-apple-s-new-year-blowout-record-low-mac-mi-0a71892a",
+      "channel": "tech",
+      "category": "gadgets",
+      "categoryFa": "گجت و موبایل",
+      "titleFa": "حراج بزرگ سال نو اپل: قیمت‌های بی‌سابقه مک مینی و استودیو آغازگر حراج‌های ۲۰۲۷",
+      "titleEn": "Apple's New Year Blowout: Record Low Mac Mini and Studio Prices Kick Off 2027 Sales",
+      "isPersianSource": false,
+      "summaryFa": "سال 2027 است و ما سال جدید را با بهترین تخفیف‌های مربوط به محصولات اپل که این هفته می‌توانید به‌صورت آنلاین پیدا کنید، آغاز می‌کنیم. بسیاری از این تخفیف‌ها با قیمت‌های پایینی که در ایام تعطیلات دیدیم (یا حتی از آنها بهتر هستند) برابری می‌کنند، از جمله Apple Watch Series 12، MacBook Air، Mac mini و موارد دیگر. توجه: MacRumors با برخی از این فروشندگان همکاری دارد. وقتی روی یک لینک کلیک می‌کنید و خریدی انجام می‌دهید، ممکن است مبلغ کمی به ما پرداخت شود که به ما کمک می‌کند سایت را فعال نگه داریم. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر MacRumors منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
+        "منبع اصلی انتشار: MacRumors"
+      ],
+      "image": "https://images.macrumors.com/article-new/2025/12/best-apple-deals-hero-glitter-blue.jpeg",
+      "sourceId": "macrumors",
+      "sourceName": "MacRumors",
+      "sourceHomepage": "https://www.macrumors.com/",
+      "url": "https://www.macrumors.com/2027/01/01/apples-new-year-blowout/",
+      "publishedAt": "2027-01-01T16:59:14+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-anthropic-says-it-unintentionally-sent-cha-774bc38c",
+      "channel": "tech",
+      "category": "ai",
+      "categoryFa": "هوش مصنوعی",
+      "titleFa": "Anthropic می‌گوید «ناخواسته» داده‌های چت و مکان را برای شخص ثالثی ارسال کرده است",
+      "titleEn": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+      "isPersianSource": false,
+      "summaryFa": "Anthropic اعلام کرد که «ناخواسته» عناوین چت Claude و داده‌های مکان را برای بیش از دو سال به پلتفرم پیشگیری از کلاهبرداری شخص ثالث، Sift، ارسال کرده است. Anthropic در به‌روزرسانی روز جمعه نوشت که «Sift به همه این داده‌ها نیاز ندارد و ما نباید آنها را ارسال می‌کردیم»، همانطور که قبلاً Axios و Business Insider گزارش داده بودند. در وب‌سایت Sift آمده است که این شرکت اطلاعاتی را درباره نحوه تعامل کاربران با یک پلتفرم جمع‌آوری می‌کند. این اعتراف تنها چند روز پس از حذف ماژول «Umber Finch» توسط Anthropic صورت گرفت. این گزارش در حوزهٔ هوش مصنوعی توسط رسانهٔ معتبر The Verge منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: هوش مصنوعی (هوش مصنوعی)",
+        "منبع اصلی انتشار: The Verge"
+      ],
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/STK269_ANTHROPIC_2_A.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "sourceId": "the-verge",
+      "sourceName": "The Verge",
+      "sourceHomepage": "https://www.theverge.com/",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "publishedAt": "2027-01-01T16:56:47+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-plaud-users-recordings-transcriptions-and-16beaebc",
+      "channel": "tech",
+      "category": "ai",
+      "categoryFa": "هوش مصنوعی",
+      "titleFa": "در یک نفوذ اخیر، به ضبط‌ها، رونویسی‌ها و خلاصه‌های هوش مصنوعی کاربران Plaud دسترسی پیدا شد",
+      "titleEn": "Plaud users' recordings, transcriptions and AI summaries were accessed in a recent breach",
+      "isPersianSource": false,
+      "summaryFa": "این نفوذ در 15 دسامبر کشف شد. این گزارش در حوزهٔ هوش مصنوعی توسط رسانهٔ معتبر Engadget منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: هوش مصنوعی (هوش مصنوعی)",
+        "منبع اصلی انتشار: Engadget · بازتاب هم‌زمان در 9to5Mac"
+      ],
+      "image": "https://www.engadget.com/img/gallery/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/l-intro-1798821958.jpg",
+      "sourceId": "engadget",
+      "sourceName": "Engadget",
+      "sourceHomepage": "https://www.engadget.com/",
+      "url": "https://www.engadget.com/2361670/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/",
+      "publishedAt": "2027-01-01T16:50:29+00:00",
+      "alsoReportedBy": [
+        "9to5Mac"
+      ],
+      "featured": false
+    },
+    {
+      "id": "tech-lenovo-legion-go-beam-handheld-teardown-co-887fd17e",
+      "channel": "tech",
+      "category": "hardware",
+      "categoryFa": "سخت‌افزار و تراشه",
+      "titleFa": "بررسی دقیق کنسول دستی Lenovo Legion Go Beam وجود پردازنده Snapdragon G2 Gen 1 را تأیید می‌کند",
+      "titleEn": "Lenovo Legion Go Beam handheld teardown confirms Snapdragon G2 Gen 1 processor",
+      "isPersianSource": false,
+      "summaryFa": "گواهی کنسول دستی گیمینگ اندرویدی Legion Go Beam لنوو، پردازنده کوالکام و حافظه SK hynix آن را فاش می‌کند. اکنون عکس‌های واقعی از کنسول دستی گیمینگ Legion Go Beam لنوو که قرار است به‌زودی عرضه شود، در دسترس داریم. این... به خواندن ادامه دهید: بررسی قطعات کنسول دستی Lenovo Legion Go Beam وجود پردازنده Snapdragon G2 Gen 1 را تأیید می‌کند. این گزارش در حوزهٔ سخت‌افزار توسط رسانهٔ معتبر VideoCardz منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: سخت‌افزار و تراشه (سخت‌افزار)",
+        "منبع اصلی انتشار: VideoCardz"
+      ],
+      "image": "https://cdn.videocardz.com/1/2027/01/LENOVO-LEGION-GO-BEAM-ANDROID-HANDHELD-8.webp",
+      "sourceId": "videocardz",
+      "sourceName": "VideoCardz",
+      "sourceHomepage": "https://videocardz.com/",
+      "url": "https://videocardz.com/newz/lenovo-legion-go-beam-handheld-teardown-confirms-snapdragon-g2-gen-1-processor",
+      "publishedAt": "2027-01-01T16:40:45+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
     {
       "id": "tech-meet-the-nsa-s-top-secret-hidden-figures-t-4729e91e",
       "channel": "tech",
@@ -290,7 +1132,7 @@
       "url": "https://arstechnica.com/science/2027/01/meet-the-nsas-top-secret-hidden-figures-the-queens-of-code/",
       "publishedAt": "2027-01-01T16:21:15+00:00",
       "alsoReportedBy": [],
-      "featured": true
+      "featured": false
     },
     {
       "id": "tech-anthropic-s-ongoing-privacy-firestorm-test-fe8ece1b",
@@ -312,7 +1154,7 @@
       "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropics-ongoing-privacy-firestorm-tests-the-case-for-locally-run-ai-2027-sets-the-stage-for-a-fierce-battle-between-open-weights-and-cloud-models",
       "publishedAt": "2027-01-01T16:20:00+00:00",
       "alsoReportedBy": [],
-      "featured": true
+      "featured": false
     },
     {
       "id": "tech-plaud-says-data-breach-compromised-user-re-51b59154",
@@ -325,7 +1167,7 @@
       "summaryFa": "کاربرانی که سخت‌افزار ضبط Plaud AI و اشتراک داده دارند، اطلاعیه‌ای از سوی این شرکت دریافت کردند که در آن اعلام شده بود یک «حادثه امنیت سایبری» رخ داده است. این نفوذ بر فایل‌های ضبط‌شده توسط کاربران و متن‌های پیاده‌شده ذخیره شده در برنامه تأثیر گذاشت. بیشتر…. این گزارش در حوزهٔ نرم‌افزار و امنیت توسط رسانهٔ معتبر 9to5Google منتشر شده است.",
       "highlightsFa": [
         "دسته‌بندی موضوعی: نرم‌افزار و امنیت (نرم‌افزار و امنیت)",
-        "منبع اصلی انتشار: 9to5Google · بازتاب هم‌زمان در 9to5Mac"
+        "منبع اصلی انتشار: 9to5Google"
       ],
       "image": "https://9to5google.com/wp-content/uploads/sites/4/2025/06/Desk-Roundup-2025-Plaud-Note-2.jpg?quality=82&strip=all&w=1600",
       "sourceId": "9to5google",
@@ -336,7 +1178,7 @@
       "alsoReportedBy": [
         "9to5Mac"
       ],
-      "featured": true
+      "featured": false
     },
     {
       "id": "tech-apple-wallet-driver-s-licenses-on-iphone-c-da7e29bc",
@@ -1083,844 +1925,6 @@
       "sourceHomepage": "https://www.sakhtafzarmag.com/",
       "url": "https://sakhtafzarmag.com/lenovo-legion-y7000x-wuthering-waves-edition/",
       "publishedAt": "2027-01-01T12:30:00+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-s27-d86f219c",
-      "channel": "tech",
-      "category": "gadgets",
-      "categoryFa": "گجت و موبایل",
-      "titleFa": "سامسونگ احتمالاً قیمت سری گلکسی S27 را ۱۰ درصد افزایش می‌دهد",
-      "titleEn": "",
-      "isPersianSource": true,
-      "summaryFa": "منابع غیررسمی از افزایش قیمت هنگام عرضه سری گلکسی S27 در مقایسه با نسل پیشین خبر می‌دهند. The post سامسونگ احتمالاً قیمت سری گلکسی S27 را ۱۰ درصد افزایش می‌دهد appeared first on دیجیاتو. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر دیجیاتو منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
-        "منبع اصلی انتشار: دیجیاتو"
-      ],
-      "image": "https://static.digiato.com/digiato/2027/01/image-8.jpg",
-      "sourceId": "digiato",
-      "sourceName": "دیجیاتو",
-      "sourceHomepage": "https://digiato.com/",
-      "url": "https://digiato.com/mobile/memory-costs-make-galaxy-s27-more-expensive",
-      "publishedAt": "2027-01-01T12:12:16+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-this-countertop-appliance-is-the-cleanest-b9971325",
-      "channel": "tech",
-      "category": "gadgets",
-      "categoryFa": "گجت و موبایل",
-      "titleFa": "این دستگاه روی‌میزی تمیزترین و سریع‌ترین روش برای تهیه بیکن است (ماکروویو نیست)",
-      "titleEn": "This Countertop Appliance Is the Cleanest, Fastest Way to Make Bacon (It’s Not the Microwave)",
-      "isPersianSource": false,
-      "summaryFa": "من بیکن را به سه روش درست کردم تا سریع‌ترین و آسان‌ترین روش برای تهیه نوارهای ترد بیکن را پیدا کنم. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر CNET منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
-        "منبع اصلی انتشار: CNET"
-      ],
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/840e3300-76bd-4efb-b464-ee4613d489a5.jpg",
-      "sourceId": "cnet",
-      "sourceName": "CNET",
-      "sourceHomepage": "https://www.cnet.com/",
-      "url": "https://www.cnet.com/home/kitchen-and-household/the-fastest-cleanest-way-to-make-bacon/",
-      "publishedAt": "2027-01-01T12:08:03+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-physical-ai-s-big-year-came-with-warning-s-5085c481",
-      "channel": "tech",
-      "category": "ai",
-      "categoryFa": "هوش مصنوعی",
-      "titleFa": "سال مهم هوش مصنوعی فیزیکی با نشانه‌های هشداردهنده مبنی بر کاهش احتمالی سرعت پیشرفت همراه بود",
-      "titleEn": "Physical AI’s big year came with warning signs of a possible slowdown",
-      "isPersianSource": false,
-      "summaryFa": "از انجام مأموریت‌های جنگی در اوکراین گرفته تا طبقه‌بندی و تحویل بسته‌های آمازون در محله‌های حومه شهر، ربات‌ها و پهپادها در سال 2026 با استفاده بی‌سابقه از آنها بسیار رایج‌تر شدند—و این حتی شامل تبلیغات بی‌وقفه پیرامون تعداد کمی از ربات‌های انسان‌نما که به ربات‌های باسابقه در انبارها و کارخانه‌ها می‌پیوندند، نمی‌شود. بسیاری از این ربات‌ها و پهپادها به طور فزاینده‌ای خودمختار شده‌اند و برای حس کردن و واکنش نشان دادن به شرایط، به مدل‌های هوش مصنوعی متکی هستند. این گزارش در حوزهٔ هوش مصنوعی توسط رسانهٔ معتبر Ars Technica منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: هوش مصنوعی (هوش مصنوعی)",
-        "منبع اصلی انتشار: Ars Technica"
-      ],
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Amazon-delivery-drones-in-Papillon-1152x648.jpg",
-      "sourceId": "ars-technica",
-      "sourceName": "Ars Technica",
-      "sourceHomepage": "https://arstechnica.com/",
-      "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
-      "publishedAt": "2027-01-01T12:00:59+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-carplay-ultra-s-rollout-stalled-completely-ed998d7c",
-      "channel": "tech",
-      "category": "gadgets",
-      "categoryFa": "گجت و موبایل",
-      "titleFa": "رونمایی از CarPlay Ultra در سال 2026 کاملاً متوقف شد",
-      "titleEn": "CarPlay Ultra's Rollout Stalled Completely in 2026",
-      "isPersianSource": false,
-      "summaryFa": "در ماه می ۲۰۲۵، اپل CarPlay Ultra را عرضه کرد، نسخه نسل بعدی CarPlay که مدت‌ها انتظارش را می‌کشیدیم و اولین بار در سال ۲۰۲۲ پیش‌نمایش آن ارائه شد. متأسفانه، اکنون سال ۲۰۲۷ است و CarPlay Ultra همچنان محدود به خودروهای خاص Aston Martin با قیمت‌های شش رقمی است. اینکه CarPlay Ultra در سال 2026 به هیچ خودروی جدیدی گسترش پیدا نکرد، یک نقطه عطف ناامیدکننده است، اما امیدواریم عرضه آن امسال ادامه یابد. مجموعه مرتبط: CarPlay برچسب: CarPlay Ultra انجمن مرتبط: HomePod، HomeView، CarPlay – Home. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر MacRumors منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
-        "منبع اصلی انتشار: MacRumors"
-      ],
-      "image": "https://images.macrumors.com/article-new/2026/02/Aston-Martin-CarPlay-Ultra-Screen.jpg",
-      "sourceId": "macrumors",
-      "sourceName": "MacRumors",
-      "sourceHomepage": "https://www.macrumors.com/",
-      "url": "https://www.macrumors.com/2027/01/01/carplay-ultra-disappointing-milestone/",
-      "publishedAt": "2027-01-01T12:00:09+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-hyte-y50-review-a-pc-case-with-endless-aur-fdf732cb",
-      "channel": "tech",
-      "category": "software",
-      "categoryFa": "نرم‌افزار و امنیت",
-      "titleFa": "بررسی Hyte Y50: کیس کامپیوتری با جلوه‌ای بی‌نهایت",
-      "titleEn": "Hyte Y50 Review: A PC Case With Endless Aura",
-      "isPersianSource": false,
-      "summaryFa": "Hyte طراحی نمادین آکواریومی خود را با قیمت زیر 100 دلار و با بسیاری از ویژگی‌های برتر عرضه می‌کند. این گزارش در حوزهٔ نرم‌افزار و امنیت توسط رسانهٔ معتبر Wired منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: نرم‌افزار و امنیت (نرم‌افزار و امنیت)",
-        "منبع اصلی انتشار: Wired"
-      ],
-      "image": "https://media.wired.com/photos/6b30ba833aa86e463c042af1/master/pass/Review--Hyte-Y50-RGB-Essential-Aesthetics-Case.jpg",
-      "sourceId": "wired",
-      "sourceName": "Wired",
-      "sourceHomepage": "https://www.wired.com/",
-      "url": "https://www.wired.com/review/hyte-y50/",
-      "publishedAt": "2027-01-01T12:00:00+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-systemd-s-security-model-documented-with-w-4c6ba8cc",
-      "channel": "tech",
-      "category": "software",
-      "categoryFa": "نرم‌افزار و امنیت",
-      "titleFa": "مدل امنیتی systemd با ذکر اینکه چه چیزی یک آسیب‌پذیری امنیتی را تشکیل می‌دهد، مستند شده است",
-      "titleEn": "systemd's Security Model Documented With What Constitutes A Security Vulnerability",
-      "isPersianSource": false,
-      "summaryFa": "گزارش جدید Phoronix دربارهٔ «مدل امنیتی systemd با ذکر اینکه چه چیزی یک آسیب‌پذیری امنیتی را تشکیل می‌دهد، مستند شده است» در بخش نرم‌افزار و امنیت منتشر شد که جنبه‌های فنی و تازه‌ترین جزئیات این رویداد را بررسی می‌کند. برای مطالعهٔ متن کامل، تحلیل‌ها و جزئیات اصلی می‌توانید از طریق لینک مرجع اقدام کنید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: نرم‌افزار و امنیت (نرم‌افزار و امنیت)",
-        "منبع اصلی انتشار: Phoronix"
-      ],
-      "image": "",
-      "sourceId": "phoronix",
-      "sourceName": "Phoronix",
-      "sourceHomepage": "https://www.phoronix.com/",
-      "url": "https://www.phoronix.com/news/systemd-Security-Model",
-      "publishedAt": "2027-01-01T11:58:05+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-felix86-emulator-for-x86-64-games-apps-on-faf666ea",
-      "channel": "tech",
-      "category": "software",
-      "categoryFa": "نرم‌افزار و امنیت",
-      "titleFa": "شبیه‌ساز Felix86 برای بازی‌ها/برنامه‌های x86_64 در RISC-V تا 83% عملکرد بومی",
-      "titleEn": "Felix86 Emulator For x86_64 Games/Apps On RISC-V Up To 83% The Native Performance",
-      "isPersianSource": false,
-      "summaryFa": "گزارش جدید Phoronix دربارهٔ «شبیه‌ساز Felix86 برای بازی‌ها/برنامه‌های x86_64 در RISC-V تا 83% عملکرد بومی» در بخش نرم‌افزار و امنیت منتشر شد که جنبه‌های فنی و تازه‌ترین جزئیات این رویداد را بررسی می‌کند. برای مطالعهٔ متن کامل، تحلیل‌ها و جزئیات اصلی می‌توانید از طریق لینک مرجع اقدام کنید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: نرم‌افزار و امنیت (نرم‌افزار و امنیت)",
-        "منبع اصلی انتشار: Phoronix"
-      ],
-      "image": "",
-      "sourceId": "phoronix",
-      "sourceName": "Phoronix",
-      "sourceHomepage": "https://www.phoronix.com/",
-      "url": "https://www.phoronix.com/news/Felix86-83p-Native-Performance",
-      "publishedAt": "2027-01-01T11:48:33+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-best-humidifier-for-home-travel-more-2026-1149f479",
-      "channel": "tech",
-      "category": "ai",
-      "categoryFa": "هوش مصنوعی",
-      "titleFa": "بهترین دستگاه بخور برای خانه، سفر و موارد دیگر (2026)",
-      "titleEn": "Best Humidifier for Home, Travel & More (2026)",
-      "isPersianSource": false,
-      "summaryFa": "گزارش جدید Wired دربارهٔ «بهترین دستگاه بخور برای خانه، سفر و موارد دیگر (2026)» در بخش هوش مصنوعی منتشر شد که جنبه‌های فنی و تازه‌ترین جزئیات این رویداد را بررسی می‌کند. برای مطالعهٔ متن کامل، تحلیل‌ها و جزئیات اصلی می‌توانید از طریق لینک مرجع اقدام کنید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: هوش مصنوعی (هوش مصنوعی)",
-        "منبع اصلی انتشار: Wired"
-      ],
-      "image": "https://media.wired.com/photos/6b25cac6e8a605bae26b5ded/master/pass/The-Best-Humidifiers-for-Dry-Winter-Air.jpg",
-      "sourceId": "wired",
-      "sourceName": "Wired",
-      "sourceHomepage": "https://www.wired.com/",
-      "url": "https://www.wired.com/story/best-humidifiers/",
-      "publishedAt": "2027-01-01T11:34:00+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-best-portable-blenders-of-2027-ninja-nutri-9c48c8b9",
-      "channel": "tech",
-      "category": "software",
-      "categoryFa": "نرم‌افزار و امنیت",
-      "titleFa": "Best Portable Blenders of 2027: Ninja, Nutribullet",
-      "titleEn": "Best Portable Blenders of 2027: Ninja, Nutribullet",
-      "isPersianSource": false,
-      "summaryFa": "گزارش جدید Wired دربارهٔ «Best Portable Blenders of 2027: Ninja, Nutribullet» در بخش نرم‌افزار و امنیت منتشر شد که جنبه‌های فنی و تازه‌ترین جزئیات این رویداد را بررسی می‌کند. برای مطالعهٔ متن کامل، تحلیل‌ها و جزئیات اصلی می‌توانید از طریق لینک مرجع اقدام کنید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: نرم‌افزار و امنیت (نرم‌افزار و امنیت)",
-        "منبع اصلی انتشار: Wired"
-      ],
-      "image": "https://media.wired.com/photos/6b29f345b19646b1c0eb802a/master/pass/The-Best-Portable-Blenders-Can-Finally-Crush-Ice.jpg",
-      "sourceId": "wired",
-      "sourceName": "Wired",
-      "sourceHomepage": "https://www.wired.com/",
-      "url": "https://www.wired.com/story/best-portable-blenders-2027/",
-      "publishedAt": "2027-01-01T11:09:00+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-intel-arc-b580-gains-55-performance-on-lin-894fbbe7",
-      "channel": "tech",
-      "category": "hardware",
-      "categoryFa": "سخت‌افزار و تراشه",
-      "titleFa": "Intel Arc B580 در یک سال 55 درصد عملکرد در لینوکس افزایش می‌دهد",
-      "titleEn": "Intel Arc B580 gains 55% performance on Linux in one year",
-      "isPersianSource": false,
-      "summaryFa": "گزارش جدید VideoCardz دربارهٔ «Intel Arc B580 در یک سال 55 درصد عملکرد در لینوکس افزایش می‌دهد» در بخش سخت‌افزار منتشر شد که جنبه‌های فنی و تازه‌ترین جزئیات این رویداد را بررسی می‌کند. برای مطالعهٔ متن کامل، تحلیل‌ها و جزئیات اصلی می‌توانید از طریق لینک مرجع اقدام کنید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: سخت‌افزار و تراشه (سخت‌افزار)",
-        "منبع اصلی انتشار: VideoCardz · بازتاب هم‌زمان در Phoronix"
-      ],
-      "image": "https://cdn.videocardz.com/1/2024/12/ARC-B580.jpg",
-      "sourceId": "videocardz",
-      "sourceName": "VideoCardz",
-      "sourceHomepage": "https://videocardz.com/",
-      "url": "https://videocardz.com/newz/intel-arc-b580-gains-55-performance-on-linux-in-one-year",
-      "publishedAt": "2027-01-01T10:22:09+00:00",
-      "alsoReportedBy": [
-        "Phoronix"
-      ],
-      "featured": false
-    },
-    {
-      "id": "tech-tech-57ef8bcc",
-      "channel": "tech",
-      "category": "software",
-      "categoryFa": "نرم‌افزار و امنیت",
-      "titleFa": "دانشجویان روستانشین به اینترنت باکیفیت و امکانات آموزشی دسترسی ندارند",
-      "titleEn": "",
-      "isPersianSource": true,
-      "summaryFa": "معاون هماهنگی و برنامه‌ریزی دانشگاه آزاد اسلامی استان چهارمحال و بختیاری، ضمن انتقاد از عدم رفع دغدغه اینترنتی دانشجویان روستانشین، تأکید کرد که آن‌ها باید بتوانند بدون محدودیت ناشی از محل سکونت، به اینترنت باکیفیت دسترسی داشته باشند و از امکانات آموزشی و سامانه‌های دانشگاهی بهره‌مند شوند. در نشست بررسی مسائل و چالش‌های حوزه ارتباطات و فناوری اطلاعات دانشگاه‌های استان چهارمحال و بختیاری، افراد حاضر بر الزام تقویت زیرساخت‌های ارتباطی، توسعه پهنای باند اینترنت و تسهیل دسترسی دانشجویان و استادان به خدمات آنلاین تأکید داشتند. نادر پورارشد، معاون هماهنگی دانشگاه آزاد اسلامی این استان، با اشاره به گسترش استفاده از. این گزارش در حوزهٔ نرم‌افزار و امنیت توسط رسانهٔ معتبر سخت‌افزار مگ منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: نرم‌افزار و امنیت (نرم‌افزار و امنیت)",
-        "منبع اصلی انتشار: سخت‌افزار مگ"
-      ],
-      "image": "https://sakhtafzarmag.com/wp-content/uploads/2027/01/student-college-not-having-internet_11zon-576x324.jpg",
-      "sourceId": "sakhtafzarmag",
-      "sourceName": "سخت‌افزار مگ",
-      "sourceHomepage": "https://www.sakhtafzarmag.com/",
-      "url": "https://sakhtafzarmag.com/rural-students-lack-quality-internet-education-iran/",
-      "publishedAt": "2027-01-01T09:30:00+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-asus-mystery-graphics-card-features-triple-6879c381",
-      "channel": "tech",
-      "category": "hardware",
-      "categoryFa": "سخت‌افزار و تراشه",
-      "titleFa": "ASUS mystery graphics card features triple-fan cooling design, launches at CES 2027",
-      "titleEn": "ASUS mystery graphics card features triple-fan cooling design, launches at CES 2027",
-      "isPersianSource": false,
-      "summaryFa": "گزارش جدید VideoCardz دربارهٔ «ASUS mystery graphics card features triple-fan cooling design, launches at CES 2027» در بخش سخت‌افزار منتشر شد که جنبه‌های فنی و تازه‌ترین جزئیات این رویداد را بررسی می‌کند. برای مطالعهٔ متن کامل، تحلیل‌ها و جزئیات اصلی می‌توانید از طریق لینک مرجع اقدام کنید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: سخت‌افزار و تراشه (سخت‌افزار)",
-        "منبع اصلی انتشار: VideoCardz"
-      ],
-      "image": "https://cdn.videocardz.com/1/2027/01/ASUS-CES-2027-NEW-GPU_vcz.webp",
-      "sourceId": "videocardz",
-      "sourceName": "VideoCardz",
-      "sourceHomepage": "https://videocardz.com/",
-      "url": "https://videocardz.com/newz/asus-mystery-graphics-card-features-triple-fan-cooling-design-launches-at-ces-2027",
-      "publishedAt": "2027-01-01T09:16:11+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-apple-just-broke-a-tradition-it-held-for-1-5247934e",
-      "channel": "tech",
-      "category": "gadgets",
-      "categoryFa": "گجت و موبایل",
-      "titleFa": "Apple Just Broke a Tradition It Held for 19 Years",
-      "titleEn": "Apple Just Broke a Tradition It Held for 19 Years",
-      "isPersianSource": false,
-      "summaryFa": "گزارش جدید MacRumors دربارهٔ «Apple Just Broke a Tradition It Held for 19 Years» در بخش گجت و محصولات دیجیتال منتشر شد که جنبه‌های فنی و تازه‌ترین جزئیات این رویداد را بررسی می‌کند. برای مطالعهٔ متن کامل، تحلیل‌ها و جزئیات اصلی می‌توانید از طریق لینک مرجع اقدام کنید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
-        "منبع اصلی انتشار: MacRumors"
-      ],
-      "image": "https://images.macrumors.com/article-new/2023/09/Apple-Logo-Spotlight.jpg",
-      "sourceId": "macrumors",
-      "sourceName": "MacRumors",
-      "sourceHomepage": "https://www.macrumors.com/",
-      "url": "https://www.macrumors.com/2027/01/01/apple-just-broke-a-tradition-of-19-years/",
-      "publishedAt": "2027-01-01T08:01:11+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-tech-9af24a33",
-      "channel": "tech",
-      "category": "ai",
-      "categoryFa": "هوش مصنوعی",
-      "titleFa": "ایجنت‌های هوش مصنوعی، مشتریان جدید صنف طلا هستند",
-      "titleEn": "",
-      "isPersianSource": true,
-      "summaryFa": "فعالان صنعت طلای آنلاین معتقدند ایجنت‌های هوش مصنوعی، مشتریان جدید صنف طلا هستند و حرکت به سمت هوشمندسازی و اقتصاد ایجنت‌ها مستلزم همراهی صنف سنتی با تحولات فناوری است. به اعتقاد آنها تحول دیجیتال در صنف طلا به معنای کنار گذاشتن تجربه، دانش، اعتماد و مناسبات سنتی بازار نیست و فناوری صرفا با استفاده از این ظرفیت‌هاست که می‌تواند به تقویت کسب‌وکارهای صنعت طلا کمک کند. به گزارش پیوست، عبدالرضا عسگرخانی، مدیرعامل داریک، در پنل «تحول دیجیتال در صنعت طلا» با اشاره به نقش فناوری در توسعه این صنعت گفت: تکنولوژی ابزاری برای رشد و توسعه صنعتی است و نباید آن را زنگ خطری برای سنت دانست. بخش سنتی نباید و در نهایت هم. این گزارش در حوزهٔ هوش مصنوعی توسط رسانهٔ معتبر پیوست منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: هوش مصنوعی (هوش مصنوعی)",
-        "منبع اصلی انتشار: پیوست"
-      ],
-      "image": "https://peivast.com/wp-content/uploads/2027/01/Screenshot_20270101_102957_Gallery.jpg",
-      "sourceId": "peivast",
-      "sourceName": "پیوست",
-      "sourceHomepage": "https://peivast.com/",
-      "url": "https://peivast.com/p/274162",
-      "publishedAt": "2027-01-01T07:51:10+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-tech-208bf8f4",
-      "channel": "tech",
-      "category": "ai",
-      "categoryFa": "هوش مصنوعی",
-      "titleFa": "الیزابت هولمز با مدارک جدید همچنان برای اثبات بی‌گناهی خود تلاش می‌کند",
-      "titleEn": "",
-      "isPersianSource": true,
-      "summaryFa": "هولمز همچنان در زندان است و تاریخ آزادی پیش‌بینی‌شده او فوریه ۲۰۳۰ خواهد بود. The post الیزابت هولمز با مدارک جدید همچنان برای اثبات بی‌گناهی خود تلاش می‌کند appeared first on دیجیاتو. این گزارش در حوزهٔ هوش مصنوعی توسط رسانهٔ معتبر دیجیاتو منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: هوش مصنوعی (هوش مصنوعی)",
-        "منبع اصلی انتشار: دیجیاتو"
-      ],
-      "image": "https://static.digiato.com/digiato/2027/01/1x-1.webp",
-      "sourceId": "digiato",
-      "sourceName": "دیجیاتو",
-      "sourceHomepage": "https://digiato.com/",
-      "url": "https://digiato.com/interdisciplinary/elizabeth-holmes-still-fighting-her-conviction",
-      "publishedAt": "2027-01-01T07:23:57+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-tech-02718891",
-      "channel": "tech",
-      "category": "gadgets",
-      "categoryFa": "گجت و موبایل",
-      "titleFa": "کوچک‌ترین دوربین سینمایی جهان با قیمت باورنکردنی معرفی شد",
-      "titleEn": "",
-      "isPersianSource": true,
-      "summaryFa": "شرکت اوسمو از Osmocam رونمایی کرد؛ محصولی با قیمت باورنکردنی که ادعا می‌شود کوچک‌ترین دوربین سینمایی جهان است. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر زومیت منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
-        "منبع اصلی انتشار: زومیت"
-      ],
-      "image": "https://api2.zoomit.ir/media/osmo-mini-cinema-camera-6b37400ec560169f81bc1f23?w=1920&q=75",
-      "sourceId": "zoomit",
-      "sourceName": "زومیت",
-      "sourceHomepage": "https://www.zoomit.ir/",
-      "url": "https://www.zoomit.ir/camera/474212-osmocam-smallest-cinema-camera-revealed/",
-      "publishedAt": "2027-01-01T07:10:00+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-tech-7ec1689d",
-      "channel": "tech",
-      "category": "ai",
-      "categoryFa": "هوش مصنوعی",
-      "titleFa": "آنتروپیک ناخواسته اطلاعات کاربران را در اختیار یک شرکت ضدتقلب می‌گذاشت",
-      "titleEn": "",
-      "isPersianSource": true,
-      "summaryFa": "این اطلاعات ممکن است در مواردی شامل بخش‌هایی از متن پرامپت‌ها نیز بوده باشند. The post آنتروپیک ناخواسته اطلاعات کاربران را در اختیار یک شرکت ضدتقلب می‌گذاشت appeared first on دیجیاتو. این گزارش در حوزهٔ هوش مصنوعی توسط رسانهٔ معتبر دیجیاتو منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: هوش مصنوعی (هوش مصنوعی)",
-        "منبع اصلی انتشار: دیجیاتو"
-      ],
-      "image": "https://static.digiato.com/digiato/2027/01/Anthropic-AI-Data-Flow-Shield.jpg",
-      "sourceId": "digiato",
-      "sourceName": "دیجیاتو",
-      "sourceHomepage": "https://digiato.com/",
-      "url": "https://digiato.com/artificial-intelligence/anthropic-says-it-sent-chat-titles-to-sift",
-      "publishedAt": "2027-01-01T07:09:08+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-1404-21eec7e7",
-      "channel": "tech",
-      "category": "software",
-      "categoryFa": "نرم‌افزار و امنیت",
-      "titleFa": "بازگشت افت سرعت اینترنت در برخی استان‌ها؛ مقایسه وضعیت فعلی با اختلال‌های گسترده دی‌ماه 1404",
-      "titleEn": "",
-      "isPersianSource": true,
-      "summaryFa": "بررسی داده‌های سامانه‌های پایش اینترنت نشان می‌دهد با وجود برقرار بودن اتصال اینترنت در سطح کشور، کاربران در برخی مناطق همچنان با افت سرعت، ناپایداری ارتباط و اختلال در دسترسی به سرویس‌های بین‌المللی مواجه هستند. آن‌ها بازگشت افت سرعت حال حاضر را به وضعیت اینترنت در دی‌ماه سال گذشته تشبیه می‌کنند. در میان جدیدترین اخبار داخلی، شاخص‌های ملی پایش شبکه از برقراری ارتباط اینترنتی در ایران حکایت دارند؛ اما گزارش‌های کاربران نشان می‌دهد کیفیت دسترسی به اینترنت در تمامی مناطق وضعیت مطلوبی ندارد. طبق اطلاعات داشبورد پایش اینترنت نبض، شاخص‌های اتصال در سطح ملی همچنان در محدوده الگوی معمول قرار دارند؛ بااین‌حال، بررسی. این گزارش در حوزهٔ نرم‌افزار و امنیت توسط رسانهٔ معتبر سخت‌افزار مگ منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: نرم‌افزار و امنیت (نرم‌افزار و امنیت)",
-        "منبع اصلی انتشار: سخت‌افزار مگ"
-      ],
-      "image": "https://sakhtafzarmag.com/wp-content/uploads/2027/01/net_2027_11zon_11zon-2-576x324.jpg",
-      "sourceId": "sakhtafzarmag",
-      "sourceName": "سخت‌افزار مگ",
-      "sourceHomepage": "https://www.sakhtafzarmag.com/",
-      "url": "https://sakhtafzarmag.com/users-compare-internet-status-past-outages/",
-      "publishedAt": "2027-01-01T07:00:00+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-tech-48674955",
-      "channel": "tech",
-      "category": "ai",
-      "categoryFa": "هوش مصنوعی",
-      "titleFa": "اپتیموس در زمین فوتبال؛ تسلا ویدیویی از نسل سوم ربات انسان‌نمای خود منتشر کرد [تماشا کنید]",
-      "titleEn": "",
-      "isPersianSource": true,
-      "summaryFa": "تسلا از توانایی‌های نسل سوم ربات انسان‌نمای اپتیموس با نمایش فوتبال بازی‌کردن، حمل مبل و برداشتن اشیا پرده برداشت. The post اپتیموس در زمین فوتبال؛ تسلا ویدیویی از نسل سوم ربات انسان‌نمای خود منتشر کرد [تماشا کنید] appeared first on دیجیاتو. این گزارش در حوزهٔ هوش مصنوعی توسط رسانهٔ معتبر دیجیاتو منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: هوش مصنوعی (هوش مصنوعی)",
-        "منبع اصلی انتشار: دیجیاتو"
-      ],
-      "image": "https://static.digiato.com/digiato/2027/01/optimus-gen-3-soccer-duel-UI4Ls4Eqyji8GDINDEiPC2isbaDFp5.webp",
-      "sourceId": "digiato",
-      "sourceName": "دیجیاتو",
-      "sourceHomepage": "https://digiato.com/",
-      "url": "https://digiato.com/robotics/tesla-optimus-gen-3-autonomous-soccer",
-      "publishedAt": "2027-01-01T06:48:47+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-s27-c0151ce6",
-      "channel": "tech",
-      "category": "ai",
-      "categoryFa": "هوش مصنوعی",
-      "titleFa": "سامسونگ برای تقویت هوش مصنوعی گلکسی S27 دست‌به‌کار شد",
-      "titleEn": "",
-      "isPersianSource": true,
-      "summaryFa": "سامسونگ با تمدید قرارداد همکاری با شرکت کره‌ای Nota AI، عملکرد پردازش هوش مصنوعی آفلاین را در پرچمداران آینده بهبود می‌دهد. این گزارش در حوزهٔ هوش مصنوعی توسط رسانهٔ معتبر زومیت منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: هوش مصنوعی (هوش مصنوعی)",
-        "منبع اصلی انتشار: زومیت"
-      ],
-      "image": "https://api2.zoomit.ir/media/galaxy-s26-ultra-32-69ee13ba5a250b7e867c833e?w=1920&q=75",
-      "sourceId": "zoomit",
-      "sourceName": "زومیت",
-      "sourceHomepage": "https://www.zoomit.ir/",
-      "url": "https://www.zoomit.ir/mobile/474209-samsung-galaxy-s27-nota-ai/",
-      "publishedAt": "2027-01-01T06:40:00+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-tech-f2aad27e",
-      "channel": "tech",
-      "category": "hardware",
-      "categoryFa": "سخت‌افزار و تراشه",
-      "titleFa": "آخرین مک‌بوک پرو ۱۵ اینچی اپل رسماً «منسوخ» اعلام شد",
-      "titleEn": "",
-      "isPersianSource": true,
-      "summaryFa": "اپل مک‌بوک پرو ۱۵ اینچی سال ۲۰۱۹ را به فهرست کالاهای منسوخ خود اضافه کرد و به پشتیبانی سخت‌افزاری آن پایان داد. این گزارش در حوزهٔ سخت‌افزار توسط رسانهٔ معتبر زومیت منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: سخت‌افزار و تراشه (سخت‌افزار)",
-        "منبع اصلی انتشار: زومیت"
-      ],
-      "image": "https://api2.zoomit.ir/media/macbook-pro-15-inch-laptop-6b373f2cc560169f81bc1f21?w=1920&q=75",
-      "sourceId": "zoomit",
-      "sourceName": "زومیت",
-      "sourceHomepage": "https://www.zoomit.ir/",
-      "url": "https://www.zoomit.ir/laptop/474211-apple-declares-15-inch-macbook-pro-obsolete/",
-      "publishedAt": "2027-01-01T06:20:00+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-tech-867fcb90",
-      "channel": "tech",
-      "category": "gadgets",
-      "categoryFa": "گجت و موبایل",
-      "titleFa": "عملکرد درخشان سازنده آیفون؛ اپل سال ۲۰۲۶ را با رشد ۲۴ درصدی سهام به پایان رساند",
-      "titleEn": "",
-      "isPersianSource": true,
-      "summaryFa": "اپل همچنین سال ۲۰۲۶ را با ارزش بازار ۴.۹ تریلیون دلار به پایان رساند. The post عملکرد درخشان سازنده آیفون؛ اپل سال ۲۰۲۶ را با رشد ۲۴ درصدی سهام به پایان رساند appeared first on دیجیاتو. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر دیجیاتو منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
-        "منبع اصلی انتشار: دیجیاتو"
-      ],
-      "image": "https://static.digiato.com/digiato/2025/08/apple-logo.jpg",
-      "sourceId": "digiato",
-      "sourceName": "دیجیاتو",
-      "sourceHomepage": "https://digiato.com/",
-      "url": "https://digiato.com/articles/apple-stock-closes-2026-up-24",
-      "publishedAt": "2027-01-01T06:09:53+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-30-off-canon-promo-codes-january-2026-d5fc2b27",
-      "channel": "tech",
-      "category": "software",
-      "categoryFa": "نرم‌افزار و امنیت",
-      "titleFa": "30% تخفیف برای کدهای تبلیغاتی Canon | ژانویه 2026",
-      "titleEn": "30% Off Canon Promo Codes | January 2026",
-      "isPersianSource": false,
-      "summaryFa": "10% یا 30% اضافی با کدهای کوپن Canon، به علاوه تا 1600 دلار در دوربین‌ها، چاپگرها و موارد دیگر در ژانویه 2027 صرفه‌جویی کنید. این گزارش در حوزهٔ نرم‌افزار و امنیت توسط رسانهٔ معتبر Wired منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: نرم‌افزار و امنیت (نرم‌افزار و امنیت)",
-        "منبع اصلی انتشار: Wired"
-      ],
-      "image": "https://media.wired.com/photos/66ea077251891e6d3cb5d5cf/master/pass/WIRED-Coupons-3.jpg",
-      "sourceId": "wired",
-      "sourceName": "Wired",
-      "sourceHomepage": "https://www.wired.com/",
-      "url": "https://www.wired.com/story/canon-promo-code/",
-      "publishedAt": "2027-01-01T06:00:00+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-google-workspace-promo-codes-14-off-for-ja-4ae3a865",
-      "channel": "tech",
-      "category": "software",
-      "categoryFa": "نرم‌افزار و امنیت",
-      "titleFa": "کدهای تبلیغاتی Google Workspace: 14٪ تخفیف برای ژانویه 2027",
-      "titleEn": "Google Workspace Promo Codes: 14% Off for January 2027",
-      "isPersianSource": false,
-      "summaryFa": "با کوپن های اختصاصی Google Workspace از WIRED، بهره وری خود را افزایش دهید و پس انداز کنید. تا 14٪ تخفیف برای برنامه های سه ماهه، از جمله سطوح Starter، Standard، و Plus دریافت کنید. این گزارش در حوزهٔ نرم‌افزار و امنیت توسط رسانهٔ معتبر Wired منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: نرم‌افزار و امنیت (نرم‌افزار و امنیت)",
-        "منبع اصلی انتشار: Wired"
-      ],
-      "image": "https://media.wired.com/photos/67b63b967f8fc45af4896200/master/pass/WIRED-Coupons-R2_7.png",
-      "sourceId": "wired",
-      "sourceName": "Wired",
-      "sourceHomepage": "https://www.wired.com/",
-      "url": "https://www.wired.com/story/google-workspace-promo-code/",
-      "publishedAt": "2027-01-01T06:00:00+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-paramount-coupon-codes-and-deals-for-janua-f1bd47ca",
-      "channel": "tech",
-      "category": "software",
-      "categoryFa": "نرم‌افزار و امنیت",
-      "titleFa": "کدها و معاملات کوپن Paramount+ برای ژانویه 2027",
-      "titleEn": "Paramount+ Coupon Codes and Deals for January 2027",
-      "isPersianSource": false,
-      "summaryFa": "با جدیدترین کدهای تبلیغاتی و معاملات Paramount+، از جمله تخفیف 50 درصدی اشتراک، نسخه آزمایشی رایگان و موارد دیگر، در پخش جریانی صرفه جویی کنید. این گزارش در حوزهٔ نرم‌افزار و امنیت توسط رسانهٔ معتبر Wired منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: نرم‌افزار و امنیت (نرم‌افزار و امنیت)",
-        "منبع اصلی انتشار: Wired"
-      ],
-      "image": "https://media.wired.com/photos/67b63b985c0507c1bb18ab66/master/pass/WIRED-Coupons-R2_14.png",
-      "sourceId": "wired",
-      "sourceName": "Wired",
-      "sourceHomepage": "https://www.wired.com/",
-      "url": "https://www.wired.com/story/paramount-plus-coupon-code/",
-      "publishedAt": "2027-01-01T06:00:00+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-tech-43abfd7b",
-      "channel": "tech",
-      "category": "gadgets",
-      "categoryFa": "گجت و موبایل",
-      "titleFa": "خبر ناخوشایند برای بازار رمزارزها؛ احتمال افزایش شدیدتر نرخ بهره آمریکا",
-      "titleEn": "",
-      "isPersianSource": true,
-      "summaryFa": "صورت‌جلسه‌ی جدید فدرال رزرو نشان می‌دهد سیاست‌گذاران در صورت تداوم تورم، افزایش تهاجمی‌تر نرخ بهره را بررسی می‌کنند. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر زومیت منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
-        "منبع اصلی انتشار: زومیت"
-      ],
-      "image": "https://api2.zoomit.ir/media/cryptocurrency-trap-dollar-money-6b224005ad14bc694dcb65d8?w=1920&q=75",
-      "sourceId": "zoomit",
-      "sourceName": "زومیت",
-      "sourceHomepage": "https://www.zoomit.ir/",
-      "url": "https://www.zoomit.ir/economics/474165-fed-minutes-rate-hikes-inflation/",
-      "publishedAt": "2027-01-01T06:00:00+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-turbotax-full-service-coupons-this-january-fc323a5a",
-      "channel": "tech",
-      "category": "software",
-      "categoryFa": "نرم‌افزار و امنیت",
-      "titleFa": "کوپن های خدمات کامل TurboTax در ژانویه 2027",
-      "titleEn": "TurboTax Full Service Coupons This January 2027",
-      "isPersianSource": false,
-      "summaryFa": "فصل مالیات نباید استرس زا باشد. امتیاز 10٪ تخفیف کارشناس خدمات کامل در پرونده های مالیاتی فدرال و کدهای تخفیف انحصاری TurboTax در WIRED. این گزارش در حوزهٔ نرم‌افزار و امنیت توسط رسانهٔ معتبر Wired منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: نرم‌افزار و امنیت (نرم‌افزار و امنیت)",
-        "منبع اصلی انتشار: Wired"
-      ],
-      "image": "https://media.wired.com/photos/66ea076fca863bb4c1028b64/master/pass/WIRED-Coupons-11.jpg",
-      "sourceId": "wired",
-      "sourceName": "Wired",
-      "sourceHomepage": "https://www.wired.com/",
-      "url": "https://www.wired.com/story/turbotax-coupon/",
-      "publishedAt": "2027-01-01T06:00:00+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-fcc-grants-second-approval-for-an-orbital-69f6dcc2",
-      "channel": "tech",
-      "category": "ai",
-      "categoryFa": "هوش مصنوعی",
-      "titleFa": "FCC مجوز دوم را برای مرکز داده AI مداری اعطا می کند",
-      "titleEn": "FCC grants second approval for an orbital AI data center",
-      "isPersianSource": false,
-      "summaryFa": "این شرکت که تاییدیه دوم FCC را برای یک مرکز داده هوش مصنوعی دریافت کرد، مجوز پرتاب 88000 ماهواره را دریافت کرد. این گزارش در حوزهٔ هوش مصنوعی توسط رسانهٔ معتبر Engadget منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: هوش مصنوعی (هوش مصنوعی)",
-        "منبع اصلی انتشار: Engadget"
-      ],
-      "image": "https://www.engadget.com/img/gallery/fcc-grants-second-approval-for-an-orbital-ai-data-center/l-intro-1798774575.jpg",
-      "sourceId": "engadget",
-      "sourceName": "Engadget",
-      "sourceHomepage": "https://www.engadget.com/",
-      "url": "https://www.engadget.com/2361524/fcc-grants-second-approval-orbital-ai-data-center/",
-      "publishedAt": "2027-01-01T03:39:33+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-let-s-just-kill-them-how-an-intel-engineer-dc05f416",
-      "channel": "tech",
-      "category": "hardware",
-      "categoryFa": "سخت‌افزار و تراشه",
-      "titleFa": "\"بیایید آنها را بکشیم\": چگونه یک مهندس اینتل به سریعتر کردن تراشه های Ryzen قدیمی AMD در لینوکس کمک کرد",
-      "titleEn": "'Let’s just kill them’: How an Intel engineer helped make AMD’s older Ryzen chips faster on Linux",
-      "isPersianSource": false,
-      "summaryFa": "وصله ادغام شده برای لینوکس 7.5، 67 خط کد هسته را حذف می کند و هیچ تراشه AMD از Zen 1 به Zen 4 اضافه نمی کند، باید حافظه را تا 8 درصد سریعتر آزاد کند. یک پچ توسط مهندس متا Kiryl Shutsemau 67 خط را از هسته لینوکس حذف می کند. و در نتیجه، در آزمایش‌های او بر روی سیستم Zen 4، حافظه مشترک 8 درصد سریع‌تر و حافظه برنامه‌های معمولی 6 درصد سریع‌تر آزاد شد. تغییری که باید در هر AMD دیده شود. این گزارش در حوزهٔ سخت‌افزار توسط رسانهٔ معتبر TechRadar منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: سخت‌افزار و تراشه (سخت‌افزار)",
-        "منبع اصلی انتشار: TechRadar"
-      ],
-      "image": "https://cdn.mos.cms.futurecdn.net/zhAb8cZaza2MWZm9DAzFGn-1920-80.jpg",
-      "sourceId": "techradar",
-      "sourceName": "TechRadar",
-      "sourceHomepage": "https://www.techradar.com/",
-      "url": "https://www.techradar.com/pro/lets-just-kill-them-how-an-intel-engineer-helped-make-amds-older-ryzen-chips-faster-on-linux",
-      "publishedAt": "2027-01-01T02:10:00+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-waze-has-hidden-codes-that-you-can-use-to-3e099c3a",
-      "channel": "tech",
-      "category": "software",
-      "categoryFa": "نرم‌افزار و امنیت",
-      "titleFa": "Waze کدهای مخفی دارد که می توانید از آنها برای تغییر دادن بخش هایی از برنامه استفاده کنید",
-      "titleEn": "Waze has hidden codes that you can use to tweak parts of the app",
-      "isPersianSource": false,
-      "summaryFa": "اگر به طور کلی به فناوری علاقه دارید، احتمالاً یک یا دو کد مخفی را دوست دارید، و من اخیراً به برخی از آنها برخوردم که قبلاً از آنها اطلاعی نداشتم: کدهای پنهان در Waze (با تشکر، SlashGear). برنامه ناوبری متعلق به گوگل از کدهای متعددی پشتیبانی می کند که می توانید برای نمایش ویژگی های اضافی در نوار جستجو ضربه بزنید. برخی از این کدها جالب‌تر و مفیدتر از بقیه هستند، اما اگر کاربر معمولی Waze هستید، ارزش آن را دارد که در مورد آنها و نحوه کار آنها بدانید. آنها بهترین عملکرد را روی تلفن شما دارند، اما برخی از آنها روی Android Auto و CarPlay نیز کار می کنند - فقط قبل از ورود به آنها مطمئن شوید که پارک شده اید. این گزارش در حوزهٔ نرم‌افزار و امنیت توسط رسانهٔ معتبر TechRadar منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: نرم‌افزار و امنیت (نرم‌افزار و امنیت)",
-        "منبع اصلی انتشار: TechRadar"
-      ],
-      "image": "https://cdn.mos.cms.futurecdn.net/2iHGjcCwJowXaaLzqp95Fn-1920-80.jpg",
-      "sourceId": "techradar",
-      "sourceName": "TechRadar",
-      "sourceHomepage": "https://www.techradar.com/",
-      "url": "https://www.techradar.com/computing/websites-apps/waze-has-hidden-codes-that-you-can-use-to-tweak-parts-of-the-app-including-a-live-gps-coordinate-overlay",
-      "publishedAt": "2027-01-01T02:00:00+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-nvidia-app-accused-of-rescanning-and-rewri-956e9739",
-      "channel": "tech",
-      "category": "hardware",
-      "categoryFa": "سخت‌افزار و تراشه",
-      "titleFa": "برنامه Nvidia متهم به اسکن مجدد و بازنویسی یک فایل 5 مگابایتی 30000 بار - اما چرا؟",
-      "titleEn": "Nvidia app accused of rescanning and rewriting a single 5MB file 30,000 times — but why?",
-      "isPersianSource": false,
-      "summaryFa": "ظاهراً همپوشانی برنامه انویدیا یک فایل فهرست 5.3 مگابایتی را حدود 30000 بار بازنویسی می‌کند، زیرا پس از اسکرین‌شات‌ها، یک PC مجموع معیوب را ذخیره می‌کند. 29 اگر با برنامه انویدیا اسکرین شات می گیرید و هر بار که ویندوز شروع به کار می کند، طرفداران رایانه شما بالا می روند، ممکن است این دو به هم متصل شوند. یکی از اعضای انجمن GeForce به نام JohnB1911 می‌گوید که پوشش برنامه می‌تواند کل کتابخانه ضبط را در هنگام راه‌اندازی مجدداً اسکن کند و یک فایل فهرست 5.3 مگابایتی را بازنویسی کند. این گزارش در حوزهٔ سخت‌افزار توسط رسانهٔ معتبر TechRadar منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: سخت‌افزار و تراشه (سخت‌افزار)",
-        "منبع اصلی انتشار: TechRadar"
-      ],
-      "image": "https://cdn.mos.cms.futurecdn.net/Ce7599WiDBaX4KGnyA7S6B-1920-80.png",
-      "sourceId": "techradar",
-      "sourceName": "TechRadar",
-      "sourceHomepage": "https://www.techradar.com/",
-      "url": "https://www.techradar.com/pro/nvidia-app-accused-of-rescanning-and-rewriting-a-single-5mb-file-30-000-times-but-why",
-      "publishedAt": "2027-01-01T01:10:00+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-how-to-turn-your-2026-photos-into-a-movie-eca4d50d",
-      "channel": "tech",
-      "category": "gadgets",
-      "categoryFa": "گجت و موبایل",
-      "titleFa": "چگونه عکس های 2026 خود را در آیفون به فیلم تبدیل کنیم؟",
-      "titleEn": "How to Turn Your 2026 Photos Into a Movie on iPhone",
-      "isPersianSource": false,
-      "summaryFa": "با فعال بودن Apple Intelligence در آیفون خود، می‌توانید عکس‌ها و ویدیوهای سال ۲۰۲۶ خود را با توصیف لحظاتی که می‌خواهید در آن قرار دهید، به یک فیلم کوتاه تبدیل کنید. برنامه Photos را باز کنید، روی \"Collections\" و سپس \"Memories\" و \"Create\" ضربه بزنید. توضیحی مانند «سفرهای آخر هفته با دوستان در سال 2026، تنظیم روی موسیقی شاد» تایپ کنید و روی «انجام شد» ضربه بزنید. شما همچنین می توانید یک آلبوم را به عنوان فیلم بدون Apple Intelligence پخش کنید. عکس‌ها و ویدیوهای دلخواه خود را از سال 2026 به آلبوم اضافه کنید، آن را در قسمت «مجموعه‌ها» باز کنید و روی دکمه پخش ضربه بزنید. برچسب: عکس ها این مقاله \" چگونه عکس های 2026 خود را در آیفون به فیلم تبدیل کنیم \" اولین بار در. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر MacRumors منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
-        "منبع اصلی انتشار: MacRumors"
-      ],
-      "image": "https://images.macrumors.com/article-new/2025/08/iOS-26-Glass-Photos-Feature.jpg",
-      "sourceId": "macrumors",
-      "sourceName": "MacRumors",
-      "sourceHomepage": "https://www.macrumors.com/",
-      "url": "https://www.macrumors.com/2026/12/31/how-to-turn-2026-photos-into-a-movie/",
-      "publishedAt": "2027-01-01T01:00:17+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-linux-7-5-finally-enables-hdr-support-for-a7140325",
-      "channel": "tech",
-      "category": "hardware",
-      "categoryFa": "سخت‌افزار و تراشه",
-      "titleFa": "لینوکس 7.5 سرانجام پشتیبانی HDR را برای لپ‌تاپ‌های Pre-Icelake اینتل فعال می‌کند",
-      "titleEn": "Linux 7.5 Finally Enables HDR Support For Pre-Icelake Intel Laptops",
-      "isPersianSource": false,
-      "summaryFa": "در حالی که اینتل از محدوده دینامیکی بالا (HDR) با نسل‌های جدید iGPU/dGPU خود پشتیبانی می‌کند، محدودیتی که به طور گسترده منتشر نشده بود این بود که برای لپ‌تاپ‌های قدیمی‌تر اینتل با سخت‌افزار پیش از Icelake کار نمی‌کرد. اما اگر یکی از آن پنل‌های لپ‌تاپ اولیه eDP با قابلیت HDR را قبل از Icelake داشته باشید، امیدواریم لینوکس 7.5 اکنون پشتیبانی HDR را ارائه دهد. این گزارش در حوزهٔ سخت‌افزار توسط رسانهٔ معتبر Phoronix منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: سخت‌افزار و تراشه (سخت‌افزار)",
-        "منبع اصلی انتشار: Phoronix"
-      ],
-      "image": "",
-      "sourceId": "phoronix",
-      "sourceName": "Phoronix",
-      "sourceHomepage": "https://www.phoronix.com/",
-      "url": "https://www.phoronix.com/news/Linux-7.5-Older-Laptops-HDR",
-      "publishedAt": "2027-01-01T00:48:02+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-the-government-squeezes-in-one-more-startu-c5732645",
-      "channel": "tech",
-      "category": "ai",
-      "categoryFa": "هوش مصنوعی",
-      "titleFa": "دولت قبل از سال 2027 یک سهام استارت آپ دیگر را محدود می کند",
-      "titleEn": "The government squeezes in one more startup stake before 2027",
-      "isPersianSource": false,
-      "summaryFa": "FAA در حال حاضر به این استارت‌آپ هوش مصنوعی برای کمک به رفع گره‌های ترافیک هوایی پرداخت می‌کند و اکنون می‌تواند تا 10 درصد از آن را نیز در اختیار داشته باشد. این گزارش در حوزهٔ هوش مصنوعی توسط رسانهٔ معتبر TechCrunch منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: هوش مصنوعی (هوش مصنوعی)",
-        "منبع اصلی انتشار: TechCrunch"
-      ],
-      "image": "https://techcrunch.com/wp-content/uploads/2026/05/american-airlines-airbus.jpg?resize=1200,800",
-      "sourceId": "techcrunch",
-      "sourceName": "TechCrunch",
-      "sourceHomepage": "https://techcrunch.com/",
-      "url": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/",
-      "publishedAt": "2027-01-01T00:27:13+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-google-deepmind-builds-new-machine-learnin-ced37dc1",
-      "channel": "tech",
-      "category": "ai",
-      "categoryFa": "هوش مصنوعی",
-      "titleFa": "Google DeepMind مدل‌های یادگیری ماشینی جدیدی می‌سازد که می‌گوید می‌تواند به اپراتورهای شبکه کمک کند تراکم برق را کاهش دهند.",
-      "titleEn": "Google DeepMind builds new machine learning models it says could help grid operators relieve power congestion",
-      "isPersianSource": false,
-      "summaryFa": "مدل‌های هوش مصنوعی DeepMind می‌توانند به شبکه‌های برق کمک کنند تا تراکم را به طور مؤثرتری مدیریت کنند CANOS-PST خطوط انتقال اضافه بار را تا 31 درصد در طول شبیه‌سازی‌های شبکه کاهش داد. ابزارهای هوش مصنوعی با نام‌های CANOS-PST و CANOS-Switch، پیکربندی تجهیزاتی را محاسبه می‌کنند که قادر به هدایت برق از طریق شبکه‌های انتقال در هنگام بارگیری مسیرهای خاص هستند. این گزارش در حوزهٔ هوش مصنوعی توسط رسانهٔ معتبر TechRadar منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: هوش مصنوعی (هوش مصنوعی)",
-        "منبع اصلی انتشار: TechRadar"
-      ],
-      "image": "https://cdn.mos.cms.futurecdn.net/N8pG2akbPrLtria7pdbe9C-1920-80.jpg",
-      "sourceId": "techradar",
-      "sourceName": "TechRadar",
-      "sourceHomepage": "https://www.techradar.com/",
-      "url": "https://www.techradar.com/pro/google-deepmind-builds-new-machine-learning-models-it-says-could-help-grid-operators-relieve-power-congestion",
-      "publishedAt": "2027-01-01T00:20:00+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-quordle-hints-and-answers-for-friday-janua-768592fe",
-      "channel": "tech",
-      "category": "gadgets",
-      "categoryFa": "گجت و موبایل",
-      "titleFa": "نکات و پاسخ های Quordle برای جمعه، 1 ژانویه (بازی شماره 1803)",
-      "titleEn": "Quordle hints and answers for Friday, January 1 (game #1803)",
-      "isPersianSource": false,
-      "summaryFa": "به دنبال یک روز متفاوت هستید؟ یک پازل جدید Quordle هر روز در نیمه شب برای منطقه زمانی شما ظاهر می شود - به این معنی که برخی از افراد همیشه در حال بازی \"بازی امروز\" هستند در حالی که برخی دیگر \"بازی دیروز\" را انجام می دهند. اگر به‌جای آن به‌دنبال معمای پنجشنبه هستید، اینجا را کلیک کنید: نکات و پاسخ‌های Quordle برای پنجشنبه، 31 دسامبر (بازی شماره 1802). Quordle یکی از جایگزین‌های اصلی Wordle بود و اکنون پس از گذشت بیش از 1500 بازی همچنان قوی است. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر TechRadar منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
-        "منبع اصلی انتشار: TechRadar"
-      ],
-      "image": "https://cdn.mos.cms.futurecdn.net/4XP9iNbdvkijJyZnzx3WoL-1920-80.jpg",
-      "sourceId": "techradar",
-      "sourceName": "TechRadar",
-      "sourceHomepage": "https://www.techradar.com/",
-      "url": "https://www.techradar.com/computing/websites-apps/quordle-today-answers-clues-1-january-2027",
-      "publishedAt": "2027-01-01T00:00:00+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-sk-hynix-set-to-spend-over-10-billion-on-b-d0135930",
-      "channel": "tech",
-      "category": "ai",
-      "categoryFa": "هوش مصنوعی",
-      "titleFa": "SK Hynix قرار است بیش از 10 میلیارد دلار برای ساختن هوش مصنوعی هزینه کند - رقیب بزرگ سامسونگ که به لطف برخی از جیب های عمیق، برای توسعه گسترده آماده شده است.",
-      "titleEn": "SK Hynix set to spend over $10 billion on building out AI — Samsung's big rival set for major expansion, thanks to some deep pockets",
-      "isPersianSource": false,
-      "summaryFa": "SK Hynix قصد دارد 10 میلیارد دلار در زمینه هوش مصنوعی و نیمه هادی ها سرمایه گذاری کند. این شرکت تولید انبوه حافظه هشت لایه HBM4E خود را آغاز می کند. قراردادهای مشتریان SK Hynix نیمی از ظرفیت تولید خود را تا سال 2028 پوشش می دهد، غول سازنده تراشه کره جنوبی SK Hynix اعلام کرده است که قصد دارد 10 میلیارد دلار به یک وسیله نقلیه هوش مصنوعی تجاری و سرمایه گذاری اختصاص دهد. با افزایش تقاضا برای حافظه پیشرفته در صنعت محاسبات، بعد مالی را به گسترش شرکت اضافه می کند. یک ارسال نظارتی در سئول نشان می دهد که پول در چهار قسط می رسد. این گزارش در حوزهٔ هوش مصنوعی توسط رسانهٔ معتبر TechRadar منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: هوش مصنوعی (هوش مصنوعی)",
-        "منبع اصلی انتشار: TechRadar"
-      ],
-      "image": "https://cdn.mos.cms.futurecdn.net/YXRemrtFRAQAiayqYSZfPA-1920-80.jpg",
-      "sourceId": "techradar",
-      "sourceName": "TechRadar",
-      "sourceHomepage": "https://www.techradar.com/",
-      "url": "https://www.techradar.com/pro/sk-hynix-set-to-spend-over-usd10-billion-on-building-out-ai-samsungs-big-rival-set-for-major-expansion",
-      "publishedAt": "2026-12-31T23:40:00+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-tech-1b527f42",
-      "channel": "tech",
-      "category": "ai",
-      "categoryFa": "هوش مصنوعی",
-      "titleFa": "آمریکا الگوریتم‌های رمزنگاری در معرض تهدید هوش مصنوعی را معرفی کرد",
-      "titleEn": "",
-      "isPersianSource": true,
-      "summaryFa": "پنج آژانس امنیتی آمریکا از آسیب‌پذیری چند الگوریتم رمزنگاری در برابر پیشرفت‌های هوش مصنوعی پرده برداشتند. این گزارش در حوزهٔ هوش مصنوعی توسط رسانهٔ معتبر زومیت منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: هوش مصنوعی (هوش مصنوعی)",
-        "منبع اصلی انتشار: زومیت"
-      ],
-      "image": "https://api2.zoomit.ir/media/cryptocurrency-cyber-attack-threat-6b1a4286462c3ce29de137af?w=1920&q=75",
-      "sourceId": "zoomit",
-      "sourceName": "زومیت",
-      "sourceHomepage": "https://www.zoomit.ir/",
-      "url": "https://www.zoomit.ir/ai-articles/474162-us-agencies-warn-cryptography-risks/",
-      "publishedAt": "2026-12-31T23:15:00+00:00",
       "alsoReportedBy": [],
       "featured": false
     }
