@@ -485,6 +485,14 @@ function buildSearchIndex() {
   });
 
   searchIndex.push({
+    id: "iryx",
+    title: "Iryx Studio v1.0.0 — کالیبراسیون نمایشگر (SDR/HDR) و بهینه‌سازی سیستم (رایگان)",
+    desc: "نسخه 1.0.0 نصبی و پرتابل · حالت کریتور D65، گیمر OLED-Pop + FPS، پشتیبانی بومی MHC2، سوئیچ خودکار، پشتیبان اصلی و کلید Reset اضطراری",
+    haystack: "iryx iryx studio ایریکس کالیبراسیون مانیتور نمایشگر رنگ hdr sdr mhc2 icc edid d65 creator کریتور gamer گیمر oled-pop contrast کنتراست fps nvidia nvapi amd intel auto-switch سوئیچ خودکار reset backup پشتیبان فارسی انگلیسی rtl astromhgn valhalla",
+    inVpnView: false
+  });
+
+  searchIndex.push({
     id: "partners",
     title: "فارسیساز · زیرنویس و فارسی‌ساز بازی‌ها (پارتنر گیمینگ)",
     desc: "تهیه زیرنویس فارسی بازی‌های PC و پلی‌استیشن با راهنمای نصب",
@@ -3478,6 +3486,115 @@ function initForgeBuildGallery() {
 
 let closeSortDeskModalFn = () => {};
 let closeHaptiCoreModalFn = () => {};
+let closeIryxModalFn = () => {};
+
+function initIryxShowcase() {
+  const modal = document.getElementById("iryx-modal");
+  if (!modal) return;
+
+  const closeBtn = document.getElementById("iryx-modal-close");
+  const card = modal.querySelector(".sortdesk-modal-card");
+  let lastTrigger = null;
+  let closeTimer = null;
+
+  function openModal(triggerEl) {
+    if (closeTimer) {
+      clearTimeout(closeTimer);
+      closeTimer = null;
+    }
+    lastTrigger = triggerEl || document.activeElement;
+    modal.hidden = false;
+    document.body.classList.add("sd-modal-open");
+    if (card) card.scrollTop = 0;
+    requestAnimationFrame(() => {
+      void modal.offsetWidth;
+      modal.classList.add("is-open");
+      closeBtn?.focus({ preventScroll: true });
+    });
+  }
+
+  function closeModal() {
+    if (modal.hidden) return;
+    modal.classList.remove("is-open");
+    document.body.classList.remove("sd-modal-open");
+    const finalize = () => {
+      modal.hidden = true;
+      closeTimer = null;
+      if (lastTrigger && typeof lastTrigger.focus === "function") {
+        lastTrigger.focus({ preventScroll: true });
+      }
+      lastTrigger = null;
+    };
+    if (window.matchMedia?.("(prefers-reduced-motion: reduce)")?.matches) {
+      finalize();
+    } else {
+      closeTimer = setTimeout(finalize, 260);
+    }
+  }
+
+  closeIryxModalFn = closeModal;
+
+  document.querySelectorAll("[data-open-iryx-modal]").forEach((btn) => {
+    btn.addEventListener("click", (e) => {
+      e.preventDefault();
+      openModal(btn);
+    });
+  });
+
+  modal.querySelectorAll("[data-close-iryx-modal]").forEach((el) => {
+    el.addEventListener("click", closeModal);
+  });
+
+  closeBtn?.addEventListener("click", closeModal);
+
+  modal.querySelectorAll("[data-iryx-copy-sha]").forEach((btn) => {
+    btn.addEventListener("click", async () => {
+      const hash = btn.dataset.iryxCopySha || "";
+      const editionLabel = btn.dataset.iryxCopyLabel || "";
+      if (!hash) return;
+
+      let copied = false;
+      if (navigator.clipboard && window.isSecureContext) {
+        try {
+          await navigator.clipboard.writeText(hash);
+          copied = true;
+        } catch {
+          copied = false;
+        }
+      }
+      if (!copied) {
+        const ta = document.createElement("textarea");
+        ta.value = hash;
+        ta.setAttribute("readonly", "");
+        ta.style.cssText = "position:fixed;left:-9999px;top:-9999px;opacity:0;";
+        document.body.appendChild(ta);
+        ta.select();
+        try {
+          copied = document.execCommand("copy");
+        } catch {
+          copied = false;
+        }
+        ta.remove();
+      }
+
+      if (copied) {
+        const labelSpan = btn.querySelector("span");
+        const prevText = labelSpan ? labelSpan.textContent : btn.textContent;
+        btn.classList.add("is-copied");
+        if (labelSpan) labelSpan.textContent = "کپی شد ✓";
+        else btn.textContent = "کپی شد ✓";
+        showToast(`هش SHA-256 ${editionLabel} کپی شد ✓`, "success");
+        setTimeout(() => {
+          btn.classList.remove("is-copied");
+          if (labelSpan) labelSpan.textContent = prevText;
+          else btn.textContent = prevText;
+        }, 2200);
+      } else {
+        showToast("کپی خودکار انجام نشد؛ لطفاً متن هش را دستی کپی کنید.", "error");
+      }
+    });
+  });
+}
 
 function initHaptiCoreShowcase() {
   const modal = document.getElementById("hapticore-modal");
@@ -3708,6 +3825,7 @@ function initValhallaApp() {
   initValhallaPetShowcase();
   initSortDeskShowcase();
   initHaptiCoreShowcase();
+  initIryxShowcase();
   initFarsisazShowcase();
   initAvaMovieBillboard();
   updateAcademyDisplay();
@@ -3753,6 +3871,7 @@ function initValhallaApp() {
       toggleQuickSearch(false);
       closeSortDeskModalFn();
       closeHaptiCoreModalFn();
+      closeIryxModalFn();
       closeArtbookModal();
       closeCartDrawer();
       const modal = document.getElementById("valhalla-3d-modal");
