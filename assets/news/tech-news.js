@@ -3,7 +3,7 @@ window.__VALHALLA_TECH_NEWS__ = {
   "titleFa": "تازه‌های تکنولوژی",
   "titleEn": "Valhalla Tech News",
   "subtitleFa": "پوشش زنده و گلچین‌شدهٔ اخبار هوش مصنوعی، سخت‌افزار، موبایل و امنیت سایبری از معتبرترین رسانه‌های ایرانی و جهانی",
-  "updatedAt": "2027-01-02T03:12:26.536525+00:00",
+  "updatedAt": "2027-01-02T11:13:15.243744+00:00",
   "maxAgeDays": 10,
   "categories": [
     {
@@ -28,11 +28,11 @@ window.__VALHALLA_TECH_NEWS__ = {
     }
   ],
   "stats": {
-    "totalFetched": 445,
-    "duplicatesRemoved": 33,
+    "totalFetched": 390,
+    "duplicatesRemoved": 40,
     "published": 75,
-    "archiveTotal": 1297,
-    "sourcesOk": 19,
+    "archiveTotal": 1319,
+    "sourcesOk": 16,
     "sourcesTotal": 21
   },
   "sourceReports": [
@@ -40,32 +40,35 @@ window.__VALHALLA_TECH_NEWS__ = {
       "id": "zoomit",
       "name": "زومیت",
       "homepage": "https://www.zoomit.ir/",
-      "status": "ok",
+      "status": "error",
       "feedUsed": "https://www.zoomit.ir/feed/",
-      "count": 30,
-      "latencyMs": 897,
+      "count": 0,
+      "latencyMs": 1789,
+      "error": "HTTP Error 503: Service Temporarily Unavailable | curl: Command '['curl', '-fsSL', '--compressed', '--connect-timeout', '5', '--max-time', '16', '-A', 'Mozilla/5.0 (Macintosh; Inte",
       "noteFa": "مرجع فارسی اخبار فناوری، موبایل، سخت‌افزار و هوش مصنوعی",
-      "publishedCount": 15
+      "publishedCount": 11
     },
     {
       "id": "digiato",
       "name": "دیجیاتو",
       "homepage": "https://digiato.com/",
-      "status": "ok",
+      "status": "error",
       "feedUsed": "https://digiato.com/feed",
-      "count": 10,
-      "latencyMs": 628,
+      "count": 0,
+      "latencyMs": 21717,
+      "error": "<urlopen error _ssl.c:994: The handshake operation timed out> | curl: Command '['curl', '-fsSL', '--compressed', '--connect-timeout', '5', '--max-time', '16', '-A', 'Mozilla/5.0 (M",
       "noteFa": "رسانهٔ فارسی علم، فناوری، هوش مصنوعی و اکوسیستم دیجیتال",
-      "publishedCount": 5
+      "publishedCount": 4
     },
     {
       "id": "sakhtafzarmag",
       "name": "سخت‌افزار مگ",
       "homepage": "https://www.sakhtafzarmag.com/",
-      "status": "ok",
+      "status": "error",
       "feedUsed": "https://www.sakhtafzarmag.com/feed/",
-      "count": 15,
-      "latencyMs": 1793,
+      "count": 0,
+      "latencyMs": 4190,
+      "error": "HTTP Error 502: Bad Gateway | curl: Command '['curl', '-fsSL', '--compressed', '--connect-timeout', '5', '--max-time', '16', '-A', 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) ",
       "noteFa": "رسانهٔ تخصصی فارسی سخت‌افزار، پردازنده، کارت گرافیک و PC",
       "publishedCount": 0
     },
@@ -76,9 +79,9 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://gadgetnews.net/category/technology/feed/",
       "count": 3,
-      "latencyMs": 3225,
+      "latencyMs": 3179,
       "noteFa": "پوشش فارسی اخبار گجت‌ها، موبایل و فناوری‌های روز",
-      "publishedCount": 1
+      "publishedCount": 0
     },
     {
       "id": "peivast",
@@ -87,7 +90,7 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "error",
       "feedUsed": "https://peivast.com/feed/",
       "count": 0,
-      "latencyMs": 21308,
+      "latencyMs": 21520,
       "error": "<urlopen error timed out> | curl: Command '['curl', '-fsSL', '--compressed', '--connect-timeout', '5', '--max-time', '16', '-A', 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) Ap",
       "noteFa": "رسانهٔ تحلیلی حوزهٔ فناوری اطلاعات، اینترنت و امنیت شبکه",
       "publishedCount": 0
@@ -99,7 +102,7 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://www.theverge.com/rss/index.xml",
       "count": 10,
-      "latencyMs": 95,
+      "latencyMs": 84,
       "noteFa": "اخبار فناوری، گجت، هوش مصنوعی و محصولات جدید",
       "publishedCount": 3
     },
@@ -110,7 +113,7 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://techcrunch.com/feed/",
       "count": 20,
-      "latencyMs": 98,
+      "latencyMs": 81,
       "noteFa": "استارتاپ‌ها، هوش مصنوعی و شرکت‌های فناوری",
       "publishedCount": 2
     },
@@ -121,7 +124,7 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://videocardz.com/rss-feed",
       "count": 30,
-      "latencyMs": 419,
+      "latencyMs": 858,
       "noteFa": "اخبار تخصصی کارت گرافیک انویدیا، AMD، اینتل و قطعات PC",
       "publishedCount": 4
     },
@@ -132,9 +135,9 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://wccftech.com/feed/",
       "count": 20,
-      "latencyMs": 114,
+      "latencyMs": 246,
       "noteFa": "تحلیل و اخبار سریع سخت‌افزار، نیمه‌هادی‌ها و پردازنده‌ها",
-      "publishedCount": 8
+      "publishedCount": 7
     },
     {
       "id": "toms-hardware",
@@ -143,9 +146,9 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://www.tomshardware.com/feeds/all",
       "count": 35,
-      "latencyMs": 231,
+      "latencyMs": 343,
       "noteFa": "سخت‌افزار، پردازنده، کارت گرافیک و قطعات PC",
-      "publishedCount": 8
+      "publishedCount": 5
     },
     {
       "id": "ars-technica",
@@ -154,9 +157,9 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://feeds.arstechnica.com/arstechnica/index",
       "count": 20,
-      "latencyMs": 153,
+      "latencyMs": 61,
       "noteFa": "تحلیل تخصصی سخت‌افزار و نرم‌افزار",
-      "publishedCount": 3
+      "publishedCount": 2
     },
     {
       "id": "9to5mac",
@@ -165,7 +168,7 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://9to5mac.com/feed/",
       "count": 35,
-      "latencyMs": 91,
+      "latencyMs": 104,
       "noteFa": "اخبار فوری محصولات اپل، آیفون، مک‌بوک و iOS",
       "publishedCount": 4
     },
@@ -176,9 +179,9 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://9to5google.com/feed/",
       "count": 35,
-      "latencyMs": 88,
+      "latencyMs": 106,
       "noteFa": "اخبار گوگل، اندروید، پیکسل و هوش مصنوعی جمینای",
-      "publishedCount": 3
+      "publishedCount": 2
     },
     {
       "id": "macrumors",
@@ -187,9 +190,9 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://feeds.macrumors.com/MacRumors-All",
       "count": 20,
-      "latencyMs": 97,
+      "latencyMs": 100,
       "noteFa": "شایعات و اخبار رسمی سخت‌افزار و سیستم‌عامل‌های اپل",
-      "publishedCount": 5
+      "publishedCount": 4
     },
     {
       "id": "bleepingcomputer",
@@ -198,7 +201,7 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://www.bleepingcomputer.com/feed/",
       "count": 15,
-      "latencyMs": 80,
+      "latencyMs": 182,
       "noteFa": "مرجع امنیت سایبری، باج‌افزارها و آپدیت‌های امنیتی",
       "publishedCount": 0
     },
@@ -209,9 +212,9 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://www.wired.com/feed/rss",
       "count": 35,
-      "latencyMs": 84,
+      "latencyMs": 22,
       "noteFa": "فناوری‌های نوظهور، امنیت و علم",
-      "publishedCount": 0
+      "publishedCount": 9
     },
     {
       "id": "engadget",
@@ -220,7 +223,7 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://www.engadget.com/rss.xml",
       "count": 20,
-      "latencyMs": 87,
+      "latencyMs": 118,
       "noteFa": "گجت‌ها، لپ‌تاپ، موبایل و تکنولوژی مصرفی",
       "publishedCount": 3
     },
@@ -231,7 +234,7 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://www.cnet.com/rss/news/",
       "count": 25,
-      "latencyMs": 89,
+      "latencyMs": 108,
       "noteFa": "محصولات دیجیتال، تکنولوژی و بررسی تجهیزات",
       "publishedCount": 2
     },
@@ -242,9 +245,9 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://www.techradar.com/feeds/all",
       "count": 35,
-      "latencyMs": 351,
+      "latencyMs": 555,
       "noteFa": "کامپیوتر، لپ‌تاپ، موبایل و فناوری‌های جدید",
-      "publishedCount": 6
+      "publishedCount": 11
     },
     {
       "id": "mit-tech-review",
@@ -253,7 +256,7 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "error",
       "feedUsed": "https://www.technologyreview.com/feed/",
       "count": 0,
-      "latencyMs": 88,
+      "latencyMs": 108,
       "error": "XML parse failed (https://www.technologyreview.com/feed/): not well-formed (invalid token): line 262, column 245",
       "noteFa": "هوش مصنوعی، فناوری‌های آینده و تحقیقات علمی",
       "publishedCount": 0
@@ -265,12 +268,432 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://www.phoronix.com/rss.php",
       "count": 32,
-      "latencyMs": 89,
+      "latencyMs": 98,
       "noteFa": "لینوکس، کرنل، درایورهای گرافیکی و بنچمارک‌های متن‌باز",
-      "publishedCount": 3
+      "publishedCount": 2
     }
   ],
   "articles": [
+    {
+      "id": "tech-7-best-juicers-2027-fast-juicers-and-slow-0fede246",
+      "channel": "tech",
+      "category": "software",
+      "categoryFa": "نرم‌افزار و امنیت",
+      "titleFa": "7 آبمیوه‌گیر برتر (2027): آبمیوه‌گیرهای سریع و آبمیوه‌گیرهای آهسته",
+      "titleEn": "7 Best Juicers (2027): Fast Juicers and Slow Juicers",
+      "isPersianSource": false,
+      "summaryFa": "بهترین لیوان آبمیوه، همان لیوانی است که خودتان درست می‌کنید. ما دستگاه‌هایی پیدا کردیم که قطعات کمتری برای شستن دارند، قطعات جداشدنی که می‌توانید آنها را در ماشین ظرفشویی بیندازید، و قیف‌هایی که می‌توانید آنها را یک‌باره پر کنید. این گزارش در حوزهٔ نرم‌افزار و امنیت توسط رسانهٔ معتبر Wired منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: نرم‌افزار و امنیت (نرم‌افزار و امنیت)",
+        "منبع اصلی انتشار: Wired"
+      ],
+      "image": "https://media.wired.com/photos/6b29e913bd83223339231958/master/pass/The-7-Best-Juicers-of-2027.jpg",
+      "sourceId": "wired",
+      "sourceName": "Wired",
+      "sourceHomepage": "https://www.wired.com/",
+      "url": "https://www.wired.com/gallery/the-best-juicer-2027/",
+      "publishedAt": "2027-01-02T11:03:00+00:00",
+      "alsoReportedBy": [],
+      "featured": true
+    },
+    {
+      "id": "tech-linux-kernel-dev-revives-his-47-year-old-s-1a94baae",
+      "channel": "tech",
+      "category": "hardware",
+      "categoryFa": "سخت‌افزار و تراشه",
+      "titleFa": "توسعه‌دهنده هسته لینوکس با رفع مشکل bit-rot در کد پردازنده Motorola 68000، ایستگاه کاری Sun-3 خود را که 47 سال قدمت دارد، دوباره فعال می‌کند — کلود به رفع اشکال کد لینوکس برای Sun-3، Macintosh و Palm Pilot با پشتیبانی SMP کمک می‌کند",
+      "titleEn": "Linux kernel dev revives his 47-year-old Sun-3 workstation by cleaning up bit-rot in Motorola 68000 CPU code — Claude helps fix Linux code for Sun-3, Macintosh, and Palm Pilot with SMP support",
+      "isPersianSource": false,
+      "summaryFa": "سری پردازنده‌های Motorola 68000 (68k) در دهه 1980 کاملاً فراگیر بود و انواع ایستگاه‌های کاری، کامپیوترهای خانگی و کنسول‌ها را تغذیه می‌کرد. این خانواده از تراشه‌ها هم مقرون‌به‌صرفه بود و هم برنامه‌نویسی با آن آسان بود و در آن زمان هم از نظر عملکرد و هم از نظر قیمت از رقبای خود جلوتر بود. این تراشه در رایانه‌های Macintosh و Commodore Amiga، کنسول Genesis شرکت Sega و تعداد زیادی از ایستگاه‌های کاری UNIX شرکت Sun Microsystems استفاده می‌شد. یکی از توسعه‌دهندگان هسته لینوکس اخیراً کدهای قدیمی را احیا کرده است. این گزارش در حوزهٔ سخت‌افزار توسط رسانهٔ معتبر Tom's Hardware منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: سخت‌افزار و تراشه (سخت‌افزار)",
+        "منبع اصلی انتشار: Tom's Hardware"
+      ],
+      "image": "https://cdn.mos.cms.futurecdn.net/6MNjHwTSFKgPu8ioWyGF2Y-1920-80.jpg",
+      "sourceId": "toms-hardware",
+      "sourceName": "Tom's Hardware",
+      "sourceHomepage": "https://www.tomshardware.com/",
+      "url": "https://www.tomshardware.com/software/linux/linux-kernel-dev-revives-his-47-year-old-sun-3-workstation-by-cleaning-up-bit-rot-in-motorola-68000-cpu-code-claude-helps-fix-linux-code-for-sun-3-macintosh-and-palm-pilot-with-smp-support",
+      "publishedAt": "2027-01-02T11:00:00+00:00",
+      "alsoReportedBy": [],
+      "featured": true
+    },
+    {
+      "id": "tech-i-love-vinyl-but-cds-will-be-my-soundtrack-74e76dcc",
+      "channel": "tech",
+      "category": "gadgets",
+      "categoryFa": "گجت و موبایل",
+      "titleFa": "من عاشق صفحه گرامافون هستم، اما سی‌دی‌ها موسیقی متن من تا سال 2027 خواهند بود — دلیلش را اینجا بخوانید",
+      "titleEn": "I love vinyl, but CDs will be my soundtrack to 2027 —here's why",
+      "isPersianSource": false,
+      "summaryFa": "رسانه‌های فیزیکی در سال 2026 به شدت بازگشتند: به گفته ناظران صنعت Luminate، فروش سی‌دی‌ها در نیمه اول سال 2026 در مقایسه با 2.4٪ برای صفحه گرامافون، 16٪ افزایش چشمگیر داشت. و به دلیل وجود افرادی مثل من، احتمالاً رقم واقعی بسیار بیشتر از این باشد. من اخیراً سی‌دی‌های زیادی خریده‌ام، اما آنها را نو نخریده‌ام، بنابراین در هیچ آمار فروشی لحاظ نخواهم شد. فرزندان نوجوان من هم همین کار را کرده‌اند. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر TechRadar منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
+        "منبع اصلی انتشار: TechRadar"
+      ],
+      "image": "https://cdn.mos.cms.futurecdn.net/WiMcEswZ9aewj9ud2Exd57-1920-80.jpg",
+      "sourceId": "techradar",
+      "sourceName": "TechRadar",
+      "sourceHomepage": "https://www.techradar.com/",
+      "url": "https://www.techradar.com/audio/i-love-vinyl-but-cds-will-be-my-soundtrack-to-2027-heres-why-im-buying-them-instead-of-spotify-and-hi-res-audio",
+      "publishedAt": "2027-01-02T11:00:00+00:00",
+      "alsoReportedBy": [],
+      "featured": true
+    },
+    {
+      "id": "tech-home-batteries-cut-my-bills-by-20-in-2026-b081f543",
+      "channel": "tech",
+      "category": "gadgets",
+      "categoryFa": "گجت و موبایل",
+      "titleFa": "باتری‌های خانگی در سال 2026 هزینه‌های قبض من را 20% کاهش می‌دهند — در اینجا 5 نکته‌ای که یاد گرفتم را بیان می‌کنم",
+      "titleEn": "Home batteries cut my bills by 20% in 2026 — here are 5 things I've learned",
+      "isPersianSource": false,
+      "summaryFa": "من سفر خود در زمینه انرژی را تقریباً یک سال پیش به شیوه‌ای ساده آغاز کردم و اکنون از 12 کیلووات‌ساعت ظرفیت باتری استفاده می‌کنم که معمولاً هزینه‌های سالانه برق من را حداقل 450 پوند کاهش می‌دهد. سیستم باتری من شامل یک EcoFlow Stream 5000 (5 کیلووات‌ساعت) و دو EcoFlow Stream Ultra X است که هر کدام 3.74 کیلووات‌ساعت ظرفیت دارند. متأسفانه، بیشتر این صرفه‌جویی با تصمیماتی که در نقاط دیگر جهان گرفته شد و بر قیمت گاز تأثیر گذاشت، خنثی شده است، اما بدون جبران مصرف برق، قبض‌های ماهانه من کاملاً از کنترل خارج می‌شد. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر TechRadar منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
+        "منبع اصلی انتشار: TechRadar"
+      ],
+      "image": "https://cdn.mos.cms.futurecdn.net/rUBfPZjxGJcSEKRGohQgze-1920-80.jpg",
+      "sourceId": "techradar",
+      "sourceName": "TechRadar",
+      "sourceHomepage": "https://www.techradar.com/",
+      "url": "https://www.techradar.com/home/smart-home/i-slashed-my-bills-by-20-percent-with-home-batteries-in-2026-here-are-5-things-ive-learned-about-savings-tariffs-and-installation",
+      "publishedAt": "2027-01-02T11:00:00+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-best-laptops-2027-my-top-recommendations-a-70282ee6",
+      "channel": "tech",
+      "category": "gadgets",
+      "categoryFa": "گجت و موبایل",
+      "titleFa": "بهترین لپ‌تاپ‌ها (2027): بهترین توصیه‌های من پس از تست صدها مدل",
+      "titleEn": "Best Laptops (2027): My Top Recommendations After Testing Hundreds",
+      "isPersianSource": false,
+      "summaryFa": "من بیش از یک دهه است که لپ‌تاپ‌ها را آزمایش می‌کنم و در اینجا توصیه‌هایم برای یافتن لپ‌تاپ مناسب برای شما را ارائه می‌کنم. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر Wired منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
+        "منبع اصلی انتشار: Wired"
+      ],
+      "image": "https://media.wired.com/photos/6b30b6681544e39f1878cbc2/master/pass/macbook-neo-08.jpg",
+      "sourceId": "wired",
+      "sourceName": "Wired",
+      "sourceHomepage": "https://www.wired.com/",
+      "url": "https://www.wired.com/story/best-laptops/",
+      "publishedAt": "2027-01-02T10:30:00+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-meet-the-veterinarians-fighting-the-illega-e1240d6d",
+      "channel": "tech",
+      "category": "software",
+      "categoryFa": "نرم‌افزار و امنیت",
+      "titleFa": "با دامپزشکانی آشنا شوید که با تجارت غیرقانونی حیات وحش مبارزه می‌کنند",
+      "titleEn": "Meet the Veterinarians Fighting the Illegal Wildlife Trade",
+      "isPersianSource": false,
+      "summaryFa": "این دامپزشکان با درک این موضوع که اکثر بیماران قربانی قاچاق حیات وحش بودند، تصمیم گرفتند که مراقبت از حیواناتی که «هیچ‌کس به آنها اهمیتی نمی‌دهد» به معنای دستگیری عاملان این قاچاق است. این گزارش در حوزهٔ نرم‌افزار و امنیت توسط رسانهٔ معتبر Wired منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: نرم‌افزار و امنیت (نرم‌افزار و امنیت)",
+        "منبع اصلی انتشار: Wired"
+      ],
+      "image": "https://media.wired.com/photos/6b1ac02c219cec4e676efcac/master/pass/header-wildlife-hospital-legal-action.jpg",
+      "sourceId": "wired",
+      "sourceName": "Wired",
+      "sourceHomepage": "https://www.wired.com/",
+      "url": "https://www.wired.com/story/meet-the-veterinarians-fighting-the-illegal-wildlife-trade/",
+      "publishedAt": "2027-01-02T10:30:00+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-how-to-watch-brighton-vs-man-utd-free-stre-57cae5f6",
+      "channel": "tech",
+      "category": "gadgets",
+      "categoryFa": "گجت و موبایل",
+      "titleFa": "نحوه تماشای بازی برایتون مقابل منچستریونایتد: پخش‌های رایگان، کانال‌های تلویزیونی و زمان شروع بازی هفته لیگ برتر 2026/27",
+      "titleEn": "How to watch Brighton vs Man Utd: Free streams, TV channels & kick-off time for Premier League 2026/27 fixture",
+      "isPersianSource": false,
+      "summaryFa": "با نحوه تماشای بازی برایتون مقابل منچستریونایتد از هر نقطه جهان آشنا شوید، زیرا مرغ‌های دریایی پس از پیروزی 3-2 در جام کارابائو، به دنبال کسب دومین پیروزی خود در این فصل مقابل یونایتد هستند. برایتون که با قدرت در جدول لیگ برتر بالا آمده بود، در اواسط هفته خوش‌شانس بود، زیرا تاتنهام در تساوی ۱-۱ در شمال لندن دو بار به تیر دروازه زد. در حالی که تیم فابیان هورزلر کمی خوش‌شانس بود که با یک امتیاز از زمین خارج شد، اما به خاطر نحوه واکنش‌شان پس از عقب افتادن زودهنگام نیز شایسته تحسین هستند. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر TechRadar منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
+        "منبع اصلی انتشار: TechRadar"
+      ],
+      "image": "https://cdn.mos.cms.futurecdn.net/5B9zuP9aFDjZ57Gt6KCdyW-1920-80.jpg",
+      "sourceId": "techradar",
+      "sourceName": "TechRadar",
+      "sourceHomepage": "https://www.techradar.com/",
+      "url": "https://www.techradar.com/entertainment/football/watch-brighton-vs-man-utd-premier-league-2026-27-free",
+      "publishedAt": "2027-01-02T10:00:00+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-how-to-use-gemini-to-save-the-location-of-06da6f77",
+      "channel": "tech",
+      "category": "ai",
+      "categoryFa": "هوش مصنوعی",
+      "titleFa": "نحوه استفاده از Gemini برای ذخیره مکان هر چیزی در Google Find Hub",
+      "titleEn": "How to Use Gemini to Save the Location of Anything in Google Find Hub",
+      "isPersianSource": false,
+      "summaryFa": "از سرویس ردیابی مکان Google می‌توان برای زیر نظر داشتن هر چیزی استفاده کرد، حتی اگر ردیابی به آن متصل نباشد. Gemini می‌تواند به شما کمک کند تا به سرعت موارد را به لیست خود اضافه کنید. این گزارش در حوزهٔ هوش مصنوعی توسط رسانهٔ معتبر Wired منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: هوش مصنوعی (هوش مصنوعی)",
+        "منبع اصلی انتشار: Wired"
+      ],
+      "image": "https://media.wired.com/photos/6b28caf4604032d8b20cc614/master/pass/GettyImages-1485963354.jpg",
+      "sourceId": "wired",
+      "sourceName": "Wired",
+      "sourceHomepage": "https://www.wired.com/",
+      "url": "https://www.wired.com/story/how-to-use-gemini-to-save-the-location-of-anything-in-google-find-hub/",
+      "publishedAt": "2027-01-02T10:00:00+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-pc-makers-dram-inventory-stockpile-surges-aa4e6286",
+      "channel": "tech",
+      "category": "gadgets",
+      "categoryFa": "گجت و موبایل",
+      "titleFa": "افزایش موجودی DRAM تولیدکنندگان رایانه شخصی به ۱۵ هفته؛ کاهش فروش لپ‌تاپ‌ها منجر به کاهش سفارشات برای سال ۲۰۲۷ شده و نشان‌دهنده شروعی ناخوشایند برای این سال است",
+      "titleEn": "PC Makers’ DRAM Inventory Stockpile Surges To 15 Weeks As Slowing Laptop Sales Introduce Order Cuts For 2027, Marking A Grim Start To The Year",
+      "isPersianSource": false,
+      "summaryFa": "سال 2026 برای تولیدکنندگان رایانه شخصی سال سختی بوده است و متأسفانه این تولیدکنندگان نباید انتظار هیچ‌گونه بهبود شرایط را در سال جاری داشته باشند، زیرا طبق گزارش‌ها بسیاری از شرکت‌ها ذخایر حافظه بسیار بیشتری نسبت به آنچه پیش‌بینی می‌شد در اختیار دارند و این امر باعث تغییر در استراتژی سفارش آنها در آستانه سال 2027 شده است. طبق آخرین گزارش، موجودی DRAM در اختیار تولیدکنندگان رایانه شخصی از 7 تا 10 هفته عرضه در ابتدای سه ماهه چهارم سال 2026 به بین 12 تا 15 هفته تا ماه دسامبر افزایش یافت، یعنی. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر Wccftech منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
+        "منبع اصلی انتشار: Wccftech"
+      ],
+      "image": "https://cdn.wccftech.com/wp-content/uploads/2027/01/Laptop-SODIMM-RAM-1456x819.jpg",
+      "sourceId": "wccftech",
+      "sourceName": "Wccftech",
+      "sourceHomepage": "https://wccftech.com/",
+      "url": "https://wccftech.com/pc-makers-dram-inventory-cut-2027-orders/",
+      "publishedAt": "2027-01-02T09:15:45+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-amd-says-am4-support-will-continue-in-2027-4f9414d3",
+      "channel": "tech",
+      "category": "hardware",
+      "categoryFa": "سخت‌افزار و تراشه",
+      "titleFa": "AMD می‌گوید پشتیبانی از AM4 در سال 2027 نیز ادامه خواهد داشت و محصولات سطح ابتدایی بیشتری برای این پلتفرم برنامه‌ریزی شده است.",
+      "titleEn": "AMD says AM4 support will continue in 2027 with more entry-level products planned",
+      "isPersianSource": false,
+      "summaryFa": "AMD قصد دارد پشتیبانی از سوکت AM4 را تمدید کند و در سال 2027، مجموعه پردازنده‌های رده‌پایین خود را گسترش دهد. AMD هنوز کارش با AM4 تمام نشده است. AMD قصد دارد پشتیبانی از سوکت AM4 خود را تمدید کند... به خواندن ادامه دهید: AMD می‌گوید پشتیبانی از AM4 در سال 2027 ادامه خواهد داشت و محصولات سطح ابتدایی بیشتری نیز در برنامه قرار دارند. این گزارش در حوزهٔ سخت‌افزار توسط رسانهٔ معتبر VideoCardz منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: سخت‌افزار و تراشه (سخت‌افزار)",
+        "منبع اصلی انتشار: VideoCardz · بازتاب هم‌زمان در Wccftech"
+      ],
+      "image": "https://cdn.videocardz.com/1/2027/01/AMD-LISA-SU-WITH-RYZEN-AM4-CPU.webp",
+      "sourceId": "videocardz",
+      "sourceName": "VideoCardz",
+      "sourceHomepage": "https://videocardz.com/",
+      "url": "https://videocardz.com/newz/amd-says-am4-support-will-continue-in-2027-with-more-entry-level-products-planned",
+      "publishedAt": "2027-01-02T09:01:05+00:00",
+      "alsoReportedBy": [
+        "Wccftech"
+      ],
+      "featured": false
+    },
+    {
+      "id": "tech-loongson-s-claim-that-its-3b6600-teens-nm-c3dfeb94",
+      "channel": "tech",
+      "category": "hardware",
+      "categoryFa": "سخت‌افزار و تراشه",
+      "titleFa": "ادعای لونگ‌سون مبنی بر اینکه تراشه 3B6600 «Teens-nm» این شرکت با تراشه‌های 7 نانومتری و 3 نانومتری اینتل و AMD برابری می‌کند، بدون ارائه حتی یک معیار سنجش یا نام بردن از یک محصول رقیب مطرح شده است.",
+      "titleEn": "Loongson’s Claim That Its 3B6600 ‘Teens-nm’ Chip Matches Intel And AMD 7nm & 3nm Chips Comes Without A Single Named Benchmark Or Rival Product",
+      "isPersianSource": false,
+      "summaryFa": "شرکت چینی طراح تراشه، لونگ‌سون، ادعا می‌کند که تراشه 3B6600 آن قادر است عملکرد محصولات اینتل و AMD که با فرآیندهای فناوری ۷ نانومتری و ۳ نانومتری تولید می‌شوند را برآورده کند. طبق ویدیویی از رئیس هیئت مدیره و بنیانگذار این شرکت، هو وی‌وو، که توسط نشریه چینی CCTV News و Guangmin منتشر شده است، این تراشه چینی با فناوری فرآیند 10 نانومتری یا بالاتر تولید می‌شود و عمدتاً با تکیه بر تجهیزات تولید تراشه داخلی ساخته می‌شود. این گزارش در حوزهٔ سخت‌افزار توسط رسانهٔ معتبر Wccftech منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: سخت‌افزار و تراشه (سخت‌افزار)",
+        "منبع اصلی انتشار: Wccftech"
+      ],
+      "image": "https://cdn.wccftech.com/wp-content/uploads/2024/05/Loongson-CPU-Next-Gen-Intel-12th-gen-Core-i7-Core-i5-1456x866.png",
+      "sourceId": "wccftech",
+      "sourceName": "Wccftech",
+      "sourceHomepage": "https://wccftech.com/",
+      "url": "https://wccftech.com/loongsons-claim-that-its-3b6600-teens-nm-chip-matches-intel-and-amd-7nm-3nm-chips-comes-without-a-single-named-benchmark-or-rival-product/",
+      "publishedAt": "2027-01-02T08:21:20+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-are-free-vpns-finally-safe-for-2027-inside-1c25a5c0",
+      "channel": "tech",
+      "category": "software",
+      "categoryFa": "نرم‌افزار و امنیت",
+      "titleFa": "آیا VPNهای رایگان بالاخره در سال 2027 ایمن هستند؟ نگاهی به حذف 362 افزونه VPN مشکوک توسط گوگل، بررسی 4000 برنامه توسط TechRadar و ارتقای فایرفاکس توسط موزیلا",
+      "titleEn": "Are free VPNs finally safe for 2027? Inside Google's removal of 362 shady VPN extensions, TechRadar's 4,000-app audit, and Mozilla's Firefox upgrade",
+      "isPersianSource": false,
+      "summaryFa": "سال‌ها بود که توصیه‌های مربوط به امنیت سایبری به یک قاعده خلاصه می‌شد: هرگز به VPN رایگان اعتماد نکنید، زیرا اپلیکیشن‌های رایگان تقریباً همیشه داده‌های شما را می‌فروشند. در سال 2026، این هشدار کلی بالاخره شروع به فروپاشی کرد. امسال برندهای معتبر ابزارهای واقعاً کارآمد و رایگانی را عرضه کردند، از Mozilla که یک VPN رایگان را مستقیماً در Firefox تعبیه کرد گرفته تا ارائه‌دهندگان کوچک‌تر که رمزگذاری پساکوانتومی را اضافه کردند. اکنون گروه کوچکی از برنامه‌های حسابرسی‌شده، استانداردهای حریم خصوصی واقعی را برآورده می‌کنند. این گزارش در حوزهٔ نرم‌افزار و امنیت توسط رسانهٔ معتبر TechRadar منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: نرم‌افزار و امنیت (نرم‌افزار و امنیت)",
+        "منبع اصلی انتشار: TechRadar"
+      ],
+      "image": "https://cdn.mos.cms.futurecdn.net/TVsK2kGrNEmDCjKNokBTDQ-1920-80.jpg",
+      "sourceId": "techradar",
+      "sourceName": "TechRadar",
+      "sourceHomepage": "https://www.techradar.com/",
+      "url": "https://www.techradar.com/vpn/vpn-privacy-security/are-free-vpns-finally-safe-for-2027-inside-googles-removal-of-362-shady-vpn-extensions-techradars-4-000-app-audit-and-mozillas-firefox-upgrade",
+      "publishedAt": "2027-01-02T07:00:00+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-your-iphone-can-show-you-where-you-went-in-f4e3b7aa",
+      "channel": "tech",
+      "category": "gadgets",
+      "categoryFa": "گجت و موبایل",
+      "titleFa": "آیفون شما می‌تواند به شما نشان دهد که در سال 2026 کجا رفته‌اید",
+      "titleEn": "Your iPhone Can Show You Where You Went in 2026",
+      "isPersianSource": false,
+      "summaryFa": "اگر نام رستورانی را که در تعطیلات سال 2026 از آن بازدید کرده‌اید به خاطر نمی‌آورید، ممکن است Apple Maps آن را ذخیره کرده باشد، حتی اگر هرگز مسیر آن را نپرسیده باشید. نقشه‌ها را در آیفون خود باز کنید، روی «مکان‌ها» ضربه بزنید، سپس روی «مکان‌های بازدیدشده» ضربه بزنید. روی «همه بازدیدها» ضربه بزنید تا سابقه خود را مرور کنید، یا جستجوی خود را بر اساس شهر، دسته یا تاریخ محدود کنید. «مکان‌های بازدیدشده» در مناطق خاصی در دسترس است و فقط بازدیدهایی را نشان می‌دهد که در زمان فعال بودن این ویژگی ثبت شده‌اند. این مقاله، «آیفون شما می‌تواند به شما نشان دهد که در سال ۲۰۲۶ کجا رفته‌اید» برای اولین بار. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر MacRumors منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
+        "منبع اصلی انتشار: MacRumors"
+      ],
+      "image": "https://images.macrumors.com/article-new/2025/07/iOS-26-Maps-Glass.jpg",
+      "sourceId": "macrumors",
+      "sourceName": "MacRumors",
+      "sourceHomepage": "https://www.macrumors.com/",
+      "url": "https://www.macrumors.com/2027/01/02/iphone-can-show-you-where-you-went/",
+      "publishedAt": "2027-01-02T06:00:11+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-nike-promo-codes-and-discounts-30-for-janu-02abd695",
+      "channel": "tech",
+      "category": "software",
+      "categoryFa": "نرم‌افزار و امنیت",
+      "titleFa": "کدهای تخفیف و تخفیف‌های نایک: 30% برای ژانویه 2027",
+      "titleEn": "Nike Promo Codes and Discounts: 30% for January 2027",
+      "isPersianSource": false,
+      "summaryFa": "پیشنهادات ما برای نایک در ژانویه 2027، از جمله 15% تخفیف برای خریدهای منتخب را بررسی کنید. این گزارش در حوزهٔ نرم‌افزار و امنیت توسط رسانهٔ معتبر Wired منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: نرم‌افزار و امنیت (نرم‌افزار و امنیت)",
+        "منبع اصلی انتشار: Wired"
+      ],
+      "image": "https://media.wired.com/photos/66ea076ea6cbbaa16c12af30/master/pass/WIRED-Coupons-12.jpg",
+      "sourceId": "wired",
+      "sourceName": "Wired",
+      "sourceHomepage": "https://www.wired.com/",
+      "url": "https://www.wired.com/story/nike-promo-code/",
+      "publishedAt": "2027-01-02T06:00:00+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-udemy-coupon-codes-20-off-january-2027-c2d47d33",
+      "channel": "tech",
+      "category": "software",
+      "categoryFa": "نرم‌افزار و امنیت",
+      "titleFa": "کدهای تخفیف Udemy: ۲۰% تخفیف در ژانویه ۲۰۲۷",
+      "titleEn": "Udemy Coupon Codes: 20% Off January 2027",
+      "isPersianSource": false,
+      "summaryFa": "مهارت‌های جدید را با هزینه کمتر بیاموزید. نحوه اعمال کد تخفیف برای Udemy، یافتن تخفیف‌های آنلاین تأیید‌شده و صرفه‌جویی در هزینه‌های توسعه حرفه‌ای را بیابید. این گزارش در حوزهٔ نرم‌افزار و امنیت توسط رسانهٔ معتبر Wired منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: نرم‌افزار و امنیت (نرم‌افزار و امنیت)",
+        "منبع اصلی انتشار: Wired"
+      ],
+      "image": "https://media.wired.com/photos/67b63b967f8fc45af4896200/master/pass/WIRED-Coupons-R2_7.png",
+      "sourceId": "wired",
+      "sourceName": "Wired",
+      "sourceHomepage": "https://www.wired.com/",
+      "url": "https://www.wired.com/story/udemy-promo-code/",
+      "publishedAt": "2027-01-02T06:00:00+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-nordvpn-coupons-75-off-3-months-free-in-ja-98c6d38b",
+      "channel": "tech",
+      "category": "software",
+      "categoryFa": "نرم‌افزار و امنیت",
+      "titleFa": "کد تخفیف NordVPN: 75% تخفیف + 3 ماه رایگان در ژانویه 2027",
+      "titleEn": "NordVPN Coupons: 75% Off + 3 Months Free in January 2027",
+      "isPersianSource": false,
+      "summaryFa": "با استفاده از کدهای تخفیف NordVPN، تا 77% در بسته‌های 2 ساله صرفه‌جویی کنید و 3 ماه رایگان دریافت کنید. این گزارش در حوزهٔ نرم‌افزار و امنیت توسط رسانهٔ معتبر Wired منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: نرم‌افزار و امنیت (نرم‌افزار و امنیت)",
+        "منبع اصلی انتشار: Wired"
+      ],
+      "image": "https://media.wired.com/photos/66ea076fca863bb4c1028b64/master/pass/WIRED-Coupons-11.jpg",
+      "sourceId": "wired",
+      "sourceName": "Wired",
+      "sourceHomepage": "https://www.wired.com/",
+      "url": "https://www.wired.com/story/nordvpn-coupon/",
+      "publishedAt": "2027-01-02T06:00:00+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-legalzoom-promo-code-exclusive-10-off-llc-77ecc1cf",
+      "channel": "tech",
+      "category": "software",
+      "categoryFa": "نرم‌افزار و امنیت",
+      "titleFa": "کد تخفیف LegalZoom: 10% تخفیف انحصاری برای ثبت شرکت‌های LLC",
+      "titleEn": "LegalZoom Promo Code: Exclusive 10% Off LLC Formations",
+      "isPersianSource": false,
+      "summaryFa": "با کوپن‌ها و تخفیف‌های WIRED، در خدمات برتر LegalZoom، مانند ثبت LLC، ثبت شرکت، برنامه‌های املاک و غیره، صرفه‌جویی کنید. این گزارش در حوزهٔ نرم‌افزار و امنیت توسط رسانهٔ معتبر Wired منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: نرم‌افزار و امنیت (نرم‌افزار و امنیت)",
+        "منبع اصلی انتشار: Wired"
+      ],
+      "image": "https://media.wired.com/photos/67b63b9b7d355db73b38e0c2/master/pass/WIRED-Coupons-R2_11.png",
+      "sourceId": "wired",
+      "sourceName": "Wired",
+      "sourceHomepage": "https://www.wired.com/",
+      "url": "https://www.wired.com/story/legalzoom-promo-code/",
+      "publishedAt": "2027-01-02T06:00:00+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-h-r-block-coupon-25-off-diy-tax-pro-assist-efc312aa",
+      "channel": "tech",
+      "category": "software",
+      "categoryFa": "نرم‌افزار و امنیت",
+      "titleFa": "کوپن H&R Block: 25% تخفیف برای DIY + کمک متخصص مالیاتی",
+      "titleEn": "H&R Block Coupon: 25% Off DIY + Tax Pro Assist",
+      "isPersianSource": false,
+      "summaryFa": "با انتخاب خدمات آنلاین رایگان H&R Block، به همراه بررسی توسط کارشناس مالیاتی، بیش از 25% صرفه‌جویی کنید. این گزارش در حوزهٔ نرم‌افزار و امنیت توسط رسانهٔ معتبر Wired منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: نرم‌افزار و امنیت (نرم‌افزار و امنیت)",
+        "منبع اصلی انتشار: Wired"
+      ],
+      "image": "https://media.wired.com/photos/66ea077015aa1d8092e99428/master/pass/WIRED-Coupons-6.jpg",
+      "sourceId": "wired",
+      "sourceName": "Wired",
+      "sourceHomepage": "https://www.wired.com/",
+      "url": "https://www.wired.com/story/hr-block-coupon/",
+      "publishedAt": "2027-01-02T06:00:00+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-ios-27-basically-turns-your-iphone-and-air-76a97d6b",
+      "channel": "tech",
+      "category": "gadgets",
+      "categoryFa": "گجت و موبایل",
+      "titleFa": "iOS 27 اساساً آیفون و ایرپاد شما را در باشگاه به یک اپل واچ تبدیل می‌کند",
+      "titleEn": "iOS 27 basically turns your iPhone and AirPods into an Apple Watch at the gym",
+      "isPersianSource": false,
+      "summaryFa": "GymKit از زمان عرضه در سال 2017، یکی از هوشمندانه‌ترین ویژگی‌های تناسب اندام اپل واچ بوده است. ساعت خود را به تجهیزات ورزشی سازگار نزدیک کنید و Apple Watch ضربان قلب شما را به اشتراک می‌گذارد، در حالی که دستگاه معیارهایی مانند مسافت، شیب، سرعت و کالری را ارسال می‌کند. با iOS 27، اپل این ایده را فراتر از Apple Watch گسترش می‌دهد. من GymKit جدید را روی آیفون و ایرپاد پرو 3 (199 دلار، قیمت اصلی 249 دلار) با یک تردمیل سازگار با GymKit آزمایش کردم. این ویژگی اساساً GymKit اپل واچ را در اختیار شما قرار می‌دهد. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر 9to5Mac منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
+        "منبع اصلی انتشار: 9to5Mac"
+      ],
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/06/iOS-27-GymKit-iPhone.webp?w=1600",
+      "sourceId": "9to5mac",
+      "sourceName": "9to5Mac",
+      "sourceHomepage": "https://9to5mac.com/",
+      "url": "https://9to5mac.com/2027/01/01/ios-27-basically-turns-your-iphone-and-airpods-into-an-apple-watch-at-the-gym/",
+      "publishedAt": "2027-01-02T04:32:46+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
     {
       "id": "tech-i-ran-5k-with-superpowered-knees-thanks-to-83ce9a9f",
       "channel": "tech",
@@ -291,7 +714,7 @@ window.__VALHALLA_TECH_NEWS__ = {
       "url": "https://www.techradar.com/health-fitness/i-ran-5k-with-superpowered-knees-thanks-to-this-iron-man-style-dsnys-exoskeleton",
       "publishedAt": "2027-01-02T02:00:00+00:00",
       "alsoReportedBy": [],
-      "featured": true
+      "featured": false
     },
     {
       "id": "tech-snap-s-350-million-settlement-includes-inc-05c89702",
@@ -313,7 +736,7 @@ window.__VALHALLA_TECH_NEWS__ = {
       "url": "https://www.engadget.com/2361769/snaps-350-million-settlement-includes-increased-protections-from-online-predators/",
       "publishedAt": "2027-01-02T01:39:00+00:00",
       "alsoReportedBy": [],
-      "featured": true
+      "featured": false
     },
     {
       "id": "tech-cloudflare-reveals-ai-hacking-surge-in-202-aa16e86f",
@@ -335,7 +758,7 @@ window.__VALHALLA_TECH_NEWS__ = {
       "url": "https://www.techradar.com/pro/security/cloudflare-reveals-ai-hacking-surge-in-2026-saw-it-face-a-3-000-jump-in-cyberattack-response-calls",
       "publishedAt": "2027-01-02T01:05:00+00:00",
       "alsoReportedBy": [],
-      "featured": true
+      "featured": false
     },
     {
       "id": "tech-new-year-brighter-decor-these-colorful-app-8a751548",
@@ -448,6 +871,30 @@ window.__VALHALLA_TECH_NEWS__ = {
       "featured": false
     },
     {
+      "id": "tech-quordle-hints-and-answers-for-saturday-jan-92bcb66f",
+      "channel": "tech",
+      "category": "gadgets",
+      "categoryFa": "گجت و موبایل",
+      "titleFa": "سرنخ‌ها و پاسخ‌های کوردل برای شنبه ۲ ژانویه (بازی شماره ۱۸۰۴)",
+      "titleEn": "Quordle hints and answers for Saturday, January 2 (game #1804)",
+      "isPersianSource": false,
+      "summaryFa": "به دنبال روز دیگری هستید؟ هر روز در نیمه‌شب، یک معمای جدید Quordle برای منطقه زمانی شما ظاهر می‌شود – به این معنی که برخی افراد همیشه «بازی امروز» را انجام می‌دهند، در حالی که برخی دیگر «بازی دیروز» را انجام می‌دهند. اگر به جای آن به دنبال معمای روز جمعه هستید، اینجا را کلیک کنید: سرنخ‌ها و پاسخ‌های Quordle برای جمعه، 1 ژانویه (بازی شماره 1803). Quordle یکی از اولین جایگزین‌های Wordle بود و اکنون پس از بیش از 1,500 بازی، همچنان قوی است. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر TechRadar منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
+        "منبع اصلی انتشار: TechRadar · بازتاب هم‌زمان در CNET"
+      ],
+      "image": "https://cdn.mos.cms.futurecdn.net/4XP9iNbdvkijJyZnzx3WoL-1920-80.jpg",
+      "sourceId": "techradar",
+      "sourceName": "TechRadar",
+      "sourceHomepage": "https://www.techradar.com/",
+      "url": "https://www.techradar.com/computing/websites-apps/quordle-today-answers-clues-2-january-2027",
+      "publishedAt": "2027-01-02T00:00:00+00:00",
+      "alsoReportedBy": [
+        "CNET"
+      ],
+      "featured": false
+    },
+    {
       "id": "tech-tech-34240feb",
       "channel": "tech",
       "category": "gadgets",
@@ -514,6 +961,28 @@ window.__VALHALLA_TECH_NEWS__ = {
       "featured": false
     },
     {
+      "id": "tech-this-wireless-dolby-atmos-home-theater-sys-47a6bcc7",
+      "channel": "tech",
+      "category": "gadgets",
+      "categoryFa": "گجت و موبایل",
+      "titleFa": "این سیستم سینمای خانگی بی‌سیم دالبی اتموس می‌تواند صدای 15.8.8 کاناله را در یک پیکربندی مدولار ارائه دهد",
+      "titleEn": "This wireless Dolby Atmos home theater system can deliver 15.8.8-channel sound in a modular setup",
+      "isPersianSource": false,
+      "summaryFa": "Sphere X Pro و Pro Max جدید Ultimea سیستم‌های سینمای خانگی مدولار هستند که قادر به ارائه صدای 15.8.8 هستند. این دو سیستم تقریباً یکسان هستند، اما Pro Max از درایورهای بیس بیشتری پشتیبانی می‌کند. قیمت این سیستم‌ها 2,700 دلار (حدود 2,130 پوند / 4,170 دلار استرالیا) است و از طریق Kickstarter عرضه می‌شوند. من دوست دارم وقتی شرکت‌های فناوری سؤالات بزرگ می‌پرسند. چرا ما اینجا هستیم؟ کارمن ساندیاگو در کجای دنیاست؟ آیا واقعاً می‌توانید یک سیستم صدای فراگیر سینمای خانگی رده بالا داشته باشید، بدون اینکه نیاز به یک گیرنده AV قدرتمند در مرکز آن باشد؟. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر TechRadar منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
+        "منبع اصلی انتشار: TechRadar"
+      ],
+      "image": "https://cdn.mos.cms.futurecdn.net/HW4Q4cDi6VqAuaC6LjHvie-1920-80.jpg",
+      "sourceId": "techradar",
+      "sourceName": "TechRadar",
+      "sourceHomepage": "https://www.techradar.com/",
+      "url": "https://www.techradar.com/televisions/home-theater/this-beast-of-a-wireless-dolby-atmos-home-theater-system-can-deliver-15-8-8-channel-sound-through-a-modular-speaker-setup-with-no-av-receiver-to-be-found",
+      "publishedAt": "2027-01-01T23:22:09+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
       "id": "tech-tech-f7f9bfd6",
       "channel": "tech",
       "category": "hardware",
@@ -531,6 +1000,28 @@ window.__VALHALLA_TECH_NEWS__ = {
       "sourceName": "زومیت",
       "sourceHomepage": "https://www.zoomit.ir/",
       "url": "https://www.zoomit.ir/processor/474178-intel-core-ultra-9-4950h-leaked/",
+      "publishedAt": "2027-01-01T23:15:00+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-openai-s-gpt-6-3-astra-can-apparently-gues-c661d19d",
+      "channel": "tech",
+      "category": "ai",
+      "categoryFa": "هوش مصنوعی",
+      "titleFa": "ظاهراً GPT-6.3 Astra شرکت OpenAI می‌تواند صرفاً با شنیدن صدای قلم شما، آنچه را که می‌نویسید حدس بزند.",
+      "titleEn": "OpenAI's GPT-6.3 Astra can apparently guess what you're writing simply by listening to the sound of your pen",
+      "isPersianSource": false,
+      "summaryFa": "GPT-6.3 Astra کلمات دست‌نویس را صرفاً با استفاده از صدای قلم شناسایی کرد. Astra از 20 کلمه تولید شده به صورت تصادفی، 11 کلمه را به درستی شناسایی کرد. GPT-6.3 Astra جمله‌ای را که توسط فردی ناآشنا نوشته شده بود، رمزگشایی کرد. گزارش شده است که GPT-6.3 Astra متعلق به OpenAI، کلمات دست‌نویس را با استفاده از فایل‌های صوتی فردی که در حال نوشتن است، بدون دریافت عکس یا سایر اطلاعات بصری، شناسایی کرده است. یک پژوهشگر مستقل توانایی مدل را در تفسیر صداهایی که هنگام حرکت خودکار ایجاد می‌شوند، آزمایش کرد. این گزارش در حوزهٔ هوش مصنوعی توسط رسانهٔ معتبر TechRadar منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: هوش مصنوعی (هوش مصنوعی)",
+        "منبع اصلی انتشار: TechRadar"
+      ],
+      "image": "https://cdn.mos.cms.futurecdn.net/9f5GgcRNGY3TNmUhsNVL6X-1920-80.jpg",
+      "sourceId": "techradar",
+      "sourceName": "TechRadar",
+      "sourceHomepage": "https://www.techradar.com/",
+      "url": "https://www.techradar.com/pro/openais-gpt-6-3-astra-can-apparently-guess-what-youre-writing-simply-by-listening-to-the-sound-of-your-pen",
       "publishedAt": "2027-01-01T23:15:00+00:00",
       "alsoReportedBy": [],
       "featured": false
@@ -1439,492 +1930,6 @@ window.__VALHALLA_TECH_NEWS__ = {
       "alsoReportedBy": [
         "9to5Mac"
       ],
-      "featured": false
-    },
-    {
-      "id": "tech-lenovo-legion-go-beam-handheld-teardown-co-887fd17e",
-      "channel": "tech",
-      "category": "hardware",
-      "categoryFa": "سخت‌افزار و تراشه",
-      "titleFa": "بررسی دقیق کنسول دستی Lenovo Legion Go Beam وجود پردازنده Snapdragon G2 Gen 1 را تأیید می‌کند",
-      "titleEn": "Lenovo Legion Go Beam handheld teardown confirms Snapdragon G2 Gen 1 processor",
-      "isPersianSource": false,
-      "summaryFa": "گواهی کنسول دستی گیمینگ اندرویدی Legion Go Beam لنوو، پردازنده کوالکام و حافظه SK hynix آن را فاش می‌کند. اکنون عکس‌های واقعی از کنسول دستی گیمینگ Legion Go Beam لنوو که قرار است به‌زودی عرضه شود، در دسترس داریم. این... به خواندن ادامه دهید: بررسی قطعات کنسول دستی Lenovo Legion Go Beam وجود پردازنده Snapdragon G2 Gen 1 را تأیید می‌کند. این گزارش در حوزهٔ سخت‌افزار توسط رسانهٔ معتبر VideoCardz منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: سخت‌افزار و تراشه (سخت‌افزار)",
-        "منبع اصلی انتشار: VideoCardz"
-      ],
-      "image": "https://cdn.videocardz.com/1/2027/01/LENOVO-LEGION-GO-BEAM-ANDROID-HANDHELD-8.webp",
-      "sourceId": "videocardz",
-      "sourceName": "VideoCardz",
-      "sourceHomepage": "https://videocardz.com/",
-      "url": "https://videocardz.com/newz/lenovo-legion-go-beam-handheld-teardown-confirms-snapdragon-g2-gen-1-processor",
-      "publishedAt": "2027-01-01T16:40:45+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-meet-the-nsa-s-top-secret-hidden-figures-t-4729e91e",
-      "channel": "tech",
-      "category": "software",
-      "categoryFa": "نرم‌افزار و امنیت",
-      "titleFa": "با چهره‌های مخفی فوق‌محرمانه NSA آشنا شوید: ملکه های کد",
-      "titleEn": "Meet the NSA's top secret hidden figures: the Queens of Code",
-      "isPersianSource": false,
-      "summaryFa": "اگر از کسی بخواهید نام یک دانشمند زن برجسته در زمینه علوم کامپیوتر را بگوید، احتمالاً به آدا لاولیس، گریس هاپر یا مارگارت همیلتون اشاره خواهد کرد. افراد بسیار کمی نام داتی تاپلیتزکی بلوم، ویرجینیا جنکینز رایلی یا نانسی ولکر را ذکر می‌کنند که همگی در دهه‌های 1960، 1970 و 1980 به عنوان برنامه‌نویس کامپیوتر در آژانس امنیت ملی ایالات متحده (NSA) کار می‌کردند. آنها و سایر قهرمانان ناشناخته‌ای که در آن دهه‌ها در خط مقدم فناوری رایانه قرار داشتند، سرانجام در کتابی که اخیراً منتشر شده است، به حق خود رسیدند. این گزارش در حوزهٔ نرم‌افزار و امنیت توسط رسانهٔ معتبر Ars Technica منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: نرم‌افزار و امنیت (نرم‌افزار و امنیت)",
-        "منبع اصلی انتشار: Ars Technica"
-      ],
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/codequeensTOP-1152x648.jpg",
-      "sourceId": "ars-technica",
-      "sourceName": "Ars Technica",
-      "sourceHomepage": "https://arstechnica.com/",
-      "url": "https://arstechnica.com/science/2027/01/meet-the-nsas-top-secret-hidden-figures-the-queens-of-code/",
-      "publishedAt": "2027-01-01T16:21:15+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-anthropic-s-ongoing-privacy-firestorm-test-fe8ece1b",
-      "channel": "tech",
-      "category": "ai",
-      "categoryFa": "هوش مصنوعی",
-      "titleFa": "طوفان حریم خصوصی در حال وقوع در آنتروپیک، دلایل استفاده از هوش مصنوعی محلی را به چالش می‌کشد — سال 2027 صحنه نبردی شدید بین مدل‌های وزن‌های باز و مدل‌های ابری خواهد بود",
-      "titleEn": "Anthropic's ongoing privacy firestorm tests the case for locally run AI — 2027 sets the stage for a fierce battle between open weights and cloud models",
-      "isPersianSource": false,
-      "summaryFa": "برای کسانی که به دنبال بهره‌برداری حداکثری از مدل‌های هوش مصنوعی هستند، بسیاری به سمت اکوسیستم هوش مصنوعی کلود شرکت آنتروپیک هجوم آوردند: این شرکت که دارای برخی از قدرتمندترین مدل‌های جهان است و در تقریباً تمام معیارهای اندازه‌گیری شده، قابلیت‌های استثنایی دارد، به نظر می‌رسد در نظر بسیاری از طرفداران هوش مصنوعی هیچ اشتباهی ندارد. اما با پیشرفت‌های اخیر مانند یک جزء به نام Umber Finch که داده‌های کاربر و جزئیات مربوط به سیستم شما را ردیابی می‌کند، یکی از مهندسان ادعا می‌کند که باید به Claude اجازه داده شود که r را بکشد. این گزارش در حوزهٔ هوش مصنوعی توسط رسانهٔ معتبر Tom's Hardware منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: هوش مصنوعی (هوش مصنوعی)",
-        "منبع اصلی انتشار: Tom's Hardware"
-      ],
-      "image": "https://cdn.mos.cms.futurecdn.net/ZXkBPmZUbuQHKXSw6sdp2k-1920-80.png",
-      "sourceId": "toms-hardware",
-      "sourceName": "Tom's Hardware",
-      "sourceHomepage": "https://www.tomshardware.com/",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropics-ongoing-privacy-firestorm-tests-the-case-for-locally-run-ai-2027-sets-the-stage-for-a-fierce-battle-between-open-weights-and-cloud-models",
-      "publishedAt": "2027-01-01T16:20:00+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-plaud-says-data-breach-compromised-user-re-51b59154",
-      "channel": "tech",
-      "category": "software",
-      "categoryFa": "نرم‌افزار و امنیت",
-      "titleFa": "Plaud می‌گوید نقض داده‌ها باعث به خطر افتادن ضبط‌های کاربران و رونوشت‌های هوش مصنوعی شده است",
-      "titleEn": "Plaud says data breach compromised user recordings and AI transcripts",
-      "isPersianSource": false,
-      "summaryFa": "کاربرانی که سخت‌افزار ضبط Plaud AI و اشتراک داده دارند، اطلاعیه‌ای از سوی این شرکت دریافت کردند که در آن اعلام شده بود یک «حادثه امنیت سایبری» رخ داده است. این نفوذ بر فایل‌های ضبط‌شده توسط کاربران و متن‌های پیاده‌شده ذخیره شده در برنامه تأثیر گذاشت. بیشتر…. این گزارش در حوزهٔ نرم‌افزار و امنیت توسط رسانهٔ معتبر 9to5Google منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: نرم‌افزار و امنیت (نرم‌افزار و امنیت)",
-        "منبع اصلی انتشار: 9to5Google"
-      ],
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2025/06/Desk-Roundup-2025-Plaud-Note-2.jpg?quality=82&strip=all&w=1600",
-      "sourceId": "9to5google",
-      "sourceName": "9to5Google",
-      "sourceHomepage": "https://9to5google.com/",
-      "url": "https://9to5google.com/2027/01/01/plaud-says-data-breach-compromised-user-recordings-and-ai-transcripts/",
-      "publishedAt": "2027-01-01T16:18:19+00:00",
-      "alsoReportedBy": [
-        "9to5Mac"
-      ],
-      "featured": false
-    },
-    {
-      "id": "tech-apple-wallet-driver-s-licenses-on-iphone-c-da7e29bc",
-      "channel": "tech",
-      "category": "gadgets",
-      "categoryFa": "گجت و موبایل",
-      "titleFa": "گواهینامه‌های رانندگی Apple Wallet در آیفون در سال 2027 به این ایالت‌های ایالات متحده می‌آیند",
-      "titleEn": "Apple Wallet Driver's Licenses on iPhone Coming to These U.S. States in 2027",
-      "isPersianSource": false,
-      "summaryFa": "گواهینامه‌های رانندگی آیفون در برنامه Apple Wallet در حال حاضر در 16 ایالت ایالات متحده در دسترس هستند و این ویژگی باید در سال 2027 به ایالت‌های بیشتری گسترش یابد. از امسال، ساکنان کنتیکت می‌توانند گواهینامه رانندگی یا کارت شناسایی ایالتی خود را به برنامه Apple Wallet در آیفون و اپل واچ اضافه کنند. از کارت شناسایی دیجیتال می‌توان برای ارائه مدرک شناسایی یا سن در ایست‌های بازرسی TSA در فرودگاه‌های منتخب، در مشاغل منتخب و در برنامه‌های منتخب آیفون استفاده کرد، اما پذیرش آن هنوز بسیار. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر MacRumors منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
-        "منبع اصلی انتشار: MacRumors"
-      ],
-      "image": "https://images.macrumors.com/article-new/2024/04/apple-wallet-drivers-license-feature-iPhone-15-pro.jpg",
-      "sourceId": "macrumors",
-      "sourceName": "MacRumors",
-      "sourceHomepage": "https://www.macrumors.com/",
-      "url": "https://www.macrumors.com/2027/01/01/apple-wallet-ids-2027-states/",
-      "publishedAt": "2027-01-01T16:15:18+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-tech-d45df5c7",
-      "channel": "tech",
-      "category": "ai",
-      "categoryFa": "هوش مصنوعی",
-      "titleFa": "سرباز انسان‌نمای چین با زره و کلاه‌خود از راه رسید؛ ترمیناتور چقدر به واقعیت نزدیک است؟",
-      "titleEn": "",
-      "isPersianSource": true,
-      "summaryFa": "چین از ربات انسان‌نمای نظامی خود در نمایشگاه هوایی ژوهای رونمایی کرد؛ اما ورود سربازان آهنی به میدان نبرد همچنان با موانع بزرگی روبه‌رو است. این گزارش در حوزهٔ هوش مصنوعی توسط رسانهٔ معتبر زومیت منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: هوش مصنوعی (هوش مصنوعی)",
-        "منبع اصلی انتشار: زومیت"
-      ],
-      "image": "https://api2.zoomit.ir/media/chinese-humanoid-military-robot-6b3759c8c560169f81bc1f59?w=1920&q=75",
-      "sourceId": "zoomit",
-      "sourceName": "زومیت",
-      "sourceHomepage": "https://www.zoomit.ir/",
-      "url": "https://www.zoomit.ir/robotics-smart-machines/474231-china-norinco-humanoid-robot-soldier/",
-      "publishedAt": "2027-01-01T16:15:00+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-wccftech-s-best-dlc-expansion-of-2026-diab-1d2d07a8",
-      "channel": "tech",
-      "category": "hardware",
-      "categoryFa": "سخت‌افزار و تراشه",
-      "titleFa": "بهترین DLC/بسته‌های الحاقی سال 2026 از نظر Wccftech – Diablo IV، Dragon’s Dogma 2 و DOOM: The Dark Ages پیشگامان یک سال درخشان برای محتوای پس از عرضه هستند",
-      "titleEn": "Wccftech’s Best DLC/Expansion of 2026 – Diablo IV, Dragon’s Dogma 2, and DOOM: The Dark Ages Headline a Stellar Year for Post-Launch Content",
-      "isPersianSource": false,
-      "summaryFa": "امروزه بعید است که نسخه کامل یک بازی تک‌نفره، بهترین و کامل‌ترین نسخه یک محصول موفق باشد: DLCها و/یا بسته‌های الحاقی تقریباً به‌طور اجتناب‌ناپذیری پس از آن عرضه می‌شوند. به این ترتیب، بازی‌هایی که حتی سال‌ها پیش منتشر شده‌اند، به‌روز می‌شوند، علاقه به مالکیت معنوی را دوباره شعله‌ور می‌کنند و درآمد بیشتری برای ناشران و سازندگان ایجاد می‌کنند. سال 2025 سال خوبی برای محتوای اضافی بود، اما سال 2026 احتمالاً حتی بهتر بود، زیرا برخی از بازی‌های بسیار بزرگ DLC یا بسته‌های الحاقی قابل‌توجهی دریافت کردند که به طور معناداری. این گزارش در حوزهٔ سخت‌افزار توسط رسانهٔ معتبر Wccftech منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: سخت‌افزار و تراشه (سخت‌افزار)",
-        "منبع اصلی انتشار: Wccftech"
-      ],
-      "image": "https://cdn.wccftech.com/wp-content/uploads/2027/01/Wccftechs-Best-DLC-or-Expansion-2026-1456x819.jpg",
-      "sourceId": "wccftech",
-      "sourceName": "Wccftech",
-      "sourceHomepage": "https://wccftech.com/",
-      "url": "https://wccftech.com/wccftech-best-dlc-expansion-2026/",
-      "publishedAt": "2027-01-01T16:00:00+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-tv-winners-and-losers-2026-brighter-oled-m-278a028b",
-      "channel": "tech",
-      "category": "gadgets",
-      "categoryFa": "گجت و موبایل",
-      "titleFa": "برندگان و بازندگان تلویزیون در سال 2026: OLED روشن‌تر، مینی-LED به سمت RGB می‌رود و ترس از اینکه تلویزیون شما را زیر نظر دارد",
-      "titleEn": "TV winners and losers 2026: Brighter OLED, mini-LED goes RGB, and the fear your TV is spying on you",
-      "isPersianSource": false,
-      "summaryFa": "هر کسی که تحولات مربوط به بهترین تلویزیون‌ها را دنبال می‌کند، شاهد یک تحول در فناوری نمایشگر در سال 2026 بوده است. OLED که مدت‌ها توسط علاقه‌مندان به عنوان بهترین گزینه برای کیفیت تصویر شناخته می‌شد، با چالشی بزرگ از سوی نسل جدیدی از تلویزیون‌های مینی‌ال‌ای‌دی با نور پس‌زمینه پیشرفته «RGB» مواجه شد. نه اینکه تلویزیون‌های OLED این چالش را نادیده گرفته باشند: مدل‌های پرچم‌دار جدید از برندهای مختلف در آزمایش‌ها به اوج روشنایی بی‌سابقه‌ای رسیدند و مزیت رقابتی‌ای را که قبلاً در اختیار مینی‌ال‌ای‌دی بود، از آن گرفتند. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر TechRadar منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
-        "منبع اصلی انتشار: TechRadar"
-      ],
-      "image": "https://cdn.mos.cms.futurecdn.net/iRbNBiq9LS4z2774WqvM6M-1920-80.jpg",
-      "sourceId": "techradar",
-      "sourceName": "TechRadar",
-      "sourceHomepage": "https://www.techradar.com/",
-      "url": "https://www.techradar.com/televisions/tv-winners-and-losers-2026-brighter-oled-mini-led-goes-rgb-and-the-increasing-fear-your-tv-is-spying-on-you",
-      "publishedAt": "2027-01-01T16:00:00+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-frore-fanless-airjet-mini-g3-doubles-airfl-78a0572d",
-      "channel": "tech",
-      "category": "gadgets",
-      "categoryFa": "گجت و موبایل",
-      "titleFa": "فن بدون پروانه AirJet Mini G3 شرکت Frore با طراحی MEMS حالت جامد به‌روز شده خود جریان هوا را دو برابر می‌کند — سیستم خنک‌کننده لپ‌تاپ 40% انرژی کمتری مصرف می‌کند و 2,000 پاسکال فشار برگشتی را در یک صفحه 2.75 میلی‌متری ایجاد می‌کند",
-      "titleEn": "Frore fanless AirJet Mini G3 doubles airflow with its revamped solid-state MEMS design — laptop cooling system consumes 40% less power, packs 2,000 Pa of back pressure into a 2.75mm slab",
-      "isPersianSource": false,
-      "summaryFa": "شرکت Frore Systems نسل سوم دستگاه خنک‌کننده فعال حالت جامد خود با نام AirJet Mini G3 را معرفی کرده است که می‌تواند 10 وات گرما را دفع کند و عمدتاً برای نوت‌بوک‌های فوق‌باریک طراحی شده است. این شرکت به ما گفت که Frore برای افزایش بیش از دو برابری عملکرد خنک‌کنندگی خالص AirJet Mini اولیه خود در همان فاکتور فرم، دستگاه‌های MEMS داخلی خود را طوری طراحی کرده است که جریان هوا را دو برابر کنند. اولین نوت‌بوک‌های مجهز به کولرهای جدید هفته آینده در نمایشگاه CES 2027 رونمایی خواهند شد. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر Tom's Hardware منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
-        "منبع اصلی انتشار: Tom's Hardware"
-      ],
-      "image": "https://cdn.mos.cms.futurecdn.net/79scr7btg5nCvb4Sg2oSTa-1920-80.jpg",
-      "sourceId": "toms-hardware",
-      "sourceName": "Tom's Hardware",
-      "sourceHomepage": "https://www.tomshardware.com/",
-      "url": "https://www.tomshardware.com/pc-components/cooling/frore-fanless-airjet-mini-g3-doubles-airflow-with-its-revamped-solid-state-mems-design-laptop-cooling-system-consumes-40-percent-less-power-packs-2-000-pa-of-back-pressure-into-a-2-75mm-slab",
-      "publishedAt": "2027-01-01T16:00:00+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-msi-pro-max-oled-271upjw12-is-the-world-s-b5f451b9",
-      "channel": "tech",
-      "category": "gadgets",
-      "categoryFa": "گجت و موبایل",
-      "titleFa": "MSI PRO MAX OLED 271UPJW12 اولین مانیتور 27 اینچی OLED 4K 120 هرتزی با چاپ جوهرافشان و دارای نوار RGB در جهان است که قیمت رسمی آن 599 دلار اعلام شده است.",
-      "titleEn": "MSI PRO MAX OLED 271UPJW12 Is The World’s First 27-inch 4K 120 Hz Inkjet-Printed OLED With RGB Strip Layout, Officially Priced At $599",
-      "isPersianSource": false,
-      "summaryFa": "مانیتور جدید از آرایش نوآورانه پیکسل‌های نواری RGB برای رفع مشکلات حاشیه‌دار شدن متن استفاده می‌کند که بر نمایشگرهای OLED معمولی تأثیر می‌گذارد. MSI نمایشگر OLED چاپ‌شده با جوهر‌افشان PRO Max OLED 27UPJW12 را برای نمایش متن واضح‌تر، رنگ‌های دقیق‌تر و بهبود نگهداری پنل عرضه کرد MSI، تولیدکننده محبوب سخت‌افزار و مانیتور، جدیدترین مانیتور گیمینگ OLED خود را عرضه کرده است که آن را اولین مانیتور OLED 27 اینچی 4K 120 هرتزی چاپ‌شده با جوهر‌افشان در جهان می‌نامد. این فناوری از. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر Wccftech منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
-        "منبع اصلی انتشار: Wccftech"
-      ],
-      "image": "https://cdn.wccftech.com/wp-content/uploads/2026/08/MSI-PRO-MAX-271UPJW12-featured-1456x819.jpg",
-      "sourceId": "wccftech",
-      "sourceName": "Wccftech",
-      "sourceHomepage": "https://wccftech.com/",
-      "url": "https://wccftech.com/msi-launches-pro-max-oled-271upjw12-at-599/",
-      "publishedAt": "2027-01-01T15:48:31+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-tech-6afd118c",
-      "channel": "tech",
-      "category": "gadgets",
-      "categoryFa": "گجت و موبایل",
-      "titleFa": "این مدل از مرسدس بنز جی کلاس بیش از ۷۰۰ هزار دلار قیمت دارد",
-      "titleEn": "",
-      "isPersianSource": true,
-      "summaryFa": "کارلکس دیزاین نسخه‌ی متفاوتی از مرسدس AMG G63 را با طراحی گذشته‌نگر و قیمت پایه‌ی ۷۰۰ هزار دلار رونمایی کرد. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر زومیت منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
-        "منبع اصلی انتشار: زومیت"
-      ],
-      "image": "https://api2.zoomit.ir/media/retro-mercedes-benz-g-class-6b35f64c09397b16aa3de9eb?w=1920&q=75",
-      "sourceId": "zoomit",
-      "sourceName": "زومیت",
-      "sourceHomepage": "https://www.zoomit.ir/",
-      "url": "https://www.zoomit.ir/car/474174-carlex-mercedes-amg-g63-icon-bleu/",
-      "publishedAt": "2027-01-01T15:45:00+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-security-bite-apple-threat-landscape-revie-b84ea93f",
-      "channel": "tech",
-      "category": "software",
-      "categoryFa": "نرم‌افزار و امنیت",
-      "titleFa": "نکات امنیتی: بررسی چشم‌انداز تهدیدات اپل (دسامبر)",
-      "titleEn": "Security Bite: Apple threat landscape review (December)",
-      "isPersianSource": false,
-      "summaryFa": "9to5Mac Security Bite منحصراً توسط Mosyle، تنها پلتفرم یکپارچه Apple، برای شما ارائه می‌شود. تمام تلاش ما این است که دستگاه‌های Apple را آماده کار و ایمن برای استفاده در شرکت‌ها کنیم. رویکرد یکپارچه منحصر به فرد ما در زمینه مدیریت و امنیت، ترکیبی از راه‌حل‌های امنیتی پیشرفته و مخصوص Apple برای تقویت و انطباق کاملاً خودکار، EDR نسل بعدی، Zero Trust مبتنی بر هوش مصنوعی و مدیریت امتیازات منحصر به فرد با قدرتمندترین و مدرن‌ترین MDM Apple موجود در بازار است. نتیجه یک t است. این گزارش در حوزهٔ نرم‌افزار و امنیت توسط رسانهٔ معتبر 9to5Mac منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: نرم‌افزار و امنیت (نرم‌افزار و امنیت)",
-        "منبع اصلی انتشار: 9to5Mac"
-      ],
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/07/sb-lg-27-dark.webp?w=1500",
-      "sourceId": "9to5mac",
-      "sourceName": "9to5Mac",
-      "sourceHomepage": "https://9to5mac.com/",
-      "url": "https://9to5mac.com/2027/01/01/security-bite-apple-threat-landscape-review-december/",
-      "publishedAt": "2027-01-01T15:35:55+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-tech-66f654e5",
-      "channel": "tech",
-      "category": "ai",
-      "categoryFa": "هوش مصنوعی",
-      "titleFa": "هشدار کارشناسان: ال‌نینوی بسیار شدید در سال ۲۰۲۷ قیمت مواد غذایی را افزایش می‌دهد",
-      "titleEn": "",
-      "isPersianSource": true,
-      "summaryFa": "ال‌نینوی احتمالی سال ۲۰۲۷ می‌تواند با تشدید خشکسالی، سیلاب و اختلال در حمل‌ونقل دریایی، هزینه‌های جهانی را افزایش دهد. The post هشدار کارشناسان: ال‌نینوی بسیار شدید در سال ۲۰۲۷ قیمت مواد غذایی را افزایش می‌دهد appeared first on دیجیاتو. این گزارش در حوزهٔ هوش مصنوعی توسط رسانهٔ معتبر دیجیاتو منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: هوش مصنوعی (هوش مصنوعی)",
-        "منبع اصلی انتشار: دیجیاتو"
-      ],
-      "image": "https://static.digiato.com/digiato/2027/01/AK3TUZEH5RPYPETPUG3HVUXRAE.jpg.webp",
-      "sourceId": "digiato",
-      "sourceName": "دیجیاتو",
-      "sourceHomepage": "https://digiato.com/",
-      "url": "https://digiato.com/environment/historic-el-nino-threatens-global-supply-chains-and-shipping",
-      "publishedAt": "2027-01-01T15:30:00+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-modder-builds-real-life-kfc-console-by-jam-bdf8c206",
-      "channel": "tech",
-      "category": "hardware",
-      "categoryFa": "سخت‌افزار و تراشه",
-      "titleFa": "یک ماد‌ساز با قرار دادن یک کامپیوتر گیمینگ و مرغ سوخاری در داخل یک ایرفرایر 7.5 لیتری، یک کنسول KFC واقعی ساخته است.",
-      "titleEn": "Modder builds real-life KFC Console by jamming gaming PC and fried chicken inside a 7.5L air fryer",
-      "isPersianSource": false,
-      "summaryFa": "یکی از مادرهای دیوانه‌وار مورد علاقه‌مان یک ایر فرایر را به یک کامپیوتر گیمینگ شبیه به کنسول KFC تبدیل کرده است. TrashBench که از کنار گذاشته شدن بی‌سروصدای کنسول KFC کولر مستر ناامید شده بود، یکی از این فرهای کوچک و پرطرفدار را برداشت و «هر چیزی را که واقعاً غذا را گرم می‌کند» از آن بیرون آورد تا جا برای برخی قطعات کامپیوتری که امیدوار بود داغ شوند، باز کند. در آزمایش‌ها، آزمایش‌های این یوتیوبر فناوری کاملاً موفقیت‌آمیز بود و دمای یک تکه مرغ با روکش مخفی سرهنگ روی دمای مطلوب 45.5 درجه باقی ماند. این گزارش در حوزهٔ سخت‌افزار توسط رسانهٔ معتبر Tom's Hardware منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: سخت‌افزار و تراشه (سخت‌افزار)",
-        "منبع اصلی انتشار: Tom's Hardware"
-      ],
-      "image": "https://cdn.mos.cms.futurecdn.net/EF2yPMnNhPeRZwq8f93mk8-1920-80.jpg",
-      "sourceId": "toms-hardware",
-      "sourceName": "Tom's Hardware",
-      "sourceHomepage": "https://www.tomshardware.com/",
-      "url": "https://www.tomshardware.com/desktops/pc-building/modder-builds-real-life-kfc-console-gaming-pc-inside-a-7-5l-air-fryer-rtx-5050-blower-mod-keeps-fried-chicken-at-44-6c-during-30-minutes-of-cyberpunk-2077",
-      "publishedAt": "2027-01-01T15:24:15+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-tech-bef9b3b5",
-      "channel": "tech",
-      "category": "gadgets",
-      "categoryFa": "گجت و موبایل",
-      "titleFa": "نقص فنی خطرناک در هزاران شاسی‌بلند لوکس لندروور",
-      "titleEn": "",
-      "isPersianSource": true,
-      "summaryFa": "لندروور بیش از ۱۵ هزار دستگاه از شاسی‌بلندهای لوکس مدل ۲۰۲۷ را به‌دلیل احتمال شکستگی در سیستم تعلیق عقب فراخواند. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر زومیت منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
-        "منبع اصلی انتشار: زومیت"
-      ],
-      "image": "https://api2.zoomit.ir/media/sample-image-upscaled-6b35f4d109397b16aa3de9e9?w=1920&q=75",
-      "sourceId": "zoomit",
-      "sourceName": "زومیت",
-      "sourceHomepage": "https://www.zoomit.ir/",
-      "url": "https://www.zoomit.ir/car/474173-range-rover-rear-suspension-recall/",
-      "publishedAt": "2027-01-01T15:10:00+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-nfl-week-17-preview-5-must-watch-games-you-d0d4bd57",
-      "channel": "tech",
-      "category": "gadgets",
-      "categoryFa": "گجت و موبایل",
-      "titleFa": "پیش‌نمایش هفته 17 NFL: 5 بازی دیدنی که نباید در این آخر هفته از دست بدهید",
-      "titleEn": "NFL Week 17 preview: 5 must-watch games you can’t miss this weekend",
-      "isPersianSource": false,
-      "summaryFa": "با ورود به هفته ماقبل آخر فصل 2026 NFL، هفت سهمیه پلی‌آف و چهار عنوان قهرمانی بخش هنوز در دسترس هستند که می‌تواند آخرین فرصت برای تیم‌های Packers، Commanders، Browns و Rams باشد. در حالی که آنها عمیقاً در منطقه شانس‌های دور از دسترس قرار دارند، بیرز و लायंस قرار است در یک بازی مهم برای تعیین قهرمان NFC North با هم روبرو شوند و برانکز این شانس را دارد که برای اولین بار در بیش از یک دهه، دو قهرمانی متوالی AFC West را کسب کند. برای مشاهده انتخاب ما از پنج تیم برتر NFL، به پایین بروید. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر TechRadar منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
-        "منبع اصلی انتشار: TechRadar"
-      ],
-      "image": "https://cdn.mos.cms.futurecdn.net/9Mxp3zCiNHJXVki7dqWkt3-1920-80.jpg",
-      "sourceId": "techradar",
-      "sourceName": "TechRadar",
-      "sourceHomepage": "https://www.techradar.com/",
-      "url": "https://www.techradar.com/entertainment/nfl-week-17-preview-5-must-watch-games-you-cant-miss-this-weekend",
-      "publishedAt": "2027-01-01T15:00:00+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-google-s-tpus-emerge-as-nvidia-s-chief-riv-763b5ba9",
-      "channel": "tech",
-      "category": "ai",
-      "categoryFa": "هوش مصنوعی",
-      "titleFa": "طبق ادعای گزارش‌ها، TPUهای گوگل با بیش از ۲۵٪ سهم از محاسبات در اواسط سال ۲۰۲۶، به عنوان رقیب اصلی انویدیا در رقابت هوش مصنوعی ظاهر می‌شوند",
-      "titleEn": "Google's TPUs emerge as Nvidia's chief rival in the AI race with over 25% of compute in mid-2026, report claims",
-      "isPersianSource": false,
-      "summaryFa": "طبق آخرین برآوردهای گروه تحقیقاتی غیرانتفاعی Epoch AI، گوگل شرکتی است که در زمینه شتاب‌دهنده‌های هوش مصنوعی فعالیت می‌کند و در حال کاهش سهم بازار محاسبات هوش مصنوعی انویدیا است. بر اساس این ارقام، انویدیا در سه ماهه دوم سال 2026 با 62.5% در صدر قرار گرفت. گوگل در حال رقابت نزدیک با انویدیا بوده است و برای اولین بار، با کسب ۲۵.۴٪ از سهم بازار، از آستانه یک‌چهارم سهم عبور کرده است. در همین حال، آمازون ۴.۶٪ از ظرفیت استنباط، AMD ۴.۱٪ و هواوی ۳.۲٪ را در اختیار داشتند. این گزارش در حوزهٔ هوش مصنوعی توسط رسانهٔ معتبر Tom's Hardware منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: هوش مصنوعی (هوش مصنوعی)",
-        "منبع اصلی انتشار: Tom's Hardware"
-      ],
-      "image": "https://cdn.mos.cms.futurecdn.net/9yjpJGx28XVepArU3M5vBD-1920-80.jpg",
-      "sourceId": "toms-hardware",
-      "sourceName": "Tom's Hardware",
-      "sourceHomepage": "https://www.tomshardware.com/",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/googles-tpus-emerge-as-nvidias-chief-rival-in-the-ai-race-with-over-25-percent-of-compute-in-mid-2026-report-claims-the-green-team-slid-slightly-but-still-provided-over-62-percent-of-ai-compute",
-      "publishedAt": "2027-01-01T15:00:00+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-these-will-be-apple-s-first-new-products-o-0085fd56",
-      "channel": "tech",
-      "category": "gadgets",
-      "categoryFa": "گجت و موبایل",
-      "titleFa": "اینها اولین محصولات جدید اپل در سال 2027 خواهند بود",
-      "titleEn": "These Will Be Apple's First New Products of 2027",
-      "isPersianSource": false,
-      "summaryFa": "سال نو مبارک! حالا که تقویم وارد سال 2027 شده است، زمان مناسبی است تا نگاهی به اولین محصولات جدید اپل که انتظار می‌رود امسال عرضه شوند، بیندازیم. مارک گورمن از بلومبرگ در خبرنامه Power On خود گفت که انتظار دارد اولین محصولات جدید اپل در سال 2027 شامل آیفون 18e، آیفون 18، مدل به‌روزرسانی‌شده‌ی آیپد سطح ابتدایی، مک‌بوک نئو جدید و مدل‌های به‌روزرسانی‌شده‌ی مک‌بوک ایر باشند. او قبلاً گزارش داده بود که اپل قصد دارد این دستگاه‌ها را در حوالی فوریه یا مارس امسال معرفی کند. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر MacRumors منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
-        "منبع اصلی انتشار: MacRumors"
-      ],
-      "image": "https://images.macrumors.com/article-new/2026/12/Apple-Logo-Glow.jpg",
-      "sourceId": "macrumors",
-      "sourceName": "MacRumors",
-      "sourceHomepage": "https://www.macrumors.com/",
-      "url": "https://www.macrumors.com/2027/01/01/apple-first-2027-products/",
-      "publishedAt": "2027-01-01T14:59:19+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-linux-7-5-continues-hardening-the-network-94ccb086",
-      "channel": "tech",
-      "category": "ai",
-      "categoryFa": "هوش مصنوعی",
-      "titleFa": "لینوکس 7.5 همچنان در حال تقویت کد شبکه در برابر APهای مخرب است",
-      "titleEn": "Linux 7.5 Continues Hardening The Network Code Against Malicious APs",
-      "isPersianSource": false,
-      "summaryFa": "در ماه‌های اخیر، زیرسیستم شبکه لینوکس و درایورهای مختلف وای‌فای که توسط هوش مصنوعی/LLMها تقویت شده‌اند، شاهد اصلاحات مختلفی برای محافظت در برابر نقاط دسترسی مخرب بوده‌اند. این کار با لینوکس 7.5 ادامه یافته است و شاهد تقویت بیشتر در برابر APهای مخرب وای‌فای هستیم. این گزارش در حوزهٔ هوش مصنوعی توسط رسانهٔ معتبر Phoronix منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: هوش مصنوعی (هوش مصنوعی)",
-        "منبع اصلی انتشار: Phoronix"
-      ],
-      "image": "",
-      "sourceId": "phoronix",
-      "sourceName": "Phoronix",
-      "sourceHomepage": "https://www.phoronix.com/",
-      "url": "https://www.phoronix.com/news/Linux-7.5-More-Networking",
-      "publishedAt": "2027-01-01T14:58:27+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-tech-39df808b",
-      "channel": "tech",
-      "category": "software",
-      "categoryFa": "نرم‌افزار و امنیت",
-      "titleFa": "افت ناگهانی ترافیک شبکه هم‌زمان با گزارش اختلال اینترنت",
-      "titleEn": "",
-      "isPersianSource": true,
-      "summaryFa": "گزارش‌ها از اختلال اینترنت برخی اپراتورها حکایت دارد؛ نمودار پایش شبکه نیز افت محسوس ترافیک و کاهش مصرف را نشان می‌دهد. این گزارش در حوزهٔ نرم‌افزار و امنیت توسط رسانهٔ معتبر زومیت منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: نرم‌افزار و امنیت (نرم‌افزار و امنیت)",
-        "منبع اصلی انتشار: زومیت"
-      ],
-      "image": "https://api2.zoomit.ir/media/iran-internet-blackout-18129-697796231f7be142ad652651?w=1920&q=75",
-      "sourceId": "zoomit",
-      "sourceName": "زومیت",
-      "sourceHomepage": "https://www.zoomit.ir/",
-      "url": "https://www.zoomit.ir/iran-news/474245-i-nternet-disruption-udp-traffic-network-drop/",
-      "publishedAt": "2027-01-01T14:57:28+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-amd-pledges-to-continue-its-support-for-am-4782bee1",
-      "channel": "tech",
-      "category": "hardware",
-      "categoryFa": "سخت‌افزار و تراشه",
-      "titleFa": "AMD متعهد می‌شود که پشتیبانی خود از AM4 را در سال 2027 ادامه دهد، زیرا قصد دارد محصولات سطح ابتدایی را تقویت کند",
-      "titleEn": "AMD Pledges To Continue Its Support For AM4 In 2027 As It Plans To Strengthen Entry-Level Products",
-      "isPersianSource": false,
-      "summaryFa": "AMD می‌خواهد تا پایان سال 2027 به پشتیبانی از پلتفرم AM4 ادامه دهد که با توجه به هزینه‌های فعلی پلتفرم DDR5، چندان دور از انتظار نیست. AMD پشتیبانی از سوکت AM4 را تا سال 2027 تمدید می‌کند و در عین حال، مجموعه پردازنده‌های مقرون‌به‌صرفه خود را گسترش می‌دهد؛ کارت گرافیک Radeon RX 9070 XT به پرفروش‌ترین کارت گرافیک سال 2026 در ژاپن تبدیل می‌شود. بدیهی است که با افزایش ماهانه هزینه‌های پلتفرم DDR5، تعداد بیشتری از کاربران رایانه شخصی در حال انتقال به پلتفرم‌های قدیمی‌تر سازگار با DDR4 هستند. به همین دلیل است که AMD نسل دهم پردازنده Ryzen 7 5800X3D خود را دوباره عرضه کرد. این گزارش در حوزهٔ سخت‌افزار توسط رسانهٔ معتبر Wccftech منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: سخت‌افزار و تراشه (سخت‌افزار)",
-        "منبع اصلی انتشار: Wccftech"
-      ],
-      "image": "https://cdn.wccftech.com/wp-content/uploads/2024/10/AMD-Ryzen-5000-AM4-CPUs-Ryzen-5-5600XT-5600T-5300G-1456x982.jpg",
-      "sourceId": "wccftech",
-      "sourceName": "Wccftech",
-      "sourceHomepage": "https://wccftech.com/",
-      "url": "https://wccftech.com/amd-pledges-to-continue-its-support-for-am4-in-2027-as-it-aims-to-launch-more/",
-      "publishedAt": "2027-01-01T14:53:23+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-tech-c9631202",
-      "channel": "tech",
-      "category": "gadgets",
-      "categoryFa": "گجت و موبایل",
-      "titleFa": "آیا شنبه ۱۲ دی ۱۴۰۵ مدارس تهران تعطیل است؟",
-      "titleEn": "",
-      "isPersianSource": true,
-      "summaryFa": "با وجود بارش برف و باران و افزایش آلودگی هوا در پایتخت، مدارس تهران روز شنبه ۱۲ دی ۱۴۰۵ تعطیل نیستند و کلاس‌های درس به‌صورت حضوری برگزار خواهند شد. بر اساس آخرین اخبار، شاخص آلودگی هوای تهران به عدد ۱۱۷ رسیده و کیفیت هوا برای گروه‌های حساس در وضعیت ناسالم قرار دارد. با این حال، ... The post آیا شنبه ۱۲ دی ۱۴۰۵ مدارس تهران تعطیل است؟ appeared first on گجت نیوز. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر گجت‌نیوز منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
-        "منبع اصلی انتشار: گجت‌نیوز"
-      ],
-      "image": "https://gadgetnews.net/wp-content/uploads/2027/01/iranian-school.webp",
-      "sourceId": "gadgetnews",
-      "sourceName": "گجت‌نیوز",
-      "sourceHomepage": "https://gadgetnews.net/",
-      "url": "https://gadgetnews.net/1256872/tehran-schools-closure-january-2-2027/",
-      "publishedAt": "2027-01-01T14:50:05+00:00",
-      "alsoReportedBy": [],
       "featured": false
     }
   ]
