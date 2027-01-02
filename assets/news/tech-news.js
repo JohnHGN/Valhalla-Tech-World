@@ -3,7 +3,7 @@ window.__VALHALLA_TECH_NEWS__ = {
   "titleFa": "تازه‌های تکنولوژی",
   "titleEn": "Valhalla Tech News",
   "subtitleFa": "پوشش زنده و گلچین‌شدهٔ اخبار هوش مصنوعی، سخت‌افزار، موبایل و امنیت سایبری از معتبرترین رسانه‌های ایرانی و جهانی",
-  "updatedAt": "2027-01-01T22:37:08.738945+00:00",
+  "updatedAt": "2027-01-02T03:12:26.536525+00:00",
   "maxAgeDays": 10,
   "categories": [
     {
@@ -28,11 +28,11 @@ window.__VALHALLA_TECH_NEWS__ = {
     }
   ],
   "stats": {
-    "totalFetched": 405,
-    "duplicatesRemoved": 28,
+    "totalFetched": 445,
+    "duplicatesRemoved": 33,
     "published": 75,
-    "archiveTotal": 1281,
-    "sourcesOk": 18,
+    "archiveTotal": 1297,
+    "sourcesOk": 19,
     "sourcesTotal": 21
   },
   "sourceReports": [
@@ -43,9 +43,9 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://www.zoomit.ir/feed/",
       "count": 30,
-      "latencyMs": 1095,
+      "latencyMs": 897,
       "noteFa": "مرجع فارسی اخبار فناوری، موبایل، سخت‌افزار و هوش مصنوعی",
-      "publishedCount": 11
+      "publishedCount": 15
     },
     {
       "id": "digiato",
@@ -54,21 +54,20 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://digiato.com/feed",
       "count": 10,
-      "latencyMs": 1134,
+      "latencyMs": 628,
       "noteFa": "رسانهٔ فارسی علم، فناوری، هوش مصنوعی و اکوسیستم دیجیتال",
-      "publishedCount": 7
+      "publishedCount": 5
     },
     {
       "id": "sakhtafzarmag",
       "name": "سخت‌افزار مگ",
       "homepage": "https://www.sakhtafzarmag.com/",
-      "status": "error",
+      "status": "ok",
       "feedUsed": "https://www.sakhtafzarmag.com/feed/",
-      "count": 0,
-      "latencyMs": 1671,
-      "error": "HTTP Error 502: Bad Gateway | curl: Command '['curl', '-fsSL', '--compressed', '--connect-timeout', '5', '--max-time', '16', '-A', 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) ",
+      "count": 15,
+      "latencyMs": 1793,
       "noteFa": "رسانهٔ تخصصی فارسی سخت‌افزار، پردازنده، کارت گرافیک و PC",
-      "publishedCount": 3
+      "publishedCount": 0
     },
     {
       "id": "gadgetnews",
@@ -77,7 +76,7 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://gadgetnews.net/category/technology/feed/",
       "count": 3,
-      "latencyMs": 3367,
+      "latencyMs": 3225,
       "noteFa": "پوشش فارسی اخبار گجت‌ها، موبایل و فناوری‌های روز",
       "publishedCount": 1
     },
@@ -85,10 +84,11 @@ window.__VALHALLA_TECH_NEWS__ = {
       "id": "peivast",
       "name": "پیوست",
       "homepage": "https://peivast.com/",
-      "status": "ok",
+      "status": "error",
       "feedUsed": "https://peivast.com/feed/",
-      "count": 10,
-      "latencyMs": 3424,
+      "count": 0,
+      "latencyMs": 21308,
+      "error": "<urlopen error timed out> | curl: Command '['curl', '-fsSL', '--compressed', '--connect-timeout', '5', '--max-time', '16', '-A', 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) Ap",
       "noteFa": "رسانهٔ تحلیلی حوزهٔ فناوری اطلاعات، اینترنت و امنیت شبکه",
       "publishedCount": 0
     },
@@ -99,9 +99,9 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://www.theverge.com/rss/index.xml",
       "count": 10,
-      "latencyMs": 177,
+      "latencyMs": 95,
       "noteFa": "اخبار فناوری، گجت، هوش مصنوعی و محصولات جدید",
-      "publishedCount": 4
+      "publishedCount": 3
     },
     {
       "id": "techcrunch",
@@ -110,7 +110,7 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://techcrunch.com/feed/",
       "count": 20,
-      "latencyMs": 122,
+      "latencyMs": 98,
       "noteFa": "استارتاپ‌ها، هوش مصنوعی و شرکت‌های فناوری",
       "publishedCount": 2
     },
@@ -121,9 +121,9 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://videocardz.com/rss-feed",
       "count": 30,
-      "latencyMs": 719,
+      "latencyMs": 419,
       "noteFa": "اخبار تخصصی کارت گرافیک انویدیا، AMD، اینتل و قطعات PC",
-      "publishedCount": 6
+      "publishedCount": 4
     },
     {
       "id": "wccftech",
@@ -132,9 +132,9 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://wccftech.com/feed/",
       "count": 20,
-      "latencyMs": 238,
+      "latencyMs": 114,
       "noteFa": "تحلیل و اخبار سریع سخت‌افزار، نیمه‌هادی‌ها و پردازنده‌ها",
-      "publishedCount": 9
+      "publishedCount": 8
     },
     {
       "id": "toms-hardware",
@@ -143,7 +143,7 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://www.tomshardware.com/feeds/all",
       "count": 35,
-      "latencyMs": 360,
+      "latencyMs": 231,
       "noteFa": "سخت‌افزار، پردازنده، کارت گرافیک و قطعات PC",
       "publishedCount": 8
     },
@@ -154,9 +154,9 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://feeds.arstechnica.com/arstechnica/index",
       "count": 20,
-      "latencyMs": 133,
+      "latencyMs": 153,
       "noteFa": "تحلیل تخصصی سخت‌افزار و نرم‌افزار",
-      "publishedCount": 5
+      "publishedCount": 3
     },
     {
       "id": "9to5mac",
@@ -165,9 +165,9 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://9to5mac.com/feed/",
       "count": 35,
-      "latencyMs": 149,
+      "latencyMs": 91,
       "noteFa": "اخبار فوری محصولات اپل، آیفون، مک‌بوک و iOS",
-      "publishedCount": 3
+      "publishedCount": 4
     },
     {
       "id": "9to5google",
@@ -176,9 +176,9 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://9to5google.com/feed/",
       "count": 35,
-      "latencyMs": 126,
+      "latencyMs": 88,
       "noteFa": "اخبار گوگل، اندروید، پیکسل و هوش مصنوعی جمینای",
-      "publishedCount": 1
+      "publishedCount": 3
     },
     {
       "id": "macrumors",
@@ -187,7 +187,7 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://feeds.macrumors.com/MacRumors-All",
       "count": 20,
-      "latencyMs": 117,
+      "latencyMs": 97,
       "noteFa": "شایعات و اخبار رسمی سخت‌افزار و سیستم‌عامل‌های اپل",
       "publishedCount": 5
     },
@@ -198,9 +198,9 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://www.bleepingcomputer.com/feed/",
       "count": 15,
-      "latencyMs": 148,
+      "latencyMs": 80,
       "noteFa": "مرجع امنیت سایبری، باج‌افزارها و آپدیت‌های امنیتی",
-      "publishedCount": 1
+      "publishedCount": 0
     },
     {
       "id": "wired",
@@ -209,7 +209,7 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://www.wired.com/feed/rss",
       "count": 35,
-      "latencyMs": 143,
+      "latencyMs": 84,
       "noteFa": "فناوری‌های نوظهور، امنیت و علم",
       "publishedCount": 0
     },
@@ -220,9 +220,9 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://www.engadget.com/rss.xml",
       "count": 20,
-      "latencyMs": 144,
+      "latencyMs": 87,
       "noteFa": "گجت‌ها، لپ‌تاپ، موبایل و تکنولوژی مصرفی",
-      "publishedCount": 1
+      "publishedCount": 3
     },
     {
       "id": "cnet",
@@ -231,21 +231,20 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://www.cnet.com/rss/news/",
       "count": 25,
-      "latencyMs": 117,
+      "latencyMs": 89,
       "noteFa": "محصولات دیجیتال، تکنولوژی و بررسی تجهیزات",
-      "publishedCount": 1
+      "publishedCount": 2
     },
     {
       "id": "techradar",
       "name": "TechRadar",
       "homepage": "https://www.techradar.com/",
-      "status": "error",
+      "status": "ok",
       "feedUsed": "https://www.techradar.com/feeds/all",
-      "count": 0,
-      "latencyMs": 417,
-      "error": "XML parse failed (https://www.techradar.com/feeds/all): unclosed CDATA section: line 1477, column 85093",
+      "count": 35,
+      "latencyMs": 351,
       "noteFa": "کامپیوتر، لپ‌تاپ، موبایل و فناوری‌های جدید",
-      "publishedCount": 4
+      "publishedCount": 6
     },
     {
       "id": "mit-tech-review",
@@ -254,7 +253,7 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "error",
       "feedUsed": "https://www.technologyreview.com/feed/",
       "count": 0,
-      "latencyMs": 126,
+      "latencyMs": 88,
       "error": "XML parse failed (https://www.technologyreview.com/feed/): not well-formed (invalid token): line 262, column 245",
       "noteFa": "هوش مصنوعی، فناوری‌های آینده و تحقیقات علمی",
       "publishedCount": 0
@@ -266,12 +265,320 @@ window.__VALHALLA_TECH_NEWS__ = {
       "status": "ok",
       "feedUsed": "https://www.phoronix.com/rss.php",
       "count": 32,
-      "latencyMs": 143,
+      "latencyMs": 89,
       "noteFa": "لینوکس، کرنل، درایورهای گرافیکی و بنچمارک‌های متن‌باز",
       "publishedCount": 3
     }
   ],
   "articles": [
+    {
+      "id": "tech-i-ran-5k-with-superpowered-knees-thanks-to-83ce9a9f",
+      "channel": "tech",
+      "category": "gadgets",
+      "categoryFa": "گجت و موبایل",
+      "titleFa": "به لطف این اسکلت بیرونی DSNYS به سبک مرد آهنی، 5K را با زانوهای فوق‌العاده دویدم.",
+      "titleEn": "I ran 5K with superpowered knees thanks to this Iron Man-style DSNYS exoskeleton",
+      "isPersianSource": false,
+      "summaryFa": "در طول سال‌ها، من به اندازه‌ای از قلوه سنگ‌ها را داشتم، و سن شروع به تأثیرگذاری روی بدن من کرد که در اوایل 20 سالگی حتی نمی‌توانستم تصورش را بکنم. در 40 سالگی، تا جایی که ممکن است تناسب اندام می‌مانم: اکنون از GO Club برای پیگیری گام‌ها و میزان مصرف آب خود استفاده می‌کنم و تا جایی که می‌توانم به ورزش کردن ادامه می‌دهم. مگر اینکه یک مصدومیت واقعاً جدی باشد، هرگز اجازه نمی‌دهم این مسائل برای مدت طولانی من را تحت تأثیر قرار دهد. کمی تمرین فیزیکی و استراحت معمولاً کارساز است، اما هر چند وقت یک‌بار، در دویدن‌های معمولی به کمی حمایت نیاز دارم. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر TechRadar منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
+        "منبع اصلی انتشار: TechRadar"
+      ],
+      "image": "https://cdn.mos.cms.futurecdn.net/SzT42WPVFcMABUV5z38afD-1920-80.jpg",
+      "sourceId": "techradar",
+      "sourceName": "TechRadar",
+      "sourceHomepage": "https://www.techradar.com/",
+      "url": "https://www.techradar.com/health-fitness/i-ran-5k-with-superpowered-knees-thanks-to-this-iron-man-style-dsnys-exoskeleton",
+      "publishedAt": "2027-01-02T02:00:00+00:00",
+      "alsoReportedBy": [],
+      "featured": true
+    },
+    {
+      "id": "tech-snap-s-350-million-settlement-includes-inc-05c89702",
+      "channel": "tech",
+      "category": "gadgets",
+      "categoryFa": "گجت و موبایل",
+      "titleFa": "تسویه حساب 350 میلیون دلاری اسنپ شامل افزایش محافظت در برابر شکارچیان آنلاین است",
+      "titleEn": "Snap's $350 million settlement includes increased protections from online predators",
+      "isPersianSource": false,
+      "summaryFa": "جف جکسون، دادستان کل NC اطلاعات بیشتری در مورد تغییرات مختلفی که اسنپ برای کاربران نوجوان ایجاد خواهد کرد، ارائه کرد. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر Engadget منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
+        "منبع اصلی انتشار: Engadget"
+      ],
+      "image": "https://www.engadget.com/img/gallery/snaps-recent-350-million-settlement-includes-increased-protections-from-online-predators/l-intro-1798838986.jpg",
+      "sourceId": "engadget",
+      "sourceName": "Engadget",
+      "sourceHomepage": "https://www.engadget.com/",
+      "url": "https://www.engadget.com/2361769/snaps-350-million-settlement-includes-increased-protections-from-online-predators/",
+      "publishedAt": "2027-01-02T01:39:00+00:00",
+      "alsoReportedBy": [],
+      "featured": true
+    },
+    {
+      "id": "tech-cloudflare-reveals-ai-hacking-surge-in-202-aa16e86f",
+      "channel": "tech",
+      "category": "ai",
+      "categoryFa": "هوش مصنوعی",
+      "titleFa": "Cloudflare فاش می‌کند که افزایش هک هوش مصنوعی در سال 2026 شاهد افزایش 3000 درصدی تماس‌های پاسخ به حملات سایبری بود - و از بیش از 1400 وب‌سایت مرتبط با انتخابات در دوره میان‌دوره‌ای ایالات متحده محافظت کرد و بیش از 16.4 میلیارد درخواست مخرب را مسدود کرد.",
+      "titleEn": "Cloudflare reveals AI hacking surge in 2026 saw it face a 3,000% jump in cyberattack response calls — and protect 1,400+ election-related websites during the US midterms, blocking more than 16.4 billion malicious requests",
+      "isPersianSource": false,
+      "summaryFa": "Cloudflare بیش از 1400 سایت انتخاباتی را در برابر ترافیک مخرب در طول رای‌گیری میان‌دوره‌ای ایالات متحده محافظت کرد هکرها از وب‌سایت‌های آزمایش فراموش شده برای دسترسی به اطلاعات داخلی شرکت سوء استفاده کردند. اعتبار API سرقت شده استخراج 28 گیگابایت را قبل از مداخله نیروهای دفاعی فعال کرد. هوش مصنوعی حملات سایبری را تسریع کرده است. بهره برداری، اعتبار دزدیده شده و دسترسی غیرمجاز به داده ها. Cloudflare گزارش داد که درخواست‌ها برای کمک از واحد واکنش به حادثه‌اش پس از 1 دسامبر 2026، 3000 درصد افزایش یافته است، زیرا مهاجمان حملات خودکار را انجام داده‌اند. این گزارش در حوزهٔ هوش مصنوعی توسط رسانهٔ معتبر TechRadar منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: هوش مصنوعی (هوش مصنوعی)",
+        "منبع اصلی انتشار: TechRadar"
+      ],
+      "image": "https://cdn.mos.cms.futurecdn.net/ME2kbLVLto6WB8fUwLkQEk-1920-80.jpg",
+      "sourceId": "techradar",
+      "sourceName": "TechRadar",
+      "sourceHomepage": "https://www.techradar.com/",
+      "url": "https://www.techradar.com/pro/security/cloudflare-reveals-ai-hacking-surge-in-2026-saw-it-face-a-3-000-jump-in-cyberattack-response-calls",
+      "publishedAt": "2027-01-02T01:05:00+00:00",
+      "alsoReportedBy": [],
+      "featured": true
+    },
+    {
+      "id": "tech-new-year-brighter-decor-these-colorful-app-8a751548",
+      "channel": "tech",
+      "category": "gadgets",
+      "categoryFa": "گجت و موبایل",
+      "titleFa": "سال نو، دکوراسیون روشن تر - این وسایل رنگارنگ به شما کمک می کنند تا تیرگی ماه ژانویه را از بین ببرید",
+      "titleEn": "New year, brighter decor — these colorful appliances will help you shake off the January gloom",
+      "isPersianSource": false,
+      "summaryFa": "ژانویه سردترین و بدترین ماه سال به نظر می رسد، پس چه زمانی بهتر است که فضای زندگی خود را کمی زنده کنید؟ بهترین راه برای انجام این کار، به نظر حقیر من، اضافه کردن رنگی به دکوراسیون خود است. برای الهام بخشیدن به شما، مجموعه ای از لوازم چشم نواز را گردآوری کرده ام که خانه شما را درخشان می کند. من گزینه‌های مورد علاقه‌ام را در این مجموعه معرفی کرده‌ام، اما اگر انتخاب رنگ من این کار را برای شما انجام نمی‌دهد، طیف وسیعی از رنگ‌های دیگر را در بیشتر موارد موجود خواهید یافت. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر TechRadar منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
+        "منبع اصلی انتشار: TechRadar"
+      ],
+      "image": "https://cdn.mos.cms.futurecdn.net/YtdBMEdRBdDhmxLxKVjNqL-1920-80.jpg",
+      "sourceId": "techradar",
+      "sourceName": "TechRadar",
+      "sourceHomepage": "https://www.techradar.com/",
+      "url": "https://www.techradar.com/home/small-appliances/january-feels-cold-and-dreary-so-here-are-the-most-eye-catching-colorful-appliances-to-brighten-up-your-home-and-beat-the-winter-blues",
+      "publishedAt": "2027-01-02T01:00:00+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-80-tpus-in-a-box-of-old-pixels-google-s-re-3a0c456f",
+      "channel": "tech",
+      "category": "gadgets",
+      "categoryFa": "گجت و موبایل",
+      "titleFa": "80 TPU در جعبه پیکسل های قدیمی: پروژه تلفن بازیافتی گوگل هنوز باید ثابت کند که می تواند از آنها استفاده کند",
+      "titleEn": "80 TPUs in a box of old Pixels: Google's recycled phone project still has to prove it can use them",
+      "isPersianSource": false,
+      "summaryFa": "Cellhasher جعبه ای از آنچه به نظر می رسد 80 پیکسل بازیافتی است را نشان داده است که می گوید گوگل درخواست کرده است. این شرکت آن را به یک طرح پشتیبانی شده توسط گوگل برای یک مرکز داده 2000 تلفنی در UC San Diego پیوند می دهد. 640 گیگابایت رم آن بین 80 رایانه کوچک تقسیم شده است، بنابراین نمی تواند مانند یک سرور بزرگ در ایالات متحده عمل کند. جعبه‌ای را نشان می‌دهد که به نظر می‌رسد 80 پیکسل بازیافتی گوگل را در خود جای می‌دهد و می‌گوید خود گوگل مدل‌های داخل آن را درخواست کرده است. پست آن در X شامل 640 رشته، 640 گیگابایت رم، 10.24 ترابایت فضای ذخیره سازی و 80 TPU AI است. در ادامه نوشته است: «اکنون @Google با این وارد بازی می‌شود. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر TechRadar منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
+        "منبع اصلی انتشار: TechRadar"
+      ],
+      "image": "https://cdn.mos.cms.futurecdn.net/be83179733a5f75b64a917e1fa430080-1920-80.jpg",
+      "sourceId": "techradar",
+      "sourceName": "TechRadar",
+      "sourceHomepage": "https://www.techradar.com/",
+      "url": "https://www.techradar.com/pro/80-tpus-in-a-box-of-old-pixels-googles-recycled-phone-project-still-has-to-prove-it-can-use-them",
+      "publishedAt": "2027-01-02T00:30:00+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-tech-471f7164",
+      "channel": "tech",
+      "category": "software",
+      "categoryFa": "نرم‌افزار و امنیت",
+      "titleFa": "نت‌بلاکس از قطعی تقریبا کامل اینترنت در ایران خبر داد",
+      "titleEn": "",
+      "isPersianSource": true,
+      "summaryFa": "مرکز پایش و رصد جهانی اینترنت نت‌بلاکس از سقوط سطح اتصال اینترنت در ایران خبر می‌دهد. این گزارش در حوزهٔ نرم‌افزار و امنیت توسط رسانهٔ معتبر زومیت منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: نرم‌افزار و امنیت (نرم‌افزار و امنیت)",
+        "منبع اصلی انتشار: زومیت"
+      ],
+      "image": "https://api2.zoomit.ir/media/internet-ban-6-6970ccf2670e1b486eedd825?w=1920&q=75",
+      "sourceId": "zoomit",
+      "sourceName": "زومیت",
+      "sourceHomepage": "https://www.zoomit.ir/",
+      "url": "https://www.zoomit.ir/tech-iran/474255-netblocks-iran-internet-shutdown-report/",
+      "publishedAt": "2027-01-02T00:29:44+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-steam-on-linux-ends-2026-with-4-4-marketsh-e25b6dbc",
+      "channel": "tech",
+      "category": "software",
+      "categoryFa": "نرم‌افزار و امنیت",
+      "titleFa": "Steam در لینوکس در سال 2026 با 4.4٪ سهم بازار به پایان می رسد",
+      "titleEn": "Steam On Linux Ends 2026 With 4.4% Marketshare",
+      "isPersianSource": false,
+      "summaryFa": "Valve امروز نظرسنجی Steam را با نتایج دسامبر 2026 به‌روزرسانی کرد. Steam در لینوکس سال را با پیشرفت خوبی در پایگاه کاربری خود به پایان رساند. این گزارش در حوزهٔ نرم‌افزار و امنیت توسط رسانهٔ معتبر Phoronix منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: نرم‌افزار و امنیت (نرم‌افزار و امنیت)",
+        "منبع اصلی انتشار: Phoronix"
+      ],
+      "image": "",
+      "sourceId": "phoronix",
+      "sourceName": "Phoronix",
+      "sourceHomepage": "https://www.phoronix.com/",
+      "url": "https://www.phoronix.com/news/Steam-Survey-December-2026",
+      "publishedAt": "2027-01-02T00:25:26+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-tech-99c586ea",
+      "channel": "tech",
+      "category": "software",
+      "categoryFa": "نرم‌افزار و امنیت",
+      "titleFa": "واکنش صرافی‌های رمزارز به شرایط کشور: از اقدامات پیشگیرانه تا توقف برداشت در نوبیتکس",
+      "titleEn": "",
+      "isPersianSource": true,
+      "summaryFa": "صرافی‌های رمزارز با توصیه تدابیر امنیتی و هشدارهایی درباره اختلال احتمالی اینترنت، وضعیت خدمات و مدیریت ریسک دارایی کاربران را تشریح کردند. این گزارش در حوزهٔ نرم‌افزار و امنیت توسط رسانهٔ معتبر زومیت منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: نرم‌افزار و امنیت (نرم‌افزار و امنیت)",
+        "منبع اصلی انتشار: زومیت"
+      ],
+      "image": "https://api2.zoomit.ir/media/iran-crypto-exchanges-logos-6b383eee2340613346cb2188?w=1920&q=75",
+      "sourceId": "zoomit",
+      "sourceName": "زومیت",
+      "sourceHomepage": "https://www.zoomit.ir/",
+      "url": "https://www.zoomit.ir/tech-iran/474254-iran-crypto-exchanges-security-measures/",
+      "publishedAt": "2027-01-02T00:13:52+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-tech-34240feb",
+      "channel": "tech",
+      "category": "gadgets",
+      "categoryFa": "گجت و موبایل",
+      "titleFa": "مدارس سراسر کشور شنبه ۱۲ دی غیرحضوری شد",
+      "titleEn": "",
+      "isPersianSource": true,
+      "summaryFa": "وزارت آموزش‌وپرورش تمامی مدارس کشور را در روز شنبه ۱۲ دی غیرحضوری اعلام و امتحانات را لغو کرد. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر زومیت منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
+        "منبع اصلی انتشار: زومیت"
+      ],
+      "image": "https://api2.zoomit.ir/media/empty-school-classroom-interior-6b028f3e6c25894452117669?w=1920&q=75",
+      "sourceId": "zoomit",
+      "sourceName": "زومیت",
+      "sourceHomepage": "https://www.zoomit.ir/",
+      "url": "https://www.zoomit.ir/iran-news/474253-schools-virtual-education-nationwide-announcement/",
+      "publishedAt": "2027-01-01T23:40:15+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-apple-kicks-off-new-year-sale-in-japan-wit-a9f258ad",
+      "channel": "tech",
+      "category": "gadgets",
+      "categoryFa": "گجت و موبایل",
+      "titleFa": "اپل فروش سال نو را در ژاپن با کارت های هدیه بزرگتر و AirTag های رایگان آغاز می کند",
+      "titleEn": "Apple kicks off New Year sale in Japan with bigger gift cards and free AirTags",
+      "isPersianSource": false,
+      "summaryFa": "فروش چهار روزه اپل در سال نو به صورت زنده در ژاپن برگزار می شود، جایی که در حال حاضر در 2 ژانویه است. مک های انتخابی با یک کارت هدیه اپل به ارزش حداکثر 48000 ین (حدود 295 دلار) ارائه می شود. چهار مدل آیفون واجد شرایط دریافت کارت هدیه و AirTag نسخه محدود رایگان هستند. بیشتر…. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر 9to5Mac منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
+        "منبع اصلی انتشار: 9to5Mac"
+      ],
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/apple-japan-new-year-daruma-airtag-2027.jpg?quality=82&strip=all&w=1600",
+      "sourceId": "9to5mac",
+      "sourceName": "9to5Mac",
+      "sourceHomepage": "https://9to5mac.com/",
+      "url": "https://9to5mac.com/2027/01/01/apple-new-year-sale-japan-2027/",
+      "publishedAt": "2027-01-01T23:35:10+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-today-s-nyt-strands-hints-spangram-and-ans-31569246",
+      "channel": "tech",
+      "category": "gadgets",
+      "categoryFa": "گجت و موبایل",
+      "titleFa": "نکات، اسپانگرام و پاسخ‌های امروز NYT Strands برای شنبه، 2 ژانویه، شماره 1035",
+      "titleEn": "Today’s NYT Strands Hints, Spangram and Answers for Saturday, Jan. 2, #1035",
+      "isPersianSource": false,
+      "summaryFa": "امروز به راهنمایی Strands نیاز دارید؟ در روز شنبه، 2 ژانویه، اشاره موضوع، اسپنگرام و هر پاسخی را برای NYT Strands #1035 دریافت کنید. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر CNET منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
+        "منبع اصلی انتشار: CNET"
+      ],
+      "image": "https://www.cnet.com/wp-content/uploads/sites/2/859c9110-e596-432b-8690-95e6102759c9.jpg",
+      "sourceId": "cnet",
+      "sourceName": "CNET",
+      "sourceHomepage": "https://www.cnet.com/",
+      "url": "https://www.cnet.com/tech/gaming/todays-nyt-strands-hints-answers-spangram-january-2-puzzle-1035/",
+      "publishedAt": "2027-01-01T23:34:32+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-tech-f7f9bfd6",
+      "channel": "tech",
+      "category": "hardware",
+      "categoryFa": "سخت‌افزار و تراشه",
+      "titleFa": "پردازنده جدید اینتل در اولین بنچمارک از نسل فعلی شکست خورد",
+      "titleEn": "",
+      "isPersianSource": true,
+      "summaryFa": "پردازنده‌ی نسل جدید اینتل مدل Core Ultra 9 4950H با ۱۶ هسته پردازشی در پایگاه داده بنچمارک Geekbench 6 دیده شد. این گزارش در حوزهٔ سخت‌افزار توسط رسانهٔ معتبر زومیت منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: سخت‌افزار و تراشه (سخت‌افزار)",
+        "منبع اصلی انتشار: زومیت"
+      ],
+      "image": "https://api2.zoomit.ir/media/sample-image-upscaled-6b35fc0709397b16aa3de9fc?w=1920&q=75",
+      "sourceId": "zoomit",
+      "sourceName": "زومیت",
+      "sourceHomepage": "https://www.zoomit.ir/",
+      "url": "https://www.zoomit.ir/processor/474178-intel-core-ultra-9-4950h-leaked/",
+      "publishedAt": "2027-01-01T23:15:00+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-google-antigravity-kicks-off-2027-with-gem-bb9e3564",
+      "channel": "tech",
+      "category": "ai",
+      "categoryFa": "هوش مصنوعی",
+      "titleFa": "Google Antigravity سال 2027 را با بازنشانی سهمیه Gemini آغاز می کند",
+      "titleEn": "Google Antigravity kicks off 2027 with Gemini quota reset",
+      "isPersianSource": false,
+      "summaryFa": "به دنبال مورد قبلی در شب کریسمس، Google Antigravity یک بازنشانی سهمیه Gemini دیگر را برای جشن گرفتن سال 2027 انجام می دهد. بیشتر…. این گزارش در حوزهٔ هوش مصنوعی توسط رسانهٔ معتبر 9to5Google منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: هوش مصنوعی (هوش مصنوعی)",
+        "منبع اصلی انتشار: 9to5Google"
+      ],
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/09/Googlebook-Antigravity-Macro.jpg?quality=82&strip=all&w=1600",
+      "sourceId": "9to5google",
+      "sourceName": "9to5Google",
+      "sourceHomepage": "https://9to5google.com/",
+      "url": "https://9to5google.com/2027/01/01/google-antigravity-2027-quota-reset/",
+      "publishedAt": "2027-01-01T23:13:16+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-anthropic-says-some-claude-user-data-was-u-704e63a7",
+      "channel": "tech",
+      "category": "ai",
+      "categoryFa": "هوش مصنوعی",
+      "titleFa": "Anthropic می گوید برخی از داده های کاربر Claude \"ناخواسته\" به یک فروشنده کشف تقلب ارسال شده است",
+      "titleEn": "Anthropic says some Claude user data was 'unintentionally' sent to a fraud detection vendor",
+      "isPersianSource": false,
+      "summaryFa": "Anthropic گفت این داده ها شامل عناوین چت، آدرس صفحه و مکان دستگاه از برنامه های مختلف کلود است. این گزارش در حوزهٔ هوش مصنوعی توسط رسانهٔ معتبر Engadget منتشر شده و جزئیات تازه‌ای از روند تحولات، واکنش کاربران و پیامدهای فنی آن را پوشش می‌دهد. برای مطالعهٔ متن کامل، تصاویر بیشتر و مستندات اصلی می‌توانید مستقیماً وارد لینک مرجع خبر شوید.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: هوش مصنوعی (هوش مصنوعی)",
+        "منبع اصلی انتشار: Engadget"
+      ],
+      "image": "https://www.engadget.com/img/gallery/anthropic-says-some-user-data-was-unintentionally-sent-to-a-fraud-detection-vendor/l-intro-1798828277.jpg",
+      "sourceId": "engadget",
+      "sourceName": "Engadget",
+      "sourceHomepage": "https://www.engadget.com/",
+      "url": "https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor/",
+      "publishedAt": "2027-01-01T22:36:00+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
     {
       "id": "tech-today-s-nyt-wordle-hints-answer-and-help-f-f220a5e3",
       "channel": "tech",
@@ -292,7 +599,7 @@ window.__VALHALLA_TECH_NEWS__ = {
       "url": "https://www.cnet.com/tech/gaming/todays-wordle-hints-answer-january-2-puzzle-2023/",
       "publishedAt": "2027-01-01T22:00:14+00:00",
       "alsoReportedBy": [],
-      "featured": true
+      "featured": false
     },
     {
       "id": "tech-plaud-says-a-hacker-may-have-accessed-your-8091b7a6",
@@ -314,7 +621,7 @@ window.__VALHALLA_TECH_NEWS__ = {
       "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
       "publishedAt": "2027-01-01T21:55:18+00:00",
       "alsoReportedBy": [],
-      "featured": true
+      "featured": false
     },
     {
       "id": "tech-three-apple-stores-temporarily-closing-lat-aa901a35",
@@ -324,7 +631,7 @@ window.__VALHALLA_TECH_NEWS__ = {
       "titleFa": "سه فروشگاه اپل در اواخر این ماه به طور موقت تعطیل می‌شوند",
       "titleEn": "Three Apple Stores Temporarily Closing Later This Month",
       "isPersianSource": false,
-      "summaryFa": "سه مورد از فروشگاه‌های خرده‌فروشی اپل در اواخر این ماه به طور موقت برای بازسازی بسته خواهند شد: Apple King of Prussia (منطقه فیلادلفیا) از ۱۰ ژانویه، Apple Manchester Arndale (منچستر) از ۱۷ ژانویه و Apple Southdale (منطقه مینیاپولیس) از ۲۴ ژانویه. احتمالاً این فروشگاه‌ها برای چند ماه بسته خواهند ماند. برچسب: Apple Store این مقاله با عنوان «سه فروشگاه اپل اواخر این ماه به طور موقت تعطیل می‌شوند» ابتدا در MacRumors.com منتشر شد. در مورد این مقاله در [بخش نظرات] بحث کنید. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر MacRumors منتشر شده است.",
+      "summaryFa": "سه تا از فروشگاه‌های خرده‌فروشی اپل در اواخر این ماه به‌دلیل بازسازی موقتاً بسته خواهند شد: Apple King of Prussia (منطقه فیلادلفیا) از 10 ژانویه، Apple Manchester Arndale (انگلیس) از 17 ژانویه و Apple Southdale (منطقه Minneapolis) از 24 ژانویه. فروشگاه‌ها احتمالاً برای چندین ماه بسته خواهند ماند. برچسب: فروشگاه اپل این مقاله، \"سه فروشگاه اپل به طور موقت در اواخر این ماه بسته می شوند\" برای اولین بار در MacRumors.com ظاهر شد. درباره این مقاله در انجمن های ما بحث کنید. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر MacRumors منتشر شده است.",
       "highlightsFa": [
         "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
         "منبع اصلی انتشار: MacRumors"
@@ -334,9 +641,9 @@ window.__VALHALLA_TECH_NEWS__ = {
       "sourceName": "MacRumors",
       "sourceHomepage": "https://www.macrumors.com/",
       "url": "https://www.macrumors.com/2027/01/01/three-apple-stores-temporarily-closing/",
-      "publishedAt": "2027-01-01T21:49:50+00:00",
+      "publishedAt": "2027-01-01T21:49:40+00:00",
       "alsoReportedBy": [],
-      "featured": true
+      "featured": false
     },
     {
       "id": "tech-samsung-s-massive-49-inch-odyssey-oled-g9-480e8840",
@@ -467,6 +774,50 @@ window.__VALHALLA_TECH_NEWS__ = {
       "sourceHomepage": "https://www.macrumors.com/",
       "url": "https://www.macrumors.com/2027/01/01/20-years-ago-apple-teased-iphone-launch/",
       "publishedAt": "2027-01-01T20:00:12+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-google-botched-the-pixel-hilight-launch-bu-d0d0a83c",
+      "channel": "tech",
+      "category": "gadgets",
+      "categoryFa": "گجت و موبایل",
+      "titleFa": "گوگل راه‌اندازی Pixel HiLight را ناکام گذاشت، اما پتانسیل همچنان باقی است",
+      "titleEn": "Google botched the Pixel HiLight launch, but potential remains",
+      "isPersianSource": false,
+      "summaryFa": "شما فقط یک فرصت دارید که اولین تاثیر را داشته باشید. چراغ اعلان HiLight در Pixel 11 Pro، Pro XL و Fold با راه‌اندازی با ویژگی‌های بسیار کم، اولین کار خود را با مشکل مواجه کرد. با این حال، اکنون چیزی است که من به طور منظم از آن استفاده می کنم، و فکر می کنم گوگل باید به تکرار آن ادامه دهد. پتانسیل HiLight وجود دارد که یک متمایزکننده برای سری پیکسل باشد. بیشتر…. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر 9to5Google منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
+        "منبع اصلی انتشار: 9to5Google"
+      ],
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/08/Pixel-11-Pro-Hilight-Phone-Call.jpg?quality=82&strip=all&w=1600",
+      "sourceId": "9to5google",
+      "sourceName": "9to5Google",
+      "sourceHomepage": "https://9to5google.com/",
+      "url": "https://9to5google.com/2027/01/01/pixel-hilight-potential/",
+      "publishedAt": "2027-01-01T20:00:00+00:00",
+      "alsoReportedBy": [],
+      "featured": false
+    },
+    {
+      "id": "tech-homekit-weekly-aqara-s-new-smart-lights-br-5fcfd1db",
+      "channel": "tech",
+      "category": "gadgets",
+      "categoryFa": "گجت و موبایل",
+      "titleFa": "هفته‌نامه HomeKit: چراغ‌های هوشمند جدید Aqara نورپردازی تطبیقی ​​را در داخل و خارج از خانه به ارمغان می‌آورند",
+      "titleEn": "HomeKit Weekly: Aqara’s new smart lights bring Adaptive Lighting indoors and out",
+      "isPersianSource": false,
+      "summaryFa": "نورپردازی تطبیقی ​​یکی از ویژگی‌های مورد علاقه من در Apple Home است، و اینکه تعداد کمی از چراغ‌های شخص ثالث از آن پشتیبانی می‌کنند، همچنان ناامیدکننده است. وقتی به آن عادت کردید، یک لامپ که در تمام طول روز در دمای یک رنگ گیر کرده است، احساس شکستگی می کند. خط جدید روشنایی هوشمند Aqara شامل شش محصول جدید با موارد استفاده عالی فراوان است. بیشتر…. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر 9to5Mac منتشر شده است.",
+      "highlightsFa": [
+        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
+        "منبع اصلی انتشار: 9to5Mac"
+      ],
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/Aqara-adaptive-lighting.jpg?quality=82&strip=all&w=1600",
+      "sourceId": "9to5mac",
+      "sourceName": "9to5Mac",
+      "sourceHomepage": "https://9to5mac.com/",
+      "url": "https://9to5mac.com/2027/01/01/homekit-weekly-aqaras-new-smart-lights-bring-adaptive-lighting-indoors-and-out/",
+      "publishedAt": "2027-01-01T19:58:00+00:00",
       "alsoReportedBy": [],
       "featured": false
     },
@@ -1573,358 +1924,6 @@ window.__VALHALLA_TECH_NEWS__ = {
       "sourceHomepage": "https://gadgetnews.net/",
       "url": "https://gadgetnews.net/1256872/tehran-schools-closure-january-2-2027/",
       "publishedAt": "2027-01-01T14:50:05+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-windows-11-user-discovers-hidden-cryptomin-9301b8f8",
-      "channel": "tech",
-      "category": "software",
-      "categoryFa": "نرم‌افزار و امنیت",
-      "titleFa": "کاربر ویندوز 11 یک ماینر رمزارز مخفی را کشف کرد که به مدت 817 روز بدون اینکه کسی متوجه شود، پشت فرآیندهای جعلی «WindowsService.exe» اجرا می‌شد؛ این ماینر حتی از نصب مجدد سیستم‌عامل نیز جان سالم به در برد.",
-      "titleEn": "Windows 11 User Discovers Hidden Cryptominer That Ran Unnoticed For 817 Days Behind Fake “WindowsService.exe” Processes; Survived OS Reinstall Too",
-      "isPersianSource": false,
-      "summaryFa": "روزهایی وجود دارد که ممکن است کامپیوتر ویندوز 11 شما بسیار کند کار کند، به این معنی که یک کاربر عادی فوراً متوجه این نوع فعالیت می‌شد. متأسفانه، یک نفر به اشتباه اجازه داد که یک ماینر مخفیانه ارزهای دیجیتال به مدت 817 روز روی سیستم او اجرا شود. دلیل اینکه کشف آن بسیار دشوار بود این بود که از نام‌های فرآیندهای سیستمی با ظاهری قانونی مانند WindowsService.exe استفاده می‌کرد. ماینر ارز دیجیتال همچنین پس از نصب مجدد ویندوز 11 همچنان در حال اجرا بود. این گزارش در حوزهٔ نرم‌افزار و امنیت توسط رسانهٔ معتبر Wccftech منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: نرم‌افزار و امنیت (نرم‌افزار و امنیت)",
-        "منبع اصلی انتشار: Wccftech"
-      ],
-      "image": "https://cdn.wccftech.com/wp-content/uploads/2027/01/Hidden-cryptominer-running-on-Windows-11-1456x819.jpg",
-      "sourceId": "wccftech",
-      "sourceName": "Wccftech",
-      "sourceHomepage": "https://wccftech.com/",
-      "url": "https://wccftech.com/windows-11-cryptominer-windowless-cmd-fake-service/",
-      "publishedAt": "2027-01-01T14:50:05+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-igalia-continues-improving-amdgpu-hdr-linu-d8b8c258",
-      "channel": "tech",
-      "category": "hardware",
-      "categoryFa": "سخت‌افزار و تراشه",
-      "titleFa": "Igalia همچنان به بهبود پشتیبانی لینوکس از AMDGPU HDR ادامه می‌دهد",
-      "titleEn": "Igalia Continues Improving AMDGPU HDR Linux Support",
-      "isPersianSource": false,
-      "summaryFa": "ملیسا ون، مهندس Igalia، با همکاری Valve و AMD در حال کار بر روی بهبود پشتیبانی از محدوده دینامیکی بالا (HDR) برای گرافیک‌های AMD در لینوکس بوده است. او در یک پست وبلاگی در شب سال نو، آخرین اتفاقات این حوزه را که بر رفع مشکلات مختلف مربوط به پشتیبانی از HDR متمرکز بود، تشریح کرد. این گزارش در حوزهٔ سخت‌افزار توسط رسانهٔ معتبر Phoronix منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: سخت‌افزار و تراشه (سخت‌افزار)",
-        "منبع اصلی انتشار: Phoronix"
-      ],
-      "image": "",
-      "sourceId": "phoronix",
-      "sourceName": "Phoronix",
-      "sourceHomepage": "https://www.phoronix.com/",
-      "url": "https://www.phoronix.com/news/AMDGPU-HDR-Better-2027",
-      "publishedAt": "2027-01-01T14:30:34+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-udp-ba80ff24",
-      "channel": "tech",
-      "category": "software",
-      "categoryFa": "نرم‌افزار و امنیت",
-      "titleFa": "اختلال در ترافیک UDP؛ بازی‌های آنلاین و ابزارهای ارتباطی در مسیر بحران",
-      "titleEn": "",
-      "isPersianSource": true,
-      "summaryFa": "گزارش‌های منتشر شده از اختلال در برخی مسیرهای ارتباطی اینترنت ایران، از مشکلات گسترده گیمرها در دسترسی به بازی‌های آنلاین و ابزارهای مبتنی بر پروتکل UDP خبر می‌دهند. این اختلال که برخی اپراتورها (به‌ویژه اپراتور همراه اول) را تحت‌تأثیر قرار داده، با شاخص‌های عمومی سلامت شبکه تفاوت دارد. از شامگاه پنجشنبه 10 دی‌ماه 1405 ، کاربران با بروز اختلال گسترده در ترافیک پروتکل UDP در برخی مسیرهای ارتباطی ایران روبه‌رو شدند. طبق داده‌های موجود، این اختلال بخشی از ارتباطات اپراتورها با شبکه ارتباطات زیرساخت را هدف قرار داده که منجر به بروز مشکلاتی در دسترسی به برخی سرویس‌های حیاتی شده است. این گزارش در حوزهٔ نرم‌افزار و امنیت توسط رسانهٔ معتبر سخت‌افزار مگ منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: نرم‌افزار و امنیت (نرم‌افزار و امنیت)",
-        "منبع اصلی انتشار: سخت‌افزار مگ"
-      ],
-      "image": "https://sakhtafzarmag.com/wp-content/uploads/2027/01/IMG_7194-576x324.jpeg",
-      "sourceId": "sakhtafzarmag",
-      "sourceName": "سخت‌افزار مگ",
-      "sourceHomepage": "https://www.sakhtafzarmag.com/",
-      "url": "https://sakhtafzarmag.com/udp-traffic-disruption-online-games-crisis/",
-      "publishedAt": "2027-01-01T14:30:00+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-google-celebrates-new-year-by-pushing-up-t-f9f1d3d1",
-      "channel": "tech",
-      "category": "gadgets",
-      "categoryFa": "گجت و موبایل",
-      "titleFa": "گوگل با افزایش قیمت پیکسل 11 سال نو را جشن می‌گیرد",
-      "titleEn": "Google celebrates new year by pushing up the price of the Pixel 11",
-      "isPersianSource": false,
-      "summaryFa": "قیمت گوشی‌های پیکسل 11 در سراسر جهان در حال افزایش است. بیشترین افزایش قیمت مربوط به مدل‌هایی است که بیشترین مقدار رم را دارند. گوگل قبلاً هشدار داده بود که این اتفاق خواهد افتاد. هنوز چندان از سال 2027 نگذشته و در حال حاضر شاهد افزایش قیمت‌ها هستیم: گوگل قیمت گوشی‌های پیکسل 11 خود را در سراسر جهان افزایش داده است و کشورهایی از جمله ایالات متحده، بریتانیا، آلمان، استرالیا و ژاپن در میان بازارهایی هستند که تحت تأثیر این افزایش قیمت قرار گرفته‌اند. هر چهار گوشی این سری در 12 آگوست معرفی شدند، بنابراین کمتر از پنج ماه از معرفی آنها می‌گذرد. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر TechRadar منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
-        "منبع اصلی انتشار: TechRadar"
-      ],
-      "image": "https://cdn.mos.cms.futurecdn.net/ezoUoDxD6zRUsYzPZtGoTm-1920-80.jpg",
-      "sourceId": "techradar",
-      "sourceName": "TechRadar",
-      "sourceHomepage": "https://www.techradar.com/",
-      "url": "https://www.techradar.com/phones/google-pixel-phones/happy-new-year-google-celebrates-by-pushing-up-the-price-of-the-pixel-11-worldwide-heres-how-much-youll-have-to-pay-now",
-      "publishedAt": "2027-01-01T14:30:00+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-here-s-everything-new-apple-tv-has-coming-e177a3bb",
-      "channel": "tech",
-      "category": "gadgets",
-      "categoryFa": "گجت و موبایل",
-      "titleFa": "در اینجا همه چیزهای جدیدی که در ژانویه به Apple TV می‌آید، آمده است",
-      "titleEn": "Here’s everything new Apple TV has coming in January",
-      "isPersianSource": false,
-      "summaryFa": "Apple TV سال جدید را با سه سریال بزرگ که در ژانویه پخش می‌شوند آغاز می‌کند، از جمله حماسه علمی-تخیلی بسیار مورد انتظار Neuromancer. در اینجا تمام موارد جدیدی که در ماه ژانویه به Apple TV می‌آیند را مشاهده می‌کنید. بیشتر…. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر 9to5Mac منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
-        "منبع اصلی انتشار: 9to5Mac"
-      ],
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2025/12/apple-tv-logo-mountains.jpg?quality=82&strip=all&w=1600",
-      "sourceId": "9to5mac",
-      "sourceName": "9to5Mac",
-      "sourceHomepage": "https://9to5mac.com/",
-      "url": "https://9to5mac.com/2027/01/01/heres-everything-new-apple-tv-has-coming-in-january-2/",
-      "publishedAt": "2027-01-01T14:17:10+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-disney-rings-in-the-new-year-with-full-tra-afafe168",
-      "channel": "tech",
-      "category": "hardware",
-      "categoryFa": "سخت‌افزار و تراشه",
-      "titleFa": "دیزنی سال جدید را با تریلر کامل فصل دوم سریال Ahsoka آغاز می‌کند",
-      "titleEn": "Disney rings in the new year with full trailer for Ahsoka S2",
-      "isPersianSource": false,
-      "summaryFa": "از زمانی که اولین تیزر در رویداد طرفداران D23 تابستان گذشته منتشر شد، چیز زیادی درباره فصل دوم Ahsoka ندیده‌ایم. Disney+ تصمیم گرفت سال جدید را با انتشار تریلر کامل فصل هشت قسمتی آغاز کند و به نظر می‌رسد که فصل 2 پر از صحنه‌های اکشن خواهد بود. (اسپویلرهای فصل 1 در زیر آمده است.) قبلاً: آسوکا، پادوان جدای آناکین اسکای‌واکر، در فیلم انیمیشنی سال 2008 «جنگ ستارگان: جنگ‌های کلون» و سریال انیمیشنی بعدی آن به‌عنوان یک شخصیت فرعی معرفی شد. این گزارش در حوزهٔ سخت‌افزار توسط رسانهٔ معتبر Ars Technica منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: سخت‌افزار و تراشه (سخت‌افزار)",
-        "منبع اصلی انتشار: Ars Technica"
-      ],
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2027/01/ahsoka-1152x648-1798811831.jpg",
-      "sourceId": "ars-technica",
-      "sourceName": "Ars Technica",
-      "sourceHomepage": "https://arstechnica.com/",
-      "url": "https://arstechnica.com/culture/2027/01/disney-rings-in-the-new-year-with-full-trailer-for-ahsoka-s2/",
-      "publishedAt": "2027-01-01T14:11:07+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-how-to-watch-iowa-vs-notre-dame-cotton-bow-c036a58b",
-      "channel": "tech",
-      "category": "gadgets",
-      "categoryFa": "گجت و موبایل",
-      "titleFa": "نحوه تماشای بازی آیووا مقابل نوتردام: پخش زنده کاتن بول، کانال‌های تلویزیونی و زمان شروع بازی‌های پلی‌آف فوتبال کالج 2026/27",
-      "titleEn": "How to watch Iowa vs Notre Dame: Cotton Bowl live streams, TV channels & kick-off time for College Football Playoffs 2026/27",
-      "isPersianSource": false,
-      "summaryFa": "بازی آیووا هاو‌کایز در مقابل نتردام فایتینگ آیریش را از طریق TNT و با استفاده از Sling TV (در ایالات متحده) تماشا کنید. با NordVPN قفل پخش خود را باز کنید (تا 78% صرفه‌جویی کنید). زمان شروع: جمعه، 1 ژانویه، ساعت 12 بعدازظهر به وقت شرقی / 5 بعدازظهر به وقت گرینویچ. بازی آیووا در مقابل نتردام را به صورت زنده در مرحله پلی‌آف فوتبال کالج 2026/27 تماشا کنید. در اولین یک‌چهارم نهایی از سه بازی در روز سال نو، فایتینگ آیریش همچنان در تلاش برای کسب اولین قهرمانی ملی خود در دوره CFP است. زمانی این دو دانشگاه رقابت شدیدی با هم داشتند و سال به سال در دهه 1940 با هم بازی می‌کردند. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر TechRadar منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
-        "منبع اصلی انتشار: TechRadar"
-      ],
-      "image": "https://cdn.mos.cms.futurecdn.net/RjWEUAJbZXXoqx4N3ufny4-1920-80.jpg",
-      "sourceId": "techradar",
-      "sourceName": "TechRadar",
-      "sourceHomepage": "https://www.techradar.com/",
-      "url": "https://www.techradar.com/entertainment/american-football/iowa-vs-notre-dame-cotton-bowl-college-football-playoffs-2026-27",
-      "publishedAt": "2027-01-01T14:00:00+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-asus-rog-zephyrus-g14-and-g16-2027-laptops-eac70dcc",
-      "channel": "tech",
-      "category": "hardware",
-      "categoryFa": "سخت‌افزار و تراشه",
-      "titleFa": "مشخصات لپ‌تاپ‌های ASUS ROG Zephyrus G14 و G16 (2027) با پردازنده‌های نسل بعدی رایزن، نوا لیک و کارت گرافیک RTX 5090 لو رفت",
-      "titleEn": "ASUS ROG Zephyrus G14 and G16 (2027) laptops leak with next-gen Ryzen, Nova Lake and RTX 5090",
-      "isPersianSource": false,
-      "summaryFa": "ASUS Zephyrus به پردازنده‌های نسل بعدی AMD و اینتل مجهز می‌شود ایسوس اخیراً قبل از نمایشگاه CES 2027، لپ‌تاپ‌های نسل بعدی ROG Zephyrus خود را معرفی کرده است، اما برخی از جزئیات از طریق یک مقاله حمایت‌شده توسط ایسوس منتشر شده است... به خواندن ادامه دهید: مشخصات لپ‌تاپ‌های ASUS ROG Zephyrus G14 و G16 (2027) با پردازنده‌های نسل بعدی رایزن، نوا لیک و کارت گرافیک RTX 5090 فاش شد. این گزارش در حوزهٔ سخت‌افزار توسط رسانهٔ معتبر VideoCardz منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: سخت‌افزار و تراشه (سخت‌افزار)",
-        "منبع اصلی انتشار: VideoCardz"
-      ],
-      "image": "https://cdn.videocardz.com/1/2027/01/ASUS-ROG-ZEPHYRUS-G14-G16-2027-LAPTOPS.webp",
-      "sourceId": "videocardz",
-      "sourceName": "VideoCardz",
-      "sourceHomepage": "https://videocardz.com/",
-      "url": "https://videocardz.com/newz/asus-rog-zephyrus-g14-and-g16-2027-laptops-leak-with-next-gen-ryzen-nova-lake-and-rtx-5090",
-      "publishedAt": "2027-01-01T13:46:10+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-tech-e0b3ebe4",
-      "channel": "tech",
-      "category": "ai",
-      "categoryFa": "هوش مصنوعی",
-      "titleFa": "ایلان ماسک: گراک ۵ هیچ محدودیتی برای کمک به توسعه هوش مصنوعی رقبا ندارد",
-      "titleEn": "",
-      "isPersianSource": true,
-      "summaryFa": "اختلاف بر سر استفاده از خروجی مدل‌های هوش مصنوعی برای آموزش مدل‌های دیگر به یکی از بحث‌های جدی صنعت تبدیل شده است. The post ایلان ماسک: گراک ۵ هیچ محدودیتی برای کمک به توسعه هوش مصنوعی رقبا ندارد appeared first on دیجیاتو. این گزارش در حوزهٔ هوش مصنوعی توسط رسانهٔ معتبر دیجیاتو منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: هوش مصنوعی (هوش مصنوعی)",
-        "منبع اصلی انتشار: دیجیاتو"
-      ],
-      "image": "https://static.digiato.com/digiato/2027/01/Elon-Musk-Beside-Grok-5-Logo.jpg",
-      "sourceId": "digiato",
-      "sourceName": "دیجیاتو",
-      "sourceHomepage": "https://digiato.com/",
-      "url": "https://digiato.com/artificial-intelligence/spacex-wont-limit-new-grok-model-in-rival-ai-research",
-      "publishedAt": "2027-01-01T13:34:57+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-new-ios-exploit-kit-d0wnp0ur-targets-iphon-676a9f06",
-      "channel": "tech",
-      "category": "software",
-      "categoryFa": "نرم‌افزار و امنیت",
-      "titleFa": "کیت اکسپلویت جدید iOS با نام «d0wnp0ur» آیفون‌ها را هدف قرار می‌دهد تا کوکی‌های جلسه را سرقت کند",
-      "titleEn": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
-      "isPersianSource": false,
-      "summaryFa": "یک کیت اکسپلویت iOS 27 جدید به نام \"d0wnp0ur\" در حال استفاده در وب‌سایت‌های هک‌شده است که به مهاجمان امکان می‌دهد آیفون‌های آسیب‌پذیر را هدف قرار دهند تا کوکی‌های جلسه را سرقت کرده و حساب‌های آنلاین را در اختیار بگیرند. [...]. این گزارش در حوزهٔ نرم‌افزار و امنیت توسط رسانهٔ معتبر BleepingComputer منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: نرم‌افزار و امنیت (نرم‌افزار و امنیت)",
-        "منبع اصلی انتشار: BleepingComputer"
-      ],
-      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/31/apple-raining.jpg",
-      "sourceId": "bleepingcomputer",
-      "sourceName": "BleepingComputer",
-      "sourceHomepage": "https://www.bleepingcomputer.com/",
-      "url": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
-      "publishedAt": "2027-01-01T13:31:39+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-55-arc-b580-41893d24",
-      "channel": "tech",
-      "category": "hardware",
-      "categoryFa": "سخت‌افزار و تراشه",
-      "titleFa": "افزایش 55 درصدی عملکرد کارت گرافیک Arc B580 اینتل با کامپایلر جدید اینتل",
-      "titleEn": "",
-      "isPersianSource": true,
-      "summaryFa": "کامپایلر جدید Jay Shader اینتل ظاهراً افزایش چشمگیری در عملکرد کارت‌های گرافیک این شرکت ایجاد می‌کند. این موضوع در آزمایش روی کارت گرافیک میان‌رده Arc Battlemage نیز به اثبات رسیده است. همچنین اینتل عرضه کارت‌های گرافیک گیمینگ Arc Druid را به‌کلی لغو کرده است. وب‌سایت Phoronix افزایش چشمگیر عملکرد گیمینگ Arc B580 را در لینوکس 7.5 و Mesa 26.3 نشان می‌دهد؛ بهبود خیره‌کننده 55 درصدی طی تنها 1 سال طبق گزارش‌های منتشر شده تنها کارت گرافیک Arc Pro B70 از کامپایلر جدید Jay Shader اینتل سود نمی‌برد. این گزارش در حوزهٔ سخت‌افزار توسط رسانهٔ معتبر سخت‌افزار مگ منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: سخت‌افزار و تراشه (سخت‌افزار)",
-        "منبع اصلی انتشار: سخت‌افزار مگ"
-      ],
-      "image": "https://sakhtafzarmag.com/wp-content/uploads/2027/01/intel-arc-b580-jay-shader-compiler-performance-576x324.jpeg",
-      "sourceId": "sakhtafzarmag",
-      "sourceName": "سخت‌افزار مگ",
-      "sourceHomepage": "https://www.sakhtafzarmag.com/",
-      "url": "https://sakhtafzarmag.com/intel-arc-b580-jay-shader-compiler/",
-      "publishedAt": "2027-01-01T13:30:00+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-tech-9c584a5e",
-      "channel": "tech",
-      "category": "software",
-      "categoryFa": "نرم‌افزار و امنیت",
-      "titleFa": "آمریکا مجوز ساخت دومین دیتاسنتر فضایی با ۸۸ هزار ماهواره را صادر کرد",
-      "titleEn": "",
-      "isPersianSource": true,
-      "summaryFa": "استارکلاد مجوز استقرار ۸۸ هزار ماهواره برای ساخت دیتاسنتر فضایی را دریافت کرد؛ پروژه‌ای که با چالش‌های فنی و زیست‌محیطی همراه است. The post آمریکا مجوز ساخت دومین دیتاسنتر فضایی با ۸۸ هزار ماهواره را صادر کرد appeared first on دیجیاتو. این گزارش در حوزهٔ نرم‌افزار و امنیت توسط رسانهٔ معتبر دیجیاتو منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: نرم‌افزار و امنیت (نرم‌افزار و امنیت)",
-        "منبع اصلی انتشار: دیجیاتو"
-      ],
-      "image": "https://static.digiato.com/digiato/2027/01/image-10.jpg",
-      "sourceId": "digiato",
-      "sourceName": "دیجیاتو",
-      "sourceHomepage": "https://digiato.com/",
-      "url": "https://digiato.com/internet-network/starcloud-joins-spacex-in-the-race-to-build-data-centers-in-space",
-      "publishedAt": "2027-01-01T13:27:59+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-what-to-expect-at-ces-2027-33aa856b",
-      "channel": "tech",
-      "category": "gadgets",
-      "categoryFa": "گجت و موبایل",
-      "titleFa": "در CES 2027 چه انتظاراتی می‌توان داشت",
-      "titleEn": "What to expect at CES 2027",
-      "isPersianSource": false,
-      "summaryFa": "بزرگترین نمایشگاه فناوری سال هفته آینده آغاز می‌شود و بازیگران اصلی این صنعت را به لاس‌وگاس می‌آورد. ما در محل برگزاری نمایشگاه حضور خواهیم داشت تا بهترین دموهای محصول، منحصر‌به‌فردترین گجت‌های جدید و گیج‌کننده‌ترین شکست‌ها را ثبت کنیم. این بهترین مکان برای پیش‌نمایش فناوری‌هایی است که این شرکت‌ها (بیشترشان) امیدوارند در سال 2027 عرضه کنند. در صدر لیست چیزهایی که می‌خواهیم ببینیم: لپ‌تاپ‌ها، تلویزیون‌ها، گجت‌های خانه هوشمند، پوشیدنی‌ها و توجه بسیار زیاد به فناوری سلامت در سال جاری. این گزارش در حوزهٔ گجت و محصولات دیجیتال توسط رسانهٔ معتبر The Verge منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: گجت و موبایل (گجت و محصولات دیجیتال)",
-        "منبع اصلی انتشار: The Verge"
-      ],
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268918_CES_2027_art_SHaddad.png?quality=90&strip=all&crop=0,0,100,100",
-      "sourceId": "the-verge",
-      "sourceName": "The Verge",
-      "sourceHomepage": "https://www.theverge.com/",
-      "url": "https://www.theverge.com/tech/1063871/ces-2027-what-to-expect",
-      "publishedAt": "2027-01-01T13:25:37+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-strange-prehistoric-squid-was-the-chunkies-6b50f1fd",
-      "channel": "tech",
-      "category": "hardware",
-      "categoryFa": "سخت‌افزار و تراشه",
-      "titleFa": "ماهی مرکب عجیب ماقبل تاریخ چاق‌ترین نمونه در نوع خود بود",
-      "titleEn": "Strange prehistoric squid was the chunkiest of its kind",
-      "isPersianSource": false,
-      "summaryFa": "آیا می‌توان یک حیوان نرم‌تن را که میلیون‌ها سال پیش مرده است، فقط بر اساس یک تکه استخوان کوچک باقی‌مانده از آن بازسازی کرد؟ در حالی که بافت‌های نرم به ندرت حفظ می‌شوند، اجداد منقرض‌شده ماهی مرکب که به نام بلمنیت شناخته می‌شوند، دارای یک اسکلت داخلی استوانه‌ای و کمی مخروطی شکل به نام روستروم بودند (نباید با منقار سخت ماهی مرکب‌های امروزی که آن هم روستروم نامیده می‌شود، اشتباه گرفته شود). این ساختار پشتی است که باعث شده Wyoteuthis linsterorum متمایز باشد و به عنوان. این گزارش در حوزهٔ سخت‌افزار توسط رسانهٔ معتبر Ars Technica منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: سخت‌افزار و تراشه (سخت‌افزار)",
-        "منبع اصلی انتشار: Ars Technica"
-      ],
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-523669038-1152x648.jpg",
-      "sourceId": "ars-technica",
-      "sourceName": "Ars Technica",
-      "sourceHomepage": "https://arstechnica.com/",
-      "url": "https://arstechnica.com/science/2027/01/strange-prehistoric-squid-was-the-chonkiest-of-its-kind/",
-      "publishedAt": "2027-01-01T13:00:00+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-sapphire-warns-rx-9070-xt-owners-against-u-efd4b370",
-      "channel": "tech",
-      "category": "hardware",
-      "categoryFa": "سخت‌افزار و تراشه",
-      "titleFa": "Sapphire به صاحبان RX 9070 XT هشدار می‌دهد که از کابل‌های 12V-2×6 شخص ثالث استفاده نکنند",
-      "titleEn": "Sapphire warns RX 9070 XT owners against using third-party 12V-2×6 cables",
-      "isPersianSource": false,
-      "summaryFa": "بخش پشتیبانی Sapphire می‌گوید استفاده از کابل 12V-2x6 Corsair ممکن است باعث ابطال گارانتی RX 9070 XT شود. Sapphire استفاده از آداپتور برق همراه با محصول را توصیه می‌کند. طبق گزارش‌ها، Sapphire به صاحبان کارت گرافیک Radeon RX 9070 XT هشدار داده است... ادامه مطلب: Sapphire به صاحبان RX 9070 XT هشدار می‌دهد که از کابل‌های 12V-2×6 شخص ثالث استفاده نکنند. این گزارش در حوزهٔ سخت‌افزار توسط رسانهٔ معتبر VideoCardz منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: سخت‌افزار و تراشه (سخت‌افزار)",
-        "منبع اصلی انتشار: VideoCardz"
-      ],
-      "image": "https://cdn.videocardz.com/1/2026/04/SAPPHIRE-RX-9070-XT-CONNECTOR-BURN.jpg",
-      "sourceId": "videocardz",
-      "sourceName": "VideoCardz",
-      "sourceHomepage": "https://videocardz.com/",
-      "url": "https://videocardz.com/newz/sapphire-warns-rx-9070-xt-owners-against-using-third-party-12v-2x6-cables",
-      "publishedAt": "2027-01-01T12:46:14+00:00",
-      "alsoReportedBy": [],
-      "featured": false
-    },
-    {
-      "id": "tech-legion-y7000x-wuthering-waves-f865f032",
-      "channel": "tech",
-      "category": "hardware",
-      "categoryFa": "سخت‌افزار و تراشه",
-      "titleFa": "لنوو از نسخه ویژه لپ‌ تاپ گیمینگ Legion Y7000X با طراحی بازی Wuthering Waves رونمایی کرد",
-      "titleEn": "",
-      "isPersianSource": true,
-      "summaryFa": "لنوو نسخه ویژه‌ای از لپ‌ تاپ گیمینگ Legion Y7000X را با الهام از بازی نقش‌آفرینی و اکشن Wuthering Waves در بازار چین معرفی کرد. این مدل جدید با طراحی اختصاصی شخصیت Xinyue Fox، کلیدهای سه‌بعدی قابل تعویض و مجموعه‌ای از اقلام کلکسیونی عرضه می‌شود. با این حال مشخصات سخت‌افزاری آن نسبت به نسخه استاندارد تغییری نکرده است و همچنان از پردازنده Core Ultra 7 251HX اینتل، کارت گرافیک لپ‌ تاپی GeForce RTX 5060 انویدیا و نمایشگر OLED با نرخ نوسازی 165 هرتز بهره می‌برد. همچنین الجی از سبک‌ترین لپ‌ تاپ 17 اینچی جهان مجهز به RTX 5060 رونمایی کرده است. این گزارش در حوزهٔ سخت‌افزار توسط رسانهٔ معتبر سخت‌افزار مگ منتشر شده است.",
-      "highlightsFa": [
-        "دسته‌بندی موضوعی: سخت‌افزار و تراشه (سخت‌افزار)",
-        "منبع اصلی انتشار: سخت‌افزار مگ"
-      ],
-      "image": "https://sakhtafzarmag.com/wp-content/uploads/2027/01/lenovo-legion-y7000x-wuthering-waves-edition-576x324.jpeg",
-      "sourceId": "sakhtafzarmag",
-      "sourceName": "سخت‌افزار مگ",
-      "sourceHomepage": "https://www.sakhtafzarmag.com/",
-      "url": "https://sakhtafzarmag.com/lenovo-legion-y7000x-wuthering-waves-edition/",
-      "publishedAt": "2027-01-01T12:30:00+00:00",
       "alsoReportedBy": [],
       "featured": false
     }
